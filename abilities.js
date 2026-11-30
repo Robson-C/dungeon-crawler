@@ -5,14 +5,37 @@ const combatRules = Object.freeze({ pcMs: 500, armorScale: 30, minimumDamage: 1 
 const damageColors = Object.freeze({ physical: "#ffe0a4", fire: "#ee5a45",
   lightning: "#e8bf42", poison: "#96d852", ice: "#8cdefb" });
 
+// Re-evaluate at each hit: healing and changes to maximum Life alter the
+// missing-Life proportion. Keep this before mitigation and its minimum damage.
+function outgoingDamageMultiplier(actor) {
+  if (actor?.characterClass !== "berserker" || !Number.isFinite(actor.maxHealth) ||
+      actor.maxHealth <= 0 || !Number.isFinite(actor.health)) return 1;
+  return 2 - Math.max(0, Math.min(1, actor.health / actor.maxHealth));
+}
+
+// Ability healing is independent of outgoing damage and natural regeneration.
+function abilityHealingPower(actor, raw) {
+  return Number.isFinite(raw) ? Math.max(0, raw) * (actor?.characterClass === "healer" ? 2 : 1) : 0;
+}
+
+function receiveAbilityHealing(actor, raw) {
+  if (!actor || actor.finished || !Number.isFinite(actor.health) || actor.health <= 0 ||
+      !Number.isFinite(actor.maxHealth) || actor.maxHealth <= actor.health) return 0;
+  const restored = Math.min(actor.maxHealth - actor.health, abilityHealingPower(actor, raw));
+  actor.health += restored;
+  return restored;
+}
+
 function physicalDamageAfterArmor(raw, armor = 0) {
   return Math.max(combatRules.minimumDamage,
     Math.max(0, raw) * combatRules.armorScale / (combatRules.armorScale + Math.max(0, armor)));
 }
 
 function elementalDamageAfterResistance(raw, resistance = 0) {
+  // Negative percentage points are elemental weakness: -10 takes 110% damage.
+  // Keep the upper cap and minimum damage shared by existing elemental hits.
   return Math.max(combatRules.minimumDamage,
-    Math.max(0, raw) * (1 - Math.max(0, Math.min(100, resistance)) / 100));
+    Math.max(0, raw) * (1 - Math.min(100, resistance) / 100));
 }
 
 const abilityCatalog = [
@@ -25,7 +48,8 @@ const abilityCatalog = [
   {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"intellect",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual ao Intelecto."},
   {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"intellect",factor:1.2,element:"lightningResistance",color:"#8dbeff",description:"120% do Intelecto em até 4 alvos, com saltos de até 50 unidades."},
   {id:"orbs",name:"Orbes Sentinelas",mode:"instant",cost:24,cooldown:8,range:0,stat:"intellect",factor:1,color:"#d09bff",description:"Três orbes por até 10s. Cada uma causa dano mágico igual ao Intelecto ao tocar um inimigo."},
-  {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:"Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até 90 unidades, sem causar dano."}
+  {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:"Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até 90 unidades, sem causar dano."},
+  {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"intellect",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Intelecto, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
 ];
 
 function createAbilitySystem(api) {
@@ -36,6 +60,7 @@ function createAbilitySystem(api) {
     .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
   const summaries={
     double:"Desfere dois cortes rápidos à frente.",hook:"Puxa o primeiro inimigo atingido.",
+    heal:"Recupera sua Vida imediatamente.",
     circle:"Golpeia todos os inimigos ao redor.",iron:"Reforça a armadura por 6 s.",
     fire:"Queima os inimigos em um cone à frente.",poison:"Cria uma poça venenosa por 8 PC (4 s).",
     ice:"Congela um alvo por até 3 s. O próximo golpe quebra o gelo.",
@@ -79,7 +104,7 @@ function createAbilitySystem(api) {
     if(!tooltipSource)return;
     const skill=tooltipSource.skill(),p=api.player();
     if(!skill||!p||p.finished||tooltipSource.button.hidden){hideTooltip();return;}
-    const signature=[skill.id,p.strength,p.intellect,tooltipSource.key].join("|");
+    const signature=[skill.id,p.strength,p.intellect,p.characterClass,p.health,p.maxHealth,tooltipSource.key].join("|");
     if(signature===tooltipSignature)return;
     tooltipSignature=signature;
     const elements={fireResistance:"Fogo",poisonResistance:"Veneno",iceResistance:"Gelo",lightningResistance:"Elétrico"};
@@ -88,13 +113,17 @@ function createAbilitySystem(api) {
     tip.name.textContent=skill.name;tip.description.textContent=summaries[skill.id];
     tip.cost.textContent=String(Math.floor(skill.cost));tip.cooldown.textContent=`${Math.floor(skill.cooldown)} s`;
     tip.key.hidden=!tooltipSource.key;tip.key.textContent=tooltipSource.key||"";
-    const damage=Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*(skill.factor||0)));
+    const damage=Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*(skill.factor||0)*outgoingDamageMultiplier(p)));
     const labels={double:"Dano · 2 cortes",poison:"Dano por PC",ice:"Dano ao quebrar gelo",chain:"Dano por alvo",orbs:"Dano por orbe"};
     tip["power-label"].textContent=labels[skill.id]||"Dano";
     tip.power.textContent=skill.id==="double"?`${damage} × 2`:String(damage);
     tip.note.textContent="Dano base, antes da defesa do alvo.";
     if(skill.id==="poison")tip.note.textContent="1 PC = 0,5 s. Até 8 pulsos; mínimo de 1 após a resistência.";
-    if(skill.id==="iron"){
+    if(skill.healing){
+      tip.type.textContent="Recuperação";tip["power-label"].textContent="Cura";
+      tip.power.textContent=String(Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor)));
+      tip.note.textContent="Limitada à Vida máxima. Curandeiro recebe o dobro.";
+    }else if(skill.id==="iron"){
       tip.type.textContent="Proteção";tip["power-label"].textContent="Armadura";
       tip.power.textContent=`+${Math.floor(p.strength*.5)}`;tip.note.textContent="Não acumula.";
     }else if(skill.id==="decoy"){
@@ -205,7 +234,7 @@ function createAbilitySystem(api) {
   document.getElementById("ability-picker-close").addEventListener("click",()=>{closePicker();api.focus();});
   function flash(x,y,r,color,kind="ring",angle=0){effects.push({x,y,r,color,kind,angle,start:now(),end:now()+350});}
   function amount(skill,target,factor=skill.factor){
-    const raw=Math.max(0,api.player()[skill.stat]||0)*factor;
+    const raw=Math.max(0,api.player()[skill.stat]||0)*factor*outgoingDamageMultiplier(api.player());
     return skill.stat==="strength"?physicalDamageAfterArmor(raw,target.armor||0):
       elementalDamageAfterResistance(raw,target[skill.element]||0);
   }
@@ -213,7 +242,7 @@ function createAbilitySystem(api) {
     if(!target.prison)return;
     const prison=target.prison;target.prison=null;
     if(prison.until>now()&&target.health>0){
-      const damage=elementalDamageAfterResistance(prison.power,target.iceResistance||0);
+      const damage=elementalDamageAfterResistance(prison.power*outgoingDamageMultiplier(api.player()),target.iceResistance||0);
       dealDamage(target,damage,damageColors.ice,{kind:"magic",element:"ice"});flash(target.x,target.y,12,"#adf0ff");
     }
   }
@@ -258,9 +287,15 @@ function createAbilitySystem(api) {
     if(cooldownRemaining(skill)>0){aiming=null;say("Habilidade em recarga.");render();return false;}
     if(!valid(skill,point)){cancel();say("Mira cancelada.");return false;}
     if(p.energy<skill.cost){say("Energia insuficiente.");return false;}
+    if(skill.healing&&(p.health<=0||p.health>=p.maxHealth)){
+      say(p.health<=0?"Não é possível curar após a morte.":"Vida já está cheia.");render();return false;
+    }
     cooldowns.set(skill.id,now()+skill.cooldown*1000);p.energy-=skill.cost;aiming=null;api.stop();
     const angle=skill.mode==="direction"?directionAngle(point):Math.atan2(point.y-p.y,point.x-p.x);if(skill.mode==="direction"||skill.mode==="target")api.face(angle);
-    if(skill.id==="double"){
+    if(skill.healing){
+      receiveAbilityHealing(p,Math.max(0,p[skill.stat]||0)*skill.factor);
+      effects.push({kind:"heal",start:now(),end:now()+600});
+    }else if(skill.id==="double"){
       api.beginDouble(angle);cone(skill,angle,25,.85);
       scheduled.push({at:now()+doubleCutDelayMs,id:"double",angle});
     }else if(skill.id==="circle"){
@@ -415,6 +450,21 @@ function createAbilitySystem(api) {
       ctx.restore();
     }
   }
+  function drawHealing(ctx,p,phase){
+    const fade=Math.max(0,Math.sin(Math.PI*phase));
+    const x=p.x,y=p.y-10;
+    ctx.save();ctx.globalAlpha=fade;
+    const glow=ctx.createRadialGradient(x,y,1,x,y,10);
+    glow.addColorStop(0,"#b9f2ce38");glow.addColorStop(1,"#75d8a000");
+    ctx.fillStyle=glow;ctx.fillRect(x-10,y-12,20,24);
+    // Small rising motes follow the body; no enclosing circle or extra sprite.
+    for(let i=0;i<7;i++){
+      const t=(phase+i/7)%1,px=x+Math.sin(i*2.4)*6,py=p.y-3-t*20;
+      ctx.globalAlpha=fade*Math.sin(Math.PI*t);ctx.fillStyle=i%2?"#b9f2ce":"#ecf9da";
+      ctx.beginPath();ctx.moveTo(px,py-1);ctx.lineTo(px+.65,py);ctx.lineTo(px,py+1);ctx.lineTo(px-.65,py);ctx.closePath();ctx.fill();
+    }
+    ctx.restore();
+  }
   function drawGround(ctx){
     if(!api.player())return;
     ctx.save();
@@ -430,6 +480,7 @@ function createAbilitySystem(api) {
       if(effect.kind==="fire"){drawFire(ctx,effect,phase);continue;}
       if(effect.kind==="bolt"){drawLightning(ctx,effect,phase);continue;}
       if(effect.kind==="flask"){drawPoisonFlask(ctx,effect,phase);continue;}
+      if(effect.kind==="heal"){drawHealing(ctx,p,phase);continue;}
       ctx.strokeStyle=effect.color;ctx.fillStyle=effect.color+"30";
       ctx.beginPath();
       if(effect.kind==="slash"){ctx.moveTo(effect.x,effect.y);ctx.arc(effect.x,effect.y,effect.r,effect.angle-effect.halfAngle,effect.angle+effect.halfAngle);ctx.closePath();}

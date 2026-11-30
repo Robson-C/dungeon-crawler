@@ -84,7 +84,7 @@ function statsWithTitle(stats, titleId, resourcesPerPoint = 10) {
 function titleDamage(hero, target, damage, { kind = "magic", element = null } = {}) {
   const effects = activeTitle(hero?.titleId)?.effects;
   if (!effects || damage <= 0) return damage;
-  const bonus = (effects.allDamage ?? 0) + (effects.familyDamage?.[target?.family ?? target?.type] ?? 0) +
+  const bonus = (effects.allDamage ?? 0) + (effects.familyDamage?.[target?.family] ?? effects.familyDamage?.[target?.type] ?? 0) +
     (kind === "physical" ? effects.physicalDamage ?? 0 : 0) + (effects.elementDamage?.[element] ?? 0);
   return damage * (1 + bonus);
 }

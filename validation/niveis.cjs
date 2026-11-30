@@ -6,13 +6,13 @@ async function main() {
   const xpField = stats.find(field => field.dataset.stat === "xp");
   const xpBar = elements.get("experience"),xpFill = elements.get("experience-fill");
   function expectBar(amount) {
-    assert.equal(xpBar.getAttribute("aria-valuemax"),"100");
+    assert.equal(xpBar.getAttribute("aria-valuemax"),"1000");
     assert.equal(xpBar.getAttribute("aria-valuenow"),String(amount));
-    assert.equal(xpFill.style.transform,`scaleX(${amount/100})`);
-    assert(xpBar.getAttribute("aria-valuetext").includes(`${Math.floor(amount)} de 100 XP`));
+    assert.equal(xpFill.style.transform,`scaleX(${amount/1000})`);
+    assert(xpBar.getAttribute("aria-valuetext").includes(`${Math.floor(amount)} de 1000 XP`));
   }
   inventory.close();
-  run("Math.random=()=>0.99");
+  run("Math.random=()=>0.99;nextExperienceRoll=()=>.5"); // Stable 100-XP fixture; real randomness is covered in xp-relativo.cjs.
 
   function fresh() {
     if (elements.get("reset").disabled) elements.get("reset").dispatch("click");
@@ -23,7 +23,7 @@ async function main() {
 
   function defeat(count = 1) {
     for (let index = 0; index < count; index++) {
-      run("dropEnemyItem({health:0,x:160,y:160,dropRolled:false},gameTime)");
+      run("dropEnemyItem({health:0,x:160,y:160,level:player.level,dropRolled:false},gameTime)");
     }
   }
 
@@ -34,11 +34,11 @@ async function main() {
   assert.equal(run("player.xp"), 0);
   expectBar(0);
   run("showCharacterSheet()");
-  assert.equal(xpField.textContent, "0/100");
+  assert.equal(xpField.textContent, "0/1000");
   defeat(9);
   assert.equal(run("player.level"), 1);
-  assert.equal(run("player.xp"), 90);
-  expectBar(90);
+  assert.equal(run("player.xp"), 900);
+  expectBar(900);
   defeat();
   assert.equal(run("player.level"), 2);
   assert.equal(run("player.xp"), 0);
@@ -80,12 +80,12 @@ async function main() {
   const initialMaxHealth = run("player.maxHealth");
   const initialEnergy = run("player.energy");
   const initialMaxEnergy = run("player.maxEnergy");
-  run("player.xp=95;showCharacterSheet()");
+  run("player.xp=950;showCharacterSheet()");
   defeat();
   assert.equal(run("player.level"), 2);
-  assert.equal(run("player.xp"), 5);
-  assert.equal(xpField.textContent, "5/100");
-  expectBar(5);
+  assert.equal(run("player.xp"), 50);
+  assert.equal(xpField.textContent, "50/1000");
+  expectBar(50);
   elements.get("level-up-stamina").dispatch("click");
   elements.get("level-up-willpower").dispatch("click");
   assert.equal(run("player.stamina"), initialStamina + 1);
@@ -98,10 +98,10 @@ async function main() {
   fresh();
   const multipleInitialStrength = run("player.strength");
   const multipleInitialIntellect = run("player.intellect");
-  run("player.xp=95");
+  run("player.xp=950");
   defeat(21);
   assert.equal(run("player.level"), 4);
-  assert.equal(run("player.xp"), 5);
+  assert.equal(run("player.xp"), 50);
   assert.equal(run("levelUpPending"), 6);
   assert.equal(elements.get("level-up-points").textContent, "6");
   for (let level = 0; level < 3; level++) {
@@ -163,20 +163,20 @@ async function main() {
   run("dropEnemyItem(levelTestTarget,gameTime)");
   assert.equal(run("player.xp"), 0);
   run("levelTestTarget.health=0;dropEnemyItem(levelTestTarget,gameTime);dropEnemyItem(levelTestTarget,gameTime)");
-  assert.equal(run("player.xp"), 10);
-  expectBar(10);
+  assert.equal(run("player.xp"), 100);
+  expectBar(100);
   elements.get("reset").dispatch("click");
   assert.equal(run("player.level"), 1);
   assert.equal(run("player.xp"), 0);
   expectBar(0);
 
   // The HUD updates without opening the inventory or waiting for an animation
-  // frame, keeps fractional progress, and carries it across a floor change.
-  fresh();run("gainExperience(32.5)");expectBar(32.5);
-  assert(!inventory.open);assert.equal(run("player.xp"),32.5);
-  run("enterFloor(depth+1)");expectBar(32.5);
-  run("gainExperience(80)");expectBar(12.5);
-  assert.equal(run("player.level"),2);assert.equal(run("player.xp"),12.5);
+  // frame, keeps integer XP progress, and carries it across a floor change.
+  fresh();run("gainExperience(325.5)");expectBar(325);
+  assert(!inventory.open);assert.equal(run("player.xp"),325);
+  run("enterFloor(depth+1)");expectBar(325);
+  run("gainExperience(800)");expectBar(125);
+  assert.equal(run("player.level"),2);assert.equal(run("player.xp"),125);
   elements.get("reset").dispatch("click");expectBar(0);
 
   // Level allocation keeps a stable intrinsic reference while actual gear
@@ -201,7 +201,7 @@ async function main() {
     {stat:"stamina",value:1},{stat:"willpower",value:1},{stat:"intellect",value:1}
   ]);
   const gear={strength:6,stamina:3,willpower:4,intellect:5};
-  run("gainExperience(200)");expectOwnValues();
+  run("gainExperience(experiencePerLevel*2)");expectOwnValues();
   for(const [stat,bonus]of Object.entries(gear)){
     assert.equal(run(`player.${stat}`),own[stat]+bonus,"Full player attributes retain the equipped bonus");
     assert.equal(stats.find(field=>field.dataset.stat===stat).textContent,String(own[stat]+bonus),"Inventory keeps effective totals");
@@ -214,17 +214,17 @@ async function main() {
   equipFixture("ring",{stat:"strength",value:1});
   inventory.show();drag(slot("necklace"),elements.get("sell-dropzone"));inventory.close();
   assert.equal(run("player.strength"),own.strength+1,"The weaker item really reduces the effective total");
-  run("gainExperience(100)");expectOwnValues();
+  run("gainExperience(experiencePerLevel)");expectOwnValues();
   for(let point=0;point<2;point++){elements.get("level-up-strength").dispatch("click");own.strength++;expectOwnValues();}
   inventory.show();drag(slot("ring"),bag.find(button=>!button.children.length));inventory.close();
-  run("gainExperience(100)");expectOwnValues();
+  run("gainExperience(experiencePerLevel)");expectOwnValues();
   for(const [stat,value]of Object.entries(own))assert.equal(run(`player.${stat}`),value,"Removing items keeps the intrinsic allocation");
   elements.get("level-up-intellect").dispatch("click");elements.get("level-up-intellect").dispatch("click");
 
   console.log(JSON.stringify({
     result: "passed",
-    xpPerEnemy: 10,
-    xpPerLevel: 100,
+    xpPerEnemyFixture: 100,
+    xpPerLevel: 1000,
     cases: "Enemy death XP, no duplicate reward, overflow, pooled points, repeated allocation, immediate +1 attribute, +10 resources, no overspend, deficits, sheet/bars, regeneration, restart, intrinsic level display with repeated/multiple item bonuses, title preserved, weaker replacement/sale/removal and subsequent allocation",
     limitation: "Local DOM/event and Canvas validation"
   }, null, 2));

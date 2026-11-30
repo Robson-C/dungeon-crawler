@@ -18,9 +18,9 @@ async function main(){
     run(`abilities.assign(0,'${id}');abilities.activate(0);
       if(abilities.isAiming())abilities.confirm({x:178,y:150});`);
   }
-  const families=run("enemyFamilies");
+  const types=run("availableEnemyTypes");
   let defeats=0;
-  for(const type of families)for(const mode of ["basic","double","hook","circle","fire","poison","chain","orbs","ice"]){
+  for(const type of types)for(const mode of ["basic","double","hook","circle","fire","poison","chain","orbs","ice"]){
     fresh(type);
     if(mode==="basic")run("swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150)");
     else{
@@ -53,7 +53,7 @@ async function main(){
 
   // Every new enemy atlas retains the death fade instead of overwriting its opacity with a hit flash.
   const ctx=elements.get("room").getContext("2d"),paint=ctx.drawImage;
-  for(const type of families){
+  for(const type of types){
     fresh(type);run("gameTime=100");cast("fire");
     const icon=run(`enemyArtData['${type}'].image`),opacity=[];
     ctx.drawImage=function(source,...args){
@@ -89,12 +89,13 @@ async function main(){
   assert.equal(run("floor.drops.length"),0);
   assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1);
   run("enterFloor(depth+1)");assert.equal(run("abilities.inspect().effects.length"),0);
-  assert.equal(run("playerOrder"),null);assert(run("floor.enemies.length")>=8&&run("floor.enemies.length")<=15);
-  assert(run("floor.enemies.every(e=>enemyFamilies.includes(e.type))"));
+  assert.equal(run("playerOrder"),null);assert(run("floor.enemies.filter(enemy=>!enemy.isBoss).length")>=8&&run("floor.enemies.filter(enemy=>!enemy.isBoss).length")<=15);
+  assert.equal(run("floor.enemies.filter(enemy=>enemy.isBoss).length"),1);
+  assert(run("floor.enemies.every(e=>availableEnemyTypes.includes(e.type))"));
   elements.get("reset").dispatch("click");assert(bag.every(slot=>itemName(slot)==="vazio"));
   assert.equal(run("inventoryView.getEquipped('weapon').id"),"short-sword");
   run("Math.random=integrationRandom");
-  console.log(JSON.stringify({result:"passed",families:families.length,defeatPaths:defeats,
+  console.log(JSON.stringify({result:"passed",types:types.length,defeatPaths:defeats,
     cases:"All families and damage paths share one death/drop, ice/basic double death, no-drop threshold, atlas fade/opacity, targeting consumes clicks, gold energy bar/refill, inventory cancellation, skill loot collection, floor and restart",
     limitation:"Local integration tests; browser visual/interactive verification remains pending"},null,2));
 }

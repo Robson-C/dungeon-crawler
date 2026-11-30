@@ -36,7 +36,7 @@ async function main() {
   run(`commandDecoy(abilities.getDecoy(),{x:250,y:200});regenerationElapsedMs=490;
     floor.enemies[0].state='windup';floor.enemies[0].remaining=.1;floor.enemies[0].direction=Math.PI;
     floor.drops=[{item:gameItems.shortSword,x:190,y:180,originX:180,originY:180,startedAt:gameTime}];
-    gainExperience(100);`);
+    gainExperience(experiencePerLevel);`);
   assert(run("levelUpDialog.open"));assert.equal(run("levelUpPending"),2);
   const frozen=capture();
   for(const time of [1000,10000,60000,60016]){run(`frame(${time})`);assert.equal(capture(),frozen);}
@@ -54,7 +54,7 @@ async function main() {
   assert.equal(run("abilities.inspect().iron.end"),6100,"Timed effects retain their original simulation deadline");
 
   // Six freely assignable points remain paused through the first five allocations.
-  fresh();run("floor.enemies=[];gainExperience(300)");
+  fresh();run("floor.enemies=[];gainExperience(experiencePerLevel*3)");
   assert.equal(run("levelUpPending"),6);assert.equal(elements.get("level-up-points").textContent,"6");
   assert.equal(elements.get("level-up-title").textContent,"Nível 4 alcançado");
   for(let point=0;point<5;point++){
@@ -64,7 +64,7 @@ async function main() {
   spend("strength",1);assert.equal(run("player.strength"),18);
 
   // The kill that levels up resolves before another enemy's ready hit in that same frame.
-  fresh();run(`player.xp=90;player.health=20;player.armor=0;player.stamina=0;player.willpower=0;
+  fresh();run(`player.xp=experiencePerLevel-1;player.health=20;player.armor=0;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:144,y:160,health:100,strength:99,state:'windup',direction:0,remaining:.001}];`);
   clickWorld(178,150);run("frame(0);frame(200)");
@@ -76,7 +76,7 @@ async function main() {
   run("frame(90050)");assert(run("player.finished"),"The existing almost-ready attack resumes after real simulation time advances");
 
   // A poison pulse is one event; later pulses and the enemy stage wait for allocation.
-  fresh();equipAbility("poison");run(`player.xp=90;player.stamina=0;player.willpower=0;
+  fresh();equipAbility("poison");run(`player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:190,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:176,y:160,health:1000,strength:99,state:'recovery',remaining:1000}];
     abilities.assign(0,'poison');abilities.activate(0);abilities.confirm({x:190,y:160});frame(350);
@@ -88,7 +88,7 @@ async function main() {
   spend();run("frame(90000)");assert.equal(run("floor.enemies[1].health"),997,"A frozen poison pulse cannot execute again on resume");
 
   // A level gained on the first cut preserves the scheduled second cut exactly once.
-  fresh();equipAbility("double");run(`player.xp=90;player.stamina=0;player.willpower=0;
+  fresh();equipAbility("double");run(`player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:184,y:166,health:100,state:'recovery',remaining:1000}];
     abilities.assign(0,'double');abilities.activate(0);abilities.confirm({x:190,y:150});`);

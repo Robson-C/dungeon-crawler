@@ -27,7 +27,7 @@ async function main() {
       basicAttackReadyAt=0;regenerationElapsedMs=0;Math.random=()=>${roll};updateCamera();}`);
     const current=run("floor.enemies[0]");
     const depthBonus=profile.firstFloor-1;
-    assert.equal(current.level,profile.firstFloor);assert.equal(current.health,profile.health+10*depthBonus);
+    assert.equal(current.level,profile.firstFloor);assert.equal(current.health,profile.health+10*Math.floor(profile.firstFloor/2));
     assert.equal(current.maxHealth,current.health);assert.equal(current.armor,profile.armor+depthBonus);assert.equal(current.strength,profile.strength+depthBonus);
     clickWorld(176,150);
     let health=current.health,playerHealth=1000,hits=0,received=0,lastTime=0;
@@ -41,7 +41,7 @@ async function main() {
     const weaponDamage=1+Math.floor(roll*5),damage=(12+weaponDamage)*30/(30+current.armor);
     assert.equal(health,0);assert(hits>=Math.ceil(current.maxHealth/damage),"Regeneration never reduces the number of required sword hits");
     assert(hits<=Math.ceil(current.maxHealth/damage)*3,"Ungeared fixture still defeats this first-floor spawn within a bounded number of hits");assert(received>0);assert(playerHealth>0);
-    assert.equal(run("player.xp"),10,"The profiles preserve defeat XP");
+    assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"),"The profiles preserve defeat XP");
     duels.push({type,weaponDamage,hits,damagePerEnemyHit:current.strength*30/40,level:current.level,maxHealth:current.maxHealth,received,playerHealth,seconds:lastTime/1000});
   }
 

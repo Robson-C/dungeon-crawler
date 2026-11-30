@@ -1,6 +1,6 @@
 # Chaos Crawl — plano das próximas etapas
 
-Registrado em 29/11/2026 a pedido do usuário. Este documento é um plano de trabalho; os itens abaixo ainda não foram implementados por este registro. A ordem acompanha a lista solicitada, sem iniciar automaticamente nenhuma etapa.
+Registrado em 29/11/2026 a pedido do usuário. Este documento é um plano de trabalho; cada etapa registra sua própria implementação e validação. A ordem da lista original não inicia automaticamente nenhuma etapa.
 
 ## 1. Melhorar o dano mágico
 
@@ -9,50 +9,61 @@ Registrado em 29/11/2026 a pedido do usuário. Este documento é um plano de tra
 
 ## 2. Corrigir a caminhada e a direção do personagem
 
-- [ ] Investigar o caso em que um clique em uma direção quase reta, aproximadamente entre 90° e 105°, faz o herói caminhar para o lado em diagonal.
-- [ ] Conferir a direção do clique, a trajetória real e a orientação da animação para identificar e corrigir a divergência.
+- [x] Investigar o caso em que um clique em uma direção quase reta, aproximadamente entre 90° e 105°, faz o herói caminhar para o lado em diagonal.
+- [x] Conferir a direção do clique, a trajetória real e a orientação da animação para identificar e corrigir a divergência.
+
+Aplicado localmente na Frente 3 em 30/11/2026: poses do herói escolhidas em oito setores de 45°, mantendo o ângulo contínuo da trajetória e do combate. Validação local em Node/Canvas: 128 verificações de setores, 4.096 comparações de desenho nas dezesseis combinações e 17 trajetórias por eventos de mouse simulados; regressão de controles aprovada. Conferência visual no navegador não executada; ainda não integrado/publicado pela Principal.
 
 ## 3. Reduzir o crescimento da Vida dos inimigos por andar
 
 Observação da partida: mesmo eliminando todos os inimigos, investindo em dano e conseguindo equipamentos considerados muito bons, o combate voltou a ficar demorado perto do andar 15, sobretudo pela quantidade de Vida dos inimigos.
 
-- [ ] Fazer o Vigor dos inimigos aumentar em **+1 somente nos andares pares**, como 2, 4, 6 e seguintes.
-- [ ] Reduzir aproximadamente pela metade o crescimento de Vida vindo dos andares, preservando a Vida base de cada família. A proposta não é cortar a Vida base pela metade.
-- [ ] Reavaliar a duração dos combates, inclusive perto dos andares 15 e 30, com progressão e equipamentos plausíveis.
+- [x] Fazer o Vigor dos inimigos aumentar em **+1 somente nos andares pares**, como 2, 4, 6 e seguintes.
+- [x] Reduzir aproximadamente pela metade o crescimento de Vida vindo dos andares, preservando a Vida base de cada família. A proposta não é cortar a Vida base pela metade.
+- [x] Comparar a duração dos combates nos andares 1, 5, 15, 30 e 50, com XP e equipamentos gerados. Os modelos e duelos locais não substituem avaliação de partidas completas pelo usuário.
+
+Aplicação local na Frente 2 em 30/11/2026, após pesquisa e confirmação: Vigor base + floor(andar/2). Outros atributos, XP, itens e fórmulas de regeneração permanecem anteriores. validation/crescimento-vida.cjs compara as duas curvas e exercita o loop real até o andar 50; resultados e limitações em REVISAO_OPERACIONAL.md. O usuário definiu como direção planejar conteúdo/equilíbrio até o andar 50 e reutilizar essa base numa continuação sem limite de andares. BALANCEAMENTO_ATE_50_E_INFINITO.md registra diagnóstico e proposta futura; a curva infinita e novo conteúdo não foram implementados nesta etapa.
 
 Alterações adicionais de Armadura, dano ou dos outros atributos não estão definidas por este item.
 
 ## 4. Coletar itens ao passar por cima
 
-- [ ] Permitir recolher um item ao passar sobre ele, sem precisar clicar no item.
-- [ ] Definir o alcance da coleta e o comportamento quando a mochila estiver cheia, preservando os itens que não puderem ser recolhidos.
+- [x] Permitir recolher um item ao passar sobre ele, sem precisar clicar no item.
+- [x] Definir o alcance da coleta e o comportamento quando a mochila estiver cheia, preservando os itens que não puderem ser recolhidos.
+
+Aplicação local na Frente 2 em 30/11/2026: coleta na mesma célula do ponto de queda, depois da animação de voo/quique, sem interromper movimento/ataque. O clique leva até essa célula. Mochila cheia mantém a instância no chão; liberar espaço sobre o item permite a próxima tentativa automática. Não há raio de coleta nas células vizinhas. Estado de testes e integração em REVISAO_OPERACIONAL.md.
 
 ## 5. Permitir resistências elementais negativas
 
-- [ ] Permitir fraqueza a um elemento por meio de resistência negativa.
-- [ ] Uma resistência de **−10** deve fazer o alvo receber **110% do dano** daquele elemento, antes de outros modificadores que vierem a ser definidos.
-- [ ] Rever os limites e a apresentação das resistências sem confundir resistência negativa com Armadura física.
+- [x] Permitir fraqueza a um elemento por meio de resistência negativa.
+- [x] Uma resistência de **−10** faz o alvo receber **110% do dano** daquele elemento, antes dos modificadores posteriores.
+- [x] Rever os limites e a apresentação das resistências sem confundir resistência negativa com Armadura física.
+
+Aplicação local na Frente 2 em 30/11/2026: resistência sem limite inferior, teto anterior de 100 e mínimo ofensivo de 1 preservados. Nenhum atributo de raça, classe, item do catálogo ou família de inimigo foi rebalanceado nesta etapa. A validação e o estado de integração ficam em REVISAO_OPERACIONAL.md. Sequência atribuída a esta frente: resistências negativas → coleta ao passar por cima → baús → XP relativo → crescimento de Vida dos inimigos; as etapas seguintes aguardam escopo e confirmação próprios.
 
 ## 6. Novas raças, classes e seus bônus
+
+Etapas funcionais aplicadas em 30/11/2026 na Principal: Demônio, Vampiro e Fantasma selecionáveis com Aventureiro, Guardião, Elementalista e Alquimista, seguidos do Berserker com as sete raças. Demônio começa com Pele de Ferro fixa; Vampiro tem +50% regeneração de vida sem habilidade racial fixa; Fantasma começa com Isca Ilusória fixa. Berserker tem arte própria e passiva de +1% de dano por 1% de Vida perdida, sem habilidade fixa da classe. Curandeiro também foi incluído nas sete raças, com Cura fixa e dobro da cura recebida de habilidades, sem alterar a regeneração natural. Ferreiro teve a etapa visual/jogável concluída nas sete raças, sem bônus ou habilidade fixa adicional e com a reforja indicada como futura. São sete raças e sete classes jogáveis, totalizando 49 combinações. Essas três raças, Berserker, Curandeiro e Ferreiro usam modificadores de atributos neutros provisórios; resistência a fogo/fraqueza a gelo do Demônio e demais balanceamentos permanecem pendentes. O sistema de reforja do Ferreiro continua para etapa posterior.
 
 | Opção | Categoria | Característica solicitada |
 | --- | --- | --- |
 | Demônio | Raça | Resistência a fogo, fraqueza a gelo e habilidade fixa Pele de Ferro. |
 | Vampiro | Raça | Bônus de **50% sobre a regeneração total calculada**, podendo ultrapassar o limite comum: **5%/s passa a 7,5%/s**. |
-| Curandeiro | Classe | Habilidade de cura. |
-| Berserker | Classe | Golpe Duplo como habilidade fixa. |
-| Fantasma | Enquadramento a confirmar | Isca Ilusória como habilidade fixa. |
+| Ferreiro | Classe | Etapa 1 aplicada nas sete raças: seleção, sprites completos e retratos, sem bônus provisório ou habilidade fixa. Reforja ainda pendente. |
+| Curandeiro | Classe | Cura fixa instantânea em si mesmo e dobro da cura recebida de habilidades. Sem bônus adicional de regeneração natural. Aplicado às sete raças. |
+| Berserker | Classe | Passiva de +1% de dano por 1% de Vida perdida, antes das defesas. Sem habilidade fixa da classe; Golpe Duplo continua disponível por equipamentos. Aplicado às sete raças. |
+| Fantasma | Raça | Isca Ilusória fixa, aplicada nas quatro classes atuais. |
 
 - [ ] Balancear também os bônus e as penalidades de atributos dessas opções, conforme a orientação do usuário.
 - [ ] Definir os valores das resistências e fraquezas do Demônio.
-- [ ] Para o Vampiro, aplicar o bônus racial sobre a regeneração final, permitindo a exceção ao teto comum. Confirmar, ao detalhar a raça, se o bônus também afeta a Energia ou somente a Vida.
-- [ ] Confirmar o enquadramento do Fantasma na criação antes de implementá-lo.
+- [x] Vampiro: bônus racial aplicado sobre a regeneração normal, depois do teto da taxa. Afeta somente Vida; Energia e o máximo de Vida permanecem sujeitos às regras anteriores. Descrição do card: +50% regeneração de vida.
+- [x] Fantasma confirmado como raça e incluído na criação, seleção/sorteio, retratos e partida, com Isca Ilusória fixa e atributos raciais neutros provisórios.
 
 ## 7. Novas habilidades e efeitos contínuos
 
 | Habilidade | Efeito solicitado |
 | --- | --- |
-| Cura | Recuperação de Vida; habilidade do Curandeiro. |
+| Cura | Aplicada: 100% do Intelecto, 20 Energia, recarga de 6s, sem mira, limitada à Vida máxima. Curandeiro recebe o dobro. Também disponível pelo pool existente de habilidades dos equipamentos. |
 | Incendiar | Deixa o alvo em chamas e causa dano ao longo do tempo, como o veneno. |
 | Corrosão | Dura alguns segundos e reduz a regeneração em **50%**, além de reduzir a Força em **10%**. |
 
@@ -61,30 +72,36 @@ Alterações adicionais de Armadura, dano ou dos outros atributos não estão de
 
 ## 8. Expandir as famílias de inimigos até o andar 30
 
+- [x] Registrar as seis famílias e os 24 tipos aprovados e separar família de tipo no código, preservando os cinco inimigos atuais. Aplicado localmente na Frente 3 em 30/11/2026; detalhes em `docs/inimigos/FAMILIAS_E_TIPOS.md`. Esta organização não conclui as artes, animações, balanceamento ou distribuição abaixo.
+
 - [ ] Criar ao menos **dois novos inimigos ou variantes por família**.
 - [ ] Distribuir o conjunto pelos andares para completar, por enquanto, o conteúdo até o **andar 30**.
 - [ ] Definir atributos, habilidades e faixas de aparição de cada variante, mantendo o sistema de atributos compartilhado com o herói como referência para o balanceamento.
 
 ## 9. Chefe opcional perto da escada
 
-- [ ] Criar um inimigo com bônus de chefe de andar: **Vida em dobro** e **bônus de 50% no ataque**.
-- [ ] Posicioná-lo a até **6 unidades da escada**, em local acessível. Confirmar essa distância na escala do mapa antes da implementação.
-- [ ] Preservar a possibilidade de descer imediatamente: **não será obrigatório derrotar o chefe para avançar**.
-- [ ] Definir a família usada, o comportamento de aparição e eventuais recompensas. Valores não especificados continuam pendentes.
+- [x] Criar um chefe extra com **Vida em dobro** e **tamanho 50% maior**, mantendo ataque e demais atributos normais. Escopo atualizado e confirmado em 30/11/2026; substitui o antigo bônus de ataque.
+- [x] Posicioná-lo inicialmente a **2–6 células da escada** (32–96 unidades internas), com colisão ampliada e rota livre até a escada com ele vivo.
+- [x] Preservar a possibilidade de descer imediatamente: **não será obrigatório derrotar o chefe para avançar**.
+- [x] Usar a família mais numerosa do andar, com desempate pela seed, fora dos 8–15 comuns. Garantir 1–3 itens pelas regras normais do andar; XP/pontos normais de um abate. Detalhes em `CHEFE_DE_ANDAR.md`. Aplicação local da Frente 2; integração/publicação não realizadas.
 
 ## 10. Baús aleatórios
 
-- [ ] Adicionar baús com posição de aparecimento aleatória.
-- [ ] Definir quantidade, chance por andar, conteúdo e interação, mantendo os pontos de aparecimento acessíveis.
+- [x] Adicionar baús com posição de aparecimento aleatória.
+- [x] Definir quantidade, chance por andar, conteúdo e interação, mantendo os pontos de aparecimento acessíveis.
+
+Aplicação local na Frente 2 em 30/11/2026, aprovada com confirmo: zero/um/dois baús com chances 50/40/10, em posições acessíveis afastadas da entrada e da escada. Clique aproxima e abre ao lado. Dois equipamentos pelas regras normais do andar são lançados no chão; mochila cheia preserva os itens. O baú permanece aberto/vazio, sem repetir recompensa nem dar XP/pontos. A abertura tem arte própria em quatro quadros. Correção física aprovada na sequência: a célula inteira bloqueia passagem, fechado ou aberto; atores contornam e itens caem fora dela. O bloqueio separado preserva terreno e inimigos anteriores da seed. Não há chaves ou armadilhas nesta versão. Testes e pendência de conferência nativa em REVISAO_OPERACIONAL.md; integração/publicação não realizadas por esta etapa.
 
 ## 11. Balancear XP por nível relativo
 
-- [ ] Substituir a recompensa fixa atual por uma progressão que considere o nível do inimigo em relação ao nível do herói.
-- [ ] Quando os níveis forem iguais, uma morte deve conceder aproximadamente **7% a 13% do XP necessário para subir de nível**, buscando uma média de **dez inimigos para um nível**.
-- [ ] Inimigos acima do nível do herói concedem bônus; inimigos abaixo concedem menos XP. O efeito deve aumentar com a diferença de níveis.
-- [ ] Evitar tanto a disparada de níveis no começo quanto a demora excessiva para evoluir mais adiante.
-- [ ] Percentuais são a preferência inicial. Também é aceitável usar números absolutos equivalentes, desde que preservem o padrão solicitado.
-- [ ] Definir como a faixa de 7%–13% varia, a curva de bônus/penalidade e seus limites antes da implementação.
+- [x] Substituir a recompensa fixa por uma progressão que considere o nível do inimigo em relação ao nível do herói.
+- [x] Quando os níveis forem iguais, uma morte concede **7% a 13% do XP necessário para subir de nível**, buscando aproximadamente **dez inimigos para um nível**.
+- [x] Inimigos acima do nível do herói concedem bônus; inimigos abaixo concedem menos XP. O efeito aumenta com a diferença de níveis.
+- [x] Aplicar curva e limites iniciais para conter ganhos extremos e manter retorno contra inimigos fracos; equilíbrio de partidas reais continua sujeito à avaliação do usuário.
+- [x] Usar números absolutos equivalentes ao padrão percentual solicitado: **1.000 XP por nível** e recompensas inteiras.
+- [x] Definir a variação, a curva de bônus/penalidade e seus limites antes da implementação.
+
+Aplicação local na Frente 2 em 30/11/2026, após confirmação explícita: base uniforme entre 70 e 130, multiplicador 1,20^(nível do inimigo − nível do herói), arredondamento final para baixo e limites de 10–300. Preserva excedente, dois pontos por nível e pausa. Sorteio próprio de XP não muda os drops. Testes, limitações e estado de integração/publicação em REVISAO_OPERACIONAL.md. O crescimento de Vida dos inimigos permanece como próxima etapa, sem alteração automática.
 
 ## 12. Avaliar a transformação em aplicativo
 
@@ -92,3 +109,14 @@ Alterações adicionais de Armadura, dano ou dos outros atributos não estão de
 - [ ] Definir as plataformas desejadas e verificar controles, persistência de dados, funcionamento offline, empacotamento e distribuição conforme o destino escolhido.
 
 Nenhuma plataforma ou tecnologia de aplicativo foi escolhida por este plano.
+
+
+## Ferreiro — reforja planejada para a segunda etapa
+
+A etapa 1 adicionou somente a classe e sua arte. O sistema abaixo permanece planejado e não está implementado; exige proposta/validação e aprovação próprias antes de editar inventário ou itens.
+
+- Um dado ao lado de cada atributo extra permite ressorteá-lo individualmente: três extras, três dados.
+- O sacrifício deve ser um equipamento da mesma categoria e de raridade igual ou superior ao item trabalhado: Épico pode servir para Raro; Raro não pode servir para Épico.
+- O resultado é um novo sorteio, sem escolher o atributo desejado; pode repetir ou piorar.
+- Preservar nível, raridade, status base e os demais atributos do item.
+- Confirmar o fluxo de escolha/sacrifício e os detalhes do sorteio ao aprovar essa etapa; a inclusão jogável da classe não autoriza consumo ou ressorteio de equipamentos.

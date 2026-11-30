@@ -1,5 +1,7 @@
 # Chaos Crawl — três conversas, um projeto
 
+Atualização vigente de 30/11/2026: o usuário determinou manter a Principal na branch `master`, nesta mesma worktree. Frentes 2 e 3 permanecem em `codex/chaos-frente-2` e `codex/chaos-frente-3`. A recuperação das integrações após a troca externa de branch está autorizada; o stash do GitHub Desktop e os backups devem permanecer preservados. Essa escolha de branch não autoriza publicação automática. O fechamento e os manifests da integração prevalecem sobre as tabelas históricas abaixo.
+
 Organização aprovada pelo usuário e preparada em 27/11/2026. As três conversas pertencem ao projeto Hack Slash do Codex, id b3d012de-9b8e-4fc2-a832-7beac13d3c88, e compartilham o repositório Robson-C/dungeon-crawler. Cada conversa possui uma worktree e branch próprias.
 
 | Conversa | Branch | Pasta de trabalho |
@@ -433,3 +435,76 @@ Pedido junte autoriza esta importação local. A conferência encontrou apenas C
 Entraram novo cenário/altar elevado, descrições centralizadas, moldura/slots da criação, ações inferiores nas posições aprovadas e 30 títulos em cinco colunas/seis linhas, sem reservas de missão. As descrições de seis títulos ficam curtas, sem reexplicar efeitos derivados. Mantidos os IDs, efeitos e desbloqueios dos trinta títulos e as faixas desta Principal: cinco atributos em 0–500, cinco famílias em 501–1000, dez intermediários e dez avançados. Permanecem recursos 10 por atributo, K=30, curva de Vida limitada a 5%/s, PC de 500ms, Energia anterior, números próprios na escolha de nível, foco, catálogo, inventário contínuo, retirada de ferramentas/rodapé e ícones sem Energia. Não importar a regra antiga da origem de dez iniciais/5 recursos ao sincronizar no futuro.
 
 A origem permanece intacta e não recebeu os avanços da Principal. Snapshot/decisões estão em .git/codex-backups/integracao-criacao-titulos-20261129; evidências em .git/codex-evidence/integracao-criacao-titulos-20261129. Após 65 validações aprovadas, o apontador de integração foi atualizado com snapshots separados principal-final/chaos2-final deste backup. As cópias podem continuar diferentes; junte não significa exportar ou publicar. Nenhum commit, push, rebase, troca de branch, reset, nova dependência ou agente foi autorizado/realizado nesta etapa.
+
+
+## Sincronização autorizada das Frentes 2 e 3 — 30/11/2026
+
+Estado vigente neste computador: as três conversas continuam no mesmo repositório e em worktrees separadas. A autorização desta tarefa permite atualizar as duas frentes; futuras implementações permanecem restritas à worktree de cada conversa, e a Principal continua centralizando a integração/publicação. Os relatos anteriores de apenas duas conversas descrevem o outro computador, não esta organização atual.
+
+| Conversa | Pasta | Branch | Base atual |
+|---|---|---|---|
+| Chaos Crawl — Principal | C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler | master, já selecionada antes desta tarefa | 2bfe5f2 |
+| Chaos Crawl — Frente 2 | C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler | codex/chaos-frente-2 | 2bfe5f2 |
+| Chaos Crawl — Frente 3 | C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler | codex/chaos-frente-3 | 2bfe5f2 |
+
+As duas branches avançaram para 2bfe5f242dc6a1bf9c033f69af25fa9f85055d67, sem reaplicar as alterações antigas já integradas, sem criar conteúdo novo e sem publicar. Backup completo verificado em C:/Users/robson.colaco/Downloads/CODEX/Hack Slash/dungeon-crawler/.git/worktrees/dungeon-crawler/codex-backups/atualizacao-frentes-20261130-110601; stashes preservados 9a225941d8ad277a4d1661df7bad568d6fe0fd9f e 5968cbb58576dfa5faebbe81b5ef835e8c3320f7. Não aplicar esses stashes automaticamente na versão atual.
+
+A nova referência de comparação das Frentes 2 e 3 é esse commit mais os registros comuns desta sincronização, com hashes em C:/Users/robson.colaco/Downloads/CODEX/Hack Slash/dungeon-crawler/.git/worktrees/dungeon-crawler/codex-evidence/atualizacao-frentes-20261130-110601/baseline-files.json. Manter cada frente separada e conferir mudanças posteriores contra essa base antes de importar. Conflitos continuam sujeitos à decisão do usuário. O checkout antigo em Downloads não foi atualizado.
+
+Passaram 18 testes locais; o teste de inteiros/Golpe Duplo ficou inconclusivo por três encerramentos do Node (0xC0000409), ainda sem causa determinada. Resultados e perfis temporários ficam na pasta de evidências e não alteram o jogo. Detalhes, limites e reversão na seção de mesma data da revisão operacional. Somente estes registros locais ficam fora do commit de base; sem commit novo ou push.
+
+## Principal — Demônio funcional nas quatro classes, 30/11/2026
+
+Escopo reduzido e confirmado: somente Demônio com Aventureiro, Guardião, Elementalista e Alquimista. A Principal agora está na branch codex/demonio-quatro-classes, baseada em 2bfe5f2, com vinte combinações jogáveis. As outras worktrees permanecem independentes; este registro não exporta a nova raça para elas. Seleção por nomes/setas/dado, quatro atlases novos, empunhadura e enquadramentos próprios, movimento/ataque nas oito direções e Pele de Ferro fixa foram incluídos. A raça usa atributos neutros provisórios; mantém os bônus da classe. Não importar valores antigos das raças por acidente ao integrar outras frentes.
+
+Preservar a definição demon em raceDefinitions, o input da raça, as quatro entradas demon-* de hudPortraitCrops, demonGrips em gameplay-art.js e os assets em assets/characters, incluindo fontes/prompts e preparação. Pele de Ferro e Frasco coexistem em Demônio Alquimista. O harness lê as opções do HTML, e os testes de seleção usam o tamanho real da lista; não voltar a listas fixas de quatro raças. Alterações de combate geral, progressão e resistências não fazem parte desta etapa.
+
+Passaram nove suítes locais; sintaxe de 86 scripts, IDs/referências HTML, preservação dos 414 assets anteriores e reprodutibilidade dos quatro atlases conferidas. Testes de origem cobrem vinte combinações, retratos, habilidades fixas e títulos; a suíte específica cobre poses, armas, atributos e reinício. A avaliação nativa do navegador continua indisponível, sem substituição externa. Backup e evidências: codex-backups/demonio-quatro-classes-20261130-144745 e codex-evidence/demonio-quatro-classes-20261130-144745 no diretório Git da Principal. Sem commit, push ou sincronização. Estado e reversão seletiva completos na seção correspondente de REVISAO_OPERACIONAL.md.
+
+## Principal — Vampiro funcional nas quatro classes, 30/11/2026
+
+Escopo confirmado: Vampiro com Aventureiro, Guardião, Elementalista e Alquimista, quatro sprites, oito direções, seleção/sorteio e retratos. A Principal agora oferece seis raças/quatro classes, totalizando 24 combinações. A descrição é +50% regeneração de vida; a característica multiplica a recuperação normal de Vida depois do teto da taxa e não ocupa slot. Energia, cura direta, demais raças e inimigos atuais conservam as regras anteriores. Modificadores raciais do Vampiro são neutros provisórios; não adicionar habilidade racial fixa ao integrar outra frente.
+
+Preservar vampire em raceDefinitions e healthRegenerationMultiplier, as quatro entradas de retrato, o input, vampireGrips e os assets próprios. O multiplicador está na parcela de Vida de regenerateActorResources, sem alterar a função base ou a parcela de Energia. A Frente 2 deve preservar essa característica ao conciliar futuras regras de regeneração, seguindo a consulta obrigatória se houver conflito. tools/prepare-character-atlases.cjs agora concentra o algoritmo anterior, com wrappers separados; os oito atlases foram conferidos por hash, incluindo preservação do Demônio.
+
+Passaram treze suítes locais, sintaxe de 89 scripts e revisão estática. Preservados os 429 assets anteriores e o trabalho local não commitado do Demônio. Backup/evidências desta etapa: codex-backups/vampiro-quatro-classes-20261130-151644 e codex-evidence/vampiro-quatro-classes-20261130-151644 no diretório Git da Principal. Detalhes, limitações nativas e reversão estão na revisão operacional. Branch codex/demonio-quatro-classes mantida, sem commit/push, exportação ou alteração de outra worktree. Os registros de integração anteriores continuam válidos como base, acrescidos desses avanços locais que deverão ser preservados.
+
+## Principal — Fantasma funcional nas quatro classes, 30/11/2026
+
+Escopo confirmado: Fantasma com Aventureiro, Guardião, Elementalista e Alquimista, arte espectral, oito direções, seleção/sorteio e retratos. São sete raças/quatro classes (28 combinações) na Principal. A definição ghost em raceDefinitions concede Isca Ilusória fixa; o Alquimista conserva Frasco no slot seguinte. Não foram adicionados bônus/penalidades raciais nem regras especiais de colisão/dano. Preservar também a passiva do Vampiro e o Demônio já existentes ao integrar outras frentes.
+
+Preservar input ghost, os quatro recortes de retrato, ghostGrips/ghostFrontContactGrips e fontes/atlases/prompts em assets/characters. O preparador compartilhado permite ghost sem mudar o algoritmo das outras raças; os doze atlases foram reconstruídos com hashes iguais. O código da Isca foi preservado, incluindo cópia de classe/raça/arma, composição e opacidade de 50%, movimento por clique direito e duração/dois impactos. O harness lê as opções reais do HTML; testes não devem voltar a uma lista fixa anterior. A prancha do teste da Isca agora acompanha a quantidade de raças/classes.
+
+Passaram treze suítes locais, sintaxe de 91 scripts, revisão de escopo e preservação dos 439 assets anteriores. Backup/evidências em codex-backups/fantasma-quatro-classes-20261130-161213 e codex-evidence/fantasma-quatro-classes-20261130-161213 no diretório Git da Principal. A conferência nativa foi bloqueada pela política de protocolo file:// no navegador interno, sem contorno. Detalhes e reversão na revisão operacional. Branch codex/demonio-quatro-classes e HEAD 2bfe5f2 mantidos; sem commit/push, sincronização ou alteração de outra worktree. As classes novas aguardam definição/aprovação próprias.
+
+
+## Principal — Berserker nas sete raças, 30/11/2026
+
+Escopo confirmado: Berserker com sete sprites completos, seleção/sorteio/retratos e passiva de +1% de dano por 1% de Vida perdida. São sete raças/cinco classes, 35 combinações. Sem modificadores adicionais de atributos ou habilidade fixa da classe; preservar Sopro/Pele de Ferro/Isca das raças e +50% de regeneração do Vampiro. O plano antigo de Golpe Duplo fixo foi substituído pela passiva aprovada.
+
+Preservar classe/radio/recortes Berserker, berserkerGrips, fontes/atlases/prompts e novo wrapper de preparação. outgoingDamageMultiplier em abilities.js é consultado antes da defesa nos ataques básicos, componentes elementais e habilidades, inclusive quebra do gelo. O fator usa Vida atual/máxima a cada impacto e não deve ser aplicado novamente em titleDamage ou depois do mínimo ofensivo. Títulos continuam posteriores à defesa. Dano recebido e suporte não mudaram. A preparação compartilhada aceita a lista de classes; os wrappers anteriores conservam suas quatro classes.
+
+Vinte e nove suítes passaram, com repetição isolada da suíte de habilidades após um encerramento nativo do Node; histórico, flags temporárias, limitações e reversão registrados na revisão operacional. Sete atlases reconstruídos por hash e 449 assets anteriores preservados. Backup/evidências em codex-backups/berserker-sete-racas-20261130 e codex-evidence/berserker-sete-racas-20261130 no Git privado da Principal. Navegador nativo continua bloqueado para arquivo local; Canvas/DOM simulado não o substituem. Branch codex/demonio-quatro-classes e HEAD 2bfe5f2 mantidos. Sem commit/push, integração/exportação ou edição de outra worktree.
+
+
+## Principal — Curandeiro nas sete raças, 30/11/2026
+
+Escopo confirmado e aplicado: Curandeiro com sete artes completas, oito direções, retratos, seleção/sorteio e Cura fixa. São sete raças/seis classes, 42 combinações. Cura é imediata em si mesmo, 100% do Intelecto, 20 Energia e 6s de recarga; Curandeiro recebe o dobro de cura de habilidades, sem alterar regeneração natural. Preservar a passiva do Vampiro e o bônus de dano do Berserker separados da cura. A habilidade racial continua antes da de classe. Modificadores de atributos são neutros provisórios.
+
+Preservar healer/class/radio/recortes, healerGrips, sete fontes/atlases/prompts e wrapper próprio. abilities.js recebeu abilityHealingPower/receiveAbilityHealing e heal; suporte respeita máximo, não revive, não recebe bônus de dano e não gasta quando Vida cheia. O pool existente de itens agora possui onze habilidades, mantendo chance global de 20%; itens.js não foi alterado. Catálogo, ícone e tooltip da Cura estão integrados.
+
+Trinta e duas suítes passaram. A suíte geral de habilidades precisou dispensar somente pintura de cenário nas simulações lógicas e restaurá-la na fase visual, preservando todas as asserções e desenhando as onze habilidades; diagnósticos da retenção de memória nativa, tentativas, limites e reversão estão na revisão operacional. Sete atlases determinísticos, 465 assets anteriores preservados e 143 backups verificados. Evidências/backup: codex-evidence/curandeiro-sete-racas-20261130 e codex-backups/curandeiro-sete-racas-20261130 no Git privado da Principal. Conferência nativa de navegador continua pendente pelo bloqueio do arquivo local. Branch/HEAD preservados, sem commit/push, integração/exportação ou mudança em outra worktree.
+
+
+## Principal — Ferreiro, etapa 1 nas sete raças, 30/11/2026
+
+Etapa confirmada e concluída: classe Ferreiro com sete artes completas, oito direções, retratos e seleção/sorteio. São sete raças/sete classes, 49 combinações. Sem modificadores de atributos, habilidade fixa de classe ou novos bônus. Características raciais, habilidades dos equipamentos e regras atuais de combate preservadas. A descrição marca Reforja em breve. Sistema de dados, sacrifício e ressorteio não foi iniciado; depende de escopo próprio aprovado para a segunda etapa.
+
+Preservar blacksmith em classDefinitions, radio e sete recortes de retrato, blacksmithGrips e fontes/atlases/prompts/wrapper. game.js recebeu apenas classe/recortes; gameplay-art.js somente a tabela/seleção de mão; HTML somente uma opção. Itens/inventário/habilidades/catálogo/estilos/preparador compartilhado não mudaram. As suítes de origem foram ampliadas a sete classes; a específica verifica movimento por clique e ataque real nas sete raças além de 448 poses e 105 trocas de armas.
+
+Dezenove suítes locais aprovadas, 99 scripts com sintaxe válida, 483 assets anteriores preservados, 148 backups verificados e sete atlases determinísticos. Pranchas inspecionadas e GIF gerado pelo renderer em Canvas local; navegador nativo continua pendente pelo bloqueio do arquivo local. Backup/evidências em codex-backups/ferreiro-sete-racas-20261130 e codex-evidence/ferreiro-sete-racas-20261130 no Git privado da Principal. Branch/HEAD mantidos, sem commit/push, mensagens de execução, integração/exportação ou edição de outra worktree. Detalhes e reversão na revisão operacional.
+
+
+## Integração vigente da Principal — 30/11/2026
+
+Frentes 3 e 2 importadas e validadas localmente na Principal, branch master por determinação do usuário, sem commit ou push. Origens preservadas nas respectivas worktrees e branches. Sessenta suítes do conjunto aprovadas; conferência nativa pendente. Próximas importações usam os snapshots por frente indicados em `git rev-parse --git-path codex-integration-baselines.json`. Não reaplicar os stashes históricos nem o stash de recuperação como conteúdo novo. Detalhes, autorizações, evidências e reversão na revisão operacional e em final-verification.json da recuperação.

@@ -13,9 +13,12 @@
   <script src="title-view.js" defer></script>
   <script src="items.js" defer></script>
   <script src="inventory.js" defer></script>
+  <script src="enemy-definitions.js" defer></script>
   <script src="enemy-art-data.js" defer></script>
   <script src="gameplay-art.js" defer></script>
   <script src="abilities.js" defer></script>
+  <script src="chests.js" defer></script>
+  <script src="floor-boss.js" defer></script>
   <script src="game.js" defer></script>
   <script src="catalog.js" defer></script>
 </head>
@@ -147,6 +150,9 @@
             <label><input type="radio" name="race" value="goblin">Goblin</label>
             <label><input type="radio" name="race" value="skeleton">Esqueleto</label>
             <label><input type="radio" name="race" value="draconic">Dracônico</label>
+            <label><input type="radio" name="race" value="demon">Demônio</label>
+            <label><input type="radio" name="race" value="vampire">Vampiro</label>
+            <label><input type="radio" name="race" value="ghost">Fantasma</label>
           </div>
         </fieldset>
         <fieldset class="creation-class">
@@ -169,6 +175,9 @@
             <label><input type="radio" name="class" value="guardian">Guardião</label>
             <label><input type="radio" name="class" value="elementalist">Elementalista</label>
             <label><input type="radio" name="class" value="alchemist">Alquimista</label>
+            <label><input type="radio" name="class" value="berserker">Berserker</label>
+            <label><input type="radio" name="class" value="healer">Curandeiro</label>
+            <label><input type="radio" name="class" value="blacksmith">Ferreiro</label>
           </div>
         </fieldset>
       </div>
@@ -181,7 +190,7 @@
       <h2 id="help-title">Como jogar</h2>
       <p>Clique no chão para andar. Clique em um inimigo para se aproximar e atacar; clique em outro ponto para mudar a ordem.</p>
       <p>Observe a preparação do golpe de cada inimigo para desviar. A vida inicial depende da raça e classe escolhidas.</p>
-      <p>Inimigos derrotados concedem XP. A cada 100 XP, receba dois pontos para distribuir nos atributos pelos botões +. Pode repetir o mesmo atributo. A partida fica pausada até usar todos os pontos.</p>
+      <p>Inimigos derrotados concedem XP conforme seu nível em relação ao herói. No mesmo nível, dão de 70 a 130 XP; inimigos mais fortes dão mais e os mais fracos, menos. A cada 1.000 XP, receba dois pontos para distribuir nos atributos pelos botões +. Pode repetir o mesmo atributo. A partida fica pausada até usar todos os pontos.</p>
       <p>Equipamentos encontrados têm 20% de chance de conceder uma habilidade. Equipe o item para usá-la e clique nos slots livres para escolher entre as habilidades dos equipamentos atuais. Dracônico começa com Sopro de Fogo fixo e Alquimista com Frasco Venenoso fixo. As teclas <kbd>1–5</kbd> ativam; habilidades com mira aguardam um clique. Botão direito ou <kbd>Esc</kbd> cancela a mira. <kbd>R</kbd> recupera Energia para teste.</p>
       <p>Com uma Isca Ilusória ativa e sem mira aberta, clique com o botão direito no chão para movê-la. Ela copia sua aparência com 50% de transparência e desaparece no segundo golpe ou após 6 segundos.</p>
       <p>Explore as salas e pise na escada para descer. Você pode deixar inimigos para trás.</p>
@@ -313,7 +322,7 @@
         <canvas id="minimap-canvas" width="224" height="128" aria-label="Mapa completo do andar"></canvas>
       </div>
       <div class="game-hud">
-        <div id="experience" role="progressbar" aria-label="Experiência até o próximo nível" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="experience" role="progressbar" aria-label="Experiência até o próximo nível" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0">
           <span id="experience-fill" aria-hidden="true"></span>
           <span class="experience-label" aria-hidden="true">XP</span>
         </div>

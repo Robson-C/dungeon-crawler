@@ -77,8 +77,8 @@ async function main() {
   assert.equal(run("hudPortraitAppearance"),"goblin-elementalist");
 
   const art=loaded.get("assets/hud-approved.png");
-  const board=raster.createCanvas(880,856),ink=board.getContext("2d");
-  ink.fillStyle="#1b2422";ink.fillRect(0,0,880,856);
+  const board=raster.createCanvas(classes.length*220,races.length*214),ink=board.getContext("2d");
+  ink.fillStyle="#1b2422";ink.fillRect(0,0,board.width,board.height);
   const resourceBoard=raster.createCanvas(840,420),out=resourceBoard.getContext("2d");
   out.fillStyle="#1b2422";out.fillRect(0,0,840,420);
   const hashes = new Set();
@@ -97,7 +97,7 @@ async function main() {
     const drawCount=calls.length;run("drawHudPortrait();drawHudPortrait()");
     assert.equal(calls.length,drawCount,"A loaded portrait is cached across frames");
     assert.deepEqual(snapshot(),pixels);
-    const x=(index%4)*220+32,y=Math.floor(index/4)*214+12;
+    const x=(index%classes.length)*220+32,y=Math.floor(index/classes.length)*214+12;
     portrait(ink,art,face,x,y,156);
     ink.fillStyle="#f2d5a1";ink.font="14px Georgia";ink.textAlign="center";
     ink.fillText(`${race} / ${characterClass}`,x+78,y+179);
@@ -112,7 +112,7 @@ async function main() {
     index++;
   }
   run("Math.random=hudOriginalRandom");
-  assert.equal(hashes.size,16,"All sixteen portraits reflect the actual selected origin");
+  assert.equal(hashes.size,races.length*classes.length,"All portraits reflect the actual selected origin");
 
   // The layer correction must preserve a non-modal inventory and its controls.
   inventory.showModal = () => { throw Error("The inventory must stay non-modal"); };
@@ -129,10 +129,10 @@ async function main() {
 
   const evidence=execFileSync("git",["rev-parse","--git-path","codex-evidence/hud-retrato-camadas-20261128"],{cwd:root,encoding:"utf8"}).trim();
   fs.mkdirSync(evidence,{recursive:true});
-  fs.writeFileSync(path.join(evidence,"retratos-16.png"),board.toBuffer("image/png"));
+  fs.writeFileSync(path.join(evidence,`retratos-${hashes.size}.png`),board.toBuffer("image/png"));
   fs.writeFileSync(path.join(evidence,"hud-aplicado.png"),resourceBoard.toBuffer("image/png"));
   console.log(JSON.stringify({result:"passed",portraits:hashes.size,
-    cases:"Inventory CSS layers above both corner HUDs; 16 actual character portraits; cached draws; late-image retry and switching; no RNG; I/Esc/outside click; non-modal simulation",
+    cases:"Inventory CSS layers above both corner HUDs; all actual character portraits; cached draws; late-image retry and switching; no RNG; I/Esc/outside click; non-modal simulation",
     evidence,limitation:"Canvas contact sheets and simulated DOM/events; native browser layout and hit testing remain unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

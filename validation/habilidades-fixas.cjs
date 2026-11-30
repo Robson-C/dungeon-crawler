@@ -21,9 +21,12 @@ async function main() {
 
     const expectedFixed = [];
     if (race.value === "draconic") expectedFixed.push("fire");
+    if (race.value === "demon") expectedFixed.push("iron");
+    if (race.value === "ghost") expectedFixed.push("decoy");
     if (characterClass.value === "alchemist") expectedFixed.push("poison");
+    if (characterClass.value === "healer") expectedFixed.push("heal");
     const expectedNames = expectedFixed.map(id =>
-      id === "fire" ? "Sopro de Fogo" : "Frasco Venenoso");
+      ({fire:"Sopro de Fogo",poison:"Frasco Venenoso",iron:"Pele de Ferro",decoy:"Isca Ilusória",heal:"Cura"})[id]);
     assert.equal(bar.children.length, 5);
     assert.equal(json("abilities.inspect().slots"),
       JSON.stringify(Array.from({length:5},(_,index)=>expectedFixed[index]||null)));
@@ -76,14 +79,30 @@ async function main() {
     let expectedEnergy = run("player.energy");
     for (let slot = 0; slot < expectedFixed.length; slot++) {
       const id = expectedFixed[slot];
-      const cost = id === "fire" ? 18 : 22;
-      const deadline = id === "fire" ? 4000 : 6000;
+      const cost = ({fire:18,poison:22,iron:15,decoy:16,heal:20})[id];
+      const deadline = ({fire:4000,poison:6000,iron:8000,decoy:7000,heal:6000})[id];
+      if (id === "heal") run("player.health=player.maxHealth-30");
+      const beforeHealth = run("player.health");
+      const beforeArmor = run("player.armor");
       const target = { x: 180, y: 150 };
       // Both number rows activate the appropriate fixed slot.
       window.dispatch("keydown", { code: (slot === 0 ? "Digit" : "Numpad") + (slot + 1) });
-      assert.equal(run("abilities.inspect().aiming"), id);
-      clickWorld(target.x, target.y);
+      if (id === "iron") {
+        assert(!run("abilities.isAiming()"));
+        assert.equal(run("player.armor"),beforeArmor+run("player.strength")*.5);
+      } else if (id === "heal") {
+        assert(!run("abilities.isAiming()"));
+        assert.equal(run("player.health"),beforeHealth+20);
+      } else {
+        assert.equal(run("abilities.inspect().aiming"), id);
+        clickWorld(target.x, target.y);
+      }
       assert(!run("abilities.isAiming()"));
+      if (id === "decoy") {
+        assert.equal(run("abilities.getDecoy().appearance.race"), "ghost");
+        assert.equal(run("abilities.getDecoy().appearance.characterClass"),characterClass.value);
+        assert.equal(run("abilities.getDecoy().health"),2);
+      }
       expectedEnergy -= cost;
       assert.equal(run("player.energy"), expectedEnergy);
       assert.equal(run("abilities.inspect().cooldowns.get('" + id + "')"), deadline);
@@ -110,7 +129,7 @@ async function main() {
     const expectedAvailable = json("player.spells");
     const beforeFloor = json("abilities.inspect().slots");
     const cooldowns = json("[...abilities.inspect().cooldowns]");
-    run("gainExperience(100)");
+    run("gainExperience(experiencePerLevel)");
     elements.get("level-up-strength").dispatch("click");
     elements.get("level-up-intellect").dispatch("click");
     assert.equal(run("player.level"), 2);

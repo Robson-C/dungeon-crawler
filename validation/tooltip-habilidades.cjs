@@ -13,7 +13,7 @@ async function main(){
   const expected={double:["11 × 2","Dano · 2 cortes"],hook:["11","Dano"],circle:["17","Dano"],
     iron:["+5","Armadura"],fire:["26","Dano"],poison:["5","Dano por PC"],
     ice:["17","Dano ao quebrar gelo"],chain:["21","Dano por alvo"],orbs:["17","Dano por orbe"],
-    decoy:["2 golpes","Resistência da isca"]};
+    decoy:["2 golpes","Resistência da isca"],heal:["17","Cura"]};
   const cards=[];
   for(const skill of run("abilityCatalog")){
     equipAbility(skill.id);run(`abilities.assign(0,'${skill.id}');Object.assign(player,{strength:11.9,intellect:17.8});abilities.refresh()`);
@@ -114,7 +114,7 @@ async function main(){
   });
   const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/tooltip-habilidades-20261128"],{cwd:root,encoding:"utf8"}).trim();
   fs.mkdirSync(evidence,{recursive:true});fs.writeFileSync(path.join(evidence,"paineis.png"),board.toBuffer("image/png"));
-  console.log(JSON.stringify({result:"passed",skills:10,cases:"Current floored damage/buffs; energy and cooldown; no native title; hover/focus/leave/click/scroll/blur/Esc; edges and resize; picker, equipment removal, fixed origin, death and restart; no state mutation",evidence,
+  console.log(JSON.stringify({result:"passed",skills:11,cases:"Current floored damage/buffs; energy and cooldown; no native title; hover/focus/leave/click/scroll/blur/Esc; edges and resize; picker, equipment removal, fixed origin, death and restart; no state mutation",evidence,
     limitation:"Simulated DOM/events and Canvas contact sheet; native browser layout remains unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

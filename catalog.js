@@ -8,13 +8,12 @@ function createGameCatalog(api) {
   const views = ["items","enemies","skills"];
   const categories = {head:"Elmos",armor:"Armaduras",boots:"Botas",weapon:"Armas",necklace:"Colares",ring:"Anéis"};
   const singular = {head:"Elmo",armor:"Armadura",boots:"Botas",weapon:"Arma",necklace:"Colar",ring:"Anel"};
-  const familyNames = {skeleton:"Esqueleto",slime:"Gosma",rat:"Rato",beetle:"Carapaça",armor:"Armadura possuída"};
   const skillTypes = {fireResistance:"Fogo",iceResistance:"Gelo",poisonResistance:"Veneno",lightningResistance:"Raio"};
   const modes = {direction:"Direção",target:"Alvo",ground:"Local",instant:"Imediato"};
   const state = {view:"items",itemFilter:"all",itemPage:0,item:"crystal-sword",skillFilter:"all",skillPage:0,skill:"fire",enemy:"skeleton",level:1};
   let itemButtons = [], skillButtons = [], enemyButtons = [];
   const filters = {items:[],skills:[]};
-  const families = Object.keys(api.enemies);
+  const families = Object.keys(api.enemyFamilies).filter(id=>api.enemyMembers(id).length);
   // Keep the initial composition close to the approved examples while making
   // every other drawing reachable through the same filters and pagination.
   const itemOrder = [
@@ -28,7 +27,7 @@ function createGameCatalog(api) {
   const skillOrder = ["fire","ice","chain","poison","double","decoy","circle","hook","iron","orbs"]
     .map(id=>api.skills.find(x=>x.id===id)).filter(Boolean);
   for(const skill of api.skills) if(!skillOrder.includes(skill)) skillOrder.push(skill);
-  const skillArt=skill=>["fire","ice","chain","poison","double","decoy"].includes(skill.id)
+  const skillArt=skill=>["fire","ice","chain","poison","double","decoy","heal"].includes(skill.id)
     ?`assets/catalog/skill-${skill.id}.png`:`assets/abilities/${skill.id}.webp`;
   const make = (tag,text,className) => {
     const node=doc.createElement(tag); if(text!==undefined)node.textContent=text;
@@ -115,7 +114,7 @@ function createGameCatalog(api) {
     el("catalog-skill-name").textContent=skill.name;nameSize(el("catalog-skill-name"),skill.name,44);
     el("catalog-skill-art").src=skillArt(skill);
     el("catalog-skill-art").alt=skill.name;
-    el("catalog-skill-element").textContent=skillTypes[skill.element]||(skill.stat==="strength"?"Físico":skill.stat?"Mágico":"Suporte");
+    el("catalog-skill-element").textContent=skill.healing?"Cura":skillTypes[skill.element]||(skill.stat==="strength"?"Físico":skill.stat?"Mágico":"Suporte");
     el("catalog-skill-element").dataset.element=skill.element||"";
     let damage=skill.factor?`${Math.floor(skill.factor*100)}% ${skill.stat==="strength"?"da Força":"do Intelecto"}`:"";
     if(skill.id==="double")damage="2 × "+damage;
@@ -124,8 +123,8 @@ function createGameCatalog(api) {
     if(skill.id==="decoy")damage="2 golpes";
     rows(el("catalog-skill-stats"),[
       ["Custo",`${Math.floor(skill.cost)} de Energia`],["Recarga",`${Math.floor(skill.cooldown)} s`],
-      [skill.id==="iron"?"Armadura":skill.id==="decoy"?"Resiste":"Dano",damage],
-      ["Alvo",modes[skill.mode]]
+      [skill.healing?"Cura":skill.id==="iron"?"Armadura":skill.id==="decoy"?"Resiste":"Dano",damage],
+      ["Alvo",skill.healing?"Próprio":modes[skill.mode]]
     ]);
     const summaries={
       fire:"Um cone de fogo atinge os inimigos à frente.",
@@ -137,7 +136,8 @@ function createGameCatalog(api) {
       hook:"Atinge o primeiro inimigo e o puxa para perto.",
       iron:"Armadura adicional por 6 s. O efeito não acumula.",
       orbs:"Invoca 3 orbes por até 10 s. Cada orbe causa o dano indicado ao tocar um inimigo.",
-      decoy:"Cópia com 50% de transparência por até 6 s. Botão direito move a isca."
+      decoy:"Cópia com 50% de transparência por até 6 s. Botão direito move a isca.",
+      heal:"Cura instantânea em si mesmo, limitada à Vida máxima. Curandeiro recebe o dobro."
     };
     const desc=el("catalog-skill-description");desc.textContent=summaries[skill.id]||skill.description;
     desc.style.fontSize=`calc(${desc.textContent.length>95?22:24} * var(--cu))`;
@@ -169,26 +169,25 @@ function createGameCatalog(api) {
   }
   function renderEnemy() {
     const stats=api.enemyStats(state.enemy,state.level);
-    el("catalog-enemy-name").textContent=familyNames[state.enemy]||api.enemies[state.enemy].name;
+    const family=api.enemyTypes[state.enemy].family,members=api.enemyMembers(family),index=members.indexOf(state.enemy);
+    el("catalog-enemy-name").textContent=api.enemyTypes[state.enemy].name;
     nameSize(el("catalog-enemy-name"),el("catalog-enemy-name").textContent,53);
-    // Book title uses its own scale: long family names still fit one line.
-    el("catalog-enemy-name").style.fontSize=`calc(${state.enemy==="armor"?36:53} * var(--cu))`;
+    // Long type names retain the same fitting rule as the other book titles.
+    el("catalog-enemy-name").style.fontSize=`calc(var(--name-size) * var(--cu))`;
     el("catalog-enemy-art").src=`assets/catalog/enemy-${state.enemy}.webp`;
-    el("catalog-enemy-art").alt=api.enemies[state.enemy].name;
+    el("catalog-enemy-art").alt=api.enemyTypes[state.enemy].name;
     el("catalog-enemy-level").value=String(state.level);
     el("catalog-level-down").disabled=state.level===1;
-    // Page turns belong to members of the selected family. Every current
-    // family has one member, so only the left index changes family for now.
-    for(const id of ["catalog-enemy-previous","catalog-enemy-next"]){
-      el(id).disabled=true;el(id).setAttribute("aria-disabled","true");
-      el(id).title="Esta família possui apenas um membro disponível.";
+    for(const [id,disabled] of [["catalog-enemy-previous",index===0],["catalog-enemy-next",index===members.length-1]]){
+      el(id).disabled=disabled;el(id).setAttribute("aria-disabled",String(disabled));
+      el(id).title=members.length===1?"Esta família possui apenas um membro disponível.":"Navegar entre os membros desta família.";
     }
     rows(el("catalog-enemy-stats"),[["Vida",stats.maxHealth],["Energia",stats.maxEnergy],
       ["Força",stats.strength],["Vigor",stats.stamina],["Vontade",stats.willpower],
       ["Intelecto",stats.intellect],["Armadura",stats.armor]].map(([key,value])=>[key,Math.floor(value)]));
     rows(el("catalog-enemy-resistances"),Object.entries(skillTypes).map(([key,label])=>
       [label,`${Math.floor(stats[key])}%`,elementIcon(key.replace("Resistance",""))]));
-    enemyButtons.forEach(([button,id])=>choose(button,id===state.enemy));
+    enemyButtons.forEach(([button,id])=>choose(button,id===family));
   }
   function setLevel(value) {
     const level=Math.floor(Number(value));
@@ -227,8 +226,9 @@ function createGameCatalog(api) {
   createFilters("skills",[["all","Todas"],["physical","Físicas"],["elemental","Elementais"],["utility","Utilidade"]]);
   el("catalog-enemy-list").replaceChildren(...families.map(id=>{
     const button=make("button",undefined,"catalog-plaque");button.type="button";
-    button.append(image(`assets/catalog/enemy-${id}.webp`),make("span",familyNames[id]||api.enemies[id].name));
-    button.addEventListener("click",()=>{state.enemy=id;renderEnemy();});enemyButtons.push([button,id]);return button;
+    button.dataset.family=id;
+    button.append(image(`assets/catalog/enemy-${api.enemyMembers(id)[0]}.webp`),make("span",api.enemyFamilies[id].name));
+    button.addEventListener("click",()=>{state.enemy=api.enemyMembers(id)[0];renderEnemy();});enemyButtons.push([button,id]);return button;
   }));
   for(const view of views) {
     const tab=el(`catalog-tab-${view}`);tab.addEventListener("click",()=>showView(view));
@@ -250,11 +250,19 @@ function createGameCatalog(api) {
   el("catalog-level-down").addEventListener("click",()=>setLevel(state.level-1));
   el("catalog-level-up").addEventListener("click",()=>setLevel(state.level+1));
   el("catalog-enemy-level").addEventListener("change",()=>setLevel(el("catalog-enemy-level").value));
+  for(const [suffix,direction]of [["previous",-1],["next",1]]){
+    el(`catalog-enemy-${suffix}`).addEventListener("click",()=>{
+      const members=api.enemyMembers(api.enemyTypes[state.enemy].family),index=members.indexOf(state.enemy)+direction;
+      if(index<0||index>=members.length)return;
+      state.enemy=members[index];renderEnemy();
+    });
+  }
   opener.addEventListener("click",open);el("catalog-back").addEventListener("click",close);
   doc.addEventListener("keydown",event=>{if(!page.hidden&&event.code==="Escape"){event.preventDefault();close();}});
   return {open,close,state:()=>({...state})};
 }
 
 const gameCatalogView = createGameCatalog({document,items:itemCatalog,skills:abilityCatalog,
-  enemies:enemyArtData,enemyStats:enemyStatsAtLevel,itemRules:itemDropRulesByCategory,
+  enemies:enemyArtData,enemyTypes,enemyFamilies,enemyMembers:enemyTypesForFamily,
+  enemyStats:enemyStatsAtLevel,itemRules:itemDropRulesByCategory,
   weaponDamage:scaleWeaponDamage,itemStat:copyItemStat,pcMs:combatRules.pcMs});

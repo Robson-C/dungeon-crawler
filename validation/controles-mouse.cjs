@@ -98,9 +98,11 @@ async function main() {
   step(4);assert.equal(run("floor.drops.length"),0);
   assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1);
   step(10);assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1,"No duplicate collection");
-  scene("Math.random=()=>0;dropEnemyItem({health:0,x:160,y:80},-1000)");
-  step(15);assert.equal(run("floor.drops.length"),1,"Standing on an item does not collect it");
-  run(`for(let i=0;i<${bag.length};i++)inventoryView.addItem(itemCatalog[0]);updateCamera()`);
+  scene(`Math.random=()=>0;dropEnemyItem({health:0,x:160,y:80},-1000);
+    for(let i=0;i<${bag.length};i++)inventoryView.addItem(itemCatalog[0]);`);
+  run("frame(50)");step(15);
+  assert.equal(run("floor.drops.length"),1,"A full bag leaves the item on the floor");
+  run("updateCamera()");
   clickWorld(run("floor.drops[0].x"),run("floor.drops[0].y-2"));step(5);
   assert.equal(run("floor.drops.length"),1);assert.equal(run("playerOrder"),null);
   assert.equal(elements.get("game-feedback").textContent,"Mochila cheia.");

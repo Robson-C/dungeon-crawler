@@ -30,6 +30,7 @@ async function main() {
 
   for (const skill of run("abilityCatalog")) {
     fresh();equipAbility(skill.id);
+    if (skill.healing) run("player.health=50");
     for (let slot = 0; slot < 5; slot++) {
       run(`abilities.assign(${slot},'${skill.id}')`);
     }
@@ -106,7 +107,7 @@ async function main() {
 
   console.log(JSON.stringify({
     result: "passed",
-    skills: 10,
+    skills: 11,
     blockedAttempts,
     cases: "Shared cooldown across five slots, activation and confirmation guards, exact deadline, one cost, preserved effects/movement, removed refill guard, inventory, floor transition and new run",
     limitation: "Local DOM/events and Canvas validation"

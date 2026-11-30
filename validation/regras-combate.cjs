@@ -33,7 +33,7 @@ async function main(){
     near(run(`physicalDamageAfterArmor(20,${armor})`),expected);
   assert.equal(run("physicalDamageAfterArmor(0,100)"),1);
   assert.equal(run("physicalDamageAfterArmor(10,-10)"),10);
-  for(const resistance of [0,25,50,75,100,150])
+  for(const resistance of [-150,-100,-30,-10,0,25,50,75,100,150])
     near(run(`elementalDamageAfterResistance(3,${resistance})`),Math.max(1,3*(1-Math.min(100,resistance)/100)));
 
   fresh();enemy({armor:1000000});run("player.strength=0");hit();
@@ -57,7 +57,7 @@ async function main(){
   const after=run("floor.enemies[0].health");run("checkSwordHit(250)");near(run("floor.enemies[0].health"),after);
   enemy({health:12,maxHealth:12,armor:5,fireResistance:50,iceResistance:25,poisonResistance:75});
   run("damageNumbers.length=0");hit();
-  assert.equal(run("floor.enemies[0].health"),0);assert.equal(run("runStats.defeated"),1);assert.equal(run("player.xp"),10);
+  assert.equal(run("floor.enemies[0].health"),0);assert.equal(run("runStats.defeated"),1);assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"));
   assert(run("damageNumbers.every(n=>n.value>0)"));
 
   const spells=[

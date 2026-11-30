@@ -55,7 +55,7 @@ async function main() {
   const catalog=run("itemCatalog");
   const originalCatalog=JSON.stringify(catalog);
   const categories=run("itemDropCategories");
-  assert.equal(catalog.length,65);
+  assert.equal(catalog.length,75);
   const selected=new Set();
   for(let index=0;index<catalog.length;index++) {
     const templates=catalog.filter(item=>item.category===catalog[index].category);
@@ -83,7 +83,7 @@ async function main() {
     run("ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);drawDrops()");
     assert(calls.some(call=>call.src===catalog[index].icon),"Uses existing item icon");
   }
-  assert.equal(selected.size,65);
+  assert.equal(selected.size,75);
   assert.equal(JSON.stringify(catalog),originalCatalog,"Generated drops never modify catalog templates");
   strike();assert.equal(run("floor.drops[0].item.id"),catalog[0].id);
   strike({category:.999999999,appearance:.999999999});
@@ -97,7 +97,7 @@ async function main() {
   assert.equal(drops,50,"Exactly half of equal intervals pass the configured threshold");
   // This is a threshold test, not an assertion that a random sample must be 50/50.
 
-  // Normal mouse combat creates a drop; walking over it does not collect it.
+  // Normal mouse combat creates a drop; collection waits for its landing.
   run(`inventoryView.clearBag();floor.drops=[];floor.tiles.fill(1);
     levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();
     floor.enemies=[{...enemySpawn,x:178,y:160,state:'recovery',remaining:10}];
@@ -116,7 +116,7 @@ async function main() {
   run("frame(220);frame(330)");
   assert(calls.some(call=>call.src===icon),"Normal frame draws the drop after the terrain");
   run("player.x=178;player.y=160;frame(360);frame(400)");
-  assert.equal(run("floor.drops.length"),1,"Walking over a drop does not collect it without a pickup order");
+  assert.equal(run("floor.drops.length"),1,"Walking into its cell cannot collect the airborne item");
   assert(bag.every(slot=>itemName(slot)==="vazio"));
   const initialTransform=run("JSON.stringify(ctx.getTransform())");
   run("drawDrops()");
@@ -127,6 +127,10 @@ async function main() {
   // Restore the simulated image and inspect the actual game drawing locally.
   const currentImage=run("dropImages.get(floor.drops[0].item.icon)");
   currentImage.surface=loaded.get(icon);
+
+  run("frame(1000)");
+  assert.equal(run("floor.drops.length"),0,"The settled item is collected in the player's cell without a pickup order");
+  assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1);
 
   run("Math.random=()=>.999999;enterFloor(depth+1)");
   assert.equal(run("floor.drops.length"),0,"Drops belong to the current floor");

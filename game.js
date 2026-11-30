@@ -54,6 +54,24 @@ const raceDefinitions = {
     fixedAbility: "fire",
     modifiers: { strength: 2, fireResistance: 10, willpower: -2 },
     description: "+2 Força e +10 de resistência a fogo. −2 Vontade. Sopro de Fogo fixo."
+  },
+  demon: {
+    name: "Demônio",
+    fixedAbility: "iron",
+    modifiers: {},
+    description: "Pele de Ferro fixa. Reforça sua proteção por tempo limitado."
+  },
+  vampire: {
+    name: "Vampiro",
+    modifiers: {},
+    healthRegenerationMultiplier: 1.5,
+    description: "+50% regeneração de vida"
+  },
+  ghost: {
+    name: "Fantasma",
+    fixedAbility: "decoy",
+    modifiers: {},
+    description: "Isca Ilusória fixa. Cria uma cópia para distrair os inimigos."
   }
 };
 const classDefinitions = {
@@ -78,6 +96,22 @@ const classDefinitions = {
     fixedAbility: "poison",
     modifiers: { intellect: 1, willpower: 1, poisonResistance: 30, armor: -2 },
     description: "+1 Intelecto, +1 Vontade e +30 de resistência a veneno. −2 Armadura. Frasco Venenoso fixo."
+  },
+  berserker: {
+    name: "Berserker",
+    modifiers: {},
+    description: "+1% de dano para cada 1% de Vida perdida. Sem habilidade fixa."
+  },
+  healer: {
+    name: "Curandeiro",
+    fixedAbility: "heal",
+    modifiers: {},
+    description: "Recebe o dobro da cura de habilidades. Cura fixa."
+  },
+  blacksmith: {
+    name: "Ferreiro",
+    modifiers: {},
+    description: "Especialista em reforjar equipamentos. Reforja em breve."
   }
 };
 
@@ -99,8 +133,9 @@ function initialFixedAbilities(race, characterClass) {
 }
 
 const targetMaxHealth = 3;
-const enemyExperience = 10;
-const experiencePerLevel = 100;
+const experiencePerLevel = 1000;
+const experienceRules = Object.freeze({ baseMin: 70, baseMax: 130,
+  levelMultiplier: 1.2, minimum: 10, maximum: 300 });
 const runScoreRules = { perFloor: 100, enemyPerDepth: 10, perPearl: 1 };
 const basicAttackIntervalMs = 700;
 const enemyAttackIntervalSeconds = 1.2;
@@ -117,7 +152,7 @@ const enemySpawn = { radius: 6, health: targetMaxHealth, maxHealth: targetMaxHea
   lightningResistance: 0, flashUntil: 0, state: "idle",
   direction: Math.PI, remaining: 0 };
 const enemyBaseAttributes = {
-  // Elemental values are percentage points. Zero is the family's open side;
+  // Elemental values are percentage points. Zero is the type's open side;
   // resistances are deliberately modest so equipment remains valuable.
   skeleton: { strength: 27, stamina: 4, willpower: 2, intellect: 2, armor: 5, fireResistance: 0, iceResistance: 25,
     poisonResistance: 50, lightningResistance: 0 },
@@ -132,21 +167,21 @@ const enemyBaseAttributes = {
 };
 const enemyGrowthStats = ["strength", "stamina", "willpower", "intellect", "armor"];
 
-// Family attributes are the only base numbers. Future variants supply additive
+// Type attributes are the only base numbers. Future variants supply additive
 // attribute bonuses here, then inherit the same level growth and resource rules.
 function enemyStatsAtLevel(type, level = 1, attributeBonuses = {}) {
   const base = enemyBaseAttributes[type];
-  if (!base) throw new Error(`Família de inimigo desconhecida: ${type}`);
+  if (!base) throw new Error(`Tipo de inimigo sem atributos disponíveis: ${type}`);
   const enemyLevel = Math.max(1, Math.floor(level));
   const attributes = { ...base, level: enemyLevel };
   for (const stat of enemyGrowthStats) {
-    attributes[stat] = base[stat] + enemyLevel - 1 + (attributeBonuses[stat] || 0);
+    const growth = stat === "stamina" ? Math.floor(enemyLevel / 2) : enemyLevel - 1;
+    attributes[stat] = base[stat] + growth + (attributeBonuses[stat] || 0);
   }
   return withFullResources(attributes);
 }
 const enemyBaseStats = Object.fromEntries(Object.keys(enemyBaseAttributes)
   .map(type => [type, enemyStatsAtLevel(type)]));
-const enemyFamilies = Object.keys(enemyArtData);
 
 // Edit this table to balance the enemy pool. The first matching depth range is
 // used, and the final range continues indefinitely after its upper bound.
@@ -165,7 +200,7 @@ function enemyPoolFor(number) {
 }
 
 // A separate cosmetic stream preserves map generation and the number of enemies.
-function enemyFamilyAt(seed, number, index) {
+function enemyTypeAt(seed, number, index) {
   let value = (seed ^ Math.imul(number, 0x9e3779b1) ^ Math.imul(index + 1, 0x85ebca6b)) >>> 0;
   value = Math.imul(value ^ (value >>> 16), 0x7feb352d) >>> 0;
   const pool = enemyPoolFor(number);
@@ -178,6 +213,24 @@ function enemyFamilyAt(seed, number, index) {
   return pool.entries.at(-1).id;
 }
 let runSeed, depth, floor;
+let experienceRandomState = 0;
+
+function nextExperienceRoll() {
+  // Dedicated stream: XP cannot consume or shift equipment/drop randomness.
+  experienceRandomState = (Math.imul(experienceRandomState, 1664525) + 1013904223) >>> 0;
+  return experienceRandomState / 4294967296;
+}
+
+function calculateEnemyExperience(enemyLevel, heroLevel, roll) {
+  const level = value => Number.isFinite(value) ? Math.max(1, Math.floor(value)) : 1;
+  const difference = level(enemyLevel) - level(heroLevel);
+  const unit = Number.isFinite(roll) ? Math.max(0, Math.min(1, roll)) : .5;
+  const base = Math.min(experienceRules.baseMax, experienceRules.baseMin +
+    Math.floor(unit * (experienceRules.baseMax - experienceRules.baseMin + 1)));
+  const adjusted = base * Math.pow(experienceRules.levelMultiplier, difference);
+  // Remove only floating-point noise at whole-number boundaries before flooring.
+  return Math.max(experienceRules.minimum, Math.min(experienceRules.maximum, Math.floor(adjusted + 1e-9)));
+}
 const steps = [-columns, 1, columns, -1];
 
 function tileAt(x, y) {
@@ -466,8 +519,11 @@ function generateFloor(seed, number) {
   let layout;
   do {
     layout = populateFloor(integer, seed, number);
+    if (!layout) continue;
+    layout.appearance = gameplayArt.appearance(seed, number, columns, rows);
+    layout.chests = createFloorChests(layout, seed, number);
+    if (!addFloorBoss(layout, seed, number)) layout = null;
   } while (!layout);
-  layout.appearance = gameplayArt.appearance(seed, number, columns, rows);
   return layout;
 }
 
@@ -522,9 +578,9 @@ function populateFloor(integer, seed, number) {
     const p = tileCenter(guardSites.splice(integer(0, guardSites.length - 1), 1)[0]);
     if (Math.hypot(p.x - landing.x, p.y - landing.y) < 36 ||
         enemies.some(e => Math.hypot(p.x - e.x, p.y - e.y) < 35)) continue;
-    const type = enemyFamilyAt(seed, number, enemies.length);
+    const type = enemyTypeAt(seed, number, enemies.length);
     const stats = enemyStatsAtLevel(type, number);
-    enemies.push({ ...enemySpawn, ...stats, ...p, type, maxHealth: stats.health,
+    enemies.push({ ...enemySpawn, ...stats, ...p, type, family: enemyTypes[type].family, maxHealth: stats.health,
       moving: false, stride: 0, lookDirection: Math.PI, recoveryDuration: enemyRules.recovery });
   }
   if (enemies.length < total) return null;
@@ -532,15 +588,27 @@ function populateFloor(integer, seed, number) {
     layoutStyle: style, roomShapes: rooms.map(room => room.shape) };
 }
 
-function clearFloor(x, y, r) {
+function floorFootprintFits(tiles, x, y, r) {
   if (x - r < 0 || y - r < 0 || x + r >= world.width || y + r >= world.height) return false;
-  const tiles = floor.tiles;
-  return tiles[tileAt(x - r, y - r)] && tiles[tileAt(x + r, y - r)] &&
-    tiles[tileAt(x - r, y + r)] && tiles[tileAt(x + r, y + r)];
+  // Enlarged bosses can cover three rows/columns: corners alone miss a wall in the middle.
+  const left = Math.floor((x-r)/tileSize), right = Math.floor((x+r)/tileSize);
+  const top = Math.floor((y-r)/tileSize), bottom = Math.floor((y+r)/tileSize);
+  for (let row=top;row<=bottom;row++) for (let col=left;col<=right;col++) {
+    if (!tiles[row*columns+col]) return false;
+  }
+  return true;
+}
+
+function clearFloor(x, y, r) {
+  return floorFootprintFits(floor.tiles, x, y, r);
+}
+
+function clearMovementFloor(x, y, padding) {
+  return clearFloor(x, y, padding) && !chestBlocksPoint(x, y, padding);
 }
 
 function canStand(x, y) {
-  return clearFloor(x, y, radius) && floor.enemies.every(enemy =>
+  return clearMovementFloor(x, y, radius) && floor.enemies.every(enemy =>
     !enemy.health || Math.hypot(x - enemy.x, y - enemy.y) >= radius + enemy.radius);
 }
 
@@ -637,14 +705,47 @@ const hudPortraitCrops = {
   "draconic-adventurer": [47.31, 7.98, 76.38],
   "draconic-guardian": [53.06, 2.56, 76.88],
   "draconic-elementalist": [46.89, 8.56, 83.22],
-  "draconic-alchemist": [55.03, 10.62, 80.94]
+  "draconic-alchemist": [55.03, 10.62, 80.94],
+  "demon-adventurer": [47, 10, 80],
+  "demon-guardian": [45, 8, 82],
+  "demon-elementalist": [45, 9, 82],
+  "demon-alchemist": [43, 8, 86],
+  "vampire-adventurer": [48, 13, 76],
+  "vampire-guardian": [48, 12, 76],
+  "vampire-elementalist": [47, 12, 78],
+  "vampire-alchemist": [47, 10, 80],
+  "ghost-adventurer": [47, 12, 78],
+  "ghost-guardian": [47, 11, 78],
+  "ghost-elementalist": [46, 11, 80],
+  "ghost-alchemist": [46, 10, 82],
+  "human-berserker": [46, 10, 80],
+  "goblin-berserker": [42, 10, 86],
+  "skeleton-berserker": [45, 10, 82],
+  "draconic-berserker": [44, 8, 86],
+  "demon-berserker": [45, 8, 84],
+  "vampire-berserker": [46, 10, 82],
+  "ghost-berserker": [46, 10, 82],
+  "human-healer": [46, 10, 80],
+  "goblin-healer": [42, 10, 86],
+  "skeleton-healer": [45, 10, 82],
+  "draconic-healer": [44, 8, 86],
+  "demon-healer": [45, 8, 84],
+  "vampire-healer": [46, 10, 82],
+  "ghost-healer": [46, 10, 82],
+  "human-blacksmith": [46, 10, 80],
+  "goblin-blacksmith": [42, 10, 86],
+  "skeleton-blacksmith": [45, 10, 82],
+  "draconic-blacksmith": [44, 8, 86],
+  "demon-blacksmith": [45, 8, 84],
+  "vampire-blacksmith": [46, 10, 82],
+  "ghost-blacksmith": [46, 10, 82]
 };
 let hudPortraitAppearance = null;
 const minimapCanvas = document.getElementById("minimap-canvas");
 const minimapCtx = minimapCanvas.getContext("2d");
 const gameFeedback = document.getElementById("game-feedback");
 const camera = { left: 0, top: 0 };
-const attackDistance = 18, pickupDistance = 10;
+const attackDistance = 18;
 let playerOrder = null;
 let ignoreWorldClick = false;
 let feedbackUntil = 0;
@@ -707,7 +808,7 @@ function rollEquipmentElementalHits(target) {
     if (!range || range.max <= 0) continue;
     const raw = range.min + Math.floor(Math.random() * (range.max - range.min + 1));
     hits.push({ type: element, damage: titleDamage(player, target,
-      elementalDamageAfterResistance(raw, target[resistance] || 0), { kind: "elemental", element }),
+      elementalDamageAfterResistance(raw * outgoingDamageMultiplier(player), target[resistance] || 0), { kind: "elemental", element }),
       color: damageColors[element] });
   }
   return hits;
@@ -809,7 +910,9 @@ function chooseLevelUpAttribute(stat) {
 }
 
 function gainExperience(amount) {
-  if (!player || player.finished || amount <= 0) return;
+  if (!player || player.finished || !Number.isFinite(amount)) return;
+  amount = Math.floor(amount);
+  if (amount <= 0) return;
   player.xp += amount;
   while (player.xp >= experiencePerLevel) {
     player.xp -= experiencePerLevel;
@@ -842,7 +945,8 @@ function regenerateActorResources(actor, fraction) {
     const rate = Math.max(0, actor[attribute] || 0);
     if (limit <= 0 || rate <= 0) continue;
     const recovery = resource === "health"
-      ? healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000
+      ? healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000 *
+        (raceDefinitions[actor.race]?.healthRegenerationMultiplier ?? 1)
       : rate * .02 * fraction;
     actor[resource] = Math.min(limit, (actor[resource] || 0) + limit * recovery);
   }
@@ -886,11 +990,12 @@ const abilities = createAbilitySystem({
   active: () => !game.hidden && gameHasFocus() && !inventory.open && !levelUpDialog.open,
   notice: text => tellPlayer(text),
   stop: () => { clearPlayerOrder(); clearSwings(); }, focus: () => canvas.focus(),
-  line: (a, b, r) => clearPath(a, b, r), floorClear: (x, y, r) => clearFloor(x, y, r),
+  line: (a, b, r) => clearPath(a, b, r), floorClear: (x, y, r) => clearMovementFloor(x, y, r),
   damageNumber: (target, amount, color) => addDamageNumber(target, amount, color),
   enemyDamaged: (target, amount) => alertEnemyFromDamage(target, amount, gameTime),
   modifyDamage: (target, amount, component) => titleDamage(player, target, amount, component),
-  enemyCanStand: (enemy, x, y) => clearFloor(x, y, enemy.radius) &&
+  enemyCanStand: (enemy, x, y) => clearMovementFloor(x, y, enemy.radius) &&
+    !chestBlocksPath(enemy, { x, y }, enemy.radius) &&
     Math.hypot(x - player.x, y - player.y) >= enemy.radius + radius &&
     floor.enemies.every(other => other === enemy || !other.health ||
       Math.hypot(x - other.x, y - other.y) >= enemy.radius + other.radius),
@@ -921,7 +1026,7 @@ function addDamageNumber(target, amount, color = damageColors.physical, stackInd
   const value = Math.floor(amount);
   if (value <= 0) return;
   const isPlayer = target === player;
-  const height = isPlayer ? 18 : (enemyArtData[target.type]?.height ?? 12);
+  const height = isPlayer ? 18 : (enemyArtData[target.type]?.height ?? 12) * (target.visualScale || 1);
   const lane = (damageNumberSerial++ % 3 - 1) * 3;
   damageNumbers.push({
     x: target.x + lane,
@@ -1213,10 +1318,10 @@ function bladePose(x, y, elapsed) {
   return { phase, sweep, angle, reach, cx, cy };
 }
 
-function calculateDamage(strength = 0, weapon = null, armor = 0) {
+function calculateDamage(strength = 0, weapon = null, armor = 0, attacker = null) {
   const range = weapon?.damage;
   const weaponDamage = range ? range.min + Math.floor(Math.random() * (range.max - range.min + 1)) : 0;
-  return physicalDamageAfterArmor(strength + weaponDamage, armor);
+  return physicalDamageAfterArmor((strength + weaponDamage) * outgoingDamageMultiplier(attacker), armor);
 }
 
 // Keep the original sampled trail for the remaining pixel sprites.
@@ -1288,13 +1393,18 @@ function alertEnemyFromDamage(enemy, damage, now = gameTime) {
   enemyBehaviorFor(enemy, now).alertUntil = now + enemyBehaviorRules.alertMs;
 }
 
+function clearMovementPath(a, b, padding) {
+  return clearPath(a, b, padding) && !chestBlocksPath(a, b, padding);
+}
+
 function moveEnemyStep(target, goal, dt) {
   const vx = goal.x - target.x, vy = goal.y - target.y;
   const length = Math.hypot(vx, vy);
   if (!length) return false;
   const step = Math.min(enemyRules.speed * Math.min(dt, 0.05), length) / length;
   const x = target.x + vx * step, y = target.y + vy * step;
-  if (!clearFloor(x, y, target.radius) || Math.hypot(x - player.x, y - player.y) < target.radius + radius ||
+  if (!clearMovementFloor(x, y, target.radius) || !clearMovementPath(target, { x, y }, target.radius) ||
+      Math.hypot(x - player.x, y - player.y) < target.radius + radius ||
       floor.enemies.some(other => other !== target && other.health && Math.hypot(x - other.x, y - other.y) < target.radius + other.radius)) return false;
   target.direction = target.lookDirection = Math.atan2(vy, vx);
   target.stride = (target.stride ?? 0) + Math.hypot(x - target.x, y - target.y);
@@ -1319,6 +1429,7 @@ function patrolDestination(enemy, behavior) {
 }
 
 function clearPatrolPath(a, b, padding) {
+  if (chestBlocksPath(a, b, padding)) return false;
   // Short patrols need finer corner checks than the long sight-line sampler.
   const samples = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / .5);
   for (let index = 1; index <= samples; index++) {
@@ -1374,7 +1485,7 @@ function stopEnemySearch(enemy) {
   enemyPursuitRoutes.delete(enemy);
 }
 
-function pursuitPoint(enemy, destination, segmentClear = (a, b) => clearPath(a, b, enemy.radius)) {
+function pursuitPoint(enemy, destination, segmentClear = (a, b) => clearMovementPath(a, b, enemy.radius)) {
   if (segmentClear(enemy, destination)) {
     enemyPursuitRoutes.delete(enemy);
     return destination;
@@ -1386,7 +1497,7 @@ function pursuitPoint(enemy, destination, segmentClear = (a, b) => clearPath(a, 
       !segmentClear(enemy, pursuit.route[0])) {
     pursuit = { goal: { ...destination }, floor,
       route: findPlayerPath(destination, enemy.radius, enemy, segmentClear,
-        (x, y) => clearFloor(x, y, enemy.radius)) };
+        (x, y) => clearMovementFloor(x, y, enemy.radius)) };
     enemyPursuitRoutes.set(enemy, pursuit);
   }
   const route = pursuit.route;
@@ -1503,6 +1614,10 @@ function drawTarget(target, now) {
     ctx.globalAlpha *= 1 - progress;
     ctx.translate(0, progress * 2);
   }
+  const scale = target.visualScale || 1;
+  if (scale !== 1) {
+    ctx.translate(target.x,target.y);ctx.scale(scale,scale);ctx.translate(-target.x,-target.y);
+  }
   drawTargetPose(target, dead ? target.diedAt : now, !dead);
   ctx.restore();
 }
@@ -1572,26 +1687,56 @@ function dropEnemyItem(target, now = gameTime) {
   target.dropRolled = true;
   runStats.defeated += 1;
   runStats.enemyPoints += runScoreRules.enemyPerDepth * depth;
-  gainExperience(enemyExperience);
+  target.experienceReward = calculateEnemyExperience(target.level ?? depth, player.level, nextExperienceRoll());
+  gainExperience(target.experienceReward);
   target.diedAt = now;
+  if (target.isBoss) {
+    const count = bossItemCount();
+    const direction = Math.atan2(target.y - player.y, target.x - player.x);
+    for (let index=0;index<count;index++) {
+      const item=createItemInstance(createDroppedItem(depth));
+      launchGroundItem(item,target,now,direction+(index-(count-1)/2)*Math.PI/3,18);
+    }
+    return;
+  }
   if (Math.random() >= enemyDropChance) return;
   const item = createItemInstance(createDroppedItem(depth));
   // Toss away from the player, trying nearby directions before staying in place.
   const direction = Math.atan2(target.y - player.y, target.x - player.x);
-  let x = target.x, y = target.y;
+  launchGroundItem(item, target, now, direction);
+}
+
+function launchGroundItem(item, origin, now, direction, distance = 9) {
+  let x = origin.x, y = origin.y;
+  const sourceChest = (floor.chests || []).includes(origin) ? origin : null;
+  const padding = sourceChest ? radius : 3;
+  const validLanding = landing => clearMovementFloor(landing.x, landing.y, padding) &&
+    clearPath(origin, landing, padding) && !chestBlocksPath(origin, landing, padding, sourceChest);
+  let landed = false;
   for (const offset of [0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2, Math.PI]) {
-    const landing = { x: target.x + Math.cos(direction + offset) * 9,
-      y: target.y + Math.sin(direction + offset) * 9 };
-    if (!clearFloor(landing.x, landing.y, 3) || !clearPath(target, landing, 3)) continue;
+    const landing = { x: origin.x + Math.cos(direction + offset) * distance,
+      y: origin.y + Math.sin(direction + offset) * distance };
+    if (!validLanding(landing)) continue;
     ({ x, y } = landing);
+    landed = true;
     break;
   }
-  floor.drops.push({ item, x, y, originX: target.x, originY: target.y, startedAt: now });
+  if (sourceChest && !landed) {
+    // Never use the solid chest cell as the fallback landing.
+    for (const [dx, dy] of [[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[1,-1],[-1,1],[1,1]]) {
+      const landing = { x: origin.x + dx * tileSize, y: origin.y + dy * tileSize };
+      if (!validLanding(landing)) continue;
+      ({ x, y } = landing);landed = true;break;
+    }
+    if (!landed) return false;
+  }
+  floor.drops.push({ item, x, y, originX: origin.x, originY: origin.y, startedAt: now });
   if (!dropImages.has(item.icon)) {
     const image = new Image();
     image.src = item.icon;
     dropImages.set(item.icon, image);
   }
+  return true;
 }
 
 function dropPose(drop, now) {
@@ -1681,7 +1826,7 @@ function checkSwordHit(now) {
       if (Math.hypot(dx - along * ux, dy - along * uy) > target.radius || !clearPath(player, target, 0)) continue;
       const hits = [{ type: "physical",
         damage: titleDamage(player, target,
-          calculateDamage(player.strength, inventoryView.getEquipped("weapon"), target.armor), { kind: "physical" }),
+          calculateDamage(player.strength, inventoryView.getEquipped("weapon"), target.armor, player), { kind: "physical" }),
         color: damageColors.physical }, ...rollEquipmentElementalHits(target)];
       const firstRow = abilities.frozen(target) ? 1 : 0;
       abilities.breakIce(target);
@@ -1837,7 +1982,7 @@ function tellPlayer(message) {
 }
 
 function playerPathClear(a, b) {
-  if (!clearPath(a, b, radius)) return false;
+  if (!clearMovementPath(a, b, radius)) return false;
   const dx = b.x - a.x, dy = b.y - a.y, lengthSquared = dx * dx + dy * dy;
   return floor.enemies.every(enemy => {
     if (!enemy.health) return true;
@@ -1982,7 +2127,8 @@ function movementOrderAt(point) {
 }
 
 function decoyPathClear(a, b) {
-  if (!clearFloor(a.x, a.y, radius) || !clearFloor(b.x, b.y, radius)) return false;
+  if (!clearMovementFloor(a.x, a.y, radius) || !clearMovementFloor(b.x, b.y, radius) ||
+      chestBlocksPath(a, b, radius)) return false;
   const dx = b.x - a.x, dy = b.y - a.y;
   const left = Math.max(0, Math.floor((Math.min(a.x, b.x) - radius) / tileSize));
   const right = Math.min(columns - 1, Math.floor((Math.max(a.x, b.x) + radius) / tileSize));
@@ -2010,11 +2156,11 @@ function decoyPathClear(a, b) {
 }
 
 function commandDecoy(illusion, point) {
-  if (!Number.isFinite(point.x) || !Number.isFinite(point.y) || !clearFloor(point.x, point.y, radius)) {
+  if (!Number.isFinite(point.x) || !Number.isFinite(point.y) || !clearMovementFloor(point.x, point.y, radius)) {
     tellPlayer("Destino da isca bloqueado.");
     return false;
   }
-  const route = findPlayerPath(point, 0, illusion, decoyPathClear, (x, y) => clearFloor(x, y, radius));
+  const route = findPlayerPath(point, 0, illusion, decoyPathClear, (x, y) => clearMovementFloor(x, y, radius));
   if (!route) { tellPlayer("Caminho da isca bloqueado."); return false; }
   illusion.order = { target: { x: point.x, y: point.y }, route };
   return true;
@@ -2045,25 +2191,51 @@ function updateDecoy(illusion, dt) {
   illusion.moving = true;
 }
 
+function playerOverDrop(drop) {
+  return tileAt(player.x, player.y) === tileAt(drop.x, drop.y) && clearPath(player, drop, 0);
+}
+
+function collectGroundDrop(drop, now) {
+  const index = floor.drops.indexOf(drop);
+  if (index < 0 || player.finished || player.health <= 0 ||
+      !playerOverDrop(drop) || dropPose(drop, now).airborne) return false;
+  // Keep the same item instance on the floor unless the bag accepts it.
+  if (!inventoryView.addItem(drop.item)) return false;
+  floor.drops.splice(index, 1);
+  tellPlayer(`${drop.item.name} recolhido.`);
+  return true;
+}
+
+function collectPlayerTileDrops(now) {
+  for (const drop of [...floor.drops]) {
+    if (collectGroundDrop(drop, now) && playerOrder?.type === "pickup" && playerOrder.target === drop)
+      clearPlayerOrder();
+  }
+}
+
 function updatePlayerOrder(now, dt) {
   if (!playerOrder || !gameHasFocus() || levelUpDialog.open ||
       player.finished || abilities.isAiming() || abilities.isPicking()) return;
   const order = playerOrder;
   if ((order.type === "attack" && (!order.target.health || !floor.enemies.includes(order.target))) ||
+      (order.type === "chest" && (order.target.opened || !(floor.chests || []).includes(order.target))) ||
       (order.type === "pickup" && !floor.drops.includes(order.target))) { clearPlayerOrder(); return; }
-  const goal = order.target;
-  const reach = order.type === "attack" ? attackDistance : order.type === "pickup" ? pickupDistance : 0.35;
-  if (Math.hypot(goal.x - player.x, goal.y - player.y) <= reach && clearPath(player, goal, 0)) {
+  // Loot is collected in its cell, including when its landing point hugs a wall.
+  const goal = order.type === "pickup" ? tileCenter(tileAt(order.target.x, order.target.y)) : order.target;
+  const reach = order.type === "attack" ? attackDistance : order.type === "chest" ? chestRules.reach : 0.35;
+  const arrived = order.type === "pickup" ? playerOverDrop(order.target)
+    : Math.hypot(goal.x - player.x, goal.y - player.y) <= reach && clearPath(player, goal, 0);
+  if (arrived) {
     if (order.type === "attack") {
       lastDirection = Math.atan2(goal.y - player.y, goal.x - player.x);
       facing = Math.cos(lastDirection) < 0 ? -1 : 1;
       if (!swing && now >= doubleUntil && now >= basicAttackReadyAt) pendingSwingDirection = lastDirection;
+    } else if (order.type === "chest") {
+      openChest(order.target, now);
+      clearPlayerOrder();
     } else if (order.type === "pickup") {
-      if (dropPose(goal, now).airborne) return;
-      if (inventoryView.addItem(goal.item)) {
-        floor.drops.splice(floor.drops.indexOf(goal), 1);
-        tellPlayer(`${goal.item.name} recolhido.`);
-      } else tellPlayer("Mochila cheia.");
+      if (dropPose(order.target, now).airborne) return;
+      if (!collectGroundDrop(order.target, now)) tellPlayer("Mochila cheia.");
       clearPlayerOrder();
     } else clearPlayerOrder();
     return;
@@ -2071,7 +2243,7 @@ function updatePlayerOrder(now, dt) {
   const changed = !order.planned || Math.hypot(goal.x - order.planned.x, goal.y - order.planned.y) > 4;
   const blocked = order.route?.length && !playerPathClear(player, order.route[0]);
   if (!order.route?.length || ((changed || blocked) && now - order.plannedAt >= 180)) {
-    order.route = findPlayerPath(goal, order.type === "move" ? 0 : reach);
+    order.route = findPlayerPath(goal, order.type === "attack" || order.type === "chest" ? reach : 0);
     if (order.route && order.maxRouteLength !== undefined) {
       order.route = shortenPlayerRoute(order.route);
       if (playerRouteLength(order.route) > order.maxRouteLength) order.route = null;
@@ -2106,9 +2278,10 @@ function drawPlayerOrder() {
 
 function enemyAt(point) {
   return [...floor.enemies].sort((a, b) => b.y - a.y).find(target => {
-    const height = enemyArtData[target.type]?.height ?? 25;
-    return target.health > 0 && Math.abs(point.x - target.x) <= Math.max(10, height * .55) &&
-      point.y >= target.y - height && point.y <= target.y + 3;
+    const scale = target.visualScale || 1;
+    const height = (enemyArtData[target.type]?.height ?? 25) * scale;
+    return target.health > 0 && Math.abs(point.x - target.x) <= Math.max(10 * scale, height * .55) &&
+      point.y >= target.y - height && point.y <= target.y + 3 * scale;
   });
 }
 
@@ -2146,8 +2319,10 @@ canvas.addEventListener("click", event => {
     const pose = dropPose(target, gameTime);
     return Math.abs(point.x - pose.x) <= 8 && Math.abs(point.y - (pose.y - 2 - pose.height)) <= 8;
   });
+  const chest = enemy || drop ? null : chestAt(point);
   if (enemy) playerOrder = { type: "attack", target: enemy };
   else if (drop) playerOrder = { type: "pickup", target: drop };
+  else if (chest) playerOrder = { type: "chest", target: chest };
   else {
     playerOrder = movementOrderAt(point);
     if (!playerOrder) tellPlayer("Caminho bloqueado.");
@@ -2172,8 +2347,10 @@ function updateSimulation(now, dt) {
   if (!player.finished) {
     const { x, y } = player;
     updatePlayerOrder(now, dt);
+    updateChests(now);
     playerMoved = player.x !== x || player.y !== y;
     stride = playerMoved ? stride + Math.hypot(player.x - x, player.y - y) : 0;
+    collectPlayerTileDrops(now);
     const { stairs } = floor;
     if (player.x >= stairs.left && player.x <= stairs.right &&
         player.y >= stairs.top && player.y <= stairs.bottom) enterFloor(depth + 1);
@@ -2223,10 +2400,12 @@ function frame(timestamp) {
   drawPlayerOrder();
   drawDrops(now, "ground");
   const illusion = abilities.getDecoy();
-  const actors = [player, ...floor.enemies, ...(illusion ? [illusion] : [])].sort((a, b) => a.y - b.y);
+  const chests = floor.chests || [];
+  const actors = [player, ...floor.enemies, ...chests, ...(illusion ? [illusion] : [])].sort((a, b) => a.y - b.y);
   for (const actor of actors) {
     if (actor === player) drawPlayer(now);
     else if (actor === illusion) drawDecoy(ctx, illusion);
+    else if (chests.includes(actor)) drawChest(ctx, actor, now);
     else drawTarget(actor, now);
   }
   drawDrops(now, "air");
@@ -2506,6 +2685,7 @@ function startRun() {
   characterCreate.hidden = true;
   game.hidden = false;
   runSeed = crypto.getRandomValues(new Uint32Array(1))[0];
+  experienceRandomState = (runSeed ^ 0x58502031) >>> 0;
   const { race, characterClass } = characterSelection();
   const titleId = titleProgress.getProfile().selectedTitle;
   player = {

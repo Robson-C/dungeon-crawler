@@ -39,8 +39,8 @@ async function main() {
       if(item===template||item.damage&&item.damage===template.damage)throw Error('Shared item instance');
       combinations++;
     }
-    for(let index=0;index<1000;index++){
-      const sequence=[(index+.5)/1000,((index%10)+.5)/10];
+    for(let index=0;index<abilityCatalog.length*100;index++){
+      const sequence=[(index+.5)/(abilityCatalog.length*100),((index%abilityCatalog.length)+.5)/abilityCatalog.length];
       const item=createItemInstance(itemCatalog[0],()=>sequence.shift());
       if(item.grantedAbility){enchanted++;counts[item.grantedAbility]=(counts[item.grantedAbility]||0)+1;}
     }
@@ -51,8 +51,8 @@ async function main() {
     if(JSON.stringify(itemCatalog)!==before)throw Error('Mutated catalog');
     return {combinations,enchanted,counts};
   })()`);
-  assert.equal(rolls.combinations, 650);assert.equal(rolls.enchanted, 200);
-  assert.deepEqual(Object.values(rolls.counts), Array(10).fill(20));
+  assert.equal(rolls.combinations, run("itemCatalog.length*abilityCatalog.length"));assert.equal(rolls.enchanted, run("abilityCatalog.length*20"));
+  assert.deepEqual(Object.values(rolls.counts), Array(run("abilityCatalog.length")).fill(20));
 
   // The full loot pipeline keeps the ability independent of category, rarity and stats.
   const independentRolls = run(`(()=>{
@@ -66,7 +66,7 @@ async function main() {
           : ['necklace','ring'].includes(category)
             ? [categoryRoll,.4,epic?.95:0,epic?.9:0,epic?.1:.9,...(epic?[.85,0,.5,.99]:[]),.5]
             : [categoryRoll,.4,epic?.95:0,epic?.9:0,...(epic?[0,.5,.99]:[]),.5];
-        const chance=(index+.5)/100,queue=[...statsRolls,chance,...(chance<.2?[(index%10+.5)/10]:[])];
+        const chance=(index+.5)/100,queue=[...statsRolls,chance,...(chance<.2?[(index%abilityCatalog.length+.5)/abilityCatalog.length]:[])];
         const random=()=>{if(!queue.length)throw Error('Unexpected loot reroll');return queue.shift();};
         const item=createItemInstance(createDroppedItem(4,random),random);
         if(queue.length)throw Error('Skipped loot roll');
@@ -77,7 +77,7 @@ async function main() {
         else if(serialized!==expectedStats)throw Error('Ability roll changed item stats');
         cases++;
       }
-      if(enchanted!==20||skills.size!==10)throw Error('Ability chance depends on item stats');
+      if(enchanted!==20||skills.size!==abilityCatalog.length)throw Error('Ability chance depends on item stats');
     }
     return cases;
   })()`);
@@ -196,7 +196,7 @@ async function main() {
   // A generated drop is rolled once; its exact instance survives pickup, movement and equipment.
   races.forEach(option => option.checked = option.value === "human");
   classes.forEach(option => option.checked = option.value === "adventurer");
-  fresh();run(`globalThis.dropAbilityRandom=Math.random;globalThis.abilityRolls=[0,0,0,0,0,0,0,.95];globalThis.abilityRollCount=0;
+  fresh();run(`globalThis.dropAbilityRandom=Math.random;globalThis.abilityRolls=[0,0,0,0,0,0,0,(abilityCatalog.findIndex(skill=>skill.id==='decoy')+.5)/abilityCatalog.length];globalThis.abilityRollCount=0;
     Math.random=()=>{abilityRollCount++;if(!abilityRolls.length)throw Error('Drop rerolled');return abilityRolls.shift();};
     floor.enemies=[{...enemySpawn,x:178,y:160,health:0}];dropEnemyItem(floor.enemies[0]);
     globalThis.rolledLoot=floor.drops[0].item;dropEnemyItem(floor.enemies[0]);gameTime=800;`);

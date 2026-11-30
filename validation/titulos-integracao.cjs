@@ -27,7 +27,7 @@ async function main() {
   const statKeys=["health","energy","maxHealth","maxEnergy","armor","strength","stamina","willpower","intellect","fireResistance","iceResistance","poisonResistance","lightningResistance"];
   const titles=run("titleCatalog.filter(title=>title.available).map(title=>title.id)");
   let originChecks=0;
-  for(const race of ["human","goblin","skeleton","draconic"])for(const job of ["adventurer","guardian","elementalist","alchemist"])for(const title of titles) {
+  for(const race of races.map(option=>option.value))for(const job of classes.map(option=>option.value))for(const title of titles) {
     const modifiers=run(`getTitleDefinition('${title}').effects.stats??{}`);
     const expected=run(`initialCharacterStats('${race}','${job}')`);
     for(const [stat,value]of Object.entries(modifiers))if(stat!=="maxHealth"&&stat!=="maxEnergy")expected[stat]+=value;
@@ -54,7 +54,7 @@ async function main() {
   const ring=equipment.find(button=>button.dataset.equipment==="ring");drag(bag.find(button=>button.children.length),ring);
   assert.equal(run("player.stamina"),titleVigor+1);assert.equal(run("player.maxHealth"),titleLife+15);
   drag(ring,elements.get("sell-dropzone"));inventory.close();assert.equal(run("player.stamina"),titleVigor);assert.equal(run("player.maxHealth"),titleLife);
-  run("gainExperience(100)");elements.get("level-up-stamina").dispatch("click");elements.get("level-up-stamina").dispatch("click");
+  run("gainExperience(experiencePerLevel)");elements.get("level-up-stamina").dispatch("click");elements.get("level-up-stamina").dispatch("click");
   assert.equal(run("player.maxHealth"),titleLife+20);assert.equal(run("player.stamina"),titleVigor+2);
   const maximum=run("player.maxHealth"),vigor=run("player.stamina");
   run("player.health=10;regenerationElapsedMs=0;regenerateResources(10000)");approx(run("player.health"),10+maximum*.05*(vigor/100)**.2*10);
@@ -103,7 +103,7 @@ async function main() {
   assert.equal(run("player.armor"),12,"A new title replaces the prior choice instead of stacking");
   run("finishRun()");assert.equal(run("createTitleProgress().getProfile().selectedTitle"),"reforcado");
   console.log(JSON.stringify({result:"passed",originChecks,actualHeroTitles:30,skillChecks,
-    cases:"Completed-only profile writes, one reward per actual death, locked/live selection guards, 16 origins × 30 titles, hero snapshots, equipment/levels/regeneration/floors, every damaging skill and weapon component, incoming damage preserved, title replacement and reload",
+    cases:"Completed-only profile writes, one reward per actual death, locked/live selection guards, all origins × 30 titles, hero snapshots, equipment/levels/regeneration/floors, every damaging skill and weapon component, incoming damage preserved, title replacement and reload",
     limitation:"Backend simulation; the title grid and tooltip are covered separately by titulos-visuais.cjs"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

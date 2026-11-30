@@ -29,11 +29,12 @@ async function main() {
   run("enterFloor(1)");points(100,0,0,"A repeated/lower floor does not duplicate or remove advancement points");
   run("enterFloor(3)");points(200,0,0);
 
-  fresh();defeat();points(0,10,0);assert.equal(run("player.xp"),10);
+  fresh();defeat();points(0,10,0);assert.equal(run("player.xp"),run("scoreEnemy.experienceReward"));
   assert.equal(run("floor.drops.length"),0,"A kill scores even when it drops nothing");
   run("dropEnemyItem(scoreEnemy)");points(0,10,0);
   run("enterFloor(5);dropEnemyItem(scoreEnemy)");points(400,10,0);
-  defeat();points(400,60,0);assert.equal(run("player.xp"),20,"Score depth multiplier does not change XP");
+  const xpBeforeSecond=run("player.xp");
+  defeat();points(400,60,0);assert.equal(run("player.xp"),xpBeforeSecond+run("scoreEnemy.experienceReward"),"Score and relative XP use independent rewards");
   run("enterFloor(20)");points(1900,60,0,"Old kills retain the depth where they happened");
 
   fresh();run("inventoryView.addItem(gameItems.curvedSabre)");points(0,0,0,"Unsold items do not award sale points");

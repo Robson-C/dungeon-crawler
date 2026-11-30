@@ -13,7 +13,7 @@ async function main() {
   assert.equal(itemName(weaponSlot),"Espada de guarda reta");
 
   // Test-only fixtures use the inventory API; no grant controls ship in the game.
-  assert.equal(run("itemCatalog.length"),65);
+  assert.equal(run("itemCatalog.length"),75);
   assert(run("inventoryView.addItem(createItemInstance(itemCatalog.find(item=>item.name==='Peitoral de placas')))"));
   assert.equal(itemName(bag[0]),"Peitoral de placas");
   drag(bag[0],equipment.find(slot=>slot.dataset.equipment==="armor"));

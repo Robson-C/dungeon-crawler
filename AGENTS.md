@@ -20,7 +20,7 @@ O usuário autorizou em 27/11/2026 três conversas no mesmo projeto e repositór
 
 ## Git
 
-- Usar branches codex/ distintas. O checkout de referência e cada conversa têm branches próprias.
+- A Principal permanece na branch master por determinação explícita do usuário em 30/11/2026. Essa exceção substitui somente sua branch anterior de trabalho; Frentes 2 e 3 continuam em branches codex/ distintas, e o checkout de referência permanece separado. Manter a Principal na master não autoriza commit ou push automaticamente.
 - O usuário autorizou um commit exclusivamente local da base atual para iniciar as três frentes. Isso não autoriza push ou publicação de trabalho futuro.
 - Não executar merges, rebase, reset destrutivo, limpeza de arquivos ou troca de branch nas outras worktrees por iniciativa própria. Integração de funcionalidade e publicação exigem escopo próprio aprovado pelo usuário.
 - Enviar ao remoto somente uma versão completa, revista e validada dentro do fluxo de aprovação já existente.

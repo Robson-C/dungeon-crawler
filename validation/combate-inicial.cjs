@@ -112,7 +112,7 @@ async function main() {
     assert.equal(health, 0);
     assert.equal(hits, Math.ceil(40 / ((strength + 1 + Math.floor(roll*5)) * 6/7)));
     assert(playerHealth > 0);
-    assert.equal(run("player.xp"), 10);
+    assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"));
     duels.push({ strength, weaponDamage:1+Math.floor(roll*5), hits, enemyHits:attacks,
       seconds: (time-10)/1000, health:playerHealth });
   }

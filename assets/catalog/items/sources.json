@@ -105,6 +105,76 @@
     "detailSource": "assets/catalog/detail-cutelo-do-alquimista.webp"
   },
   {
+    "id": "peixe-parrudo",
+    "icon": "assets/items/peixe-parrudo.png",
+    "sha256": "337a1ccbf5ad5982de679e42c56a9e59eae502102c0447155bd5072c811be3b4",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-peixe-parrudo.webp"
+  },
+  {
+    "id": "cenoura-gigante",
+    "icon": "assets/items/cenoura-gigante.png",
+    "sha256": "4655b9ee8beabc7ca83e0f7d323b3526c7a6d0662ba0bc67f51500ab3ecd9048",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-cenoura-gigante.webp"
+  },
+  {
+    "id": "pa-de-coveiro",
+    "icon": "assets/items/pa-de-coveiro.png",
+    "sha256": "d30a24528adb826d774ae8ca2cc039ba8e754c53397c04725f399421cbc1c1e6",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-pa-de-coveiro.webp"
+  },
+  {
+    "id": "frigideira-de-ferro",
+    "icon": "assets/items/frigideira-de-ferro.png",
+    "sha256": "621f2ef2a09b59afb0fbd3f1d1b483d4b64f564331f7e623a4aed0c215a775da",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-frigideira-de-ferro.webp"
+  },
+  {
+    "id": "ancora-partida",
+    "icon": "assets/items/ancora-partida.png",
+    "sha256": "587b002aa05d60d23286e3e27a18051e8fb3b9bdcd5f0746860fc6149dd4749e",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-ancora-partida.webp"
+  },
+  {
+    "id": "espada-montante",
+    "icon": "assets/items/espada-montante.png",
+    "sha256": "e35dfd5aa0e49bf1ea9276992b68c11843d4b77af4657374460591c5ecf416ce",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-espada-montante.webp"
+  },
+  {
+    "id": "machado-de-batalha",
+    "icon": "assets/items/machado-de-batalha.png",
+    "sha256": "4f21aec4db1de405c1c4175033b3967f7325d5eb19dfb0478acebf9e6380bb77",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-machado-de-batalha.webp"
+  },
+  {
+    "id": "martelo-de-guerra",
+    "icon": "assets/items/martelo-de-guerra.png",
+    "sha256": "0b67e2219f15262dcabb4e9d517eee2565cf03c8e0e3d9008c0798bbe9fdf1c1",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-martelo-de-guerra.webp"
+  },
+  {
+    "id": "alabarda",
+    "icon": "assets/items/alabarda.png",
+    "sha256": "cd8067e733db65d6ffb865b8af8e2d4b3116907e1f3c7f7d73c6320096ee2a4e",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-alabarda.webp"
+  },
+  {
+    "id": "florete",
+    "icon": "assets/items/florete.png",
+    "sha256": "9e2edcc696a82c19cdc09a4772b5f287fa8d82ef07583dfc898d8099fbe212b5",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-florete.webp"
+  },
+  {
     "id": "elmo-com-viseira",
     "icon": "assets/items/elmo-com-viseira.webp",
     "sha256": "1df4ad3a115e1c6ad77c685ac6f9cb9144c82e0f0127649b31c39c7a13467386",

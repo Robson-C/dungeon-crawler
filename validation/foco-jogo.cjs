@@ -31,7 +31,7 @@ async function main(){
   document.hidden=false;document.dispatch("visibilitychange");run("frame(90001)");assert.equal(state(),beforeHide);
   run("frame(90201)");assert.equal(run("gameTime"),500);near(run("player.health"),20+pulse);
 
-  fresh();run("frame(0);frame(300);gainExperience(100)");elements.get("level-up-strength").dispatch("click");
+  fresh();run("frame(0);frame(300);gainExperience(experiencePerLevel)");elements.get("level-up-strength").dispatch("click");
   window.dispatch("blur");run("frame(90000)");window.dispatch("focus");run("frame(180000)");
   assert.equal(run("gameTime"),300);assert(elements.get("level-up").open,"Returning focus cannot dismiss a remaining level point");
   elements.get("level-up-strength").dispatch("click");run("frame(180050);frame(180100)");assert.equal(run("gameTime"),350);

@@ -64,7 +64,8 @@ async function main() {
     const sorted = distances.filter(distance=>distance>=0).sort((a,b)=>a-b);
     const protectedDistance = sorted[Math.ceil(sorted.length*.25)-1];
     assert(distances[stair] > protectedDistance,"Hole is outside the protected quarter near spawn");
-    assert(floor.enemies.length>=8&&floor.enemies.length<=15);
+    assert(floor.enemies.filter(enemy=>!enemy.isBoss).length>=8&&floor.enemies.filter(enemy=>!enemy.isBoss).length<=15);
+    assert.equal(floor.enemies.filter(enemy=>enemy.isBoss).length,1);
     assert(floor.enemies.every(enemy=>tiles[run(`tileAt(${enemy.x},${enemy.y})`)]),"Enemies remain on floor");
     assert(floor.layoutStyle && floor.roomShapes.length>=3);
     styles.add(floor.layoutStyle);floor.roomShapes.forEach(shape=>shapes.add(shape));

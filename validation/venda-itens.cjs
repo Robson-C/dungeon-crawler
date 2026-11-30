@@ -136,7 +136,7 @@ async function main() {
   assert.equal(wallet(), Number.MAX_SAFE_INTEGER);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();
   fresh();slot = add();begin(slot);run("finishRun()");release();
   assert.equal(wallet(), 0);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();
-  fresh();slot = add();run("gainExperience(100)");begin(slot);assert(!highlighted());release();assert.equal(wallet(), 0);
+  fresh();slot = add();run("gainExperience(experiencePerLevel)");begin(slot);assert(!highlighted());release();assert.equal(wallet(), 0);
 
   // Currency persists inside the run and resets with the next run, including after a death.
   fresh();slot = add();drag(slot, sellArea);run("enterFloor(depth+1)");assert.equal(wallet(), 1);

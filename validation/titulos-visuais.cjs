@@ -161,7 +161,7 @@ async function main() {
   const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/titulos-30-sem-missoes-20261129"],{cwd:root,encoding:"utf8"}).trim();fs.mkdirSync(evidence,{recursive:true});
   fs.writeFileSync(path.join(evidence,"estados.png"),board.toBuffer("image/png"));fs.writeFileSync(path.join(evidence,"layout.json"),JSON.stringify(layouts,null,2));
   console.log(JSON.stringify({result:"passed",buttons:30,previewChecks,traitChecks,pcLayouts:layouts.map(value=>value.width),evidence,
-    cases:"5x6 grid, 30 score titles without mission reserves, reserved heading, centered traits, hidden locked names/effects/accessibility, disabled selection, unlocked effect-only hover/focus, unlock transition, edges/closing, unique/deselect selection, 16 origin previews, actual hero, completed reward/profile, exhaustion/failure message and PC font/space checks",
+    cases:"5x6 grid, 30 score titles without mission reserves, reserved heading, centered traits, hidden locked names/effects/accessibility, disabled selection, unlocked effect-only hover/focus, unlock transition, edges/closing, unique/deselect selection, all origin previews, actual hero, completed reward/profile, exhaustion/failure message and PC font/space checks",
     limitation:"DOM/events, font metrics and local Canvas; native browser layout remains unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

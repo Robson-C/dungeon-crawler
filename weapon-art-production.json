@@ -1,0 +1,407 @@
+{
+  "provider": "built-in image_gen",
+  "preview": "docs/armas-75/previa-aprovada.png",
+  "format": {
+    "width": 256,
+    "height": 160,
+    "defaultGrip": [
+      40,
+      80
+    ],
+    "perItemGrip": "weaponGrip in items.js",
+    "direction": "right"
+  },
+  "weapons": [
+    {
+      "id": "peixe-parrudo",
+      "name": "Peixe parrudo",
+      "description": "A hefty realistic silver-blue fish with a broad round head, detailed scales, open mouth and dark eye. Tail at LEFT, fish head to RIGHT. A fish held by its tail, not a fish-shaped sword. The narrow tail stem is the grip. Keep dorsal fins and rich silver-blue painterly highlights, no added handle.",
+      "source": "docs/armas-75/originais/peixe-parrudo.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Peixe parrudo' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A hefty realistic silver-blue fish with a broad round head, detailed scales, open mouth and dark eye. Tail at LEFT, fish head to RIGHT. A fish held by its tail, not a fish-shaped sword. The narrow tail stem is the grip. Keep dorsal fins and rich silver-blue painterly highlights, no added handle.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.205,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-4bed1220-f851-4613-9746-4d6c1755c083.png",
+      "icon": "assets/items/peixe-parrudo.png",
+      "weaponGrip": [
+        50.836,
+        81.491
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 46,
+          "top": 240,
+          "width": 1478,
+          "height": 524
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 36
+        }
+      },
+      "sourceSha256": "cdc6316bd3cbb8f02a90a66f8929cf9eb2dd993a13350ec00679345d3abd663f",
+      "spriteSha256": "337a1ccbf5ad5982de679e42c56a9e59eae502102c0447155bd5072c811be3b4"
+    },
+    {
+      "id": "cenoura-gigante",
+      "name": "Cenoura gigante",
+      "description": "A giant orange carrot, thick shoulder and SHORT green leafy crown at LEFT, pointed orange tip at RIGHT. Short root grooves and earthy natural texture, leafy crown compact, not a long bush. Grip at the thick left shoulder. No handle, no metal blade, clearly a carrot.",
+      "source": "docs/armas-75/originais/cenoura-gigante.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Cenoura gigante' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A giant orange carrot, thick shoulder and SHORT green leafy crown at LEFT, pointed orange tip at RIGHT. Short root grooves and earthy natural texture, leafy crown compact, not a long bush. Grip at the thick left shoulder. No handle, no metal blade, clearly a carrot.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.22,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-0b440635-4b99-440a-ae0a-016357a48cc6.png",
+      "icon": "assets/items/cenoura-gigante.png",
+      "weaponGrip": [
+        56.508,
+        81.294
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 29,
+          "top": 315,
+          "width": 1511,
+          "height": 370
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 49
+        }
+      },
+      "sourceSha256": "f2f41d5bf3d15f58c61d22b81498a1166025b7b292c9378dc592f33127499e20",
+      "spriteSha256": "4655b9ee8beabc7ca83e0f7d323b3526c7a6d0662ba0bc67f51500ab3ecd9048"
+    },
+    {
+      "id": "pa-de-coveiro",
+      "name": "Pá de coveiro",
+      "description": "A practical gravedigger digging shovel, aged short wood shaft, D grip at far LEFT, broad slightly pointed dark worn iron spade at RIGHT. Grip is the wooden shaft just beyond the D handle. The shaft is horizontal and the broad shovel blade symmetrical above and below axis, no skulls or spikes.",
+      "source": "docs/armas-75/originais/pa-de-coveiro.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Pá de coveiro' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A practical gravedigger digging shovel, aged short wood shaft, D grip at far LEFT, broad slightly pointed dark worn iron spade at RIGHT. Grip is the wooden shaft just beyond the D handle. The shaft is horizontal and the broad shovel blade symmetrical above and below axis, no skulls or spikes.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.1,
+        0.51
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5f0e9034-cfb8-4746-8b7f-114256b170e5.png",
+      "icon": "assets/items/pa-de-coveiro.png",
+      "weaponGrip": [
+        11.87,
+        80.614
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 115,
+          "top": 302,
+          "width": 1374,
+          "height": 401
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 44
+        }
+      },
+      "sourceSha256": "e71983696bdd6db8158c1c2e3fe77a00fb9052175e363897a12e6b66e02481bf",
+      "spriteSha256": "d30a24528adb826d774ae8ca2cc039ba8e754c53397c04725f399421cbc1c1e6"
+    },
+    {
+      "id": "frigideira-de-ferro",
+      "name": "Frigideira de ferro",
+      "description": "A recognizable round cast iron frying pan. Short narrow black handle at LEFT with a hanging hole, large round shallow black bowl at RIGHT, slightly perspective visible interior, scratches and worn silver rim. Handle axis exactly horizontal centered. No food, no flame.",
+      "source": "docs/armas-75/originais/frigideira-de-ferro.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Frigideira de ferro' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A recognizable round cast iron frying pan. Short narrow black handle at LEFT with a hanging hole, large round shallow black bowl at RIGHT, slightly perspective visible interior, scratches and worn silver rim. Handle axis exactly horizontal centered. No food, no flame.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.23,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-0fe76dc4-2a32-491d-be83-f8dc7fc572f7.png",
+      "icon": "assets/items/frigideira-de-ferro.png",
+      "weaponGrip": [
+        51.742,
+        82.157
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 97,
+          "top": 118,
+          "width": 1391,
+          "height": 756
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 12
+        }
+      },
+      "sourceSha256": "87df6556090f9cdd74efcc07b3e00821472969b2cd0d5675f9bd1f5cb2efb0e7",
+      "spriteSha256": "621f2ef2a09b59afb0fbd3f1d1b483d4b64f564331f7e623a4aed0c215a775da"
+    },
+    {
+      "id": "ancora-partida",
+      "name": "Âncora partida",
+      "description": "A compact weathered iron nautical anchor turned HORIZONTAL, metal ring at far LEFT, brown leather wrapped straight grip and shaft from left to right, forked two curved flukes at RIGHT, a small chipped end on ONE fluke. Restrained rust spots and steel highlights. Anchor, not an axe. A small crossbar near the ring. Fully visible.",
+      "source": "docs/armas-75/originais/ancora-partida.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Âncora partida' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A compact weathered iron nautical anchor turned HORIZONTAL, metal ring at far LEFT, brown leather wrapped straight grip and shaft from left to right, forked two curved flukes at RIGHT, a small chipped end on ONE fluke. Restrained rust spots and steel highlights. Anchor, not an axe. A small crossbar near the ring. Fully visible.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.35,
+        0.51
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-a78fb473-a829-4497-886e-01d2c9cb776d.png",
+      "icon": "assets/items/ancora-partida.png",
+      "weaponGrip": [
+        88.297,
+        83.398
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 50,
+          "top": 149,
+          "width": 1486,
+          "height": 673
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 24
+        }
+      },
+      "sourceSha256": "217f6fea5a5f0be9693587dc5c07cf5e5dd2562823b48501db6783ce3357f351",
+      "spriteSha256": "587b002aa05d60d23286e3e27a18051e8fb3b9bdcd5f0746860fc6149dd4749e"
+    },
+    {
+      "id": "espada-montante",
+      "name": "Espada montante",
+      "description": "A traditional medieval steel greatsword in the approved concept: brown leather grip and metal pommel at LEFT, short plain cruciform guard, broad long double-edged pointed steel blade to RIGHT. Steel facets and subtle wear, no glowing effects.",
+      "source": "docs/armas-75/originais/espada-montante.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Espada montante' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A traditional medieval steel greatsword in the approved concept: brown leather grip and metal pommel at LEFT, short plain cruciform guard, broad long double-edged pointed steel blade to RIGHT. Steel facets and subtle wear, no glowing effects.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.2,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-f2775bba-9f21-4125-91a6-bccc93c99159.png",
+      "icon": "assets/items/espada-montante.png",
+      "weaponGrip": [
+        47.4,
+        80.916
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 61,
+          "top": 341,
+          "width": 1464,
+          "height": 329
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 52
+        }
+      },
+      "sourceSha256": "c86c6482da79b21bae203527a4b4b7589a85ff6d7b31a1fb80d002dc1e2b2296",
+      "spriteSha256": "e35dfd5aa0e49bf1ea9276992b68c11843d4b77af4657374460591c5ecf416ce"
+    },
+    {
+      "id": "machado-de-batalha",
+      "name": "Machado de batalha",
+      "description": "A traditional double-bit battleaxe: straight horizontal dark wood haft and leather wrapped grip at LEFT, two opposing curved steel axe blades at RIGHT, symmetric above and below horizontal shaft. Heavy weathered steel blades, clean bold silhouette.",
+      "source": "docs/armas-75/originais/machado-de-batalha.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Machado de batalha' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A traditional double-bit battleaxe: straight horizontal dark wood haft and leather wrapped grip at LEFT, two opposing curved steel axe blades at RIGHT, symmetric above and below horizontal shaft. Heavy weathered steel blades, clean bold silhouette.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.205,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-7a43ff4d-0372-4ea5-ae95-639919e0ba84.png",
+      "icon": "assets/items/machado-de-batalha.png",
+      "weaponGrip": [
+        46.953,
+        83.085
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 83,
+          "top": 116,
+          "width": 1398,
+          "height": 755
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 13
+        }
+      },
+      "sourceSha256": "93d3be8eb9f070cbd9afc151116a80b302859ef49cefbfa6491882fa359c7f1c",
+      "spriteSha256": "4f21aec4db1de405c1c4175033b3967f7325d5eb19dfb0478acebf9e6380bb77"
+    },
+    {
+      "id": "martelo-de-guerra",
+      "name": "Martelo de guerra",
+      "description": "Traditional warhammer: brown leather wrapped straight shaft with iron pommel at LEFT, compact dark steel head at RIGHT. Rectangular square striking face extends above the shaft and a short pointed rear pick extends below. Rich forged steel texture, plain functional medieval tool.",
+      "source": "docs/armas-75/originais/martelo-de-guerra.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Martelo de guerra' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: Traditional warhammer: brown leather wrapped straight shaft with iron pommel at LEFT, compact dark steel head at RIGHT. Rectangular square striking face extends above the shaft and a short pointed rear pick extends below. Rich forged steel texture, plain functional medieval tool.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.18,
+        0.49
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-d401135f-59f1-4dd4-8c99-4efeabe8b2fd.png",
+      "icon": "assets/items/martelo-de-guerra.png",
+      "weaponGrip": [
+        42.816,
+        73.012
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 59,
+          "top": 223,
+          "width": 1447,
+          "height": 602
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 28
+        }
+      },
+      "sourceSha256": "474c9883de896d17eb8c05974d23cd6ebcfda9e5a1e0a82c5e5d62712378edf4",
+      "spriteSha256": "0b67e2219f15262dcabb4e9d517eee2565cf03c8e0e3d9008c0798bbe9fdf1c1"
+    },
+    {
+      "id": "alabarda",
+      "name": "Alabarda",
+      "description": "Traditional medieval halberd: dark wooden straight horizontal long shaft gripped at LEFT, dark steel head at RIGHT, consisting of short spear point continuing RIGHT, curved axe blade above shaft and small hook below. Functional medieval polearm silhouette, no fantasy ornament.",
+      "source": "docs/armas-75/originais/alabarda.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Alabarda' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: Traditional medieval halberd: dark wooden straight horizontal long shaft gripped at LEFT, dark steel head at RIGHT, consisting of short spear point continuing RIGHT, curved axe blade above shaft and small hook below. Functional medieval polearm silhouette, no fantasy ornament.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.14,
+        0.515
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-e2ed4984-9b73-4efc-ad5e-652f3e3e1da6.png",
+      "icon": "assets/items/alabarda.png",
+      "weaponGrip": [
+        31.656,
+        88.19
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 58,
+          "top": 303,
+          "width": 1471,
+          "height": 319
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 53
+        }
+      },
+      "sourceSha256": "b007909ac9f673dd160fd37078e5ed69da1d9a8ca386e1ffc8a7853f7c8688dc",
+      "spriteSha256": "cd8067e733db65d6ffb865b8af8e2d4b3116907e1f3c7f7d73c6320096ee2a4e"
+    },
+    {
+      "id": "florete",
+      "name": "Florete",
+      "description": "A slender traditional rapier: brown leather grip and steel pommel at LEFT, rounded steel bowl guard near the grip, very thin straight steel blade pointing RIGHT. Delicate metallic highlights, elegant simple guard, no magic.",
+      "source": "docs/armas-75/originais/florete.png",
+      "prompt": "Use case: stylized-concept. Production asset for Chaos Crawl hand-painted 2D dungeon game, one isolated object on TRUE TRANSPARENT alpha. Reference image 1 is the approved concept board: preserve the design of 'Florete' from its large icon, do not include the hero or the board. Reference image 2 is an existing game sprite specifying orientation/painting/style. Create exactly ONE weapon: A slender traditional rapier: brown leather grip and steel pommel at LEFT, rounded steel bowl guard near the grip, very thin straight steel blade pointing RIGHT. Delicate metallic highlights, elegant simple guard, no magic.\nLayout: wide landscape 8:5 canvas. Weapon fully horizontal, main shaft axis on y=50%, grip around x=15%. Entire object fits within x=3%..96% and y=8%..92%. Side-on item sprite, natural painterly medieval RPG materials, rich readable silhouette, softly stylized cartoon matching existing reference. NOT coarse pixel art. The weapon alone, no hands, no character, no captions, no text, no labels, no frame, no ground, no cast shadow, no background checker pattern painted into alpha. No white or black matte. At final small size its identity must remain obvious. No duplicate items, no extra weapons. Keep grip near left and working end pointing RIGHT even though concept reference is diagonal. No animation frames.",
+      "grip": [
+        0.2,
+        0.51
+      ],
+      "generationSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-4424085f-40a8-4f97-8b43-ceb6656ed1fe.png",
+      "icon": "assets/items/florete.png",
+      "weaponGrip": [
+        45.252,
+        81.564
+      ],
+      "registration": {
+        "sourceSize": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 80,
+          "top": 343,
+          "width": 1426,
+          "height": 308
+        },
+        "output": [
+          256,
+          160
+        ],
+        "offset": {
+          "left": 4,
+          "top": 53
+        }
+      },
+      "sourceSha256": "0ba18e762d04f9268f63e2964f9316c4e8fca0a1ed6966c3ec8d5b3b36e50222",
+      "spriteSha256": "9e2edcc696a82c19cdc09a4772b5f287fa8d82ef07583dfc898d8099fbe212b5"
+    }
+  ],
+  "previewGenerationSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-0c5d-7eb1-8b44-cb6dd1510a96/exec-df364e33-2e1d-46ce-a190-adaac447bf73.png"
+}

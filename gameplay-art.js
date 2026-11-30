@@ -138,6 +138,13 @@ function createGameplayArt() {
     return characterSheets.get(key);
   }
 
+  function characterView(direction) {
+    // Nearest of eight visual directions; movement keeps its continuous angle.
+    const sector = ((Math.round(direction / (Math.PI / 4)) % 8) + 8) % 8;
+    const rows = [0, 3, 1, 3, 0, 4, 2, 4];
+    return { row: rows[sector], facing: sector >= 3 && sector <= 5 ? -1 : 1 };
+  }
+
   function enemyView(direction) {
     const octant = (Math.round(direction / (Math.PI / 4)) + 8) % 8;
     const rows = [0, 3, 1, 3, 0, 4, 2, 4];
@@ -991,11 +998,7 @@ function createGameplayArt() {
 
   function guardian(context, x, y, direction, moving, stride, flashing, blade, item = gameItems.shortSword) {
     if (!ready(guardianSheet) || !ready(guardianAttackBody)) return false;
-    const heading = Math.abs(direction);
-    const sign = heading > Math.PI / 2 ? -1 : 1;
-    let row = 0;
-    if (heading === Math.PI / 2) row = direction > 0 ? 1 : 2;
-    else if (heading > 0 && heading < Math.PI) row = direction > 0 ? 3 : 4;
+    const { row, facing: sign } = characterView(direction);
     const scale = 21 / 118;
     if (blade || !moving) {
       let pose = 3;
@@ -1014,11 +1017,7 @@ function createGameplayArt() {
 
   function adventurer(context, x, y, direction, moving, stride, flashing, blade, item = gameItems.shortSword) {
     if (!ready(adventurerSheet) || !ready(adventurerAttackBody)) return false;
-    const heading = Math.abs(direction);
-    const sign = heading > Math.PI / 2 ? -1 : 1;
-    let row = 0;
-    if (heading === Math.PI / 2) row = direction > 0 ? 1 : 2;
-    else if (heading > 0 && heading < Math.PI) row = direction > 0 ? 3 : 4;
+    const { row, facing: sign } = characterView(direction);
     const scale = 21 / 118;
     if (blade || !moving) {
       let pose = 3;
@@ -1045,8 +1044,60 @@ function createGameplayArt() {
     [[78,100],[88,102],[109,85],[115,83],[111,83],[87,83],[127,60],[130,60],[78,100]]
   ];
   const goblinFrontGrips = [[51,106],[62,91],[62,83],[65,89],[55,104],[63,91],[82,99],[115,80],[51,106]];
+  // Registered against the new demon artwork, whose shoulders and hands do
+  // not share the older races' atlas coordinates. Body/weapon scale is shared.
+  const demonGrips = [
+    [[78,100],[101,94],[103,91],[104,96],[99,98],[82,89],[124,75],[125,75],[78,100]],
+    [[63,101],[65,96],[65,91],[65,94],[64,102],[63,95],[62,101],[103,84],[63,101]],
+    [[109,109],[109,95],[109,91],[109,95],[109,95],[116,83],[127,75],[129,74],[109,109]],
+    [[71,103],[91,99],[94,92],[95,98],[86,104],[81,98],[122,84],[124,82],[71,103]],
+    [[79,103],[88,100],[104,90],[111,90],[105,91],[91,99],[129,75],[130,76],[79,103]]
+  ];
+  const vampireGrips = [
+    [[78,100],[101,94],[103,91],[104,96],[99,98],[82,89],[124,75],[125,75],[78,100]],
+    [[63,101],[65,96],[65,91],[65,94],[64,102],[63,95],[62,101],[103,84],[63,101]],
+    [[109,109],[109,95],[109,91],[109,95],[109,95],[116,83],[127,75],[129,74],[109,109]],
+    [[71,103],[91,99],[94,92],[95,98],[86,104],[81,98],[122,84],[124,82],[71,103]],
+    [[79,103],[88,100],[104,90],[111,90],[105,91],[91,99],[129,75],[130,76],[79,103]]
+  ];
+  const ghostGrips = [
+    [[78,100],[101,94],[103,91],[104,96],[99,98],[82,89],[124,75],[125,75],[78,100]],
+    [[63,101],[65,96],[65,91],[65,94],[64,102],[63,95],[62,101],[103,84],[63,101]],
+    [[109,109],[109,95],[109,91],[109,95],[109,95],[116,83],[127,75],[129,74],[109,109]],
+    [[71,103],[91,99],[94,92],[95,98],[86,104],[81,98],[122,84],[124,82],[71,103]],
+    [[79,103],[88,100],[104,90],[111,90],[105,91],[91,99],[129,75],[130,76],[79,103]]
+  ];
+  const ghostFrontContactGrips = {
+    adventurer: [62,96], guardian: [58,80], elementalist: [61,100], alchemist: [65,87]
+  };
   const characterAttackAngles = [
     [-55,0,35], [35,90,150], [-140,-95,-45], [-30,20,55], [-150,-35,10]
+  ];
+
+  // Whole-body Berserker drawings share their own hand registration, separate
+  // from the older class outfits. Mirrored views keep the same wielding hand.
+  const berserkerGrips = [
+    [[75,103],[102,95],[105,92],[105,97],[101,99],[83,93],[123,78],[124,77],[75,103]],
+    [[57,104],[61,94],[61,90],[61,94],[57,104],[61,96],[62,97],[104,84],[57,104]],
+    [[109,105],[109,94],[109,90],[109,94],[109,97],[116,85],[127,76],[128,76],[109,105]],
+    [[72,106],[93,100],[96,93],[97,99],[89,105],[80,100],[124,84],[126,83],[72,106]],
+    [[78,105],[91,103],[106,94],[112,93],[107,94],[89,102],[128,78],[129,79],[78,105]]
+  ];
+
+  const healerGrips = [
+    [[75,103],[102,95],[105,92],[105,97],[101,99],[83,93],[123,78],[124,77],[75,103]],
+    [[57,104],[61,94],[61,90],[61,94],[57,104],[61,96],[62,97],[104,84],[57,104]],
+    [[109,105],[109,94],[109,90],[109,94],[109,97],[116,85],[127,76],[128,76],[109,105]],
+    [[72,106],[93,100],[96,93],[97,99],[89,105],[80,100],[124,84],[126,83],[72,106]],
+    [[78,105],[91,103],[106,94],[112,93],[107,94],[89,102],[128,78],[129,79],[78,105]]
+  ];
+
+  const blacksmithGrips = [
+    [[75,103],[102,95],[105,92],[105,97],[101,99],[83,93],[123,78],[124,77],[75,103]],
+    [[57,104],[61,94],[61,90],[61,94],[57,104],[61,96],[62,97],[104,84],[57,104]],
+    [[109,105],[109,94],[109,90],[109,94],[109,97],[116,85],[127,76],[128,76],[109,105]],
+    [[72,106],[93,100],[96,93],[97,99],[89,105],[80,100],[124,84],[126,83],[72,106]],
+    [[78,105],[91,103],[106,94],[112,93],[107,94],[89,102],[128,78],[129,79],[78,105]]
   ];
 
   function character(context, x, y, race, characterClass, direction, moving, stride, flashing, blade, item) {
@@ -1058,10 +1109,8 @@ function createGameplayArt() {
     }
     const sheet = prepareCharacter(race, characterClass);
     if (!ready(sheet)) return false;
-    const heading = Math.abs(direction), sign = heading > Math.PI / 2 ? -1 : 1;
-    let row = 0, col = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
-    if (heading === Math.PI / 2) row = direction > 0 ? 1 : 2;
-    else if (heading > 0 && heading < Math.PI) row = direction > 0 ? 3 : 4;
+    const { row, facing: sign } = characterView(direction);
+    let col = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
     let angle = -Math.PI / 4;
     if (blade && blade.phase < .83) {
       const phase = blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2;
@@ -1069,7 +1118,13 @@ function createGameplayArt() {
       col = 5 + pose;
       angle = characterAttackAngles[row][pose] * Math.PI / 180;
     }
-    const [fistX, fistY] = race === "goblin" && row === 1 ? goblinFrontGrips[col] : characterGrips[row][col];
+    const [fistX, fistY] = characterClass === "blacksmith" ? blacksmithGrips[row][col] :
+      characterClass === "healer" ? healerGrips[row][col] :
+      characterClass === "berserker" ? berserkerGrips[row][col] : race === "ghost" ?
+      (row === 1 && col === 6 ? ghostFrontContactGrips[characterClass] : ghostGrips[row][col]) :
+      race === "vampire" ? vampireGrips[row][col] :
+      race === "demon" ? demonGrips[row][col] :
+      race === "goblin" && row === 1 ? goblinFrontGrips[col] : characterGrips[row][col];
     const frame = {x:col*160,y:row*144,w:160,h:144,anchorX:80,fistX,fistY,
       weaponAngle:angle,weaponBehind:row===2||row===4};
     drawEquippedPose(context,sheet,frame,21/118,132,x,y,sign,flashing,item);
@@ -1106,7 +1161,8 @@ function createGameplayArt() {
     context.scale(facing, 1);
     context.rotate(angle);
     const scale = 9.8 / 256;
-    context.drawImage(image, -40 * scale, -80 * scale, 256 * scale, 160 * scale);
+    const [gripX, gripY] = item.weaponGrip || [40, 80];
+    context.drawImage(image, -gripX * scale, -gripY * scale, 256 * scale, 160 * scale);
     context.restore();
     return true;
   }
@@ -1134,5 +1190,5 @@ function createGameplayArt() {
   }
 
   return { appearance, room, actor, weapon, run, directional, slash, guardian, adventurer,
-    character, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
+    character, characterView, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
 }

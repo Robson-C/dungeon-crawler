@@ -14,14 +14,20 @@ Os modificadores de raça e classe se somam na criação e no início de cada pa
 | Goblin | +2 Vigor | −1 Armadura |
 | Esqueleto | +2 Vontade | −1 Vigor |
 | Dracônico | +2 Força, +10 resistência a fogo | −2 Vontade |
+| Demônio | Pele de Ferro fixa; atributos raciais neutros provisórios | Balanceamento racial pendente |
+| Vampiro | +50% regeneração de vida; atributos raciais neutros provisórios | Balanceamento racial pendente |
+| Fantasma | Isca Ilusória fixa; atributos raciais neutros provisórios | Balanceamento racial pendente |
 | Aventureiro | +1 Força, +1 Vigor | −1 Vontade |
 | Guardião | +2 Armadura, +1 Vigor | −2 Intelecto |
 | Elementalista | +1 Vontade, +10 resistências a fogo, gelo e elétrica | −2 Força |
 | Alquimista | +1 Intelecto, +1 Vontade, +30 resistência a veneno | −2 Armadura |
+| Ferreiro | Sem modificadores ou habilidade fixa da classe nesta etapa; reforja futura | Sem penalidade adicional nesta etapa |
+| Curandeiro | Dobro da cura recebida de habilidades; Cura fixa; sem modificadores de atributos | Sem penalidade adicional nesta etapa |
+| Berserker | +1% de dano por 1% de Vida perdida; sem outros modificadores iniciais | Sem penalidade adicional nesta etapa |
 
 O Elementalista concentra seus bônus nas três resistências elementais. Os modificadores ficam em `raceDefinitions` e `classDefinitions`, em `game.js`. A evolução por nível está descrita na seção de XP abaixo.
 
-Dracônico também recebe Sopro de Fogo como habilidade fixa e Alquimista recebe Frasco Venenoso. A combinação recebe as duas, ocupando os slots 1 e 2. Os campos `fixedAbility` nas mesmas definições vinculam as habilidades às origens. A criação informa os nomes e a ficha lista seus ícones em Feitiços, com o nome ao passar o mouse.
+Dracônico recebe Sopro de Fogo como habilidade fixa, Demônio recebe Pele de Ferro, Fantasma recebe Isca Ilusória, Alquimista recebe Frasco Venenoso e Curandeiro recebe Cura. A habilidade da raça ocupa o primeiro slot e a da classe, quando presente, o seguinte. Os campos `fixedAbility` nas mesmas definições vinculam as habilidades às origens. A criação informa os nomes e a ficha lista seus ícones em Feitiços, com o nome ao passar o mouse. Vampiro não possui habilidade racial fixa; sua passiva não ocupa slot. Fantasma conserva colisão, dano e regeneração normais nesta etapa funcional.
 
 ## Padrão de tempo
 
@@ -33,6 +39,8 @@ Dracônico também recebe Sopro de Fogo como habilidade fixa e Alquimista recebe
 ## Recursos derivados e regeneração
 
 Vida máxima é dez vezes o Vigor efetivo, mais bônus diretos de Vida dos equipamentos; Energia máxima é dez vezes a Vontade efetiva, mais bônus diretos de Energia. Isso vale para herói e inimigos. Equipamentos com Vigor/Vontade também aumentam os máximos em dez por ponto, sem cura/recarga gratuita; remover ou vender limita somente o recurso que ultrapasse o novo máximo.
+
+Exceção explícita do chefe de andar: a Vida atual/máxima do perfil normal da família é multiplicada por dois depois do cálculo de atributos. O Vigor não muda; Energia e demais atributos permanecem normais. A regeneração percentual usa esse máximo ampliado, portanto a cura absoluta também dobra. Ver `CHEFE_DE_ANDAR.md`.
 
 Vida recuperada por segundo = Vida máxima × mínimo(0,05; 0,05 × (máximo(0, Vigor) / 100)^0,2). A taxa cresce mais rapidamente no início e chega ao teto de 5%/s no Vigor 100. Acima de 100, Vigor continua concedendo Vida máxima; a taxa percentual permanece 5% e a recuperação absoluta acompanha esse máximo.
 
@@ -49,6 +57,8 @@ Tempos contados em PC completos a partir de um acumulador zerado, sem dano receb
 
 Energia permanece inalterada: cada ponto de Vontade recupera 2% da Energia máxima em um período de 10s, ou 0,2% por segundo e 0,1% por PC. Vontade 10 recupera 2%/s; Vontade 20 recupera 4%/s, sem o teto novo de Vida.
 
+Vampiro multiplica por 1,5 a regeneração de Vida já calculada, usando `healthRegenerationMultiplier` de sua definição racial. O bônus vem depois do teto comum da taxa: no Vigor 100, 5%/s torna-se 7,5%/s. Não aumenta Vigor, máximo de Vida, Energia ou cura direta; não ocupa habilidade nem exige ativação. Vida recuperada continua limitada ao máximo, e mortos não regeneram. Os exemplos/tabela anteriores representam a taxa normal; para o Vampiro, aplicar 1,5 somente à parcela de Vida. Sem raça ou nas demais raças, o multiplicador é 1, preservando a regeneração dos inimigos atuais. Descrição visível: +50% regeneração de vida.
+
 Cada PC aplica Vida += Vida máxima × taxa de Vida por segundo × 0,5; Energia += Energia máxima × Vontade × 0,001. O atributo efetivo é consultado no pulso, inclusive após raça, classe, título, nível ou equipamento. Valores negativos são tratados como zero, recursos não ultrapassam seus máximos e uma barra cheia não armazena recuperação extra.
 
 A mesma função de regeneração atende herói e todos os monstros vivos, incluindo Vida e Energia, durante combate, movimento e com o inventário aberto. Não há barra de Energia inimiga. A Energia fica preparada para habilidades futuras, sem criar ataques novos. Ela não ocorre no menu, na criação ou após morte e não ressuscita quem chegou a zero. O tick é processado depois dos ataques inimigos do quadro, com verificação de que o personagem ainda está vivo. Uma troca de andar preserva a fração de tempo acumulada. Nova partida reinicia o contador.
@@ -60,9 +70,10 @@ Os valores reais preservam frações. Por correção posterior solicitada pelo u
 ## Ataques e habilidades
 
 - Ataque básico usa Força + sorteio inclusivo do dano físico da arma. Bônus de Força já equipados entram no atributo efetivo.
+- Berserker multiplica o dano bruto por `2 − limitar(Vida atual / Vida máxima, 0, 1)`, antes da Armadura/resistência e do mínimo de 1. Com Vida cheia não há bônus; com metade, +50%; com 10%, +90%. A consulta usa os recursos atuais a cada impacto, inclusive cortes atrasados, pulsos de veneno, orbes e quebra do gelo. Aplica-se também a cada componente elemental do equipamento, uma vez. Os títulos continuam multiplicando depois das defesas. Não multiplica cura, regeneração, Armadura de Pele de Ferro, custo, alcance ou velocidade. Atributos e frações internas ficam preservados; os valores visíveis continuam arredondados para baixo.
 - Habilidades físicas usam Força × multiplicador, sem somar arma ou bônus elementais. Golpe Duplo usa 100% por corte e Ataque Circular usa 150% por alvo.
 - Dano físico recebido = máximo(1, dano bruto × 30 / (30 + Armadura)). A Armadura não negativa define uma porcentagem própria: 5 = 14,29%; 10 = 25%; 20 = 40%; 30 = 50%; 40 = 57,14%. A mesma curva vale para herói e inimigos.
-- Habilidades mágicas usam Intelecto × multiplicador. Cada elemento é reduzido por sua resistência percentual, limitada entre 0 e 100, com mínimo de 1 após a redução. Orbes mantêm dano mágico sem resistência elemental específica.
+- Habilidades mágicas usam Intelecto × multiplicador. Cada elemento usa sua resistência em pontos percentuais, com teto de 100 e sem limite inferior: dano = máximo(1; dano bruto × (1 − mínimo(100; resistência)/100)). Resistência −10 recebe 110% do dano, −30 recebe 130% e −100 recebe 200%. A mesma regra vale para parcelas elementais dos equipamentos, pulsos de veneno e quebra da Prisão de Gelo; valores positivos mantêm a redução e o mínimo de 1 anteriores. Orbes mantêm dano mágico sem resistência elemental específica. Fraqueza elemental não altera Armadura física; a ficha e a criação exibem os valores negativos como inteiros arredondados para baixo, sem sinal de porcentagem.
 - Cada acerto ofensivo conectado, corte, orbe ou pulso tem mínimo calculado de 1. Erro, parede, alvo fora de alcance, elemento ausente, buffs e Isca não produzem dano artificial. A Vida continua limitada a zero e os números mostram somente a perda efetiva, arredondada para baixo.
 - Um ataque básico aplica uma parcela física e uma por elemento presente. Fontes do mesmo elemento, inclusive armas e acessórios, são agregadas antes da resistência e do mínimo. Parcelas distintas têm números separados: físico amarelo fosco, fogo vermelho, raio dourado, veneno verde e gelo azul. As etiquetas simultâneas ficam em linhas distintas. O feedback de dano recebido pelo jogador conserva o vermelho de perigo.
 
@@ -94,13 +105,17 @@ O parágrafo acima descreve a etapa original da Frente 2 e seu backup naquela wo
 
 ## XP e níveis
 
-Cada inimigo derrotado concede 10 XP. Ao alcançar 100 XP, o personagem sobe um nível e o XP excedente permanece para o próximo nível. A ficha do inventário mostra o progresso no formato XP atual/100. A recompensa é registrada uma única vez por inimigo, somente depois que sua Vida chega a zero.
+Cada nível exige 1.000 XP. Um inimigo do mesmo nível do herói concede um inteiro sorteado entre 70 e 130, inclusive, com chances iguais para os 61 valores e média de 100. Para cada nível acima do herói, multiplica-se a base por 1,20; para cada nível abaixo, divide-se por 1,20. Recompensa = limitar(arredondar para baixo(base × 1,20^(nível do inimigo − nível do herói)); 10; 300). O arredondamento final remove somente ruído numérico a menos de 1e−9 de uma fronteira inteira. Os limites finais de 10 e 300 equivalem a 1% e 30% do próximo nível. O cálculo usa o nível efetivo do inimigo e o do herói no momento de cada morte; se faltar nível em um objeto legado/teste, usa o andar atual. Não usa Vida, Armadura, família, tempo de combate ou pontuação como multiplicador adicional.
+
+A recompensa é registrada uma única vez por inimigo após sua Vida zerar, em experienceReward junto da resolução já protegida por dropRolled. Sorteio próprio por partida, derivado da seed e preservado entre andares, não consome Math.random dos drops, habilidades aleatórias dos itens ou títulos. Repetir a resolução de uma morte não consome outro sorteio nem concede XP. Na mesma seed e ordem de mortes/níveis, a sequência de XP é reproduzível; abrir uma nova partida reinicia essa sequência. Baús, coleta e escada continuam sem XP. As regras ficam em experienceRules, calculateEnemyExperience e nextExperienceRoll em game.js.
+
+Ao alcançar 1.000 XP, o personagem sobe um nível e preserva o excedente inteiro para o seguinte. A ficha usa XP atual/1000; a barra, sem contador numérico visível, acompanha o mesmo máximo e os valores acessíveis. Cada recompensa inteira é aplicada antes de resolver a morte seguinte, inclusive em um ataque de área que faça o herói subir de nível; o inimigo seguinte considera o nível já aumentado. gainExperience aceita somente valores finitos e arredonda para baixo a quantidade recebida. Essa quantização é exclusiva do XP: regeneração, custos e dano mantêm frações internas.
 
 Cada nível concede dois pontos livres. A tela mostra Força, Vigor, Vontade e Intelecto, seus valores atuais e um botão + por atributo. Cada clique gasta um ponto e acrescenta 1 imediatamente ao atributo escolhido; pode gastar ambos no mesmo atributo. Cada ponto em Vigor também acrescenta 10 à Vida atual e máxima; cada ponto em Vontade acrescenta 10 à Energia atual e máxima. Dois pontos nesses atributos concedem +20 ao recurso correspondente, preservando suas frações. Força e Intelecto afetam os danos físico e mágico já existentes; Vigor aumenta a porcentagem de regeneração de Vida até o teto de 5%/s; Vontade mantém a escala anterior de Energia. Armadura e resistências do herói continuam sem aumento automático; monstros seguem a progressão descrita abaixo.
 
 A partida fica pausada enquanto a tela de nível estiver aberta. O relógio de simulação, inimigos, ataques, efeitos, projéteis, regeneração e recargas ficam congelados. O acerto ou pulso que concede XP é concluído; as próximas etapas da simulação aguardam a escolha. Ao gastar o último ponto, o relógio real de referência é reiniciado para retomar sem acumular o tempo de pausa. Se vários níveis forem ganhos, todos os pontos se somam na mesma tela e a pausa continua até zerar o saldo. Esc não fecha a escolha. Inventário e seletor de habilidades mantêm o funcionamento em tempo real.
 
-O nível, XP e escolhas pertencem à partida e são reiniciados ao começar outro personagem. Ainda não existe XP pela escada ou por exploração. Com 8 a 15 inimigos por andar, a regra inicial produz 80 a 150 XP quando o jogador elimina todos, antes de qualquer ajuste de balanceamento.
+O nível, XP e escolhas pertencem à partida e são reiniciados ao começar outro personagem. Ainda não existe XP pela escada ou por exploração. A meta continua aproximadamente dez inimigos de mesmo nível por evolução. O número exato varia com o sorteio, o excedente e as diferenças de nível; matar inimigos acima concede mais, abaixo concede menos. A média de 100 XP por morte equivale a 10% da barra, sem garantir evolução exatamente na décima morte.
 
 ## Bônus de equipamentos
 
@@ -111,7 +126,7 @@ Os inimigos também possuem resistências elementais percentuais por família. E
 
 ## Progressão dos inimigos por andar
 
-As únicas bases editáveis estão em enemyBaseAttributes, com os quatro atributos, Armadura e resistências de cada família. enemyBaseStats é uma projeção derivada do nível 1; não cadastrar Vida ou Energia independentes. enemyStatsAtLevel cria a cópia completa no nível do andar, acrescentando nível - 1 em Força, Vigor, Vontade, Intelecto e Armadura. Depois calcula Vida = Vigor × 10 e Energia = Vontade × 10 e preenche os recursos. O andar 1 mantém as bases, sem um ponto adicional indevido.
+As únicas bases editáveis estão em enemyBaseAttributes, com os quatro atributos, Armadura e resistências de cada família. enemyBaseStats é uma projeção derivada do nível 1; não cadastrar Vida ou Energia independentes. enemyStatsAtLevel cria a cópia completa no nível do andar. Força, Vontade, Intelecto e Armadura mantêm o acréscimo nível − 1. Vigor usa somente floor(nível/2): +1 nos andares 2, 4, 6 e seguintes, sem aumento nos ímpares. Depois calcula Vida = Vigor × 10 e Energia = Vontade × 10 e preenche os recursos. O andar 1 mantém as bases, sem um ponto adicional indevido. Bônus futuros de variantes continuam somados depois desse crescimento, sem modificar a base da família. O cálculo não para no andar 50: esta fórmula continua nos andares seguintes, mas isso não significa que o modo infinito esteja balanceado.
 
 | Família | Força | Vigor | Vontade | Intelecto | Armadura | Vida | Energia |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -121,8 +136,17 @@ As únicas bases editáveis estão em enemyBaseAttributes, com os quatro atribut
 | Carapaça | 24 | 5 | 1 | 1 | 6 | 50 | 10 |
 | Armadura possuída | 30 | 7 | 2 | 3 | 7 | 70 | 20 |
 
-Todos esses atributos e máximos são inteiros. Dano e regeneração mantêm frações internas. As famílias mais tardias recebem crescimento desde o nível 1, portanto a primeira Carapaça no andar 5 tem Vigor 9, Vida 90, Força 28 e Armadura 10. Esqueleto no andar 10 tem Vigor 13, Vida 130, Vontade 11, Energia 110, Força 36, Intelecto 11 e Armadura 14. Resistências não crescem com andar.
+Todos esses atributos e máximos são inteiros. Dano e regeneração mantêm frações internas. As famílias mais tardias recebem crescimento desde o nível 1, portanto a primeira Carapaça no andar 5 tem Vigor 7, Vida 70, Força 28 e Armadura 10. Esqueleto no andar 10 tem Vigor 9, Vida 90, Vontade 11, Energia 110, Força 36, Intelecto 11 e Armadura 14. Nos andares 15/30/50, o esqueleto passa de 180/330/530 de Vida na curva antiga para 110/190/290, preservando seus 40 de base. Resistências não crescem com andar. A fórmula de regeneração não mudou; recuperar menos Vida por segundo é consequência do Vigor e do máximo menores.
 
 A função aceita bônus aditivos dos cinco atributos para futuras evoluções sem alterar a base: crânio com +2 Vigor e +2 Intelecto gera +20 de Vida e mais poder mágico. Nenhuma variante ou magia inimiga nova foi criada nesta etapa. Os atuais continuam usando o ataque físico pela Força. Futuros danos elementais/habilidades devem usar os mesmos atributos e funções de dano do herói.
 
-Vida usa a curva com teto de 5%/s no Vigor 100 descrita acima, tanto para herói quanto para monstros. Energia conserva máximo × Vontade × 0,001 por PC. A antiga escala linear percentual de Vida foi substituída; não usá-la para novas famílias ou títulos. O jogador mantém dois pontos livres por nível e XP 10 por morte/100 por nível. A meta de cerca de um nível por andar depende da exploração: amostra de 1.000 andares deu 11,435 inimigos e 1,1435 nível por andar completamente limpo.
+Vida usa a curva com teto de 5%/s no Vigor 100 descrita acima, tanto para herói quanto para monstros. Energia conserva máximo × Vontade × 0,001 por PC. A antiga escala linear percentual de Vida foi substituída; não usá-la para novas famílias ou títulos. O jogador mantém dois pontos livres por nível e usa XP relativo com 1.000 por nível, conforme a seção de XP. A amostra antiga de 1.000 andares encontrou 11,435 inimigos por andar; o valor anterior de 1,1435 nível por andar pressupunha XP fixo e não descreve a curva relativa atual. O Vigor dos monstros agora cresce nos pares, conforme esta seção. Comparação e direção futura até o andar 50 e além em BALANCEAMENTO_ATE_50_E_INFINITO.md; nenhuma outra curva de status ou conteúdo infinito foi aplicada por essa documentação.
+
+## Cura direta e Curandeiro
+
+Cura é instantânea no próprio herói, sem mira: 100% do Intelecto, 20 Energia e recarga compartilhada de 6s. receiveAbilityHealing aplica o dobro somente para a classe Curandeiro e limita o resultado à Vida máxima; não revive. Vida cheia não gasta Energia nem inicia recarga. Frações ficam internas; potência visível é arredondada para baixo. Não passa por Armadura/resistências nem recebe bônus de dano do Berserker ou títulos ofensivos. Aumentar o Intelecto por item/título/nível atualiza a potência normalmente.
+
+O bônus é de cura recebida de habilidades, separado da regeneração por Vigor. Vampiro Curandeiro conserva +50% regeneração natural e recebe o dobro da cura direta; o bônus racial não multiplica essa cura outra vez. Cura usa o mesmo sorteio já existente de habilidades em itens: a chance de um item receber habilidade permanece em 20%, e as onze habilidades têm chances iguais nesse sorteio. Sem alterar atributos/raridade/status/categoria do item.
+
+
+Ferreiro, etapa 1 (30/11/2026): selecionável com as sete raças, mantendo seus atributos e características raciais. Não recebe multiplicador de dano/cura/regeneração, habilidade fixa de classe ou alteração de itens nesta etapa. As habilidades continuam vindo da raça e dos equipamentos. A característica de reforja está indicada como futura, sem dados, sacrifício ou ressorteio ativos.

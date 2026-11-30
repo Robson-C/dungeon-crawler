@@ -29,8 +29,8 @@ async function main() {
   for(const [depth,allowed] of Object.entries(expectedPool)){
     assert.equal(JSON.stringify(run("enemyPoolFor("+depth+").entries.map(entry=>entry.id)")),JSON.stringify(allowed));
     const sampled=new Set();
-    for(let seed=0;seed<256;seed++) for(let index=0;index<10;index++) sampled.add(run("enemyFamilyAt("+seed+","+depth+","+index+")"));
-    assert.equal(JSON.stringify([...sampled].sort()),JSON.stringify([...allowed].sort()),"Pool reaches every family by depth "+depth);
+    for(let seed=0;seed<256;seed++) for(let index=0;index<10;index++) sampled.add(run("enemyTypeAt("+seed+","+depth+","+index+")"));
+    assert.equal(JSON.stringify([...sampled].sort()),JSON.stringify([...allowed].sort()),"Pool reaches every type by depth "+depth);
   }
   let sourceFrames=0,draws=0;
   for(const [id,definition] of Object.entries(definitions)) {
@@ -79,7 +79,7 @@ async function main() {
   assert.equal(run("fallbackArt.enemy(ctx,fallbackEnemy,0)"),false);
   loaded.set(definitions.rat.image,missing);
 
-  // Generated enemies use the family profile while keeping the seeded count and layout.
+  // Generated enemies use the type profile while keeping the seeded count and layout.
   const seen=new Set();
   const expectedProfiles={
     skeleton:[40,27,5,0,25,50,0],slime:[70,21,2,25,0,75,0],rat:[30,23,1,0,0,25,0],
@@ -87,12 +87,14 @@ async function main() {
   };
   for(let seed=0;seed<100;seed++) {
     run(`globalThis.actualFloor=generateFloor(${seed},${seed%12+1});`);
-    assert(run("actualFloor.enemies.length")>=8&&run("actualFloor.enemies.length")<=15);
+    assert(run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")>=8&&run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")<=15);
+    assert.equal(run("actualFloor.enemies.filter(enemy=>enemy.isBoss).length"),1);
     for(const enemy of run("actualFloor.enemies")) {
       const expected=expectedProfiles[enemy.type];assert(expected);
       const growth=seed%12;assert.equal(enemy.level,growth+1);
-      assert.equal(enemy.health,expected[0]+growth*10);assert.equal(enemy.maxHealth,expected[0]+growth*10);
-      assert.equal(enemy.health,enemy.stamina*10);assert.equal(enemy.energy,enemy.willpower*10);
+      const health=(expected[0]+Math.floor((growth+1)/2)*10)*(enemy.isBoss?2:1);
+      assert.equal(enemy.health,health);assert.equal(enemy.maxHealth,health);
+      assert.equal(enemy.health,enemy.stamina*10*(enemy.isBoss?2:1));assert.equal(enemy.energy,enemy.willpower*10);
       assert.equal(enemy.strength,expected[1]+growth);assert.equal(enemy.armor,expected[2]+growth);
       assert.equal(enemy.fireResistance,expected[3]);assert.equal(enemy.iceResistance,expected[4]);
       assert.equal(enemy.poisonResistance,expected[5]);assert.equal(enemy.lightningResistance,expected[6]);
@@ -153,12 +155,12 @@ async function main() {
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);`);
     assert.equal(run("floor.enemies[0].health"),0,id+" receives sword damage");
   }
-  // Real frame loop includes all five families without repeating source updates.
+  // Real frame loop includes all five available types without repeating source updates.
   run(`player.x=400;player.y=240;player.finished=false;player.health=100;floor.tiles.fill(1);clearSwings();
-    floor.enemies=enemyFamilies.map((type,i)=>({...enemySpawn,type,x:350+i*22,y:270,stride:0}));
+    floor.enemies=availableEnemyTypes.map((type,i)=>({...enemySpawn,type,x:350+i*22,y:270,stride:0}));
     floor.stairs={left:800,right:830,top:400,bottom:430};gameTime=0;previous=null;clearPlayerOrder();frame(0);frame(50);`);
   assert.equal(run("floor.enemies.length"),5);
-  const result={result:"passed",sourceFrames,draws,seedComparisons:100,directions:8,families:5,
+  const result={result:"passed",sourceFrames,draws,seedComparisons:100,directions:8,types:5,
     cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, seeded pool/count and all five approved combat profiles",
     limitation:"Local Canvas/DOM tests; browser visual verification pending"};
   fs.writeFileSync(path.join(root,"docs/inimigos/validacao-animacoes.json"),JSON.stringify(result,null,2)+"\n");

@@ -1,8 +1,8 @@
 "use strict";
 
-// Weapon art uses a 256 × 160 canvas, with the grip centered at (40, 80)
-// and the blade pointing right. Keeping that registration lets new drawings
-// share every character pose and the existing attack rules.
+// Weapon art uses a 256 × 160 canvas, pointing right. The default grip is (40, 80).
+// Optional weaponGrip metadata registers irregular handles/tails without changing
+// the shared animation, canvas scale, damage or attack range.
 const gameItems = {
   shortSword: {
     id: "short-sword",
@@ -156,6 +156,156 @@ const gameItems = {
     },
     "icon": "assets/items/cutelo-do-alquimista.png",
     "weaponSprite": "assets/items/cutelo-do-alquimista.png"
+  },
+  "peixe-parrudo": {
+    "id": "peixe-parrudo",
+    "category": "weapon",
+    "name": "Peixe parrudo",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/peixe-parrudo.png",
+    "weaponSprite": "assets/items/peixe-parrudo.png",
+    "weaponGrip": [
+      50.836,
+      81.491
+    ]
+  },
+  "cenoura-gigante": {
+    "id": "cenoura-gigante",
+    "category": "weapon",
+    "name": "Cenoura gigante",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/cenoura-gigante.png",
+    "weaponSprite": "assets/items/cenoura-gigante.png",
+    "weaponGrip": [
+      56.508,
+      81.294
+    ]
+  },
+  "pa-de-coveiro": {
+    "id": "pa-de-coveiro",
+    "category": "weapon",
+    "name": "Pá de coveiro",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/pa-de-coveiro.png",
+    "weaponSprite": "assets/items/pa-de-coveiro.png",
+    "weaponGrip": [
+      11.87,
+      80.614
+    ]
+  },
+  "frigideira-de-ferro": {
+    "id": "frigideira-de-ferro",
+    "category": "weapon",
+    "name": "Frigideira de ferro",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/frigideira-de-ferro.png",
+    "weaponSprite": "assets/items/frigideira-de-ferro.png",
+    "weaponGrip": [
+      51.742,
+      82.157
+    ]
+  },
+  "ancora-partida": {
+    "id": "ancora-partida",
+    "category": "weapon",
+    "name": "Âncora partida",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/ancora-partida.png",
+    "weaponSprite": "assets/items/ancora-partida.png",
+    "weaponGrip": [
+      88.297,
+      83.398
+    ]
+  },
+  "espada-montante": {
+    "id": "espada-montante",
+    "category": "weapon",
+    "name": "Espada montante",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/espada-montante.png",
+    "weaponSprite": "assets/items/espada-montante.png",
+    "weaponGrip": [
+      47.4,
+      80.916
+    ]
+  },
+  "machado-de-batalha": {
+    "id": "machado-de-batalha",
+    "category": "weapon",
+    "name": "Machado de batalha",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/machado-de-batalha.png",
+    "weaponSprite": "assets/items/machado-de-batalha.png",
+    "weaponGrip": [
+      46.953,
+      83.085
+    ]
+  },
+  "martelo-de-guerra": {
+    "id": "martelo-de-guerra",
+    "category": "weapon",
+    "name": "Martelo de guerra",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/martelo-de-guerra.png",
+    "weaponSprite": "assets/items/martelo-de-guerra.png",
+    "weaponGrip": [
+      42.816,
+      73.012
+    ]
+  },
+  "alabarda": {
+    "id": "alabarda",
+    "category": "weapon",
+    "name": "Alabarda",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/alabarda.png",
+    "weaponSprite": "assets/items/alabarda.png",
+    "weaponGrip": [
+      31.656,
+      88.19
+    ]
+  },
+  "florete": {
+    "id": "florete",
+    "category": "weapon",
+    "name": "Florete",
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "icon": "assets/items/florete.png",
+    "weaponSprite": "assets/items/florete.png",
+    "weaponGrip": [
+      45.252,
+      81.564
+    ]
   }
 };
 

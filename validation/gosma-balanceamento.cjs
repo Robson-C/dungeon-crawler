@@ -40,7 +40,7 @@ async function main() {
     }
     const weaponDamage=1+Math.floor(roll*5),damage=(12+weaponDamage)*30/(30+profile.armor);
     assert.equal(health,0);assert.equal(hits,({skeleton:[4,4,3],slime:[7,6,5]})[type][[0,.5,.999999].indexOf(roll)],"Expected hits include live enemy regeneration");
-    assert(received>0);assert(playerHealth>0);assert.equal(run("player.xp"),10);
+    assert(received>0);assert(playerHealth>0);assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"));
     if(type==="slime")assert(hits>=5&&hits<=7,"The slime survives the initial sword instead of dying in one hit");
     duels.push({type,weaponDamage,hits,received,damagePerEnemyHit:expectedDamage,playerHealth,seconds:lastTime/1000});
   }

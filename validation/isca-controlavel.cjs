@@ -83,7 +83,7 @@ async function main() {
   elements.get("open-inventory").dispatch("click");
   const savedOrder = run("JSON.stringify(abilities.getDecoy().order)");right(208, 210);
   assert.equal(run("JSON.stringify(abilities.getDecoy().order)"), savedOrder);inventory.close();
-  run("gainExperience(100)");assert(elements.get("level-up").open);right(208, 210);
+  run("gainExperience(experiencePerLevel)");assert(elements.get("level-up").open);right(208, 210);
   assert.equal(run("JSON.stringify(abilities.getDecoy().order)"), savedOrder, "The level choice blocks new clone orders");
   elements.get("level-up-strength").dispatch("click");elements.get("level-up-intellect").dispatch("click");
   right(208, 210);assert.equal(run("abilities.getDecoy().order.target.y"), 210);
@@ -112,9 +112,9 @@ async function main() {
   fresh();cast();elements.get("reset").dispatch("click");assert.equal(run("abilities.getDecoy()"), null);
 
   // The clone is the exact existing body/weapon drawing composited at 50%, including overlapping parts.
-  const sheet = raster.createCanvas(960, 840), sheetInk = sheet.getContext("2d");
-  let poses = 0;
   const races = run("Object.keys(raceDefinitions)"), classes = run("Object.keys(classDefinitions)");
+  const sheet = raster.createCanvas(classes.length * 240, races.length * 210), sheetInk = sheet.getContext("2d");
+  let poses = 0;
   for (const [r, race] of races.entries()) for (const [c, characterClass] of classes.entries()) {
     for (const [mode, direction] of [[false, 0], [true, Math.PI / 4], [true, Math.PI], [true, -Math.PI / 2]]) {
       fresh(race, characterClass);cast(160, 160);

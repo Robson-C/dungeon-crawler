@@ -178,7 +178,7 @@ async function main() {
       globalThis.accessorySnapshot=JSON.stringify(generatedAccessory);
       Math.random=()=>{throw Error('Never reroll a resolved accessory');};
       dropEnemyItem(floor.enemies[0]);gameTime=0;previous=null;updateCamera();frame(0);`);
-    assert.equal(run("accessoryRolls.length"),0);assert.equal(run("player.xp"),10);
+    assert.equal(run("accessoryRolls.length"),0);assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"));
     const initialStats=run(playerStats),point=run("({x:floor.drops[0].x,y:floor.drops[0].y-2})");
     clickWorld(point.x,point.y);
     for(let time=50;time<=700;time+=50) run(`frame(${time})`);

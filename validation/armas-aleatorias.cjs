@@ -121,7 +121,7 @@ async function main() {
       }
     }
   }
-  assert.equal(appearances.size,65);
+  assert.equal(appearances.size,75);
   const first=weapon({count:.5,extras:[0]}),second=weapon({count:.5,extras:[0]});
   first.damage.max=999;first.extras[0].damage.max=999;first.extras.push({stat:"armor",value:999});
   assert.deepEqual(plain(second.damage),{min:1,max:5});
@@ -180,8 +180,9 @@ async function main() {
   assert.equal(tooltip.textContent,"Dano 1–5\nDano de fogo 1–1\nDano de fogo 1–1\nForça +1");
   assert.equal(tooltip.hidden,false);
   assert.equal(elements.get("item-tooltip").hidden,false);
-  assert.equal(elements.get("item-tooltip-ability-name").textContent,"Isca Ilusória");
-  assert.equal(elements.get("item-tooltip-ability-icon").src,"assets/abilities/decoy.webp");
+  const lastAbility=run("abilityCatalog.at(-1)");
+  assert.equal(elements.get("item-tooltip-ability-name").textContent,lastAbility.name);
+  assert.equal(elements.get("item-tooltip-ability-icon").src,`assets/abilities/${lastAbility.id}.webp`);
   assert.equal(elements.get("item-tooltip-ability").hidden,false);
   drag(bag[0],weaponSlot);
   assert(run("inventoryView.getEquipped('weapon')===generatedWeapon"),"Equip preserves item identity");

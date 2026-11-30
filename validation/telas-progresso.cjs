@@ -15,7 +15,7 @@ async function main(){
   assert(style.includes('url("assets/inventory-frame.png")'));
   assert(style.includes(".run-summary"));
 
-  run("gainExperience(100)");
+  run("gainExperience(experiencePerLevel)");
   assert(level.open,"Level-up panel opens at the threshold");
   assert.equal(elements.get("level-up-title").textContent,"Nível 2 alcançado");
   assert(elements.get("level-up-prompt").textContent.includes("pausada"));
@@ -45,7 +45,7 @@ async function main(){
   // Counters use the actual floor/death pipeline and remain idempotent.
   run("floor.enemies=[];enterFloor(3);globalThis.summaryEnemy={health:0,x:160,y:160};dropEnemyItem(summaryEnemy);dropEnemyItem(summaryEnemy)");
   assert.equal(run("runStats.maxDepth"),3);assert.equal(run("runStats.defeated"),1);
-  assert.equal(run("player.xp"),10);
+  assert.equal(run("player.xp"),run("summaryEnemy.experienceReward"));
   run("finishRun()");
   assert.equal(elements.get("end-depth").textContent,"03");
   assert.equal(elements.get("end-defeated").textContent,"1");

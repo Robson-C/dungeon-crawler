@@ -11,16 +11,22 @@ async function main() {
     human: {strength:1,intellect:1,stamina:-1},
     goblin: {stamina:2,armor:-1},
     skeleton: {willpower:2,stamina:-1},
-    draconic: {strength:2,fireResistance:10,willpower:-2}
+    draconic: {strength:2,fireResistance:10,willpower:-2},
+    demon: {},
+    vampire: {},
+    ghost: {}
   };
   const professional = {
     adventurer:{strength:1,stamina:1,willpower:-1},
     guardian:{armor:2,stamina:1,intellect:-2},
     elementalist:{willpower:1,strength:-2,fireResistance:10,iceResistance:10,lightningResistance:10},
-    alchemist:{intellect:1,willpower:1,poisonResistance:30,armor:-2}
+    alchemist:{intellect:1,willpower:1,poisonResistance:30,armor:-2},
+    berserker:{},
+    healer:{},
+    blacksmith:{}
   };
-  const names = {human:"Humano",goblin:"Goblin",skeleton:"Esqueleto",draconic:"Dracônico",
-    adventurer:"Aventureiro",guardian:"Guardião",elementalist:"Elementalista",alchemist:"Alquimista"};
+  const names = {human:"Humano",goblin:"Goblin",skeleton:"Esqueleto",draconic:"Dracônico",demon:"Demônio",vampire:"Vampiro",ghost:"Fantasma",
+    adventurer:"Aventureiro",guardian:"Guardião",elementalist:"Elementalista",alchemist:"Alquimista",berserker:"Berserker",healer:"Curandeiro",blacksmith:"Ferreiro"};
   const selected = list => list.find(option=>option.checked).value;
   const choose = (list,value) => list.forEach(option=>option.checked=option.value===value);
   let combinations = 0;
@@ -61,7 +67,10 @@ async function main() {
     assert(!Object.hasOwn(player,"magic"),"Energy is the actual player resource");
     const fixedSpellNames = [];
     if (race === "draconic") fixedSpellNames.push("Sopro de Fogo");
+    if (race === "demon") fixedSpellNames.push("Pele de Ferro");
+    if (race === "ghost") fixedSpellNames.push("Isca Ilusória");
     if (characterClass === "alchemist") fixedSpellNames.push("Frasco Venenoso");
+    if (characterClass === "healer") fixedSpellNames.push("Cura");
     assert.equal(JSON.stringify(player.spells),JSON.stringify(fixedSpellNames));
     assert.equal(elements.get("no-spells").hidden,fixedSpellNames.length>0);
     assert.equal(elements.get("race-trait-description").textContent.includes("Sopro de Fogo"),race==="draconic");
@@ -70,7 +79,7 @@ async function main() {
     assert.equal(player.xp,0);
     assert.equal(run("calculateDamage(player.strength,{damage:{min:1,max:1}},0)"),expected.strength+1);
     run("player.health=20;player.energy=20;regenerationElapsedMs=0;regenerateResources(10000)");
-    assert(Math.abs(run("player.health")-(20+expected.health*.05*(expected.stamina/100)**.2*10))<1e-8,
+    assert(Math.abs(run("player.health")-(20+expected.health*.05*(expected.stamina/100)**.2*10*(race==="vampire"?1.5:1)))<1e-8,
       "Starting Vigor determines regeneration for "+race+"/"+characterClass);
     assert(Math.abs(run("player.energy")-(20+expected.energy*expected.willpower*.02))<1e-8,
       "Starting Vontade determines regeneration for "+race+"/"+characterClass);
@@ -89,14 +98,14 @@ async function main() {
       elements.get(type+"-next").dispatch("click");
       const index=(i+1)%list.length;
       assert.equal(selected(list),list[index].value);
-      assert.equal(elements.get(type+"-neighbor-previous").textContent,names[list[(index+3)%4].value]);
-      assert.equal(elements.get(type+"-neighbor-next").textContent,names[list[(index+1)%4].value]);
+      assert.equal(elements.get(type+"-neighbor-previous").textContent,names[list[(index+list.length-1)%list.length].value]);
+      assert.equal(elements.get(type+"-neighbor-next").textContent,names[list[(index+1)%list.length].value]);
       assert.equal(list.filter(option=>option.checked).length,1);
     }
-    for (const roll of [0,.249999,.25,.499999,.5,.749999,.75,.999999]) {
+    for (const roll of Array.from({length:list.length},(_,index)=>[index/list.length,(index+1)/list.length-.000001]).flat()) {
       run(`Math.random=()=>${roll}`);
       elements.get(type+"-random").dispatch("click");
-      assert.equal(selected(list),list[Math.floor(roll*4)].value,"Dice uses all four equal intervals");
+      assert.equal(selected(list),list[Math.floor(roll*list.length)].value,"Dice uses every equal interval");
       assert.equal(selected(other),otherBefore,"Dice changes only its own row");
       assert.equal(elements.get(type+"-current").textContent,names[selected(list)]);
     }
@@ -109,8 +118,8 @@ async function main() {
     run(`showMenu();globalThis.entryRolls=[${a},${b}];globalThis.entryRollCount=0;
       Math.random=()=>{entryRollCount++;return entryRolls.shift();};`);
     elements.get("play").dispatch("click");
-    assert.equal(selected(races),races[Math.floor(a*4)].value);
-    assert.equal(selected(classes),classes[Math.floor(b*4)].value);
+    assert.equal(selected(races),races[Math.floor(a*races.length)].value);
+    assert.equal(selected(classes),classes[Math.floor(b*classes.length)].value);
     assert.equal(run("entryRollCount"),2);
     assert.equal(elements.get("menu").hidden,true);
     assert.equal(elements.get("character-create").hidden,false);
@@ -142,7 +151,7 @@ async function main() {
   assert(css.includes(".creation-stat-panel"));
   assert(css.includes(".creation-traits"));
   console.log(JSON.stringify({result:"passed",combinations,
-    cases:"All 16 approved race/class combinations, elemental resistance focus, preview and sheet/run consistency, actual damage and regeneration, selectors, restart and combat regression",
+    cases:"All 49 approved race/class combinations, preview and sheet/run consistency, actual damage and regeneration, selectors, restart and combat regression",
     limitation:"No browser layout or pointer hit-area verification"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

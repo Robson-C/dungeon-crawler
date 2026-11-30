@@ -60,7 +60,7 @@ async function main() {
     assert.equal(run("swing"),secondSwing);assert.equal(run("basicAttackReadyAt"),secondDeadline);
     for(let time=1000;time<=1800;time+=50)run(`frame(${time})`);
     assert.equal(run("floor.enemies[0].health"),0);assert.equal(run("playerOrder"),null);
-    assert.equal(run("player.xp"),10);assert.equal(run("player.energy"),100);
+    assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"));assert.equal(run("player.energy"),100);
     attackCases.push({close,starts,defeated:true});
   }
 
@@ -96,7 +96,7 @@ async function main() {
   // A real level choice remains a full pause even with a live inventory order.
   fresh();clickWorld(280,160);run("frame(50)");button.dispatch("click");
   const pausedOrder=run("playerOrder"),pauseX=run("player.x"),pauseTime=run("gameTime");
-  run("gainExperience(100)");assert(elements.get("level-up").open);assert(inventory.open);
+  run("gainExperience(experiencePerLevel)");assert(elements.get("level-up").open);assert(inventory.open);
   run("frame(5000)");assert.equal(run("gameTime"),pauseTime);assert.equal(run("player.x"),pauseX);
   elements.get("level-up-strength").dispatch("click");
   run("frame(7000)");assert.equal(run("player.x"),pauseX);assert(elements.get("level-up").open);

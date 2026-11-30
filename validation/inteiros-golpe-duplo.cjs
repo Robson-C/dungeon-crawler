@@ -4,6 +4,8 @@ const {setup}=require("./harness.cjs");
 async function main(){
   const {run,elements,stats,inventory,window,clickWorld,races,classes,equipAbility}=await setup();
   inventory.close();
+  // This suite checks input/state/numbers, not scenery. Keep actors and effects real.
+  run("drawRoom=()=>{};drawMinimap=()=>{}");
   run("globalThis.savedIntegerRandom=Math.random;Math.random=()=>0");
   function fresh(){
     inventory.close();
@@ -86,7 +88,7 @@ async function main(){
   for(const field of stats){
     if(field.dataset.stat==="energy")continue;
     const actual=run(`player[${JSON.stringify(field.dataset.stat)}]`);
-    if(field.dataset.stat==="xp")assert.equal(field.textContent,"3/100");
+    if(field.dataset.stat==="xp")assert.equal(field.textContent,"3/1000");
     else if(typeof actual==="number")assert.equal(String(field.textContent),String(Math.floor(actual)));
   }
   assert.equal(run("player.energy"),7.75);assert.equal(run("player.health"),73.75);
@@ -113,6 +115,6 @@ async function main(){
   run("raceDefinitions.human.modifiers=savedHumanModifiers;updateCharacter();Math.random=savedIntegerRandom");
   console.log(JSON.stringify({result:"passed",doubleClickCases,
     cases:"Repeated confirmation independent of click count or pointer jitter, delayed clicks, all slots, one cost/cooldown and two cuts, normal attack/move accepted, cleanup, floored sheet/creation, precise regeneration and combat retained",
-    limitation:"Local DOM/event and Canvas tests; no real browser interaction"},null,2));
+    limitation:"Local DOM/event and Canvas; scenery skipped in logical checks, actors/effects retained; no real browser interaction"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

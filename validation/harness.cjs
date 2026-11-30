@@ -133,8 +133,10 @@ const stats = [...html.matchAll(/data-stat="([^"]+)"/g)].map(([,name]) => {
   element.dataset.stat = name;
   return element;
 });
-const races = ["human","goblin","skeleton","draconic"].map(value => ({ value, checked: value === "human", labels: [{ textContent: value }] }));
-const classes = ["adventurer","guardian","elementalist","alchemist"].map(value => ({ value, checked: value === "adventurer", labels: [{ textContent: value }] }));
+const originOptions = name => [...html.matchAll(new RegExp(`<input type="radio" name="${name}" value="([^"]+)"([^>]*)>([^<]+)`, "g"))]
+  .map(([, value, attrs, label]) => ({ value, checked: /\bchecked\b/.test(attrs), labels: [{ textContent: label }] }));
+const races = originOptions("race");
+const classes = originOptions("class");
 const document = new Element();
 document.getElementById = id => elements.get(id);
 document.createElement = tag => new Element(tag);
@@ -172,7 +174,7 @@ async function setup({ profile = null } = {}) {
       loaded.set("assets/"+file.replaceAll("\\","/"), await raster.loadImage(path.join(root,"assets",file)));
     }
   }
-  for (const file of ["titles.js","title-view.js","items.js","inventory.js","enemy-art-data.js","gameplay-art.js","abilities.js","game.js","catalog.js"]) {
+  for (const file of ["titles.js","title-view.js","items.js","inventory.js","enemy-definitions.js","enemy-art-data.js","gameplay-art.js","abilities.js","chests.js","floor-boss.js","game.js","catalog.js"]) {
     run(fs.readFileSync(path.join(root,file),"utf8"));
   }
   elements.get("play").dispatch("click");

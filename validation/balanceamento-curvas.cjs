@@ -69,7 +69,7 @@ async function main(){
     }finally{physicalDamageAfterArmor=currentPhysical;healthRegenerationPerSecond=currentHealing;Math.random=random;}
     return results;
   })()`);
-  // A real mouse order/frame duel reproduces the reported ninth-floor physical matchup.
+  // A real mouse order/frame duel preserves the ninth-floor matchup with the reduced Vigor growth.
   run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};drawInventoryFigure=()=>{};drawHudPortrait=()=>{};abilities.draw=()=>{};abilities.drawGround=()=>{}");
   const actualDuels=[];
   for(const type of ["skeleton","beetle"]){
@@ -84,7 +84,7 @@ async function main(){
     for(;time<=15000&&run("floor.enemies[0].health>0&&player.health>0");time+=50)run(`frame(${time})`);
     run("addDamageNumber=curveRecordDamage");
     assert.equal(run("floor.enemies[0].health"),0);assert(run("player.health>0"));
-    const hits=run("curveHitCount");assert.equal(hits,type==="skeleton"?6:7);
+    const hits=run("curveHitCount");assert.equal(hits,type==="skeleton"?4:5);
     actualDuels.push({level:9,type,strength:28,hits,seconds:(time-50)/1000,health:run("player.health")});
   }
   assert.equal(comparisons.length,18);assert(comparisons.every(c=>c.before.hits>0&&c.after.hits>0));assert.equal(run("combatRules.armorScale"),30);

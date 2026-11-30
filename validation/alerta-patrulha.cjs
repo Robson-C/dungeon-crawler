@@ -132,7 +132,7 @@ async function main() {
   fresh();decide();const frozen=position();run("floor.enemies[0].prison={until:gameTime+1000,power:0}");
   step(time+500);assert.deepEqual(position(),frozen,"Frozen enemies cannot patrol");step(time+501);assert.notDeepEqual(position(),frozen);
   // Use real frame callbacks: level allocation freezes both motion and alert time.
-  run("alertEnemyFromDamage(floor.enemies[0],1,gameTime);gainExperience(100)");
+  run("alertEnemyFromDamage(floor.enemies[0],1,gameTime);gainExperience(experiencePerLevel)");
   const paused=run("JSON.stringify({enemy:floor.enemies[0],alert:enemyBehaviors.get(floor.enemies[0]).alertUntil,patrol:enemyBehaviors.get(floor.enemies[0]).patrol,time:gameTime})");
   run("frame(0);frame(60000)");
   assert.equal(run("JSON.stringify({enemy:floor.enemies[0],alert:enemyBehaviors.get(floor.enemies[0]).alertUntil,patrol:enemyBehaviors.get(floor.enemies[0]).patrol,time:gameTime})"),paused);

@@ -15,7 +15,7 @@ async function main() {
     for(const start of list) for(const [suffix,offset] of [["neighbor-previous",-1],["current",0],["neighbor-next",1]]) {
       list.forEach(option=>option.checked=option===start);
       run("updateCharacter()");
-      const index=list.indexOf(start),expected=list[(index+offset+4)%4].value;
+      const index=list.indexOf(start),expected=list[(index+offset+list.length)%list.length].value;
       const button=elements.get(type+"-"+suffix);
       const visibleName=button.textContent;
       button.dispatch("click",{detail:clicks%2});

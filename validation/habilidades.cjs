@@ -4,8 +4,13 @@ const fs=require("node:fs"),path=require("node:path");
 const {setup}=require("./harness.cjs");
 async function main(){
  const {run,elements,window,clickWorld,raster,equipAbility}=await setup();
+ // Avoid repainting terrain during state/command checks; restore it for all eleven visual scenes.
+ run("globalThis.skillValidationDrawRoom=drawRoom;globalThis.skillValidationDrawMinimap=drawMinimap;drawRoom=()=>{};drawMinimap=()=>{}");
  const room=elements.get("room"),choices=elements.get("ability-choices"),bar=elements.get("ability-slots");
- assert.equal(choices.children.length,10);assert.equal(bar.children.length,5);
+ assert.equal(choices.children.length,11);assert.equal(bar.children.length,5);
+ // The timeline scenarios assert game state, not scenery pixels. Avoid retaining
+ // repeated native terrain snapshots in Node/Canvas; restore the real painter
+ // for the explicit visual checks below. Physics, combat and frame timing run normally.
  const fresh=()=>run(`abilities.reset();floor.tiles.fill(1);floor.enemies=[];gameTime=0;previous=null;
   Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:20,intellect:10,stamina:0,willpower:0,armor:10,finished:false});
   floor.stairs={left:800,right:830,top:400,bottom:430};game.hidden=false;inventory.close();clearSwings();clearPlayerOrder();doubleUntil=0;regenerationElapsedMs=0;floor.drops=[];updateCamera();`);
@@ -165,12 +170,13 @@ async function main(){
    const icon=await raster.loadImage(filename);assert.equal(icon.width,128);assert.equal(icon.height,128);
  }
  // Render every ability effect and targeting shape through the real Canvas.
- const output=raster.createCanvas(1000,400),ink=output.getContext("2d");let draws=0;
- for(const [index,id]of ["double","hook","circle","iron","fire","poison","ice","chain","orbs","decoy"].entries()){
-   fresh();enemies([{x:185,y:160},{x:205,y:170}]);equip(id);key();run("if(abilities.isAiming())abilities.confirm({x:185,y:160});gameTime=100;abilities.tick(.05);ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);ctx.setTransform(6,0,0,6,-160*6+canvas.width/2,-160*6+canvas.height/2);drawRoom(gameTime,160-view.width/2,160-view.height/2);abilities.drawGround(ctx);drawPlayer(gameTime);if(abilities.getDecoy())drawDecoy(ctx,abilities.getDecoy());abilities.draw(ctx,{x:185,y:160});");
+ run("drawRoom=skillValidationDrawRoom;drawMinimap=skillValidationDrawMinimap");
+ const output=raster.createCanvas(1000,600),ink=output.getContext("2d");let draws=0;
+ for(const [index,id]of ["double","hook","circle","iron","fire","poison","ice","chain","orbs","decoy","heal"].entries()){
+   fresh();enemies([{x:185,y:160},{x:205,y:170}]);equip(id);if(id==="heal")run("player.health=50");key();run("if(abilities.isAiming())abilities.confirm({x:185,y:160});gameTime=100;abilities.tick(.05);ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);ctx.setTransform(6,0,0,6,-160*6+canvas.width/2,-160*6+canvas.height/2);drawRoom(gameTime,160-view.width/2,160-view.height/2);abilities.drawGround(ctx);drawPlayer(gameTime);if(abilities.getDecoy())drawDecoy(ctx,abilities.getDecoy());abilities.draw(ctx,{x:185,y:160});");
    const x=index%5*200,y=Math.floor(index/5)*200;ink.drawImage(room.surface,room.width/2-110,room.height/2-110,220,220,x,y+20,200,180);ink.fillStyle="#f4dab0";ink.font="13px sans-serif";ink.fillText(id,x+6,y+15);draws++;
  }
  const out=path.join(__dirname,"output");fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"habilidades.png"),output.toBuffer("image/png"));
- console.log(JSON.stringify({result:"passed",skills:10,dropdownChoices:50,draws,energyAimCases,cases:"Physical and magical scaling, no weapon damage, armor/resists, costs/cooldowns, aim energy threshold/exact cost/recheck, freeze/break, poison ticks, chain, hook, orbs, decoy, iron expiry, cancel, mouse arrival/routing/chase, reset/death",browser:"not tested"},null,2));
+ console.log(JSON.stringify({result:"passed",skills:11,dropdownChoices:55,draws,energyAimCases,cases:"Physical and magical scaling, no weapon damage, armor/resists, costs/cooldowns, aim energy threshold/exact cost/recheck, freeze/break, poison ticks, chain, hook, orbs, decoy, iron expiry, cancel, mouse arrival/routing/chase, reset/death",browser:"not tested"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

@@ -1,0 +1,14 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "skill": "C:/Users/robson.colaco/.codex/skills/.system/imagegen/SKILL.md",
+  "useCase": "stylized-concept",
+  "source": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-0c5d-7eb1-8b44-cb6dd1510a96/exec-b4e7585b-680a-49ce-8c31-f6f0db3c37c5.png",
+  "asset": "assets/gameplay-chests.png",
+  "sha256": "0d71f1c5c067623497416707c3e8b0730216de65b47701e48391b016b3e9d11c",
+  "dimensions": [
+    2172,
+    724
+  ],
+  "transparentBackground": true,
+  "prompt": "Use case: stylized-concept. Asset type: production sprite animation sheet for the 2D dark fantasy game Chaos Crawl. Primary request: ONE wide horizontal atlas with exactly FOUR equal square cells in a single row, showing THE SAME modest wooden treasure chest through a short lid opening animation. Cell 1 closed. Cell 2 lid opened 25 degrees. Cell 3 lid opened 55 degrees. Cell 4 lid fully open 100 degrees, empty dark wooden interior. Camera fixed elevated three-quarter front view suitable for a top-down dungeon crawler, visible front and right side and top, no perspective changes between frames. Chest: dark aged oak planks, charcoal wrought iron reinforcement bands, simple worn brass latch, small warm metallic highlights, no elaborate ornaments. Style: detailed hand-painted dark fantasy game illustration, realistic worn material textures with readable clean silhouette at small game scale, muted warm browns and gray steel, not pixel art, not cartoon plastic or photoreal product photography. Composition: 4:1 canvas, four identical-width square cells. Each chest base exactly the same size and position within its cell; bases at y 80% of cell height, footprint centered, maximum width 72% of cell width. Only the lid moves upward around its back hinge, leave enough headroom. The CLOSED body/base must be identical across all four frames. True transparent alpha background in every cell, no floor, no wall, no cast shadow, no scenery. No treasure, no coins, no items, no magic aura, no text, no labels, no cell borders or grid. Each complete object fully inside its own cell separated by transparent gaps. Empty open chest has a visibly dark hollow interior, no glow. High-quality consistent game-ready sprite sheet."
+}

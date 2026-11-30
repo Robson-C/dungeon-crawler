@@ -1,5 +1,7 @@
 # Catálogo do menu — 29/11/2026
 
+Atualização de 30/11/2026: a Principal reúne 75 itens, 11 habilidades e 49 combinações de personagem. O registro abaixo conserva o histórico da construção visual. Para a navegação de inimigos vigente, prevalece a separação entre família e tipo descrita em Organização e dados: quatro famílias disponíveis, com Rato/Besouro compartilhando as setas de Monstros; seis famílias e 24 tipos no planejamento completo. Os cinco tipos atuais permanecem ativos; as animações dos dezesseis novos tipos recebidas da Frente 3 estão nas prévias, sem habilitação no jogo ou neste catálogo. As antigas referências a cinco famílias com um membro cada representam a versão anterior.
+
 Escopo escolhido e confirmado pelo usuário: reproduzir a amostra de **itens em grade**, a de **inimigos no livro** e a de **habilidades em galeria**. O botão Catálogo fica abaixo de Instruções no menu inicial. A página é de consulta: não concede itens, não sorteia atributos, não altera a partida e não cria requisitos de desbloqueio.
 
 ## Organização e dados
@@ -11,9 +13,9 @@ Escopo escolhido e confirmado pelo usuário: reproduzir a amostra de **itens em 
 - `tools/prepare-catalog-art.cjs`: preparação offline e reproduzível das peças a partir das artes preservadas. Não é executado pelo jogo e não faz parte da bateria de testes.
 - `docs/catalogo-amostras/`: três imagens aprovadas, mantidas como referência de composição.
 
-Itens: os 65 modelos existentes, seis categorias, 18 por página, ícone e nome do modelo. A ficha indica valores de referência do nível 1, base obrigatória ou chance de base de acessório, grupos de extras possíveis e habilidade aleatória. Usa `itemCatalog`, `itemDropRulesByCategory`, `scaleWeaponDamage` e `copyItemStat`; não chama geradores de loot. Todos os cartões usam o ícone original de `item.icon` sobre a mesma moldura/fundo, preparados em `assets/catalog/items`. Armas recebem somente rotação e ajuste de encaixe da miniatura; suas ilustrações e sprites do jogo não são redesenhados. A imagem maior conserva a cópia recortada das margens transparentes da arte original do modelo.
+Itens: os 75 modelos existentes, seis categorias, 18 por página, ícone e nome do modelo. A ficha indica valores de referência do nível 1, base obrigatória ou chance de base de acessório, grupos de extras possíveis e habilidade aleatória. Usa `itemCatalog`, `itemDropRulesByCategory`, `scaleWeaponDamage` e `copyItemStat`; não chama geradores de loot. Todos os cartões usam o ícone original de `item.icon` sobre a mesma moldura/fundo, preparados em `assets/catalog/items`. Armas recebem somente rotação e ajuste de encaixe da miniatura; suas ilustrações e sprites do jogo não são redesenhados. A imagem maior conserva a cópia recortada das margens transparentes da arte original do modelo.
 
-Inimigos: cinco famílias, com ilustrações dos conceitos existentes e nomes curtos no índice. O campo e as setas do seletor de nível consultam níveis inteiros a partir de 1, usando `enemyStatsAtLevel`. Vida, Energia, os quatro atributos, Armadura e quatro resistências refletem essa função. Famílias são escolhidas somente no índice lateral. As setas inferiores do livro pertencem à navegação entre membros da mesma família e ficam desativadas porque cada família atual tem apenas um membro. Essa consulta não muda o nível de nenhum inimigo da partida.
+Inimigos: seis famílias e 24 tipos registrados em enemy-definitions.js, dos quais cinco possuem arte e combate disponíveis. O índice mostra as quatro famílias com membros disponíveis: Mortos-vivos, Slimes, Monstros e Fantasmas. Rato e Besouro dividem Monstros e são consultados pelas setas inferiores do livro; as setas param nos limites da família. Famílias sem arte e tipos planejados ficam fora desta consulta. O título da página identifica o tipo, enquanto o índice identifica a família. O seletor de nível consulta enemyStatsAtLevel e não muda nenhum inimigo da partida. O catálogo completo planejado está em docs/inimigos/FAMILIAS_E_TIPOS.md.
 
 Habilidades: dez entradas, seis por página, filtros Físicas/Elementais/Utilidade e ficha de custo, recarga, dano ou proteção, tipo de alvo e efeito. Usa `abilityCatalog` e o PC de `combatRules`. Os seis cartões presentes na amostra usam suas próprias ilustrações recortadas; os demais usam os ícones atuais. O texto completo da habilidade também está disponível no `title` da entrada e da descrição. Não altera ícones ou efeitos durante o combate.
 
@@ -100,3 +102,8 @@ Pérolas são pontuação e a venda já concede pontos, conforme esclarecimento 
 Somente a worktree da Principal recebeu esta etapa. Preservar o componente e seus assets na próxima integração explícita, conciliando apenas os pontos de entrada do menu com o trabalho da outra conversa. Não houve sincronização automática, commit ou push.
 
 Reversão: backup seletivo em `.git/codex-backups/catalogo-menu-20261129/before`, com manifesto SHA256. Repor somente os trechos desta etapa e retirar somente seus arquivos novos, preservando alterações posteriores e o trabalho já existente.
+
+
+## Cura — 30/11/2026
+
+A consulta agora inclui onze habilidades. Cura fica no filtro de suporte, com arte própria, nome Cura, linha Cura em vez de Dano, alvo Próprio, custo de 20 Energia e recarga de 6s. A potência base é 100% do Intelecto; a descrição informa o dobro recebido pelo Curandeiro. A consulta permanece somente leitura e não executa a habilidade, cura personagens ou sorteia itens. Arte integral em assets/catalog/skill-heal.png e ícone do HUD em assets/abilities/heal.webp.
