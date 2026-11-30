@@ -1,0 +1,10 @@
+{
+  "asset": "inventory-backpack.png",
+  "tool": "image_gen.imagegen (built-in)",
+  "date": "2026-11-28",
+  "prompt": "Use case: stylized-concept. Asset type: a single transparent inventory backpack icon for the bottom HUD of a 2D fantasy dungeon crawler. Input image: STYLE REFERENCE ONLY, the approved inventory UI and painted item icons. Primary request: create ONE small adventurer's backpack, matching the warm hand-painted slightly cartoon fantasy item artwork in the reference. Brown leather, two readable straps, rounded flap, aged bronze clasp and subtle edge highlights, a clear friendly silhouette. Front view with a very slight three-quarter turn. It will be shown at only 30–40 pixels tall, so prioritize chunky readable shapes and a few broad painted details over fine texture. Center it large with a small transparent margin. Actual transparent background, including around straps. Only the backpack, no frame, no panel, no text, no letters, no numbers, no effects or glow, no ground shadow, no floor, no other objects, no UI screenshot. Do not reproduce the reference interface, characters, or items.",
+  "reference": "assets/inventory-desktop.png (style only)",
+  "original": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-da1667d6-967e-4d7b-a4aa-faf0d25cd204.png",
+  "transparentBackground": true,
+  "usage": "Icon only. The button frame, label, shortcut and interactive states are rendered by HTML/CSS."
+}

@@ -8,7 +8,35 @@ creation-selector-plaque.png é um recorte do atlas inventory-carved-stone.png, 
 
 Os três nomes visíveis de cada fila são botões. Os nomes laterais selecionam a opção correspondente e a recolocam no centro. O nome central conserva a opção atual. A cada atualização, os botões recebem o índice da opção que exibem e o estado aria-pressed. Setas, dados independentes e sorteio ao entrar continuam operacionais. Os textos, atributos e a aparência mantêm o vínculo existente.
 
-## Cursores
+## Reorganização da criação — 29/11/2026
+
+Atualização da criação em 29/11/2026: index.html usa chaos-crawl-creation-raised.png, gerado pelo imagegen integrado em duas edições do fundo original, com altar elevado e área central livre para os controles reais. O original chaos-crawl-creation.png foi preservado e agora também fornece diretamente o cabeçalho e a moldura dos títulos por janelas CSS. Cabeçalho: x505/y550, 972×56; laterais: x505 e x1451/y606, 26×170; rodapé: x505/y776, 972×24. Apenas as faixas laterais se estendem verticalmente, mantendo cabeçalho, letras e cantos em escala uniforme.
+
+Na primeira reorganização, a grade tinha cinco colunas e oito linhas. creation-title-slot.png foi gerado pelo imagegen integrado a partir dos espaços escuros do painel antigo, sem nome ou cadeado, com transparência externa. A janela CSS usa x12/y194, 2149×334, no arquivo original 2172×724; o PNG não foi recortado nem regravado. Os nomes/cadeados/? são elementos reais por cima, não parte da pintura. O cursor da luva permanece também nos slots desabilitados. Os textos de título mostram apenas o atributo, como +1 Vigor e +1 Vontade; cálculos, seleção, bloqueios e perfil permanecem iguais.
+
+O herói usa bottom:65%, acima dos 56,5% anteriores, e os seletores ficam em top:38,4%/44,7%. O painel de títulos ocupa top:50,9%, height:35,1%, terminando antes dos botões inferiores preservados. As três camadas de origem geradas nesta etapa foram exec-79c7ec55-eb68-4de3-9ab2-8809337506b8.png (primeira edição do cenário), exec-60999b94-bf89-41f3-bb6d-f09fc8def429.png (cenário final) e exec-cbf540ea-97a1-41d6-a411-b634507d2b4e.png (placa) na pasta generated_images da conversa. Os dois arquivos usados foram copiados para assets; não há dependência da pasta de geração. Nenhuma pose ou arte de personagem foi substituída.
+
+As composições auxiliares de PC e os testes estão documentados em ../validation/README.md. A observação nativa continua pendente: a tentativa do navegador interno retornou Local browser access is unavailable for this chat.
+
+## Refinamento do fundo e altura — 29/11/2026
+
+Refinamento posterior em 29/11/2026: a pintura atual é chaos-crawl-creation-floor.png, uma edição do cenário elevado que retirou somente as placas inferiores antigas e recompôs o piso. Voltar e Entrar agora usam as placas da arte original como fundo dos próprios botões em top:91,2%/90,3%, respectivamente, com tamanhos anteriores preservados. As janelas no original 1659×948 são x280/y836/277×66 (Voltar) e x630/y826/650×84 (Entrar). Assim, o desenho e o clique descem juntos, sem manter controles pintados na posição antiga.
+
+O fundo e a moldura dos títulos agora são uma única peça, creation-title-panel.png (2135×737), baseada na moldura antiga e com interior escuro pintado de maneira contínua. Não são mais usadas as três faixas recortadas nem a textura do inventário dentro desse painel. Janela CSS x14/y19/2108×692; transparência externa preservada, sem regravar o PNG. O cabeçalho Títulos é texto real em Lora. A altura foi de 35,1% para 38,6%, mantendo top:50,9% e a grade cinco colunas/oito linhas; o painel termina em 89,5%, antes das ações. O cenário e o painel vieram do imagegen integrado, fontes exec-a1c0cfc3-5aa7-44b3-ab2c-a13451fe774b.png e exec-f0528491-99b0-4b8b-a542-6156c37c3910.png, copiados para assets. As artes e os estados anteriores foram preservados para reversão. Evidências atuais: codex-evidence/titulos-fundo-altura-20261129 no diretório Git da worktree.
+
+## Grade anterior: 42 títulos e bônus centralizados — 29/11/2026
+
+A composição aprovada usa seis colunas por sete linhas: trinta títulos de pontuação e doze reservas de missão, todas mostradas como ?. Foram acrescentados somente missao-11/missao-12; IDs existentes, efeitos, perfil e regras de sorteio permanecem iguais. O cabeçalho ocupa sua faixa de 56 unidades de layout e há mais 1,1cqw antes da primeira linha, evitando sobreposição. Os nomes usam clamp(8px,1.1cqw,13px), cabendo em uma linha nas larguras de PC verificadas.
+
+O painel de bônus está em top:25,5% com translateY(-50%), centralizado em relação ao conjunto do herói e altar. A altura do painel muda conforme as descrições, mantendo seu centro; nomes e efeitos não exigem posição fixa pelo canto superior. Herói, altar, seletores e ações não precisaram mudar de altura nesta etapa. Não foram geradas ou editadas novas artes. A grade, o cenário e a moldura contínua anteriores foram preservados. Composições e medições atuais ficam em codex-evidence/titulos-42-centralizados-20261129 no diretório Git da worktree.
+
+## Grade atual: 30 títulos, sem reservas de missão — 29/11/2026
+
+Após aprovação do usuário, a grade passou para cinco colunas por seis linhas. As doze reservas de missão foram removidas do catálogo e não há mais espaços com ?. Permanecem os mesmos trinta títulos de pontuação, dez por faixa, sem alterar IDs, efeitos, chances ou perfil. Cadeados, nomes liberados, seleção, tooltips e luva mantêm o funcionamento anterior.
+
+Mantidos fonte clamp(8px,1.1cqw,13px), faixa exclusiva do cabeçalho com intervalo de 1,1cqw, moldura e altura de 38,6% do painel. Os trinta slots ocupam essa mesma área e ganham largura/altura com a nova distribuição. Herói/altar, bônus centralizados, seletores e ações permanecem nas posições aprovadas. Nenhuma arte foi criada ou alterada. Evidências da grade atual: codex-evidence/titulos-30-sem-missoes-20261129 no diretório Git da worktree; imagens anteriores são históricas.
+
+## Histórico dos cursores
 
 O imagegen integrado produziu cursors/glove-source.png com as três poses transparentes em 2172 × 724. A referência de estilo foi chaos-crawl-menu.png. As imagens foram reduzidas preservando o alpha, a escala comum e a linha inferior do punho. O preparo é reproduzível no script local ../../preparar-interface-cursor.cjs e o registro de recortes está em cursors/registration.json. A fonte copiada pertence ao projeto e não depende da pasta de imagens geradas.
 

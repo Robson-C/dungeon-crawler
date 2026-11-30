@@ -4,7 +4,7 @@ const path = require("node:path");
 const {setup,itemName} = require("./harness.cjs");
 
 async function main() {
-  const {run,bag,inventory,clickWorld,elements,window} = await setup();
+  const {run,bag,inventory,clickWorld,elements,window, equipAbility} = await setup();
   const room=elements.get("room"),button=elements.get("open-inventory");
   let elapsed=0;
   function scene(extra="") {
@@ -13,7 +13,7 @@ async function main() {
       for(let y=1;y<rows-1;y++)for(let x=1;x<columns-1;x++)floor.tiles[y*columns+x]=1;
       floor.enemies=[];floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:160,y:80,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:10,armor:10,finished:false});
-      clearPlayerOrder();clearSwings();inventoryView.reset();gameTime=0;previous=null;stride=0;
+      clearPlayerOrder();clearSwings();inventoryView.reset();gameTime=0;basicAttackReadyAt=0;previous=null;stride=0;
       ${extra};updateCamera();frame(0);`);
     elapsed=0;
   }
@@ -70,12 +70,12 @@ async function main() {
   for(let i=0;i<100&&run("pendingSwingDirection===null");i++)step();
   assert(run("Math.hypot(player.x-245,player.y-80)<=attackDistance"));
   assert.equal(run("swing"),null,"Approaching queues rather than bypasses the animation");
-  scene(`floor.enemies=[{...enemySpawn,x:178,y:80,health:30,state:'recovery',remaining:1000}];
+  scene(`floor.enemies=[{...enemySpawn,x:178,y:80,health:45,state:'recovery',remaining:1000}];
     globalThis.originalMouseRandom=Math.random;Math.random=()=>.999999;`);
   clickWorld(178,62);
   const health=[];
-  for(let time=50;time<=1100;time+=50){run(`frame(${time})`);health.push(run("floor.enemies[0].health"));}
-  assert(health.includes(18)&&health.includes(6)&&health.includes(0),"One click produces three separate hits");
+  for(let time=50;time<=1800;time+=50){run(`frame(${time})`);health.push(run("floor.enemies[0].health"));}
+  assert(health.includes(30)&&health.includes(15)&&health.includes(0),"One click produces three separate hits at the new interval");
   assert.equal(run("playerOrder"),null,"A dead target ends the attack order");
   scene("floor.enemies=[{...enemySpawn,x:178,y:80,health:100,state:'recovery',remaining:1000}]");
   clickWorld(178,62);run("frame(50);frame(200)");
@@ -100,7 +100,7 @@ async function main() {
   step(10);assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1,"No duplicate collection");
   scene("Math.random=()=>0;dropEnemyItem({health:0,x:160,y:80},-1000)");
   step(15);assert.equal(run("floor.drops.length"),1,"Standing on an item does not collect it");
-  run("for(let i=0;i<24;i++)inventoryView.addItem(itemCatalog[0]);updateCamera()");
+  run(`for(let i=0;i<${bag.length};i++)inventoryView.addItem(itemCatalog[0]);updateCamera()`);
   clickWorld(run("floor.drops[0].x"),run("floor.drops[0].y-2"));step(5);
   assert.equal(run("floor.drops.length"),1);assert.equal(run("playerOrder"),null);
   assert.equal(elements.get("game-feedback").textContent,"Mochila cheia.");
@@ -108,22 +108,42 @@ async function main() {
   clickWorld(run("floor.drops[0].x"),run("floor.drops[0].y-2"));arrive();
   assert.equal(run("floor.drops.length"),0);
 
-  // Inventory controls, dismissal without a movement click-through, and cancellation.
-  scene();clickWorld(240,80);button.dispatch("click");
-  assert(inventory.open);assert.equal(run("playerOrder"),null);
+  // Inventory preserves the existing order and dismisses without a new movement click.
+  scene();clickWorld(240,80);const inventoryOrder=run("playerOrder");button.dispatch("click");
+  assert(inventoryOrder);assert(inventory.open);assert.equal(run("playerOrder"),inventoryOrder);
   assert.equal(button.getAttribute("aria-expanded"),"true");
-  clickWorld(230,80);assert(!inventory.open);assert.equal(run("playerOrder"),null);
+  clickWorld(230,80);assert(!inventory.open);assert.equal(run("playerOrder"),inventoryOrder);
   clickWorld(230,80);assert.equal(run("playerOrder.type"),"move");
   button.dispatch("click");button.dispatch("click");assert(!inventory.open);
   assert.equal(button.getAttribute("aria-expanded"),"false");
   clickWorld(230,80);window.dispatch("keydown",{code:"Escape"});assert.equal(run("playerOrder"),null);
-  clickWorld(230,80);window.dispatch("blur");assert.equal(run("playerOrder"),null);
-  for(const code of ["KeyW","KeyA","KeyS","KeyD","ArrowRight","Space","KeyI"])window.dispatch("keydown",{code});
+  clickWorld(230,80);(window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("playerOrder"),null);
+  for(const code of ["KeyW","KeyA","KeyS","KeyD","ArrowRight","Space"])window.dispatch("keydown",{code});
   const position=run("JSON.stringify({x:player.x,y:player.y})");run("frame(1500);frame(1550)");
   assert.equal(run("JSON.stringify({x:player.x,y:player.y})"),position);
   assert.equal(run("swing"),null);assert(!inventory.open,"Legacy keyboard controls are removed");
+  clickWorld(230,80);
+  const shortcutOrder=run("playerOrder");assert(shortcutOrder);
+  window.dispatch("keydown",{code:"KeyI"});
+  assert(inventory.open);assert.equal(run("playerOrder"),shortcutOrder);
+  assert.equal(button.getAttribute("aria-expanded"),"true");
+  window.dispatch("keydown",{code:"KeyI",repeat:true});assert(inventory.open,"Holding I cannot toggle repeatedly");
+  window.dispatch("keydown",{code:"KeyI"});
+  assert(!inventory.open);assert.equal(button.getAttribute("aria-expanded"),"false");
+  for(const modifier of ["ctrlKey","metaKey","altKey"]){
+    window.dispatch("keydown",{code:"KeyI",[modifier]:true});assert(!inventory.open);
+  }
+  equipAbility("double");run("abilities.assign(0,'double')");window.dispatch("keydown",{code:"Digit1"});
+  assert(run("abilities.isAiming()"));
+  window.dispatch("keydown",{code:"KeyI"});
+  assert(inventory.open);assert(!run("abilities.isAiming()"));
+  window.dispatch("keydown",{code:"KeyI"});assert(!inventory.open);
+  elements.get("level-up").showModal();
+  window.dispatch("keydown",{code:"KeyI"});assert(!inventory.open,"I respects the level-up modal");
+  elements.get("level-up").close();
   clickWorld(230,80);run("enterFloor(depth+1)");assert.equal(run("playerOrder"),null);
   run("player.finished=true");clickWorld(run("player.x+20"),run("player.y"));assert.equal(run("playerOrder"),null);
+  window.dispatch("keydown",{code:"KeyI"});assert(!inventory.open,"I cannot open inventory after death");
   elements.get("reset").dispatch("click");assert.equal(run("playerOrder"),null);assert(!button.disabled);
 
   // Resource bars carry accessible values; the visible HUD contains no resource numbers.
@@ -140,7 +160,7 @@ async function main() {
   const html=fs.readFileSync(path.join(__dirname,"..","index.html"),"utf8");
   assert(!html.includes("WASD")&&!html.includes("<kbd>Espaço</kbd>"),"Instructions describe mouse controls");
   assert(html.indexOf('id="open-inventory"')<html.indexOf('class="ability-panel"'));
-  console.log(JSON.stringify({result:"passed",cases:"Scaled pointer/camera, exact arrival, wall detour, unreachable goal, live obstacles/replan, target approach, repeated hits/cancel/death, item landing/collection/full bag, inventory dismissal, legacy controls, floor/restart, accessible resource bars",
+  console.log(JSON.stringify({result:"passed",cases:"Scaled pointer/camera, exact arrival, wall detour, unreachable goal, live obstacles/replan, target approach, repeated hits/cancel/death, item landing/collection/full bag, inventory button and I shortcut, key repeat/modifier/level-up/death guards, legacy controls, floor/restart, accessible resource bars",
     limitation:"Real browser layout and pointer behavior remain unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

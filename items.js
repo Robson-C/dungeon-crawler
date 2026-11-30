@@ -8,7 +8,7 @@ const gameItems = {
     id: "short-sword",
     category: "weapon",
     name: "Espada de guarda reta",
-    damage: { min: 1, max: 2 },
+    damage: { min: 1, max: 5 },
     icon: "assets/short-sword.png",
     weaponSprite: "assets/short-sword.png"
   },
@@ -462,3 +462,206 @@ const equipmentItems = [
   }
 ];
 const itemCatalog = [...Object.values(gameItems), ...equipmentItems];
+
+const itemAbilityChance = .20;
+
+// Roll once when generating loot, never while moving or equipping the instance.
+function createItemInstance(template, random = Math.random) {
+  const item = { ...template };
+  if (template.damage) item.damage = { ...template.damage };
+  if (random() < itemAbilityChance) {
+    item.grantedAbility = abilityCatalog[Math.floor(random() * abilityCatalog.length)].id;
+  }
+  return item;
+}
+
+// Each category has the same chance, regardless of its number of drawings.
+const itemDropCategories = ["weapon", "head", "armor", "boots", "necklace", "ring"];
+const itemRarityRules = [
+  { id: "normal", name: "Normal", weight: 60,
+    extraCounts: [{ count: 0, weight: 50 }, { count: 1, weight: 50 }] },
+  { id: "rare", name: "Raro", weight: 30,
+    extraCounts: [{ count: 0, weight: 20 }, { count: 1, weight: 50 }, { count: 2, weight: 30 }] },
+  { id: "epic", name: "Épico", weight: 10,
+    extraCounts: [{ count: 1, weight: 30 }, { count: 2, weight: 50 }, { count: 3, weight: 20 }] }
+];
+const weaponDropRules = {
+  // Level 1 starts at the same physical range as the starting sword.
+  damage: { min: 1, max: 5 },
+  rarities: itemRarityRules,
+  // Weapon-only pool. Every entry is equally likely, with replacement.
+  extraStats: [
+    { stat: "fireDamage", label: "Dano de fogo", damage: { min: 1, max: 1 } },
+    { stat: "iceDamage", label: "Dano de gelo", damage: { min: 1, max: 1 } },
+    { stat: "poisonDamage", label: "Dano de veneno", damage: { min: 1, max: 1 } },
+    { stat: "lightningDamage", label: "Dano elétrico", damage: { min: 1, max: 1 } },
+    { stat: "strength", label: "Força", value: 1 },
+    { stat: "stamina", label: "Vigor", value: 1 },
+    { stat: "willpower", label: "Vontade", value: 1 },
+    { stat: "intellect", label: "Intelecto", value: 1 },
+    { stat: "armor", label: "Armadura", value: 1 }
+  ]
+};
+
+const accessoryDropRules = {
+  baseChance: 0.6,
+  rarities: itemRarityRules,
+  // Stat rarity belongs to this category; it is independent of item rarity.
+  statRarities: {
+    common: { name: "Comum", group: "Atributos secundários" },
+    uncommon: { name: "Incomum", group: "Resistências" },
+    rare: { name: "Raro", group: "Dano elemental" }
+  },
+  // Weight per individual stat. The base uses the first extra's table.
+  weightsByExtra: [
+    { common: 20, uncommon: 4, rare: 1 },
+    { common: 15, uncommon: 8, rare: 2 },
+    { common: 10, uncommon: 10, rare: 5 }
+  ],
+  extraStats: [
+    { stat: "strength", label: "Força", statRarity: "common", value: 1 },
+    { stat: "stamina", label: "Vigor", statRarity: "common", value: 1 },
+    { stat: "willpower", label: "Vontade", statRarity: "common", value: 1 },
+    { stat: "intellect", label: "Intelecto", statRarity: "common", value: 1 },
+    { stat: "fireResistance", label: "Resistência a fogo", statRarity: "uncommon", value: 1 },
+    { stat: "iceResistance", label: "Resistência a gelo", statRarity: "uncommon", value: 1 },
+    { stat: "poisonResistance", label: "Resistência a veneno", statRarity: "uncommon", value: 1 },
+    { stat: "lightningResistance", label: "Resistência elétrica", statRarity: "uncommon", value: 1 },
+    { stat: "fireDamage", label: "Dano de fogo", statRarity: "rare", damage: { min: 1, max: 1 } },
+    { stat: "iceDamage", label: "Dano de gelo", statRarity: "rare", damage: { min: 1, max: 1 } },
+    { stat: "poisonDamage", label: "Dano de veneno", statRarity: "rare", damage: { min: 1, max: 1 } },
+    { stat: "lightningDamage", label: "Dano elétrico", statRarity: "rare", damage: { min: 1, max: 1 } }
+  ]
+};
+const helmetDropRules = {
+  baseStat: { stat: "armor", label: "Armadura", value: 1 },
+  rarities: itemRarityRules,
+  extraStats: [
+    { stat: "intellect", label: "Intelecto", value: 1, weight: 20 },
+    { stat: "willpower", label: "Vontade", value: 1, weight: 15 },
+    { stat: "maxEnergy", label: "Energia máxima", value: 1, weight: 15 },
+    { stat: "fireResistance", label: "Resistência a fogo", value: 1, weight: 10 },
+    { stat: "iceResistance", label: "Resistência a gelo", value: 1, weight: 10 },
+    { stat: "poisonResistance", label: "Resistência a veneno", value: 1, weight: 10 },
+    { stat: "lightningResistance", label: "Resistência elétrica", value: 1, weight: 10 },
+    { stat: "strength", label: "Força", value: 1, weight: 5 },
+    { stat: "stamina", label: "Vigor", value: 1, weight: 5 }
+  ]
+};
+const armorDropRules = {
+  baseStat: { stat: "armor", label: "Armadura", value: 1 },
+  rarities: itemRarityRules,
+  extraStats: [
+    { stat: "maxHealth", label: "Vida máxima", value: 1, weight: 20 },
+    { stat: "maxEnergy", label: "Energia máxima", value: 1, weight: 20 },
+    { stat: "fireResistance", label: "Resistência a fogo", value: 1, weight: 10 },
+    { stat: "iceResistance", label: "Resistência a gelo", value: 1, weight: 10 },
+    { stat: "poisonResistance", label: "Resistência a veneno", value: 1, weight: 10 },
+    { stat: "lightningResistance", label: "Resistência elétrica", value: 1, weight: 10 },
+    { stat: "strength", label: "Força", value: 1, weight: 5 },
+    { stat: "stamina", label: "Vigor", value: 1, weight: 5 },
+    { stat: "willpower", label: "Vontade", value: 1, weight: 5 },
+    { stat: "intellect", label: "Intelecto", value: 1, weight: 5 }
+  ]
+};
+const bootsDropRules = {
+  baseStat: { stat: "armor", label: "Armadura", value: 1 },
+  rarities: itemRarityRules,
+  extraStats: [
+    { stat: "stamina", label: "Vigor", value: 1, weight: 20 },
+    { stat: "strength", label: "Força", value: 1, weight: 10 },
+    { stat: "willpower", label: "Vontade", value: 1, weight: 10 },
+    { stat: "intellect", label: "Intelecto", value: 1, weight: 5 },
+    { stat: "maxHealth", label: "Vida máxima", value: 1, weight: 10 },
+    { stat: "maxEnergy", label: "Energia máxima", value: 1, weight: 5 },
+    { stat: "fireResistance", label: "Resistência a fogo", value: 1, weight: 10 },
+    { stat: "iceResistance", label: "Resistência a gelo", value: 1, weight: 10 },
+    { stat: "poisonResistance", label: "Resistência a veneno", value: 1, weight: 10 },
+    { stat: "lightningResistance", label: "Resistência elétrica", value: 1, weight: 10 }
+  ]
+};
+const itemDropRulesByCategory = {
+  weapon: weaponDropRules, head: helmetDropRules, armor: armorDropRules, boots: bootsDropRules,
+  necklace: accessoryDropRules, ring: accessoryDropRules
+};
+
+function itemLevelRange(floorNumber) {
+  const number = Math.max(1, Math.floor(floorNumber));
+  return number <= 20
+    ? { min: Math.max(1, Math.round(number / 2)), max: Math.round(number * 1.5) }
+    : { min: number - 10, max: number + 10 };
+}
+
+function rollLootChoice(options, random) {
+  return options[Math.floor(random() * options.length)];
+}
+
+function rollWeightedLoot(options, random) {
+  let roll = random() * options.reduce((sum, option) => sum + option.weight, 0);
+  for (const option of options) {
+    if (roll < option.weight) return option;
+    roll -= option.weight;
+  }
+  return options[options.length - 1];
+}
+
+function itemStatScale(level) {
+  const itemLevel = Math.max(1, Math.floor(Number(level) || 1));
+  return 1 + Math.floor((itemLevel - 1) / 5);
+}
+
+function scaleWeaponDamage(level) {
+  const scale = itemStatScale(level);
+  return { min: scale, max: scale * 3 + 2 };
+}
+
+function copyItemStat(definition, level = 1) {
+  const scale = itemStatScale(level);
+  const resourceStat = definition.stat === "maxHealth" || definition.stat === "maxEnergy";
+  const resistanceStat = ["fireResistance", "iceResistance", "poisonResistance",
+    "lightningResistance"].includes(definition.stat);
+  return definition.damage
+    ? { stat: definition.stat, damage: { min: scale, max: scale } }
+    : { stat: definition.stat, value: definition.value * scale * (resourceStat || resistanceStat ? 5 : 1) };
+}
+
+function rollAccessoryStat(extraIndex, random, level) {
+  const weights = accessoryDropRules.weightsByExtra[extraIndex];
+  const options = accessoryDropRules.extraStats.map(definition =>
+    ({ definition, weight: weights[definition.statRarity] }));
+  return copyItemStat(rollWeightedLoot(options, random).definition, level);
+}
+
+function rollCategoryStat(rules, random, level) {
+  const options = rules.extraStats.map(definition => ({ definition, weight: definition.weight }));
+  return copyItemStat(rollWeightedLoot(options, random).definition, level);
+}
+
+function createDroppedItem(floorNumber, random = Math.random) {
+  const category = rollLootChoice(itemDropCategories, random);
+  const rules = itemDropRulesByCategory[category];
+  let generatedStats = null;
+  if (rules) {
+    const range = itemLevelRange(floorNumber);
+    const level = range.min + Math.floor(random() * (range.max - range.min + 1));
+    const rarity = rollWeightedLoot(rules.rarities, random);
+    const count = rollWeightedLoot(rarity.extraCounts, random).count;
+    if (category === "weapon") {
+      const extras = Array.from({ length: count }, () =>
+        copyItemStat(rollLootChoice(rules.extraStats, random), level));
+      generatedStats = { level, rarity: rarity.id, damage: scaleWeaponDamage(level), extras };
+    } else if (category === "necklace" || category === "ring") {
+      // A missing base never reduces the extra count or shifts its tables.
+      const baseStat = random() < rules.baseChance ? rollAccessoryStat(0, random, level) : null;
+      const extras = Array.from({ length: count }, (_, index) => rollAccessoryStat(index, random, level));
+      generatedStats = { level, rarity: rarity.id, baseStat, extras };
+    } else {
+      const baseStat = copyItemStat(rules.baseStat, level);
+      const extras = Array.from({ length: count }, () => rollCategoryStat(rules, random, level));
+      generatedStats = { level, rarity: rarity.id, baseStat, extras };
+    }
+  }
+  // Draw the appearance last; catalog entries and the starting sword stay intact.
+  const template = rollLootChoice(itemCatalog.filter(item => item.category === category), random);
+  return { ...template, ...generatedStats };
+}

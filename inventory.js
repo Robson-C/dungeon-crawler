@@ -1,12 +1,23 @@
 "use strict";
 
-function createInventoryView(dialog) {
+function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, describeAbility }) {
   const bagGrid = dialog.querySelector("#bag-slots");
   const feedback = dialog.querySelector("#inventory-feedback");
+  const sellArea = dialog.querySelector("#sell-dropzone");
+  const sellHint = dialog.querySelector("#sell-hint");
+  const sellTarget = { button: sellArea };
+  const defaultSellHint = sellHint.textContent || "Arraste aqui";
   const tooltip = document.getElementById("item-tooltip");
   const tooltipArt = document.getElementById("item-tooltip-art");
   const tooltipName = document.getElementById("item-tooltip-name");
+  const tooltipMeta = document.getElementById("item-tooltip-meta");
+  const tooltipLevel = document.getElementById("item-tooltip-level");
+  const tooltipRarity = document.getElementById("item-tooltip-rarity");
   const tooltipStats = document.getElementById("item-tooltip-stats");
+  const tooltipStatusList = document.getElementById("item-tooltip-status-list");
+  const tooltipAbility = document.getElementById("item-tooltip-ability");
+  const tooltipAbilityIcon = document.getElementById("item-tooltip-ability-icon");
+  const tooltipAbilityName = document.getElementById("item-tooltip-ability-name");
   const slotsByButton = new WeakMap();
   let selected = null;
   let drag = null;
@@ -30,6 +41,32 @@ function createInventoryView(dialog) {
     tooltip.style.top = `${Math.max(8, Math.min(slot.top, height - popup.height - 8))}px`;
   }
 
+  // Small engraved icons share a metallic finish and do not depend on system emoji fonts.
+  const statShapes = {
+    damage: '<path d="m9 3 13 13-2 2L7 5Zm-3 4 13 13-2 2L4 9Z"/><path d="m3 16 5 5m-2-7 5 5m5-16 5 5m-7-2 5 5" fill="none"/>',
+    armor: '<path d="m12 2 9 4-2 10-7 6-7-6L3 6Z"/><path d="m12 5 6 3-1.5 7L12 19.5 7.5 15 6 8Z" fill="#334448"/><path d="M12 5v14.5l4.5-4.5L18 8Z" fill="#8b9591"/>',
+    intellect: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0Z"/><path d="M12 6v14M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1" fill="none" stroke="#3b4442"/>',
+    strength: '<path d="m5 17-2-6 3-1V5h3v5-7h3v7-7h3v7-5h3v8l-2 6H8Z"/><path d="M6 10h11M8 19v3h8v-3" fill="none"/>',
+    stamina: '<path d="m3 16 4-9 4-1 1 4-3 2 4 2 4-5 4 2-2 8-6 3-8-2Z"/><path d="m7 7 1-4 4 1-1 4"/>',
+    willpower: '<path d="m12 2 2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5Z"/><path d="m3 21 5-5m10-1 3 4" fill="none"/>',
+    maxHealth: '<path d="M12 21C-4 11 3-3 12 5c9-8 16 6 0 16Z"/><path d="m5 11 4 1 2-4 2 7 2-3h4" fill="none" stroke="#46514c"/>',
+    maxEnergy: '<path d="m12 2 8 8-3 10H7L4 10Z"/><path d="m12 2-4 8 4 10 4-10Z" fill="#a1c0c5"/><path d="M4 10h16" fill="none"/>',
+    fire: '<path d="M13 2c1 6-7 7-5 13 1-3 4-3 4-6 7 5 8 12 1 13-12 0-12-10-7-15-1 5 2 5 3 2Z"/>',
+    ice: '<path d="m12 2 6 9-3 11H9L6 11Z"/><path d="M12 2v20M6 11l6 3 6-3" fill="none" stroke="#566b70"/>',
+    poison: '<path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><circle cx="9" cy="15" r="1.5" fill="#405447"/><circle cx="15" cy="15" r="1.5" fill="#405447"/><path d="M10 19h4" fill="none" stroke="#405447"/>',
+    lightning: '<path d="M13 1 4 14h7l-1 9 10-14h-7Z"/>'
+  };
+  const statIconUrls = new Map();
+  function statIcon(stat) {
+    if (!statIconUrls.has(stat)) {
+      const element = stat.replace(/Damage|Resistance/g, "");
+      const shape = statShapes[stat] || statShapes[element] || statShapes.armor;
+      const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><defs><linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#fff3da"/><stop offset=".45" stop-color="#b9b8ac"/><stop offset=".6" stop-color="#757e7b"/><stop offset="1" stop-color="#e7dac1"/></linearGradient></defs><g fill="url(#metal)" stroke="#c4bba6" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round">' + shape + '</g></svg>';
+      statIconUrls.set(stat, "data:image/svg+xml," + encodeURIComponent(svg));
+    }
+    return statIconUrls.get(stat);
+  }
+
   function showTooltip(slot) {
     hideTooltip();
     if (!dialog.open || drag || !slot.item) return;
@@ -41,8 +78,45 @@ function createInventoryView(dialog) {
     icon.style.width = item.category === "weapon" ? "140px" : "86px";
     tooltipArt.replaceChildren(icon);
     tooltipName.textContent = item.name;
-    tooltipStats.textContent = item.damage ? `Dano ${item.damage.min}–${item.damage.max}` : "";
-    tooltipStats.hidden = !item.damage;
+    const rows = [];
+    const damageText = range => `${Math.floor(range.min)}–${Math.floor(range.max)}`;
+    const rules = itemDropRulesByCategory[item.category];
+    const rarity = item.rarity && rules?.rarities.find(option => option.id === item.rarity);
+    tooltipLevel.textContent = item.level === undefined ? "" : `Nível ${Math.floor(item.level)}`;
+    tooltipRarity.textContent = rarity?.name || "";
+    tooltipRarity.dataset.rarity = item.rarity || "";
+    tooltipMeta.hidden = !tooltipLevel.textContent && !tooltipRarity.textContent;
+    if (item.damage) rows.push({stat: "damage", text: `Dano ${damageText(item.damage)}`});
+    const stats = [...(item.baseStat ? [item.baseStat] : []), ...(item.extras ?? [])];
+    for (const extra of stats) {
+      const definition = rules?.extraStats.find(option => option.stat === extra.stat) ||
+        (rules?.baseStat?.stat === extra.stat ? rules.baseStat : null);
+      if (!definition) continue;
+      rows.push({stat: extra.stat, text: extra.damage ? `${definition.label} ${damageText(extra.damage)}`
+        : `${definition.label} +${Math.floor(extra.value)}`});
+    }
+    tooltipStats.hidden = !rows.length;
+    tooltipStats.textContent = rows.map(row => row.text).join("\n");
+    tooltipStatusList.hidden = !rows.length;
+    tooltipStatusList.replaceChildren(...rows.map(({stat, text}) => {
+      const row = document.createElement("div");
+      row.className = "item-tooltip-stat-row";
+      const symbol = document.createElement("img");
+      symbol.className = "item-tooltip-stat-icon";
+      symbol.dataset.stat = stat;
+      symbol.src = statIcon(stat);symbol.alt = "";
+      symbol.setAttribute("width", "23");symbol.setAttribute("height", "23");
+      symbol.setAttribute("aria-hidden", "true");
+      const label = document.createElement("span");
+      label.textContent = text;
+      row.append(symbol, label);
+      return row;
+    }));
+    const skill = item.grantedAbility && describeAbility(item.grantedAbility);
+    tooltipAbility.hidden = !skill;
+    tooltipAbilityName.textContent = skill ? skill.name : "";
+    if (skill) tooltipAbilityIcon.src = `assets/abilities/${skill.id}.webp`;
+    else tooltipAbilityIcon.removeAttribute("src");
     inspected = slot;
     slot.button.setAttribute("aria-describedby", tooltip.id);
     tooltip.hidden = false;
@@ -74,7 +148,7 @@ function createInventoryView(dialog) {
     register(button, button.textContent.trim(), button.dataset.equipment,
       button.dataset.equipment === "weapon" ? gameItems.shortSword : null)
   );
-  const bag = Array.from({ length: 24 }, (_, index) => {
+  const bag = Array.from({ length: 30 }, (_, index) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "bag-slot";
@@ -114,12 +188,14 @@ function createInventoryView(dialog) {
 
   function canMove(source, target) {
     if (!source.item || !target || source === target) return false;
+    if (target === sellTarget) return canSell() && saleValue(source.item) > 0;
     if (target.category) return !source.category && target.category === source.item.category;
     return !source.category || !target.item;
   }
 
   function moveItem(source, target) {
     if (!target || target === source) return false;
+    if (target === sellTarget) return sellItem(source);
     if (!canMove(source, target)) {
       feedback.textContent = source.category
         ? "Use um espaço vazio na mochila para desequipar."
@@ -133,8 +209,38 @@ function createInventoryView(dialog) {
     target.item = item;
     draw(source);
     draw(target);
+    if (source.category || target.category) onChange();
     feedback.textContent = `${item.name} no slot ${target.label}.`;
     return true;
+  }
+
+  function saleValue(item) {
+    const value = getSaleValue(item);
+    return Number.isSafeInteger(value) && value > 0 ? value : 0;
+  }
+
+  function sellItem(source) {
+    if (!dialog.open || !source.item || !canSell()) return false;
+    const item = source.item, value = saleValue(item);
+    if (!value) return false;
+    hideTooltip();select(null);
+    // Remove first so even repeated or reentrant input cannot sell this item twice.
+    source.item = null;
+    draw(source);
+    if (!onSell(item, value)) {
+      source.item = item;
+      draw(source);
+      feedback.textContent = "Venda indisponível.";
+      return false;
+    }
+    onChange();
+    feedback.textContent = `${item.name} vendido por ${value} ${value === 1 ? "Pérola" : "Pérolas"} de Mana.`;
+    return true;
+  }
+
+  function showSaleValue(item) {
+    const value = item && saleValue(item);
+    sellHint.textContent = value ? `${value} ${value === 1 ? "Pérola" : "Pérolas"} de Mana` : defaultSellHint;
   }
 
   function activate(target) {
@@ -163,13 +269,16 @@ function createInventoryView(dialog) {
   }
 
   function slotAt(x, y) {
-    const button = document.elementFromPoint(x, y)?.closest("button");
+    const hit = document.elementFromPoint(x, y);
+    if (hit && sellArea.contains(hit)) return sellTarget;
+    const button = hit?.closest("button");
     return slotsByButton.get(button);
   }
 
   function highlightTarget() {
     const slot = slotAt(drag.x, drag.y);
     const target = canMove(drag.source, slot) ? slot : null;
+    showSaleValue(target === sellTarget ? drag.source.item : null);
     if (target === drag.target) return;
     drag.target?.button.classList.remove("inventory-drop-target");
     drag.target = target;
@@ -204,6 +313,7 @@ function createInventoryView(dialog) {
     document.documentElement.classList.remove("holding-item");
     source.button.classList.remove("inventory-drag-source");
     target?.button.classList.remove("inventory-drop-target");
+    showSaleValue(null);
     ghost?.remove();
     if (source.button.hasPointerCapture(pointerId)) source.button.releasePointerCapture(pointerId);
   }
@@ -211,6 +321,7 @@ function createInventoryView(dialog) {
   dialog.addEventListener("pointermove", moveDrag);
   dialog.addEventListener("pointerup", event => {
     if (!drag || event.pointerId !== drag.pointerId) return;
+    if (event.button != null && event.button !== 0) { clearDrag(); return; }
     const { source, ghost } = drag;
     const target = ghost && dialog.open ? slotAt(event.clientX, event.clientY) : null;
     clearDrag();
@@ -253,6 +364,7 @@ function createInventoryView(dialog) {
     getEquipped(category) {
       return equipment.find(slot => slot.category === category)?.item ?? null;
     },
+    getEquippedItems() { return equipment.map(slot => slot.item).filter(Boolean); },
     reset() {
       clearDrag();
       hideTooltip();
@@ -262,6 +374,7 @@ function createInventoryView(dialog) {
         draw(slot);
       }
       feedback.textContent = "";
+      onChange();
     }
   };
 }

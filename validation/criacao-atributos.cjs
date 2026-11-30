@@ -7,13 +7,17 @@ async function main() {
   const {run,elements,races,classes,stats,inventory} = await setup();
   const base = {health:100,energy:100,armor:10,strength:10,stamina:10,willpower:10,intellect:10,
     fireResistance:0,iceResistance:0,poisonResistance:0,lightningResistance:0};
-  const racial = {human:{},goblin:{health:-20,stamina:5},skeleton:{armor:-5,willpower:5},
-    draconic:{health:20,stamina:5,intellect:-5,willpower:-5}};
+  const racial = {
+    human: {strength:1,intellect:1,stamina:-1},
+    goblin: {stamina:2,armor:-1},
+    skeleton: {willpower:2,stamina:-1},
+    draconic: {strength:2,fireResistance:10,willpower:-2}
+  };
   const professional = {
-    adventurer:{stamina:5,fireResistance:10,iceResistance:10,poisonResistance:10,lightningResistance:10},
-    guardian:{health:20,armor:5},
-    elementalist:{fireResistance:20,iceResistance:20,poisonResistance:20,lightningResistance:20},
-    alchemist:{poisonResistance:30,lightningResistance:30}
+    adventurer:{strength:1,stamina:1,willpower:-1},
+    guardian:{armor:2,stamina:1,intellect:-2},
+    elementalist:{willpower:1,strength:-2,fireResistance:10,iceResistance:10,lightningResistance:10},
+    alchemist:{intellect:1,willpower:1,poisonResistance:30,armor:-2}
   };
   const names = {human:"Humano",goblin:"Goblin",skeleton:"Esqueleto",draconic:"Dracônico",
     adventurer:"Aventureiro",guardian:"Guardião",elementalist:"Elementalista",alchemist:"Alquimista"};
@@ -27,6 +31,7 @@ async function main() {
     for (const changes of [racial[race],professional[characterClass]]) {
       for (const [key,amount] of Object.entries(changes)) expected[key]+=amount;
     }
+    expected.health=expected.stamina*10;expected.energy=expected.willpower*10;
     for (const [key,value] of Object.entries(expected)) {
       assert.equal(String(elements.get("creation-"+key).textContent),String(value),`${race}/${characterClass} ${key}`);
     }
@@ -42,19 +47,33 @@ async function main() {
     const player = run("player");
     for (const [key,value] of Object.entries(expected)) assert.equal(player[key],value,`Run ${race}/${characterClass} ${key}`);
     assert.equal(player.maxHealth,expected.health);
-    assert.equal(player.maxEnergy,100);
+    assert.equal(player.maxEnergy,expected.energy);
     assert.equal(elements.get("health").getAttribute("aria-valuenow"),String(expected.health));
     assert.equal(elements.get("health").textContent,"");
     assert.equal(elements.get("health-fill").style.transform,"scaleX(1)");
     assert.equal(elements.get("energy-fill").style.transform,"scaleX(1)");
-    assert.equal(elements.get("inventory-health").textContent,`${expected.health}/${expected.health}`);
+    assert.equal(elements.get("inventory-health").textContent,String(expected.health));
     run("showCharacterSheet()");
     for (const field of stats) {
       if (Object.hasOwn(expected,field.dataset.stat)) assert.equal(String(field.textContent),
-        field.dataset.stat==="energy"?"100/100":String(expected[field.dataset.stat]));
+        String(expected[field.dataset.stat]));
     }
     assert(!Object.hasOwn(player,"magic"),"Energy is the actual player resource");
-    assert.equal(player.spells.length,0,"Future skills remain descriptions");
+    const fixedSpellNames = [];
+    if (race === "draconic") fixedSpellNames.push("Sopro de Fogo");
+    if (characterClass === "alchemist") fixedSpellNames.push("Frasco Venenoso");
+    assert.equal(JSON.stringify(player.spells),JSON.stringify(fixedSpellNames));
+    assert.equal(elements.get("no-spells").hidden,fixedSpellNames.length>0);
+    assert.equal(elements.get("race-trait-description").textContent.includes("Sopro de Fogo"),race==="draconic");
+    assert.equal(elements.get("class-trait-description").textContent.includes("Frasco Venenoso"),characterClass==="alchemist");
+    assert.equal(player.level,1);
+    assert.equal(player.xp,0);
+    assert.equal(run("calculateDamage(player.strength,{damage:{min:1,max:1}},0)"),expected.strength+1);
+    run("player.health=20;player.energy=20;regenerationElapsedMs=0;regenerateResources(10000)");
+    assert(Math.abs(run("player.health")-(20+expected.health*.05*(expected.stamina/100)**.2*10))<1e-8,
+      "Starting Vigor determines regeneration for "+race+"/"+characterClass);
+    assert(Math.abs(run("player.energy")-(20+expected.energy*expected.willpower*.02))<1e-8,
+      "Starting Vontade determines regeneration for "+race+"/"+characterClass);
     combinations++;
   }
 
@@ -101,17 +120,17 @@ async function main() {
   choose(races,"goblin");choose(classes,"guardian");run("updateCharacter()");
   elements.get("start").dispatch("click");
   run("player.health=1;player.energy=2;player.finished=true;showHealth()");
-  assert.equal(elements.get("health-fill").style.transform,"scaleX(0.01)");
+  assert.equal(elements.get("health-fill").style.transform,`scaleX(${1/130})`);
   assert.equal(elements.get("energy-fill").style.transform,"scaleX(0.02)");
   elements.get("reset").dispatch("click");
-  assert.equal(run("player.health"),100);
+  assert.equal(run("player.health"),130);
   assert.equal(run("player.energy"),100);
   assert.equal(run("player.race"),"goblin");
   assert.equal(run("player.characterClass"),"guardian");
   assert.equal(run("player.finished"),false);
-  assert.equal(run("calculateDamage(10,{damage:{min:1,max:1}},5)"),6);
-  assert.equal(run("calculateDamage(enemySpawn.strength,null,player.armor)"),0,
-    "Current enemy balance is explicitly unchanged");
+  assert.equal(run("calculateDamage(10,{damage:{min:1,max:1}},5)"),66/7);
+  assert.equal(run("calculateDamage(enemySpawn.strength,null,player.armor)"),1,
+    "A connected hit retains the minimum of one after armor");
 
   const root=path.resolve(__dirname,"..");
   const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
@@ -123,7 +142,7 @@ async function main() {
   assert(css.includes(".creation-stat-panel"));
   assert(css.includes(".creation-traits"));
   console.log(JSON.stringify({result:"passed",combinations,
-    cases:"Visible stats, traits, preview and run agree; arrows wrap; dice are independent and uniform; entry rolls twice; energy, restart and combat regression",
+    cases:"All 16 approved race/class combinations, elemental resistance focus, preview and sheet/run consistency, actual damage and regeneration, selectors, restart and combat regression",
     limitation:"No browser layout or pointer hit-area verification"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

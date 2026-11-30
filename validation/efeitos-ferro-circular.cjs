@@ -1,10 +1,11 @@
 const assert=require("node:assert/strict");
+const near=(actual,expected)=>assert(Math.abs(actual-expected)<1e-8,actual+" != "+expected);
 const fs=require("node:fs"),path=require("node:path"),cp=require("node:child_process");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const {setup}=require("./harness.cjs");
 
 async function main(){
-  const {run,elements,inventory,bag,weaponSlot,drag,calls,raster}=await setup();
+  const {run,elements,inventory,bag,weaponSlot,drag,calls,raster,equipAbility}=await setup();
   inventory.close();
   const room=elements.get("room"),ink=room.getContext("2d");
   function fresh(race="goblin",characterClass="adventurer"){
@@ -12,9 +13,9 @@ async function main(){
       floor.tiles.fill(1);floor.enemies=[];floor.drops=[];gameTime=0;previous=null;stride=0;lastDirection=0;
       Object.assign(player,{race:'${race}',characterClass:'${characterClass}',x:160,y:160,health:100,maxHealth:100,
         energy:100,maxEnergy:100,strength:20,intellect:10,armor:10,finished:false,flashUntil:0});
-      playerMoved=false;idleStarted=null;`);
+      playerMoved=false;idleStarted=null;abilities.reset();`);
   }
-  function cast(id){run(`abilities.assign(0,'${id}');abilities.activate(0)`);}
+  function cast(id){equipAbility(id);run(`abilities.assign(4,'${id}');abilities.activate(4)`);}
   function render(time,withWorld=false){
     run(`gameTime=${time};ctx.resetTransform();ctx.filter='none';ctx.globalAlpha=1;
       ctx.clearRect(0,0,canvas.width,canvas.height);ctx.setTransform(6,0,0,6,120-player.x*6,180-player.y*6);`);
@@ -68,15 +69,15 @@ async function main(){
       cases++;
     }
   }
-  // The circular strike deals the same one-time damage; its rendering is a separate animation.
+  // The circular strike deals the approved one-time damage; its rendering is a separate animation.
   fresh();run("floor.enemies=[{...enemySpawn,x:180,y:160,health:100,armor:3}]");cast("circle");
-  assert.equal(run("floor.enemies[0].health"),79);assert.equal(run("player.energy"),82);
+  near(run("floor.enemies[0].health"),800/11);assert.equal(run("player.energy"),82);
   const first=run("abilities.circularPose()");
   run("gameTime=308");const last=run("abilities.circularPose()");
   assert(Math.abs(last.angle-first.angle-Math.PI*2)<1e-9,"Weapon covers one full revolution");
   assert.equal(run("abilities.inspect().effects[0].end"),350);
   for(const time of [50,100,150,200,250,300]){render(time);run("abilities.tick(.05)");}
-  assert.equal(run("floor.enemies[0].health"),79,"Rendering and animation ticks cannot repeat the damage");
+  near(run("floor.enemies[0].health"),800/11);
   run("gameTime=350");assert.equal(run("abilities.circularPose()"),null);
 
   // One equipped weapon, with rear/front layering, across all 16 full-body appearances.
@@ -135,7 +136,7 @@ async function main(){
   const sheet=path.resolve(evidenceDir,"dezesseis-combinacoes.png"),phasesPath=path.resolve(evidenceDir,"fases-circular.png");
   fs.writeFileSync(sheet,comparisons.toBuffer("image/png"));fs.writeFileSync(phasesPath,phases.toBuffer("image/png"));
   console.log(JSON.stringify({result:"passed",ironPoses:cases,circularPoses:spins,weapons:weapons.length,
-    cases:"Iron follows all silhouettes, idle/run/attack, filter restoration, unchanged armor/duration, full weapon revolution, single equipped weapon, depth layers, unchanged one-time damage, expiry/reset",
+    cases:"Iron follows all silhouettes, idle/run/attack, filter restoration, unchanged armor/duration, full weapon revolution, single equipped weapon, depth layers, approved one-time damage, expiry/reset",
     preview:gif,sheet,phases:phasesPath,limitation:"Local Canvas render; real browser verification remains pending"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

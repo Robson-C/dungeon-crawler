@@ -9,60 +9,173 @@ document.addEventListener("keydown", event => {
   if ((event.ctrlKey || event.metaKey) && !event.altKey && event.code === "KeyA") event.preventDefault();
 }, { capture: true });
 
-const world = { width: 896, height: 512 };
+const world = { width: 896, height: 896 };
 const tileSize = 16;
 const columns = world.width / tileSize, rows = world.height / tileSize;
 const radius = 5;
 const speed = 72;
-const attributeTiming = Object.freeze({ periodMs: 10000, tickMs: 500 });
+const attributeTiming = Object.freeze({ periodMs: 20 * combatRules.pcMs, tickMs: combatRules.pcMs });
+const resourcesPerAttribute = 10;
 const enemyDropChance = 0.5;
 const dropAnimation = { flight: 420, bounce: 180, deathFade: 180 };
+const titleProgress = createTitleProgress();
 const baseCharacterStats = Object.freeze({
-  health: 100, energy: 100, armor: 10, strength: 10, stamina: 10, willpower: 10, intellect: 10,
+  armor: 10, strength: 10, stamina: 10, willpower: 10, intellect: 10,
   fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0
 });
+
+function resourceMaximums(attributes) {
+  return { maxHealth: Math.max(0, attributes.stamina || 0) * resourcesPerAttribute,
+    maxEnergy: Math.max(0, attributes.willpower || 0) * resourcesPerAttribute };
+}
+
+function withFullResources(attributes) {
+  const maximums = resourceMaximums(attributes);
+  return { ...attributes, ...maximums, health: maximums.maxHealth, energy: maximums.maxEnergy };
+}
 const raceDefinitions = {
-  human: { name: "Humano", modifiers: {}, description: "Sem bônus ou penalidades." },
-  goblin: { name: "Goblin", modifiers: { health: -20, stamina: 5 },
-    description: "+5 Vigor. −20 Vida." },
-  skeleton: { name: "Esqueleto", modifiers: { armor: -5, willpower: 5 },
-    description: "+5 Vontade. −5 Armadura." },
-  draconic: { name: "Dracônico", modifiers: { health: 20, stamina: 5, intellect: -5, willpower: -5 },
-    description: "+20 Vida e +5 Vigor. −5 Intelecto e Vontade. Habilidade de fogo em breve." }
+  human: {
+    name: "Humano",
+    modifiers: { strength: 1, intellect: 1, stamina: -1 },
+    description: "+1 Força e +1 Intelecto. −1 Vigor."
+  },
+  goblin: {
+    name: "Goblin",
+    modifiers: { stamina: 2, armor: -1 },
+    description: "+2 Vigor. −1 Armadura."
+  },
+  skeleton: {
+    name: "Esqueleto",
+    modifiers: { willpower: 2, stamina: -1 },
+    description: "+2 Vontade. −1 Vigor."
+  },
+  draconic: {
+    name: "Dracônico",
+    fixedAbility: "fire",
+    modifiers: { strength: 2, fireResistance: 10, willpower: -2 },
+    description: "+2 Força e +10 de resistência a fogo. −2 Vontade. Sopro de Fogo fixo."
+  }
 };
 const classDefinitions = {
-  adventurer: { name: "Aventureiro", modifiers: { stamina: 5, fireResistance: 10, iceResistance: 10,
-    poisonResistance: 10, lightningResistance: 10 },
-    description: "+5 Vigor e +10 em todas as resistências." },
-  guardian: { name: "Guardião", modifiers: { health: 20, armor: 5 },
-    description: "+20 Vida e +5 Armadura." },
-  elementalist: { name: "Elementalista", modifiers: { fireResistance: 20, iceResistance: 20,
-    poisonResistance: 20, lightningResistance: 20 },
-    description: "+20 em todas as resistências elementais." },
-  alchemist: { name: "Alquimista", modifiers: { poisonResistance: 30, lightningResistance: 30 },
-    description: "+30 de resistência a veneno e elétrica. Habilidade de veneno em breve." }
+  adventurer: {
+    name: "Aventureiro",
+    modifiers: { strength: 1, stamina: 1, willpower: -1 },
+    description: "+1 Força e +1 Vigor. −1 Vontade."
+  },
+  guardian: {
+    name: "Guardião",
+    modifiers: { armor: 2, stamina: 1, intellect: -2 },
+    description: "+2 Armadura e +1 Vigor. −2 Intelecto."
+  },
+  elementalist: {
+    name: "Elementalista",
+    modifiers: { willpower: 1, strength: -2, fireResistance: 10, iceResistance: 10,
+      lightningResistance: 10 },
+    description: "+1 Vontade e +10 nas resistências a fogo, gelo e elétrica. −2 Força."
+  },
+  alchemist: {
+    name: "Alquimista",
+    fixedAbility: "poison",
+    modifiers: { intellect: 1, willpower: 1, poisonResistance: 30, armor: -2 },
+    description: "+1 Intelecto, +1 Vontade e +30 de resistência a veneno. −2 Armadura. Frasco Venenoso fixo."
+  }
 };
 
-// Resistances store percentage points. Elemental damage is a future mechanic.
-function initialCharacterStats(race, characterClass) {
+// Resistances store percentage points. Equipment adds to these values after
+// the run's race, class and level values have been created.
+function initialCharacterStats(race, characterClass, titleId = null) {
   const stats = { ...baseCharacterStats };
   for (const definition of [raceDefinitions[race], classDefinitions[characterClass]]) {
     for (const [stat, modifier] of Object.entries(definition.modifiers)) stats[stat] += modifier;
   }
-  return { ...stats, maxHealth: stats.health, maxEnergy: stats.energy };
+  return statsWithTitle(withFullResources(stats), titleId, resourcesPerAttribute);
 }
+
+function initialFixedAbilities(race, characterClass) {
+  return [
+    raceDefinitions[race]?.fixedAbility,
+    classDefinitions[characterClass]?.fixedAbility
+  ].filter(Boolean);
+}
+
 const targetMaxHealth = 3;
+const enemyExperience = 10;
+const experiencePerLevel = 100;
+const runScoreRules = { perFloor: 100, enemyPerDepth: 10, perPearl: 1 };
+const basicAttackIntervalMs = 700;
+const enemyAttackIntervalSeconds = 1.2;
+const enemyWindupSeconds = 0.55 * 2 / 3;
 const enemyRules = { notice: 46, loseInterest: 96, speed: 49, attackRange: 17, reach: 19,
-  windup: 0.55, recovery: 0.75 };
-const enemySpawn = { radius: 6, health: targetMaxHealth, strength: 1, armor: 0, flashUntil: 0, state: "idle",
+  windup: enemyWindupSeconds, recovery: enemyAttackIntervalSeconds - enemyWindupSeconds };
+// Behavior settings are independent of the combat profiles and depth pool.
+const enemyBehaviorRules = { alertMs: 2000, alertMultiplier: 2,
+  patrolIntervalMs: 10000, patrolChance: .5, patrolMinTiles: 1, patrolMaxTiles: 3,
+  patrolReturnTolerance: 2, patrolBlockedMs: 2000 };
+const enemySpawn = { radius: 6, health: targetMaxHealth, maxHealth: targetMaxHealth,
+  strength: 1, stamina: 0, willpower: 0, intellect: 0, armor: 0, energy: 0, maxEnergy: 0,
+  fireResistance: 0, iceResistance: 0, poisonResistance: 0,
+  lightningResistance: 0, flashUntil: 0, state: "idle",
   direction: Math.PI, remaining: 0 };
+const enemyBaseAttributes = {
+  // Elemental values are percentage points. Zero is the family's open side;
+  // resistances are deliberately modest so equipment remains valuable.
+  skeleton: { strength: 27, stamina: 4, willpower: 2, intellect: 2, armor: 5, fireResistance: 0, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  slime: { strength: 21, stamina: 7, willpower: 1, intellect: 2, armor: 2, fireResistance: 25, iceResistance: 0,
+    poisonResistance: 75, lightningResistance: 0 },
+  rat: { strength: 23, stamina: 3, willpower: 1, intellect: 1, armor: 1, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 25, lightningResistance: 0 },
+  beetle: { strength: 24, stamina: 5, willpower: 1, intellect: 1, armor: 6, fireResistance: 0, iceResistance: 25,
+    poisonResistance: 0, lightningResistance: 25 },
+  armor: { strength: 30, stamina: 7, willpower: 2, intellect: 3, armor: 7, fireResistance: 25, iceResistance: 25,
+    poisonResistance: 0, lightningResistance: 50 }
+};
+const enemyGrowthStats = ["strength", "stamina", "willpower", "intellect", "armor"];
+
+// Family attributes are the only base numbers. Future variants supply additive
+// attribute bonuses here, then inherit the same level growth and resource rules.
+function enemyStatsAtLevel(type, level = 1, attributeBonuses = {}) {
+  const base = enemyBaseAttributes[type];
+  if (!base) throw new Error(`Família de inimigo desconhecida: ${type}`);
+  const enemyLevel = Math.max(1, Math.floor(level));
+  const attributes = { ...base, level: enemyLevel };
+  for (const stat of enemyGrowthStats) {
+    attributes[stat] = base[stat] + enemyLevel - 1 + (attributeBonuses[stat] || 0);
+  }
+  return withFullResources(attributes);
+}
+const enemyBaseStats = Object.fromEntries(Object.keys(enemyBaseAttributes)
+  .map(type => [type, enemyStatsAtLevel(type)]));
 const enemyFamilies = Object.keys(enemyArtData);
+
+// Edit this table to balance the enemy pool. The first matching depth range is
+// used, and the final range continues indefinitely after its upper bound.
+// Weights are relative, so they do not need to add up to 100.
+const enemyPoolByDepth = [
+  { from: 1, to: 2, entries: [{ id: "skeleton", weight: 60 }, { id: "slime", weight: 40 }] },
+  { from: 3, to: 4, entries: [{ id: "skeleton", weight: 40 }, { id: "slime", weight: 35 }, { id: "rat", weight: 25 }] },
+  { from: 5, to: 6, entries: [{ id: "skeleton", weight: 30 }, { id: "slime", weight: 20 }, { id: "rat", weight: 35 }, { id: "beetle", weight: 15 }] },
+  { from: 7, to: 8, entries: [{ id: "skeleton", weight: 25 }, { id: "slime", weight: 15 }, { id: "rat", weight: 25 }, { id: "beetle", weight: 25 }, { id: "armor", weight: 10 }] },
+  { from: 9, to: 10, entries: [{ id: "skeleton", weight: 20 }, { id: "slime", weight: 10 }, { id: "rat", weight: 20 }, { id: "beetle", weight: 30 }, { id: "armor", weight: 20 }] }
+];
+
+function enemyPoolFor(number) {
+  return enemyPoolByDepth.find(pool => number >= pool.from && number <= pool.to) ||
+    (number < enemyPoolByDepth[0].from ? enemyPoolByDepth[0] : enemyPoolByDepth.at(-1));
+}
 
 // A separate cosmetic stream preserves map generation and the number of enemies.
 function enemyFamilyAt(seed, number, index) {
   let value = (seed ^ Math.imul(number, 0x9e3779b1) ^ Math.imul(index + 1, 0x85ebca6b)) >>> 0;
   value = Math.imul(value ^ (value >>> 16), 0x7feb352d) >>> 0;
-  return enemyFamilies[value % enemyFamilies.length];
+  const pool = enemyPoolFor(number);
+  const totalWeight = pool.entries.reduce((sum, entry) => sum + entry.weight, 0);
+  let roll = (value / 4294967296) * totalWeight;
+  for (const entry of pool.entries) {
+    roll -= entry.weight;
+    if (roll < 0) return entry.id;
+  }
+  return pool.entries.at(-1).id;
 }
 let runSeed, depth, floor;
 const steps = [-columns, 1, columns, -1];
@@ -82,9 +195,11 @@ function distancesFrom(tiles, origin) {
   distance[origin] = 0;
   for (let i = 0; i < queue.length; i++) {
     const id = queue[i];
+    const col = id % columns;
     for (const step of steps) {
+      if ((step === -1 && col === 0) || (step === 1 && col === columns - 1)) continue;
       const next = id + step;
-      if (tiles[next] && distance[next] === -1) {
+      if (next >= 0 && next < tiles.length && tiles[next] && distance[next] === -1) {
         distance[next] = distance[id] + 1;
         queue.push(next);
       }
@@ -93,8 +208,113 @@ function distancesFrom(tiles, origin) {
   return distance;
 }
 
-// Subdivide the usable footprint at fresh positions on each floor. Bounds omit the
-// last row/column of each parcel when carved, leaving a shared wall for doorways.
+function pointInPolygon(x, y, polygon) {
+  let inside = false;
+  for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
+    const a = polygon[i], b = polygon[j];
+    if ((a.y > y) !== (b.y > y) && x < (b.x - a.x) * (y - a.y) / (b.y - a.y) + a.x) inside = !inside;
+  }
+  return inside;
+}
+
+function carveCell(tiles, col, row) {
+  if (col > 0 && row > 0 && col < columns - 1 && row < rows - 1) tiles[row * columns + col] = 1;
+}
+
+function carveRoomMask(tiles, room, integer) {
+  const { cx, cy, rx, ry, shape } = room;
+  const polygon = [];
+  if (shape === "blob" || shape === "triangle") {
+    const points = shape === "triangle" ? 5 : 9;
+    for (let index = 0; index < points; index++) {
+      const angle = -Math.PI / 2 + index / points * Math.PI * 2;
+      const wobble = .78 + integer(0, 30) / 100;
+      polygon.push({ x: cx + Math.cos(angle) * rx * wobble, y: cy + Math.sin(angle) * ry * wobble });
+    }
+  }
+  for (let row = Math.max(1, cy - ry - 1); row <= Math.min(rows - 2, cy + ry + 1); row++) {
+    for (let col = Math.max(1, cx - rx - 1); col <= Math.min(columns - 2, cx + rx + 1); col++) {
+      const dx = col + .5 - cx, dy = row + .5 - cy;
+      let inside;
+      if (shape === "circle") inside = dx * dx / (rx * rx) + dy * dy / (ry * ry) <= 1;
+      else if (shape === "rounded") inside = (Math.abs(dx / rx) ** 4 + Math.abs(dy / ry) ** 4) <= 1;
+      else if (shape === "triangle" || shape === "blob") inside = pointInPolygon(col + .5, row + .5, polygon);
+      else inside = Math.abs(dx) <= rx && Math.abs(dy) <= ry;
+      if (inside) carveCell(tiles, col, row);
+    }
+  }
+}
+
+function carveCorridor(tiles, points, width) {
+  const breadth = Math.max(2, Math.min(5, width));
+  const first = -Math.floor((breadth - 1) / 2), last = first + breadth - 1;
+  function segment(a, b) {
+    const horizontal = a.y === b.y;
+    const length = horizontal ? Math.abs(b.x - a.x) : Math.abs(b.y - a.y);
+    const direction = horizontal ? Math.sign(b.x - a.x) : Math.sign(b.y - a.y);
+    for (let step = 0; step <= length; step++) {
+      const along = horizontal ? a.x + step * direction : a.y + step * direction;
+      // A square brush preserves the full width at endpoints and turns, including even widths.
+      const x = horizontal ? along : a.x, y = horizontal ? a.y : along;
+      for (let dy = first; dy <= last; dy++) for (let dx = first; dx <= last; dx++)
+        carveCell(tiles, x + dx, y + dy);
+    }
+  }
+  for (let index = 1; index < points.length; index++) segment(points[index - 1], points[index]);
+}
+
+function carveLayout(integer, style) {
+  const tiles = new Uint8Array(columns * rows), rooms = [];
+  const target = style === "halls" ? integer(3, 5) : style === "open" ? integer(3, 6) : integer(6, 12);
+  const shapePool = style === "open" ? ["rounded", "circle", "blob"]
+    : style === "halls" ? ["rounded", "rectangle", "blob"]
+      : ["rectangle", "rounded", "circle", "triangle", "blob"];
+  const minimumDistance = style === "open" ? 5 : 6;
+  let attempts = 0;
+  while (rooms.length < target && attempts++ < target * 24) {
+    const rx = style === "open" ? integer(5, 8) : integer(3, 7);
+    const ry = style === "open" ? integer(4, 6) : integer(3, 6);
+    const room = { cx: integer(rx + 2, columns - rx - 3), cy: integer(ry + 2, rows - ry - 3),
+      rx, ry, shape: shapePool[integer(0, shapePool.length - 1)] };
+    if (rooms.every(other => Math.hypot(room.cx - other.cx, room.cy - other.cy) >= minimumDistance)) rooms.push(room);
+  }
+  if (rooms.length < 3) return null;
+  const hub = style === "junction" ? rooms.reduce((best, room) =>
+    Math.hypot(room.cx - columns / 2, room.cy - rows / 2) < Math.hypot(best.cx - columns / 2, best.cy - rows / 2) ? room : best) : null;
+  for (const room of rooms) carveRoomMask(tiles, room, integer);
+  const connected = [rooms[0]], remaining = rooms.slice(1);
+  while (remaining.length) {
+    let best = null;
+    for (const from of connected) for (const to of remaining) {
+      const distance = Math.hypot(from.cx - to.cx, from.cy - to.cy);
+      if (!best || distance < best.distance) best = { from, to, distance };
+    }
+    const { from, to } = best;
+    const horizontalFirst = integer(0, 1) === 0;
+    const bend = horizontalFirst ? { x: to.cx, y: from.cy } : { x: from.cx, y: to.cy };
+    const points = [{ x: from.cx, y: from.cy }, bend];
+    if (integer(0, 100) < 30) {
+      const first = horizontalFirst
+        ? { x: Math.round((from.cx + to.cx) / 2), y: from.cy }
+        : { x: from.cx, y: Math.round((from.cy + to.cy) / 2) };
+      const second = horizontalFirst ? { x: first.x, y: to.cy } : { x: to.cx, y: first.y };
+      points.splice(1, 1, first, second);
+    }
+    points.push({ x: to.cx, y: to.cy });
+    carveCorridor(tiles, points, style === "halls" ? integer(2, 3) : integer(2, 5));
+    connected.push(to); remaining.splice(remaining.indexOf(to), 1);
+  }
+  const loopCount = style === "halls" ? integer(0, 2) : integer(1, Math.max(2, Math.floor(rooms.length / 2)));
+  for (let index = 0; index < loopCount; index++) {
+    const from = rooms[integer(0, rooms.length - 1)], to = rooms[integer(0, rooms.length - 1)];
+    if (from !== to) carveCorridor(tiles,
+      [{ x: from.cx, y: from.cy }, { x: to.cx, y: from.cy }, { x: to.cx, y: to.cy }], integer(2, 4));
+  }
+  return { tiles, rooms, hub };
+}
+
+/* Previous rectangular partition helpers were replaced by the organic masks above. */
+/*
 function partitionFloor(integer, style) {
   const pad = style === "halls" ? 4 : 3;
   const x = integer(1, pad), y = integer(1, pad);
@@ -208,6 +428,7 @@ function carveLayout(integer, style) {
   }
   return { tiles, rooms, hub };
 }
+*/
 
 function fillThinIslands(tiles) {
   const seen = new Uint8Array(tiles.length);
@@ -246,17 +467,34 @@ function generateFloor(seed, number) {
   do {
     layout = populateFloor(integer, seed, number);
   } while (!layout);
-  layout.appearance = gameplayArt.appearance(seed, number);
+  layout.appearance = gameplayArt.appearance(seed, number, columns, rows);
   return layout;
 }
 
 function populateFloor(integer, seed, number) {
   const roll = integer(1, 100);
-  const style = roll <= 18 ? "halls" : roll <= 44 ? "junction" : "mixed";
-  const { tiles, rooms, hub } = carveLayout(integer, style);
+  const style = roll <= 16 ? "halls" : roll <= 31 ? "junction" : roll <= 46 ? "open" : "organic";
+  const { tiles, rooms, hub } = carveLayout(integer, style) || {};
+  if (!tiles || !rooms?.length) return null;
   fillThinIslands(tiles);
   const entry = hub && integer(0, 1) ? rooms[0] : rooms[integer(0, rooms.length - 1)];
-  const spawn = tileCenter((entry.cy + integer(-2, 2)) * columns + entry.cx + integer(-2, 2));
+  // Rounded/irregular masks can end in single-cell tips. Start inside a broad
+  // part of the same room rather than accepting any isolated walkable cell.
+  const fitsSpawn = id => [id, id - 1, id - columns, id - columns - 1].some(origin => {
+    const col = origin % columns;
+    return origin >= 0 && col >= 0 && col < columns - 1 &&
+      tiles[origin] && tiles[origin + 1] && tiles[origin + columns] && tiles[origin + columns + 1];
+  });
+  let spawnId = (entry.cy + integer(-2, 2)) * columns + entry.cx + integer(-2, 2);
+  if (!tiles[spawnId] || !fitsSpawn(spawnId)) {
+    const candidates = [];
+    for (let row = Math.max(1, entry.cy - 4); row <= Math.min(rows - 2, entry.cy + 4); row++)
+      for (let col = Math.max(1, entry.cx - 4); col <= Math.min(columns - 2, entry.cx + 4); col++)
+        if (tiles[row * columns + col] && fitsSpawn(row * columns + col)) candidates.push(row * columns + col);
+    if (!candidates.length) return null;
+    spawnId = candidates[integer(0, candidates.length - 1)];
+  }
+  const spawn = tileCenter(spawnId);
   const distances = distancesFrom(tiles, tileAt(spawn.x, spawn.y));
   const ordered = distances.filter(d => d >= 0).sort();
   const protectedDistance = ordered[Math.ceil(ordered.length / 4) - 1];
@@ -279,16 +517,19 @@ function populateFloor(integer, seed, number) {
   if (!landings.length) return null;
   const landing = tileCenter(landings[integer(0, landings.length - 1)]);
   const stairs = { left: landing.x - 16, right: landing.x + 16, top: landing.y - 14, bottom: landing.y + 15 };
-  const enemies = [], total = integer(2, 5) * 2;
+  const enemies = [], total = integer(8, 15);
   while (enemies.length < total && guardSites.length) {
     const p = tileCenter(guardSites.splice(integer(0, guardSites.length - 1), 1)[0]);
     if (Math.hypot(p.x - landing.x, p.y - landing.y) < 36 ||
         enemies.some(e => Math.hypot(p.x - e.x, p.y - e.y) < 35)) continue;
-    enemies.push({ ...enemySpawn, ...p, type: enemyFamilyAt(seed, number, enemies.length),
+    const type = enemyFamilyAt(seed, number, enemies.length);
+    const stats = enemyStatsAtLevel(type, number);
+    enemies.push({ ...enemySpawn, ...stats, ...p, type, maxHealth: stats.health,
       moving: false, stride: 0, lookDirection: Math.PI, recoveryDuration: enemyRules.recovery });
   }
   if (enemies.length < total) return null;
-  return { tiles, spawn, stairs, enemies, drops: [], pathOrigin: -1, paths: null };
+  return { tiles, spawn, stairs, enemies, drops: [], pathOrigin: -1, paths: null,
+    layoutStyle: style, roomShapes: rooms.map(room => room.shape) };
 }
 
 function clearFloor(x, y, r) {
@@ -317,6 +558,13 @@ const menu = document.getElementById("menu");
 const characterCreate = document.getElementById("character-create");
 const game = document.getElementById("game");
 const instructions = document.getElementById("instructions");
+const levelUpDialog = document.getElementById("level-up");
+const levelUpPrompt = document.getElementById("level-up-prompt");
+const levelUpStats = ["strength", "stamina", "willpower", "intellect"];
+const levelUpOptions = levelUpStats.map(stat =>
+  document.getElementById("level-up-" + stat));
+const levelUpValues = levelUpStats.map(stat => document.getElementById("level-up-" + stat + "-value"));
+const levelUpPoints = document.getElementById("level-up-points");
 const play = document.getElementById("play");
 const canvas = document.getElementById("room");
 const ctx = canvas.getContext("2d");
@@ -328,8 +576,31 @@ const pixelsPerUnit = canvas.width / view.width;
 const end = document.getElementById("end");
 const healthDisplay = document.getElementById("health");
 const inventoryHealth = document.getElementById("inventory-health");
+const experienceDisplay = document.getElementById("experience");
+const experienceFill = document.getElementById("experience-fill");
 const inventory = document.getElementById("inventory");
-const inventoryView = createInventoryView(inventory);
+const itemSaleValues = new Map([["normal", 1], ["rare", 2], ["epic", 3]]);
+const canSellInventoryItem = () => !!player && !player.finished && !game.hidden && inventory.open &&
+  gameHasFocus() && !levelUpDialog.open;
+const inventoryView = createInventoryView(inventory, {
+  // Starting equipment and catalog models without a rarity count as normal.
+  getSaleValue: item => itemSaleValues.get(item.rarity) ?? itemSaleValues.get("normal"),
+  canSell: canSellInventoryItem,
+  describeAbility: id => abilityCatalog.find(skill => skill.id === id),
+  onChange: () => {
+    if (!player) return;
+    refreshEquipmentBonuses();
+    abilities.syncEquipment();
+    showHealth();
+    showCharacterSheet();
+  },
+  onSell: (item, value) => {
+    if (!canSellInventoryItem() || !Number.isSafeInteger(value) || value <= 0 ||
+        !Number.isSafeInteger(player.manaPearls + value)) return false;
+    player.manaPearls += value;
+    return true;
+  }
+});
 const inventoryFigure = document.getElementById("inventory-portrait");
 const inventoryFigureCanvas = document.createElement("canvas");
 inventoryFigureCanvas.width = 160;
@@ -342,6 +613,35 @@ const inventoryButton = document.getElementById("open-inventory");
 const energyDisplay = document.getElementById("energy");
 const healthFill = document.getElementById("health-fill");
 const energyFill = document.getElementById("energy-fill");
+const hudPortrait = document.getElementById("hud-player-portrait");
+const hudPortraitCanvas = document.getElementById("hud-portrait-canvas");
+const hudPortraitSource = document.createElement("canvas");
+hudPortraitSource.width = 160;
+hudPortraitSource.height = 144;
+// Measured in the 160x144 three-quarter source pose: [left, top, square side].
+// Keep these with the character artwork; local-file canvases cannot reliably
+// expose image pixels, so portrait framing must never depend on readback.
+const hudPortraitCrops = {
+  "human-adventurer": [65.24, 28.24, 59.52],
+  "human-guardian": [51.23, 7.98, 72.54],
+  "human-elementalist": [59.57, 25.82, 63.86],
+  "human-alchemist": [53.66, 21.16, 70.68],
+  "goblin-adventurer": [52.38, 16.28, 75.24],
+  "goblin-guardian": [42.68, 17.22, 86.64],
+  "goblin-elementalist": [39.68, 19.52, 86.64],
+  "goblin-alchemist": [36.12, 14.16, 95.76],
+  "skeleton-adventurer": [60.14, 20.64, 65.72],
+  "skeleton-guardian": [61.52, 18.52, 66.96],
+  "skeleton-elementalist": [61.52, 20.52, 66.96],
+  "skeleton-alchemist": [59.95, 23.7, 65.1],
+  "draconic-adventurer": [47.31, 7.98, 76.38],
+  "draconic-guardian": [53.06, 2.56, 76.88],
+  "draconic-elementalist": [46.89, 8.56, 83.22],
+  "draconic-alchemist": [55.03, 10.62, 80.94]
+};
+let hudPortraitAppearance = null;
+const minimapCanvas = document.getElementById("minimap-canvas");
+const minimapCtx = minimapCanvas.getContext("2d");
 const gameFeedback = document.getElementById("game-feedback");
 const camera = { left: 0, top: 0 };
 const attackDistance = 18, pickupDistance = 10;
@@ -350,23 +650,214 @@ let ignoreWorldClick = false;
 let feedbackUntil = 0;
 let player;
 let previous = null;
+let gameWindowFocused = document.hasFocus?.() ?? true;
+function gameHasFocus() { return gameWindowFocused && !document.hidden; }
 let gameTime = 0;
 let regenerationElapsedMs = 0;
+let levelUpPending = 0; // Unspent points: two for every level gained.
+
+const equipmentNumericStats = ["armor", "strength", "stamina", "willpower", "intellect",
+  "fireResistance", "iceResistance", "poisonResistance", "lightningResistance",
+  "maxHealth", "maxEnergy"];
+const elementalDamageStats = [
+  ["fireDamage", "fire"], ["iceDamage", "ice"], ["poisonDamage", "poison"],
+  ["lightningDamage", "lightning"]
+];
+
+function emptyEquipmentBonuses() {
+  return {
+    armor: 0, strength: 0, stamina: 0, willpower: 0, intellect: 0,
+    fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0,
+    maxHealth: 0, maxEnergy: 0,
+    elementalDamage: Object.fromEntries(elementalDamageStats.map(([, element]) =>
+      [element, { min: 0, max: 0 }]))
+  };
+}
+
+function addEquipmentStat(bonuses, entry) {
+  if (!entry?.stat) return;
+  const elemental = elementalDamageStats.find(([stat]) => stat === entry.stat);
+  if (elemental && entry.damage) {
+    const range = bonuses.elementalDamage[elemental[1]];
+    range.min += Number.isFinite(entry.damage.min) ? entry.damage.min : 0;
+    range.max += Number.isFinite(entry.damage.max) ? entry.damage.max : 0;
+    return;
+  }
+  if (equipmentNumericStats.includes(entry.stat)) {
+    bonuses[entry.stat] += Number.isFinite(entry.value) ? entry.value : 0;
+  }
+}
+
+function collectEquipmentBonuses() {
+  const bonuses = emptyEquipmentBonuses();
+  for (const item of inventoryView.getEquippedItems()) {
+    addEquipmentStat(bonuses, item.baseStat);
+    for (const extra of item.extras || []) addEquipmentStat(bonuses, extra);
+  }
+  return bonuses;
+}
+
+function rollEquipmentElementalHits(target) {
+  const bonuses = player?.equipmentBonuses?.elementalDamage;
+  if (!bonuses || !target) return [];
+  const hits = [];
+  for (const [element, resistance] of [["fire", "fireResistance"], ["ice", "iceResistance"],
+    ["poison", "poisonResistance"], ["lightning", "lightningResistance"]]) {
+    const range = bonuses[element];
+    if (!range || range.max <= 0) continue;
+    const raw = range.min + Math.floor(Math.random() * (range.max - range.min + 1));
+    hits.push({ type: element, damage: titleDamage(player, target,
+      elementalDamageAfterResistance(raw, target[resistance] || 0), { kind: "elemental", element }),
+      color: damageColors[element] });
+  }
+  return hits;
+}
+
+function rollEquipmentElementalDamage(target) {
+  return rollEquipmentElementalHits(target).reduce((total, hit) => total + hit.damage, 0);
+}
+
+function refreshEquipmentBonuses() {
+  if (!player) return;
+  const previous = player.equipmentBonuses || emptyEquipmentBonuses();
+  // Remove only the prior equipment contribution. Temporary effects such as
+  // Pele de Ferro remain in player.armor while the gear is being swapped.
+  for (const stat of equipmentNumericStats) {
+    if (stat === "maxHealth" || stat === "maxEnergy") continue;
+    player[stat] -= previous[stat] || 0;
+  }
+  player.maxHealth -= (previous.maxHealth || 0) + (previous.stamina || 0) * resourcesPerAttribute;
+  player.maxEnergy -= (previous.maxEnergy || 0) + (previous.willpower || 0) * resourcesPerAttribute;
+
+  const next = collectEquipmentBonuses();
+  for (const stat of equipmentNumericStats) {
+    if (stat === "maxHealth" || stat === "maxEnergy") continue;
+    player[stat] += next[stat] || 0;
+  }
+  player.maxHealth += (next.maxHealth || 0) + (next.stamina || 0) * resourcesPerAttribute;
+  player.maxEnergy += (next.maxEnergy || 0) + (next.willpower || 0) * resourcesPerAttribute;
+  player.health = Math.min(player.health, player.maxHealth);
+  player.energy = Math.min(player.energy, player.maxEnergy);
+  player.equipmentBonuses = next;
+}
+const runStats = { maxDepth: 1, defeated: 0, enemyPoints: 0, result: null, titleReward: null };
+
+// Backend entry point for the future creation screen. It does not save or
+// change an existing hero; the title is copied into the next run only.
+function selectHeroTitle(id) {
+  if (player && !game.hidden && !player.finished) return false;
+  return titleProgress.selectTitle(id);
+}
+const titleView = createTitleView({ progress: titleProgress, select: selectHeroTitle,
+  changed: () => updateCharacter(), canInspect: () => !characterCreate.hidden });
+const damageNumbers = [];
+let damageNumberSerial = 0;
+const damageNumberDuration = 700;
 
 function formatResource(value) {
   return String(Math.floor(value));
 }
 
+function calculateRunScore() {
+  const floorsPassed = Math.max(0, runStats.maxDepth - 1);
+  const floorPoints = floorsPassed * runScoreRules.perFloor;
+  const enemyPoints = runStats.enemyPoints;
+  const salePoints = player.manaPearls * runScoreRules.perPearl;
+  return { maxDepth: runStats.maxDepth, defeated: runStats.defeated,
+    floorsPassed, pearls: player.manaPearls, floorPoints, enemyPoints, salePoints,
+    total: floorPoints + enemyPoints + salePoints };
+}
+
+function resetLevelUpChoice() {
+  levelUpPoints.textContent = formatResource(levelUpPending);
+  for (const [index, stat] of levelUpStats.entries()) {
+    levelUpValues[index].textContent = player ? formatResource(player[stat] - (player.equipmentBonuses?.[stat] || 0)) : "0";
+    levelUpOptions[index].disabled = !levelUpPending;
+  }
+}
+
+function openLevelUpChoice() {
+  if (!levelUpPending || player.finished) return;
+  resetLevelUpChoice();
+  levelUpPrompt.textContent = "A partida está pausada. Use os pontos como quiser.";
+  document.getElementById("level-up-title").textContent = `Nível ${formatResource(player.level)} alcançado`;
+  if (levelUpDialog.open) return;
+  previous = null;
+  levelUpDialog.showModal();
+  levelUpOptions[0]?.focus();
+}
+
+function chooseLevelUpAttribute(stat) {
+  if (!levelUpDialog.open || !levelUpPending || player.finished || !levelUpStats.includes(stat)) return;
+  player[stat] += 1;
+  if (stat === "stamina") {
+    player.maxHealth += resourcesPerAttribute;
+    player.health += resourcesPerAttribute;
+  } else if (stat === "willpower") {
+    player.maxEnergy += resourcesPerAttribute;
+    player.energy += resourcesPerAttribute;
+  }
+  levelUpPending -= 1;
+  resetLevelUpChoice();
+  showHealth();
+  showCharacterSheet();
+  if (!levelUpPending) {
+    previous = null;
+    levelUpDialog.close();
+    canvas.focus();
+  }
+}
+
+function gainExperience(amount) {
+  if (!player || player.finished || amount <= 0) return;
+  player.xp += amount;
+  while (player.xp >= experiencePerLevel) {
+    player.xp -= experiencePerLevel;
+    player.level += 1;
+    levelUpPending += 2;
+  }
+  showExperience();
+  showCharacterSheet();
+  resetLevelUpChoice();
+  openLevelUpChoice();
+}
+
+levelUpOptions.forEach((button, index) => {
+  button?.addEventListener("click", () =>
+    chooseLevelUpAttribute(levelUpStats[index]));
+});
+levelUpDialog.addEventListener("cancel", event => event.preventDefault());
+levelUpDialog.addEventListener("close", () => { previous = null; });
+
+function healthRegenerationPerSecond(stamina) {
+  // Fraction of maximum health per second; Vigor above 100 only adds maximum health.
+  return .05 * Math.pow(Math.min(100, Math.max(0, stamina)) / 100, .2);
+}
+
+function regenerateActorResources(actor, fraction) {
+  if (!actor || actor.health <= 0) return;
+  for (const [resource, maximum, attribute] of [["health", "maxHealth", "stamina"],
+    ["energy", "maxEnergy", "willpower"]]) {
+    const limit = actor[maximum] || 0;
+    const rate = Math.max(0, actor[attribute] || 0);
+    if (limit <= 0 || rate <= 0) continue;
+    const recovery = resource === "health"
+      ? healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000
+      : rate * .02 * fraction;
+    actor[resource] = Math.min(limit, (actor[resource] || 0) + limit * recovery);
+  }
+}
+
 function regenerateResources(elapsedMs) {
-  if (!player || player.finished || player.health <= 0 || game.hidden ||
+  if (!player || player.finished || player.health <= 0 || game.hidden || !gameHasFocus() || levelUpDialog.open ||
       !Number.isFinite(elapsedMs) || elapsedMs <= 0) return;
   regenerationElapsedMs += elapsedMs;
   const ticks = Math.floor((regenerationElapsedMs + 1e-7) / attributeTiming.tickMs);
   if (!ticks) return;
   regenerationElapsedMs = Math.max(0, regenerationElapsedMs - ticks * attributeTiming.tickMs);
   const fraction = ticks * attributeTiming.tickMs / attributeTiming.periodMs;
-  player.health = Math.min(player.maxHealth, player.health + Math.max(0, player.stamina) * fraction);
-  player.energy = Math.min(player.maxEnergy, player.energy + Math.max(0, player.willpower) * fraction);
+  regenerateActorResources(player, fraction);
+  for (const enemy of floor.enemies) regenerateActorResources(enemy, fraction);
   showHealth();
   abilities.refresh();
   if (inventory.open) showCharacterSheet();
@@ -379,24 +870,40 @@ let lastDirection = 0;
 let swing = null;
 let pendingSwingDirection = null;
 const swingDuration = 300;
+let basicAttackReadyAt = 0;
 let mousePoint = null;
 let doubleUntil = 0;
-let doubleConfirmationClick = null;
+let doubleAnimationUntil = 0;
+// Composite the complete body and weapon once, then apply 50% opacity uniformly.
+const decoyFigure = document.createElement("canvas");
+decoyFigure.width = decoyFigure.height = 256;
 const abilities = createAbilitySystem({
   player: () => player, enemies: () => floor?.enemies || [], time: () => gameTime,
-  active: () => !game.hidden && !inventory.open && !itemCatalogDialog.open,
+  paused: () => levelUpDialog.open || !gameHasFocus(),
+  fixedAbilities: () => initialFixedAbilities(player?.race, player?.characterClass),
+  equipmentAbilities: () => inventoryView.getEquippedItems().map(item => item.grantedAbility).filter(Boolean),
+  availableChanged: ids => { if (player) player.spells = ids.map(id => abilityCatalog.find(skill => skill.id === id).name); },
+  active: () => !game.hidden && gameHasFocus() && !inventory.open && !levelUpDialog.open,
+  notice: text => tellPlayer(text),
   stop: () => { clearPlayerOrder(); clearSwings(); }, focus: () => canvas.focus(),
   line: (a, b, r) => clearPath(a, b, r), floorClear: (x, y, r) => clearFloor(x, y, r),
+  damageNumber: (target, amount, color) => addDamageNumber(target, amount, color),
+  enemyDamaged: (target, amount) => alertEnemyFromDamage(target, amount, gameTime),
+  modifyDamage: (target, amount, component) => titleDamage(player, target, amount, component),
   enemyCanStand: (enemy, x, y) => clearFloor(x, y, enemy.radius) &&
     Math.hypot(x - player.x, y - player.y) >= enemy.radius + radius &&
     floor.enemies.every(other => other === enemy || !other.health ||
       Math.hypot(x - other.x, y - other.y) >= enemy.radius + other.radius),
   face: angle => { lastDirection = angle; facing = Math.cos(angle) < 0 ? -1 : 1; },
   heading: () => lastDirection,
+  decoyRadius: radius,
+  decoyAppearance: () => ({race:player.race,characterClass:player.characterClass,weapon:inventoryView.getEquipped("weapon")}),
+  commandDecoy, updateDecoy,
   drawWeapon: (context, x, y, angle) => gameplayArt.equippedWeapon(context,
     inventoryView.getEquipped("weapon"), x, y, angle),
   beginDouble: angle => {
-    clearSwings(); doubleUntil = gameTime + 340;
+    clearSwings(); doubleUntil = gameTime + doubleCutDelayMs * 2;
+    doubleAnimationUntil = gameTime + doubleCutDelayMs + swingDuration;
     swing = { direction: angle, started: gameTime, checked: 0, hit: true, ability: true,
       x: player.x, y: player.y };
   },
@@ -407,6 +914,45 @@ const abilities = createAbilitySystem({
 function rect(x, y, w, h, color) {
   ctx.fillStyle = color;
   ctx.fillRect(x, y, w, h);
+}
+
+function addDamageNumber(target, amount, color = damageColors.physical, stackIndex = 0) {
+  if (!target || !Number.isFinite(amount) || amount <= 0) return;
+  const value = Math.floor(amount);
+  if (value <= 0) return;
+  const isPlayer = target === player;
+  const height = isPlayer ? 18 : (enemyArtData[target.type]?.height ?? 12);
+  const lane = (damageNumberSerial++ % 3 - 1) * 3;
+  damageNumbers.push({
+    x: target.x + lane,
+    y: target.y - height - 3 - stackIndex * 5.5,
+    value,
+    color,
+    start: gameTime,
+    end: gameTime + damageNumberDuration
+  });
+}
+
+function drawDamageNumbers(now) {
+  ctx.save();
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.font = "700 5px Georgia, serif";
+  ctx.lineWidth = .9;
+  ctx.strokeStyle = "#071116e8";
+  for (const number of damageNumbers) {
+    const progress = Math.max(0, Math.min(1, (now - number.start) / damageNumberDuration));
+    const fade = progress < .16 ? progress / .16 : Math.max(0, 1 - (progress - .16) / .84);
+    ctx.globalAlpha = fade;
+    const y = number.y - progress * 8;
+    ctx.strokeText(String(number.value), number.x, y);
+    ctx.fillStyle = number.color;
+    ctx.fillText(String(number.value), number.x, y);
+  }
+  ctx.restore();
+  for (let index = damageNumbers.length - 1; index >= 0; index--) {
+    if (now >= damageNumbers[index].end) damageNumbers.splice(index, 1);
+  }
 }
 
 // Stable stone texture for each tile position.
@@ -591,16 +1137,16 @@ function updateCharacter() {
   hurtCtx.fillRect(0, 0, hurtSprite.width, hurtSprite.height);
   const preview = document.getElementById("preview");
   const inventoryPortrait = document.getElementById("inventory-portrait");
-  preview.dataset.appearance = inventoryPortrait.dataset.appearance = `${race.value}-${characterClass.value}`;
+  const appearance = `${race.value}-${characterClass.value}`;
+  preview.dataset.appearance = inventoryPortrait.dataset.appearance = hudPortrait.dataset.appearance = appearance;
   const existingHuman = race.value === "human" && ["adventurer","guardian"].includes(characterClass.value);
-  preview.style.backgroundImage = existingHuman ? "" :
-    `url("assets/characters/${race.value}-${characterClass.value}.webp")`;
+  const customSheet = existingHuman ? "" : `url("assets/characters/${race.value}-${characterClass.value}.webp")`;
+  preview.style.backgroundImage = customSheet;
   preview.style.backgroundSize = existingHuman ? "" : "900% 500%";
-  inventoryPortrait.style.setProperty("--character-sheet", existingHuman ? "" :
-    `url("assets/characters/${race.value}-${characterClass.value}.webp")`);
+  inventoryPortrait.style.setProperty("--character-sheet", customSheet);
   if (!existingHuman) gameplayArt.prepareCharacter(race.value, characterClass.value);
-  const stats = initialCharacterStats(race.value, characterClass.value);
-  for (const stat of Object.keys(baseCharacterStats)) {
+  const stats = initialCharacterStats(race.value, characterClass.value, titleProgress.getProfile().selectedTitle);
+  for (const stat of ["health", "energy", ...Object.keys(baseCharacterStats)]) {
     document.getElementById(`creation-${stat}`).textContent = formatResource(stats[stat]);
   }
   for (const [type, definitions] of [["race", raceDefinitions], ["class", classDefinitions]]) {
@@ -617,9 +1163,43 @@ function updateCharacter() {
     document.getElementById(`${type}-trait-name`).textContent = definition.name;
     document.getElementById(`${type}-trait-description`).textContent = definition.description;
   }
-  const appearance = `Raça ${raceDefinitions[race.value].name}, classe ${classDefinitions[characterClass.value].name}`;
-  inventoryPortrait.setAttribute("aria-label", appearance);
-  preview.setAttribute("aria-label", appearance);
+  titleView.refresh();
+  const accessibleAppearance = `Raça ${raceDefinitions[race.value].name}, classe ${classDefinitions[characterClass.value].name}`;
+  inventoryPortrait.setAttribute("aria-label", accessibleAppearance);
+  preview.setAttribute("aria-label", accessibleAppearance);
+  hudPortrait.setAttribute("aria-label", accessibleAppearance);
+  drawHudPortrait();
+}
+
+function drawHudPortrait() {
+  const appearance = hudPortrait.dataset.appearance;
+  if (!appearance || hudPortraitAppearance === appearance) return;
+  hudPortraitAppearance = null;
+  const crop = hudPortraitCrops[appearance];
+  if (!crop) return;
+  const [race, characterClass] = appearance.split("-");
+  const ink = hudPortraitCanvas.getContext("2d");
+  ink.resetTransform();
+  const shade = ink.createRadialGradient(76, 62, 8, 76, 76, 110);
+  shade.addColorStop(0, "#26322e");
+  shade.addColorStop(1, "#080e10");
+  ink.fillStyle = shade;
+  ink.fillRect(0, 0, 152, 152);
+  ink.imageSmoothingEnabled = true;
+  ink.imageSmoothingQuality = "high";
+  const source = hudPortraitSource.getContext("2d");
+  source.resetTransform();
+  source.clearRect(0, 0, 160, 144);
+  const scale = 118 / 21;
+  source.setTransform(scale, 0, 0, scale, 0, 0);
+  // Fixed three-quarter pose, without a weapon or a walk animation.
+  const painted = gameplayArt.character(source, 80 / scale, 132 / scale, race, characterClass,
+    Math.PI / 4, true, 0, false, null, null);
+  // Retry on subsequent frames if this character's image is still loading.
+  if (!painted) return;
+  const [cropX, cropY, side] = crop;
+  ink.drawImage(hudPortraitSource, cropX, cropY, side, side, 0, 0, 152, 152);
+  hudPortraitAppearance = appearance;
 }
 
 function bladePose(x, y, elapsed) {
@@ -636,7 +1216,7 @@ function bladePose(x, y, elapsed) {
 function calculateDamage(strength = 0, weapon = null, armor = 0) {
   const range = weapon?.damage;
   const weaponDamage = range ? range.min + Math.floor(Math.random() * (range.max - range.min + 1)) : 0;
-  return Math.max(0, strength + weaponDamage - armor);
+  return physicalDamageAfterArmor(strength + weaponDamage, armor);
 }
 
 // Keep the original sampled trail for the remaining pixel sprites.
@@ -681,19 +1261,141 @@ function clearPath(a, b, padding) {
   return true;
 }
 
-function pursuitPoint(enemy) {
-  if (clearPath(enemy, player, enemy.radius)) return player;
-  const origin = tileAt(player.x, player.y);
-  if (floor.pathOrigin !== origin) {
-    floor.paths = distancesFrom(floor.tiles, origin);
-    floor.pathOrigin = origin;
+const enemyPursuitRoutes = new WeakMap();
+const enemyBehaviors = new WeakMap();
+
+function enemyBehaviorRandom(behavior) {
+  behavior.randomState = (Math.imul(1664525, behavior.randomState) + 1013904223) >>> 0;
+  return behavior.randomState / 4294967296;
+}
+
+function enemyBehaviorFor(enemy, now) {
+  let behavior = enemyBehaviors.get(enemy);
+  if (!behavior || behavior.floor !== floor) {
+    behavior = { floor, alertUntil: 0, patrol: null,
+      randomState: ((runSeed ?? 0) ^ Math.imul(depth ?? 1, 0x9e3779b1) ^
+        Math.imul(floor.enemies.indexOf(enemy) + 1, 0x85ebca6b) ^
+        Math.imul(Math.floor(enemy.x), 374761393) ^ Math.imul(Math.floor(enemy.y), 668265263)) >>> 0 };
+    // Stagger the first check; subsequent checks are ten seconds apart.
+    behavior.nextPatrolAt = now + enemyBehaviorRandom(behavior) * enemyBehaviorRules.patrolIntervalMs;
+    enemyBehaviors.set(enemy, behavior);
   }
-  const id = tileAt(enemy.x, enemy.y);
-  const next = steps.map(step => id + step).find(neighbor =>
-    floor.paths[neighbor] >= 0 && floor.paths[neighbor] < floor.paths[id]);
-  if (next === undefined) return tileCenter(id);
-  const goal = tileCenter(next);
-  return clearPath(enemy, goal, enemy.radius) ? goal : tileCenter(id);
+  return behavior;
+}
+
+function alertEnemyFromDamage(enemy, damage, now = gameTime) {
+  if (!enemy.health || !Number.isFinite(damage) || damage <= 0) return;
+  enemyBehaviorFor(enemy, now).alertUntil = now + enemyBehaviorRules.alertMs;
+}
+
+function moveEnemyStep(target, goal, dt) {
+  const vx = goal.x - target.x, vy = goal.y - target.y;
+  const length = Math.hypot(vx, vy);
+  if (!length) return false;
+  const step = Math.min(enemyRules.speed * Math.min(dt, 0.05), length) / length;
+  const x = target.x + vx * step, y = target.y + vy * step;
+  if (!clearFloor(x, y, target.radius) || Math.hypot(x - player.x, y - player.y) < target.radius + radius ||
+      floor.enemies.some(other => other !== target && other.health && Math.hypot(x - other.x, y - other.y) < target.radius + other.radius)) return false;
+  target.direction = target.lookDirection = Math.atan2(vy, vx);
+  target.stride = (target.stride ?? 0) + Math.hypot(x - target.x, y - target.y);
+  target.moving = true;
+  target.x = x; target.y = y;
+  return step > 0;
+}
+
+function patrolDestination(enemy, behavior) {
+  const firstDirection = Math.floor(enemyBehaviorRandom(behavior) * 8);
+  for (let index = 0; index < 8; index++) {
+    const angle = ((firstDirection + index) % 8) * Math.PI / 4;
+    const tiles = enemyBehaviorRules.patrolMinTiles + Math.floor(enemyBehaviorRandom(behavior) *
+      (enemyBehaviorRules.patrolMaxTiles - enemyBehaviorRules.patrolMinTiles + 1));
+    for (let distance = tiles * tileSize; distance >= enemyBehaviorRules.patrolMinTiles * tileSize; distance -= tileSize) {
+      const goal = { x: enemy.x + Math.cos(angle) * distance, y: enemy.y + Math.sin(angle) * distance };
+      if (clearPatrolPath(enemy, goal, enemy.radius) && Math.hypot(goal.x - player.x, goal.y - player.y) >= enemy.radius + radius &&
+          floor.enemies.every(other => other === enemy || !other.health || Math.hypot(goal.x - other.x, goal.y - other.y) >= enemy.radius + other.radius)) return goal;
+    }
+  }
+  return null;
+}
+
+function clearPatrolPath(a, b, padding) {
+  // Short patrols need finer corner checks than the long sight-line sampler.
+  const samples = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / .5);
+  for (let index = 1; index <= samples; index++) {
+    if (!clearFloor(a.x + (b.x - a.x) * index / samples,
+        a.y + (b.y - a.y) * index / samples, padding)) return false;
+  }
+  return true;
+}
+
+function updateEnemyPatrol(enemy, behavior, now, dt) {
+  if (!behavior.patrol) {
+    if (now < behavior.nextPatrolAt) return;
+    // Never replay missed checks after a long frame, combat or blocked path.
+    behavior.nextPatrolAt = now + enemyBehaviorRules.patrolIntervalMs;
+    if (enemyBehaviorRandom(behavior) >= enemyBehaviorRules.patrolChance) return;
+    const destination = patrolDestination(enemy, behavior);
+    if (!destination) return;
+    behavior.patrol = { origin: { x: enemy.x, y: enemy.y }, destination,
+      returning: false, lastProgressAt: now };
+  }
+  const patrol = behavior.patrol;
+  if (!patrol.returning && Math.hypot(enemy.x - patrol.destination.x, enemy.y - patrol.destination.y) <= .35) {
+    patrol.returning = true;
+    patrol.lastProgressAt = now;
+    enemyPursuitRoutes.delete(enemy);
+  }
+  if (patrol.returning && Math.hypot(enemy.x - patrol.origin.x, enemy.y - patrol.origin.y) <= enemyBehaviorRules.patrolReturnTolerance) {
+    behavior.patrol = null;
+    enemy.state = "idle";
+    enemyPursuitRoutes.delete(enemy);
+    return;
+  }
+  enemy.state = "patrol";
+  const goal = pursuitPoint(enemy, patrol.returning ? patrol.origin : patrol.destination,
+    (a, b) => clearPatrolPath(a, b, enemy.radius));
+  if (goal && moveEnemyStep(enemy, goal, dt)) patrol.lastProgressAt = now;
+  else if (!goal || now - patrol.lastProgressAt >= enemyBehaviorRules.patrolBlockedMs) {
+    enemyPursuitRoutes.delete(enemy);
+    if (!patrol.returning) {
+      patrol.returning = true;
+      patrol.lastProgressAt = now;
+    } else {
+      // A newly sealed return route must not force a move through walls/actors.
+      behavior.patrol = null;
+      enemy.state = "idle";
+    }
+  }
+}
+
+function stopEnemySearch(enemy) {
+  enemy.state = "idle";
+  enemy.lastSeenPlayer = null;
+  enemyPursuitRoutes.delete(enemy);
+}
+
+function pursuitPoint(enemy, destination, segmentClear = (a, b) => clearPath(a, b, enemy.radius)) {
+  if (segmentClear(enemy, destination)) {
+    enemyPursuitRoutes.delete(enemy);
+    return destination;
+  }
+  let pursuit = enemyPursuitRoutes.get(enemy);
+  const changed = !pursuit || Math.hypot(destination.x - pursuit.goal.x,
+    destination.y - pursuit.goal.y) > 4;
+  if (!pursuit?.route?.length || changed || pursuit.floor !== floor ||
+      !segmentClear(enemy, pursuit.route[0])) {
+    pursuit = { goal: { ...destination }, floor,
+      route: findPlayerPath(destination, enemy.radius, enemy, segmentClear,
+        (x, y) => clearFloor(x, y, enemy.radius)) };
+    enemyPursuitRoutes.set(enemy, pursuit);
+  }
+  const route = pursuit.route;
+  if (!route) return null;
+  while (route.length && Math.hypot(route[0].x - enemy.x, route[0].y - enemy.y) <= .35) route.shift();
+  for (let index = route.length - 1; index > 0; index--) {
+    if (segmentClear(enemy, route[index])) { route.splice(0, index); break; }
+  }
+  return route[0] || null;
 }
 
 function enemyAttackConnects(target, dx, dy) {
@@ -707,13 +1409,35 @@ function enemyAttackConnects(target, dx, dy) {
   return Math.hypot(dx - along * ux, dy - along * uy) <= radius;
 }
 
+function reactToEnemyHit(attacker) {
+  if (player.finished || player.health <= 0 || game.hidden || playerMoved || playerOrder ||
+      !gameHasFocus() || levelUpDialog.open ||
+      abilities.isAiming() || abilities.isPicking()) return;
+  playerOrder = { type: "attack", target: attacker };
+}
+
 function updateEnemy(target, now, dt) {
   target.moving = false;
   if (!target.health || player.finished) return;
   if (abilities.frozen(target)) return;
+  const behavior = enemyBehaviorFor(target, now);
   const victim = abilities.lure(target) || player;
   const dx = victim.x - target.x, dy = victim.y - target.y;
   const distance = Math.hypot(dx, dy);
+  const remembered = target.lastSeenPlayer;
+  const atLastSeen = remembered && Math.hypot(remembered.x - target.x, remembered.y - target.y) <= target.radius;
+  const notice = enemyRules.notice * (now < behavior.alertUntil ? enemyBehaviorRules.alertMultiplier : 1);
+  const limit = target.state === "idle" || target.state === "patrol" || (victim === player && atLastSeen)
+    ? notice : enemyRules.loseInterest;
+  const visible = distance <= limit && clearPath(target, victim, 0);
+  // Copy only positions actually seen; an occluded player cannot move this destination.
+  if (victim === player && visible) target.lastSeenPlayer = { x: player.x, y: player.y };
+  if (visible || target.state === "windup" || target.state === "recovery") {
+    if (behavior.patrol) enemyPursuitRoutes.delete(target);
+    behavior.patrol = null;
+    behavior.nextPatrolAt = now + enemyBehaviorRules.patrolIntervalMs;
+  }
+  let recoveryOverflow = 0;
   if (target.state === "windup" || target.state === "recovery") {
     target.remaining -= dt;
     if (target.remaining > 0) return;
@@ -721,45 +1445,52 @@ function updateEnemy(target, now, dt) {
       if (enemyAttackConnects(target, dx, dy) && clearPath(target, victim, 0)) {
         if (victim !== player) {
           abilities.hitDecoy(); target.state = "recovery";
-          target.remaining = target.recoveryDuration = enemyRules.recovery;
+          target.remaining += enemyRules.recovery;
+          target.recoveryDuration = enemyRules.recovery;
           return;
         }
         const damage = calculateDamage(target.strength ?? 1, target.weapon, player.armor);
+        const healthBeforeHit = player.health;
         player.health = Math.max(0, player.health - damage);
+        addDamageNumber(player, healthBeforeHit - player.health, "#ff8270");
         player.flashUntil = now + 240;
         showHealth();
         if (player.health === 0) finishRun();
+        else reactToEnemyHit(target);
       }
       target.state = "recovery";
-      target.remaining = enemyRules.recovery;
+      // Carry the elapsed fraction into recovery to keep the complete cycle at 1.2s.
+      target.remaining += enemyRules.recovery;
       target.recoveryDuration = enemyRules.recovery;
       return;
     }
+    recoveryOverflow = -target.remaining;
     target.state = "chase";
   }
-  const limit = target.state === "idle" ? enemyRules.notice : enemyRules.loseInterest;
-  if (distance > limit) { target.state = "idle"; return; }
-  if (target.state === "idle" && !clearPath(target, victim, 0)) return;
-  if (distance <= enemyRules.attackRange && clearPath(target, victim, 0)) {
+  let destination = victim;
+  if (victim === player && !visible) {
+    destination = target.lastSeenPlayer;
+    if (!destination || Math.hypot(destination.x - target.x, destination.y - target.y) > enemyRules.loseInterest ||
+        Math.hypot(destination.x - target.x, destination.y - target.y) <= target.radius) {
+      if (target.lastSeenPlayer || (target.state !== "idle" && target.state !== "patrol")) stopEnemySearch(target);
+      else target.lastSeenPlayer = null;
+      updateEnemyPatrol(target, behavior, now, dt); return;
+    }
+  } else if (!visible) {
+    if (target.lastSeenPlayer || (target.state !== "idle" && target.state !== "patrol")) stopEnemySearch(target);
+    updateEnemyPatrol(target, behavior, now, dt); return;
+  }
+  behavior.nextPatrolAt = now + enemyBehaviorRules.patrolIntervalMs;
+  if (visible && distance <= enemyRules.attackRange) {
     target.direction = Math.atan2(dy, dx);
     target.state = "windup";
-    target.remaining = enemyRules.windup;
+    target.remaining = Math.max(0, enemyRules.windup - recoveryOverflow);
     return;
   }
   target.state = "chase";
-  const goal = victim === player ? pursuitPoint(target) : victim;
-  const vx = goal.x - target.x, vy = goal.y - target.y;
-  const length = Math.hypot(vx, vy);
-  if (!length) return;
-  const step = Math.min(enemyRules.speed * dt, length) / length;
-  const x = target.x + vx * step, y = target.y + vy * step;
-  if (clearFloor(x, y, target.radius) && Math.hypot(x - player.x, y - player.y) >= target.radius + radius &&
-      floor.enemies.every(other => other === target || !other.health || Math.hypot(x - other.x, y - other.y) >= target.radius + other.radius)) {
-    target.direction = target.lookDirection = Math.atan2(vy, vx);
-    target.stride = (target.stride ?? 0) + Math.hypot(x - target.x, y - target.y);
-    target.moving = true;
-    target.x = x; target.y = y;
-  }
+  const goal = victim === player ? pursuitPoint(target, destination) : victim;
+  if (!goal) { stopEnemySearch(target); return; }
+  moveEnemyStep(target, goal, dt);
 }
 
 function drawTarget(target, now) {
@@ -776,14 +1507,23 @@ function drawTarget(target, now) {
   ctx.restore();
 }
 
+function drawEnemyHealth(target, x, y, height = 1.2) {
+  const maximum = target.maxHealth ?? targetMaxHealth;
+  const width = 17;
+  const left = x - width / 2;
+  const filled = maximum > 0 ? Math.max(0, Math.min(1, target.health / maximum)) : 0;
+  rect(left - .8, y - .7, width + 1.6, height + 1.4, "#111a1cdd");
+  rect(left, y, width, height, "#263033");
+  if (filled > 0) rect(left, y, width * filled, height, "#c84c43");
+  if (filled > 0) rect(left, y, width * filled, .45, "#f08a62");
+}
+
 function drawTargetPose(target, now, showHealth) {
   const x = Math.round(target.x), y = Math.round(target.y);
   const hit = showHealth && now < target.flashUntil;
   if (gameplayArt.enemy(ctx, showHealth ? target : { ...target, flashUntil: 0 }, now)) {
     const top = y - enemyArtData[target.type].height - 3;
-    for (let i = 0; showHealth && i < targetMaxHealth; i++) {
-      rect(x - 7 + i * 5, top, 4, 1.2, i < target.health ? "#f1ce85" : "#202b2d");
-    }
+    if (showHealth) drawEnemyHealth(target, x, top);
     return;
   }
   const illustratedPose = target.state === "windup" ? 3
@@ -794,9 +1534,7 @@ function drawTargetPose(target, now, showHealth) {
     const ready = target.state === "windup";
     gameplayArt.weapon(ctx, x, y - 8, ready ? -Math.PI / 2 : target.direction,
       thrusting ? enemyRules.reach : ready ? 14 : 9, ready);
-    for (let i = 0; showHealth && i < targetMaxHealth; i++) {
-      rect(x - 7 + i * 5, y - 25, 4, 1.2, i < target.health ? "#f1ce85" : "#202b2d");
-    }
+    if (showHealth) drawEnemyHealth(target, x, y - 25);
     return;
   }
   rect(x - 8, y - 1, 16, 3, "#202c2dbb");
@@ -825,18 +1563,19 @@ function drawTargetPose(target, now, showHealth) {
   rect(3, -1, reach - 3, 2, "#876342");
   rect(reach - 4, -1.5, 4, 3, ready ? "#ffd484" : "#d9d9be");
   ctx.restore();
-  for (let i = 0; showHealth && i < targetMaxHealth; i++) {
-    rect(x - 7 + i * 5, y - 26, 4, 2, i < target.health ? "#f1ce85" : "#202b2d");
-  }
+  if (showHealth) drawEnemyHealth(target, x, y - 26, 2);
 }
 
 function dropEnemyItem(target, now = gameTime) {
-  if (target.health !== 0 || target.dropRolled) return;
+  if (player.finished || target.health !== 0 || target.dropRolled) return;
   // Resolve once even when the roll produces nothing.
   target.dropRolled = true;
+  runStats.defeated += 1;
+  runStats.enemyPoints += runScoreRules.enemyPerDepth * depth;
+  gainExperience(enemyExperience);
   target.diedAt = now;
   if (Math.random() >= enemyDropChance) return;
-  const item = itemCatalog[Math.floor(Math.random() * itemCatalog.length)];
+  const item = createItemInstance(createDroppedItem(depth));
   // Toss away from the player, trying nearby directions before staying in place.
   const direction = Math.atan2(target.y - player.y, target.x - player.x);
   let x = target.x, y = target.y;
@@ -861,8 +1600,10 @@ function dropPose(drop, now) {
   const bounce = Math.min(1, Math.max(0, (elapsed - dropAnimation.flight) / dropAnimation.bounce));
   const inFlight = elapsed < dropAnimation.flight;
   const bounceWave = bounce < 1 ? Math.sin(Math.PI * bounce) : 0;
+  const settled = elapsed >= dropAnimation.flight + dropAnimation.bounce;
+  const idleFloat = settled ? .7 + .45 * Math.sin((now - drop.startedAt) * Math.PI * 2 / 1300) : 0;
   const height = inFlight ? 10 * (1 - progress) + 40 * progress * (1 - progress)
-    : 3 * bounceWave;
+    : 3 * bounceWave + idleFloat;
   const tilt = (drop.x >= drop.originX ? 1 : -1) *
     (inFlight ? 0.55 * Math.sin(Math.PI * progress) : 0.12 * bounceWave);
   return {
@@ -870,6 +1611,12 @@ function dropPose(drop, now) {
     y: drop.originY + (drop.y - drop.originY) * progress,
     height, tilt, airborne: elapsed < dropAnimation.flight + dropAnimation.bounce
   };
+}
+
+function dropRarityStyle(item) {
+  if (item?.rarity === "epic") return { color: "#f0c85d", glow: "#f0b83d", pulse: 1.18 };
+  if (item?.rarity === "rare") return { color: "#62baff", glow: "#328ee8", pulse: 1.08 };
+  return { color: "#d6d7cc", glow: "#a7b4ae", pulse: .82 };
 }
 
 function drawDrops(now = gameTime, layer = "all") {
@@ -887,9 +1634,20 @@ function drawDrops(now = gameTime, layer = "all") {
     }
     if ((layer === "ground" && pose.airborne) || (layer === "air" && !pose.airborne)) continue;
     const image = dropImages.get(drop.item.icon);
+    const rarityStyle = dropRarityStyle(drop.item);
+    const pulse = 1 + Math.sin(now * Math.PI * 2 / 850 + drop.startedAt * .01) * .08;
     ctx.save();
     ctx.translate(pose.x, pose.y - 2 - pose.height);
     ctx.rotate(pose.tilt);
+    ctx.globalAlpha = .5 * rarityStyle.pulse * pulse;
+    ctx.fillStyle = rarityStyle.glow;
+    ctx.shadowColor = rarityStyle.glow;
+    ctx.shadowBlur = drop.item.rarity === "normal" ? 1.5 : 3.5;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 9 * pulse, 5.5 * pulse, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.globalAlpha = 1;
     if (image?.complete && image.naturalWidth > 0) {
       const scale = 14 / Math.max(image.naturalWidth, image.naturalHeight);
       const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
@@ -921,9 +1679,19 @@ function checkSwordHit(now) {
       const dx = target.x - pose.cx, dy = target.y - 8 - pose.cy;
       const along = Math.max(6, Math.min(pose.reach, dx * ux + dy * uy));
       if (Math.hypot(dx - along * ux, dy - along * uy) > target.radius || !clearPath(player, target, 0)) continue;
-      const damage = calculateDamage(player.strength, inventoryView.getEquipped("weapon"), target.armor);
-      if (damage > 0) abilities.breakIce(target);
-      target.health = Math.max(0, target.health - damage);
+      const hits = [{ type: "physical",
+        damage: titleDamage(player, target,
+          calculateDamage(player.strength, inventoryView.getEquipped("weapon"), target.armor), { kind: "physical" }),
+        color: damageColors.physical }, ...rollEquipmentElementalHits(target)];
+      const firstRow = abilities.frozen(target) ? 1 : 0;
+      abilities.breakIce(target);
+      for (const [index, hit] of hits.entries()) {
+        if (target.health <= 0) break;
+        const healthBeforeHit = target.health;
+        target.health = Math.max(0, target.health - hit.damage);
+        alertEnemyFromDamage(target, healthBeforeHit - target.health, now);
+        addDamageNumber(target, healthBeforeHit - target.health, hit.color, firstRow + index);
+      }
       if (target.health === 0) dropEnemyItem(target, now);
       target.flashUntil = now + 120;
       swing.hit = true;
@@ -947,8 +1715,22 @@ function drawPlayer(now) {
   abilities.drawCircular(ctx, "front");
 }
 
+function drawDecoy(context, illusion) {
+  const ink = decoyFigure.getContext("2d");
+  ink.resetTransform();
+  ink.clearRect(0, 0, decoyFigure.width, decoyFigure.height);
+  ink.setTransform(4, 0, 0, 4, 128, 192);
+  const { race, characterClass, weapon } = illusion.appearance;
+  gameplayArt.character(ink, 0, 0, race, characterClass, illusion.direction,
+    illusion.moving, illusion.stride, false, null, weapon);
+  context.save();
+  context.globalAlpha *= .5;
+  context.drawImage(decoyFigure, illusion.x - 32, illusion.y - 48, 64, 64);
+  context.restore();
+}
+
 function drawPlayerFigure(now, spin) {
-  if (playerMoved || swing || spin || player.finished || player.race !== "human") {
+  if (playerMoved || swing || spin || player.finished) {
     idleStarted = null;
     return drawPlayerPose(now, spin);
   }
@@ -1067,24 +1849,24 @@ function playerPathClear(a, b) {
 
 // A route uses tile centers around walls, then follows the exact clicked point.
 // Enemies block routes as well as movement; smoothing never cuts through either.
-function findPlayerPath(goal, reach) {
-  const distance = Math.hypot(goal.x - player.x, goal.y - player.y);
+function findPlayerPath(goal, reach, actor = player, segmentClear = playerPathClear, stand = canStand) {
+  const distance = Math.hypot(goal.x - actor.x, goal.y - actor.y);
   const travel = Math.max(0, distance - Math.max(0, reach - 0.5));
-  const destination = distance ? { x: player.x + (goal.x - player.x) * travel / distance,
-    y: player.y + (goal.y - player.y) * travel / distance } : { x: player.x, y: player.y };
-  if (playerPathClear(player, destination) && (!reach || clearPath(destination, goal, 0))) return [destination];
-  const origin = tileAt(player.x, player.y), goalTile = tileAt(goal.x, goal.y);
+  const destination = distance ? { x: actor.x + (goal.x - actor.x) * travel / distance,
+    y: actor.y + (goal.y - actor.y) * travel / distance } : { x: actor.x, y: actor.y };
+  if (segmentClear(actor, destination) && (!reach || clearPath(destination, goal, 0))) return [destination];
+  const origin = tileAt(actor.x, actor.y), goalTile = tileAt(goal.x, goal.y);
   const parents = new Int16Array(floor.tiles.length).fill(-1), queue = [origin];
   parents[origin] = origin;
   for (let index = 0; index < queue.length; index++) {
     const id = queue[index], point = tileCenter(id);
     const arrived = reach ? Math.hypot(point.x - goal.x, point.y - goal.y) <= reach && clearPath(point, goal, 0)
-      : id === goalTile && playerPathClear(point, goal);
-    if (arrived && (id !== origin || playerPathClear(player, point))) {
+      : id === goalTile && segmentClear(point, goal);
+    if (arrived && (id !== origin || segmentClear(actor, point))) {
       const route = [];
       for (let cursor = id; cursor !== origin; cursor = parents[cursor]) route.push(tileCenter(cursor));
       route.reverse();
-      if (!route.length && Math.hypot(player.x - point.x, player.y - point.y) > 0.35) route.push(point);
+      if (!route.length && Math.hypot(actor.x - point.x, actor.y - point.y) > 0.35) route.push(point);
       if (!reach) route.push({ x: goal.x, y: goal.y });
       return route;
     }
@@ -1093,8 +1875,8 @@ function findPlayerPath(goal, reach) {
       row + 1 < rows ? id + columns : -1, col > 0 ? id - 1 : -1]) {
       if (next < 0 || parents[next] !== -1 || !floor.tiles[next]) continue;
       const neighbor = tileCenter(next);
-      if (!canStand(neighbor.x, neighbor.y)) continue;
-      if (!playerPathClear(id === origin ? player : point, neighbor)) continue;
+      if (!stand(neighbor.x, neighbor.y)) continue;
+      if (!segmentClear(id === origin ? actor : point, neighbor)) continue;
       parents[next] = id;
       queue.push(next);
     }
@@ -1102,8 +1884,170 @@ function findPlayerPath(goal, reach) {
   return null;
 }
 
+function shortenPlayerRoute(route) {
+  const result = [];
+  let from = player;
+  for (let index = 0; index < route.length;) {
+    let next = index;
+    for (let end = route.length - 1; end > index; end--) {
+      if (playerPathClear(from, route[end])) { next = end; break; }
+    }
+    result.push(route[next]);
+    from = route[next];
+    index = next + 1;
+  }
+  return result;
+}
+
+function playerRouteLength(route) {
+  let length = 0, from = player;
+  for (const point of route) {
+    length += Math.hypot(point.x - from.x, point.y - from.y);
+    from = point;
+  }
+  return length;
+}
+
+function movementOrderAt(point) {
+  if (!Number.isFinite(point.x) || !Number.isFinite(point.y) || point.x < 0 || point.y < 0 ||
+      point.x >= world.width || point.y >= world.height) return null;
+  // Valid floor clicks keep their exact destination and the existing pathfinding rules.
+  if (canStand(point.x, point.y)) return { type: "move", target: point };
+  const tolerance = tileSize * 2;
+  const maxRouteLength = Math.hypot(point.x - player.x, point.y - player.y) * 1.75 + tileSize * 2;
+  const candidates = [];
+  const left = Math.max(1, Math.floor((point.x - tolerance) / tileSize));
+  const right = Math.min(columns - 2, Math.floor((point.x + tolerance) / tileSize));
+  const top = Math.max(1, Math.floor((point.y - tolerance) / tileSize));
+  const bottom = Math.min(rows - 2, Math.floor((point.y + tolerance) / tileSize));
+  for (let row = top; row <= bottom; row++) for (let col = left; col <= right; col++) {
+    if (!floor.tiles[row * columns + col]) continue;
+    const inset = radius + .5;
+    const nearest = {
+      x: Math.max(col * tileSize + inset, Math.min((col + 1) * tileSize - inset, point.x)),
+      y: Math.max(row * tileSize + inset, Math.min((row + 1) * tileSize - inset, point.y))
+    };
+    for (const target of [nearest, tileCenter(row * columns + col)]) {
+      const offset = Math.hypot(target.x - point.x, target.y - point.y);
+      if (offset <= tolerance && canStand(target.x, target.y)) candidates.push({ target, offset });
+    }
+  }
+  candidates.sort((a, b) => a.offset - b.offset);
+  // All nearby candidates share one reachability search; only their final segment differs.
+  const origin = tileAt(player.x, player.y);
+  let parents = null;
+  function routeTo(target) {
+    if (playerPathClear(player, target)) return [target];
+    if (!parents) {
+      parents = new Int16Array(floor.tiles.length).fill(-1);
+      parents[origin] = origin;
+      const queue = [origin];
+      for (let index = 0; index < queue.length; index++) {
+        const id = queue[index], point = id === origin ? player : tileCenter(id);
+        const col = id % columns, row = Math.floor(id / columns);
+        for (const next of [row > 0 ? id - columns : -1, col + 1 < columns ? id + 1 : -1,
+          row + 1 < rows ? id + columns : -1, col > 0 ? id - 1 : -1]) {
+          if (next < 0 || parents[next] !== -1 || !floor.tiles[next]) continue;
+          const neighbor = tileCenter(next);
+          if (!canStand(neighbor.x, neighbor.y) || !playerPathClear(point, neighbor)) continue;
+          parents[next] = id;
+          queue.push(next);
+        }
+      }
+    }
+    const end = tileAt(target.x, target.y);
+    if (end === origin || parents[end] === -1 || !playerPathClear(tileCenter(end), target)) return null;
+    const route = [];
+    for (let id = end; id !== origin; id = parents[id]) route.push(tileCenter(id));
+    route.reverse();
+    route.push(target);
+    return route;
+  }
+  let best = null, bestScore = Infinity;
+  for (const candidate of candidates) {
+    if (candidate.offset >= bestScore) break;
+    const path = routeTo(candidate.target);
+    if (!path) continue;
+    const route = shortenPlayerRoute(path), length = playerRouteLength(route);
+    if (length > maxRouteLength) continue;
+    // Prefer proximity to the click, with a smaller preference for a shorter journey.
+    const score = candidate.offset + length * .15;
+    if (score < bestScore) {
+      bestScore = score;
+      best = { type: "move", target: candidate.target, route, maxRouteLength,
+        planned: { ...candidate.target }, plannedAt: gameTime };
+    }
+  }
+  return best;
+}
+
+function decoyPathClear(a, b) {
+  if (!clearFloor(a.x, a.y, radius) || !clearFloor(b.x, b.y, radius)) return false;
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const left = Math.max(0, Math.floor((Math.min(a.x, b.x) - radius) / tileSize));
+  const right = Math.min(columns - 1, Math.floor((Math.max(a.x, b.x) + radius) / tileSize));
+  const top = Math.max(0, Math.floor((Math.min(a.y, b.y) - radius) / tileSize));
+  const bottom = Math.min(rows - 1, Math.floor((Math.max(a.y, b.y) + radius) / tileSize));
+  // Sweep the actor's footprint against expanded wall cells, including corners.
+  for (let row = top; row <= bottom; row++) for (let col = left; col <= right; col++) {
+    if (floor.tiles[row * columns + col]) continue;
+    let entry = 0, exit = 1, intersects = true;
+    for (const [origin, delta, min, max] of [
+      [a.x, dx, col * tileSize - radius, (col + 1) * tileSize + radius],
+      [a.y, dy, row * tileSize - radius, (row + 1) * tileSize + radius]
+    ]) {
+      if (Math.abs(delta) < 1e-9) {
+        if (origin < min || origin > max) { intersects = false; break; }
+      } else {
+        const t1 = (min - origin) / delta, t2 = (max - origin) / delta;
+        entry = Math.max(entry, Math.min(t1, t2));exit = Math.min(exit, Math.max(t1, t2));
+        if (entry > exit) { intersects = false; break; }
+      }
+    }
+    if (intersects) return false;
+  }
+  return true;
+}
+
+function commandDecoy(illusion, point) {
+  if (!Number.isFinite(point.x) || !Number.isFinite(point.y) || !clearFloor(point.x, point.y, radius)) {
+    tellPlayer("Destino da isca bloqueado.");
+    return false;
+  }
+  const route = findPlayerPath(point, 0, illusion, decoyPathClear, (x, y) => clearFloor(x, y, radius));
+  if (!route) { tellPlayer("Caminho da isca bloqueado."); return false; }
+  illusion.order = { target: { x: point.x, y: point.y }, route };
+  return true;
+}
+
+function updateDecoy(illusion, dt) {
+  illusion.moving = false;
+  let order = illusion.order;
+  if (!order) return;
+  if (order.route.length && !decoyPathClear(illusion, order.route[0])) {
+    illusion.order = null;
+    if (!commandDecoy(illusion, order.target)) return;
+    order = illusion.order;
+  }
+  while (order.route.length && Math.hypot(order.route[0].x - illusion.x, order.route[0].y - illusion.y) < .001) order.route.shift();
+  if (!order.route.length) { illusion.order = null; return; }
+  for (let index = order.route.length - 1; index > 0; index--) {
+    if (decoyPathClear(illusion, order.route[index])) { order.route.splice(0, index); break; }
+  }
+  const next = order.route[0], dx = next.x - illusion.x, dy = next.y - illusion.y;
+  const distance = Math.hypot(dx, dy), travel = Math.min(distance, speed * Math.max(0, Math.min(dt, .05)));
+  if (!travel) return;
+  const x = illusion.x + dx * travel / distance, y = illusion.y + dy * travel / distance;
+  if (!decoyPathClear(illusion, { x, y })) { illusion.order = null; return; }
+  illusion.x = x; illusion.y = y;
+  illusion.direction = Math.atan2(dy, dx);
+  illusion.stride += travel;
+  illusion.moving = true;
+}
+
 function updatePlayerOrder(now, dt) {
-  if (!playerOrder || inventory.open || itemCatalogDialog.open || player.finished || abilities.isAiming() || abilities.isPicking()) return;
+  if (!playerOrder || !gameHasFocus() || levelUpDialog.open ||
+      player.finished || abilities.isAiming() || abilities.isPicking()) return;
   const order = playerOrder;
   if ((order.type === "attack" && (!order.target.health || !floor.enemies.includes(order.target))) ||
       (order.type === "pickup" && !floor.drops.includes(order.target))) { clearPlayerOrder(); return; }
@@ -1113,7 +2057,7 @@ function updatePlayerOrder(now, dt) {
     if (order.type === "attack") {
       lastDirection = Math.atan2(goal.y - player.y, goal.x - player.x);
       facing = Math.cos(lastDirection) < 0 ? -1 : 1;
-      if (!swing && now >= doubleUntil) pendingSwingDirection = lastDirection;
+      if (!swing && now >= doubleUntil && now >= basicAttackReadyAt) pendingSwingDirection = lastDirection;
     } else if (order.type === "pickup") {
       if (dropPose(goal, now).airborne) return;
       if (inventoryView.addItem(goal.item)) {
@@ -1128,6 +2072,10 @@ function updatePlayerOrder(now, dt) {
   const blocked = order.route?.length && !playerPathClear(player, order.route[0]);
   if (!order.route?.length || ((changed || blocked) && now - order.plannedAt >= 180)) {
     order.route = findPlayerPath(goal, order.type === "move" ? 0 : reach);
+    if (order.route && order.maxRouteLength !== undefined) {
+      order.route = shortenPlayerRoute(order.route);
+      if (playerRouteLength(order.route) > order.maxRouteLength) order.route = null;
+    }
     order.planned = { x: goal.x, y: goal.y };
     order.plannedAt = now;
     if (!order.route) { tellPlayer("Caminho bloqueado."); clearPlayerOrder(); return; }
@@ -1168,38 +2116,41 @@ canvas.addEventListener("pointermove", event => {
   if (player && !game.hidden) mousePoint = worldPoint(event);
 });
 canvas.addEventListener("pointerdown", event => {
-  if (event.button !== 2 || game.hidden || player.finished || inventory.open || itemCatalogDialog.open) return;
-  event.preventDefault(); abilities.cancel(); clearPlayerOrder(); clearSwings();
+  if (event.button !== 2 || game.hidden || player.finished || inventory.open || !gameHasFocus() || levelUpDialog.open) return;
+  event.preventDefault();
+  if (!abilities.isAiming() && !abilities.isPicking() && abilities.getDecoy()) {
+    const point = worldPoint(event);
+    if (point) abilities.commandDecoy(point);
+    return;
+  }
+  abilities.cancel(); clearPlayerOrder(); clearSwings();
 });
 canvas.addEventListener("click", event => {
   if (ignoreWorldClick) { ignoreWorldClick = false; return; }
-  if (event.button !== 0 || game.hidden || player.finished || inventory.open || itemCatalogDialog.open) return;
+  if (event.button !== 0 || game.hidden || player.finished || inventory.open ||
+      !gameHasFocus() || levelUpDialog.open) return;
   const point = worldPoint(event);
   if (!point) return;
   mousePoint = point;
-  // A native double/triple click continues the successful confirmation gesture;
-  // it must not become an auto-attack order after the aim has already closed.
-  if (doubleConfirmationClick && event.detail > 1 &&
-      Math.hypot(event.clientX - doubleConfirmationClick.x, event.clientY - doubleConfirmationClick.y) <= 6) return;
-  doubleConfirmationClick = null;
   if (abilities.isAiming()) {
-    if (abilities.confirm(point) && swing?.ability) {
-      doubleConfirmationClick = { x: event.clientX, y: event.clientY };
-    }
+    abilities.confirm(point);
     return;
   }
+  const enemy = enemyAt(point);
+  // The active double-cut sequence owns its attack input until both animations
+  // finish. Movement orders can still be issued during that sequence.
+  if (enemy && gameTime < doubleAnimationUntil) return;
   abilities.cancel();
   clearPlayerOrder();
-  const enemy = enemyAt(point);
   const drop = enemy ? null : [...floor.drops].reverse().find(target => {
     const pose = dropPose(target, gameTime);
     return Math.abs(point.x - pose.x) <= 8 && Math.abs(point.y - (pose.y - 2 - pose.height)) <= 8;
   });
   if (enemy) playerOrder = { type: "attack", target: enemy };
   else if (drop) playerOrder = { type: "pickup", target: drop };
-  else if (floor.tiles[tileAt(point.x, point.y)]) {
-    const goal = clearFloor(point.x, point.y, radius) ? point : tileCenter(tileAt(point.x, point.y));
-    playerOrder = { type: "move", target: goal };
+  else {
+    playerOrder = movementOrderAt(point);
+    if (!playerOrder) tellPlayer("Caminho bloqueado.");
   }
   canvas.focus();
 });
@@ -1217,12 +2168,7 @@ function drawInventoryFigure() {
   inventoryFigureCanvas.hidden = !painted;
 }
 
-function frame(timestamp) {
-  if (game.hidden) return;
-  const dt = previous === null ? 0 : (timestamp - previous) / 1000;
-  previous = timestamp;
-  gameTime += dt * 1000;
-  const now = gameTime;
+function updateSimulation(now, dt) {
   if (!player.finished) {
     const { x, y } = player;
     updatePlayerOrder(now, dt);
@@ -1234,35 +2180,59 @@ function frame(timestamp) {
   }
   if (swing) {
     if (!swing.ability) checkSwordHit(now);
-    if (swing.ability && now - swing.started >= 170 && now < doubleUntil) { swing.started = now; swing.hit = true; }
+    if (levelUpDialog.open) return;
+    if (swing.ability && now - swing.started >= doubleCutDelayMs && now < doubleUntil) { swing.started = now; swing.hit = true; }
     if (now - swing.started >= swingDuration) swing = null;
   }
   abilities.tick(Math.min(dt, 0.05));
-  for (const enemy of floor.enemies) updateEnemy(enemy, now, Math.min(dt, 0.05));
+  if (levelUpDialog.open) return;
+  for (const enemy of floor.enemies) {
+    updateEnemy(enemy, now, dt);
+    if (levelUpDialog.open) return;
+  }
   regenerateResources(dt * 1000);
-  if (!swing && pendingSwingDirection !== null && now >= doubleUntil) {
+  if (!swing && pendingSwingDirection !== null && now >= doubleUntil && now >= basicAttackReadyAt) {
     swing = { direction: pendingSwingDirection, started: now, checked: 0, hit: false,
               x: Math.round(player.x), y: Math.round(player.y) + Math.floor(stride / 6) % 2 };
     pendingSwingDirection = null;
+    basicAttackReadyAt = now + basicAttackIntervalMs;
   }
+}
+
+function frame(timestamp) {
+  if (game.hidden) return;
+  const paused = levelUpDialog.open || !gameHasFocus();
+  const dt = paused || previous === null ? 0 : (timestamp - previous) / 1000;
+  previous = paused ? null : timestamp;
+  if (!paused) {
+    gameTime += dt * 1000;
+    updateSimulation(gameTime, dt);
+  }
+  const now = gameTime;
   showHealth();
   if (now >= feedbackUntil) gameFeedback.hidden = true;
+  drawHudPortrait();
   updateCamera();
+  drawMinimap();
   const { left, top } = camera;
   ctx.setTransform(pixelsPerUnit, 0, 0, pixelsPerUnit, -left * pixelsPerUnit, -top * pixelsPerUnit);
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = "high";
   drawRoom(now, left, top);
+  abilities.drawGround(ctx);
   drawPlayerOrder();
   drawDrops(now, "ground");
-  const actors = [player, ...floor.enemies].sort((a, b) => a.y - b.y);
+  const illusion = abilities.getDecoy();
+  const actors = [player, ...floor.enemies, ...(illusion ? [illusion] : [])].sort((a, b) => a.y - b.y);
   for (const actor of actors) {
     if (actor === player) drawPlayer(now);
+    else if (actor === illusion) drawDecoy(ctx, illusion);
     else drawTarget(actor, now);
   }
   drawDrops(now, "air");
   abilities.draw(ctx, mousePoint || { x: player.x + Math.cos(lastDirection) * 40,
     y: player.y + Math.sin(lastDirection) * 40 });
+  drawDamageNumbers(now);
   if (inventory.open) drawInventoryFigure();
   if (!player.finished) requestAnimationFrame(frame);
 }
@@ -1270,12 +2240,11 @@ function frame(timestamp) {
 function clearSwings() {
   swing = null;
   pendingSwingDirection = null;
-  doubleConfirmationClick = null;
+  doubleAnimationUntil = 0;
 }
 
 function showHealth() {
-  const value = `${formatResource(player.health)}/${formatResource(player.maxHealth)}`;
-  inventoryHealth.textContent = value;
+  inventoryHealth.textContent = formatResource(player.maxHealth);
   for (const [bar, fill, current, maximum] of [[healthDisplay, healthFill, player.health, player.maxHealth],
     [energyDisplay, energyFill, player.energy, player.maxEnergy]]) {
     const amount = Math.max(0, Math.min(maximum, current));
@@ -1283,6 +2252,15 @@ function showHealth() {
     bar.setAttribute("aria-valuenow", amount);
     fill.style.transform = `scaleX(${maximum > 0 ? amount / maximum : 0})`;
   }
+  showExperience();
+}
+
+function showExperience() {
+  const amount = Math.max(0, Math.min(experiencePerLevel, player.xp));
+  experienceDisplay.setAttribute("aria-valuemax", experiencePerLevel);
+  experienceDisplay.setAttribute("aria-valuenow", amount);
+  experienceDisplay.setAttribute("aria-valuetext", `Nível ${player.level}: ${Math.floor(amount)} de ${experiencePerLevel} XP`);
+  experienceFill.style.transform = `scaleX(${amount / experiencePerLevel})`;
 }
 
 function updateCamera() {
@@ -1290,16 +2268,107 @@ function updateCamera() {
   camera.top = Math.max(0, Math.min(world.height - view.height, player.y - view.height / 2));
 }
 
+function drawMinimap() {
+  if (!floor || !player || !minimapCtx) return;
+  const width = minimapCanvas.width, height = minimapCanvas.height;
+  const scaleX = Math.min(width / columns, height / rows), scaleY = scaleX;
+  const offsetX = (width - columns * scaleX) / 2, offsetY = (height - rows * scaleY) / 2;
+  const stonePalette = ["#66564a", "#715f50", "#7b6653", "#5a4c43", "#876d57", "#6c594b"];
+  function textureHash(col, row, salt = 0) {
+    let value = (Math.imul(col + 1, 374761393) ^ Math.imul(row + 1, 668265263) ^
+      Math.imul(depth, 362437) ^ (runSeed >>> 0) ^ salt) >>> 0;
+    value = Math.imul(value ^ (value >>> 13), 1274126177) >>> 0;
+    return (value ^ (value >>> 16)) >>> 0;
+  }
+  minimapCtx.setTransform(1, 0, 0, 1, 0, 0);
+  minimapCtx.imageSmoothingEnabled = false;
+  minimapCtx.clearRect(0, 0, width, height);
+  for (let row = 0; row < rows; row++) {
+    for (let col = 0; col < columns; col++) {
+      const id = row * columns + col;
+      if (!floor.tiles[id]) continue;
+      const x = Math.floor(offsetX + col * scaleX), y = Math.floor(offsetY + row * scaleY);
+      const nextX = Math.ceil(offsetX + (col + 1) * scaleX), nextY = Math.ceil(offsetY + (row + 1) * scaleY);
+      const noise = textureHash(col, row);
+      minimapCtx.fillStyle = stonePalette[noise % stonePalette.length];
+      minimapCtx.fillRect(x, y, nextX - x, nextY - y);
+      // Small, irregular marks break the checkerboard without drawing a grid.
+      if (noise % 4 === 0) {
+        minimapCtx.strokeStyle = "#aa897055";
+        minimapCtx.lineWidth = .7;
+        minimapCtx.beginPath();
+        minimapCtx.moveTo(x + 1, y + 1 + noise % 2);
+        minimapCtx.lineTo(x + Math.max(2, nextX - x - 1), y + Math.max(1, nextY - y - 2));
+        minimapCtx.stroke();
+      }
+      if (noise % 7 === 0 && col + 1 < columns && row + 1 < rows &&
+          floor.tiles[id + 1] && floor.tiles[id + columns] && floor.tiles[id + columns + 1]) {
+        minimapCtx.fillStyle = "#332a2570";
+        minimapCtx.beginPath();
+        minimapCtx.moveTo(x + 1, y + 1);
+        minimapCtx.lineTo(nextX + scaleX - 1, y + 1);
+        minimapCtx.lineTo(nextX + scaleX - 1, nextY + scaleY - 1);
+        minimapCtx.lineTo(x + 1, nextY + scaleY - 1);
+        minimapCtx.closePath();
+        minimapCtx.fill();
+      }
+      // Only the exposed edge receives a soft shadow; there is no outer map frame.
+      minimapCtx.fillStyle = "#30262199";
+      if (!floor.tiles[id - columns]) minimapCtx.fillRect(x, y, nextX - x, 1);
+      if (!floor.tiles[id - 1]) minimapCtx.fillRect(x, y, 1, nextY - y);
+      if (!floor.tiles[id + 1]) minimapCtx.fillRect(nextX - 1, y, 1, nextY - y);
+      if (!floor.tiles[id + columns]) minimapCtx.fillRect(x, nextY - 1, nextX - x, 1);
+    }
+  }
+  const stairs = floor.stairs;
+  const holeX = offsetX + (stairs.left + stairs.right) / 2 / tileSize * scaleX;
+  const holeY = offsetY + (stairs.top + stairs.bottom) / 2 / tileSize * scaleY;
+  const holeRadius = Math.max(2.6, Math.min(scaleX, scaleY) * 1.05);
+  minimapCtx.fillStyle = "#100c0cff";
+  minimapCtx.strokeStyle = "#b68a55";
+  minimapCtx.lineWidth = 1.1;
+  minimapCtx.beginPath();
+  for (let index = 0; index < 10; index++) {
+    const angle = index / 10 * Math.PI * 2;
+    const jitter = 1 + ((textureHash(index, depth, 17) % 19) - 9) / 100;
+    const x = holeX + Math.cos(angle) * holeRadius * jitter;
+    const y = holeY + Math.sin(angle) * holeRadius * jitter;
+    if (!index) minimapCtx.moveTo(x, y); else minimapCtx.lineTo(x, y);
+  }
+  minimapCtx.closePath();
+  minimapCtx.fill();
+  minimapCtx.stroke();
+  minimapCtx.fillStyle = "#fff5d4";
+  minimapCtx.strokeStyle = "#3a2b21";
+  minimapCtx.lineWidth = 1.5;
+  minimapCtx.beginPath();
+  minimapCtx.arc(offsetX + player.x / tileSize * scaleX, offsetY + player.y / tileSize * scaleY,
+    Math.max(3, scaleX * .8), 0, Math.PI * 2);
+  minimapCtx.fill();
+  minimapCtx.stroke();
+}
+
 function showCharacterSheet() {
   for (const field of inventory.querySelectorAll("[data-stat]")) {
     const value = player[field.dataset.stat];
-    field.textContent = field.dataset.stat === "energy" ? `${formatResource(player.energy)}/${formatResource(player.maxEnergy)}`
+    field.textContent = field.dataset.stat === "energy" ? formatResource(player.maxEnergy)
+      : field.dataset.stat === "xp" ? `${formatResource(player.xp)}/${experiencePerLevel}`
       : typeof value === "number" ? formatResource(value) : value;
   }
   const spells = document.getElementById("inventory-spells");
+  spells.hidden = player.spells.length === 0;
   spells.replaceChildren(...player.spells.map(name => {
+    const skill = abilityCatalog.find(skill => skill.name === name);
     const entry = document.createElement("li");
-    entry.textContent = name;
+    const icon = document.createElement("img");
+    entry.title = name;
+    entry.setAttribute("aria-label", name);
+    icon.className = "inventory-spell-icon";
+    icon.src = `assets/abilities/${skill.id}.webp`;
+    icon.alt = "";
+    icon.setAttribute("aria-hidden", "true");
+    icon.setAttribute("width", "20");icon.setAttribute("height", "20");
+    entry.append(icon);
     return entry;
   }));
   document.getElementById("no-spells").hidden = player.spells.length > 0;
@@ -1307,14 +2376,26 @@ function showCharacterSheet() {
 }
 
 function finishRun() {
+  const result = runStats.result ??= Object.freeze(calculateRunScore());
+  runStats.titleReward ??= titleProgress.completeRun(result);
+  titleView.showReward(runStats.titleReward);
   player.finished = true;
+  levelUpPending = 0;
+  resetLevelUpChoice();
+  if (levelUpDialog.open) levelUpDialog.close();
   clearPlayerOrder();
   clearSwings();
   inventoryButton.disabled = true;
   abilities.clearFloor();
   abilities.cancel();
   if (inventory.open) inventory.close();
-  if (itemCatalogDialog.open) itemCatalogDialog.close();
+  document.getElementById("end-subtitle").textContent = `A morte no andar ${result.maxDepth} encerrou esta partida.`;
+  document.getElementById("end-depth").textContent = String(result.maxDepth).padStart(2, "0");
+  document.getElementById("end-defeated").textContent = formatResource(result.defeated);
+  document.getElementById("end-floor-score").textContent = formatResource(result.floorPoints);
+  document.getElementById("end-enemy-score").textContent = formatResource(result.enemyPoints);
+  document.getElementById("end-sale-score").textContent = formatResource(result.salePoints);
+  document.getElementById("end-score").textContent = formatResource(result.total);
   end.hidden = false;
   reset.focus();
 }
@@ -1324,10 +2405,9 @@ inventory.addEventListener("close", () => {
   if (!inventory.open && !game.hidden && !player.finished) canvas.focus();
 });
 
-inventoryButton.addEventListener("click", () => {
-  if (game.hidden || player.finished || itemCatalogDialog.open) return;
-  clearPlayerOrder();
-  clearSwings();
+function toggleInventory() {
+  if (game.hidden || player.finished || !gameHasFocus() || levelUpDialog.open) return;
+  // Inventory captures new input while the existing world action keeps running.
   abilities.cancel();
   if (inventory.open) inventory.close();
   else {
@@ -1335,7 +2415,8 @@ inventoryButton.addEventListener("click", () => {
     inventory.show();
     inventoryButton.setAttribute("aria-expanded", "true");
   }
-});
+}
+inventoryButton.addEventListener("click", toggleInventory);
 
 document.addEventListener("pointerdown", event => {
   ignoreWorldClick = false;
@@ -1351,34 +2432,24 @@ sellDropzone.addEventListener("dragover", event => event.preventDefault());
 sellDropzone.addEventListener("drop", event => event.preventDefault());
 
 window.addEventListener("keydown", event => {
-  if (game.hidden || player.finished || event.ctrlKey || event.metaKey || event.altKey) return;
-  const skillKey = /^(?:Digit|Numpad)([1-5])$/.exec(event.code);
-  if (skillKey) {
-    if (inventory.open || itemCatalogDialog.open) return;
-    event.preventDefault(); if (!event.repeat) abilities.activate(Number(skillKey[1]) - 1);
+  if (game.hidden || !gameHasFocus() || player.finished || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.code === "KeyI") {
+    event.preventDefault();
+    if (!event.repeat) toggleInventory();
     return;
   }
-  if (event.code === "KeyR" && !inventory.open && !itemCatalogDialog.open) {
-    event.preventDefault(); if (!event.repeat) abilities.testingRefill(); return;
+  const skillKey = /^(?:Digit|Numpad)([1-5])$/.exec(event.code);
+  if (skillKey) {
+    if (inventory.open) return;
+    event.preventDefault(); if (!event.repeat) abilities.activate(Number(skillKey[1]) - 1);
+    return;
   }
   if (event.code === "Escape" && (abilities.isAiming() || abilities.isPicking())) {
     event.preventDefault(); abilities.cancel(); return;
   }
-  if (itemCatalogDialog.open && event.target?.closest?.("#item-catalog")) {
-    if (event.code === "Escape") {
-      event.preventDefault();
-      itemCatalogDialog.close();
-    }
-    return;
-  }
   if (event.code === "Escape" && inventory.open) {
     event.preventDefault();
     inventory.close();
-    return;
-  }
-  if (event.code === "Escape" && itemCatalogDialog.open) {
-    event.preventDefault();
-    itemCatalogDialog.close();
     return;
   }
   if (event.code === "Escape") {
@@ -1390,11 +2461,22 @@ window.addEventListener("keydown", event => {
   if (event.target === canvas && ["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.code)) event.preventDefault();
 });
 window.addEventListener("blur", () => {
+  gameWindowFocused = false;
   abilities.cancel(); clearPlayerOrder(); clearSwings(); playerMoved = false; stride = 0; previous = null;
+});
+window.addEventListener("focus", () => { gameWindowFocused = true; previous = null; });
+document.addEventListener("visibilitychange", () => {
+  previous = null;
+  if (document.hidden) {
+    abilities.cancel(); clearPlayerOrder(); clearSwings(); playerMoved = false; stride = 0;
+  } else gameWindowFocused = document.hasFocus?.() ?? gameWindowFocused;
 });
 function enterFloor(number) {
   abilities.clearFloor(); mousePoint = null; doubleUntil = 0;
+  damageNumbers.length = 0;
+  damageNumberSerial = 0;
   depth = number;
+  runStats.maxDepth = Math.max(runStats.maxDepth, depth);
   floor = generateFloor(runSeed, number);
   Object.assign(player, floor.spawn);
   player.flashUntil = 0;
@@ -1407,22 +2489,37 @@ function enterFloor(number) {
   stride = 0;
   previous = null;
   updateCamera();
+  drawMinimap();
 }
 
 function startRun() {
+  titleView.hideTooltip();
+  levelUpPending = 0;
+  runStats.maxDepth = 1;
+  runStats.defeated = 0;
+  runStats.enemyPoints = 0;
+  runStats.result = null;
+  runStats.titleReward = null;
+  resetLevelUpChoice();
+  if (levelUpDialog.open) levelUpDialog.close();
   abilities.reset();
-  if (itemCatalogDialog.open) itemCatalogDialog.close();
   characterCreate.hidden = true;
   game.hidden = false;
   runSeed = crypto.getRandomValues(new Uint32Array(1))[0];
   const { race, characterClass } = characterSelection();
+  const titleId = titleProgress.getProfile().selectedTitle;
   player = {
     race: race.value, characterClass: characterClass.value,
-    ...initialCharacterStats(race.value, characterClass.value),
-    finished: false, level: 1, xp: 0, manaPearls: 0, spells: []
+    titleId,
+    ...initialCharacterStats(race.value, characterClass.value, titleId),
+    equipmentBonuses: emptyEquipmentBonuses(),
+    finished: false, level: 1, xp: 0, manaPearls: 0,
+    spells: initialFixedAbilities(race.value, characterClass.value)
+      .map(id => abilityCatalog.find(skill => skill.id === id).name)
   };
   inventoryView.reset();
   gameTime = 0;
+  basicAttackReadyAt = 0;
   regenerationElapsedMs = 0;
   abilities.reset();
   clearPlayerOrder();
@@ -1438,11 +2535,14 @@ function startRun() {
 }
 
 function showMenu() {
+  titleView.hideTooltip();
   abilities.cancel();
+  levelUpPending = 0;
+  resetLevelUpChoice();
+  if (levelUpDialog.open) levelUpDialog.close();
   clearPlayerOrder();
   clearSwings();
   if (inventory.open) inventory.close();
-  if (itemCatalogDialog.open) itemCatalogDialog.close();
   game.hidden = true;
   characterCreate.hidden = true;
   menu.hidden = false;
@@ -1474,45 +2574,3 @@ reset.addEventListener("click", startRun);
 document.getElementById("back-menu").addEventListener("click", showMenu);
 document.getElementById("help").addEventListener("click", () => instructions.showModal());
 updateCharacter();
-
-const itemCatalogDialog = document.getElementById("item-catalog");
-const catalogFeedback = document.getElementById("catalog-feedback");
-document.getElementById("clear-test-bag").addEventListener("click", () => {
-  inventoryView.clearBag();
-  catalogFeedback.textContent = "Mochila vazia. Os itens equipados continuam disponíveis.";
-});
-document.getElementById("open-item-catalog").addEventListener("click", () => {
-  if (player.finished) return;
-  clearPlayerOrder();
-  clearSwings();
-  abilities.cancel();
-  if (inventory.open) inventory.close();
-  catalogFeedback.textContent = "";
-  itemCatalogDialog.show();
-});
-itemCatalogDialog.addEventListener("close", () => canvas.focus());
-const categoryNames = {weapon:"Armas",head:"Elmos",armor:"Armaduras",boots:"Botas",necklace:"Colares",ring:"Anéis"};
-for (const [category,label] of Object.entries(categoryNames)) {
-  const section = document.createElement("section");
-  const title = document.createElement("h3");
-  title.textContent = label;
-  const grid = document.createElement("div");
-  grid.className = "catalog-grid";
-  for (const item of itemCatalog.filter(item => item.category === category)) {
-    const button = document.createElement("button");
-    button.type = "button";
-    const icon = document.createElement("img");
-    icon.src = item.icon;
-    icon.alt = "";
-    const name = document.createElement("span");
-    name.textContent = item.name;
-    button.append(icon, name);
-    button.addEventListener("click", () => {
-      catalogFeedback.textContent = inventoryView.addItem(item)
-        ? `${item.name} adicionado à mochila.` : "Mochila cheia. Libere um espaço para adicionar o item.";
-    });
-    grid.append(button);
-  }
-  section.append(title, grid);
-  document.getElementById("catalog-groups").append(section);
-}

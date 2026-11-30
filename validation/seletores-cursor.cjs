@@ -5,7 +5,7 @@ const sharp = require(require.resolve("sharp",{paths:[path.dirname(process.execP
 const {setup,itemName} = require("./harness.cjs");
 
 async function main() {
-  const {run,elements,races,classes,document,window,bag,equipment,inventory,drag,weaponSlot,raster,loaded}=await setup();
+  const {run,elements,races,classes,document,window,bag,equipment,inventory,drag,weaponSlot,raster,loaded,equipAbility}=await setup();
   assert(bag.every(slot=>itemName(slot)==="vazio"),"A new character has no test items");
   assert.equal(equipment.filter(slot=>itemName(slot)!=="vazio").length,1);
   run("inventoryView.addItem(itemCatalog.find(item=>item.category==='head'));inventoryView.addItem(gameItems.curvedSabre)");
@@ -66,7 +66,7 @@ async function main() {
   let cleanupCases=0;
   for(const end of ["pointercancel","lostpointercapture","blur","close","reset","clearBag","outside"]) {
     inventory.show();press(weaponSlot);assert(held());
-    if(end==="blur")window.dispatch("blur");
+    if(end==="blur")(window.dispatch("blur"),window.dispatch("focus"));
     else if(end==="close")inventory.close();
     else if(end==="reset")run("inventoryView.reset()");
     else if(end==="clearBag")run("inventoryView.clearBag()");
@@ -83,7 +83,7 @@ async function main() {
   // Delegated capture guards apply even while the game/menu is hidden or a dialog is open.
   let nativeGuardCases=0;
   const surfaces=[document.body,...["menu","play","character-create","preview","race-current","class-current",
-    "instructions","game","room","inventory","ability-picker","ability-choices","item-catalog","item-tooltip","end"]
+    "instructions","game","room","inventory","ability-picker","ability-choices","game-catalog","item-tooltip","end"]
     .map(id=>elements.get(id)),weaponSlot,bag[0],elements.get("ability-choices").children[0]];
   for(const target of surfaces)for(const type of ["contextmenu","selectstart","dragstart"]){
     let prevented=false;
@@ -104,7 +104,7 @@ async function main() {
   assert(/\*\s*\{[^}]*-webkit-user-select:\s*none;[^}]*user-select:\s*none;/s.test(css));
   assert(/img\s*\{[^}]*-webkit-user-drag:\s*none;/s.test(css));
   inventory.close();
-  run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});assert(run("abilities.isAiming()"));
+  equipAbility("fire");run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});assert(run("abilities.isAiming()"));
   elements.get("room").dispatch("pointerdown",{button:2});assert(!run("abilities.isAiming()"),"Right click still cancels aiming");
   assert(css.includes("html.holding-item * { cursor: var(--cursor-closed) !important; }"));
   assert(css.includes("cursor: var(--cursor-open)"));

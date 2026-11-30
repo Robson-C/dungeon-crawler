@@ -2,17 +2,19 @@ const assert=require("node:assert/strict");
 const {setup,itemName}=require("./harness.cjs");
 
 async function main(){
-  const {run,elements,inventory,window,clickWorld,bag}=await setup();
+  const {run,elements,inventory,window,clickWorld,bag,equipAbility}=await setup();
   run("globalThis.integrationRandom=Math.random;Math.random=()=>0");
   function fresh(type="skeleton"){
     inventory.close();
     run(`abilities.reset();clearPlayerOrder();clearSwings();doubleUntil=0;
+      levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();
       floor.tiles.fill(1);floor.drops=[];
       floor.enemies=[{...enemySpawn,type:'${type}',x:178,y:160,health:1,state:'recovery',remaining:1000}];
-      Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:10,intellect:10,armor:10,finished:false});
+      Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:10,intellect:10,armor:10,level:1,xp:0,finished:false});
       gameTime=0;previous=null;stride=0;game.hidden=false;inventoryView.reset();updateCamera();showHealth();`);
   }
   function cast(id){
+    equipAbility(id);
     run(`abilities.assign(0,'${id}');abilities.activate(0);
       if(abilities.isAiming())abilities.confirm({x:178,y:150});`);
   }
@@ -41,8 +43,10 @@ async function main(){
   // Ice and the same basic hit may both kill; the death roll must still occur once.
   fresh();cast("ice");
   run("globalThis.integrationRolls=0;Math.random=()=>{integrationRolls++;return 0};swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150)");
-  assert.equal(run("integrationRolls"),3,"Weapon damage, chance and item are each rolled once");
+  assert.equal(run("integrationRolls"),9,"Damage, drop, category, level, rarity, count, appearance, ability chance and ability each roll once");
   assert.equal(run("floor.drops.length"),1);
+  run("dropEnemyItem(floor.enemies[0]);dropEnemyItem(floor.enemies[0])");
+  assert.equal(run("integrationRolls"),9,"Ice and basic damage cannot reroll any loot stage");
   fresh();run("Math.random=()=>.999999");cast("fire");
   assert.equal(run("floor.drops.length"),0,"Skills use the same 50% threshold");
   run("Math.random=()=>0");
@@ -66,14 +70,14 @@ async function main(){
   // A selected skill consumes the world click, updates the gold bar, and cancels the basic order.
   fresh("slime");run("floor.enemies[0].health=100");
   clickWorld(178,155);assert.equal(run("playerOrder.type"),"attack");
-  run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});
+  equipAbility("fire");run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});
   assert.equal(run("playerOrder"),null);assert(run("abilities.isAiming()"));
   clickWorld(190,160);
   assert.equal(run("playerOrder"),null);assert(!run("abilities.isAiming()"));
   assert.equal(run("player.energy"),82);assert.equal(elements.get("energy-fill").style.transform,"scaleX(0.82)");
   assert.equal(elements.get("energy").textContent,"");assert(!elements.has("ability-energy"));
-  window.dispatch("keydown",{code:"KeyR"});assert.equal(elements.get("energy-fill").style.transform,"scaleX(1)");
-  run("abilities.assign(0,'ice')");window.dispatch("keydown",{code:"Digit1"});
+  window.dispatch("keydown",{code:"KeyR"});assert.equal(elements.get("energy-fill").style.transform,"scaleX(0.82)","R no longer changes energy");
+  equipAbility("ice");run("abilities.assign(0,'ice')");window.dispatch("keydown",{code:"Digit1"});
   elements.get("open-inventory").dispatch("click");assert(inventory.open);assert(!run("abilities.isAiming()"));
   inventory.close();
 
@@ -85,7 +89,7 @@ async function main(){
   assert.equal(run("floor.drops.length"),0);
   assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,1);
   run("enterFloor(depth+1)");assert.equal(run("abilities.inspect().effects.length"),0);
-  assert.equal(run("playerOrder"),null);assert([4,6,8,10].includes(run("floor.enemies.length")));
+  assert.equal(run("playerOrder"),null);assert(run("floor.enemies.length")>=8&&run("floor.enemies.length")<=15);
   assert(run("floor.enemies.every(e=>enemyFamilies.includes(e.type))"));
   elements.get("reset").dispatch("click");assert(bag.every(slot=>itemName(slot)==="vazio"));
   assert.equal(run("inventoryView.getEquipped('weapon').id"),"short-sword");

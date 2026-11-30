@@ -23,15 +23,59 @@ const gameplayPropFrames = [
   { x: 1720, y: 48, w: 181, h: 612 }
 ];
 
+// Edge-matching cuts measured offline on 256px samples of the atlas floor
+// swatches. Each path follows similar colors in the overlap; no pixels from
+// loaded images are read at runtime (including when running via file://).
+// A character encodes a cut coordinate in the alphabet used by floorRepeat.
+// Reproduce/check with tools/prepare-floor-seams.cjs after changing terrain art.
+const gameplayFloorSeams = {
+  slate: [
+    { period: 220,
+      x: "SSUUTTSSRSRRRRRPNOPPQRRRRRQQRQQQRTRQRRRSSTTTSSSRQQQSSSRSSTTUTTVVVVUSQONLJJKKMOQQQSSRSTTTTTSSSSSTSSSSSRSRRSSSSSSSUUSSSSSTTSSSRRSSTUUVXYZYXYaaaZYYWUTTUTTTTSRRQRSSSTTTTSRRRRSSSSSTTSSSUUUUUUSSSSTTTRRQRRRRSTSSSSSRSSSSSSSRSSSS",
+      y: "STUWWVVVTTTTUUUUUWYYZZYXXXXXXXVUTRSRRRRRRQOOOMKKKKKLLKKMMMMMMMMMMMMNNONNNNNNNNNMOOQSSSSSUUUUUTTTSQOOOQQRQQQQSSQQSSRRRRSSSRSSSQQQOOOOOQQQQRRRQQQQQQQQRSSSQQQQQSRRRRSTTSSSSSSSSTSSSTTSSSRSUVVTSSSSSSSSSSSSSRRQPRSSRRRSRRRRSSSS" },
+    { period: 210,
+      x: "XVTSRSSSSUVVUTVWWWXYYYXWVXZYXXWYZaccbaaZXVWXVTRPONNOOPPRTTTVXXXWVVUUUVTTVWWXXXXYZacceeffffffgfffecbZZYYXYYYYYYYXXXXYXXXXXWXXXXXXXXXXXWWWWYXXXYYXYYYZabbbZZZZZXXXXXXXXXXXXXXXXXXXXXVXXXXXXXXXWWWXXXVVWUTSSQPOOQRTVX",
+      y: "XWXXWWWVVVVTSSSRRQQSTTTRRSQRQPPRRRSUVXWWWVXXVXYYXWYYYYYYYXXYYXXWYYXYYYYXXVVWXXXYYYYXXXYaZZXWXXXWWWWWVTTTVVWWWWWXXXXXXXXXXXWWWXXXXYYXXXXXVUUVVVVVWWWXXXWWVVVVVWWWWWVVUTSTTTTTTTUUSSTUUUTTTTVXWWWYXYWWXXXWXXXXXXXXXX" }
+  ],
+  limestone: [
+    { period: 194,
+      x: "fffdcdbccdeeeefeedecccbdefgfhfffeeedcbdedfhhgfhffdccbaZZZaccdeefeeeecaacdfhjjkllkmlnmopqsrpppprpnmmmljiihfffffeedfhhgihffhggeefgggeeeedcdfhikjihhgggggfefffdfhfeecdcededbabdfgghhhihhhgggggfffffff",
+      y: "fffgffhhhhjkjklllkkijkllnmljkkkiiiiihfffhhggeefghhhfgefgffffhffedecccccbbddccccdffggffgffedefffffffffggggfefefggefggffgghgffefffgggggffdcddddeeeedddeefffffefffhhhhhffhhjjkihghggffffggghhgggggfff" },
+    { period: 224,
+      x: "QQQQPONMLMMMOPRRTRQPOMMMMNPPRRQQQQQQQQQRRRRQQQRRRQRRRRRSUTTSSRQPPRTVWWWUTTTSTUUWYXVTSRPPPPQQQQPQRSTTTSTTSQQRRQQQQQQQRQQQQPQOOOOOOPRRSSQQQPNMMNNLLLLMMOPQQQOPQONNNNPPPPPPPQRTRQQPONOPPRRRQPQRSUSSQQRQONLKKMNNPOOOOQQPNPPQPQSRQQQQ",
+      y: "QONLJLNOOPQQQQQRSRQQQQQRTVUSTUSQQPPQQSTUUTSSRQQRQQQRRQQQRTVUSUVUVTRTSUSTUUUUTSQRTUUWWVUUUTRRQSTTUUUWVVVWXWVVTSSSQQRPNNNPONMNNOQSSSRSTRRPRQQQQQQQSSTTUUTTTTRSRRRSTTTTVVVTTRSUUUVVWVTSRPQPPPQQQPNPPPNNOPOPQQPOOMMNNNPQRQPQQQQOOOQQ" }
+  ],
+  earth: [
+    { period: 222,
+      x: "RTUUUSRPOOQPRSQSTTTTTTTTSSSSRQQQQRRRQQQQPRRQQQQQSSRQQQQQRRSSRRQQQOMOQSSRRRRRQQQQSSSSSTTUVTRRRRRQQQRRRSSRQQRRRQQRSTTRRRSRRRRRRQQQQRRQQQRRRRRQPONNMMMMMOQSRRRRQQRRQQRRPPRQOMKKJKKKMOOQQQPOOPPPPPRRRRRRRRRRSSRRQQQQQQRRRRRQQQPQRR",
+      y: "RPQSRTTSSRRQRQPQQQRRSRTTSQQQQQQQQQQSRQRRSSSSSSRRRTTTTTUUTRRRRRRRSSTTTTSSRRRRRRQRRSRRRSSQPPPPPPPRQQRRRQRRRRTSSRQQQQQSSSSSSSSSSRSSRRRRRRRRRRRRSSSSSQQQQQQQRRRSSQQQQQQQQQQQQRQQQQQRRRRRSRRRRRRPNLKKKKJJKKJLLKLNPPQPPNMMOPRSTTTTRR" },
+    { period: 214,
+      x: "VWWXYXXXWXXXXWWVVWWVVWVVUUSTVUUVVVVWWWWWWWYabaZXVVVWWVWVVVVUUUUVVVVWWWWWWWXVVVVVVVVVUVVVVUSSRPPOONLNNOPOONNNNNOQPPNNMLMNMOONNOQSSTTTUTRPPOPQQPPPQRSSSQOOONOOONNLKKKKKJIHJLMMOQSSTUUVVVWWXXXXZYYYYXYYZYYXWWWWWUVVXVWWWV",
+      y: "VWWVVUUVXXVXXYZZYYYXYWWWUUVWVVVUUWVTVVVVUVVTTVVVUTUUUVVWVVVVWXYYYYYWVVVXXXZYZZZabaaYYYYYYXVUUUVWVVVVVVVVVTRRRRRTTTTTSTSTSSSTTTVVVVVWVVVVUUUVVVVUUUUUVVVVVVWWVVVVWWWWUUUUUUUUVTUVVVXWVVWYZaaZaZZZaaZZYZYYXVUUWVVTUUVVUV" }
+  ],
+  carved: [
+    { period: 204,
+      x: "aabdfhhjlmnpoonnmlkjkmnmmnpppoomnlnprtvvusqsqqoqppnljhgedffdcaZZbdfdfdcaYXYZaceghikkjihiiiighgfecbaaZYXXZYYZZZYYXWVUVUSRPNLMLLNONMLMKLMMMNNNMLLLNPQSUWWXWVVXZZZZbdbaaYZZaaYXVTSQPNLJJKJHHIKMNONOQSUVVXYXZZba",
+      y: "aYWUTSSSRQRRPQSRQPPOOMMMLNONPQPONOQRTVWWUTSUWWWYYYacdbbZYYYXYaaZabbabbaYYXXZabdfdceeddedefhhhhjijhijhhfdbaabddccaZZZZZXYYXXWWUSTSUWUUWYYWWXZbbbaaaaacaaaZZYYXYYZZaaZaaaaaaceecbbbZXVUWYaZXXWXYZbbabZZYXZbbba" },
+    { period: 212,
+      x: "WYZXVTRPQOMMMLLKKKLLMLLLJIIKKKJHGEEFGHHHGIKJKMOQSUWYYaccccedcaYXWVXVXXZZZYaaaaccabdeggghggffdefdcbZXWWWWUVVXZbdfghhhfdcbbaaYYYYaacbbbaaZZZYZZZZbddcbaabbbbcbbbaaabdfhjjjikkljijlmlnnnmmkkkkkkiigedbaYXXYYZZXVVUUUUUW",
+      y: "WUSQPOMKIIIGEFFHJKJJKKLNPRSSQOPRRRTRRRRPNMOQRQSUWVVVUTSSSTRRQQONNPRTSSSUWXVUTVVXXXXXXWVVVUSQSSUTSQPNONOQSUWYacdbbaaabbbbddffffhjjjhgfffghiighhihjjhhjjhfeffggffedddeeeeeddefegikkjihgikkkmmmmmnnmkiggfhfedecbbZZaYYW" }
+  ]
+};
+
 // Illustration only: world coordinates and collision footprints remain in game.js.
 function createGameplayArt() {
   const terrainThemes = [
-    { id: "slate", patchTiles: 4, solid: "#0b12199e", light: "#aca99b73", shade: "#050c14b0", shadow: "#070e16" },
-    { id: "limestone", patchTiles: 3, solid: "#27261fa6", light: "#d7cfb875", shade: "#171b15b0", shadow: "#242118" },
-    { id: "earth", patchTiles: 4, solid: "#131c16a6", light: "#aaa68a73", shade: "#07110ab0", shadow: "#15160f" }
+    { id: "slate", source: "slate", patchTiles: 4, solid: "#0b12199e", light: "#aca99b73", shade: "#050c14b0", shadow: "#070e16", outsideBase: "#20282b", outsideLight: "#566064", outsideShade: "#11181b", outsideCrack: "#0c1012" },
+    { id: "limestone", source: "limestone", patchTiles: 3, solid: "#27261fa6", light: "#d7cfb875", shade: "#171b15b0", shadow: "#242118", outsideBase: "#555046", outsideLight: "#817665", outsideShade: "#302c28", outsideCrack: "#25211e" },
+    { id: "earth", source: "earth", patchTiles: 4, solid: "#131c16a6", light: "#aaa68a73", shade: "#07110ab0", shadow: "#15160f", outsideBase: "#39352a", outsideLight: "#665c45", outsideShade: "#211f1a", outsideCrack: "#191712" },
+    { id: "volcanic", source: "carved", patchTiles: 3, solid: "#251313b0", light: "#bb765b73", shade: "#160807b0", shadow: "#1b0c0b", overlay: "#6b2519", overlayAlpha: .22, outsideBase: "#33201d", outsideLight: "#744333", outsideShade: "#180d0d", outsideCrack: "#100807" },
+    { id: "frost", source: "limestone", patchTiles: 3, solid: "#15242db0", light: "#b8d7dc73", shade: "#0a151db0", shadow: "#10242d", overlay: "#5c91ad", overlayAlpha: .2, outsideBase: "#344953", outsideLight: "#718c94", outsideShade: "#17272e", outsideCrack: "#101d22" },
+    { id: "moss", source: "earth", patchTiles: 4, solid: "#122014b0", light: "#a8bf8873", shade: "#081108b0", shadow: "#102315", overlay: "#426238", overlayAlpha: .2, outsideBase: "#2d3c2b", outsideLight: "#5d7650", outsideShade: "#182318", outsideCrack: "#111911" },
+    { id: "ash", source: "slate", patchTiles: 5, solid: "#252326b0", light: "#b1a8b073", shade: "#111014b0", shadow: "#17151b", overlay: "#62526b", overlayAlpha: .16, outsideBase: "#38343b", outsideLight: "#716876", outsideShade: "#1d1a20", outsideCrack: "#141217" }
   ].map(theme => {
     const image = new Image();
-    image.src = `assets/gameplay-terrain-${theme.id}.png`;
+    image.src = `assets/gameplay-terrain-${theme.source}.png`;
     return { ...theme, image };
   });
   let terrain = terrainThemes[0].image;
@@ -54,6 +98,8 @@ function createGameplayArt() {
   let cachedTiles = null;
   let cachedTheme = null;
   let cachedVisualSeed = null;
+  let cachedRegions = null;
+  let cachedMaterialsReady = "";
   const defaultAppearance = { theme: 0, seed: 0 };
   const cacheScale = 4;
   const ready = image => image.complete && image.naturalWidth > 0;
@@ -109,6 +155,14 @@ function createGameplayArt() {
     return target.moving ? 1 + Math.floor((target.stride ?? 0) / 3.5) % 4 : 0;
   }
 
+  function enemyIdleBob(target, now) {
+    if (target.moving || target.state === "windup" || target.state === "recovery" || !target.health) return 0;
+    const phaseSeed = Math.floor(target.x * 3) + Math.floor(target.y * 5) + target.type.length * 17;
+    const phase = (phaseSeed % 360) * Math.PI / 180;
+    const period = 1700 + (target.type.length % 3) * 220;
+    return Math.sin(now * Math.PI * 2 / period + phase) * .42;
+  }
+
   function enemy(context, target, now) {
     const definition = enemyArtData[target.type];
     if (!definition) return false;
@@ -132,18 +186,19 @@ function createGameplayArt() {
     context.fill();
     context.restore();
     return drawFigure(context, image, frame, scale, frame.ground, target.x, target.y,
-      view.facing, now < target.flashUntil);
+      view.facing, now < target.flashUntil, enemyIdleBob(target, now));
   }
 
-  function terrainTile(context, index, x, y, width, height) {
-    const size = terrain.naturalWidth / 2;
+  function terrainTile(context, image, index, x, y, width, height) {
+    const source = ready(image) ? image : terrain;
+    const size = source.naturalWidth / 2;
     // Exclude the atlas dividers from repeated floor swatches.
     const inset = size * .008;
-    context.drawImage(terrain, (index % 2) * size + inset, Math.floor(index / 2) * size + inset,
+    context.drawImage(source, (index % 2) * size + inset, Math.floor(index / 2) * size + inset,
       size - inset * 2, size - inset * 2, x, y, width, height);
   }
 
-  function appearance(seed, number) {
+  function appearance(seed, number, columns = 56, rows = 32) {
     let state = seed >>> 0;
     let theme = state % terrainThemes.length;
     // The cosmetic sequence has its own state and can be rebuilt for any floor.
@@ -152,7 +207,310 @@ function createGameplayArt() {
       state = (Math.imul(1664525, state) + 1013904223) >>> 0;
       theme = (theme + 1 + (state >>> 16) % (terrainThemes.length - 1)) % terrainThemes.length;
     }
-    return { theme, seed: (seed ^ Math.imul(number, 0x85ebca6b)) >>> 0 };
+    const visualSeed = (seed ^ Math.imul(number, 0x85ebca6b)) >>> 0;
+    const regions = [];
+    let regionState = visualSeed;
+    const regionCount = 2 + visualSeed % 3;
+    for (let index = 0; index < regionCount; index++) {
+      regionState = (Math.imul(1664525, regionState) + 1013904223) >>> 0;
+      const cx = 4 + (regionState % Math.max(1, columns - 8));
+      regionState = (Math.imul(1664525, regionState) + 1013904223) >>> 0;
+      const cy = 3 + (regionState % Math.max(1, rows - 7));
+      regionState = (Math.imul(1664525, regionState) + 1013904223) >>> 0;
+      const material = (theme + 1 + (regionState % (terrainThemes.length - 1))) % terrainThemes.length;
+      regions.push({ cx, cy, material });
+    }
+    return { theme, seed: visualSeed, regions };
+  }
+
+  function materialAt(col, row, regions, fallback) {
+    if (!regions?.length) return fallback;
+    let best = fallback, distance = Infinity;
+    for (const region of regions) {
+      const current = Math.hypot(col - region.cx, row - region.cy);
+      if (current < distance) {
+        distance = current;
+        best = terrainThemes[region.material] ?? fallback;
+      }
+    }
+    return ready(best.image) ? best : fallback;
+  }
+
+  function outsideNoise(col, row, visualSeed) {
+    let value = (Math.imul(col + 1, 374761393) ^ Math.imul(row + 1, 668265263) ^
+      (visualSeed >>> 0)) >>> 0;
+    value = Math.imul(value ^ (value >>> 13), 1274126177) >>> 0;
+    return (value ^ (value >>> 16)) >>> 0;
+  }
+
+  function transitionNoise(x, y, seed) {
+    const col = Math.floor(x), row = Math.floor(y);
+    const fx = x - col, fy = y - row;
+    const u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy);
+    const value = (dx, dy) => outsideNoise(col + dx, row + dy, seed) / 4294967295;
+    const north = value(0, 0) * (1 - u) + value(1, 0) * u;
+    const south = value(0, 1) * (1 - u) + value(1, 1) * u;
+    return (north * (1 - v) + south * v) * 2 - 1;
+  }
+
+  function createMaterialField(width, height, tileSize, theme, visualSeed, regions) {
+    const sites = regions?.length ? regions.map(region => {
+      const material = terrainThemes[region.material] ?? theme;
+      return { x: region.cx * tileSize, y: region.cy * tileSize,
+        material: ready(material.image) ? material : theme };
+    }) : [{ x: width / 2, y: height / 2, material: theme }];
+    const materials = [...new Set(sites.map(site => site.material))];
+    const blendWidth = tileSize * 2.25;
+    function weightsAt(x, y) {
+      if (materials.length === 1) return [1];
+      // Distort the boundary continuously rather than jittering individual tiles.
+      const warpX = x + transitionNoise(x / 67, y / 67, visualSeed) * 23 +
+        transitionNoise(x / 19, y / 19, visualSeed ^ 0x63d83595) * 7;
+      const warpY = y + transitionNoise(x / 71, y / 71, visualSeed ^ 0x85ebca6b) * 23 +
+        transitionNoise(x / 17, y / 17, visualSeed ^ 0x9e3779b1) * 7;
+      const distances = materials.map(material => Math.min(...sites
+        .filter(site => site.material === material).map(site => Math.hypot(warpX - site.x, warpY - site.y))));
+      const nearest = Math.min(...distances);
+      const weights = distances.map(distance => {
+        const t = Math.max(0, 1 - (distance - nearest) / blendWidth);
+        return t * t * (3 - 2 * t);
+      });
+      const total = weights.reduce((sum, weight) => sum + weight, 0);
+      return weights.map(weight => weight / total);
+    }
+    // Soft masks affect coverage only; the painted texture itself stays sharp.
+    const masks = [];
+    if (materials.length > 1) {
+      const maskWidth = Math.ceil(width / 2), maskHeight = Math.ceil(height / 2);
+      const surfaces = materials.map(() => {
+        const canvas = document.createElement("canvas");
+        canvas.width = maskWidth; canvas.height = maskHeight;
+        const context = canvas.getContext("2d");
+        return { canvas, context, pixels: context.createImageData(maskWidth, maskHeight) };
+      });
+      for (let y = 0; y < maskHeight; y++) for (let x = 0; x < maskWidth; x++) {
+        const weights = weightsAt((x + .5) * width / maskWidth, (y + .5) * height / maskHeight);
+        const offset = (y * maskWidth + x) * 4;
+        // Quantize together so masks add up to full opacity at junctions.
+        let assigned = 0;
+        weights.forEach((weight, index) => {
+          const alpha = index + 1 === weights.length ? 255 - assigned : Math.min(255 - assigned, Math.round(weight * 255));
+          surfaces[index].pixels.data[offset + 3] = alpha;
+          assigned += alpha;
+        });
+      }
+      for (const surface of surfaces) {
+        surface.context.putImageData(surface.pixels, 0, 0);
+        masks.push(surface.canvas);
+      }
+    }
+    return { materials, masks, weightsAt };
+  }
+
+  function floorRepeat(material, patchSize, variant) {
+    const seam = gameplayFloorSeams[material.source][variant];
+    const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+    const period = seam.period;
+    // Wrap the original drawing across irregular, matched cuts. Stones retain
+    // their orientation and sharpness; neither mirroring nor a blur is needed.
+    function halfPath(encoded, vertical, low) {
+      const points = Array.from(encoded, value => alphabet.indexOf(value));
+      const path = new Path2D();
+      path.moveTo(vertical ? (low ? 0 : period) : 0, vertical ? 0 : (low ? 0 : period));
+      points.forEach((point, step) => path.lineTo(vertical ? point : step, vertical ? step : point));
+      path.lineTo(vertical ? points[period - 1] : period, vertical ? period : points[period - 1]);
+      path.lineTo(vertical ? (low ? 0 : period) : period, vertical ? period : (low ? 0 : period));
+      path.closePath();
+      return path;
+    }
+    const horizontal = [halfPath(seam.y, false, false), halfPath(seam.y, false, true)];
+    const vertical = [halfPath(seam.x, true, false), halfPath(seam.x, true, true)];
+    const repeat = document.createElement("canvas");
+    repeat.width = repeat.height = Math.round(patchSize * period / 256 * cacheScale);
+    const brush = repeat.getContext("2d");
+    brush.scale(repeat.width / period, repeat.height / period);
+    brush.imageSmoothingEnabled = true;
+    brush.imageSmoothingQuality = "high";
+    // The underlay keeps antialiased clip edges fully opaque.
+    terrainTile(brush, material.image, variant, 0, 0, 256, 256);
+    for (let row = 0; row < 2; row++) for (let col = 0; col < 2; col++) {
+      brush.save();
+      brush.clip(vertical[col]);
+      brush.clip(horizontal[row]);
+      terrainTile(brush, material.image, variant, -col * period, -row * period, 256, 256);
+      brush.restore();
+    }
+    return repeat;
+  }
+
+  function drawFloorMaterial(ink, material, columns, rows, tileSize, theme, visualSeed) {
+    const patchSize = tileSize * (theme.patchTiles + ((visualSeed >>> 20) & 1));
+    const offsetX = (visualSeed >>> 4) % patchSize;
+    const offsetY = (visualSeed >>> 12) % patchSize;
+    const repeat = floorRepeat(material, patchSize, (visualSeed >>> 9) & 1);
+    const pattern = ink.createPattern(repeat, "repeat");
+    pattern.setTransform(new DOMMatrix().translate(-offsetX, -offsetY).scale(1 / cacheScale));
+    ink.save();
+    ink.fillStyle = pattern;
+    ink.fillRect(0, 0, columns * tileSize, rows * tileSize);
+    if (material.overlay) {
+      ink.globalAlpha = material.overlayAlpha;
+      ink.fillStyle = material.overlay;
+      ink.fillRect(0, 0, columns * tileSize, rows * tileSize);
+    }
+    ink.restore();
+    repeat.width = repeat.height = 1;
+  }
+
+  function drawOutsideSurface(ink, tiles, columns, rows, tileSize, theme, visualSeed, regions) {
+    const width = columns * tileSize, height = rows * tileSize;
+    const surface = new Path2D();
+    for (let row = 0; row < rows; row++) for (let col = 0; col < columns; col++) {
+      if (!tiles[row * columns + col]) surface.rect(col * tileSize, row * tileSize, tileSize, tileSize);
+    }
+    ink.save();
+    ink.clip(surface);
+    ink.fillStyle = theme.outsideBase;
+    ink.fillRect(0, 0, width, height);
+
+    // One continuous painted rock surface spans the mask. Its scale and offset
+    // are independent of collision cells, so they never become outlined tiles.
+    const source = terrainThemes[3].image;
+    if (ready(source)) {
+      const texture = document.createElement("canvas");
+      const period = tileSize * (5 + (visualSeed % 3));
+      texture.width = texture.height = period * cacheScale;
+      const paint = texture.getContext("2d");
+      const size = source.naturalWidth / 2, inset = size * .008;
+      paint.drawImage(source, inset, inset, size - inset * 2, size - inset * 2,
+        0, 0, texture.width, texture.height);
+      const pattern = ink.createPattern(texture, "repeat");
+      pattern.setTransform(new DOMMatrix().translate(-((visualSeed >>> 8) % period),
+        -((visualSeed >>> 16) % period)).scale(1 / cacheScale));
+      ink.fillStyle = pattern;
+      ink.fillRect(0, 0, width, height);
+    }
+
+    // The regional tint is subdued to keep solid rock distinct from walkable
+    // ground. Broad gradient patches hide cell and material boundaries.
+    ink.fillStyle = theme.outsideBase;
+    ink.globalAlpha = .3;
+    ink.fillRect(0, 0, width, height);
+    for (const region of regions ?? []) {
+      const material = terrainThemes[region.material] ?? theme;
+      const x = region.cx * tileSize, y = region.cy * tileSize;
+      const gradient = ink.createRadialGradient(x, y, tileSize, x, y, tileSize * 19);
+      gradient.addColorStop(0, material.outsideBase + "c4");
+      gradient.addColorStop(.5, material.outsideBase + "80");
+      gradient.addColorStop(1, material.outsideBase + "00");
+      ink.globalAlpha = 1;
+      ink.fillStyle = gradient;
+      ink.fillRect(0, 0, width, height);
+    }
+    ink.globalAlpha = 1;
+    // Wear varies at a broader scale than one tile and stays fixed per seed.
+    for (let row = 0; row * 31 < height; row++) for (let col = 0; col * 37 < width; col++) {
+      const noise = outsideNoise(col, row, visualSeed);
+      const x = col * 37 + (noise % 29), y = row * 31 + ((noise >>> 8) % 23);
+      const material = materialAt(x / tileSize, y / tileSize, regions, theme);
+      const radius = 10 + (noise >>> 16) % 28;
+      const wash = ink.createRadialGradient(x, y, 0, x, y, radius);
+      wash.addColorStop(0, (noise % 3 ? material.outsideShade : material.outsideLight) + "70");
+      wash.addColorStop(1, material.outsideShade + "00");
+      ink.fillStyle = wash;
+      ink.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+      if (noise % 11 === 0) {
+        ink.strokeStyle = material.outsideCrack + "b0";
+        ink.lineWidth = .5;
+        ink.lineCap = ink.lineJoin = "round";
+        ink.beginPath();
+        ink.moveTo(x - 5, y - 7);
+        ink.lineTo(x + 2, y - 1);
+        ink.lineTo(x, y + 4);
+        ink.lineTo(x + 5, y + 9);
+        ink.stroke();
+      }
+    }
+    ink.restore();
+  }
+
+  function detailNoise(col, row, visualSeed, salt = 0) {
+    let value = (Math.imul(col + 11, 374761393) ^ Math.imul(row + 17, 668265263) ^
+      Math.imul(salt + 1, 1442695041) ^ (visualSeed >>> 0)) >>> 0;
+    value = Math.imul(value ^ (value >>> 13), 1274126177) >>> 0;
+    return (value ^ (value >>> 16)) >>> 0;
+  }
+
+  function drawSurfaceDetails(context, floor, columns, rows, tileSize, visualSeed, left, top, view) {
+    const tiles = floor.tiles, appearance = floor.appearance ?? defaultAppearance;
+    const theme = terrainThemes[appearance.theme] ?? terrainThemes[0];
+    // One extra tile keeps edge details intact without repainting the whole floor.
+    const firstRow = Math.max(0, Math.floor(top / tileSize) - 1);
+    const lastRow = Math.min(rows - 1, Math.ceil((top + view.height) / tileSize) + 1);
+    const firstCol = Math.max(0, Math.floor(left / tileSize) - 1);
+    const lastCol = Math.min(columns, Math.ceil((left + view.width) / tileSize) + 1);
+    const regions = appearance.regions;
+    context.save();
+    context.lineCap = "round";
+    context.lineJoin = "round";
+    context.globalAlpha = .48;
+    for (let row = firstRow; row < lastRow; row++) {
+      for (let col = firstCol; col < lastCol; col++) {
+        const id = row * columns + col, noise = detailNoise(col, row, visualSeed);
+        const x = col * tileSize, y = row * tileSize;
+        if (tiles[id]) {
+          const material = materialAt(col + .5, row + .5, regions, theme);
+          const crackColor = material.id === "volcanic" ? "#1b1110" :
+            material.id === "frost" ? "#27434b" : material.id === "earth" ? "#302619" : "#101b1c";
+          if (noise % 17 === 0) {
+            context.strokeStyle = crackColor;
+            context.lineWidth = .55;
+            context.beginPath();
+            context.moveTo(x + 4 + (noise % 5), y + 4 + ((noise >>> 8) % 4));
+            context.lineTo(x + 8 + ((noise >>> 12) % 4), y + 8 + ((noise >>> 16) % 4));
+            context.lineTo(x + 6 + ((noise >>> 20) % 6), y + 12 + ((noise >>> 24) % 3));
+            context.stroke();
+          }
+          if (noise % 23 === 0 && ["earth", "moss", "slate"].includes(material.id)) {
+            context.fillStyle = material.id === "moss" ? "#7186537a" : "#171d1a72";
+            context.beginPath();
+            context.ellipse(x + 4 + (noise % 8), y + 11 + ((noise >>> 9) % 3),
+              2.2 + (noise % 3), 1.1, (noise % 5) * .3, 0, Math.PI * 2);
+            context.fill();
+          }
+          if (noise % 31 === 0) {
+            context.fillStyle = material.id === "frost" ? "#b6d9d27c" : "#b3a27a5c";
+            context.beginPath();
+            context.arc(x + 11 + (noise % 4), y + 6 + ((noise >>> 11) % 7), .7, 0, Math.PI * 2);
+            context.fill();
+          }
+          continue;
+        }
+        const north = row > 0 && tiles[id - columns], east = col + 1 < columns && tiles[id + 1];
+        const south = row + 1 < rows && tiles[id + columns], west = col > 0 && tiles[id - 1];
+        if (!(north || east || south || west) || noise % 13 !== 0) continue;
+        context.strokeStyle = "#0e1719a6";
+        context.lineWidth = .65;
+        context.beginPath();
+        if (south) {
+          context.moveTo(x + 3 + (noise % 5), y + tileSize - 3);
+          context.lineTo(x + 7 + ((noise >>> 9) % 4), y + tileSize - 8);
+          context.lineTo(x + 13 + ((noise >>> 14) % 2), y + tileSize - 10);
+        } else if (east) {
+          context.moveTo(x + tileSize - 3, y + 4 + (noise % 4));
+          context.lineTo(x + tileSize - 8, y + 9 + ((noise >>> 10) % 3));
+          context.lineTo(x + tileSize - 10, y + 14 + ((noise >>> 15) % 2));
+        } else if (north) {
+          context.moveTo(x + 4 + (noise % 4), y + 3);
+          context.lineTo(x + 9 + ((noise >>> 10) % 3), y + 7);
+        } else {
+          context.moveTo(x + 3, y + 5 + (noise % 4));
+          context.lineTo(x + 8, y + 10 + ((noise >>> 12) % 3));
+        }
+        context.stroke();
+      }
+    }
+    context.restore();
   }
 
   function drawWallCaps(ink, mask, columns, rows, cellSize, theme) {
@@ -228,29 +586,51 @@ function createGameplayArt() {
     ink.restore();
   }
 
-  function buildTerrain(tiles, columns, rows, tileSize, theme, visualSeed) {
-    terrainCache = document.createElement("canvas");
+  function buildTerrain(tiles, columns, rows, tileSize, theme, visualSeed, regions) {
+    terrainCache ??= document.createElement("canvas");
     terrainCache.width = columns * tileSize * cacheScale;
     terrainCache.height = rows * tileSize * cacheScale;
     const ink = terrainCache.getContext("2d");
     ink.scale(cacheScale, cacheScale);
     ink.imageSmoothingEnabled = true;
     ink.imageSmoothingQuality = "high";
-    // Large quiet surfaces dominate. Sparse wear and the placement/scale of
-    // the material vary with the floor's cosmetic seed.
-    const patchSize = tileSize * (theme.patchTiles + ((visualSeed >>> 20) & 1));
-    const offsetX = (visualSeed >>> 4) % patchSize;
-    const offsetY = (visualSeed >>> 12) % patchSize;
-    for (let y = -offsetY; y < rows * tileSize; y += patchSize) {
-      for (let x = -offsetX; x < columns * tileSize; x += patchSize) {
-        const col = (x + offsetX) / patchSize, row = (y + offsetY) / patchSize;
-        let variation = visualSeed ^ Math.imul(col, 0x9e3779b1) ^ Math.imul(row, 0x85ebca6b);
-        variation = Math.imul(variation ^ (variation >>> 16), 0x45d9f3b) >>> 0;
-        terrainTile(ink, (variation >>> 16) % 5 === 0 ? 1 : 0, x, y, patchSize, patchSize);
+    const width = columns * tileSize, height = rows * tileSize;
+    const field = createMaterialField(width, height, tileSize, theme, visualSeed, regions);
+    if (field.materials.length === 1) {
+      drawFloorMaterial(ink, field.materials[0], columns, rows, tileSize, theme, visualSeed);
+    } else {
+      // Build one temporary material layer at a time, then discard it after the
+      // cache build. Add weighted colors so three-way junctions never get dark.
+      const layer = document.createElement("canvas");
+      layer.width = terrainCache.width; layer.height = terrainCache.height;
+      const paint = layer.getContext("2d");
+      paint.imageSmoothingEnabled = true;
+      paint.imageSmoothingQuality = "high";
+      for (const [index, material] of field.materials.entries()) {
+        paint.resetTransform();
+        paint.globalCompositeOperation = "source-over";
+        paint.clearRect(0, 0, layer.width, layer.height);
+        paint.scale(cacheScale, cacheScale);
+        drawFloorMaterial(paint, material, columns, rows, tileSize, theme, visualSeed);
+        paint.globalCompositeOperation = "destination-in";
+        paint.drawImage(field.masks[index], 0, 0, width, height);
+        ink.save();
+        ink.resetTransform();
+        ink.imageSmoothingEnabled = false;
+        ink.globalCompositeOperation = "lighter";
+        ink.drawImage(layer, 0, 0);
+        ink.restore();
       }
+      ink.globalCompositeOperation = "destination-over";
+      ink.fillStyle = theme.shadow;
+      ink.fillRect(0, 0, width, height);
+      ink.globalCompositeOperation = "source-over";
+      // Release temporary native buffers immediately; repeated floor changes
+      // must not wait for JavaScript's garbage collector to reclaim them.
+      layer.width = layer.height = 1;
+      for (const mask of field.masks) mask.width = mask.height = 1;
     }
-    const size = terrain.naturalWidth / 2;
-    const wallSlice = size / 3;
+    drawOutsideSurface(ink, tiles, columns, rows, tileSize, theme, visualSeed, regions);
     const wallOffset = (visualSeed >>> 24) % 3;
     const capColumns = columns * 4, capRows = rows * 4;
     const caps = new Uint8Array(capColumns * capRows);
@@ -280,17 +660,26 @@ function createGameplayArt() {
           }
           continue;
         }
-        // Solid ground has a subdued stone surface. This also gives narrow
-        // dividing walls a complete top, aligned with their collision cells.
-        ink.fillStyle = theme.solid;
-        ink.fillRect(x, y, tileSize, tileSize);
+        // The continuous rock above already covers solid cells. Keep the wall
+        // faces and joined coping aligned with the unchanged collision mask.
         const north = row > 0 && tiles[id - columns];
         const east = col + 1 < columns && tiles[id + 1];
         const south = row + 1 < rows && tiles[id + columns];
         const west = col > 0 && tiles[id - 1];
         if (south) {
-          ink.drawImage(terrain, ((col + wallOffset) % 3) * wallSlice, size, wallSlice, size,
-            x, y, tileSize, tileSize);
+          const weights = field.weightsAt(x + tileSize / 2, y + tileSize / 2);
+          let accumulated = 0;
+          for (const [index, material] of field.materials.entries()) {
+            const weight = weights[index];
+            if (!weight) continue;
+            accumulated += weight;
+            ink.globalAlpha = weight / accumulated;
+            const wallImage = material.image, wallSize = wallImage.naturalWidth / 2;
+            const wallSlice = wallSize / 3;
+            ink.drawImage(wallImage, ((col + wallOffset) % 3) * wallSlice, wallSize, wallSlice, wallSize,
+              x, y, tileSize, tileSize);
+          }
+          ink.globalAlpha = 1;
         }
         const cx = col * 4, cy = row * 4;
         if (north || south) markCap(cx, cy, 4, 1);
@@ -320,6 +709,39 @@ function createGameplayArt() {
     cachedTiles = tiles;
     cachedTheme = theme;
     cachedVisualSeed = visualSeed;
+    cachedRegions = regions;
+    cachedMaterialsReady = terrainThemes.map(material => Number(ready(material.image))).join("");
+  }
+
+  function torchMotion(now, col, row) {
+    const phase = col * 1.71 + row * .93;
+    const slow = Math.sin(now / 133 + phase);
+    const fast = Math.sin(now / 61 + phase * 1.37);
+    return { pulse: slow * .65 + fast * .35,
+      sway: Math.sin(now / 181 + phase) * .55 + fast * .16,
+      ripple: Math.sin(now / 89 + phase * .71) * .22 };
+  }
+
+  function drawTorchImage(context, image, frame, x, y, height, motion) {
+    const width = height * frame.w / frame.h;
+    const left = x - width / 2;
+    // The top 448 rows of the 1448px torch contain only fire. Keep every
+    // pixel below the lip fixed, and pin the flame's root to that lip.
+    const split = Math.round(frame.h * (448 / 1448));
+    const flameHeight = height * split / frame.h, rootY = y + flameHeight;
+    const bands = 12;
+    for (let band = 0; band < bands; band++) {
+      const sourceTop = Math.floor(band * split / bands);
+      const sourceEnd = Math.min(split, Math.ceil((band + 1) * split / bands) + 1);
+      const lift = 1 - (sourceTop + sourceEnd) / 2 / split;
+      const lean = motion.sway * lift * lift + motion.ripple * Math.sin(lift * 9) * lift;
+      const stretch = 1 + motion.pulse * .12;
+      context.drawImage(image, frame.x, frame.y + sourceTop, frame.w, sourceEnd - sourceTop,
+        left + lean, rootY - (split - sourceTop) / split * flameHeight * stretch,
+        width, (sourceEnd - sourceTop) / split * flameHeight * stretch);
+    }
+    context.drawImage(image, frame.x, frame.y + split, frame.w, frame.h - split,
+      left, rootY, width, height - flameHeight);
   }
 
   function room(context, floor, view, left, top, now, columns, rows, tileSize) {
@@ -328,11 +750,17 @@ function createGameplayArt() {
     if (!ready(theme.image)) return false;
     terrain = theme.image;
     const visualSeed = floorAppearance.seed >>> 0;
-    if (cachedTiles !== floor.tiles || cachedTheme !== theme || cachedVisualSeed !== visualSeed) {
-      buildTerrain(floor.tiles, columns, rows, tileSize, theme, visualSeed);
+    const materialsReady = terrainThemes.map(material => Number(ready(material.image))).join("");
+    if (cachedTiles !== floor.tiles || cachedTheme !== theme || cachedVisualSeed !== visualSeed ||
+        cachedRegions !== floorAppearance.regions || cachedMaterialsReady !== materialsReady) {
+      buildTerrain(floor.tiles, columns, rows, tileSize, theme, visualSeed, floorAppearance.regions);
     }
     context.drawImage(terrainCache, left * cacheScale, top * cacheScale,
       view.width * cacheScale, view.height * cacheScale, left, top, view.width, view.height);
+    context.save();
+    context.translate(-left, -top);
+    drawSurfaceDetails(context, floor, columns, rows, tileSize, visualSeed, left, top, view);
+    context.restore();
     const firstRow = Math.max(0, Math.floor(top / tileSize) - 2);
     const lastRow = Math.min(rows - 1, Math.ceil((top + view.height) / tileSize) + 1);
     const firstCol = Math.max(0, Math.floor(left / tileSize) - 2);
@@ -342,23 +770,24 @@ function createGameplayArt() {
         const id = row * columns + col;
         if (floor.tiles[id] || !floor.tiles[id + columns] || (col + row) % 7 !== 0) continue;
         const x = col * tileSize + 8, y = row * tileSize + 10;
-        const flicker = Math.sin(now / 170 + col) * .7;
-        const glow = context.createRadialGradient(x, y, 1, x, y, 30 + flicker);
-        glow.addColorStop(0, "#ffc87766");
+        const motion = torchMotion(now, col, row);
+        const alpha = Math.round(94 + motion.pulse * 16).toString(16).padStart(2, "0");
+        const glow = context.createRadialGradient(x + motion.sway * .4, y - 5, 1,
+          x, y - 5, 30 + motion.pulse * 2);
+        glow.addColorStop(0, "#ffc877" + alpha);
         glow.addColorStop(.4, "#eba23e24");
         glow.addColorStop(1, "#eea04400");
         context.fillStyle = glow;
-        context.fillRect(x - 32, y - 32, 64, 64);
+        context.fillRect(x - 34, y - 39, 68, 68);
         if (ready(wallTorch)) {
-          const height = 17, width = height * wallTorch.naturalWidth / wallTorch.naturalHeight;
-          context.drawImage(wallTorch, x - width / 2, y - 9, width, height);
+          drawTorchImage(context, wallTorch,
+            { x: 0, y: 0, w: wallTorch.naturalWidth, h: wallTorch.naturalHeight },
+            x, y - 9, 17, motion);
           continue;
         }
         if (ready(props)) {
           const torch = gameplayPropFrames[2];
-          const height = 11, width = height * torch.w / torch.h;
-          context.drawImage(props, torch.x, torch.y, torch.w, torch.h,
-            x - width / 2, y - 6, width, height);
+          drawTorchImage(context, props, torch, x, y - 6, 11, motion);
           continue;
         }
         context.fillStyle = "#68472d";
@@ -366,7 +795,7 @@ function createGameplayArt() {
         context.fillStyle = "#de8f3d";
         context.fillRect(x - 1.3, y - 5, 2.6, 5);
         context.fillStyle = "#ffe0a2";
-        context.fillRect(x - .6, y - 5 + flicker, 1.2, 3.5);
+        context.fillRect(x - .6 + motion.sway, y - 5 - motion.pulse * .5, 1.2, 3.5 + motion.pulse * .5);
       }
     }
     const { stairs } = floor;
@@ -414,7 +843,7 @@ function createGameplayArt() {
       x, y, diagonalFacing || 1, flashing);
   }
 
-  function drawFigure(context, sheet, frame, scale, ground, x, y, facing, flashing) {
+  function drawFigure(context, sheet, frame, scale, ground, x, y, facing, flashing, bob = 0) {
     const width = frame.w * scale, height = frame.h * scale;
     context.save();
     const shadow = context.createRadialGradient(x, y, 1, x, y, 9);
@@ -422,8 +851,14 @@ function createGameplayArt() {
     shadow.addColorStop(1, "#050b1000");
     context.fillStyle = shadow;
     context.fillRect(x - 9, y - 3, 18, 6);
-    context.translate(x, y);
+    context.translate(x, y + bob);
     context.scale(facing, 1);
+    if (frame.clip) {
+      const clip = new Path2D();
+      clip.rect((frame.clip.left - frame.anchorX) * scale, (frame.clip.top - ground) * scale,
+        frame.clip.width * scale, frame.clip.height * scale);
+      context.clip(clip);
+    }
     if (flashing) context.globalAlpha = .45;
     context.drawImage(sheet, frame.x, frame.y, frame.w, frame.h,
       -frame.anchorX * scale, -ground * scale, width, height);
@@ -699,5 +1134,5 @@ function createGameplayArt() {
   }
 
   return { appearance, room, actor, weapon, run, directional, slash, guardian, adventurer,
-    character, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose };
+    character, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
 }

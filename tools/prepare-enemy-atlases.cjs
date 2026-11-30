@@ -37,6 +37,12 @@ async function main() {
       if(count<150)throw Error(`Empty frame ${id} ${row} ${column}`);
       frames.push({x:column*192,y:row*192,w:192,h:192,anchorX:96,ground:bottom+1,
         bounds:{left,top,right,bottom},visiblePixels:count});
+      // The preceding swipe extends into the first pixels of these two
+      // recovery cells. Clip that detached neighbor only when drawing; keep
+      // the original whole-cell coordinates, body anchor and ground level.
+      if(id==="skeleton" && column===7 && (row===0 || row===3)) {
+        frames[frames.length-1].clip={left:16,top:0,width:176,height:192};
+      }
     }
     // One common scale per creature preserves squash, stride and raised attacks.
     const idleHeights=[0,8,16,24,32].map(i=>frames[i].ground-frames[i].bounds.top).sort((a,b)=>a-b);

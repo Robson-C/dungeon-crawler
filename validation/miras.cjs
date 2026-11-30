@@ -3,11 +3,11 @@ const fs=require("node:fs"),path=require("node:path");
 const {setup}=require("./harness.cjs");
 
 async function main(){
-  const {run,elements,window,raster}=await setup();
+  const {run,elements,window,raster,equipAbility}=await setup();
   const fresh=()=>run(`abilities.reset();Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:20,intellect:10,stamina:0,willpower:0,finished:false});
     floor.tiles.fill(1);floor.enemies=[];gameTime=0;previous=null;regenerationElapsedMs=0;inventory.close();game.hidden=false;
     clearPlayerOrder();clearSwings();doubleUntil=0;playerMoved=false;stride=0;lastDirection=0;`);
-  const aim=id=>{run(`abilities.assign(0,'${id}')`);window.dispatch("keydown",{code:"Digit1"});};
+  const aim=id=>{equipAbility(id);run(`abilities.assign(0,'${id}')`);window.dispatch("keydown",{code:"Digit1"});};
   const confirm=point=>run(`abilities.confirm(${JSON.stringify(point)})`);
   const image=raster.createCanvas(1000,600),ink=image.getContext("2d");
   const ctx=elements.get("room").getContext("2d");
@@ -64,10 +64,11 @@ async function main(){
       run("gameTime=350;abilities.tick(.05)");const pool=run("abilities.inspect().effects.find(e=>e.kind==='poison')");assert.equal(pool.x,700);assert.equal(pool.y,320);
     }else assert.equal(run("abilities.inspect().decoy.x"),700);
     fresh();run("for(let y=0;y<rows;y++)floor.tiles[y*columns+20]=0");aim(id);
-    assert.equal(confirm(point),false,"Distant point behind wall rejected");assert.equal(run("player.energy"),100);assert(run("abilities.isAiming()"));
-    assert(elements.get("ability-feedback").textContent.includes("visão direta"));
+    assert.equal(confirm(point),false,"Distant point behind wall rejected");assert.equal(run("player.energy"),100);assert(!run("abilities.isAiming()"));
+    assert.equal(elements.get("game-feedback").textContent,"Mira cancelada.");
     fresh();run("floor.tiles[tileAt(500,200)]=0");aim(id);assert.equal(confirm({x:500,y:200}),false,"Solid destination rejected");
-    assert.equal(run("player.energy"),100);assert.equal(confirm({x:-10,y:100}),false);
+    assert.equal(run("player.energy"),100);assert(!run("abilities.isAiming()"));
+    aim(id);assert.equal(confirm({x:-10,y:100}),false);assert(!run("abilities.isAiming()"));
   }
   // Target-based skills retain their original ranges.
   fresh();run("floor.enemies=[{...enemySpawn,x:310,y:160,health:100}];");aim("ice");assert.equal(confirm({x:310,y:150}),false);

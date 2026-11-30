@@ -1,6 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
+const near=(actual,expected)=>assert(Math.abs(actual-expected)<1e-8,actual+" != "+expected);
 const sharp = require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const {setup} = require("./harness.cjs");
 const root=path.resolve(__dirname,"..");
@@ -10,6 +11,27 @@ async function main() {
   const definitions=run("enemyArtData");
   const ids=Object.keys(definitions);
   assert.equal(ids.length,5);
+  const poolRanges=run("enemyPoolByDepth");
+  assert.equal(JSON.stringify(poolRanges.map(pool=>[pool.from,pool.to])),JSON.stringify([[1,2],[3,4],[5,6],[7,8],[9,10]]));
+  for(const pool of poolRanges){
+    assert(pool.entries.length>0);
+    assert(pool.entries.every(entry=>ids.includes(entry.id)&&entry.weight>0));
+    assert.equal(new Set(pool.entries.map(entry=>entry.id)).size,pool.entries.length);
+  }
+  const expectedPool = {
+    1:["skeleton","slime"], 2:["skeleton","slime"],
+    3:["skeleton","slime","rat"], 4:["skeleton","slime","rat"],
+    5:["skeleton","slime","rat","beetle"], 6:["skeleton","slime","rat","beetle"],
+    7:["skeleton","slime","rat","beetle","armor"], 8:["skeleton","slime","rat","beetle","armor"],
+    9:["skeleton","slime","rat","beetle","armor"], 10:["skeleton","slime","rat","beetle","armor"],
+    11:["skeleton","slime","rat","beetle","armor"]
+  };
+  for(const [depth,allowed] of Object.entries(expectedPool)){
+    assert.equal(JSON.stringify(run("enemyPoolFor("+depth+").entries.map(entry=>entry.id)")),JSON.stringify(allowed));
+    const sampled=new Set();
+    for(let seed=0;seed<256;seed++) for(let index=0;index<10;index++) sampled.add(run("enemyFamilyAt("+seed+","+depth+","+index+")"));
+    assert.equal(JSON.stringify([...sampled].sort()),JSON.stringify([...allowed].sort()),"Pool reaches every family by depth "+depth);
+  }
   let sourceFrames=0,draws=0;
   for(const [id,definition] of Object.entries(definitions)) {
     const sheet=loaded.get(definition.image);
@@ -57,12 +79,25 @@ async function main() {
   assert.equal(run("fallbackArt.enemy(ctx,fallbackEnemy,0)"),false);
   loaded.set(definitions.rat.image,missing);
 
-  // The integrated baseline doubles enemy counts; the test has no dependency on local backups.
+  // Generated enemies use the family profile while keeping the seeded count and layout.
   const seen=new Set();
+  const expectedProfiles={
+    skeleton:[40,27,5,0,25,50,0],slime:[70,21,2,25,0,75,0],rat:[30,23,1,0,0,25,0],
+    beetle:[50,24,6,0,25,0,25],armor:[70,30,7,25,25,0,50]
+  };
   for(let seed=0;seed<100;seed++) {
     run(`globalThis.actualFloor=generateFloor(${seed},${seed%12+1});`);
-    assert([4,6,8,10].includes(run("actualFloor.enemies.length")));
-    assert(run("actualFloor.enemies.every(e=>e.health===3&&e.strength===1&&e.armor===0&&actualFloor.tiles[tileAt(e.x,e.y)])"));
+    assert(run("actualFloor.enemies.length")>=8&&run("actualFloor.enemies.length")<=15);
+    for(const enemy of run("actualFloor.enemies")) {
+      const expected=expectedProfiles[enemy.type];assert(expected);
+      const growth=seed%12;assert.equal(enemy.level,growth+1);
+      assert.equal(enemy.health,expected[0]+growth*10);assert.equal(enemy.maxHealth,expected[0]+growth*10);
+      assert.equal(enemy.health,enemy.stamina*10);assert.equal(enemy.energy,enemy.willpower*10);
+      assert.equal(enemy.strength,expected[1]+growth);assert.equal(enemy.armor,expected[2]+growth);
+      assert.equal(enemy.fireResistance,expected[3]);assert.equal(enemy.iceResistance,expected[4]);
+      assert.equal(enemy.poisonResistance,expected[5]);assert.equal(enemy.lightningResistance,expected[6]);
+      assert(run(`actualFloor.tiles[tileAt(${enemy.x},${enemy.y})]`));
+    }
     const types=run("actualFloor.enemies.map(e=>e.type)");types.forEach(id=>{assert(ids.includes(id));seen.add(id);});
     assert.equal(run(`JSON.stringify(generateFloor(${seed},${seed%12+1}))`),run("JSON.stringify(actualFloor)"),"Seed reproduces the map, positions and variants");
   }
@@ -85,11 +120,11 @@ async function main() {
     assert.equal(run("hitEnemy.state"),"windup");assert.equal(run("player.health"),100);
     run("updateEnemy(hitEnemy,100,.2)");assert.equal(run("player.health"),100,"Preparation does not damage early");
     const locked=run("hitEnemy.direction");
-    run("updateEnemy(hitEnemy,560,.4)");
-    assert.equal(run("player.health"),95,"Impact uses existing strength minus armor");
+    run("updateEnemy(hitEnemy,370,.17)");
+    near(run("player.health"),(100-7*30/32));
     assert.equal(run("hitEnemy.state"),"recovery");
     assert.equal(run("gameplayArt.enemyPose(hitEnemy)"),6);
-    run("updateEnemy(hitEnemy,600,.04)");assert.equal(run("player.health"),95,"One hit per attack");
+    run("updateEnemy(hitEnemy,600,.04)");near(run("player.health"),(100-7*30/32));
     assert.equal(run("hitEnemy.direction"),locked,"Attack direction stays locked");
     run("hitEnemy.remaining=.4");assert.equal(run("gameplayArt.enemyPose(hitEnemy)"),7);
     run("hitEnemy.remaining=.1");assert.equal(run("gameplayArt.enemyPose(hitEnemy)"),0);
@@ -124,7 +159,7 @@ async function main() {
     floor.stairs={left:800,right:830,top:400,bottom:430};gameTime=0;previous=null;clearPlayerOrder();frame(0);frame(50);`);
   assert.equal(run("floor.enemies.length"),5);
   const result={result:"passed",sourceFrames,draws,seedComparisons:100,directions:8,families:5,
-    cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, deterministic cosmetic pool and unchanged map/count/stats",
+    cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, seeded pool/count and all five approved combat profiles",
     limitation:"Local Canvas/DOM tests; browser visual verification pending"};
   fs.writeFileSync(path.join(root,"docs/inimigos/validacao-animacoes.json"),JSON.stringify(result,null,2)+"\n");
   console.log(JSON.stringify(result,null,2));

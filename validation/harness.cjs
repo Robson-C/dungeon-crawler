@@ -87,9 +87,6 @@ class Element {
   showModal() { this.show(); }
   close() { this.open = false; this.dispatch("close"); }
   closest(selector) {
-    if (selector === "#item-catalog") {
-      return this.id === "item-catalog" ? this : this.parentElement?.closest(selector) ?? null;
-    }
     return selector.includes("button") && this.tagName === "button" ? this : null;
   }
   contains(target) { return target === this || this.children.some(child => child.contains(target)); }
@@ -147,8 +144,14 @@ Object.assign(document.documentElement, { clientWidth:1280, clientHeight:720 });
 elements.get("item-tooltip").bounds = { width:240, height:190 };
 document.elementFromPoint = () => document.hit;
 const window = new Element();
+const profileStorageData = new Map();
+const profileStorage = {
+  getItem: key => profileStorageData.get(key) ?? null,
+  setItem: (key, value) => profileStorageData.set(key, String(value)),
+  removeItem: key => profileStorageData.delete(key)
+};
 const sandbox = vm.createContext({
-  document, window, console, Uint8Array, Uint32Array, Int16Array,
+  document, window, console, Uint8Array, Uint32Array, Int16Array, localStorage: profileStorage,
   Path2D: raster.Path2D, DOMMatrix: raster.DOMMatrix,
   getComputedStyle: () => ({ width: "48px", height: "48px" }),
   Image: class {
@@ -162,17 +165,23 @@ const sandbox = vm.createContext({
 });
 const run = code => vm.runInContext(code, sandbox);
 
-async function setup() {
+async function setup({ profile = null } = {}) {
+  if (profile !== null) profileStorage.setItem("chaos-crawl.profile", JSON.stringify(profile));
   for (const file of fs.readdirSync(path.join(root,"assets"),{recursive:true})) {
     if (/\.(png|webp)$/.test(file) && !file.startsWith("backups")) {
       loaded.set("assets/"+file.replaceAll("\\","/"), await raster.loadImage(path.join(root,"assets",file)));
     }
   }
-  for (const file of ["items.js","inventory.js","enemy-art-data.js","gameplay-art.js","abilities.js","game.js"]) {
+  for (const file of ["titles.js","title-view.js","items.js","inventory.js","enemy-art-data.js","gameplay-art.js","abilities.js","game.js","catalog.js"]) {
     run(fs.readFileSync(path.join(root,file),"utf8"));
   }
   elements.get("play").dispatch("click");
   assert.equal(elements.get("character-create").hidden, false);
+  // General combat fixtures use origins with five editable slots.
+  // Origin-specific tests select each race and class explicitly before starting.
+  races.forEach(option => option.checked = option.value === "human");
+  classes.forEach(option => option.checked = option.value === "adventurer");
+  run("updateCharacter()");
   elements.get("start").dispatch("click");
   const bag = elements.get("bag-slots").children;
   const weaponSlot = equipment[1];
@@ -194,7 +203,21 @@ async function setup() {
     inventory.dispatch("pointermove", { pointerId:1,clientX:20,clientY:20 });
     inventory.dispatch("pointerup", { pointerId:1,clientX:20,clientY:20 });
   }
-  return {run,bag,weaponSlot,inventory,drag,clickWorld,elements,equipment,document,window,calls,races,classes,raster,loaded,stats};
+  // Explicit combat fixture: grant through real equipment and inventory events.
+  // Replacing this fixture sells the old source, keeping long scenario loops isolated.
+  function equipAbility(id, category = "ring") {
+    if (run(`inventoryView.getEquipped(${JSON.stringify(category)})?.grantedAbility`) === id) return;
+    const wasOpen = inventory.open;
+    inventory.show();
+    const index = bag.findIndex(button => !button.children.length);
+    assert(index >= 0, "The ability fixture requires one empty backpack slot");
+    assert(run(`inventoryView.addItem({...itemCatalog.find(item=>item.category===${JSON.stringify(category)}),grantedAbility:${JSON.stringify(id)}})`));
+    drag(bag[index], equipment.find(button => button.dataset.equipment === category));
+    assert.equal(run(`inventoryView.getEquipped(${JSON.stringify(category)}).grantedAbility`), id);
+    if (bag[index].children.length) drag(bag[index], elements.get("sell-dropzone"));
+    if (!wasOpen) inventory.close();
+  }
+  return {run,bag,weaponSlot,inventory,drag,equipAbility,clickWorld,elements,equipment,document,window,calls,races,classes,raster,loaded,stats,profileStorage};
 }
 
 function itemName(slot) { return slot.attrs["aria-label"]?.split(": ").slice(1).join(": "); }

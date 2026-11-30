@@ -7,15 +7,19 @@ const {setup,itemName} = require("./harness.cjs");
 async function main() {
   const {run,bag,equipment,elements,inventory,clickWorld,calls,loaded,raster}=await setup();
   const initialBag=bag.map(itemName),initialEquipment=equipment.map(itemName);
-  assert(initialBag.every(name=>name==="vazio"),"All 24 starting bag slots are empty");
+  assert.equal(bag.length,30,"The bag starts with all five rows available");
+  assert(initialBag.every(name=>name==="vazio"),"All 30 starting bag slots are empty");
   assert.equal(initialEquipment.filter(name=>name!=="vazio").length,1);
   assert.equal(run("inventoryView.getEquipped('weapon').id"),"short-sword");
   run("const savedDropRandom = Math.random;");
-  function strike({health=3,strength=10,armor=0,roll=.1,pool=0}={}) {
+  function strike({health=3,strength=10,armor=0,roll=.1,category=0,appearance=0}={}) {
+    const itemRolls=category<1/6 ? [category,0,0,0,appearance]
+      :category>=4/6 ? [category,0,0,0,.9,appearance] : [category,0,0,0,appearance];
     run(`clearPlayerOrder();clearSwings();floor.tiles.fill(1);floor.drops=[];
+      levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();
       floor.enemies=[{...enemySpawn,x:178,y:160,health:${health},armor:${armor}}];
-      Object.assign(player,{x:160,y:160,strength:${strength},health:100,finished:false});
-      stride=0;globalThis.dropRolls=[0,${roll},${pool}];globalThis.dropRandomCalls=0;
+      Object.assign(player,{x:160,y:160,strength:${strength},health:100,finished:false,level:1,xp:0});
+      stride=0;globalThis.dropRolls=[0,${roll},${itemRolls.join(',')}];globalThis.dropRandomCalls=0;
       Math.random=()=>{dropRandomCalls++;return dropRolls.shift()??.999999;};
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);`);
   }
@@ -24,20 +28,20 @@ async function main() {
   assert.equal(run("dropRandomCalls"),1,"Only weapon damage rolls while enemy lives");
   assert.equal(run("floor.enemies[0].dropRolled"),undefined);
   strike({strength:0,armor:50});
-  assert.equal(run("floor.enemies[0].health"),3,"Armor still blocks damage");
+  assert.equal(run("floor.enemies[0].health"),2,"Armor preserves the minimum hit without creating a drop");
   assert.equal(run("floor.drops.length"),0);
   for(const roll of [0,.499999999,.5,.999999999]) {
     strike({roll});
     const expected=roll<.5?1:0;
     assert.equal(run("floor.enemies[0].health"),0);
     assert.equal(run("floor.drops.length"),expected,"50% boundary at "+roll);
-    assert.equal(run("dropRandomCalls"),expected?3:2);
+    assert.equal(run("dropRandomCalls"),expected?8:2);
     assert.equal(run("floor.enemies[0].dropRolled"),true);
     run(`checkSwordHit(180);dropEnemyItem(floor.enemies[0]);clearSwings();
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);
       updateEnemy(floor.enemies[0],200,.05);`);
     assert.equal(run("floor.drops.length"),expected,"Dead enemy never rerolls or duplicates");
-    assert.equal(run("dropRandomCalls"),expected?3:2);
+    assert.equal(run("dropRandomCalls"),expected?8:2);
   }
   strike({health:1,strength:100});
   assert.equal(run("floor.drops.length"),1,"Overkill produces one item");
@@ -49,26 +53,45 @@ async function main() {
   assert.deepEqual(equipment.map(itemName),initialEquipment);
 
   const catalog=run("itemCatalog");
+  const originalCatalog=JSON.stringify(catalog);
+  const categories=run("itemDropCategories");
   assert.equal(catalog.length,65);
   const selected=new Set();
   for(let index=0;index<catalog.length;index++) {
-    strike({pool:(index+.5)/catalog.length});
+    const templates=catalog.filter(item=>item.category===catalog[index].category);
+    strike({category:(categories.indexOf(catalog[index].category)+.5)/categories.length,
+      appearance:(templates.indexOf(catalog[index])+.5)/templates.length});
     assert.equal(run("floor.drops.length"),1);
     const drop=run("floor.drops[0]");
     assert.equal(drop.item.id,catalog[index].id,"Every catalog entry can drop");
-    assert.deepEqual(Object.keys(drop.item).sort(),Object.keys(catalog[index]).sort(),"No rarity or level added");
+    if(drop.item.category==="weapon") {
+      assert.equal(drop.item.level,1);assert.equal(drop.item.rarity,"normal");
+      assert.equal(drop.item.extras.length,0);
+      assert.equal(drop.item.damage.min,1);assert.equal(drop.item.damage.max,5);
+    } else if(drop.item.category==="necklace"||drop.item.category==="ring") {
+      assert.equal(drop.item.level,1);assert.equal(drop.item.rarity,"normal");
+      assert.equal(drop.item.baseStat,null);assert.equal(drop.item.extras.length,0);
+      assert.equal(drop.item.damage,undefined);
+    } else {
+      assert.equal(drop.item.level,1);assert.equal(drop.item.rarity,"normal");
+      assert.deepEqual(JSON.parse(JSON.stringify(drop.item.baseStat)),{stat:"armor",value:1});
+      assert.equal(drop.item.extras.length,0);
+      assert.equal(drop.item.damage,undefined);
+    }
     selected.add(drop.item.id);
     calls.length=0;
     run("ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);drawDrops()");
     assert(calls.some(call=>call.src===catalog[index].icon),"Uses existing item icon");
   }
   assert.equal(selected.size,65);
-  strike({pool:0});assert.equal(run("floor.drops[0].item.id"),catalog[0].id);
-  strike({pool:.999999999});assert.equal(run("floor.drops[0].item.id"),catalog.at(-1).id);
+  assert.equal(JSON.stringify(catalog),originalCatalog,"Generated drops never modify catalog templates");
+  strike();assert.equal(run("floor.drops[0].item.id"),catalog[0].id);
+  strike({category:.999999999,appearance:.999999999});
+  assert.equal(run("floor.drops[0].item.id"),catalog.at(-1).id);
 
   let drops=0;
   for(let step=0;step<100;step++) {
-    strike({roll:(step+.5)/100,pool:.2});
+    strike({roll:(step+.5)/100,category:.2});
     drops+=run("floor.drops.length");
   }
   assert.equal(drops,50,"Exactly half of equal intervals pass the configured threshold");
@@ -76,10 +99,11 @@ async function main() {
 
   // Normal mouse combat creates a drop; walking over it does not collect it.
   run(`inventoryView.clearBag();floor.drops=[];floor.tiles.fill(1);
+    levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();
     floor.enemies=[{...enemySpawn,x:178,y:160,state:'recovery',remaining:10}];
-    Object.assign(player,{x:160,y:160,strength:10,health:100,finished:false});
+    Object.assign(player,{x:160,y:160,strength:10,health:100,level:1,xp:0,finished:false});
     floor.stairs={left:800,right:832,top:400,bottom:432};
-    clearPlayerOrder();clearSwings();gameTime=0;previous=null;
+    clearPlayerOrder();clearSwings();basicAttackReadyAt=0;gameTime=0;previous=null;
     globalThis.normalRolls=[0,.2,.4];Math.random=()=>normalRolls.shift()??.999999;frame(0);`);
   inventory.close();
   clickWorld(178,152);
@@ -114,7 +138,7 @@ async function main() {
   assert.deepEqual(bag.map(itemName),initialBag,"Starting inventory remains unchanged");
 
   // Full bags do not prevent the death roll.
-  run("inventoryView.clearBag();for(let n=0;n<24;n++)inventoryView.addItem(itemCatalog[0])");
+  run(`inventoryView.clearBag();for(let n=0;n<${bag.length};n++)inventoryView.addItem(itemCatalog[0])`);
   strike();assert.equal(run("floor.drops.length"),1);
   assert(bag.every(slot=>itemName(slot)===catalog[0].name));
 

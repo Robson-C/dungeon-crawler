@@ -7,12 +7,17 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="inventory-desktop.css">
   <link rel="stylesheet" href="abilities.css">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="titles.css">
+  <script src="titles.js" defer></script>
+  <script src="title-view.js" defer></script>
   <script src="items.js" defer></script>
   <script src="inventory.js" defer></script>
   <script src="enemy-art-data.js" defer></script>
   <script src="gameplay-art.js" defer></script>
   <script src="abilities.js" defer></script>
   <script src="game.js" defer></script>
+  <script src="catalog.js" defer></script>
 </head>
 <body>
   <main>
@@ -23,11 +28,73 @@
         <nav aria-label="Menu principal">
           <button type="button" id="play">Jogar</button>
           <button type="button" id="help">Instruções</button>
+          <button type="button" id="open-game-catalog">Catálogo</button>
         </nav>
       </div>
     </section>
+    <section id="game-catalog" data-view="items" aria-labelledby="game-catalog-title" hidden>
+      <img id="catalog-backdrop" src="assets/catalog/skills/items-background.png" alt="" draggable="false" width="1672" height="941">
+      <h2 id="game-catalog-title" class="catalog-accessible" tabindex="-1">Catálogo</h2>
+      <button type="button" id="catalog-back" class="catalog-hit">Voltar ao menu</button>
+      <nav id="catalog-tabs" aria-label="Seções do catálogo" role="tablist">
+        <button type="button" id="catalog-tab-items" class="catalog-hit" role="tab" aria-controls="catalog-items" aria-selected="true">Itens</button>
+        <button type="button" id="catalog-tab-enemies" class="catalog-hit" role="tab" aria-controls="catalog-enemies" aria-selected="false" tabindex="-1">Inimigos</button>
+        <button type="button" id="catalog-tab-skills" class="catalog-hit" role="tab" aria-controls="catalog-skills" aria-selected="false" tabindex="-1">Habilidades</button>
+      </nav>
+      <section id="catalog-items" role="tabpanel" aria-labelledby="catalog-tab-items">
+        <div id="catalog-item-filters" class="catalog-filters" role="group" aria-label="Categorias de equipamentos"></div>
+        <div id="catalog-item-grid" aria-label="Itens disponíveis"></div>
+        <h3 id="catalog-item-name"></h3>
+        <span id="catalog-item-category" class="catalog-plaque"></span>
+        <img id="catalog-item-art" alt="">
+        <p id="catalog-item-reference">Referência: nível 1</p>
+        <h4 id="catalog-item-base-title" class="catalog-plaque">Base obrigatória</h4>
+        <p id="catalog-item-base"></p>
+        <h4 id="catalog-item-extras-title" class="catalog-plaque">Extras possíveis</h4>
+        <p id="catalog-item-extras"></p>
+        <h4 id="catalog-item-ability-title" class="catalog-plaque">Habilidade aleatória</h4>
+        <p id="catalog-item-ability">Qualquer habilidade pode aparecer</p>
+        <nav id="catalog-items-pagination" class="catalog-pagination" aria-label="Paginação de itens">
+          <button type="button" id="catalog-items-previous" class="catalog-page-arrow is-previous" aria-label="Página anterior de itens">Anterior</button>
+          <span id="catalog-items-page" class="catalog-page-count" aria-live="polite"></span>
+          <button type="button" id="catalog-items-next" class="catalog-page-arrow is-next" aria-label="Próxima página de itens">Próxima</button>
+        </nav>
+      </section>
+      <section id="catalog-enemies" role="tabpanel" aria-labelledby="catalog-tab-enemies" hidden>
+        <div id="catalog-enemy-list" role="group" aria-label="Famílias de inimigos"></div>
+        <h3 id="catalog-enemy-name"></h3>
+        <p id="catalog-enemy-kind">Combate corpo a corpo</p>
+        <img id="catalog-enemy-art" alt="">
+        <div id="catalog-enemy-level-control" class="catalog-plaque">
+          <label for="catalog-enemy-level">Nível</label>
+          <button type="button" id="catalog-level-down" aria-label="Diminuir nível do inimigo">◀</button>
+          <input id="catalog-enemy-level" type="number" min="1" step="1" value="1" inputmode="numeric" aria-label="Nível consultado do inimigo">
+          <button type="button" id="catalog-level-up" aria-label="Aumentar nível do inimigo">▶</button>
+        </div>
+        <dl id="catalog-enemy-stats"></dl>
+        <h4 id="catalog-enemy-resistance-title">Resistências</h4>
+        <dl id="catalog-enemy-resistances"></dl>
+        <p id="catalog-enemy-growth">A cada nível: +1 nos quatro atributos e na Armadura.</p>
+        <button type="button" id="catalog-enemy-previous" class="catalog-hit" aria-label="Membro anterior da família" aria-disabled="true" disabled>Membro anterior da família</button>
+        <button type="button" id="catalog-enemy-next" class="catalog-hit" aria-label="Próximo membro da família" aria-disabled="true" disabled>Próximo membro da família</button>
+      </section>
+      <section id="catalog-skills" role="tabpanel" aria-labelledby="catalog-tab-skills" hidden>
+        <div id="catalog-skill-filters" class="catalog-filters" role="group" aria-label="Categorias de habilidades"></div>
+        <div id="catalog-skill-grid" aria-label="Habilidades disponíveis"></div>
+        <div id="catalog-skill-portrait"><img id="catalog-skill-art" alt=""></div>
+        <h3 id="catalog-skill-name"></h3>
+        <span id="catalog-skill-element" class="catalog-plaque"></span>
+        <dl id="catalog-skill-stats"></dl>
+        <p id="catalog-skill-description"></p>
+        <nav id="catalog-skills-pagination" class="catalog-pagination" aria-label="Paginação de habilidades">
+          <button type="button" id="catalog-skills-previous" class="catalog-page-arrow is-previous" aria-label="Página anterior de habilidades">Anterior</button>
+          <span id="catalog-skills-page" class="catalog-page-count" aria-live="polite"></span>
+          <button type="button" id="catalog-skills-next" class="catalog-page-arrow is-next" aria-label="Próxima página de habilidades">Próxima</button>
+        </nav>
+      </section>
+    </section>
     <section id="character-create" aria-labelledby="character-title" hidden>
-      <img class="creation-art" src="assets/chaos-crawl-creation.png" width="1659" height="948" alt="" draggable="false">
+      <img class="creation-art" src="assets/chaos-crawl-creation-floor.png" width="1659" height="948" alt="" draggable="false">
       <h2 id="character-title" class="creation-accessible" tabindex="-1">Criar personagem</h2>
       <section class="creation-stat-panel" aria-label="Atributos iniciais">
         <dl class="creation-primary-stats">
@@ -46,13 +113,18 @@
           <div class="lightning"><dt>Elétrica</dt><dd id="creation-lightningResistance"></dd></div>
         </dl>
       </section>
-      <aside class="creation-traits" aria-label="Vantagens da raça e classe" aria-live="polite" aria-atomic="true">
+      <aside class="creation-traits" aria-label="Vantagens da raça, título e classe" aria-live="polite" aria-atomic="true">
         <h3 id="race-trait-name"></h3>
         <p id="race-trait-description"></p>
+        <h3 id="title-trait-name" hidden></h3>
+        <p id="title-trait-description" hidden></p>
         <h3 id="class-trait-name"></h3>
         <p id="class-trait-description"></p>
       </aside>
-      <p class="creation-accessible">Títulos: 12 espaços bloqueados.</p>
+      <section class="creation-titles" aria-labelledby="titles-heading">
+        <h3 id="titles-heading">Títulos</h3>
+        <div id="title-slots" role="group" aria-label="Escolha um título. Clique no selecionado para jogar sem título."></div>
+      </section>
       <div class="customize">
         <div id="preview" class="character-art" data-appearance="human-adventurer" role="img" aria-label="Prévia do personagem"></div>
         <fieldset class="creation-race">
@@ -109,12 +181,29 @@
       <h2 id="help-title">Como jogar</h2>
       <p>Clique no chão para andar. Clique em um inimigo para se aproximar e atacar; clique em outro ponto para mudar a ordem.</p>
       <p>Observe a preparação do golpe de cada inimigo para desviar. A vida inicial depende da raça e classe escolhidas.</p>
-      <p>Clique nos ícones para escolher habilidades de teste. As teclas <kbd>1–5</kbd> ativam; habilidades com mira aguardam um clique. Botão direito ou <kbd>Esc</kbd> cancela a mira. <kbd>R</kbd> recupera Energia para teste.</p>
+      <p>Inimigos derrotados concedem XP. A cada 100 XP, receba dois pontos para distribuir nos atributos pelos botões +. Pode repetir o mesmo atributo. A partida fica pausada até usar todos os pontos.</p>
+      <p>Equipamentos encontrados têm 20% de chance de conceder uma habilidade. Equipe o item para usá-la e clique nos slots livres para escolher entre as habilidades dos equipamentos atuais. Dracônico começa com Sopro de Fogo fixo e Alquimista com Frasco Venenoso fixo. As teclas <kbd>1–5</kbd> ativam; habilidades com mira aguardam um clique. Botão direito ou <kbd>Esc</kbd> cancela a mira. <kbd>R</kbd> recupera Energia para teste.</p>
+      <p>Com uma Isca Ilusória ativa e sem mira aberta, clique com o botão direito no chão para movê-la. Ela copia sua aparência com 50% de transparência e desaparece no segundo golpe ou após 6 segundos.</p>
       <p>Explore as salas e pise na escada para descer. Você pode deixar inimigos para trás.</p>
       <p>Clique em um item no chão para se aproximar e recolher. Se a mochila estiver cheia, ele permanece no chão.</p>
-      <p>Use o botão Inventário à esquerda das habilidades. Pressione <kbd>Esc</kbd> ou clique fora para fechar. Os inimigos continuam ativos.</p>
-      <p>As barras acima das habilidades mostram vida em vermelho e energia em dourado. Pressione <kbd>Esc</kbd> para cancelar a ordem atual.</p>
+      <p>Use o botão Inventário à esquerda das habilidades ou a tecla <kbd>I</kbd> para abrir e fechar. Pressione <kbd>Esc</kbd> ou clique fora para fechar. Os inimigos continuam ativos.</p>
+      <p>Arraste um item da mochila ou dos equipamentos para Vender itens: Normal vale 1 Pérola de Mana, Raro vale 2 e Épico vale 3, independentemente do tipo ou nível. A espada inicial é tratada como Normal. O saldo pertence à partida.</p>
+      <p>A pontuação final soma os pontos por andares atravessados, inimigos derrotados e Pérolas obtidas nas vendas. O resultado aparece ao morrer.</p>
+      <p>As barras no canto superior esquerdo mostram vida em vermelho e energia em dourado. O minimapa fica no canto inferior direito. Pressione <kbd>Esc</kbd> para cancelar a ordem atual.</p>
       <form method="dialog"><button>Voltar</button></form>
+    </dialog>
+    <dialog id="level-up" aria-labelledby="level-up-title">
+      <div class="dialog-rune" aria-hidden="true">✦</div>
+      <p class="dialog-kicker">PROGRESSÃO</p>
+      <h2 id="level-up-title">Novo nível</h2>
+      <p id="level-up-prompt">A partida está pausada. Use os pontos como quiser.</p>
+      <p class="level-up-points" role="status">Pontos disponíveis: <strong id="level-up-points">0</strong></p>
+      <div class="level-up-options">
+        <div class="level-up-attribute"><span>Força</span><strong id="level-up-strength-value">0</strong><button type="button" id="level-up-strength" aria-label="Aumentar Força"><span aria-hidden="true">+</span></button></div>
+        <div class="level-up-attribute"><span>Vigor</span><strong id="level-up-stamina-value">0</strong><button type="button" id="level-up-stamina" aria-label="Aumentar Vigor"><span aria-hidden="true">+</span></button></div>
+        <div class="level-up-attribute"><span>Vontade</span><strong id="level-up-willpower-value">0</strong><button type="button" id="level-up-willpower" aria-label="Aumentar Vontade"><span aria-hidden="true">+</span></button></div>
+        <div class="level-up-attribute"><span>Intelecto</span><strong id="level-up-intellect-value">0</strong><button type="button" id="level-up-intellect" aria-label="Aumentar Intelecto"><span aria-hidden="true">+</span></button></div>
+      </div>
     </dialog>
     <div id="game" hidden>
     <header>
@@ -127,10 +216,29 @@
       <canvas id="room" tabindex="-1" width="1792" height="1024" aria-label="Masmorra vista de cima. Explore as salas conectadas e encontre a escada para o próximo andar.">Este jogo precisa de um navegador com suporte a Canvas.</canvas>
       <div id="end" hidden>
         <div class="card">
-          <span class="rune" aria-hidden="true">◇</span>
+          <div class="dialog-rune" aria-hidden="true">✦</div>
+          <p class="dialog-kicker">A JORNADA TERMINOU</p>
           <h2 id="end-title">Fim da partida</h2>
-          <button type="button" id="reset">Jogar novamente</button>
-          <button type="button" id="back-menu">Menu principal</button>
+          <p id="end-subtitle">A morte é permanente.</p>
+          <dl class="run-summary" aria-label="Resumo da partida">
+            <div><dt>Andar alcançado</dt><dd id="end-depth">01</dd></div>
+            <div><dt>Inimigos derrotados</dt><dd id="end-defeated">0</dd></div>
+          </dl>
+          <dl class="run-score-details" aria-label="Pontuação da partida">
+            <div><dt>Pontos por andares</dt><dd id="end-floor-score">0</dd></div>
+            <div><dt>Pontos por inimigos</dt><dd id="end-enemy-score">0</dd></div>
+            <div><dt>Pontos por vendas</dt><dd id="end-sale-score">0</dd></div>
+            <div class="run-score-total"><dt>Pontuação total</dt><dd id="end-score">0</dd></div>
+          </dl>
+          <section id="end-title-reward" aria-label="Desbloqueio da partida" hidden>
+            <header><span id="end-title-label"></span><strong id="end-title-name"></strong></header>
+            <p id="end-title-effect"></p>
+            <p id="end-title-save" hidden></p>
+          </section>
+          <div class="run-end-actions">
+            <button type="button" id="reset">Jogar novamente</button>
+            <button type="button" id="back-menu">Menu principal</button>
+          </div>
         </div>
       </div>
     <dialog id="inventory" aria-label="Inventário">
@@ -182,7 +290,7 @@
             <p class="wealth"><strong data-stat="manaPearls"></strong> Pérolas de Mana</p>
             <div class="sell-area" id="sell-dropzone">
               <strong>Vender itens</strong>
-              <span>Arraste aqui</span>
+              <span id="sell-hint">Arraste aqui</span>
             </div>
           </div>
           <section class="inventory-bag" aria-labelledby="bag-title">
@@ -192,44 +300,70 @@
         </div>
       </div>
     </dialog>
+      <div id="player-hud" aria-label="Status do personagem">
+        <div id="hud-player-portrait" class="hud-player-portrait" role="img" aria-label="Personagem">
+          <canvas id="hud-portrait-canvas" width="152" height="152" aria-hidden="true"></canvas>
+        </div>
+        <div class="resource-bars" aria-label="Recursos do personagem">
+          <div id="health" class="resource-bar health-bar" role="progressbar" aria-label="Vida" aria-valuemin="0"><div class="resource-track"><span id="health-fill" aria-hidden="true"></span></div></div>
+          <div id="energy" class="resource-bar energy-bar" role="progressbar" aria-label="Energia" aria-valuemin="0"><div class="resource-track"><span id="energy-fill" aria-hidden="true"></span></div></div>
+        </div>
+      </div>
+      <div id="minimap" aria-label="Mapa do andar">
+        <canvas id="minimap-canvas" width="224" height="128" aria-label="Mapa completo do andar"></canvas>
+      </div>
       <div class="game-hud">
-        <button type="button" id="open-inventory" aria-controls="inventory" aria-expanded="false">Inventário</button>
+        <div id="experience" role="progressbar" aria-label="Experiência até o próximo nível" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span id="experience-fill" aria-hidden="true"></span>
+          <span class="experience-label" aria-hidden="true">XP</span>
+        </div>
+        <button type="button" id="open-inventory" aria-label="Inventário (I)" aria-keyshortcuts="I" aria-controls="inventory" aria-expanded="false">
+          <img class="inventory-button-icon" src="assets/inventory-backpack.png" alt="" aria-hidden="true">
+          <span class="inventory-button-label">Inventário</span>
+          <span class="inventory-shortcut" aria-hidden="true">I</span>
+        </button>
         <div id="ability-panel" class="ability-panel">
           <div id="ability-picker" class="ability-picker" hidden>
             <div class="ability-picker-header"><strong id="ability-picker-title">Escolher habilidade</strong><button type="button" id="ability-picker-close" aria-label="Fechar seleção de habilidade">×</button></div>
             <div id="ability-choices" class="ability-choices"></div>
-          </div>
-          <div class="resource-bars">
-            <div id="health" class="resource-bar health-bar" role="progressbar" aria-label="Vida" aria-valuemin="0"><span id="health-fill" aria-hidden="true"></span></div>
-            <div id="energy" class="resource-bar energy-bar" role="progressbar" aria-label="Energia" aria-valuemin="0"><span id="energy-fill" aria-hidden="true"></span></div>
           </div>
           <div id="ability-slots" class="ability-bar" role="group" aria-label="Habilidades, teclas de 1 a 5"></div>
         </div>
       </div>
       <p id="game-feedback" role="status" aria-live="polite" hidden></p>
     </section>
-    <footer>
-      <span><b class="compass" aria-hidden="true">◇</b> Alcance a escada</span>
-      <button type="button" id="open-item-catalog">Catálogo de teste</button>
-      <span class="controls">Clique para mover, atacar ou recolher · <kbd>1–5</kbd> Habilidades · <kbd>R</kbd> Energia de teste · <kbd>Esc</kbd> cancelar</span>
-      <span id="ability-feedback" class="ability-feedback" role="status" aria-live="polite"></span>
-    </footer>
     </div>
   </main>
-  <dialog id="item-catalog" aria-labelledby="item-catalog-title">
-    <form method="dialog" class="catalog-header">
-      <h2 id="item-catalog-title">Catálogo de teste</h2>
-      <button type="submit">Fechar</button>
-    </form>
-    <p>Escolha um item para adicionar à mochila.</p>
-    <button type="button" id="clear-test-bag">Esvaziar mochila de teste</button>
-    <p id="catalog-feedback" role="status"></p>
-    <div id="catalog-groups"></div>
-  </dialog>
   <div id="item-tooltip" role="tooltip" hidden>
+    <div id="item-tooltip-meta">
+      <span id="item-tooltip-level"></span>
+      <span class="item-tooltip-divider" aria-hidden="true"></span>
+      <span id="item-tooltip-rarity"></span>
+    </div>
     <div id="item-tooltip-art" aria-hidden="true"></div>
     <strong id="item-tooltip-name"></strong>
     <p id="item-tooltip-stats"></p>
+    <div id="item-tooltip-status-list" aria-hidden="true"></div>
+    <div id="item-tooltip-bottom" class="item-tooltip-divider" aria-hidden="true"></div>
+    <div id="item-tooltip-ability" hidden>
+      <img id="item-tooltip-ability-icon" alt="" aria-hidden="true" width="28" height="28">
+      <span id="item-tooltip-ability-name"></span>
+    </div>
   </div>
+  <div id="ability-tooltip" role="tooltip" hidden>
+    <div class="ability-tooltip-heading">
+      <img id="ability-tooltip-icon" width="52" height="52" alt="" aria-hidden="true">
+      <div><span id="ability-tooltip-type"></span><strong id="ability-tooltip-name"></strong></div>
+      <span id="ability-tooltip-key" hidden></span>
+    </div>
+    <p id="ability-tooltip-description"></p>
+    <dl class="ability-tooltip-resources">
+      <div><dt>Energia</dt><dd id="ability-tooltip-cost"></dd></div>
+      <div><dt>Recarga</dt><dd id="ability-tooltip-cooldown"></dd></div>
+    </dl>
+    <div class="ability-tooltip-power"><span id="ability-tooltip-power-label"></span><strong id="ability-tooltip-power"></strong></div>
+    <p id="ability-tooltip-note"></p>
+  </div>
+  <div id="title-tooltip" role="tooltip" hidden></div>
 </body>
 </html>

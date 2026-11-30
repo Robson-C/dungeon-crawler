@@ -7,20 +7,18 @@ const {setup,itemName}=require("./harness.cjs");
 
 async function main() {
   const {run,bag,equipment,weaponSlot,elements,inventory,clickWorld,drag,raster,calls}=await setup();
-  const bagEmpty=()=>bag.length===24&&bag.every(slot=>itemName(slot)==="vazio");
-  assert(bagEmpty(),"A new run has 24 empty bag slots");
+  const bagEmpty=()=>bag.length===30&&bag.every(slot=>itemName(slot)==="vazio");
+  assert(bagEmpty(),"A new run has 30 empty bag slots");
   assert.equal(equipment.filter(slot=>itemName(slot)!=="vazio").length,1);
   assert.equal(itemName(weaponSlot),"Espada de guarda reta");
 
-  // Fill the bag through the existing test catalog, then equip and restart.
-  const catalogButtons=elements.get("catalog-groups").children.flatMap(group=>group.children[1].children);
-  assert.equal(catalogButtons.length,65);
-  const armorButton=catalogButtons.find(button=>button.children[1].textContent==="Peitoral de placas");
-  armorButton.dispatch("click");
+  // Test-only fixtures use the inventory API; no grant controls ship in the game.
+  assert.equal(run("itemCatalog.length"),65);
+  assert(run("inventoryView.addItem(createItemInstance(itemCatalog.find(item=>item.name==='Peitoral de placas')))"));
   assert.equal(itemName(bag[0]),"Peitoral de placas");
   drag(bag[0],equipment.find(slot=>slot.dataset.equipment==="armor"));
-  const sabreButton=catalogButtons.find(button=>button.children[1].textContent==="Sabre de lâmina curva");
-  sabreButton.dispatch("click");drag(bag[0],weaponSlot);
+  assert(run("inventoryView.addItem(createItemInstance(itemCatalog.find(item=>item.name==='Sabre de lâmina curva')))"));
+  drag(bag[0],weaponSlot);
   assert.equal(itemName(weaponSlot),"Sabre de lâmina curva");
   run("enterFloor(depth+1)");
   assert.equal(itemName(weaponSlot),"Sabre de lâmina curva","Changing floor preserves equipment");
@@ -45,9 +43,12 @@ async function main() {
   assert(apex.x>first.x,"The item travels away from the player");
   assert.equal(contact.height,0,"First contact reaches the floor");
   assert(bounce.height>0&&bounce.height<first.height,"Landing is followed by a small bounce");
-  assert.equal(settled.height,0);assert.equal(settled.tilt,0);assert.equal(settled.airborne,false);
+  assert(settled.height>=.25&&settled.height<=1.15,"Settled drops keep the approved small visual float");
+  assert.equal(settled.tilt,0);assert.equal(settled.airborne,false);
   assert.equal(settled.x,run("floor.drops[0].x"));assert.equal(settled.y,run("floor.drops[0].y"));
-  assert.deepEqual(pose(4000),settled,"Settled position remains stable");
+  const later=pose(4000);
+  for(const key of ["x","y","tilt","airborne"])assert.equal(later[key],settled[key],"Collection position stays stable while the icon floats");
+  assert(later.height>=.25&&later.height<=1.15);
   const fixed=pose(420);
   for(const time of [150,180,215,280,330,375,415])run(`drawDrops(${time})`);
   assert.deepEqual(pose(420),fixed,"Trajectory depends on elapsed time, not the number of frames");

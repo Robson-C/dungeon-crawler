@@ -1,0 +1,129 @@
+/* Coordinates follow the three approved 1672 × 941 compositions. Only the art
+   is a background: entries, selections, values and navigation are live DOM. */
+.menu-cover #open-game-catalog {
+  /* 27 artwork pixels below Instruções, matching the gap above it. */
+  left:36.10609%;top:65.92827%;width:27.36588%;height:8.86076%;
+  color:transparent;font-size:0;text-shadow:none;
+  background:url("assets/catalog/menu-plaque.png") center/100% 100% no-repeat;
+  clip-path:none;
+}
+.menu-cover #open-game-catalog:hover { filter:brightness(1.18); }
+.menu-cover #open-game-catalog:focus-visible { filter:brightness(1.2); }
+main:has(#game-catalog:not([hidden])) {
+  width:min(1600px,96vw,calc((100dvh - 36px) * 1672 / 941));margin:18px 0;
+}
+#game-catalog {
+  --cu:calc(100cqw / 1672);position:relative;width:100%;aspect-ratio:1672/941;
+  container-type:inline-size;overflow:hidden;color:#ffe5b0;
+  font-family:"Lora",Georgia,serif;text-shadow:0 calc(2 * var(--cu)) calc(3 * var(--cu)) #000;
+}
+#catalog-backdrop { position:absolute;inset:0;width:100%;height:100%;pointer-events:none; }
+.catalog-accessible { position:absolute;width:1px;height:1px;margin:-1px;clip-path:inset(50%);overflow:hidden; }
+#game-catalog :is(h3,h4,p,dl) { margin:0; }
+#game-catalog :is(button,input) { font-family:inherit;cursor:var(--cursor-point); }
+#game-catalog button:focus-visible,#catalog-enemy-level:focus-visible { outline:calc(3 * var(--cu)) solid #fff3cf;outline-offset:calc(3 * var(--cu)); }
+#game-catalog .catalog-hit {
+  position:absolute;padding:0;border:0;background:transparent;color:transparent;font-size:0;
+}
+#game-catalog .catalog-hit:hover { background:#ffda8b15; }
+#game-catalog .catalog-hit:disabled { background:#0006;cursor:var(--cursor-point); }
+#catalog-back { left:4.9%;top:2.1%;width:17%;height:6.2%; }
+#catalog-tab-items { left:17%;top:11.4%;width:21%;height:7.7%; }
+#catalog-tab-enemies { left:39%;top:11.4%;width:22.2%;height:7.7%; }
+#catalog-tab-skills { left:62.2%;top:11.4%;width:21%;height:7.7%; }
+#game-catalog .catalog-plaque {
+  border:calc(10 * var(--cu)) solid transparent;
+  border-image:url("assets/catalog/plaque.png") 13 23 fill stretch;
+  background:transparent;color:#ffe5b0;text-align:center;
+}
+.catalog-filters { position:absolute;display:flex;gap:calc(8 * var(--cu)); }
+.catalog-filters button { padding:0;min-width:0;font-size:calc(25 * var(--cu));flex:1;line-height:1; }
+#game-catalog .catalog-chosen { filter:drop-shadow(0 0 calc(4 * var(--cu)) #ffb330) brightness(1.2); }
+#catalog-item-filters { left:7.9%;top:26.5%;width:51.3%;height:6.1%; }
+#game-catalog #catalog-item-filters .catalog-plaque { border:0;border-image:none;background:url("assets/catalog/items/filter.png") center/100% 100% no-repeat;padding:0 calc(10 * var(--cu));font-size:calc(23 * var(--cu)); }
+#catalog-item-filters button:nth-child(4) { flex:1.26; }
+#catalog-item-grid { position:absolute;left:7.95%;top:35.6%;width:51.3%;height:46.3%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:calc(8 * var(--cu)); }
+#catalog-items,#catalog-items :is(h3,h4) { font-weight:600; }
+#game-catalog .catalog-item-button { position:relative;min-width:0;min-height:0;padding:0;border:0;background:transparent; }
+.catalog-item-button img { display:block;width:100%;height:100%;object-fit:fill;pointer-events:none; }
+#game-catalog #catalog-item-name { position:absolute;left:62.8%;top:22.7%;width:29.7%;height:5.5%;display:grid;place-items:center;text-align:center;font-size:calc(var(--name-size,40) * var(--cu));line-height:1.05; }
+#catalog-item-category { position:absolute;left:72.5%;top:28%;width:9.3%;height:4%;display:grid;place-items:center;font-size:calc(24 * var(--cu));line-height:1; }
+#game-catalog #catalog-item-category { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat; }
+#catalog-item-art { position:absolute;left:67%;top:33%;width:22.5%;height:13.8%;object-fit:contain;filter:drop-shadow(0 5px 8px #000a); }
+#game-catalog #catalog-item-reference { position:absolute;left:63.2%;top:47.4%;width:28.6%;text-align:center;font-size:calc(25 * var(--cu)); }
+#catalog-item-base-title,#catalog-item-extras-title,#catalog-item-ability-title { position:absolute;left:67.5%;width:20.3%;height:4.45%;font-size:calc(25 * var(--cu));line-height:1;display:grid;place-items:center; }
+#game-catalog :is(#catalog-item-base-title,#catalog-item-extras-title,#catalog-item-ability-title) { border:0;border-image:none;background:url("assets/catalog/items/heading.png") center/100% 100% no-repeat; }
+#catalog-item-base-title { top:53.2%; }
+#catalog-item-extras-title { top:62.9%; }
+#catalog-item-ability-title { top:77.1%; }
+#game-catalog #catalog-item-base,#game-catalog #catalog-item-extras,#game-catalog #catalog-item-ability { position:absolute;left:63%;width:29.2%;text-align:center;font-size:calc(24 * var(--cu));line-height:1.16;white-space:pre-line; }
+#game-catalog #catalog-item-base { top:57.5%;font-size:calc(23 * var(--cu));line-height:1.05; }
+#game-catalog #catalog-item-extras { top:67.6%;font-size:calc(23 * var(--cu));line-height:1.08; }
+#game-catalog #catalog-item-ability { top:81.5%;font-size:calc(23 * var(--cu)); }
+/* Both galleries use the same live arrow/count/arrow component. */
+.catalog-pagination { position:absolute;display:grid;grid-template-columns:calc(88 * var(--cu)) calc(176 * var(--cu)) calc(88 * var(--cu));gap:calc(22 * var(--cu));height:calc(56 * var(--cu));transform:translateX(-50%);align-items:stretch; }
+#catalog-items-pagination { left:33.6%;top:92.5%; }
+#catalog-skills-pagination { left:36.45%;top:86.6%; }
+#game-catalog .catalog-page-arrow { position:relative;min-width:0;padding:0;border:0;font-size:0;background:url("assets/catalog/items/filter.png") center/100% 100% no-repeat; }
+.catalog-page-arrow::before { content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(23 * var(--cu));height:calc(28 * var(--cu));background:linear-gradient(135deg,#fff0b6,#e7ad46 52%,#9d6220);clip-path:polygon(0 0,100% 50%,0 100%); }
+.catalog-page-arrow.is-previous::before { clip-path:polygon(100% 0,0 50%,100% 100%); }
+#game-catalog .catalog-page-arrow:hover:not(:disabled) { filter:brightness(1.25); }
+#game-catalog .catalog-page-arrow:disabled { filter:brightness(.55) saturate(.5);cursor:var(--cursor-point); }
+.catalog-page-count { display:grid;place-items:center;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat;font-size:calc(32 * var(--cu));font-weight:600;font-variant-numeric:tabular-nums;line-height:1;text-align:center; }
+/* The five creature families remain on the book's stone index. */
+#catalog-enemies :is(h3,h4) { font-weight:600; }
+#catalog-enemy-list { position:absolute;left:8.6%;top:25.8%;width:14.1%;height:58.7%;display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:calc(12 * var(--cu)); }
+#catalog-enemy-list button { display:flex;align-items:center;gap:calc(5 * var(--cu));padding:0;font-size:calc(25 * var(--cu));line-height:1.05;min-height:0; }
+#game-catalog #catalog-enemy-list button { border:0;border-image:none;padding:calc(8 * var(--cu));background:url("assets/catalog/enemies/family.png") center/100% 100% no-repeat; }
+#catalog-enemy-list img { width:33%;height:100%;object-fit:contain;min-width:0; }
+#catalog-enemy-list span { flex:1; }
+#game-catalog #catalog-enemy-name { position:absolute;left:26.8%;top:23%;width:27.4%;height:7%;display:grid;place-items:center;text-align:center;font-size:calc(53 * var(--cu));line-height:1.05;color:#321607;text-shadow:none; }
+#game-catalog #catalog-enemy-name { padding-bottom:calc(10 * var(--cu));border-bottom:calc(1 * var(--cu)) solid #80532c; }
+#game-catalog #catalog-enemy-kind { position:absolute;left:27.8%;top:31.5%;width:26%;text-align:center;font-size:calc(27 * var(--cu));font-style:italic;color:#45220f;text-shadow:none; }
+#catalog-enemy-art { position:absolute;left:28%;top:35.8%;width:26.5%;height:48.3%;object-fit:contain;filter:drop-shadow(0 calc(6 * var(--cu)) calc(3 * var(--cu)) #5a381c40); }
+#catalog-enemy-level-control { position:absolute;left:63.2%;top:24.5%;width:20.2%;height:5.4%;display:flex;align-items:center;justify-content:center;gap:calc(10 * var(--cu));font-size:calc(30 * var(--cu)); }
+#game-catalog #catalog-enemy-level-control { border:0;border-image:none;background:url("assets/catalog/enemies/level.png") center/100% 100% no-repeat; }
+#catalog-enemy-level-control button { padding:0;border:0;background:transparent;color:#e7b64f;font-size:calc(26 * var(--cu));text-shadow:0 2px 2px #000; }
+#catalog-enemy-level-control button:disabled { opacity:.4;cursor:var(--cursor-point); }
+#game-catalog #catalog-enemy-level-control button { font-size:0;padding:calc(4 * var(--cu)); }
+#catalog-enemy-level-control button::before { content:"";display:block;width:0;height:0;border-block:calc(9 * var(--cu)) solid transparent; }
+#catalog-level-down::before { border-right:calc(12 * var(--cu)) solid #e7b64f; }
+#catalog-level-up::before { border-left:calc(12 * var(--cu)) solid #e7b64f; }
+#catalog-enemy-level { width:calc(85 * var(--cu));border:0;padding:0;background:transparent;color:#ffe5b0;font-size:calc(29 * var(--cu));text-align:center;appearance:textfield; }
+#catalog-enemy-level::-webkit-inner-spin-button,#catalog-enemy-level::-webkit-outer-spin-button { appearance:none;margin:0; }
+#game-catalog #catalog-enemy-stats { position:absolute;left:61.5%;top:31.1%;width:24.1%;height:24.4%;font-size:calc(27 * var(--cu));line-height:1;color:#30190b;text-shadow:none;font-weight:600;display:grid;grid-template-rows:repeat(7,minmax(0,1fr)); }
+#catalog-enemy-stats div { min-height:0;padding-bottom:calc(4 * var(--cu));border-bottom:calc(1 * var(--cu)) solid #795a3890; }
+#catalog-enemy-stats div,#catalog-enemy-resistances div,#catalog-skill-stats div { display:flex;align-items:center;justify-content:space-between;gap:calc(6 * var(--cu)); }
+#game-catalog dd { margin:0;white-space:nowrap; }
+#game-catalog #catalog-enemy-resistance-title { position:absolute;left:61.3%;top:57.8%;width:25%;font-size:calc(38 * var(--cu));color:#3a190a;text-shadow:none;text-align:center; }
+#game-catalog #catalog-enemy-resistances { position:absolute;left:61.6%;top:63%;width:24.1%;height:15%;font-size:calc(28 * var(--cu));line-height:1;font-weight:600;color:#30190b;text-shadow:none;display:grid;grid-template-rows:repeat(4,minmax(0,1fr)); }
+#catalog-enemy-resistances div { min-height:0;padding-bottom:calc(3 * var(--cu));border-bottom:calc(1 * var(--cu)) solid #795a3860; }
+#catalog-enemy-resistances dt { display:flex;align-items:center;gap:calc(10 * var(--cu)); }
+#catalog-enemy-resistances img { width:calc(33 * var(--cu));height:calc(30 * var(--cu));object-fit:contain; }
+#game-catalog #catalog-enemy-growth { position:absolute;left:59.5%;top:82.8%;width:28.2%;font-size:calc(20 * var(--cu));font-style:italic;text-align:center;color:#42230f;text-shadow:none;line-height:1.2; }
+#catalog-enemy-previous { left:25.6%;top:84.3%;width:3.4%;height:5.6%; }
+#catalog-enemy-next { left:86.3%;top:84.3%;width:3.4%;height:5.6%; }
+#game-catalog :is(#catalog-enemy-previous,#catalog-enemy-next) { border-radius:50%;background:transparent;cursor:var(--cursor-point); }
+#game-catalog :is(#catalog-enemy-previous,#catalog-enemy-next)::before { content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(25 * var(--cu));height:calc(29 * var(--cu));background:#713b19;clip-path:polygon(0 0,100% 50%,0 100%); }
+#game-catalog #catalog-enemy-previous::before { clip-path:polygon(100% 0,0 50%,100% 100%); }
+#game-catalog :is(#catalog-enemy-previous,#catalog-enemy-next):disabled { opacity:.28;background:transparent; }
+/* Gallery cards share the illustration/label balance of the approved sample. */
+#catalog-skill-filters { left:12.7%;top:21.47%;width:48.9%;height:4.57%;gap:calc(18 * var(--cu)); }
+#game-catalog #catalog-skill-filters .catalog-plaque { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat;padding:0 calc(12 * var(--cu));font-size:calc(27 * var(--cu)); }
+#catalog-skill-grid { position:absolute;left:6.2%;top:26.78%;width:60.5%;height:57.6%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(18 * var(--cu)); }
+#game-catalog .catalog-skill-button { display:grid;grid-template-rows:minmax(0,1fr) calc(43 * var(--cu));min-width:0;min-height:0;border:0;padding:calc(12 * var(--cu));overflow:hidden;clip-path:polygon(calc(18 * var(--cu)) 0,calc(100% - 18 * var(--cu)) 0,100% calc(18 * var(--cu)),100% calc(100% - 18 * var(--cu)),calc(100% - 18 * var(--cu)) 100%,calc(18 * var(--cu)) 100%,0 calc(100% - 18 * var(--cu)),0 calc(18 * var(--cu)));background:url("assets/catalog/skill-card.png") center/100% 100% no-repeat;color:#ffe5b0; }
+.catalog-skill-button img { display:block;min-width:0;min-height:0;width:100%;height:100%;object-fit:cover;pointer-events:none;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% 100%,0 100%,0 calc(10 * var(--cu))); }
+.catalog-skill-button span { min-width:0;display:grid;place-items:center;padding:0 calc(12 * var(--cu));font-size:calc(28 * var(--cu));line-height:1.05;text-shadow:0 2px 2px #000;background:url("assets/catalog/items/heading.png") center/100% 100% no-repeat; }
+#catalog-skill-portrait { position:absolute;left:74.3%;top:24.55%;width:14%;height:20.2%;background:url("assets/catalog/items/slot.png") center/100% 100% no-repeat; }
+#catalog-skill-art { position:absolute;inset:calc(10 * var(--cu));width:calc(100% - 20 * var(--cu));height:calc(100% - 20 * var(--cu));object-fit:cover;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% calc(100% - 10 * var(--cu)),calc(100% - 10 * var(--cu)) 100%,calc(10 * var(--cu)) 100%,0 calc(100% - 10 * var(--cu)),0 calc(10 * var(--cu))); }
+#game-catalog #catalog-skill-name { position:absolute;left:69.5%;top:46.4%;width:24.8%;height:5.1%;display:grid;place-items:center;font-size:calc(var(--name-size,42) * var(--cu));text-align:center;line-height:1.1; }
+#catalog-skill-element { position:absolute;left:76.2%;top:52.5%;width:13%;height:4.5%;display:grid;place-items:center;font-size:calc(28 * var(--cu));line-height:1; }
+#game-catalog #catalog-skill-element { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat; }
+#catalog-skill-element[data-element="fireResistance"] { color:#ffac8a;filter:drop-shadow(0 0 calc(3 * var(--cu)) #b53019); }
+#catalog-skill-element[data-element="iceResistance"] { color:#91def3; }
+#catalog-skill-element[data-element="poisonResistance"] { color:#afe365; }
+#catalog-skill-element[data-element="lightningResistance"] { color:#f3d573; }
+#game-catalog #catalog-skill-stats { position:absolute;left:70.5%;top:58.3%;width:23%;height:15%;font-size:calc(26 * var(--cu));display:grid;grid-template-rows:repeat(4,1fr);border:calc(2 * var(--cu)) solid #816643;padding:0 calc(12 * var(--cu));background:#080e10a0; }
+#catalog-skill-stats div:not(:last-child) { border-bottom:calc(1 * var(--cu)) solid #7e6a49; }
+#catalog-skill-stats dd { font-size:calc(24 * var(--cu)); }
+#game-catalog #catalog-skill-description { position:absolute;left:70.6%;top:78.5%;width:22.6%;height:12%;font-size:calc(24 * var(--cu));text-align:center;line-height:1.25; }

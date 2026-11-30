@@ -126,7 +126,13 @@ const enemyArtData = {
           "right": 173,
           "bottom": 180
         },
-        "visiblePixels": 8291
+        "visiblePixels": 8291,
+        "clip": {
+          "left": 16,
+          "top": 0,
+          "width": 176,
+          "height": 192
+        }
       },
       {
         "x": 0,
@@ -486,7 +492,13 @@ const enemyArtData = {
           "right": 167,
           "bottom": 177
         },
-        "visiblePixels": 7910
+        "visiblePixels": 7910,
+        "clip": {
+          "left": 16,
+          "top": 0,
+          "width": 176,
+          "height": 192
+        }
       },
       {
         "x": 0,

@@ -1,0 +1,457 @@
+[
+  {
+    "id": "short-sword",
+    "icon": "assets/short-sword.png",
+    "sha256": "29bea7a3a2faaaa9c0b5f34a41bb8af6495dc89425b3282ddaacc1efe2a343c7",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-short-sword.webp"
+  },
+  {
+    "id": "curved-sabre",
+    "icon": "assets/sabre-curved.png",
+    "sha256": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-curved-sabre.webp"
+  },
+  {
+    "id": "crystal-sword",
+    "icon": "assets/crystal-sword.png",
+    "sha256": "f1f17bf16d43ed216ff795307b7a4dcbf95772f9c45006fedcfd84516524fceb",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-crystal-sword.webp"
+  },
+  {
+    "id": "spear",
+    "icon": "assets/spear-cartoon.png",
+    "sha256": "1086cc7c2da378f762ef095a0a8be58da60b3d7b732cca9e206b8f6fbc9211eb",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-spear.webp"
+  },
+  {
+    "id": "adaga-de-osso",
+    "icon": "assets/items/adaga-de-osso.png",
+    "sha256": "fb6ec79b98ca70d76cbbdc68aeb8aa9832dcf0ec3b5a860a3f75dc3395d3764c",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-adaga-de-osso.webp"
+  },
+  {
+    "id": "machado-de-ferro",
+    "icon": "assets/items/machado-de-ferro.png",
+    "sha256": "ff801e4209fa9fc1bceeb33896f07d2b72f865d1886c1905f9e7590c9758fcc7",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-machado-de-ferro.webp"
+  },
+  {
+    "id": "machado-draconico",
+    "icon": "assets/items/machado-draconico.png",
+    "sha256": "311301ba7ec84f2ceee70655345e8ac7ffeb5dbc855bf89023b047fb3bebc4e2",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-machado-draconico.webp"
+  },
+  {
+    "id": "maca-de-bronze",
+    "icon": "assets/items/maca-de-bronze.png",
+    "sha256": "1e95390fc68593887e76d2dff4862c9e9685197aaeb598dfd14e872c61963e4b",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-maca-de-bronze.webp"
+  },
+  {
+    "id": "martelo-de-pedra",
+    "icon": "assets/items/martelo-de-pedra.png",
+    "sha256": "4571a870d692c243ee5cb787097a3324f60113ed4634c5ffa3900b1f0312761b",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-martelo-de-pedra.webp"
+  },
+  {
+    "id": "espada-serrilhada",
+    "icon": "assets/items/espada-serrilhada.png",
+    "sha256": "542e99f777b929ba48621ea9a140401b2b5b4a0eadcce49c2fe04f6a27850c93",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-espada-serrilhada.webp"
+  },
+  {
+    "id": "lamina-de-obsidiana",
+    "icon": "assets/items/lamina-de-obsidiana.png",
+    "sha256": "e2bd078ec4c0a8ae3caf5e67dc5a83cd3cafc1afed9d9318ef251c135108a2e3",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-lamina-de-obsidiana.webp"
+  },
+  {
+    "id": "foice-curta",
+    "icon": "assets/items/foice-curta.png",
+    "sha256": "602546b941b7347798eacc7543a31d61b1946371202cdf18fe6dc809770208f4",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-foice-curta.webp"
+  },
+  {
+    "id": "tridente-de-cobre",
+    "icon": "assets/items/tridente-de-cobre.png",
+    "sha256": "bff4a7e4cdcbde03693632ac6298df028fd64682be298f118e2d8aedfe5d71bc",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-tridente-de-cobre.webp"
+  },
+  {
+    "id": "lanca-de-osso",
+    "icon": "assets/items/lanca-de-osso.png",
+    "sha256": "d757e13f144ea68a2d82af2351270815114a06331c42284d0a64e52afa4e47db",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-lanca-de-osso.webp"
+  },
+  {
+    "id": "cutelo-do-alquimista",
+    "icon": "assets/items/cutelo-do-alquimista.png",
+    "sha256": "8a471372698d8a6bc333520e7b332698cca62328f0c423c5d667175e8cd360f7",
+    "thumbnailPose": "original icon rotated -45 degrees",
+    "detailSource": "assets/catalog/detail-cutelo-do-alquimista.webp"
+  },
+  {
+    "id": "elmo-com-viseira",
+    "icon": "assets/items/elmo-com-viseira.webp",
+    "sha256": "1df4ad3a115e1c6ad77c685ac6f9cb9144c82e0f0127649b31c39c7a13467386",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-elmo-com-viseira.webp"
+  },
+  {
+    "id": "elmo-de-chifres",
+    "icon": "assets/items/elmo-de-chifres.webp",
+    "sha256": "51a17400f641828f719a69bbacc8b59741880dc6d1b6d8830adb3a95f0733ae2",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-elmo-de-chifres.webp"
+  },
+  {
+    "id": "capuz-em-runas",
+    "icon": "assets/items/capuz-em-runas.webp",
+    "sha256": "68639a13ff23804c86205b56c2a356eb1b0cd5c80d3aaefbe1bdfe60667e910a",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-capuz-em-runas.webp"
+  },
+  {
+    "id": "diadema-de-ambar",
+    "icon": "assets/items/diadema-de-ambar.webp",
+    "sha256": "80e2fefdf43dc390e0fe6080a0f180c163c6eabb9ef9abf1ab160672a615e6cc",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-diadema-de-ambar.webp"
+  },
+  {
+    "id": "mascara-de-ossos",
+    "icon": "assets/items/mascara-de-ossos.webp",
+    "sha256": "1d861ab9e0dabe0889b47a0358cd93742387c397663c2aa7fe19bb898464590f",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-mascara-de-ossos.webp"
+  },
+  {
+    "id": "elmo-draconico",
+    "icon": "assets/items/elmo-draconico.webp",
+    "sha256": "a14424e0e00b6ea49a1885596d968d3bb64f41e3ebb72377ef0e34438dfa6558",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-elmo-draconico.webp"
+  },
+  {
+    "id": "capuz-do-explorador",
+    "icon": "assets/items/capuz-do-explorador.webp",
+    "sha256": "9e2feb07d36990eb0dc8a8486dab28e5c97d48d114c0ba0f1e57e45e6175a29a",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-capuz-do-explorador.webp"
+  },
+  {
+    "id": "capuz-elemental",
+    "icon": "assets/items/capuz-elemental.webp",
+    "sha256": "d0f60aee03f95e8aec70f8ea5e70607fe70c5bb906cac10fea4608672bd0b5ee",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-capuz-elemental.webp"
+  },
+  {
+    "id": "touca-do-alquimista",
+    "icon": "assets/items/touca-do-alquimista.webp",
+    "sha256": "5a026cb0380985a3fc05c0fe7d1286541907343b75e0042d52d6383dd62d8e69",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-touca-do-alquimista.webp"
+  },
+  {
+    "id": "mascara-solar",
+    "icon": "assets/items/mascara-solar.webp",
+    "sha256": "c5710f224063bfa6c349469f5faede70ff9d915fd021b3755dd746a2cd4cd927",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-mascara-solar.webp"
+  },
+  {
+    "id": "peitoral-de-placas",
+    "icon": "assets/items/peitoral-de-placas.webp",
+    "sha256": "8e77a7472457ba16220aa2da556f78c9e5879188eb0bd30283ad357ccaf023c3",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-peitoral-de-placas.webp"
+  },
+  {
+    "id": "gibao-de-couro",
+    "icon": "assets/items/gibao-de-couro.webp",
+    "sha256": "8d03bab69326e3b2c12ec70e2e14aadf5c8a1d754188ba5b9e6c438340345297",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-gibao-de-couro.webp"
+  },
+  {
+    "id": "couraca-laminada",
+    "icon": "assets/items/couraca-laminada.webp",
+    "sha256": "56057322210c7e109e3e8b3420b88f5f08ad73ae58626290d3736028eef3dccd",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-couraca-laminada.webp"
+  },
+  {
+    "id": "cota-de-malha",
+    "icon": "assets/items/cota-de-malha.webp",
+    "sha256": "9c8d93995a2d10875eae6fe94fae80822c8b5566728eec013fa599bb8391a61d",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-cota-de-malha.webp"
+  },
+  {
+    "id": "peitoral-de-escamas",
+    "icon": "assets/items/peitoral-de-escamas.webp",
+    "sha256": "5da03c70940349c7624205dc7aad4b07f8a5af716d8cc79e315dd9c55cb456c1",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-peitoral-de-escamas.webp"
+  },
+  {
+    "id": "brigantina-negra",
+    "icon": "assets/items/brigantina-negra.webp",
+    "sha256": "55e1139eb694e4902de8d19e8ec2ab1c3ecd605b3349fe996e1dc600e48febb2",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-brigantina-negra.webp"
+  },
+  {
+    "id": "colete-carmesim",
+    "icon": "assets/items/colete-carmesim.webp",
+    "sha256": "1cc83128dcf6bc12862d3ad4dc16d9fac1c6864298b6ec5b3ee2dbc5523cf723",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-colete-carmesim.webp"
+  },
+  {
+    "id": "armadura-de-ossos",
+    "icon": "assets/items/armadura-de-ossos.webp",
+    "sha256": "dd84fd32454281ea8f1ac03729911e8e24ef2cc4f27d4e35cb395c1e205a07fb",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-armadura-de-ossos.webp"
+  },
+  {
+    "id": "manto-elemental",
+    "icon": "assets/items/manto-elemental.webp",
+    "sha256": "373a004c5dda440cfa1e2e35c1c4e6d9a07507f32f65108c150303563f52f447",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-manto-elemental.webp"
+  },
+  {
+    "id": "avental-do-alquimista",
+    "icon": "assets/items/avental-do-alquimista.webp",
+    "sha256": "ce698eceb5a0cf3fb29e8fa6b416d792ebb77545c2fea5088f1f69778131105a",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-avental-do-alquimista.webp"
+  },
+  {
+    "id": "botas-de-montaria",
+    "icon": "assets/items/botas-de-montaria.webp",
+    "sha256": "4cf233c7d1864e1b491ab6e95b18a61b2e32c633019f3efcf659b0c09be4158f",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-de-montaria.webp"
+  },
+  {
+    "id": "botas-de-placas",
+    "icon": "assets/items/botas-de-placas.webp",
+    "sha256": "afd4e79c4e7844c9d80bc472cd64219b3c0e5458321fd51ee73c54c98d596b0e",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-de-placas.webp"
+  },
+  {
+    "id": "botas-de-tecido",
+    "icon": "assets/items/botas-de-tecido.webp",
+    "sha256": "95386274fced24925097f3d2fe58b3109fca745488cc807bf2607a5951627f87",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-de-tecido.webp"
+  },
+  {
+    "id": "botas-de-malha",
+    "icon": "assets/items/botas-de-malha.webp",
+    "sha256": "c2c28a5cdc2d29e5390dbce15e6c7a87b00b16f9cf6f681b88dda3fff18c181a",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-de-malha.webp"
+  },
+  {
+    "id": "botas-draconicas",
+    "icon": "assets/items/botas-draconicas.webp",
+    "sha256": "92f5eb9c2e826060b42fc2e8c37ef04a6e8bb57010c1c4714bd38bfb5b7ec06c",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-draconicas.webp"
+  },
+  {
+    "id": "sandalias-do-andarilho",
+    "icon": "assets/items/sandalias-do-andarilho.webp",
+    "sha256": "9d8fb45ca8992ad6518df99199486494585d0a7f5eb60b51990ce6caf76b8181",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-sandalias-do-andarilho.webp"
+  },
+  {
+    "id": "botas-do-vigia",
+    "icon": "assets/items/botas-do-vigia.webp",
+    "sha256": "75c0f99f10f6ca94b1a4af925d376c3f842a55b813a143536d006e6e63265cee",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-do-vigia.webp"
+  },
+  {
+    "id": "grevas-de-ossos",
+    "icon": "assets/items/grevas-de-ossos.webp",
+    "sha256": "2b437456fe2044d1e37028399c0c1435a191bd58e50d3c85a89d3e243efc7c1d",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-grevas-de-ossos.webp"
+  },
+  {
+    "id": "botas-de-pele",
+    "icon": "assets/items/botas-de-pele.webp",
+    "sha256": "d4702b8d0948d9f27ddf64279691b0ce20acd01ea158c3fbfea23ad19bf84430",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-de-pele.webp"
+  },
+  {
+    "id": "botas-do-alquimista",
+    "icon": "assets/items/botas-do-alquimista.webp",
+    "sha256": "4c50a6d50faa34e4f15cd3b8f99edb9eb300a0848209b41c74c42ac2305e7b86",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-botas-do-alquimista.webp"
+  },
+  {
+    "id": "presa-em-cordao",
+    "icon": "assets/items/presa-em-cordao.webp",
+    "sha256": "07c586e0902d03d334881bed7371baf998782e199f770d8771da62e8c491da77",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-presa-em-cordao.webp"
+  },
+  {
+    "id": "medalhao-solar",
+    "icon": "assets/items/medalhao-solar.webp",
+    "sha256": "8777c412e181c64fb120fc64ed5d427af96f7e7b7aea8cf10aceabb95d80a9fd",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-medalhao-solar.webp"
+  },
+  {
+    "id": "pingente-de-jade",
+    "icon": "assets/items/pingente-de-jade.webp",
+    "sha256": "173949be4806b609516a58b1b11e02327415c34225160fd00fd2fa7b3cbdd26f",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-pingente-de-jade.webp"
+  },
+  {
+    "id": "colar-de-vertebras",
+    "icon": "assets/items/colar-de-vertebras.webp",
+    "sha256": "6f0ab7c4ded0782757354006518f0a481714f03c0a0a0c568cfc73d4f38a6202",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-colar-de-vertebras.webp"
+  },
+  {
+    "id": "dente-draconico",
+    "icon": "assets/items/dente-draconico.webp",
+    "sha256": "19567e5857d58df1f6d9551b2d1b740c34951cb756f999ae27046bd50e23cf23",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-dente-draconico.webp"
+  },
+  {
+    "id": "medalhao-lunar",
+    "icon": "assets/items/medalhao-lunar.webp",
+    "sha256": "d270c56405dbf67ca84ea1df4659e32ae4ee1d69ebaeef6cb3000a34fa357a04",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-medalhao-lunar.webp"
+  },
+  {
+    "id": "frasco-de-esmeralda",
+    "icon": "assets/items/frasco-de-esmeralda.webp",
+    "sha256": "497e768ac5e0c1b3a3ca697831ede24c0d2ed8282d5da4f735035b5f81e68ec2",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-frasco-de-esmeralda.webp"
+  },
+  {
+    "id": "coracao-de-brasa",
+    "icon": "assets/items/coracao-de-brasa.webp",
+    "sha256": "00f94de726c8022819c394a88a61a00c2eafa058edcf10e2c6fd90c9efb6848d",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-coracao-de-brasa.webp"
+  },
+  {
+    "id": "amuleto-dos-quatro-ventos",
+    "icon": "assets/items/amuleto-dos-quatro-ventos.webp",
+    "sha256": "d9159a9056b232dda1eefdce69b4fcb6148370a28e8b7b5fa297d89580437c76",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-amuleto-dos-quatro-ventos.webp"
+  },
+  {
+    "id": "bussola-antiga",
+    "icon": "assets/items/bussola-antiga.webp",
+    "sha256": "8940923af9e06fd86db525246e6a853c18e51c808099ddff233e44b7eabdeae3",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-bussola-antiga.webp"
+  },
+  {
+    "id": "sinete-de-bronze",
+    "icon": "assets/items/sinete-de-bronze.webp",
+    "sha256": "65607b290120f92437527bc4e87049b63a3f1edba66a213d95dcc4cb26464f9e",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-sinete-de-bronze.webp"
+  },
+  {
+    "id": "aro-de-espinhos",
+    "icon": "assets/items/aro-de-espinhos.webp",
+    "sha256": "e69d8b932c0ef19895a5ce90af63f4ca1644d60334fad82bcf5045f65711b3a1",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-aro-de-espinhos.webp"
+  },
+  {
+    "id": "anel-de-jade",
+    "icon": "assets/items/anel-de-jade.webp",
+    "sha256": "3517c3f295a6720c1fdb567c09aca42a251b71f5b0755de6a66efc464b45eb84",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-anel-de-jade.webp"
+  },
+  {
+    "id": "garra-de-ambar",
+    "icon": "assets/items/garra-de-ambar.webp",
+    "sha256": "fc0ca70ad057ba3ae0c8bdbd476c98c3e0f43c93e564e441f58deabae782b825",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-garra-de-ambar.webp"
+  },
+  {
+    "id": "anel-de-ossos",
+    "icon": "assets/items/anel-de-ossos.webp",
+    "sha256": "943e326a30a601e72582b1cf9a77ba0fa6e91498fd67dc50302789f7d9d84400",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-anel-de-ossos.webp"
+  },
+  {
+    "id": "aro-lunar",
+    "icon": "assets/items/aro-lunar.webp",
+    "sha256": "2ee69a3c30276e0e3daae9c1913714b7cee463322979683504f541ebfcd2037c",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-aro-lunar.webp"
+  },
+  {
+    "id": "serpente-de-cobre",
+    "icon": "assets/items/serpente-de-cobre.webp",
+    "sha256": "2a37ecab8bc92445235d1993726b356a5e90555c528ae4e45542ec9fa4145076",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-serpente-de-cobre.webp"
+  },
+  {
+    "id": "selo-da-brasa",
+    "icon": "assets/items/selo-da-brasa.webp",
+    "sha256": "f2c94b4c9481fdd2cacc70a821cc9397087b1912750932553fdf30c6f11668db",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-selo-da-brasa.webp"
+  },
+  {
+    "id": "anel-prismatico",
+    "icon": "assets/items/anel-prismatico.webp",
+    "sha256": "e290aed995247db315b9f569d18e849600ad977aa882d0be5bb10f782735d6e9",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-anel-prismatico.webp"
+  },
+  {
+    "id": "selo-do-alquimista",
+    "icon": "assets/items/selo-do-alquimista.webp",
+    "sha256": "49b48a34f4ae1a1f026b17e0b1f73207c96d4ca1007ef18a192d41fea6a20434",
+    "thumbnailPose": "original icon",
+    "detailSource": "assets/catalog/detail-selo-do-alquimista.webp"
+  }
+]

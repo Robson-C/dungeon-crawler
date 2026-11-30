@@ -1,12 +1,15 @@
 const assert = require("node:assert/strict");
+const near=(actual,expected)=>assert(Math.abs(actual-expected)<1e-8,actual+" != "+expected);
 const {setup, itemName} = require("./harness.cjs");
 
 async function main() {
-  const {run,bag,weaponSlot,inventory,drag,clickWorld,elements,document,window} = await setup();
+  const {run,bag,weaponSlot,inventory,drag,clickWorld,elements,document,window,raster} = await setup();
   const popup = elements.get("item-tooltip");
   const name = elements.get("item-tooltip-name");
   const stats = elements.get("item-tooltip-stats");
   const art = elements.get("item-tooltip-art");
+  const ability = elements.get("item-tooltip-ability");
+  const abilityName = elements.get("item-tooltip-ability-name");
 
   assert(bag.every(slot=>itemName(slot)==="vazio"),"A new run starts with an empty bag");
   run(`for(const category of ['head','weapon','armor','necklace','boots','ring']) {
@@ -18,8 +21,11 @@ async function main() {
   weaponSlot.dispatch("pointerenter");
   assert.equal(popup.hidden,false);
   assert.equal(name.textContent,"Espada de guarda reta");
-  assert.equal(stats.textContent,"Dano 1–2");
+  assert.equal(stats.textContent,"Dano 1–5");
   assert.equal(stats.hidden,false);
+  assert.equal(elements.get("item-tooltip-meta").hidden,true,"Catalog items without generated rarity have no meta row");
+  assert(ability.hidden, "An item without a skill has no ability row");
+  assert.equal(abilityName.textContent, "");
   assert.equal(weaponSlot.getAttribute("aria-describedby"),popup.id);
   assert.equal(weaponSlot.title,"","Custom popup replaces browser title");
   weaponSlot.dispatch("pointerleave");
@@ -77,26 +83,55 @@ async function main() {
   assert(popup.hidden,"Closed inventory suppresses popup");
   inventory.show();
   weaponSlot.dispatch("pointerenter");
-  window.dispatch("blur");
+  (window.dispatch("blur"),window.dispatch("focus"));
   assert(popup.hidden);
   run("inventoryView.reset()");
   assert(bag.every(slot=>itemName(slot)==="vazio"),"Reset clears added test items");
+
+  // The same tooltip updates its header and list when moving between all rarity tiers.
+  for (const [rarity, label] of [["normal", "Normal"], ["rare", "Raro"], ["epic", "Épico"]]) {
+    run(`inventoryView.clearBag();inventoryView.addItem({...itemCatalog.find(item=>item.id==='manto-elemental'),
+      level:2,rarity:'${rarity}',baseStat:{stat:'armor',value:1.9},
+      extras:[{stat:'intellect',value:1.5},{stat:'intellect',value:1}],grantedAbility:'fire'})`);
+    bag[0].dispatch("pointerenter");
+    assert.equal(elements.get("item-tooltip-level").textContent, "Nível 2");
+    assert.equal(elements.get("item-tooltip-rarity").textContent, label);
+    assert.equal(elements.get("item-tooltip-rarity").dataset.rarity, rarity);
+    assert(!elements.get("item-tooltip-meta").hidden);
+    assert.equal(stats.textContent, "Armadura +1\nIntelecto +1\nIntelecto +1");
+    const rows = elements.get("item-tooltip-status-list").children;
+    assert.deepEqual(rows.map(row=>row.children[0].dataset.stat), ["armor", "intellect", "intellect"]);
+    assert.deepEqual(rows.map(row=>row.children[1].textContent), ["Armadura +1", "Intelecto +1", "Intelecto +1"]);
+    for (const row of rows) {
+      const svg = Buffer.from(decodeURIComponent(row.children[0].src.split(",")[1]));
+      const rendered = await raster.loadImage(svg);
+      assert.equal(rendered.width, 24);assert.equal(rendered.height, 24);
+    }
+    assert.equal(abilityName.textContent, "Sopro de Fogo");assert(!ability.hidden);
+  }
+  weaponSlot.dispatch("pointerenter");
+  assert(elements.get("item-tooltip-meta").hidden);
+  assert.equal(elements.get("item-tooltip-level").textContent, "");
+  assert.equal(elements.get("item-tooltip-rarity").textContent, "");
+  assert.equal(elements.get("item-tooltip-status-list").children.length, 1);
+  assert(ability.hidden);assert.equal(abilityName.textContent, "");
+  run("inventoryView.clearBag()");
   run("inventoryView.addItem(gameItems.curvedSabre)");
 
   run("const originalRandom=Math.random;let damageRolls=0;Math.random=()=>{damageRolls++;return 0;}");
   for (const key of ["shortSword","curvedSabre","crystalSword","spear"]) {
     assert.equal(run(`calculateDamage(0,gameItems.${key},0)`),1);
     run("Math.random=()=>.999999");
-    assert.equal(run(`calculateDamage(0,gameItems.${key},0)`),2);
+    assert.equal(run(`calculateDamage(0,gameItems.${key},0)`),key==="shortSword"?5:2);
     run("Math.random=()=>0");
   }
-  assert.equal(run("calculateDamage(3,gameItems.shortSword,1)"),3);
+  near(run("calculateDamage(3,gameItems.shortSword,1)"),120/31);
   run("Math.random=()=>.999999");
-  assert.equal(run("calculateDamage(3,gameItems.shortSword,1)"),4);
-  assert.equal(run("calculateDamage(0,gameItems.shortSword,50)"),0);
-  assert.equal(run("calculateDamage(5,null,2)"),3);
-  assert.equal(run("calculateDamage(5,{id:'older-item'},2)"),3);
-  assert.equal(run("calculateDamage()"),0);
+  near(run("calculateDamage(3,gameItems.shortSword,1)"),240/31);
+  assert.equal(run("calculateDamage(0,gameItems.shortSword,50)"),1.875);
+  near(run("calculateDamage(5,null,2)"),150/32);
+  near(run("calculateDamage(5,{id:'older-item'},2)"),150/32);
+  assert.equal(run("calculateDamage()"),1);
 
   function strike({strength=0,armor=0,health=10,random=0} = {}) {
     run(`floor.tiles.fill(1);floor.enemies=[{...enemySpawn,x:178,y:160,health:${health},armor:${armor}}];
@@ -105,19 +140,19 @@ async function main() {
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);`);
     return run("floor.enemies[0].health");
   }
-  assert.equal(strike({strength:3,armor:1,random:.999999}),6);
+  near(strike({strength:3,armor:1,random:.999999}),70/31);
   assert.equal(run("damageRolls"),1,"Roll once when contact occurs");
   run("checkSwordHit(180)");
-  assert.equal(run("floor.enemies[0].health"),6,"Same cut does not damage twice");
+  near(run("floor.enemies[0].health"),70/31);
   assert.equal(run("damageRolls"),1);
   assert.equal(strike({strength:100,health:1}),0,"Overkill clamps enemy health");
-  assert.equal(strike({armor:20}),10,"Full armor prevents damage without healing");
+  assert.equal(strike({armor:20}),9,"Armor retains minimum damage without healing");
   assert.equal(run("swing.hit"),true,"Blocked contact still consumes hit");
   const free = bag.find(slot=>itemName(slot)==="vazio");
   drag(weaponSlot,free);
-  assert.equal(strike(),10,"Unarmed strength zero inflicts zero damage");
+  assert.equal(strike(),9,"Connected unarmed attack retains minimum one");
   assert.equal(run("damageRolls"),0,"Unarmed strike has no weapon roll");
-  assert.equal(strike({strength:3,armor:1}),8,"Unarmed strike uses strength");
+  near(strike({strength:3,armor:1}),220/31);
   drag(free,weaponSlot);
   const sabreInBag = bag.find(slot=>itemName(slot)==="Sabre de lâmina curva");
   drag(sabreInBag,weaponSlot);
@@ -130,16 +165,16 @@ async function main() {
   // Exercise a clicked target through the real frame loop, including a missed cut.
   run(`clearPlayerOrder();floor.tiles.fill(1);floor.enemies=[{...enemySpawn,x:178,y:160,state:'recovery',remaining:10,health:10,armor:1}];
     Object.assign(player,{x:160,y:160,strength:3,armor:0,health:3,finished:false});
-    Math.random=()=>.999999;clearSwings();gameTime=0;previous=null;frame(0);`);
+    Math.random=()=>.999999;clearSwings();gameTime=0;basicAttackReadyAt=0;previous=null;frame(0);`);
   clickWorld(178,152);
   run("frame(20);frame(170)");
-  assert.equal(run("floor.enemies[0].health"),6);
+  near(run("floor.enemies[0].health"),70/31);
   run("frame(220);frame(330)");
-  assert.equal(run("floor.enemies[0].health"),6);
+  near(run("floor.enemies[0].health"),70/31);
   assert.equal(run("swing"),null);
   run("floor.enemies[0].x=178;damageRolls=0;Math.random=()=>{damageRolls++;return 0;}");
   clickWorld(178,152);
-  run("frame(350);floor.enemies[0].x=500;frame(500);clearPlayerOrder()");
+  run("frame(720);floor.enemies[0].x=500;frame(870);clearPlayerOrder()");
   assert.equal(run("damageRolls"),0,"Missed cut does not roll damage");
 
   function enemyHit(strength,armor,health=3) {
@@ -149,8 +184,8 @@ async function main() {
     return run("player.health");
   }
   assert.equal(enemyHit(1,0),2);
-  assert.equal(enemyHit(1,1),3,"Player armor blocks incoming damage");
-  assert.equal(enemyHit(1,20),3);
+  assert.equal(enemyHit(1,1),2,"Player armor retains minimum damage");
+  assert.equal(enemyHit(1,20),2);
   assert.equal(enemyHit(9,1),0,"Enemy overkill triggers death at zero");
   assert.equal(run("player.finished"),true);
   assert.equal(run("end.hidden"),false);
@@ -165,7 +200,7 @@ async function main() {
   console.log(JSON.stringify({
     result:"passed",
     tooltip:"All occupied slots, name/icon/damage, empty slot, keyboard, edge positioning, resize, scroll, drag, swap, close, blur",
-    combat:"Inclusive damage 1–2, strength, armor for both sides, unarmed, older item, one hit per cut, mouse input, miss, overkill, death and restart"
+    combat:"Initial sword damage 1–5, other weapons 1–2, strength, armor for both sides, unarmed, older item, one hit per cut, mouse input, miss, overkill, death and restart"
   },null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

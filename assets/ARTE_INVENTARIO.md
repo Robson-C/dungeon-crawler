@@ -51,3 +51,25 @@ O painel fica junto ao slot, com coordenadas fixas no corpo da página e posiç�
 O teste local ../../validacao-popup-dano.cjs conferiu todos os espaços ocupados, nome, ícone e intervalo de dano, foco pelo teclado, espaços vazios, troca, cancelamento de arraste, fechamento, perda de foco, rolagem e reposicionamento. Os limites de posição usaram retângulos e dimensões de janela simulados. A conferência visual interativa está pendente porque o navegador interno informou indisponibilidade neste chat. O teste também cobre a regra de dano e os fluxos de morte e reinício.
 
 O backup ../../backup-antes-popup-dano guarda os arquivos anteriores desta etapa. Os demais elementos do inventário seguem o fluxo já existente.
+
+
+## Quinta fileira da mochila — 28/11/2026
+
+O usuário confirmou acrescentar somente uma fileira de seis slots: a mochila passa de 24 para 30 espaços reais, todos liberados na partida inicial e no reinício. A grade de PC usa seis colunas e cinco fileiras; sua altura passa de 476 para 596,5 unidades da arte, preservando 114,5 unidades por fileira e seis de intervalo. As variantes compactas também passam a declarar cinco fileiras, sem criar uma linha implícita fora da grade.
+
+O painel de PC usa 900 unidades de altura e reserva oito pixels, além da altura do HUD, na parte inferior. Nos seis tamanhos calculados entre 701 e 1160 pixels da área do jogo, cresce 20 pixels em relação ao layout anterior, com topo preservado e sem deslocar a barra de habilidades. A escala do painel se adapta levemente à altura disponível. A ficha mantém suas dimensões na arte e deixa livre abaixo dela uma faixa de 438 por 48 unidades para futura distribuição de atributos. Essa faixa ainda não tem botões nem regras novas.
+
+A arte, os seis equipamentos, as silhuetas e o portal continuam usando os mesmos arquivos e coordenadas. A questão de sobreposição de HUD/minimapa com o inventário permanece pendente da escolha do usuário, fora deste ajuste. A medição desta etapa é estática; não foi possível conferir em navegador interno. Não confundir os registros históricos de Chrome acima com validação nativa desta versão.
+
+
+## Legibilidade da ficha — 28/11/2026
+
+A orientação mais recente do usuário é usar a área disponível para ampliar a própria ficha de atributos. A ficha agora começa em y=424 e tem 428 unidades de altura, terminando em y=852, junto ao limite inferior da mochila em y=850,5 e com oito unidades até a borda interna do painel. A largura de 438 unidades foi preservada. O intervalo para os equipamentos acima continua positivo, com seis unidades.
+
+Os atributos usam fonte de 28 unidades, contra 24 antes, aumento de aproximadamente 17%. Nível/XP e Feitiços passam a 26 unidades, com cabeçalho de 36. Com oito feitiços disponíveis, a altura de cada linha de atributo passa de 24 para aproximadamente 28,18 unidades. Os ícones continuam com 28 unidades e intervalo de quatro; os oito ícones usam 252 unidades e ainda cabem nas 257,59 disponíveis após o título. Mochila, equipamentos, habilidades e valores não mudaram.
+
+Foram medidas a fonte Georgia do Windows, todos os nomes e o valor 9999 em seis larguras de PC. A comparação renderizada em Canvas mostra os estados vazio e com oito ícones, mas não é captura de navegador. Métricas e prévia em .git/codex-evidence/ficha-legibilidade-20261128. O navegador interno continua indisponível.
+
+## Camadas e HUD integrados — 28/11/2026
+
+Na integração aprovada, foram preservados os 30 slots, o painel de 900 unidades e a ficha ampliada. O inventário agora usa camada 4 acima dos painéis de canto e não recebe a antiga sobrescrita de camada 2 no CSS de PC. A reserva inferior inclui a barra fina de XP e mantém os cinco slots de habilidade fora do painel. A pendência histórica de sobreposição está resolvida por esta decisão.

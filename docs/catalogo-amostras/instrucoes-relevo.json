@@ -1,0 +1,16 @@
+{
+  "tool": "image_gen (integrada)",
+  "references": [
+    "assets/chaos-crawl-menu.png",
+    "docs/catalogo-amostras/botao-catalogo-pedra.png"
+  ],
+  "scope": "Somente o relevo/contraste da placa Instruções; a composição final preserva os pixels fora da silhueta original.",
+  "crop": {
+    "left": 599,
+    "top": 514,
+    "width": 454,
+    "height": 84
+  },
+  "transparentBackground": false,
+  "prompt": "Use case: precise-object-edit. Edit IMAGE 1, the approved full CHAOS CRAWL main menu. IMAGE 2 is ONLY a lighting, material and typography-relief reference: the new stone Catálogo button. Do NOT add a Catálogo button to the full menu. We already render that separately in HTML.\nChange ONLY the existing Instruções plaque in IMAGE 1, at approximately x599–1053 y514–598 within a 1659×948 canvas. Keep its current placement, width, height, long low beveled stone silhouette and exact word 'Instruções'. Refine its inscription to have the same carved raised three-dimensional serif relief, softly highlighted bevels, warm pale ivory stone, realistic subtle depth/shadow and contrast as the Catálogo lettering in IMAGE 2. It currently looks washed out and flat; it should read as confidently and clearly as the Catálogo reference. Its stone body should also have matching coherent natural charcoal stone grain and chipped bevels, with subtle lighting consistent with the scene. No bright gold/orange glow on Instruções: Jogar remains the sole golden highlighted button. Do not introduce a flat inset central strip, pasted rectangular panel, wood streaks or a second text layer. One coherent continuous stone plaque.\nInvariants: preserve the exact wordmark CHAOS CRAWL, the Jogar button and its gold glow, all dungeon scenery, torches, stairs, colors and composition outside the Instruções plaque. Do NOT alter the size/location/appearance of Jogar. Do NOT reposition, resize or redraw the whole interface. Keep the Instruções silhouette and surrounding background registered to the original. The result is the whole original menu image with that one targeted refinement, same landscape proportions and composition (1659×948). No new buttons or text. No Catálogo in the output. Opaque full background."
+}

@@ -1,0 +1,132 @@
+#character-create .creation-traits {
+  top: 25.5%;
+  transform: translateY(-50%);
+  left: 62%;
+  width: 31.5%;
+  padding: .4cqw .65cqw;
+  border-width: .45cqw;
+  font-size: clamp(8px, 1.05cqw, 12px);
+  line-height: 1.12;
+}
+#character-create .creation-traits h3 { margin-bottom: .15cqw; font-size: 1.12em; }
+#character-create .creation-traits p + h3 { margin-top: .3cqw; padding-top: .3cqw; }
+#character-create #preview { bottom: 65%; }
+#character-create .creation-race { top: 38.4%; }
+#character-create .creation-class { top: 44.7%; }
+#character-create .character-actions #start {
+  top: 90.3%;
+  background: url("assets/chaos-crawl-creation.png") 62.4381% 95.6019% / 255.2308% 1128.5714% no-repeat;
+}
+#character-create .character-actions #back-character {
+  top: 91.2%;
+  background: url("assets/chaos-crawl-creation.png") 20.2605% 94.7846% / 598.9170% 1436.3636% no-repeat;
+}
+#character-create .character-actions button:hover { filter: brightness(1.12); }
+#title-trait-name { color: #ffdc91; }
+.creation-titles {
+  --title-art-unit: calc(64.5cqw / 972);
+  position: absolute;
+  left: 30.5%;
+  top: 50.9%;
+  width: 64.5%;
+  height: 38.6%;
+  display: grid;
+  grid-template-rows: calc(56 * var(--title-art-unit) + 1.1cqw) minmax(0, 1fr);
+  padding: 0 calc(26 * var(--title-art-unit)) calc(24 * var(--title-art-unit));
+  border: 0;
+  /* One coherent painted panel: no mismatched interior or stretched side strips. */
+  background: url("assets/creation-title-panel.png") 51.8519% 42.2222% / 101.2808% 106.5029% no-repeat;
+  box-shadow: none;
+  overflow: hidden;
+}
+.creation-titles h3 {
+  height: calc(56 * var(--title-art-unit));
+  align-self: start;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  margin-inline: calc(-26 * var(--title-art-unit));
+  color: #f4e5c2;
+  font: 600 clamp(15px, 2.45cqw, 28px)/1 "Lora", Georgia, serif;
+  text-shadow: 0 1px 3px #030707;
+}
+#title-slots {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+  gap: .15cqw .35cqw;
+  min-width: 0;
+  min-height: 0;
+}
+.title-slot {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 0 .4cqw;
+  border: 0;
+  color: #b4aa96;
+  /* Sprite window excludes the transparent margins without rewriting the asset. */
+  background: url("assets/creation-title-slot.png") 52.1739% 49.7436% / 101.0703% 216.7665% no-repeat;
+  box-shadow: none;
+  clip-path: polygon(4% 0, 96% 0, 100% 18%, 100% 82%, 96% 100%, 4% 100%, 0 82%, 0 18%);
+  font: 500 clamp(8px, 1.1cqw, 13px)/1.05 "Lora", Georgia, serif;
+  text-align: center;
+  text-shadow: 0 1px 2px #030707;
+  white-space: nowrap;
+  cursor: var(--cursor-point);
+}
+.title-slot[data-unlocked="true"] { color: #f5e7ca; }
+.title-slot:disabled { opacity: 1; cursor: var(--cursor-point); }
+.title-slot[data-state="locked"]::before {
+  content: "";
+  width: clamp(10px, 1.35cqw, 16px);
+  height: clamp(10px, 1.35cqw, 16px);
+  background: linear-gradient(#d3b47b, #897148);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3'/%3E%3Crect x='5' y='10' width='14' height='12' rx='2'/%3E%3Cpath d='M12 15v3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.title-slot[data-state="unknown"] { font-size: clamp(11px, 1.5cqw, 18px); }
+.title-slot[data-unlocked="true"]:hover, .title-slot:focus-visible { color: #fff0ce; filter: brightness(1.18); }
+.title-slot:focus-visible { outline: 1px solid #f2c87d; outline-offset: -2px; }
+.title-slot[aria-pressed="true"] {
+  color: #fff0bd;
+  outline: 1px solid #ffd27b;
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1px #ffd27b, inset 0 0 12px #d48a334d;
+  filter: brightness(1.2);
+}
+#title-tooltip {
+  position: fixed;
+  z-index: 30;
+  width: max-content;
+  max-width: min(290px, calc(100vw - 16px));
+  padding: 8px 12px;
+  border: 4px solid #786852;
+  border-image: url("assets/inventory-frame.png") 96 103 stretch;
+  background: linear-gradient(#0b1515f5, #0b1515f5),
+    url("assets/inventory-carved-stone.png") right top / 200% 200%;
+  color: #f6e7c7;
+  font: 500 13px/1.3 "Lora", Georgia, serif;
+  text-shadow: 0 1px 2px #000;
+  box-shadow: 0 4px 12px #0009;
+  pointer-events: none;
+}
+#end .card { position: relative; width: min(480px, 100%); padding: 12px 20px 14px; }
+#end .dialog-rune { position: absolute; top: 13px; left: 20px; font-size: 20px; }
+#end .dialog-kicker { margin: 2px 0; font-size: 9px; }
+#end .card h2 { margin: 4px 0 2px; font-size: 25px; }
+#end-subtitle { margin-bottom: 8px; font-size: 12px; }
+#end .run-summary { margin-bottom: 8px; }
+#end .run-summary div { padding: 5px 5px 4px; }
+#end .run-summary dd { margin-top: 3px; font-size: 20px; }
+#end .run-score-details { margin-bottom: 8px; }
+#end .run-score-details > div { padding-block: 2px; }
+#end .run-score-details > .run-score-total { padding-top: 6px; }
+#end .run-score-total dd { font-size: 25px; }
+#end .card button { padding-block: 6px; }
+#end-title-reward { margin: 0 0 8px; padding: 6px 10px; border: 1px solid #9c7c485e; background: #b17b2b0f; text-align: left; }
+#end-title-reward > header { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; padding: 0; }
+#end-title-label { color: #bba785; font: 500 10px/1.2 "Lora", Georgia, serif; }
+#end-title-name { color: #f2ca77; font: 600 14px/1.2 "Lora", Georgia, serif; }
+#end-title-effect, #end-title-save { margin: 4px 0 0; color: #e2d3b5; font: 500 11px/1.25 "Lora", Georgia, serif; }
+#end-title-save { color: #e9b36c; }

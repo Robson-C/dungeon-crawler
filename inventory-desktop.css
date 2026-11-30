@@ -3,14 +3,12 @@
     /* Fit the illustrated panel above the real ability bar inside the room. */
     --art-unit: min(
       (100cqw - 40px) / 1298,
-      ((100cqw - 12px) * 4 / 7 - var(--hud-height) - 28px - var(--inventory-extra-height)) / 812
+      ((100cqw - 12px) * 4 / 7 - var(--hud-height) - 8px) / 900
     );
-    --inventory-extra-height: clamp(12px, 2cqw, 24px);
     position: absolute;
-    z-index: 2;
-    inset: 12px 0 calc(var(--hud-height) + 28px);
+    inset: 12px 0 calc(var(--hud-height) + 8px);
     width: calc(1298 * var(--art-unit));
-    height: calc(812 * var(--art-unit) + var(--inventory-extra-height));
+    height: calc(900 * var(--art-unit));
     max-height: none;
     margin: auto;
     padding: 0;
@@ -79,7 +77,8 @@
 
   #inventory .equipment-preview {
     --x: 181; --y: 152; --w: 179; --h: 217;
-    background: url("assets/inventory-carved-stone.png") 12.5% 100% / 280% 220% no-repeat;
+    /* Fit the full lower-left portal without stretching or cropping its arch. */
+    background: url("assets/inventory-carved-stone.png") calc(-19 * var(--art-unit)) bottom / auto 200% no-repeat;
   }
   #inventory-portrait { bottom: 8%; height: 86%; }
   #inventory-portrait[data-appearance="human-adventurer"] {
@@ -90,9 +89,11 @@
   }
 
   #inventory .character-status {
-    --x: 54; --y: 432; --w: 438; --h: 380;
+    /* Use the available height for larger, more legible attribute rows. */
+    --x: 54; --y: 424; --w: 438; --h: 428;
     display: grid;
-    grid-template-rows: calc(34 * var(--art-unit)) minmax(0, 1fr) calc(25 * var(--art-unit));
+    grid-template-rows: calc(36 * var(--art-unit)) minmax(0, 1fr) auto;
+    font-size: calc(26 * var(--art-unit));
     gap: calc(4 * var(--art-unit));
     padding: calc(7 * var(--art-unit)) calc(21 * var(--art-unit));
     border: calc(16 * var(--art-unit)) solid #8c734d;
@@ -120,6 +121,7 @@
     border-radius: 0;
     background: none;
     box-shadow: none;
+    font-size: calc(28 * var(--art-unit));
     line-height: 1;
   }
   #inventory .stat-list > div {
@@ -151,8 +153,8 @@
     font: inherit;
   }
   #inventory #no-spells { color: var(--ivory); }
-  #inventory #inventory-spells li { display: inline; }
-  #inventory #inventory-spells li + li::before { content: ", "; }
+  #inventory #inventory-spells { gap: calc(4 * var(--art-unit)); }
+  #inventory .inventory-spell-icon { width: calc(28 * var(--art-unit)); height: calc(28 * var(--art-unit)); }
 
   #inventory .wealth {
     --x: 531; --y: 54; --w: 280; --h: 110;
@@ -174,9 +176,9 @@
   #inventory .sell-area strong { font: 600 calc(34 * var(--art-unit))/1 Georgia, serif; }
 
   #inventory #bag-slots {
-    --x: 533; --y: 254; --w: 711; --h: 476;
+    --x: 533; --y: 254; --w: 711; --h: 596.5;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-template-rows: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(5, minmax(0, 1fr));
     gap: calc(6 * var(--art-unit));
   }
   #inventory .bag-slot {
