@@ -96,15 +96,13 @@ async function main() {
   assert.equal(run("playerOrder"),attack);assert(inventory.open);assert(run("swing!==null"));
 
   // Pauses, death and a hidden game cannot collect; resuming can.
-  for (const pause of ["focus","level","death","finished","hidden"]) {
+  for (const pause of ["level","death","finished","hidden"]) {
     fresh();drop(168,168);
-    if (pause === "focus") window.dispatch("blur");
     if (pause === "level") run("gainExperience(experiencePerLevel)");
     if (pause === "death") run("player.health=0");
     if (pause === "finished") run("player.finished=true");
     if (pause === "hidden") run("game.hidden=true");
     step();assert.equal(count(),0,pause);assert.equal(run("floor.drops.length"),1);
-    if (pause === "focus") window.dispatch("focus");
     if (pause === "level") {
       elements.get("level-up-strength").dispatch("click");
       elements.get("level-up-strength").dispatch("click");
@@ -114,6 +112,7 @@ async function main() {
     if (pause === "hidden") run("game.hidden=false");
     step();assert.equal(count(),1,"Resume "+pause);
   }
+  fresh();drop(168,168);window.dispatch("blur");step();assert.equal(count(),1,"Collection continues without focus");window.dispatch("focus");
 
   // Collect in the old floor before stairs transition, once, keeping the bag.
   fresh();drop(168,168,"Na escada");

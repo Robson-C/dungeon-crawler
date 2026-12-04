@@ -14,7 +14,7 @@ async function main() {
     inventory.close();
     run(`startRun();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:20,intellect:20,stamina:0,willpower:0,finished:false});
+        strength:20,power:20,stamina:0,willpower:0,finished:false});
       floor.stairs={left:800,right:832,top:400,bottom:432};updateCamera();`);
   }
   function add(id, category = "ring") {
@@ -107,7 +107,7 @@ async function main() {
 
   // Six real equipment slots, five active slots, with an overflow skill available in the picker.
   fresh();
-  for (let index = 0; index < equipment.length; index++) equip(skillIds[index], equipment[index].dataset.equipment);
+  for (let index = 0; index < equipment.filter(b=>b.dataset.equipment!=="accessory").length; index++) equip(skillIds[index], equipment[index].dataset.equipment);
   assert.equal(available().length, 6);assert.equal(slots().length, 5);
   assert.deepEqual(slots(), skillIds.slice(0, 5));
   inventory.close();bar.children[4].dispatch("click");assert(!picker.hidden);
@@ -123,7 +123,7 @@ async function main() {
 
   // All ten abilities remain legal in all six categories on an actual character.
   let equipmentPairings = 0;
-  for (const category of equipment.map(button => button.dataset.equipment)) for (const id of skillIds) {
+  for (const category of equipment.filter(b=>b.dataset.equipment!=="accessory").map(button => button.dataset.equipment)) for (const id of skillIds) {
     fresh();equip(id, category);
     assert.deepEqual(available(), [id]);assert.equal(slots()[0], id);equipmentPairings++;
   }
@@ -154,7 +154,7 @@ async function main() {
   run("player.manaPearls=0");drag(target("ring"), sell);
   assert.equal(itemName(target("ring")), "vazio");assert.deepEqual(available(), []);
   assert(run("abilities.inspect().iron"), "An already-cast effect lasts until its own expiry");
-  run("gameTime=6000;abilities.tick(0)");assert.equal(run("abilities.inspect().iron"), null);
+  run("gameTime=4000;abilities.tick(0)");assert.equal(run("abilities.inspect().iron"), null);
 
   // Fixed origins are independent sources, including when equipment duplicates them.
   races.forEach(option => option.checked = option.value === "draconic");
@@ -175,8 +175,8 @@ async function main() {
 
   // The sheet lists every source, including abilities beyond the five active slots.
   fresh();
-  const extraSkills = ["double", "hook", "circle", "iron", "chain", "orbs"];
-  equipment.forEach((button, index) => equip(extraSkills[index], button.dataset.equipment));
+  const extraSkills = ["double", "hook", "circle", "iron", "chain", "aura"];
+  equipment.filter(b=>b.dataset.equipment!=="accessory").forEach((button, index) => equip(extraSkills[index], button.dataset.equipment));
   const sheetSpells = elements.get("inventory-spells");
   const sheetNames = Array.from(run("player.spells"));
   assert.equal(sheetNames.length, 8);assert.equal(sheetSpells.children.length, 8);

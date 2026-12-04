@@ -86,12 +86,12 @@ async function main() {
   run("const hudOriginalRandom=Math.random;Math.random=()=>{throw Error('Portrait rendering must not use RNG')}");
   for(const race of races.map(option=>option.value)) for(const characterClass of classes.map(option=>option.value)) {
     const before=calls.length;
-    choose(race,characterClass);
-    assert.equal(run("hudPortraitAppearance"),`${race}-${characterClass}`);
+    run("hudPortraitAppearance=null");choose(race,characterClass);
+    const visual=run(`characterAppearance('${race}','${characterClass}')`);
+    assert.equal(run("hudPortraitAppearance"),`${visual.race}-${visual.characterClass}`);
     assert(elements.get("hud-player-portrait").getAttribute("aria-label").includes("Raça"));
     const painted = calls.slice(before).filter(call => call.src.includes("characters/") || call.src.includes("human-"));
-    assert(painted.some(call=>call.src.includes(race==="human"&&["adventurer","guardian"].includes(characterClass)
-      ? `human-${characterClass=== "guardian"?"guardian-body":"adventurer-cartoon"}.webp` : `${race}-${characterClass}.webp`)));
+    assert(painted.some(call=>call.src.includes(`${visual.race}-${visual.characterClass}.webp`)));
     assert(!painted.some(call=>call.src.includes("assets/items/")),"A face portrait has no drawn weapon");
     const pixels=snapshot();hashes.add(require("node:crypto").createHash("sha256").update(pixels).digest("hex"));
     const drawCount=calls.length;run("drawHudPortrait();drawHudPortrait()");
@@ -112,7 +112,7 @@ async function main() {
     index++;
   }
   run("Math.random=hudOriginalRandom");
-  assert.equal(hashes.size,races.length*classes.length,"All portraits reflect the actual selected origin");
+  assert.equal(hashes.size,52,"52 visual origins: ten human classes plus six legacy races with seven looks");
 
   // The layer correction must preserve a non-modal inventory and its controls.
   inventory.showModal = () => { throw Error("The inventory must stay non-modal"); };

@@ -6,28 +6,30 @@ async function main() {
   inventory.close();
   run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{}");
   const profiles={
-    rat:{health:30,armor:1,strength:23,fireResistance:0,iceResistance:0,poisonResistance:25,lightningResistance:0,firstFloor:3},
-    beetle:{health:50,armor:6,strength:24,fireResistance:0,iceResistance:25,poisonResistance:0,lightningResistance:25,firstFloor:5},
-    armor:{health:70,armor:7,strength:30,fireResistance:25,iceResistance:25,poisonResistance:0,lightningResistance:50,firstFloor:7}
+    rat:{health:30,armor:1,strength:23,fireResistance:0,iceResistance:0,poisonResistance:25,lightningResistance:0,firstFloor:1,duelLevel:3},
+    beetle:{health:50,armor:6,strength:24,fireResistance:0,iceResistance:25,poisonResistance:0,lightningResistance:25,firstFloor:4,duelLevel:5},
+    armor:{health:70,armor:7,strength:30,fireResistance:25,iceResistance:25,poisonResistance:0,lightningResistance:50,firstFloor:24,duelLevel:7}
   };
   const duels=[];
   for(const [type,profile]of Object.entries(profiles))for(const roll of [0,.5,.999999]) {
     elements.get("reset").dispatch("click");inventory.close();
     for(const key of ["health","armor","strength"])assert.equal(run(`enemyBaseStats.${type}.${key}`),profile[key]);
-    // Find an actual spawn at the family's unchanged first eligible depth.
-    // Extra player HP isolates hit counts from death; armor, damage and cadence stay real.
+    // Verify the new debut, then retain the original levels for this isolated duel regression.
+    // This is not a claim that an ungeared level-1 hero can survive the new floor-24 debut.
     run(`{let generated=null;
-      for(let seed=0;seed<30&&!generated;seed++)generated=generateFloor(seed,${profile.firstFloor}).enemies.find(enemy=>enemy.type==='${type}');
+      for(let seed=0;seed<30&&!generated;seed++)generated=generateFloor(seed,${profile.firstFloor}).enemies.find(enemy=>enemy.type==='${type}'&&!enemy.isBoss);
       if(!generated)throw Error('Missing generated ${type}');
-      floor.tiles.fill(1);floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
-      floor.enemies=[{...generated,x:176,y:160,state:'idle',remaining:0}];
+      if(generated.level!==${profile.firstFloor})throw Error('Wrong debut level');
+      floor.tiles.fill(1);floor.chests=[];floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
+      floor.enemies=[{...generated,...enemyStatsAtLevel('${type}',${profile.duelLevel}),x:176,y:160,state:'idle',remaining:0}];
       Object.assign(player,initialCharacterStats('human','adventurer'),{x:160,y:160,stamina:0,
         willpower:0,health:1000,maxHealth:1000,level:1,xp:0,finished:false});
       clearPlayerOrder();clearSwings();abilities.reset();previous=null;gameTime=0;playerMoved=false;
       basicAttackReadyAt=0;regenerationElapsedMs=0;Math.random=()=>${roll};updateCamera();}`);
     const current=run("floor.enemies[0]");
-    const depthBonus=profile.firstFloor-1;
-    assert.equal(current.level,profile.firstFloor);assert.equal(current.health,profile.health+10*Math.floor(profile.firstFloor/2));
+    const depthBonus=profile.duelLevel-1;
+    const heroArmor=run("player.armor"),heroStrength=run("player.strength");
+    assert.equal(current.level,profile.duelLevel);assert.equal(current.health,profile.health+10*Math.floor(profile.duelLevel/2));
     assert.equal(current.maxHealth,current.health);assert.equal(current.armor,profile.armor+depthBonus);assert.equal(current.strength,profile.strength+depthBonus);
     clickWorld(176,150);
     let health=current.health,playerHealth=1000,hits=0,received=0,lastTime=0;
@@ -35,14 +37,14 @@ async function main() {
       run(`frame(${time})`);lastTime=time;
       const next=run("floor.enemies[0].health");if(next<health)hits++;health=next;
       const nextPlayer=run("player.health");
-      if(nextPlayer<playerHealth){assert(Math.abs(playerHealth-nextPlayer-current.strength*30/40)<1e-7);received++;}
+      if(nextPlayer<playerHealth){assert(Math.abs(playerHealth-nextPlayer-current.strength*30/(30+heroArmor))<1e-7);received++;}
       playerHealth=nextPlayer;
     }
-    const weaponDamage=1+Math.floor(roll*5),damage=(12+weaponDamage)*30/(30+current.armor);
+    const weaponDamage=1+Math.floor(roll*5),damage=(heroStrength+weaponDamage)*30/(30+current.armor);
     assert.equal(health,0);assert(hits>=Math.ceil(current.maxHealth/damage),"Regeneration never reduces the number of required sword hits");
     assert(hits<=Math.ceil(current.maxHealth/damage)*3,"Ungeared fixture still defeats this first-floor spawn within a bounded number of hits");assert(received>0);assert(playerHealth>0);
     assert.equal(run("player.xp"),run("floor.enemies[0].experienceReward"),"The profiles preserve defeat XP");
-    duels.push({type,weaponDamage,hits,damagePerEnemyHit:current.strength*30/40,level:current.level,maxHealth:current.maxHealth,received,playerHealth,seconds:lastTime/1000});
+    duels.push({type,weaponDamage,hits,damagePerEnemyHit:current.strength*30/(30+heroArmor),level:current.level,maxHealth:current.maxHealth,received,playerHealth,seconds:lastTime/1000});
   }
 
   let originChecks=0;

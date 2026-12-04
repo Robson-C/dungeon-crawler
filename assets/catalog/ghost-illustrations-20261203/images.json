@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ghost-sword",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-79e641f6-13af-45d1-92be-7412a1dd3fb1.png",
+    "path": "assets/catalog/ghost-illustrations-20261203/ghost-sword.png",
+    "width": 1159,
+    "height": 1358,
+    "sourceSha256": "004e9f832b6177deed57fe888c4ebb71ab84ada20f3115c2a48d719b6c035386",
+    "bounds": {
+      "left": 81,
+      "top": 53,
+      "right": 1015,
+      "bottom": 1306
+    },
+    "transparentPixels": 978472,
+    "partialAlphaPixels": 595114,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 81,
+      "top": 53,
+      "right": 143,
+      "bottom": 51
+    }
+  },
+  {
+    "id": "ghost-knight",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-f1aeb256-14c3-4710-bfc0-ae82556f2a78.png",
+    "path": "assets/catalog/ghost-illustrations-20261203/ghost-knight.png",
+    "width": 1199,
+    "height": 1312,
+    "sourceSha256": "1b8c0f60e92dfcec1ed29dafb4f823e70d8e039065085124d5bc03245e93f5f0",
+    "bounds": {
+      "left": 55,
+      "top": 18,
+      "right": 1172,
+      "bottom": 1278
+    },
+    "transparentPixels": 933644,
+    "partialAlphaPixels": 639039,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 55,
+      "top": 18,
+      "right": 26,
+      "bottom": 33
+    }
+  }
+]

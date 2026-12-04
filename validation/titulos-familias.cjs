@@ -7,10 +7,10 @@ async function main(){
   inventory.close();
   const pairs={"quebra-ossos":"skeleton","caca-ratos":"rat","racha-cascos":"beetle","dissolve-gosmas":"slime","exorcista":"armor"};
   const generated=new Map();
-  for(let depth=1;depth<=30&&generated.size<5;depth++){
+  for(let depth=1;depth<=50;depth++){
     for(const enemy of run(`generateFloor(19061,${depth}).enemies`))generated.set(enemy.type,enemy);
   }
-  assert.equal(generated.size,5,"Use real generated enemies carrying the new family metadata");
+  assert.equal(generated.size,24,"Use all live generated types carrying family metadata");
   const types=run("enemyTypes");
   let checks=0;
   for(const [title,matchingType]of Object.entries(pairs)){

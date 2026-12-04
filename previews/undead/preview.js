@@ -6,7 +6,7 @@ const undeadPreviewArt=createGameplayArt();
 const undeadPreviewIds=["skeleton",...Object.keys(undeadArtData)];
 const undeadPreviewDirections=[0,Math.PI/4,Math.PI/2,3*Math.PI/4,Math.PI,-3*Math.PI/4,-Math.PI/2,-Math.PI/4];
 const undeadPreviewDirectionNames=["Direita","Baixo/direita","Baixo","Baixo/esquerda","Esquerda","Cima/esquerda","Cima","Cima/direita"];
-const undeadPreviewNames=["Atual · sem cabeça","Com crânio","Armadura desgastada","Armadura conservada · espada"];
+const undeadPreviewNames=["Esqueleto Decapitado","Esqueleto Errante","Esqueleto Saqueador","Esqueleto Legionário"];
 
 function undeadPreviewState(time,mode="cycle"){
   const period=mode==="attack"?1200:mode==="run"?800:mode==="idle"?1200:3600;

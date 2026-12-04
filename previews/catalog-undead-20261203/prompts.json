@@ -1,0 +1,54 @@
+{
+  "scope": "Three preview illustrations only; no active catalog or sprite changes",
+  "tool": "image_gen__imagegen",
+  "prompts": [
+    {
+      "id": "skeleton-skull",
+      "prompt": "Create one NEW high-definition bestiary illustration for Chaos Crawl, full-body on genuine transparent RGBA background. Image 1 is the exact STYLE and FAMILY reference: match its hand-painted 2D fantasy RPG concept art finish, crisp controlled dark outlines, ivory/ochre bones, warm dimensional painted highlights and subtle turquoise inner-rib glow. Image 2 is IDENTITY and equipment reference ONLY, a low-resolution animation sheet; recreate ONE whole creature in new high-resolution detail. Do not reproduce a sheet and do not upscale a sprite. Same skeletal body proportions, angular bony anatomy, claw fingers and bare skeletal feet as image 1, believable coherent joints, whole silhouette fully visible with small transparent margins, facing three-quarter front slightly toward the right. One undead only, no ground, no scene, no parchment, no text, no logo, no particles or surrounding halo, no UI. Finished catalog portrait, sufficiently sharp at 440px wide and 455px tall with detail actually drawn at source; prefer at least 1024 pixels on the long side. Keep a restrained painted game look matching image1, not photorealistic, no glossy 3D render, no pixel art. All hands, feet, head and any equipment must fit within the canvas. Specific member: SKELETON WITH SKULL. Recreate the headless skeleton's family with its intact bare skull and jaw on the neck: human skeletal skull, hollow dark eye sockets, no hair. Same uncovered ribcage and bones, ragged dark brown waistcloth, plain leather belt with square brass buckle, tiny restrained turquoise glimmer between ribs. No armor of any kind, no helmet, no weapon, no shield. Both hands empty with natural curved skeletal fingers, one hand slightly advanced as the original. Full bare bony feet visible. Match the warm ivory bone material and clean outlined detail of image1. Distinguish clearly from the existing headless member only through its intact cranium/face, not extra outfits.",
+      "references": [
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/concepts/esqueleto-sem-cabeca.png",
+          "role": "style and family reference"
+        },
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/skeleton-skull.png",
+          "role": "identity and equipment reference"
+        }
+      ],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96 as C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-eeb9ba87-bdeb-4b48-ba7f-2c9224c30a5c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "skeleton-worn-armor",
+      "prompt": "Create one NEW high-definition bestiary illustration for Chaos Crawl, full-body on genuine transparent RGBA background. Image 1 is the exact STYLE and FAMILY reference: match its hand-painted 2D fantasy RPG concept art finish, crisp controlled dark outlines, ivory/ochre bones, warm dimensional painted highlights and subtle turquoise inner-rib glow. Image 2 is IDENTITY and equipment reference ONLY, a low-resolution animation sheet; recreate ONE whole creature in new high-resolution detail. Do not reproduce a sheet and do not upscale a sprite. Same skeletal body proportions, angular bony anatomy, claw fingers and bare skeletal feet as image 1, believable coherent joints, whole silhouette fully visible with small transparent margins, facing three-quarter front slightly toward the right. One undead only, no ground, no scene, no parchment, no text, no logo, no particles or surrounding halo, no UI. Finished catalog portrait, sufficiently sharp at 440px wide and 455px tall with detail actually drawn at source; prefer at least 1024 pixels on the long side. Keep a restrained painted game look matching image1, not photorealistic, no glossy 3D render, no pixel art. All hands, feet, head and any equipment must fit within the canvas. Specific member: SKELETON WITH WORN PARTIAL ARMOR. Same visible bare ivory skeleton and intact skull as the basic family, wearing an open BROKEN rusted iron helmet with missing/chipped sections exposing skull, forehead and jaw; one broken rusted shoulder plate, battered rusted forearm guards, a few incomplete dented hip plates over the ragged brown waistcloth, and ONE dented shin guard. Clear orange-brown corrosion, scratches, chips and surviving dark iron. Most ribs, shoulders/upper arms, thighs, knees, skeletal fingers and both bare feet remain exposed, subtle turquoise glow between ribs. Both hands empty in natural claw-ready pose. NO weapon, no shield, no breastplate, no solid torso armor or closed visor, no cloth over chest. This must read as the same skeleton with damaged scavenged armor pieces, NOT a bulky fully armored warrior. Copy the sheet's partial armor design, but render it newly in crisp detailed painted bestiary quality.",
+      "references": [
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/concepts/esqueleto-sem-cabeca.png",
+          "role": "style and family reference"
+        },
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/skeleton-worn-armor.png",
+          "role": "identity and equipment reference"
+        }
+      ],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96 as C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5d7d06fe-9f99-4e1d-b67f-b121e9069dd8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "skeleton-full-armor",
+      "prompt": "Create one NEW high-definition bestiary illustration for Chaos Crawl, full-body on genuine transparent RGBA background. Image 1 is the exact STYLE and FAMILY reference: match its hand-painted 2D fantasy RPG concept art finish, crisp controlled dark outlines, ivory/ochre bones, warm dimensional painted highlights and subtle turquoise inner-rib glow. Image 2 is IDENTITY and equipment reference ONLY, a low-resolution animation sheet; recreate ONE whole creature in new high-resolution detail. Do not reproduce a sheet and do not upscale a sprite. Same skeletal body proportions, angular bony anatomy, claw fingers and bare skeletal feet as image 1, believable coherent joints, whole silhouette fully visible with small transparent margins, facing three-quarter front slightly toward the right. One undead only, no ground, no scene, no parchment, no text, no logo, no particles or surrounding halo, no UI. Finished catalog portrait, sufficiently sharp at 440px wide and 455px tall with detail actually drawn at source; prefer at least 1024 pixels on the long side. Keep a restrained painted game look matching image1, not photorealistic, no glossy 3D render, no pixel art. All hands, feet, head and any equipment must fit within the canvas. Specific member: SKELETON WITH WELL-KEPT PARTIAL ARMOR AND SWORD. Intact ivory skull with exposed face/jaw, open dark steel helmet, compact shoulder guards, forearm guards, hip plates and TWO shin guards, all maintained dark steel with warm brass edging and small rivets, few wear scratches, not rusty or broken. Keep exposed ribcage, spine/waist, upper arms, thighs, knees, all finger bones and bare skeletal feet; brown ragged waistcloth and belt. NO breastplate or torso covering, no closed face visor. One medium-length slim straight one-handed sword with simple crossguard firmly held by its right skeletal hand, complete blade in a relaxed ready position beside the body; other hand empty, no shield, no scabbard, no extra weapons. The armor and sword are what distinguish it from the earlier variants. Very generous transparent clearance above helmet, below toes and beyond sword tip: draw entire character smaller inside the canvas, about 82 percent of canvas height, do not crop helmet, fingers, sword or feet. Same painted fantasy skeleton family as image1, not an enclosed suit of possessed armor.",
+      "references": [
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/concepts/esqueleto-sem-cabeca.png",
+          "role": "style and family reference"
+        },
+        {
+          "path": "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/skeleton-full-armor.png",
+          "role": "identity and equipment reference"
+        }
+      ],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96 as C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-b9c5778d-0bae-4955-bf50-240225aaef9d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

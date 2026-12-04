@@ -1,0 +1,367 @@
+{
+  "purpose": "Referência de preservação do Explorador aprovado, obtida antes da substituição do Guardião, renderer real Canvas.",
+  "asset": "assets/characters/explorer/human-adventurer.webp",
+  "assetSha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca",
+  "poses": [
+    {
+      "dir": 0,
+      "stateIndex": 0,
+      "sha256": "6643efc311df5a5f390d53a3987ef46e963e06889d0a5b4b0ef5a9b885e02b15"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 1,
+      "sha256": "88fde6a7cc43115b3a4a2e439e41d7c8ea55c5b9864191d87cd8311069d81648"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 2,
+      "sha256": "2d74b4946f78843b8e24cb7020a092a307464b27da61ce2453d476ab697434d1"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 3,
+      "sha256": "1c608f09c6bd3485fc68707aea21c91200e6b3c04d7fd2b2d9ed679b484755d8"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 4,
+      "sha256": "aeddbf38c4ee17492449dfecf280d5163ec2723f23a280b286e12ab778bc37c0"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 5,
+      "sha256": "23156b23c23de9c35bac2d142f09e298699def737c882e35fc513c49960b4820"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 6,
+      "sha256": "2c9f8a70f253ababa7ad53a211ffb4768a6687d2325c5b93fd53593f2e6ab431"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 7,
+      "sha256": "0bec74afab9efef4fa5bbac020761867121680b41b7f8da2a0550a6953d1c371"
+    },
+    {
+      "dir": 0,
+      "stateIndex": 8,
+      "sha256": "86f4893db34bb65e98c0301f8601540483285e8844e6120643409513a0311226"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 0,
+      "sha256": "93084c56428c8cab935d1d46a63f8d07e10414950b6337b18ae0d7ff04537918"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 1,
+      "sha256": "f3c5e85981a21000a6781c198ad6760471d5ccd1e73957675feb6803b84b2b74"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 2,
+      "sha256": "727cf1a6576d54cc9aa037c5090fb7fc86cbef2ee4ba090ad76c51225ce615ab"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 3,
+      "sha256": "b923ceeb99c8971624b534daed82da2fa72ed06d958febefa7134e8130cd4155"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 4,
+      "sha256": "4a1595fd73a0c7d302e326335937be75003a02529ddec6b205c13d1270df71c7"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 5,
+      "sha256": "570f721a7f461c7bdcd696e1e5f953cb2a374be75d722661cc11b00dc71f19f2"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 6,
+      "sha256": "955bbe6ef652f5415eb7966c6494ce91cacf941ea3aaa3c5f121ecf502ae10db"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 7,
+      "sha256": "e45ae8f7bef24ae47585176657735a13c295e210ce0fbac0d032ba6d37447cdd"
+    },
+    {
+      "dir": 1,
+      "stateIndex": 8,
+      "sha256": "6abd9b399ad48580f06dc05a0e54199bf0415b0474658e95671cc850144655f5"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 0,
+      "sha256": "2ff8f6f9e3c350f8ec886ef430961067d600584b13b1d4ca3978362a9cebe5cb"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 1,
+      "sha256": "388863c69ebe3494b660274cc9e61258e902e4706a069bb924bd93040336cf25"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 2,
+      "sha256": "049aa710eb0f1550ae20b30b2e9eb5bb719985fa11be92bc06b14df1df22dded"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 3,
+      "sha256": "efe6b7c0616a989e350d9676a74e922fdbd471db85c6d41d2703cb83d5dfe60a"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 4,
+      "sha256": "1c000ac35cfefbbc5ab5931304c343f788266a47c7a7069f043c1b3c5f710e12"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 5,
+      "sha256": "6c998eda07b3b18c324fd6e5612ad32a7215d70a26ca7a7f1721b4bf8134cc0c"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 6,
+      "sha256": "1daf20ebf6a52a72e9feb60dcde0f818ba000bf0095ad28c1034d11d84396060"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 7,
+      "sha256": "ac02cc9a522a7cc798d6a5bb058b86d546c3b4cc21d3fffb226490c1594fb0fe"
+    },
+    {
+      "dir": 2,
+      "stateIndex": 8,
+      "sha256": "2b04808be3c1f3e8a0958045c5021e584d4649690ecf1668116fc0fde8057b2c"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 0,
+      "sha256": "e6f126245c98982cf9fe0175d3092661ca0169ba168a9cb5f41f8f80b8c7eb21"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 1,
+      "sha256": "78511b48761a3a34438155e0d0d1e6c72d38f12bce517600b890441e7f2836cc"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 2,
+      "sha256": "87eed18f04b080185080e17ae1bf2719eeb347e376736294bee5b31b02e0f9e5"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 3,
+      "sha256": "4625ca9534b20a28d49dbede6607c24f3a738ddb70ca14c6c29f659e52e3c51a"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 4,
+      "sha256": "bdf0f5dbf652b20ce1c2274edeaf2a82168ecec346c151e93086aee2fd91aedc"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 5,
+      "sha256": "6a7f9bc1446a1290c5da55d4327677124e275be868306560185a357b8dea2404"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 6,
+      "sha256": "361e6b2792124275596d249cb1f155ed262da802c57f939e13f0cfd912ff531a"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 7,
+      "sha256": "850fa20cdd488df12b22445dfa1c390ca0e797b1b51708e484aa7871445680cf"
+    },
+    {
+      "dir": 3,
+      "stateIndex": 8,
+      "sha256": "38650c5b04c6f81cf8fad053ba19e278dcce87fc4272011adb862624e282c78c"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 0,
+      "sha256": "c099fa08ec29f5a76673eb66064d56d4dc03bda86a5e1ea82f3665e5a935d4ca"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 1,
+      "sha256": "07e85cf5af3b7d436ae19cc94fc44182a388892ec920100c8afff9b5b99a333a"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 2,
+      "sha256": "d7f9e96431c8faa38ee445295803510db657fb131308b736c1b4dbc9981fb203"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 3,
+      "sha256": "0d9165c8c5682f2cd54879dc183e4177d7a15ee7f9387dd2906481cab4ebc36b"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 4,
+      "sha256": "892ed6e8c36f8d93e9ebd1177082e3d020228580df6ae7fecee724943bd4545e"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 5,
+      "sha256": "e3aecfe79ab1ca6a04ae0ba861233435b6e0c0c6eeca78507784289fd3516813"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 6,
+      "sha256": "d2dc1efb822630e707a6053c3051706d9138e5b16806f08521bdef577300e09e"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 7,
+      "sha256": "db2451fd9e13a189366ff09f653f24a11d845d98327eb72b4807403a17fc78e6"
+    },
+    {
+      "dir": 4,
+      "stateIndex": 8,
+      "sha256": "71eeedd5218f4f4de8771313e40b1f21f5a5e8b1310f451e65e2355f0654be05"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 0,
+      "sha256": "e2cdb44d9a125559718e4cf54d24c5582a8ae32436177a9e08d9992f175b56ca"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 1,
+      "sha256": "7615fba4b22e7925678c12355e346a5228c07eda43999c1fa73822512312032b"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 2,
+      "sha256": "e3e5f294bbfed4ac8fc179054d8fff284811dc8f4e99e1ae706c8cf920e10b07"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 3,
+      "sha256": "72756a48dcaf00a0e8f9584e255b1e5debdc34c7de3007a7a3665df2a0d56145"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 4,
+      "sha256": "115bdabe8d25af0bf4ec9587ea1164cde235df5d65380058d4c786767ab0e0ab"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 5,
+      "sha256": "f7ee86517f7feec3f7a6b8d47de6a93f3a2bba4727e9ef528bfa880dc55f56c0"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 6,
+      "sha256": "41760ed27e104d089d9e8d20cefb50dc2cc3578c1acd14690958e8d1cc53aaef"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 7,
+      "sha256": "06c056e71d438666dca464418638a2f0b54b02a771d1c29a9e3a16791893da55"
+    },
+    {
+      "dir": 5,
+      "stateIndex": 8,
+      "sha256": "e5f92e22da6bea62e306948d0bf6c73307077d4559e0d67a8ad505b41c077113"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 0,
+      "sha256": "d11df3d4a3a6d923c19177cc15771279a62a5a3443377d6ea36ad5369ffe418c"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 1,
+      "sha256": "bf4ef401898a2d70e9eba47ca19db30bed9517469bcfb4edbb9bb9fa224b835d"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 2,
+      "sha256": "562ef19fdcd7d54c2c922aed9326a981cd09fa282791bb0087670611c7335ecc"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 3,
+      "sha256": "2a71b1b957bb438a03943146ef181091308345f1d748aea40664731c34587aeb"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 4,
+      "sha256": "ba0e520e5c1357c88dafac903723c93d3ab1a606b11bfa97e9d1366927ee688d"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 5,
+      "sha256": "0540bcdd180b030a4a2cf7506db40d5498571a7379e0721f582cfaabf0957c45"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 6,
+      "sha256": "f219f4aea2a7a40c006e650f2c773baba977b00340f27784861feb9f76537795"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 7,
+      "sha256": "a2f0024778ffd40643b3cb34721073397d96d5628398fef16a281810aeb6d621"
+    },
+    {
+      "dir": 6,
+      "stateIndex": 8,
+      "sha256": "08c1a84e0ed3bc90bbce25d8089cbd1c71df6998fa625ac5bce33f190f267523"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 0,
+      "sha256": "2ef81ab9ff8dcceeb28255c6f5e200256e6ff5263f520497860b818746ba3bed"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 1,
+      "sha256": "fa8e3d64e7897ac837c65e8ff5191b0a8287fe30cb4ab7a554fff213ddb942ec"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 2,
+      "sha256": "73ef6b31c2de06683e8c24de34f41686819a41c96b1042509d5d092187427fc6"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 3,
+      "sha256": "471dfe9fe99a020864d1e1abe9c6733483fbe652a5eb0a57b040a58025f0fcd3"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 4,
+      "sha256": "7c3ea49c00f6f3c835256f0e6ea592c5fef3bde57ae00444782ba3cd7278c50c"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 5,
+      "sha256": "31b8b3e3b342f6a6f1d9f92842dd917390c4e7174750f168a79f6f7b2c8b2e68"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 6,
+      "sha256": "ed1e19dc7d36842e58f6b33831ed60c53c6ff2e3a8c6d28da5538d7263c18849"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 7,
+      "sha256": "8f7cf065610c234e0c832a40d080653d857a6dc1c253e1d3a8c5c5275bc3002d"
+    },
+    {
+      "dir": 7,
+      "stateIndex": 8,
+      "sha256": "c7c4703fb118daebe93e1afc7c407e4d320b4e9ba2ec939e84bc53e72fd1d0fa"
+    }
+  ]
+}

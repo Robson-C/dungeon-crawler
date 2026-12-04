@@ -13,7 +13,7 @@ async function main() {
     run(`abilities.reset();clearPlayerOrder();clearSwings();
       gameTime=0;previous=null;doubleUntil=0;regenerationElapsedMs=0;
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:20,intellect:10,stamina:0,willpower:0,armor:10,finished:false});
+        strength:20,power:10,stamina:0,willpower:0,armor:10,finished:false});
       floor.tiles.fill(1);floor.drops=[];
       floor.stairs={left:800,right:832,top:400,bottom:432};
       floor.enemies=[{...enemySpawn,x:178,y:160,health:100,state:'recovery',remaining:1000}];

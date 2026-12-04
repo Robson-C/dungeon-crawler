@@ -1,0 +1,406 @@
+# Chaos Crawl — planejamento comum das três frentes
+
+> **Entrega consolidada de 04/12/2026 — publicação autorizada:** a candidata da Principal reúne regras10×10,15habilidades,75itens/25armas,pool24tipos/1–50 e artes completas já integradas. Inclui o último corte concluído F2-ICONES-PAGINACAO (ícones sem nome/card e paginação centralizada) e Goblin/Aventureiro da Frente3 com retrato conciliado. [Retomada em outro PC](CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](docs/frentes/README.md) e [status do envio](STATUS_FRENTE.md). Avisos anteriores de “não integrado/não publicado” são históricos; não descrevem novas pendências desta candidata. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam planejadas.
+
+> **Integração local de04/12/2026:** catálogo/correção de cantos/24retratos da Frente2 e Ferreiro/Estudioso/Monge/Acumulador humanos mais Goblin/Aventureiro da Frente3 aplicados à Principal. Quinze habilidades e regras10×10 atuais preservadas; catálogo agora usa8porpágina (duas páginas no filtro geral). Regras e localização na [matriz de estados](docs/referencia/ESTADO_DOS_SISTEMAS.md); sem sincronização reversa, commit ou push.
+
+> **Cinco novas habilidades — ativas na Principal local em04/12/2026:** Bola de Neve, Aura de Fogo, Veneno de Fraqueza, Raiva e Controle Mental, com evoluções50Poder, equipes/IA e modo opcional de testes. Orbes retirada da oferta, arquivos preservados. [Regras canônicas](docs/referencia/05-habilidades.md#cinco-novas-habilidades--implementação-local-04122026) e [decisões/números aprovados](docs/planejamento/NOVAS_HABILIDADES_20261204.md). Supera o estado planejado deste conjunto nos registros anteriores; Cura evoluída continua pendente. Local não significa integrado às outras frentes, publicado ou em produção hospedada.
+
+> **Isca Ilusória — atualização local de04/12/2026:** evolução implementada na Principal; [regra vigente](docs/referencia/05-habilidades.md#isca-ilusória--evolução-ativa-04122026). Este registro supera os estados anteriores desta habilidade. Responsabilidade/avanço no [STATUS](STATUS_FRENTE.md); demais revisões da tabela continuam planejadas. Sem publicação nesta etapa.
+
+> **Pele de Ferro — atualização local de04/12/2026:** proteção física e evolução implementadas na Principal; [regra vigente](docs/referencia/05-habilidades.md#pele-de-ferro--proteção-física-e-evolução-ativa-04122026). Este registro supera os estados anteriores desta habilidade. Avanço/responsabilidade no [STATUS](STATUS_FRENTE.md); revisão numérica restante continua planejada. Sem publicação nesta etapa.
+
+> **Gancho de Guerra — evolução local de 04/12/2026:** arraste visível por até 1 s para perto da posição do herói no impacto, respeitando colisões. Com 50 Poder ao lançar, atordoa por 1 s após terminar o puxão, inclusive por obstáculo. Mantidos dano100%P físico, alcance100, custo15/recarga5s, nome/ícone. Tooltip laranja “Atordoa por 1s após puxar.”. Sete evoluções ativas na Principal; demais revisões planejadas. Este aviso/capítulo05 prevalecem sobre fotografias anteriores.
+
+> **Prisão de Gelo — evolução local de 04/12/2026:** com50Poder efetivo, prisão densa de3s perde1s por impacto/pulso positivo, básico multicomponente conta uma vez. Normal quebra no próximo dano; ambas estilhaçam100%P ao terminar/quebrar/reaplicar. Venenos unificados, incluindo passivo Alquimista: P11 resolvida. Tooltip laranja “Gelo denso: golpes reduzem sua duração.”. Nome/ícone/alcance100/custo20/recarga7s preservados. Seis evoluções ativas na Principal; demais revisões planejadas. Este aviso/capítulo05 prevalecem sobre fotografias anteriores.
+
+> **Frasco Venenoso — evolução local de 03/12/2026:** normal 4 s/8 pulsos; com 50 Poder efetivo, 6 s/12 pulsos e residual de metade do dano por até 2 s, limitado à poça evoluída que expôs cada inimigo. Poças não somam dano nem aceleram pulsos; veneno do Alquimista independente. Dano dinâmico por pulso; duração/versão no lançamento. Tooltip laranja “Poça duradoura e veneno persistente.”. Custo 22/recarga 6 s preservados. Duplo/Circular/Sopro/Corrente/Frasco são cinco evoluções ativas; demais revisões permanecem planejadas. Este aviso e capítulo 05 prevalecem sobre fotografias anteriores.
+
+> **Corrente Elétrica — evolução local de 03/12/2026:** dano normal de 200/150/100/50% do Poder em até quatro alvos; com 50 Poder efetivo, 250/200/150/100%. Tooltip laranja “Descargas mais poderosas.” e danos por salto. Mantidos nome, ícone, animação, custo 20, recarga 5 s, alcance 110 e salto 50. Duplo/Circular/Sopro/Corrente são quatro evoluções ativas; custo 25/recarga 8 s e demais mudanças futuras não foram migrados. Este aviso e capítulo 05 prevalecem sobre fotografias anteriores.
+
+> **Sopro de Fogo — evolução local de 03/12/2026:** com 50 Poder efetivo, alcance65→84,5 (+30%) e dano150→180% (+20%), mesma abertura60graus. Mira/chamas acompanham o alcance; tooltip laranja “Chamas mais longas e poderosas.”. Mantidos nome/ícone/custo18/recarga base4s/duração350ms. Duplo, Circular e Sopro são as três evoluções ativas; demais mudanças da tabela permanecem planejadas, inclusive recarga6s do Sopro. Este aviso e capítulo05 prevalecem sobre fotografias anteriores.
+
+> **Ataque Circular — evolução local de 03/12/2026:** com 50 Poder efetivo, raio 30→45 e dano 150→180% do Poder por alvo. Mantidos nome/ícone/custo 18/recarga base 4 s/duração; tooltip laranja “Corte ampliado e mais poderoso.”. A fórmula baseada na quantidade de inimigos segue planejada. Duplo e Circular são as duas evoluções ativas; outras continuam pendentes. Conferir capítulo 05 e fechamento da tarefa antes de usar tabelas históricas.
+
+> **Golpe Duplo — evolução local de 03/12/2026:** terceiro corte ativo com 50 Poder efetivo; mantém nome/ícone/custo 12/recarga base 3 s e dano atual por impacto. Tooltip mostra “Um golpe adicional.” em laranja; sequência evoluída dura 50% mais. Quantidade definida ao lançar, dano dinâmico preservado. Demais evoluções e revisão numérica continuam planejadas. Conferir capítulo 05 e fechamento/testes desta tarefa antes de usar tabelas históricas.
+
+> **Integração local de 03/12/2026:** importadas as entregas concluídas das Frentes 2 e 3: pool de 24 tipos/1–50, catálogo/retratos/nomes e seis humanos (incluindo Curandeiro Hierofante). Preservadas regras 10×10/Poder/passivas/reforja/relógio/baús. Perfis novos base 1 e fallback legado após 50 são provisórios. Sem commit/push ou sincronização reversa. A matriz de estados da referência e o fechamento da integração prevalecem sobre fotografias anteriores de “não integrado” ou “Curandeiro apenas prévia”.
+
+## Fotografia anterior à integração — 03/12/2026
+
+Consultar primeiro [ESTADO_DOS_SISTEMAS.md](docs/referencia/ESTADO_DOS_SISTEMAS.md) e [DOCUMENTACAO.md](DOCUMENTACAO.md). O primeiro descreve localização/integração/publicação; os capítulos descrevem regras reais da Principal. O planejamento registra intenção e histórico, não prova de implementação.
+
+- **Principal local:** dez raças/dez classes e Poder/passivas, Vigor/Armadura, regen comum, recarga por Vontade, reforja, relógio contínuo, slot extra/capa e correção dos baús do Fantasma estão ativos. Nenhuma dessas mudanças locais foi publicada nesta consolidação.
+- **Habilidades:** quinze ativas na Principal, sem Orbes na oferta. Cinco novas/evoluções implementadas; nove evoluções do lote anterior ativas e Cura evoluída pendente. Categorias e regras vigentes no [capítulo05](docs/referencia/05-habilidades.md); Vontade/piso0,5s preservados. Tabelas antigas abaixo são registros históricos quando superadas pelas decisões posteriores.
+- **Frente2:** código local de pool24tipos/1–50 já ligado, com perfis novos provisórios e tarefa sem fechamento; não integrado. Principal ainda tem cinco inimigos ativos. Não usar a tabela futura como pool ativo da Principal.
+- **Frente3:** novos humanos Aventureiro/Guardião/Elementalista/Alquimista/Berserker e corrida lateral dos dois primeiros concluídos na origem; não integrados. Curandeiro: somente três prévias estáticas para escolha. Outras aparências e novos IDs mecânicos não ganharam arte própria automaticamente.
+- **GitHub:** master confirmado em6ecff3d. As frentes continuam na base antiga7×7 mais trabalho próprio. Não copiar arquivos inteiros de origem por cima das regras novas. Produção hospedada não conferida.
+
+**Enquadramento do histórico abaixo:** avisos anteriores de “sem implementação”, “Cura indefinida”, “código usa Intelecto” e “aguardando escolha do Berserker” descrevem etapas passadas, não o estado vigente. As regras/decisões aceitas permanecem consultáveis; snapshots não foram reescritos para apagar a sequência. Em caso de mudança posterior, atualizar matriz e capítulos, e registrar a decisão/tarefa correspondente.
+
+## Histórico do planejamento e decisões de 02/12/2026
+
+Estado vigente de 02/12/2026: regras funcionais de dez raças/dez classes aplicadas na Principal com arte provisória; Cura é Potência. As seções que registram planejamento anterior permanecem como histórico. Ver a seção final de implementação e STATUS_FRENTE.md para validação e pendências; evoluções50P, reescrita das habilidades e pool1–50 não foram incluídos.
+
+> **Consolidação posterior de 02/12/2026:** raças, classes e descrições aceitas permanecem registradas. A Frente 2 concluiu o plano de dez habilidades e a fórmula de Vontade; cópia integral em [Habilidades — entrega da Frente 2](docs/planejamento/HABILIDADES_FRENTE2_20261202.md). Consultar a seção **Vontade e habilidades — entrega registrada e conciliação** antes de usar sugestões antigas. Há divergência explícita sobre a categoria de Cura, sem escolha pela Principal. Nenhum código foi importado ou implementado.
+
+Revisão de 02/12/2026, atualizada após fechamento das regras raciais. Consolidado por pedido do usuário para que Principal, Frente 2 e Frente 3 consultem a mesma direção e acompanhem as implementações umas das outras. **Planejamento não é autorização para implementar.** O usuário atribuiu à Frente 3 o trabalho das raças, começando pelos sprites; seguir o escopo e as aprovações da conversa de origem, sem assumir que este documento inicia todas as etapas de uma vez.
+
+> Atualização mais recente: ver **Fechamento racial e orientação de implementação** abaixo. Cura do Fantasma, frenesi pela Energia, capa de neve, cargas do Robô e slot do Goblin já foram esclarecidos. Os números raciais e textos curtos permanecem os aceitos, não são refeitos nesta revisão.
+
+> Fechamento de fluxos de classes em 02/12/2026: consultar **Fluxos das classes — decisões posteriores**. Monge passa a usar Vida livre/comprometida, inclusive Energia no Fantasma; habilidades deste dependem somente da Energia livre amarela e geram compromisso verde. Alquimista foi direcionado a veneno de três níveis; Elementalista nunca termina com resistência negativa; Ferreiro confirmado com sacrifício igual ou superior. A classificação e detalhes das habilidades são responsabilidade da Frente 2 por informação expressa do usuário, sem atribuição de categorias pela Principal. Coeficientes/tabela numérica das classes ainda são proposta inicial.
+
+> Atualização posterior na mesma data: **balanceamento numérico revisado das dez classes aceito para planejamento** e registrado abaixo, com descrições curtas para a criação. Este aviso supera o estado anterior de tabela não aprovada. Não implementar ainda. A classificação e regras finas das habilidades seguem com a Frente 2 e serão confrontadas antes de implementar o conjunto; aceitação dos números não declara equilíbrio testado.
+
+## Onde consultar a versão vigente
+
+Fonte central nesta máquina: `C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/PLANEJAMENTO_COMPARTILHADO.md`.
+
+As três worktrees recebem uma cópia nesta data. As cópias das Frentes 2/3 são snapshots: antes de trabalhar, ler a fonte central, seus documentos detalhados e os três arquivos de status abaixo. Não presumir que a cópia local ou a transcrição de outra conversa está atualizada. Mudança posterior na fonte central não copia automaticamente código ou documentos entre worktrees. Em outro host, localizar a Principal por `git worktree list` e conferir os caminhos; se a fonte estiver inacessível, declarar a limitação, não fingir sincronização.
+
+| Frente | Branch | Pasta e status vivo |
+| --- | --- | --- |
+| Principal | `master` | `C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/STATUS_FRENTE.md` |
+| Frente 2 | `codex/chaos-frente-2` | `C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md` |
+| Frente 3 | `codex/chaos-frente-3` | `C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/STATUS_FRENTE.md` |
+
+Cada conversa escreve seu próprio status e revisão operacional; lê os demais sem editá-los. A Principal atualiza a referência central por pedido do usuário. Esta sincronização foi autorizada expressamente para escrever os documentos das três cópias; não é permissão geral para editar código de outra frente.
+
+## Como distribuir e acompanhar trabalho
+
+1. Ler o plano central, os três status e a revisão operacional local; conferir raiz, branch e estado Git. Consultar também os arquivos reais antes de afirmar que algo está aplicado.
+2. O usuário escolhe a tarefa de cada conversa. Sem atribuição e aprovação do escopo, permanecer disponível; não criar subagentes, despachar tarefas ou iniciar implementação a partir do backlog.
+3. Ao iniciar tarefa autorizada, atualizar o próprio `STATUS_FRENTE.md`: escopo, autorização, arquivos previstos, dependências e base. Se outra frente já trabalha na mesma área, esclarecer a divisão antes de editar.
+4. Ao concluir ou interromper, registrar estado real, arquivos alterados, testes realmente executados, limitações, backup/reversão, próximo passo e se há código ainda sem commit. Atualizar também a própria revisão operacional.
+5. Distinguir estados: **planejado**, **em andamento**, **implementado na origem**, **validado localmente**, **integrado na Principal** e **publicado**. Não afirmar integração/publicação só porque os documentos foram copiados.
+6. Antes de depender de uma implementação de outra frente, conferir status, versão e arquivos. Se só existe na origem, solicitar integração/sincronização ao usuário; não copiar silenciosamente. Conflitos de integração continuam exigindo decisão humana.
+7. As outras conversas descobrem avanços ao consultar os status. Não há watcher, notificação, mensagem automática, sincronização de código ou processo em segundo plano. Atualizações de status são parte da continuidade da tarefa autorizada, não novas implementações.
+
+## Estado real na criação deste registro
+
+- As três branches estão em `6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c`, mas **as cópias de trabalho não são iguais**.
+- Base comum implementada: sete raças, sete classes, 49 combinações, 75 itens/25 armas, onze habilidades, trinta títulos, cinco tipos ativos de inimigos; há outras dezesseis artes/animações de inimigos em prévias.
+- Somente na Principal, depois da última sincronização de código: reforja funcional do Ferreiro; simulação em segundo plano com pausa apenas na distribuição de atributos; três Naturais com arte/animações em prévia. São alterações locais ainda sem commit/push nesta conferência.
+- Na Principal há arte/animações para 24 tipos; nas Frentes 2/3 permanecem 21 tipos com arte, até futura sincronização própria. Os 24 tipos já estão registrados nas três; somente cinco são ativos.
+- As Frentes 2/3 não tinham código novo pendente na conferência de 02/12; suas diferenças eram registros de continuidade da sincronização anterior. Esta operação distribui planejamento, não transfere as implementações acima.
+- Código ainda usa Intelecto, bônus antigos de origem, Energia com regeneração anterior e sete raças/classes. Tabelas futuras abaixo não descrevem a versão jogável atual.
+
+## Direção e ordem de planejamento
+
+Hack and slash de combate simples e padronizado, morte permanente, runs diferentes, partidas curtas ou busca de recorde de profundidade. Não acrescentar cadência racial, crítico ou alcance de arma para resolver identidade. Raças definem natureza/passivas; classes definem estilos, sem obrigar habilidade fixa para todas.
+
+Ordem mais recente do usuário: **raças → classes → equilíbrio das habilidades e evoluções → atributos/efeitos/crescimento dos monstros → equipamentos**, revisitando dependências quando necessário. O pool já foi delineado. A ordem anterior de ajustar habilidades antes das origens foi superada: o usuário pediu primeiro fechar raças/classes. Planejar o conjunto antes de iniciar implementação, que exige escopo próprio aprovado.
+
+## Quatro atributos — direção alinhada, sem implementação
+
+| Atributo | Identidade |
+| --- | --- |
+| Força | Dano bruto dos básicos, matar rápido |
+| Vigor | Vida, regeneração e contribuição para Armadura; tank pode vencer lentamente por desgaste |
+| Vontade | Energia, regeneração e redução de recarga; sequências frequentes de habilidades |
+| Poder | Substitui Intelecto; potência de habilidades físicas, mágicas e suporte; evolução com 50 |
+
+Referência humana: 10 nos quatro atributos e 10 Armadura, soma 50, resistências zero. Vida = Vigor × 10 e Energia = Vontade × 10, salvo passivas raciais explícitas. Dois pontos por nível continuam referência. Não obrigar builds defensivas a matar tão rápido quanto ofensivas; arma e efeitos elementais ajudam no desgaste. Não deixar regeneração de monstros neutralizar todo o dano de uma build defensiva.
+
+Preservar a curva de regeneração atual da Vida e usar a mesma na Energia, com Vontade em lugar de Vigor: `taxa/s = 0,05 × (min(100, max(0, atributo))/100)^0,2`. Recuperação usa máximo efetivo do recurso, tempo e bônus próprios; frações internas e pulsos de 0,5s preservados. Teto normal da taxa: 5%/s. Vampiro multiplica a recuperação de Vida depois desse teto, chegando a 7,5%/s. Não adotar a antiga sugestão de regeneração linear.
+
+Teto planejado de redução: 75% para físico por Armadura e 75% por resistência elemental. Referência física `30/(30+Armadura)`, chegando ao teto em 90. Cada parcela usa somente sua defesa correspondente. Resistências negativas possíveis. Piso de dano e interações defensivas ainda precisam de fechamento.
+
+**Armadura por Vigor confirmada:** 1 ponto de Armadura a cada 5 de Vigor, com frações internas e exibição arredondada para baixo. Os valores raciais de Armadura abaixo são totais iniciais e já incluem a contribuição inicial; nunca somar `Vigor/5` novamente sobre a tabela. Recalcular por componentes/variação conforme orientação de implementação abaixo. A expressão anterior `(Vigor−10)/5` com piso zero não é mais a regra genérica.
+
+**Recarga por Vontade — fórmula aprovada na Frente 2:** `base × 100 / (100 + max(0, Vontade efetiva − 10))`, nas duas categorias. Abaixo de 10 não há penalidade adicional de recarga. A antiga tabela de exemplos foi superada. O benefício racial de 10% do Esqueleto permanece separado; piso, ordem com Acumulador e fixação do relógio ainda têm conciliação técnica pendente, conforme seção de habilidades abaixo.
+
+Detalhes e histórico em [ATRIBUTOS_E_TEMPO.md](ATRIBUTOS_E_TEMPO.md). Esta consolidação prevalece quando corrigir as propostas anteriores.
+
+## Dez raças — balanceamento inicial aceito para planejamento
+
+O usuário aceitou esta rodada como boa base inicial. Não houve simulação completa de equilíbrio. A soma não é equivalência exata de força: atributos têm peso médio, resistências médio-alto, habilidade inicial médio-baixo e passivas exclusivas alto. Custos devem ser explícitos; Humano é a referência sem concessões. Alienígena permanece apenas possibilidade, sem aprovação.
+
+| Raça | Força | Poder | Vigor | Vontade | Armadura | Soma | Vida inicial | Energia inicial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Humano | 10 | 10 | 10 | 10 | 10 | 50 | 100 | 100 |
+| Dragão | 11 | 14 | 8 | 8 | 7 | 48 | 80 | 80 |
+| Esqueleto | 10 | 9 | 8 | 14 | 6 | 47 | 80 | 140 |
+| Vampiro | 10 | 10 | 10 | 9 | 5 | 44 | 100 | 90 |
+| Goblin | 10 | 9 | 9 | 10 | 7 | 45 | 90 | 100 |
+| Fantasma | 9 | 9 | 10 | 10 | 6 | 44 | — | 200 |
+| Demônio | 10 | 10 | 9 | 9 | 7 | 45 | 90 | 90 |
+| Robô | 11 | 8 | 10 | 8 | 11 | 48 | 100 | 80 |
+| Anomalia | 10 | 10 | 10 | 10 | 8 | 48 | 100 | 100 |
+| Boneco de Neve | 8 | 10 | 11 | 9 | 8 | 46 | 110 | 90 |
+
+| Raça | Fogo | Gelo | Veneno | Elétrica |
+| --- | ---: | ---: | ---: | ---: |
+| Humano | 0 | 0 | 0 | 0 |
+| Dragão | 0 | 0 | 0 | 0 |
+| Esqueleto | −15 | 0 | 20 | 0 |
+| Vampiro | 0 | 0 | 0 | 0 |
+| Goblin | 0 | 0 | 0 | 0 |
+| Fantasma | 0 | 0 | 0 | 0 |
+| Demônio | 30 | −25 | 0 | 0 |
+| Robô | −20 | 0 | 0 | 25 |
+| Anomalia | 0 | 0 | 0 | 0 |
+| Boneco de Neve | −30 | 30 | 0 | 0 |
+
+Resistências são pontos percentuais, mostrados sem símbolo de porcentagem no painel. Habilidade inicial: Sopro de Fogo para Dragão, Prisão de Gelo existente para Boneco de Neve; nenhuma para as outras oito nesta proposta. Demônio perde Pele de Ferro racial, Fantasma perde Isca como definição obrigatória. Nome futuro Dragão corresponde ao Dracônico atual, não é uma décima primeira raça.
+
+### Regras raciais e custos
+
+- **Humano:** neutro; sem bônus, penalidade ou passiva especial.
+- **Dragão:** +1 Força e +4 Poder; paga −2 Vigor, −2 Vontade e −3 Armadura; Sopro inicial. Não somar outro multiplicador racial de potência sem nova decisão.
+- **Esqueleto:** +4 Vontade, resistência a veneno 20 e recargas raciais 10% menores; paga −1 Poder, −2 Vigor, −4 Armadura e fogo −15. Proposta de composição: multiplicar por 0,90 a recarga restante depois de Vontade, sem subtrair dez pontos percentuais. Conferir com fórmula final.
+- **Vampiro:** +50% regeneração natural de Vida, podendo ultrapassar o teto normal; paga −1 Vontade e −5 Armadura. Não multiplica Cura nem Energia.
+- **Goblin:** sétimo slot aceitando um anel ou colar adicional, abaixo do personagem entre botas e anel, conforme referência do usuário. É slot normal: concede atributos, participa de trocas/restrições e disponibiliza habilidade seguindo as mesmas regras de qualquer slot, sem fluxo especial ou slot de habilidade extra. Paga −1 Poder, −1 Vigor e −3 Armadura. Sugestões anteriores de velocidade de ataque/aprender habilidades por sacrifício foram superadas.
+- **Fantasma:** converte toda a Vida máxima que teria em Energia. Reserva = máximo de Vida derivado de Vigor e bônus + máximo normal de Energia. Exemplo 10 Vigor/10 Vontade = 200 Energia; não é bônus fixo de 100 nem Vontade × 20. Vigor continua valendo para reserva e Armadura, mas não há regeneração de Vida. Só regenera Energia pela Vontade, sobre a reserva unificada; dano pós-defesa e custos de habilidades consomem a mesma reserva, zero causa morte. Paga −1 Força, −1 Poder e −4 Armadura. Vida atual/máxima funcional bloqueada em zero, barra cinza/inativa e Energia dourada. Se adquirir Cura, pode lançá-la: paga custo/recarga normais e mostra animação, sem recuperar recurso. Não converter Cura para Energia. Exigir `Energia − custo >= 1` antes de mirar/lançar; não dar Energia de brinde nem baratear custo. Berserker usa proporção de Energia perdida com bônus máximo de 50%, incluindo perdas por habilidades e por dano. Demais detalhes de implementação abaixo.
+- **Demônio:** cada básico conectado acrescenta fogo bruto `(Força + Poder) × 0,20 × aleatório entre 0,70 e 1,30`, usando atributos efetivos. Com 10/10, média 4 e intervalo 2,8–5,2; frações internas preservadas e números visíveis para baixo. Independe do dano da arma; soma ao fogo dos itens antes da resistência, sem recursão. Paga −1 Vigor, −1 Vontade e −3 Armadura; fogo 30 e gelo −25, elétrica zero. Não penalizar Força/Poder para financiar essa passiva. A fórmula antiga de porcentagem do dano físico foi substituída.
+- **Robô:** a cada três ataques básicos acertados, o terceiro acrescenta raio de 45% da parcela física bruta daquele ataque e descarrega o contador. Conta ataques, não componentes elementais; habilidades e descarga não carregam contador. Cargas pertencem ao personagem, mantidas ao trocar alvo ou andar. Cada segundo consecutivo sem acertar um básico remove uma carga, até zero; um novo acerto reinicia o intervalo de inatividade. +1 Força/+1 Armadura; paga −2 Poder/−2 Vontade; elétrica 25 e fogo −20.
+- **Anomalia:** primeiro sorteia normalmente o dano físico bruto (Força + arma) e todas as fontes de dano elemental imediato dos itens. Soma tudo sem Armadura, resistência, arredondamento visível ou mínimos pós-defesa; depois sorteia um entre físico/fogo/gelo/veneno/elétrico, chances iguais. O alvo recebe um único evento, valor e tipo, e aplica somente a defesa correspondente uma vez. Exemplo 15 físico + 4 fogo sorteado = 19 antes da defesa final. Duas fontes de fogo e outras fontes de raio/gelo entram na mesma soma; não conservar os eventos separados. Não adiciona dano por converter. Paga −2 Armadura e imprevisibilidade de enfrentar a resistência errada. Dano periódico independente, como o futuro veneno do Alquimista, não é convertido automaticamente.
+- **Boneco de Neve:** capa separada de 10% da Vida máxima (capacidade inicial 11), cinza; Vida vermelha permanece 110, sem somar a capa ao máximo. Começa sem capa e a forma após três segundos com Vida cheia e sem dano. Absorve o dano já calculado antes da Vida, sem aplicar defesas novamente. Qualquer dano recebido, inclusive absorvido só pela capa, reinicia a espera; se Vida não estiver cheia, aguardar enchê-la para contar. Após os três segundos, recompõe a capa integralmente, mesmo parcialmente consumida, sem camadas nem tempo antecipado. Aumentar capacidade por equipamento não preenche a capa gratuitamente. +1 Vigor; paga −2 Força, −1 Vontade e −2 Armadura; gelo 30/fogo −30; começa com Prisão de Gelo atual. Não criar habilidade nova. Futuro dano real pode ignorar Armadura mas ainda atingir a capa: apenas intenção, não implementar dano real nesta etapa.
+
+### Textos curtos acordados para a criação
+
+Não repetir os modificadores de atributos/resistências, pois já aparecem no painel grande.
+
+| Raça | Descrição |
+| --- | --- |
+| Humano | Sem bônus ou penalidades raciais. |
+| Dragão | Destrutivo, porém um pouco frágil. Começa com Sopro de Fogo. |
+| Esqueleto | Sustentado pela Vontade, possui Energia abundante e recargas 10% menores. |
+| Vampiro | Regenera Vida 50% mais rápido, podendo ultrapassar o limite de regeneração. |
+| Goblin | Ganancioso e frágil. Pode equipar um anel ou colar adicional. |
+| Fantasma | Sua Vida é convertida em Energia, usada para sobreviver e lançar habilidades. Morre ao zerá-la. |
+| Demônio | Seus ataques básicos causam dano de fogo adicional baseado na soma de Força e Poder. |
+| Robô | Acumula sobrecarga ao atacar. A cada terceiro acerto básico, descarrega essa energia no inimigo como dano elétrico adicional. |
+| Anomalia | Um ser caótico cujos ataques básicos convertem todo o dano em físico ou qualquer elemento, aleatoriamente. |
+| Boneco de Neve | Possui uma camada de gelo igual a 10% da Vida máxima, recomposta após 3s com Vida cheia. Começa com Prisão de Gelo. |
+
+## Fechamento racial e orientação de implementação — 02/12/2026
+
+O usuário confirmou as regras acima e pediu seu registro para a Frente 3, que começa refazendo sprites e depois cuida das raças no escopo que aprovar na conversa dela. A Principal apenas consolida o planejamento aqui. Não há despacho de tarefas nem autorização implícita para gerar todas as artes ou implementar tudo sem as etapas de aprovação da origem.
+
+### Responsabilidade e etapa visual
+
+- Nomes de apresentação: Humano, Dragão, Esqueleto, Vampiro, Goblin, Fantasma, Demônio, Robô, Anomalia e Boneco de Neve. Dragão substitui Dracônico, sem duplicar a raça; preservar/migrar referências internas coerentemente, em vez de quebrar combinações existentes por renomear um ID.
+- Na consulta inicial de 02/12, a Frente 3 havia concluído a prévia estática do Humano atual e três propostas em `previews/races/human-20261202`. Durante esta conferência, a origem registrou escolha A Explorador e início autorizado do atlas somente Humano/Aventureiro, excluindo outras classes/raças. Estado em andamento, sem declarar sprite/animações ou mecânicas concluídos. Conferir seu STATUS_FRENTE.md para avanços posteriores e respeitar o escopo da origem.
+- Manter os padrões atuais de tamanho/âncora, repouso/corrida/golpe nas oito direções, alcance/cadência comum, arma composta e retratos nas classes correspondentes. Começar pelas prévias e preservar artes anteriores até a substituição aprovada. O novo equilíbrio de dez classes não precisa ser inventado para produzir a arte racial.
+- Antes de mexer nas mecânicas, a Frente 3 deve conferir sua base real e as dependências existentes somente na Principal. Esta tarefa não sincroniza código. Mudanças de sprites e mudanças de regras têm validações próprias, mesmo que pertençam à mesma frente.
+
+### Atributos, recursos e troca de equipamento
+
+- Usar a tabela racial aceita sem reabrir números nesta revisão. Força/Poder/Vigor/Vontade e Armadura são valores totais do início antes de classe/título/itens. Resistências, bônus raciais e habilidade inicial são exatamente os listados.
+- Armadura por Vigor = `Vigor efetivo / 5`. Para não duplicar o valor já incluído na tabela, uma decomposição equivalente é `Armadura = Armadura racial inicial − Vigor racial inicial/5 + Vigor efetivo/5 + modificadores diretos de Armadura`. Vigor efetivo inclui classe, título, itens e pontos; modificadores diretos não devem conter novamente a contribuição de Vigor. Preservar frações internas, aplicar limites de redução só no cálculo do dano, mostrar inteiros para baixo. Exemplo Humano: 10 Vigor/10 Armadura; subir a 15 Vigor sem outro bônus produz 11 Armadura, não 13. Recalcular derivadas ao mudar equipamento, não acumular incrementos duplicados.
+- A fórmula de recarga por Vontade foi definida na entrega posterior da Frente 2 registrada abaixo; não usar a tabela antiga de exemplos. Esqueleto mantém fator racial 0,90 separado; confirmar ordem/piso e evitar reaplicar a redução em refreshes sucessivos.
+- Somar atributos e modificadores de classe/título/itens antes de calcular máximos. Troca de equipamento não recupera recursos atuais: conserva o valor corrente e limita ao novo máximo ao diminuir. Essa regra inclui a reserva do Fantasma e a capa de neve; aumentar a capacidade não preenche gratuitamente. Preservar o comportamento atual dos pontos de nível: Vigor/Vontade aumentam máximo e corrente em 10 por ponto, convertidos para a reserva única no Fantasma.
+- No Fantasma, manter o máximo de Vida teórico derivado para conversão, mas Vida funcional atual/máxima em zero e barra cinza. Auditar verificações de vivo/morto, regeneração, habilidade, alvo do inimigo, loja/reforja e fim da run: Vida zero não representa morte dele; Energia zero representa. Não usar Vida fictícia positiva como correção visual ou duplicar regenerações.
+- Cura adquirida por item ou classe funciona no Fantasma como lançamento sem recuperação: animação, custo e recarga normais, sem Vida/Energia recuperada. A disponibilidade de Cura segue as regras normais de fonte/slot; não barrar só por Vida cheia/zero se o Fantasma está vivo. Exigir Energia restante de pelo menos 1 tanto antes de abrir mira quanto na confirmação de qualquer habilidade, sem descontar/cooldown em lançamento rejeitado. Para outras raças, zerar Energia continua permitido.
+- Berserker do Fantasma: `bônus = min(0,50; max(0; 1 − Energia atual/Energia máxima))`, aplicado como multiplicador `1 + bônus` às fontes ofensivas elegíveis. Reavaliar pelo recurso atual conforme regras comuns de cada impacto. Para outras raças usa Vida. Gastar Energia e receber dano aumentam frenesi; regenerar reduz. O teto de 50% vem da classe planejada; não confundir com o código anterior sem esse teto.
+
+### Passivas no fluxo de combate
+
+- **Demônio:** sortear o adicional de fogo com a fórmula aceita, manter frações e incluir no componente de fogo imediato do básico, antes da resistência. Não recalcular a partir do dano físico já mitigado nem da arma. A passiva não altera velocidade ou alcance.
+- **Robô:** uma carga por básico conectado; terceiro acerto libera a descarga no alvo desse acerto e retorna a zero. Sem acerto, processar uma perda por segundo transcorrido de inatividade, até zero. Exemplo: duas cargas e um segundo sem acertar deixam uma; o próximo acerto deixa duas e o seguinte descarrega. Se não houver a pausa, o primeiro básico no novo alvo já descarrega. Usar relógio de simulação, preservar contador/decaimento entre alvos e andares, zerar ao iniciar nova run. Erro e habilidade não mantêm sequência de acertos. Testar também callback longo e pausa de nível para não duplicar descarga ou decaimento.
+- **Anomalia:** separar geração bruta de resolução defensiva. Rolar físico (Força/arma) e fontes elementais imediatas normalmente, somar todos os valores brutos e depois sortear uma única natureza final. Só então chamar mitigação/feedback com um evento/tipo, sem aplicar previamente defesas ou mínimo por componente. O sorteio do tipo não repete as rolagens de dano. Para as outras raças permanecem componentes físico e elementais próprios, até cinco tipos. Efeitos separados de habilidades/periódicos seguem suas regras, não entram duas vezes nessa conversão.
+- **Goblin:** slot adicional abaixo do personagem, entre bota e anel. Reutilizar restrições/troca/arraste/tooltip/bônus/venda/reforja de slot normal; aceitar só categorias anel/colar. Incluir o item nos coletores normais de stats/fontes de habilidade; cópias repetidas seguem regras comuns, sem fluxo racial novo ou recarga independente. Interação futura com Acumulador será da classe.
+- **Boneco de Neve:** `capacidade = 0,10 × Vida máxima`, reserva corrente separada e inicial zero. Aplicar Armadura/resistência uma vez ao dano recebido; consumi-lo na capa e levar só excedente à Vida. Dano positivo na capa ou Vida reinicia a espera. Enquanto Vida está abaixo do máximo, não contar; ao ficar cheia, começar os três segundos sem dano. Ao concluir, preencher até a capacidade atual sem acumular camadas. Sem dano posterior não há preenchimento gratuito a cada frame por manter Vida cheia. Não iniciar dano real, classe Monge ou novo feitiço de gelo por causa desta regra.
+
+### Validação esperada na implementação futura
+
+Esta lista orienta testes da tarefa que a Frente 3 implementar; não declara testes executados neste registro.
+
+- Conferir valores raciais, somas e máximos das dez opções sem classe/título/itens; seleção/sorteio/reinício, nomes e textos aceitos. Classes existentes devem conservar seus modificadores até seu próprio rebalanceamento.
+- Confirmar Armadura inicial sem duplicação e alterações por nível/item/Vigor, incluindo remoção e idas e voltas de equipamento sem cura/exploit. Testar frações internas e inteiros visíveis.
+- Fantasma: 10/10 vira 200, +1 Vigor ou Vontade soma 10; dano, custo, Cura só visual, guarda `Energia−custo >= 1`, morte exata em zero, barra cinza, ausência de regen de Vida e frenesi com teto de 50%. Não ignorar os máximos teóricos ao aplicar classe/título.
+- Robô: três acertos, troca de alvo, espera de um/dois segundos, troca de andar, sequência após descarga, reinício, diferença entre básico/habilidade/componentes. Anomalia: múltiplas fontes do mesmo elemento, um evento final e uma mitigação para cada tipo sorteado.
+- Neve: início sem capa, primeiro preenchimento aos 3s, dano parcial, quebra com excedente, Vida ferida, cura ao máximo, reinício de espera, mudança de capacidade sem recuperação grátis e capa visualmente cinza separada do HP vermelho.
+- Arte: inspecionar prévias aprovadas, oito direções e fases de movimento/ataque, âncoras/empunhadura/retratos. Conferência visual deve seguir navegador interno e restrições do projeto; testes locais não comprovam playtest nativo.
+- Registrar na própria frente o estado aplicado/testado/pendente e evidências. Não copiar código entre frentes, publicar ou declarar tudo integrado automaticamente. Novas classes, fórmulas de habilidades e balanceamento completo de monstros/itens ficam nas etapas próprias.
+
+### Critério de equilíbrio aceito
+
+Não exigir o mesmo poder em toda profundidade: vantagem no início, meio ou fim pode definir o estilo. Uma origem pode investir sua vantagem em atributos iniciais sem ter uma passiva forte posterior; Vampiro pode ser fraco inicialmente e crescer pela regeneração além do teto. As tabelas aceitas são a base inicial, não um selo de equilíbrio perfeito. Ajustes futuros devem responder a lacunas reais/testes, sem remover por padrão sinergias intencionais. As regras raciais estruturais estão fechadas para esta rodada; a recarga comum foi adiada de propósito.
+
+## Dez classes — balanceamento inicial aceito, sem implementação
+
+Sete classes existem no jogo; Estudioso, Monge e Acumulador fazem parte do alvo futuro de dez. O usuário aceitou a tabela revisada e pediu registrá-la com os textos curtos, expressamente **sem implementar**. As regras e números seguintes substituem a primeira proposta, mas não o código atual. Equilíbrio de partidas ainda não foi validado.
+
+| Classe | Identidade proposta | Regra/cuidado a fechar |
+| --- | --- | --- |
+| Aventureiro | Equilíbrio, bônus generalizados | Bônus iniciais aceitos na tabela, sem passiva exclusiva ou habilidade inicial |
+| Guardião | Proteção, Armadura adicional e Vontade reduzida | Vigor/Armadura e custos iniciais aceitos na tabela; sem habilidade inicial, respeita os limites comuns |
+| Berserker | Fúria: +1% dano por 1% Vida perdida, limitado a +50% | Novo teto ainda não aplicado; código atual chega perto de +100%. Fantasma usa Energia perdida, com o mesmo teto, conforme regra confirmada |
+| Curandeiro | Sustentação: dobro da recuperação de Vida de habilidades e Cura inicial | Números iniciais aceitos na tabela. Fantasma pode lançar Cura, mas não recebe recuperação de Vida nem Energia, somente animação/custo/recarga |
+| Ferreiro | Aperfeiçoamento por ressorteio de extras com sacrifício | Confirmado pelo usuário: mesma categoria e raridade igual ou superior, preservando a regra existente |
+| Estudioso | Conhecimento: sexto slot de habilidade | Sem recarga independente para cópias da mesma habilidade; disponibilidade inicial e penalidades a planejar |
+| Monge | Autocontrole: sofre dano aos poucos, com recurso livre e comprometido | Fluxo/morte/recuperação confirmados abaixo; quatro segundos como referência aceita. Fantasma compromete Energia, inclusive por habilidades; não aplica ao consumo de sobrevida |
+| Acumulador | Concentração: habilidades repetidas nos equipamentos melhoram potência ou recarga conforme categoria | +20% da potência original por repetição; utilidade −20 pontos percentuais de recarga por repetição. Classificação e parâmetros de habilidades na Frente 2; não atribuir categorias na Principal |
+| Elementalista | Harmonia: dobra resistências elementais dos equipamentos e nunca fica negativo, mesmo sob debuff | Neutraliza negativos raciais, soma equipamento dobrado, aplica debuffs e limita resultado entre zero e 75. Não adotar a proposta intermediária de permitir negativos sob debuff |
+| Alquimista | Toxicidade: básicos normais com −4 Força e veneno acumulável em até três níveis; resistência natural e Frasco inicial | Aceitos 5% Poder por pulso/nível com ±30%, resistência a veneno +30; acertos renovam 2s sem atrasar pulso de 0,5s. Poça independente; conferir integração com habilidades, sem pacote antigo sem níveis ou redução física de 20% |
+
+Com dez raças e dez classes, alvo futuro de 100 combinações e 3.000 com trinta títulos. Não afirmar que já existem no jogo. Raças/classes neutras não precisam de habilidade fixa; acesso cedo a ferramenta útil para Poder continua pendência.
+
+## Fluxos das classes — decisões posteriores, 02/12/2026
+
+Esta seção consolida as decisões posteriores da conversa Principal por pedido do usuário. É planejamento, não código aplicado. A primeira tabela foi substituída pela rodada revisada aceita abaixo. A Frente 2 está trabalhando no planejamento/classificação das habilidades conforme informado pelo usuário; ela registra sua parte ao concluir. Antes de implementar, comparar as versões e apontar divergências/lacunas, sem escolher silenciosamente uma delas. Não sobrescrever a classificação da origem com sugestões desta conversa nem afirmar que ela já foi concluída; o STATUS consultado ainda não descreve essa atividade.
+
+### Monge — livre, comprometido e morte
+
+- Normalmente a Vida é dividida visualmente em **vermelha livre** e **verde comprometida**. Verde representa Vida que ainda existe, mas será perdida gradualmente em quatro segundos; não é uma segunda reserva além da Vida máxima. Usar essa representação para evitar ambiguidade entre saldo atual e dano pendente.
+- Dano destinado ao recurso compromete primeiro a parte livre. Se não houver livre suficiente, o excedente consome imediatamente a parte verde existente. Não criar dívida maior que a reserva existente nem manter o personagem vivo só porque um relógio de dano está ativo. Morte quando livre + comprometido = zero.
+- Exemplo confirmado: 300 vermelhos/0 verdes, golpe de 400 → compromete 300 e consome 100 do verde → 0 vermelhos/200 verdes, que continuam decaindo. Outro dano de 200 sem reserva vermelha consome o verde imediatamente e mata. Golpe de 5.000 mata imediatamente, sem sobreviver quatro segundos por conveniência.
+- **Toda recuperação** do recurso (regeneração ou Cura de Vida nas raças vivas) cancela primeiro a perda pendente, convertendo verde em livre. Só após acabar o verde recupera a reserva efetivamente perdida, respeitando o máximo. Exemplo confirmado: 0 vermelhos/200 verdes + Cura 100 → 100 vermelhos/100 verdes. Não esperar pulsos baixarem para poder curar.
+- Cada entrada mantém seu prazo; golpes novos não empurram perdas anteriores para o futuro. Ao recuperar ou consumir verde diretamente, retirar também a perda agendada correspondente, sem cobrá-la duas vezes. Prioridade técnica entre múltiplas parcelas ainda deve ser explicitada na especificação/testes, sem alterar esses resultados de recurso.
+- Armadura/resistência são aplicadas uma vez antes de entrar nesse fluxo; não reaplicar a mitigação nos pulsos. Pendências não desaparecem em mudança de andar/menu. A única pausa da simulação continua sendo distribuir atributos no nível.
+
+### Monge e sobrevida
+
+- **Sobrevida é separada do recurso do Monge.** A capa cinza de neve absorve o dano imediatamente e normalmente; somente o excedente entra na Vida livre/comprometida. Monge não faz capa decair lentamente e Cura/regeneração de Vida não a preenchem.
+- Capa se recompõe após três segundos com Vida livre cheia, sem comprometimento nem dano recebido. Cura pode eliminar o verde e recuperar Vida, permitindo começar a contagem; novos pulsos que baixem a Vida impedem o requisito de Vida cheia. Dano só na capa também reinicia o relógio racial, como confirmado antes.
+
+### Fantasma Monge — sinergia confirmada
+
+- O foco do Monge é **sofrer dano aos poucos**, não exigir um corpo vivo. No Fantasma, o recurso é Energia: dano compromete Energia e ela decai aos poucos. O comportamento anterior proposto de passiva inútil nessa combinação foi rejeitado.
+- **Usar habilidade também é gasto gradual:** só pode autorizar o custo com **Energia livre amarela**, exigindo `livre − custo >= 1`. Ao usar, transfere o custo para Energia verde comprometida, que será drenada no tempo do Monge. Não pode financiar outra habilidade com o que já está comprometido.
+- Exemplo de fluxo: 100 livres e 0 comprometidos, custo 20 → 80 livres e 20 comprometidos; ainda existem 100, mas somente os 80 livres estão disponíveis para pagar novos custos. Com 20 livres, uma habilidade de custo 20 é bloqueada mesmo que exista verde. Guardas devem valer antes de abrir mira e novamente ao confirmar.
+- Dano recebido segue o fluxo de comprometer o livre e consumir excedente no verde. Morte somente quando ambos zeram. Preservar a distinção entre proteção contra suicídio por custo e dano externo potencialmente letal.
+- Regeneração de Energia cancela primeiro o verde e depois recupera a reserva perdida. Não há regeneração de Vida ou Cura de Energia improvisada: Fantasma ainda tem Vida funcional zero/cinza; Cura, se disponível, só executa animação/custo/recarga, sem recuperar recurso. Seu próprio custo também entra como compromisso no Monge.
+- No HUD dessa combinação, amarelo = Energia livre, verde = comprometida, HP cinza/inativo. Bônus de máximo e trocas seguem as regras de não recuperar gratuitamente. Comportamento exato ao reduzir o máximo com verde ativo deve preservar o compromisso até o limite da reserva e ser verificado, sem apagar perda futura silenciosamente.
+
+### Acumulador — categorias sem lista local imposta
+
+- Categorias discutidas aqui: **Potência** (dano e cura) e **Utilidade**. A entrega posterior da Frente 2 usa o nome Poder para o primeiro grupo e classifica Cura como Utilidade. A categoria de Cura diverge da decisão anterior nesta conversa; aguardar decisão do usuário, sem conceder os dois benefícios ou reclassificar silenciosamente. Demais categorias específicas constam na entrega, substituindo listas antigas sugeridas pelo assistente.
+- Equipamentos equipados com a mesma habilidade aumentam o benefício a partir da segunda ocorrência. Um item = normal; dois = uma repetição adicional; três = duas. Não contar mochila ou atributo Poder como cópias. Slot extra de Goblin segue as mesmas regras comuns.
+- Potência: `coeficiente original × (1 + 0,20 × repetições adicionais)`. Habilidade de 100% Poder passa a 120%/140%; de 200% passa a 240%/280%. Não aumenta Poder real nem libera evolução 50 por bônus virtual.
+- Utilidade: **−20 pontos percentuais de recarga por repetição adicional**, aditivos, não a fórmula anterior de divisão por `1+0,20n`. Com duas/três/seis ocorrências: 20%/40%/100% de redução. Mesma habilidade continua com recarga compartilhada entre slots/fontes.
+- Sugestão de recarga mínima de **0,5s por habilidade** para evitar chamadas quase simultâneas permanece parâmetro a fechar na Frente 2; não foi confirmado separadamente como número final. Interação com Vontade/fator racial de Esqueleto e efeitos em andamento será consolidada junto da classificação, sem assumir que 100% cria chamadas ilimitadas no mesmo instante.
+
+### Elementalista — ordem confirmada
+
+1. Aplicar a origem e neutralizar suas resistências raciais negativas para zero.
+2. Somar contribuições positivas de resistências elementais dos equipamentos dobradas. Armadura não é resistência elemental e não é dobrada.
+3. Aplicar debuffs.
+4. Limitar o resultado efetivo entre **0 e 75**, inclusive sob debuff de −500. Nunca negativo.
+
+Exemplo do usuário: gelo racial −30 → 0; bota com 10 → soma 20; debuff −10 → final 10. Com debuff enorme, final zero. Títulos/outras fontes e sinal de eventuais afixos negativos devem preservar essa ordem/limite, com composição explicitada na implementação; não neutralizar só o resultado final e conservar a fraqueza racial dentro da soma do equipamento.
+
+### Alquimista — veneno em três níveis
+
+- Direção escolhida pelo usuário: maior recompensa por insistir no alvo; básicos aplicam veneno em até **três níveis**. Cada acerto aumenta um nível até três e renova a duração para **dois segundos**, sem adiar/reiniciar o próximo pulso de **0,5s**. Ao expirar, perde os níveis. Um efeito por alvo, não três aplicações independentes. Poça do Frasco é independente.
+- Básico normal com penalidade de **−4 Força** no atributo. Não aplicar também redução física de 20%; essa proposta anterior foi superada. Fórmula racial do Demônio, conversão da Anomalia e descarga do Robô conservam suas próprias regras, recebendo os atributos efetivos.
+- Potência aceita na rodada inicial: **20% Poder de dano total por nível em 2s**, isto é, **5% Poder por nível a cada pulso**, com variação de ±30% sorteada por aplicação/acerto. No nível três: 15% Poder por pulso e equivalente a 60% em quatro pulsos, antes de resistência. Não interpretar como 20% Poder em cada pulso nem adotar a alternativa descartada de 40% sem níveis. Sujeita a ajustes após teste, sem recalibrar por conta própria antes da implementação aprovada.
+- Sugestão atual de atualização: novo acerto sorteia potência e renova duração/nível, mantendo o horário do próximo pulso. Os pulsos usam potência sorteada × nível e resistência a veneno; manter frações, não transformar cada pulso baixo artificialmente em mínimo 1. Detalhes de dano mínimo e instante de atualização serão comparados com as regras finais da Frente 2 antes da implementação.
+- Resistência a veneno **+30** e Frasco inicial aceitos. As outras nove classes acrescentam zero às quatro resistências, sem confundir isso com a passiva de equipamento/piso do Elementalista. O antigo bônus de duração de poções não foi adicionado ao novo pacote.
+
+### Ferreiro, demais classes e próximos passos
+
+- **Ferreiro confirmado:** sacrifício da mesma categoria e raridade **igual ou superior**. Não há divergência pendente de intenção nesse ponto. Preservar a operação já implementada: um extra escolhido para ressorteio, pode repetir/piorar; conservar demais campos, confirmar antes de consumir, cancelar sem custo.
+- Aventureiro/Guardião: bônus de atributos, sem novo sistema exclusivo; respeitar a identidade e tetos. Berserker: +1% dano por 1% da reserva perdida, teto +50%; Fantasma usa Energia. Não transferir bônus para cura ou sobrevida.
+- Curandeiro: Cura inicial e dobro de recuperação por habilidades, separado de regeneração. Fantasma não recebe recuperação, conforme raça, mesmo se puder usar a animação da Cura. Estudioso: sexto slot com regras normais, sem recarga independente para duplicatas.
+- Tabela numérica revisada das dez classes aceita para planejamento em 02/12/2026, sem autorização de implementação. Balanceamento pode favorecer início/meio/fim conforme identidade; não exigir equivalência perfeita por soma. Conferência aritmética de 100 combinações não substitui simulação de partidas.
+- Divisão informada: Principal planeja classes/raças; Frente 2 classifica e planeja habilidades; Frente 3 trabalha nas artes no escopo da origem. Cada frente atualiza seu registro quando concluir. **Antes de implementar o conjunto, confrontar os planos e apresentar divergências ou definições faltantes ao usuário**, sem importar propostas como código, reescrever a outra frente ou realizar push automático.
+
+### Tabela numérica revisada das classes — aceita para planejamento
+
+Valores de **Humano + classe**, antes de títulos/itens. O Humano sem classe tem 50 pontos. Outras raças recebem os modificadores equivalentes, respeitando derivadas sem duplicação. A Armadura é o total inicial com a contribuição de Vigor já incluída; para transportar o modificador da classe, descontar sua parcela de Vigor antes de adicionar o bônus direto de Armadura. Exemplo: Guardião tem delta total de +6 Armadura e +3 Vigor; o delta direto é +5,4, somado aos +0,6 derivados de Vigor uma única vez. Preservar frações internas. Os números foram aceitos pelo usuário, mas não testados em runs.
+
+| Classe | Força | Poder | Vigor | Vontade | Armadura | Soma | Vida | Energia |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Aventureiro | 11 | 11 | 11 | 11 | 11 | 55 | 110 | 110 |
+| Guardião | 9 | 9 | 13 | 7 | 16 | 54 | 130 | 70 |
+| Berserker | 12 | 12 | 8 | 8 | 7 | 47 | 80 | 80 |
+| Curandeiro | 9 | 11 | 10 | 11 | 6 | 47 | 100 | 110 |
+| Ferreiro | 10 | 10 | 9 | 10 | 8 | 47 | 90 | 100 |
+| Estudioso | 9 | 10 | 9 | 12 | 7 | 47 | 90 | 120 |
+| Monge | 9 | 9 | 12 | 8 | 6 | 44 | 120 | 80 |
+| Acumulador | 8 | 11 | 9 | 10 | 7 | 45 | 90 | 100 |
+| Elementalista | 9 | 11 | 10 | 10 | 5 | 45 | 100 | 100 |
+| Alquimista | 6 | 12 | 10 | 10 | 8 | 46 | 100 | 100 |
+
+### Benefícios e custos aceitos
+
+- **Aventureiro:** +1 nos quatro atributos e +1 no total de Armadura, sem penalidade, passiva exclusiva ou habilidade inicial. Vantagem concentrada no início/generalismo, não adicionar outro sistema racial ou de classe por falta de habilidade fixa.
+- **Guardião:** +3 Vigor, +6 Armadura total; −1 Força, −1 Poder e −3 Vontade. Sem habilidade inicial; não acrescentar outra passiva defensiva ou bônus de Vida além do derivado da tabela.
+- **Berserker:** +2 Força/+2 Poder; −2 Vigor/−2 Vontade/−3 Armadura. Frenesi até +50% sobre dano, com reserva racial apropriada; sem habilidade inicial.
+- **Curandeiro:** +1 Poder/+1 Vontade; −1 Força/−4 Armadura. Dobro de recuperação de Vida de habilidades, sem multiplicar regeneração; Cura inicial.
+- **Ferreiro:** −1 Vigor/−2 Armadura; vantagem apenas da reforja já definida, sem habilidade inicial ou bônus extra de fabricação.
+- **Estudioso:** +2 Vontade; −1 Força/−1 Vigor/−3 Armadura. Sexto slot com regras comuns, sem conceder habilidade inicial ou cópias de recarga independente.
+- **Monge:** +2 Vigor; −1 Força/−1 Poder/−2 Vontade/−4 Armadura. Fluxo de compromisso/recuperação e quatro segundos como definido; sem habilidade inicial. O custo maior financia a passiva durante a run.
+- **Acumulador:** +1 Poder; −2 Força/−1 Vigor/−3 Armadura. Repetições equipadas +20% potência ou −20 pontos percentuais de recarga conforme categoria da Frente 2; sem habilidade inicial. Bônus não eleva Poder real ou evolução 50.
+- **Elementalista:** +1 Poder; −1 Força/−5 Armadura. Resistências elementais de equipamentos dobradas, negativos raciais neutralizados e piso final zero sob debuff, teto 75; sem resistência fixa adicional ou habilidade inicial obrigatória.
+- **Alquimista:** +2 Poder e resistência a veneno +30; −4 Força/−2 Armadura. Frasco inicial e veneno em três níveis, 5% Poder por nível/pulso com variação ±30%, dois segundos renováveis e pulso de 0,5s preservado. Básico sem redução percentual adicional; não adicionar bônus anterior de duração de poções.
+
+### Descrições curtas das classes — aceitas pelo usuário
+
+No mesmo padrão das raças: essência/passiva, sem repetir os atributos e resistências já mostrados no painel. Textos aceitos pelo usuário em 02/12/2026, com a correção explícita de resistências elementais no Elementalista. Não declarar conteúdo já exibido pelo jogo.
+
+| Classe | Descrição |
+| --- | --- |
+| Aventureiro | Versátil, começa preparado para qualquer estilo de combate. |
+| Guardião | Uma muralha preparada para suportar combates prolongados. |
+| Berserker | Quanto mais perto da morte, mais dano causa, até 50% adicional. |
+| Curandeiro | Recebe o dobro da cura de habilidades. Começa com Cura. |
+| Ferreiro | Sacrifica equipamentos para ressortear um atributo extra de outro item. |
+| Estudioso | Pode equipar uma sexta habilidade. |
+| Monge | Adia dano por até 4s. Recuperação elimina primeiro o dano pendente. |
+| Acumulador | Cada repetição nos equipamentos concede +20% de potência ou −20% de recarga à habilidade, conforme a categoria. |
+| Elementalista | Dobra as resistências elementais dos equipamentos. Suas resistências elementais nunca ficam negativas. |
+| Alquimista | Ataques básicos aplicam veneno acumulável em até 3 níveis. Começa com Frasco Venenoso. |
+
+## Pool e ritmo dos inimigos
+
+Plano detalhado dos cinquenta andares em [docs/inimigos/FAMILIAS_E_TIPOS.md](docs/inimigos/FAMILIAS_E_TIPOS.md). Fonte mais atual é o arquivo na Principal; cópias foram distribuídas hoje. São seis famílias/24 tipos; todos apresentados até o 40 e recombinados em 41–50. Linhas elegíveis de dois a quatro tipos, referência atual 8–15 comuns e um chefe opcional; nenhuma mudança de spawn aplicada.
+
+Reservas de estreia de um ou dois exemplares, pesos 60/40, 50/30/20 ou 40/30/20/10 e alternância de predominância por seed são hipóteses documentadas. Pesos finais, proteção da estreia contra chefe e distribuição espacial aguardam atributos/comportamentos. Não há chefe obrigatório, história ou requisito de limpar o andar para descer.
+
+Direção de ritmo: inimigo simples tardio por volta de 5–8 básicos para uma build adequada; resistente 9–12 como hipótese a testar. Habilidades/sinergias podem acelerar; tank pode demorar. Crescimento também pelo perigo e combinação dos encontros. Não usar somente HP ou regeneração para criar dificuldade. A arte elemental não implica efeitos já implementados.
+
+## Vontade e habilidades — entrega registrada e conciliação, 02/12/2026
+
+O usuário pediu deixar tudo anotado e conferir Vontade/habilidades. A Frente 2 concluiu o planejamento aprovado, sem implementação. Original: `C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/PLANO_HABILIDADES.md`. Cópia integral desta revisão: [HABILIDADES_FRENTE2_20261202.md](docs/planejamento/HABILIDADES_FRENTE2_20261202.md). Ler esse documento completo para efeitos, categorias, evolução, custos e recargas. A cópia é um snapshot; consultar origem/status para atualizações posteriores. Não altera arquivos de origem, código ou autorização de implementação.
+
+### Regra de Vontade recebida
+
+`recarga após Vontade = recarga base × 100 / (100 + max(0, Vontade efetiva − 10))`
+
+Vale nas duas categorias. Vontade 10 mantém a base, abaixo de 10 não há penalidade adicional; valores maiores continuam reduzindo com retorno decrescente e sem o teto de recarga antes sugerido. Para base 12s: Vontade 10 → 12s; 60 → 8s; 100 → aproximadamente 6,32s. Frações internas preservadas. Vontade também aumenta reserva/regeneração de Energia conforme a curva comum; seu teto de taxa de regeneração não é teto desta redução de recarga.
+
+### Conteúdo da entrega
+
+- Dez habilidades futuras ativas: Golpe Duplo/Triplo, Ataque Circular, Sopro de Fogo, Corrente Elétrica, Frasco Venenoso, Prisão de Gelo, Gancho de Guerra, Pele de Ferro, Isca Ilusória e Cura.
+- Categoria Poder na origem: Duplo, Circular, Sopro, Frasco, Gelo e Corrente. Utilidade: Gancho, Pele, Isca e Cura. O nome do primeiro grupo corresponde a Potência aqui e deve ser padronizado distinguindo categoria do atributo. A divergência específica de Cura está aberta abaixo.
+- Custos/recargas base, na mesma ordem da lista: 12/4s; 25/4s; 18/6s; 25/8s; 25/12s; 20/8s; 15/6s; 25/12s; 20/12s; 20/10s. Valores completos e efeitos normal/evoluído no documento da entrega.
+- Poder 50 libera evolução automática; normal/evoluída têm mesmos custos e recargas. Duplo vira Triplo, Circular usa número de alvos atingidos, Sopro ganha alcance/dano, Gelo evoluído perde 1s por golpe, Pele subtrai dano físico depois da Armadura e Cura evoluída melhora regeneração natural por tempo. Esses são resumos; não implementar sem ler a definição integral.
+- Orbes Sentinelas: preservadas em código/arte, mas aprovadas na origem para desativação no futuro conjunto, em revisão. O código atual ainda possui onze habilidades. Não apagar referências legadas ou rerrolar itens nesta tarefa documental.
+- Rascunhos anteriores de evolução em ATRIBUTOS_E_TEMPO.md, inclusive Gelo/Circular/Cura/Orbes, são históricos e foram superados pela entrega posterior. Não misturar versões por conveniência.
+
+### Divergências e decisões técnicas antes de implementar
+
+1. **Categoria de Cura:** aqui o usuário colocou cura junto de dano em Potência; a Frente 2 registra aprovação de Cura em Utilidade. Isso muda o benefício do Acumulador: potência de cura versus recarga. As duas decisões estão preservadas para o usuário conciliar. Não escolher uma por conta própria nem dar ambos os bônus. A tabela da origem é registro da origem, não resolução do conflito.
+2. **Composição da recarga:** origem propõe Vontade, fator do Acumulador e fator racial 0,90, com piso final de 0,5s. Fórmula de Vontade está aprovada; piso, ordem final e instante de fixar recarga continuam pendências técnicas. Não transformar redução de 100% em infinitas chamadas simultâneas.
+3. **Amostragem:** evolução fixa na ativação está alinhada. Definir quando guardar Poder e demais modificadores, incluindo Fúria/títulos, efeitos persistentes e troca de equipamento, sem reset gratuito de recarga. Recomendações antigas do assistente não viram regras aprovadas automaticamente.
+4. **Gelo/Gancho/poças:** contar evento de golpe sem contar cada componente elemental como golpe adicional; fechar estilhaçamento/reaplicação/morte, destino/obstáculo/interrupção do puxão e prioridade de potência de poças sobrepostas, mantendo ausência de soma e prazo individual por alvo.
+5. **Cura evoluída:** conciliar fator de regeneração com Vampiro/Curandeiro/Monge/Fantasma; não converter recuperação de Vida em Energia no Fantasma, nem multiplicar regeneração pelo bônus de cura imediata sem regra. Planejar referências legadas de Orbes e acesso inicial a habilidade útil para Poder.
+6. **Estado real:** nenhuma simulação de runs ou integração de código executada nesta consolidação. Antes de implementar, apresentar divergências/lacunas e seguir autorização própria. Os itens/monstros ainda precisam de seu planejamento e equilíbrio.
+
+## Habilidades, itens e demais pendências
+
+- Poder 50: evolução automática fixa por habilidade, valor total com itens, sem gastar pontos/ramificações nesta versão simples. Próximos usos retornam ao normal se cair abaixo; efeito já lançado mantém versão da ativação. Potência segue crescendo além de 50. Onze ideias de evolução em ATRIBUTOS_E_TEMPO.md são rascunhos; detalhes foram adiados até o equilíbrio após raças/classes.
+- Planejar custo, cadência, potência por Poder e acesso inicial antes de implementar. Não fazer migração cega de Intelecto ou transformar todo bônus de potência em atributo Poder real.
+- Incendiar e Corrosão são ideias anteriores: Corrosão foi descrita como −50% regeneração e −10% Força. Duração, custo, acúmulo e implementação não fechados.
+- Monstros: definir perfis/elementos/habilidades, curva de dano/defesa/regen e diferenças dentro do pool após bases do herói. Modelo compartilhado de atributos não exige que todas as criaturas tenham a mesma resistência relativa.
+- Equipamentos: revisar por último crescimento, raridade, extras, oferta de habilidades e loot contra progressão de explorador e jogador que desce cedo. Não corrigir uma curva impossível de monstros só inflando itens.
+- Além do 50: reutilizar biblioteca sem reset de dificuldade; não há fórmula de equilíbrio infinito aprovada. Aplicativo é possibilidade posterior, sem plataforma escolhida.
+
+## Estados e limitações
+
+Aceito como planejamento: direção dos atributos, Armadura por Vigor de 1/5 sem duplicar tabela inicial, marco 50 Poder, teto 75%, última rodada numérica racial, textos raciais e fluxos fechados; balanceamento numérico revisado das dez classes, benefícios/custos e parâmetros de passivas acima. Os dez textos curtos de classe foram aceitos pelo usuário, com a precisão de resistências elementais no Elementalista. Restam alinhamento com categorias/recarga da Frente 2, detalhes de evoluções, pesos do pool e curvas de monstros/itens. Implementado é o que consta nos status/revisões e nos arquivos, não esta tabela futura. Nenhuma implementação foi autorizada pelo registro desta tabela. Frente 3 segue as etapas visuais aprovadas na origem.
+
+Código e arte não foram sincronizados nesta operação documental. Sem commit/push, tarefa delegada, subagente, controle do PC ou mensagens automáticas. Antes de distribuir implementação, conferir dependências e solicitar escopo próprio, preservando as regras de aprovação e integração do projeto.
+
+
+## Implementação funcional das origens — autorização de 02/12/2026
+
+Usuário resolveu a divergência: **Cura é Potência**, inclusive para Acumulador. Esta decisão posterior substitui somente essa categoria no snapshot de habilidades da Frente 2, preservado como histórico. Escopo confirmado: implementar dez raças/dez classes, tabelas e passivas aceitas, Poder/Vigor/Vontade e slots, usando visuais existentes de Humano para as raças sem arte e Aventureiro para as classes sem arte. Estado **APLICADO E VALIDADO LOCALMENTE** na Principal/master; outras worktrees não foram editadas ou integradas. Frente 3 continua produzindo sprites em seu próprio escopo; Frente 2 trabalha o pool.
+
+As regras ficam em `character-rules.js`; `characterAppearance()` em `gameplay-art.js` resolve apenas aparência. IDs novos: robot, anomaly, snowman; scholar, monk, accumulator. Dragão preserva ID draconic. Reforja e relógio contínuo preservados. Cura/Fantasma, Monge/recursos comprometidos e camada de neve usam recuperação e recebimento centralizados. Categorias atuais: Potência para dano/Cura; Utilidade para Gancho/Pele/Isca, sem dupla aplicação. Orbes continuam no código atual, tratadas como Potência, até a revisão própria das habilidades. Piso operacional de recarga adotado de 0,5s para evitar lançamentos simultâneos quando as repetições eliminarem a recarga; demais fatores multiplicados antes do piso. Evoluções de 50 Poder, novos custos/efeitos das dez habilidades e pool1–50 **não fazem parte desta implementação**.
+
+Bateria de32suítes locais aprovada, incluindo100combinações,4.000poses e3.000pares com títulos; aparência/layout nativo bloqueados porque o navegador interno informou indisponibilidade nesta conversa. Não autoriza navegador externo ou controle do PC. Sem commit/push; não considerar teste local como balanceamento de runs comprovado. Consultar STATUS_FRENTE.md e revisão para fechamento e evidências.

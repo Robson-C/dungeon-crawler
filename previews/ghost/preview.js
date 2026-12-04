@@ -7,31 +7,9 @@ const ghostPreviewIds=["ghost","ghost-sword","armor","ghost-knight"];
 const ghostPreviewDirections=[0,Math.PI/4,Math.PI/2,3*Math.PI/4,Math.PI,-3*Math.PI/4,-Math.PI/2,-Math.PI/4];
 const ghostPreviewDirectionNames=["Direita","Baixo/direita","Baixo","Baixo/esquerda","Esquerda","Cima/esquerda","Cima","Cima/direita"];
 const ghostPreviewNames=["Fantasma simples","Fantasma com espada","Armadura possuída atual","Cavaleiro espectral"];
-const ghostKnightFlameImage=new Image();
-ghostKnightFlameImage.src=ghostArtData["ghost-knight"].image;
-// Upper-atlas cuts, above the helmet, measured on each of the five views.
-const ghostKnightFlameCuts=[75,65,65,61,65];
-
+// Flame rendering is shared with live gameplay after pool activation.
 function drawGhostPreviewEnemy(context,target,time){
-  if(target.type!=="ghost-knight"||target.moving||target.state==="windup"||target.state==="recovery")
-    return ghostPreviewArt.enemy(context,target,time);
-  const definition=ghostArtData["ghost-knight"],view=ghostPreviewArt.enemyView(target.lookDirection??target.direction);
-  const idle=definition.frames[view.row*8],cut=ghostKnightFlameCuts[view.row],scale=definition.height/definition.referenceHeight;
-  const bob=ghostPreviewArt.enemyIdleBob(target,time);
-  // Keep the complete idle figure, then fade the changing flame into its base.
-  // A soft overlap avoids a visible horizontal seam through the helmet.
-  const drawn=ghostPreviewArt.enemy(context,target,time);
-  if(!drawn||!ghostKnightFlameImage.complete||!ghostKnightFlameImage.naturalWidth)return drawn;
-  const fire=definition.frames[view.row*8+Math.floor(time/140)%5];
-  context.save();context.translate(target.x,target.y+bob);context.scale(view.facing,1);
-  const feather=14,solid=cut-feather;
-  context.drawImage(ghostKnightFlameImage,fire.x,fire.y,192,solid,-idle.anchorX*scale,-idle.ground*scale,192*scale,solid*scale);
-  for(let band=0;band<feather;band++){
-    context.globalAlpha=(feather-band)/(feather+1);
-    context.drawImage(ghostKnightFlameImage,fire.x,fire.y+solid+band,192,1,
-      -idle.anchorX*scale,(solid+band-idle.ground)*scale,192*scale,scale);
-  }
-  context.restore();return true;
+  return ghostPreviewArt.enemy(context,target,time);
 }
 
 function ghostPreviewState(time,mode="cycle"){

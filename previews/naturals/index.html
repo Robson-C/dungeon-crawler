@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <base href="../../">
+  <title>Chaos Crawl — animações dos Naturais</title>
+  <style>
+    @font-face{font-family:Lora;src:url('assets/fonts/lora-variable.ttf')}
+    *{box-sizing:border-box}body{margin:0;padding:24px;background:#101b20;color:#ead7b7;font-family:Lora,Georgia,serif}
+    main{max-width:1400px;margin:auto}h1{margin:0 0 8px;font-size:26px}p{color:#afc2c7;margin:8px 0 20px}
+    .controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+    button,select{font:inherit;color:#ead7b7;background:#293b41;border:1px solid #667677;padding:9px 14px;cursor:pointer}
+    button:hover,select:hover{background:#354c53}button:focus-visible,select:focus-visible{outline:2px solid #e9b970;outline-offset:3px}
+    label{display:flex;align-items:center;gap:8px}canvas{display:block;width:100%;height:auto;background:#17272c}
+    #preview-status{min-height:1.5em}a{color:#edc887}
+  </style>
+  <script src="items.js" defer></script>
+  <script src="enemy-art-data.js" defer></script>
+  <script src="natural-art-data.js" defer></script>
+  <script src="gameplay-art.js" defer></script>
+  <script src="previews/naturals/preview.js" defer></script>
+</head>
+<body><main>
+  <h1>Chaos Crawl — Naturais</h1>
+  <p>Três Naturais em avaliação: Cogumelo, Planta carnívora e Ent. Sem novos atributos ou aparição nos andares.</p>
+  <div class="controls">
+    <button id="preview-pause" type="button">Pausar</button>
+    <button id="preview-step" type="button">Próximo quadro</button>
+    <label>Sequência <select id="preview-mode"><option value="cycle">Ciclo completo</option><option value="run">Caminhada</option><option value="attack">Golpe</option><option value="idle">Repouso</option></select></label>
+    <label>Velocidade <select id="preview-speed"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option></select></label>
+    <a href="index.html">Abrir o jogo</a>
+  </div>
+  <p id="preview-status" role="status">Carregando as artes…</p>
+  <canvas id="natural-preview" width="1440" height="740" aria-label="Três Naturais nas oito direções"></canvas>
+</main></body>
+</html>

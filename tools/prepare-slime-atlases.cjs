@@ -3,10 +3,10 @@ const fs=require("node:fs"),path=require("node:path");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
 const types=[
-  ["slime-blue","Slime azul"],
-  ["slime-fire","Slime de fogo"],
-  ["slime-ice","Slime de gelo"],
-  ["slime-lightning","Slime de raio"]
+  ["slime-blue","Slime Límpido"],
+  ["slime-fire","Slime Incandescente"],
+  ["slime-ice","Slime Glacial"],
+  ["slime-lightning","Slime Relâmpago"]
 ];
 
 async function main(){

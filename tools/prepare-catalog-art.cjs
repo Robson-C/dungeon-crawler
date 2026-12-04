@@ -79,13 +79,12 @@ async function main() {
   }
   for(const item of catalog)await sharp(path.join(root,item.icon)).trim({background:"#00000000"})
     .webp({quality:96}).toFile(path.join(dest,"detail-"+item.id+".webp"));
-  for(const [index,id]of ["fire","ice","chain","poison","double","decoy"].entries()){
-    const canvas=raster.createCanvas(290,200),ctx=canvas.getContext("2d");
-    ctx.drawImage(skills,[122,465,808][index%3],[246,537][Math.floor(index/3)],290,200,0,0,290,200);
-    fs.writeFileSync(path.join(dest,"skill-"+id+".png"),canvas.toBuffer("image/png"));
-  }
+  // Skill pictures come from clean originals, never from a UI mockup with labels.
+  await require("./prepare-catalog-skill-illustrations.cjs")();
   const names={skeleton:"esqueleto-sem-cabeca",slime:"gosma",rat:"rato",beetle:"carapaca",armor:"armadura-possuida"};
-  for(const [id,name]of Object.entries(names)) await sharp(path.join(root,"assets/enemies/concepts",name+".png"))
+  const approvedPortraits=JSON.parse(fs.readFileSync(path.join(root,"assets/catalog/portrait-illustrations.json"),"utf8"));
+  // Dedicated approved portraits are rebuilt by prepare-pool-catalog, never by legacy concepts.
+  for(const [id,name]of Object.entries(names).filter(([id])=>!approvedPortraits.some(entry=>entry.id===id))) await sharp(path.join(root,"assets/enemies/concepts",name+".png"))
     .trim({background:"#00000000"}).resize({width:600,height:640,fit:"inside",withoutEnlargement:true})
     .webp({quality:96}).toFile(path.join(dest,"enemy-"+id+".webp"));
   await require("./prepare-catalog-items.cjs")();

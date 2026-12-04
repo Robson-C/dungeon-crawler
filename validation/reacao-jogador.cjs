@@ -62,13 +62,13 @@ async function main() {
     preserved.push(kind);
   }
 
-  // Damage while aiming neither interrupts the aim nor leaves a delayed retaliation.
+  // Aiming is an interface state, not a partial pause of automatic defense.
   fresh();equipAbility("fire");run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});
   assert(run("abilities.isAiming()"));hit();assert.equal(run("player.health"),86.5);
-  assert(run("abilities.isAiming()"));assert.equal(run("playerOrder"),null);
+  assert(run("abilities.isAiming()"));assert(reaction());
+  const aimingReaction=run("playerOrder");
   window.dispatch("keydown",{code:"Escape"});run("floor.enemies[0].remaining=1000;frame(0);frame(50)");
-  assert(!run("abilities.isAiming()"));assert.equal(run("playerOrder"),null);assert.equal(run("swing"),null);
-  hit();assert(reaction(),"A fresh hit after aim closes can trigger a new reaction");
+  assert(!run("abilities.isAiming()"));assert.equal(run("playerOrder"),aimingReaction);
 
   fresh();elements.get("open-inventory").dispatch("click");hit();
   assert(inventory.open);assert(reaction(),"Inventory leaves idle-hit retaliation active");
@@ -76,18 +76,16 @@ async function main() {
   assert(run("floor.enemies[0].health<100"),"Retaliation deals real damage with inventory open");
 
   let suppressed=0;
-  for(const state of ["level-up","picker","moved","hidden"]) {
+  for(const state of ["level-up","moved","hidden"]) {
     fresh();
     if(state==="level-up")elements.get("level-up").showModal();
-    if(state==="picker"){
-      equipAbility("fire");elements.get("ability-slots").children[0].dispatch("click");
-    }
     if(state==="moved")run("playerMoved=true");
     if(state==="hidden")run("game.hidden=true");
-    if(state==="picker")assert(run("abilities.isPicking()"));
     hit();assert.equal(run("playerOrder"),null,state+" prevents automatic selection");
     suppressed++;
   }
+  fresh();equipAbility("fire");elements.get("ability-slots").children[0].dispatch("click");
+  hit();assert(reaction(),"The skill picker leaves automatic retaliation active");assert(run("abilities.isPicking()"));
 
   fresh();hit();clickWorld(240,160);assert.equal(run("playerOrder.type"),"move","A user click overrides retaliation");
   fresh();hit();window.dispatch("keydown",{code:"Escape"});assert.equal(run("playerOrder"),null);
@@ -103,7 +101,7 @@ async function main() {
   fresh();hit();run("floor.enemies[0].health=1;floor.enemies[0].remaining=1000;frame(0);frame(200);frame(250)");
   assert.equal(run("floor.enemies[0].health"),0);assert.equal(run("playerOrder"),null,"A dead aggressor ends retaliation");
   console.log(JSON.stringify({result:"passed",attackStarts:starts,preservedOrders:preserved,suppressedStates:suppressed,
-    cases:"Idle hit, actual attacks, cooldown, movement/collection/target preserved, aim without deferred reaction, UI, overrides, simultaneous aggressors, armor, miss, death and target death",
+    cases:"Idle hit, actual attacks, cooldown, movement/collection/target preserved, live aim/picker, UI, overrides, simultaneous aggressors, armor, miss, death and target death",
     limitation:"Local DOM/events and actual combat loop; native browser interaction unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

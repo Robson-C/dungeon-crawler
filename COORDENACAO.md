@@ -1,3 +1,39 @@
+## Atribuição e fechamento racial — 02/12/2026
+
+> **Entrega consolidada de 04/12/2026 — publicação autorizada:** a candidata da Principal reúne regras10×10,15habilidades,75itens/25armas,pool24tipos/1–50 e artes completas já integradas. Inclui o último corte concluído F2-ICONES-PAGINACAO (ícones sem nome/card e paginação centralizada) e Goblin/Aventureiro da Frente3 com retrato conciliado. [Retomada em outro PC](CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](docs/frentes/README.md) e [status do envio](STATUS_FRENTE.md). Avisos anteriores de “não integrado/não publicado” são históricos; não descrevem novas pendências desta candidata. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam planejadas.
+
+> **Integração local de04/12/2026:** catálogo/correção de cantos/24retratos da Frente2 e Ferreiro/Estudioso/Monge/Acumulador humanos mais Goblin/Aventureiro da Frente3 aplicados à Principal. Quinze habilidades e regras10×10 atuais preservadas; catálogo agora usa8porpágina (duas páginas no filtro geral). Regras e localização na [matriz de estados](docs/referencia/ESTADO_DOS_SISTEMAS.md); sem sincronização reversa, commit ou push.
+
+> **Integração local de 03/12/2026:** importadas as entregas concluídas das Frentes 2 e 3: pool de 24 tipos/1–50, catálogo/retratos/nomes e seis humanos (incluindo Curandeiro Hierofante). Preservadas regras 10×10/Poder/passivas/reforja/relógio/baús. Perfis novos base 1 e fallback legado após 50 são provisórios. Sem commit/push ou sincronização reversa. A matriz de estados da referência e o fechamento da integração prevalecem sobre fotografias anteriores de “não integrado” ou “Curandeiro apenas prévia”.
+
+## Fotografia anterior à integração — 03/12/2026
+
+[Estado dos sistemas e integrações](docs/referencia/ESTADO_DOS_SISTEMAS.md) centraliza funcionalidade por cópia; [DOCUMENTACAO.md](DOCUMENTACAO.md) centraliza regras/interações. Fonte de planejamento permanece PLANEJAMENTO_COMPARTILHADO.md da Principal. Consultar os três status pelos caminhos abaixo antes de depender de uma entrega.
+
+Principal/master e Frentes2/3 estão no HEAD6ecff3d, **mas com alterações locais diferentes**. Principal executa10×10/Poder/passivas/reforja/relógio/baús corrigidos; Frentes2/3 ainda usam regras7×7 e não receberam essas alterações. Frente2 liga pool24tipos/1–50 em tarefa em andamento. Frente3 concluiu cinco novas aparências humanas e corrida lateral de duas, e entregou prévias de Curandeiro; nenhuma foi integrada. GitHub master confirmado em6ecff3d; produção hospedada não conferida.
+
+As regras de isolamento, consulta e integração abaixo permanecem válidas. Tabelas/afirmações antigas de igualdade de código ou estado “sem trabalho pendente” são registros datados; não são a fotografia atual. Esta consolidação modifica somente documentação própria, não copia código nem envia mensagens às conversas.
+
+O usuário indicou Frente 3 para refazer sprites e cuidar das raças, começando pela etapa visual. A Principal consolidou na fonte central PLANEJAMENTO_COMPARTILHADO.md as regras finais e orientações de implementação, sem executar as mecânicas nem alterar a origem. Ler a seção Fechamento racial e orientação de implementação antes de trabalho racial. Não usar cópias antigas das Frentes 2/3 como regras atuais: elas continuam snapshots e apontam para a fonte central.
+
+A consulta inicial do STATUS_FRENTE.md da Frente 3 registrava prévias estáticas do Humano entregues. Durante a conferência, a origem registrou escolha A Explorador e início autorizado do atlas somente Humano/Aventureiro, em andamento; não atesta atlas completo ou passivas implementadas. Não foram enviadas mensagens/tarefas à conversa nem substituído seu status. Cada frente continua seguindo seu escopo aprovado e registrando avanços. A fórmula comum de recarga por Vontade fica para habilidades. Planejamento racial inicial e funcionamento estão fechados nesta rodada, sem declarar equilíbrio perfeito ou implementação concluída.
+
+## Referência vigente — planejamento e acompanhamento, 02/12/2026
+
+Ler primeiro a fonte central: C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/PLANEJAMENTO_COMPARTILHADO.md. Este cabeçalho prevalece sobre mapas/históricos abaixo. O plano local é snapshot desta data; consultar a fonte central antes de cada tarefa.
+
+| Frente | Branch | Status vivo para consulta |
+| --- | --- | --- |
+| Principal | master | C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/STATUS_FRENTE.md |
+| Frente 2 | codex/chaos-frente-2 | C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md |
+| Frente 3 | codex/chaos-frente-3 | C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/STATUS_FRENTE.md |
+
+As três cópias compartilham planejamento e devem consultar os três status; cada uma atualiza apenas seu próprio registro ao trabalhar. Não há notificação ou sincronização automática. Concluído na origem, validado localmente, integrado e publicado são estados distintos. O usuário ainda distribuirá os serviços; este registro não atribui implementação.
+
+Nesta operação apenas documentos foram atualizados. Código base em 6ecff3d nas três branches; reforja, relógio contínuo e Naturais são mudanças locais adicionais somente na Principal. Não assumir cópias jogáveis iguais. Publicação e integração de código continuam por pedido próprio.
+
+## Histórico anterior de coordenação
+
 # Chaos Crawl — três conversas, um projeto
 
 Atualização vigente de 30/11/2026: o usuário determinou manter a Principal na branch `master`, nesta mesma worktree. Frentes 2 e 3 permanecem em `codex/chaos-frente-2` e `codex/chaos-frente-3`. A recuperação das integrações após a troca externa de branch está autorizada; o stash do GitHub Desktop e os backups devem permanecer preservados. Essa escolha de branch não autoriza publicação automática. O fechamento e os manifests da integração prevalecem sobre as tabelas históricas abaixo.
@@ -508,3 +544,29 @@ Dezenove suítes locais aprovadas, 99 scripts com sintaxe válida, 483 assets an
 ## Integração vigente da Principal — 30/11/2026
 
 Frentes 3 e 2 importadas e validadas localmente na Principal, branch master por determinação do usuário, sem commit ou push. Origens preservadas nas respectivas worktrees e branches. Sessenta suítes do conjunto aprovadas; conferência nativa pendente. Próximas importações usam os snapshots por frente indicados em `git rev-parse --git-path codex-integration-baselines.json`. Não reaplicar os stashes históricos nem o stash de recuperação como conteúdo novo. Detalhes, autorizações, evidências e reversão na revisão operacional e em final-verification.json da recuperação.
+
+
+## Base vigente nas três conversas — 01/12/2026
+
+Sincronização proposta e confirmada pelo usuário com sincronize: Principal/master, Frente 2/codex/chaos-frente-2 e Frente 3/codex/chaos-frente-3 usam agora 6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c. Os registros desta seção prevalecem sobre as tabelas históricas. Dez suítes locais e a sintaxe de 144 scripts por frente foram aprovadas. As duas branches avançaram por fast-forward e o conteúdo foi comparado integralmente, preservando backups/stashes das mudanças já integradas. Não reaplicar esses stashes como conteúdo novo. Não houve conteúdo novo, novo commit ou push.
+
+A base para futuras integrações é o snapshot por frente indicado no registro central C:\Users\robson.colaco\Downloads\CODEX\Hack Slash\dungeon-crawler\.git\worktrees\dungeon-crawler\codex-integration-baselines.json. Esse caminho pertence ao Git privado da Principal; executar git rev-parse --git-path a partir de outra worktree resolve outro diretório privado. A revisão operacional registra os caminhos, stashes, evidências e reversão. Cada conversa continua trabalhando na própria pasta e a Principal centraliza importações/publicação quando solicitadas.
+
+
+## Principal — reforja do Ferreiro, 01/12/2026
+
+Implementada e validada localmente somente na Principal/master, por aprovação explícita. Dados por extra, sacrifício reservado da mochila, confirmação Reforjar, drop antes do clique e cancelamento sem consumo. Onze suítes locais aprovadas; visual nativo pendente pela falha do navegador interno. Frentes 2/3 permanecem na base sincronizada de 6ecff3d e não receberam esta implementação. Registro completo, backup e evidências na revisão operacional. Sem commit ou push.
+
+
+## Principal — única pausa no nível, 01/12/2026
+
+Regra aprovada e aplicada apenas na Principal/master: tentativa ativa continua em segundo plano e nos menus internos; somente distribuir atributos ao subir de nível pausa. Relógio compartilhado, compensação sem duplicar, ordens e ataques preservados, baús/coleta vivos e reforja preservada. Trinta e uma suítes locais aprovadas; comportamento do agendador nativo não medido. Evidências e reversão na revisão operacional. Frentes 2/3 não receberam esta alteração nesta tarefa. Sem commit ou push.
+
+## Principal — artes e animações dos Naturais, 01/12/2026
+
+Escopo próprio proposto e confirmado: Cogumelo, Planta carnívora e Ent, com sprites transparentes, repouso/caminhada/golpe em oito direções e prévia isolada. Aplicados somente na Principal, sem ativar os tipos nas partidas ou definir atributos/efeitos/distribuição. São 120 quadros novos e agora 24 tipos com arte/animações preparadas; dezenove permanecem candidatos. Prévia em previews/naturals/index.html. Duas suítes locais aprovadas (natural-animacoes e familias-tipos); conferência de HTML nativo pendente. Reforja, simulação contínua, arte existente e outras worktrees preservadas. Evidências e reversão na revisão operacional; sem commit ou push. Não sobrescrever a tarefa equivalente de outra frente: em futura integração, comparar os arquivos e confirmar qualquer conflito de intenção.
+
+
+## Origem funcional na Principal — 02/12/2026
+
+Usuário autorizou implementar dez raças/classes com Humano e roupa Aventureiro como fallback onde não houver arte. Principal trabalha somente em sua worktree/master, preservando a arte existente; Frente 3 continua sprites e Frente 2 pool em seus escopos próprios. Nenhuma integração ou envio foi feito nesta tarefa. Dados/passivas em character-rules.js; seleção de aparência em characterAppearance de gameplay-art.js. Ao incorporar arte, retirar o fallback correspondente e atualizar atlas/âncoras/retratos sem duplicar identidade de gameplay; não criar nova raça/classe por causa do visual. Consultar status mais recente e plano central: Cura foi resolvida como Potência. Não importar alterações desta etapa por cópia de arquivo sobre trabalho em andamento; integração permanece explícita e conflitos exigem decisão do usuário.

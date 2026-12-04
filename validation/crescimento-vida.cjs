@@ -7,18 +7,18 @@ async function main(){
   let statCases=0;
   for(const type of run("Object.keys(enemyBaseAttributes)"))for(let level=1;level<=501;level++){
     const current=run(`enemyStatsAtLevel('${type}',${level})`),prior=run(`enemyStatsAtLevel('${type}',${Math.max(1,level-1)})`);
-    const family=run(`enemyBaseAttributes.${type}`);
+    const family=run(`enemyBaseAttributes['${type}']`);
     assert.equal(current.stamina,family.stamina+Math.floor(level/2));
     assert.equal(current.maxHealth,current.stamina*10);assert.equal(current.health,current.maxHealth);
     if(level>1)assert.equal(current.stamina-prior.stamina,level%2===0?1:0);
-    for(const stat of ["strength","armor","willpower","intellect"])assert.equal(current[stat],family[stat]+level-1);
+    for(const stat of ["strength","armor","willpower","power"])assert.equal(current[stat],family[stat]+level-1);
     for(const stat of ["fireResistance","iceResistance","poisonResistance","lightningResistance"])assert.equal(current[stat],family[stat]);
     assert.equal(current.maxEnergy,(family.willpower+level-1)*10);assert.equal(current.energy,current.maxEnergy);
     statCases++;
   }
   assert.equal(run("JSON.stringify(enemyBaseAttributes)"),base);
-  const variant=run("enemyStatsAtLevel('skeleton',50,{stamina:3,intellect:2,armor:1})");
-  assert.equal(variant.maxHealth,320);assert.equal(variant.armor,55);assert.equal(variant.intellect,53);
+  const variant=run("enemyStatsAtLevel('skeleton',50,{stamina:3,power:2,armor:1})");
+  assert.equal(variant.maxHealth,320);assert.equal(variant.armor,55);assert.equal(variant.power,53);
 
   // Numeric comparison: actual functions, exact PC, real generated gear and relative XP.
   // These are isolated offensive duels, not a claim that a hero survives a full run.
@@ -34,7 +34,7 @@ async function main(){
         bonuses.armor*.15+bonuses.stamina*.1+bonuses.willpower*.1;
     }
     function makeHero(level,power,equipped){
-      const magical=power==='intellect';
+      const magical=power==='power';
       const hero={...initialCharacterStats(magical?'draconic':'human',magical?'alchemist':'adventurer')};
       hero[power]+=level-1;hero.stamina+=level-1;
       const bonuses=emptyEquipmentBonuses();
@@ -56,17 +56,17 @@ async function main(){
           hits++;nextAttack+=basicAttackIntervalMs;}
         if(enemy.health<=0)break;
         if(loadout.magical&&time>=nextFire&&hero.energy>=fire.cost){hero.energy-=fire.cost;nextFire=time+fire.cooldown*1000;
-          damage(elementalDamageAfterResistance(hero.intellect*fire.factor,enemy.fireResistance));casts++;}
+          damage(elementalDamageAfterResistance(hero.power*fire.factor,enemy.fireResistance));casts++;}
         if(enemy.health<=0)break;
         if(loadout.magical&&time>=nextPoison&&hero.energy>=poison.cost){hero.energy-=poison.cost;nextPoison=time+poison.cooldown*1000;
-          for(let pc=1;pc<=poison.durationPC;pc++)pulses.push({at:time+350+pc*combatRules.pcMs,damage:hero.intellect*poison.factor});casts++;}
+          for(let pc=1;pc<=poison.durationPC;pc++)pulses.push({at:time+350+pc*combatRules.pcMs,damage:hero.power*poison.factor});casts++;}
         for(let i=pulses.length-1;i>=0;i--)if(time>=pulses[i].at){damage(elementalDamageAfterResistance(pulses[i].damage,enemy.poisonResistance));pulses.splice(i,1);}
         if(enemy.health<=0)break;
         if(time%combatRules.pcMs===0){regenerateActorResources(enemy,.05);regenerateActorResources(hero,.05);}
       }
       return {result:enemy.health<=0?'defeated':'timeout',seconds:Math.min(time,120000)/1000,hits,casts};
     }
-    for(const seed of [42,19061,90001])for(const power of ['strength','intellect']){
+    for(const seed of [42,19061,90001])for(const power of ['strength','power']){
       let randomState=seed>>>0,xp=0,level=1;
       const random=()=>{randomState=(Math.imul(randomState,1664525)+1013904223)>>>0;return randomState/4294967296;};
       const equipped={weapon:gameItems.shortSword};
@@ -76,10 +76,11 @@ async function main(){
         // Snapshot at entry; gear and XP come only from earlier fully explored floors.
         if(checkpoints.includes(depth)){
           const loadout=makeHero(level,power,equipped);
-          snapshots.push({seed,power,depth,heroLevel:level,strength:loadout.hero.strength,intellect:loadout.hero.intellect,
+          snapshots.push({seed,power,depth,heroLevel:level,strength:loadout.hero.strength,power:loadout.hero.power,
             maxHealth:loadout.hero.maxHealth,maxEnergy:loadout.hero.maxEnergy,
             gear:Object.values(equipped).map(item=>({id:item.id,category:item.category,level:item.level??null,rarity:item.rarity??null}))});
-          for(const type of Object.keys(enemyBaseAttributes)){
+          // Original five-profile comparison; the other 19 use provisional attributes.
+          for(const type of ['rat','skeleton','slime','beetle','armor']){
             const old=oldStats(type,depth),current=enemyStatsAtLevel(type,depth);
             rows.push({seed,power,depth,type,heroLevel:level,oldHealth:old.maxHealth,newHealth:current.maxHealth,
               oldRegen:+(old.maxHealth*healthRegenerationPerSecond(old.stamina)).toFixed(3),
@@ -117,7 +118,7 @@ async function main(){
   for(const depth of [1,5,15,30,50])for(const magical of [false,true]){
     run(`startRun();floor.tiles.fill(1);floor.chests=[];floor.drops=[];floor.stairs={left:800,right:832,top:800,bottom:832};
       Object.assign(player,{race:'draconic',characterClass:'alchemist',x:160,y:160,health:100000,maxHealth:100000,
-        strength:${12+depth-1},intellect:${11+depth-1},stamina:0,willpower:10,energy:100,maxEnergy:100});
+        strength:${12+depth-1},power:${11+depth-1},stamina:0,willpower:10,energy:100,maxEnergy:100});
       abilities.reset();floor.enemies=[{...enemySpawn,...enemyStatsAtLevel('skeleton',${depth}),type:'skeleton',x:176,y:160,state:'recovery',remaining:1000}];
       inventoryView.getEquipped('weapon').damage=scaleWeaponDamage(${depth});Math.random=()=>.5;gameTime=0;previous=null;regenerationElapsedMs=0;updateCamera();frame(0);`);
     inventory.close();clickWorld(176,150);

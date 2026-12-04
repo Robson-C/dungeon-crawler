@@ -1,0 +1,142 @@
+[
+  {
+    "id": "skeleton-skull",
+    "source": "assets/catalog/portrait-sources/skeleton-skull.png",
+    "sourceSha256": "31e7b9eef75e5627d63e1fd71d40318900545ee47363fe3c0ba30632575a1723",
+    "output": "assets/catalog/enemy-skeleton-skull.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "skeleton-worn-armor",
+    "source": "assets/catalog/portrait-sources/skeleton-worn-armor.png",
+    "sourceSha256": "4e25589be26f02ffcfa7ba14269ecd13cc46fc28d26cc6b792f7fee9f2f53560",
+    "output": "assets/catalog/enemy-skeleton-worn-armor.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "skeleton-full-armor",
+    "source": "assets/catalog/portrait-sources/skeleton-full-armor.png",
+    "sourceSha256": "2a5903635d87992ec4880121c15dac5574319c2e46dd53a3d101e356e61b5859",
+    "output": "assets/catalog/enemy-skeleton-full-armor.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "slime-blue",
+    "source": "assets/catalog/portrait-sources/slime-blue.png",
+    "sourceSha256": "b07c9c13116c46c0008287981267c6fc10433cc46424107a499fa5d32c485b28",
+    "output": "assets/catalog/enemy-slime-blue.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "slime-fire",
+    "source": "assets/catalog/portrait-sources/slime-fire.png",
+    "sourceSha256": "b6ce5b27e7141ab5d099f578ccf3718252254615cbdf38c406235d22eb065802",
+    "output": "assets/catalog/enemy-slime-fire.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "slime-ice",
+    "source": "assets/catalog/portrait-sources/slime-ice.png",
+    "sourceSha256": "a74973fb1c80fdcd2b8864953a21b5698886c7cf497fcadb7e9b68635bc006c1",
+    "output": "assets/catalog/enemy-slime-ice.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "slime-lightning",
+    "source": "assets/catalog/portrait-sources/slime-lightning.png",
+    "sourceSha256": "3b6485f2b38810cd791b3b7be2c91c97920765a8800940028cef2c21bbe8ea39",
+    "output": "assets/catalog/enemy-slime-lightning.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "scorpion",
+    "source": "assets/catalog/portrait-sources/scorpion.png",
+    "sourceSha256": "2d63d4fbfe50020b1ab8557fe7f1ba33e09dc1e3a4a1fea5ca3b917e85efcce7",
+    "output": "assets/catalog/enemy-scorpion.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "ghost",
+    "source": "assets/catalog/portrait-sources/ghost.png",
+    "sourceSha256": "b7ca658f1d38978dc6e922b5dbae4b314209802646960882d0f6ed9641a774b6",
+    "output": "assets/catalog/enemy-ghost.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "ghost-sword",
+    "source": "assets/catalog/portrait-sources/ghost-sword.png",
+    "sourceSha256": "004e9f832b6177deed57fe888c4ebb71ab84ada20f3115c2a48d719b6c035386",
+    "output": "assets/catalog/enemy-ghost-sword.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "ghost-knight",
+    "source": "assets/catalog/portrait-sources/ghost-knight.png",
+    "sourceSha256": "1b8c0f60e92dfcec1ed29dafb4f823e70d8e039065085124d5bc03245e93f5f0",
+    "output": "assets/catalog/enemy-ghost-knight.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "golem-clay",
+    "source": "assets/catalog/portrait-sources/golem-clay.png",
+    "sourceSha256": "8f4cf208d1cb5cdf083c03dd680fc8d59a7bdf556d2cad83aaba180b74f91184",
+    "output": "assets/catalog/enemy-golem-clay.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "golem-rock",
+    "source": "assets/catalog/portrait-sources/golem-rock.png",
+    "sourceSha256": "7f5efbcad03064c39ad6ed47a37ea016f113d2d6f070ed342678be3aada4f1a1",
+    "output": "assets/catalog/enemy-golem-rock.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "golem-magma",
+    "source": "assets/catalog/portrait-sources/golem-magma.png",
+    "sourceSha256": "7d38976adbc0af47448caf9866ea87fa829fbfc961c70e952e4e7d60bf5d20d9",
+    "output": "assets/catalog/enemy-golem-magma.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "golem-iron",
+    "source": "assets/catalog/portrait-sources/golem-iron.png",
+    "sourceSha256": "ae0fe4c0e7f954d3a4e47c62525e74373d634e7e0349142667d5c3089af376b9",
+    "output": "assets/catalog/enemy-golem-iron.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "gargoyle",
+    "source": "assets/catalog/portrait-sources/gargoyle.png",
+    "sourceSha256": "bfff4201ed20ea3f370ad532cc509e881fa60d5086c4ee4b98cc2aac62336aa6",
+    "output": "assets/catalog/enemy-gargoyle.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "mushroom",
+    "source": "assets/catalog/portrait-sources/mushroom.png",
+    "sourceSha256": "78b529ec56c288ba2dfe8719799542af4c50494bd7802799b1933e72ffbc9382",
+    "output": "assets/catalog/enemy-mushroom.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "carnivorous-plant",
+    "source": "assets/catalog/portrait-sources/carnivorous-plant.png",
+    "sourceSha256": "2028d838b30d5e4eafb5f9544c34780a2ff908f65894f14142fd318d6ef46f1b",
+    "output": "assets/catalog/enemy-carnivorous-plant.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "ent",
+    "source": "assets/catalog/portrait-sources/ent.png",
+    "sourceSha256": "cec90f3b5a01d4d0c6dcad9b25349093380b5de58f19d3417dddcc3c394d2a2a",
+    "output": "assets/catalog/enemy-ent.webp",
+    "pipeline": "approved-catalog-illustration"
+  },
+  {
+    "id": "slime",
+    "source": "assets/catalog/portrait-sources/slime.png",
+    "sourceSha256": "2411dc2f2f7c076ede6f72d935f9959060072616f77e84389eed5fe359f7baa1",
+    "output": "assets/catalog/enemy-slime.webp",
+    "pipeline": "approved-catalog-illustration"
+  }
+]

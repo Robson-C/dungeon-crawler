@@ -3,11 +3,11 @@ const fs=require("node:fs"),path=require("node:path");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
 const types=[
-  ["golem-clay","Golem de barro"],
-  ["golem-rock","Golem de rocha"],
-  ["golem-magma","Golem de magma"],
-  ["golem-iron","Golem de ferro"],
-  ["gargoyle","Gárgula"]
+  ["golem-clay","Golem de Argila"],
+  ["golem-rock","Colosso Rochoso"],
+  ["golem-magma","Colosso de Magma"],
+  ["golem-iron","Sentinela de Ferro"],
+  ["gargoyle","Gárgula Vigilante"]
 ];
 
 async function main(){

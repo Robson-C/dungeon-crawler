@@ -1,5 +1,7 @@
 # Slimes — animações e prévia offline
 
+> **Nomenclatura posterior — 03/12/2026:** Slime Límpido (`slime-blue`), Slime Venenoso (`slime`), Slime Incandescente (`slime-fire`), Slime Glacial (`slime-ice`) e Slime Relâmpago (`slime-lightning`). Os nomes internos de apresentação e preparadores foram alinhados; imagens/poses e os arquivos de animação anteriores não foram regenerados. As novas ilustrações do catálogo são independentes dos sprites; referências antigas de cor/elemento abaixo são histórico/descrição física.
+
 Escopo aprovado em 30/11/2026: quatro novas formas com repouso, deslocamento gelatinoso nas oito direções e ataque por avanço do corpo, preservando o verde atual. Fogo e eletricidade têm movimento visual; cristais acompanham a massa. Sem atributos, dano elemental ou distribuição nos andares.
 
 ## Avaliar

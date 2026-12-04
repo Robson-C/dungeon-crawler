@@ -1,0 +1,94 @@
+[
+  {
+    "id": "golem-rock",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5bad95b4-487c-49aa-9a5e-8d14a15de4c2.png",
+    "path": "assets/catalog/construct-illustrations-20261203/golem-rock.png",
+    "width": 1312,
+    "height": 1199,
+    "sourceSha256": "7f5efbcad03064c39ad6ed47a37ea016f113d2d6f070ed342678be3aada4f1a1",
+    "bounds": {
+      "left": 139,
+      "top": 114,
+      "right": 1173,
+      "bottom": 1093
+    },
+    "transparentPixels": 856027,
+    "partialAlphaPixels": 716770,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 139,
+      "top": 114,
+      "right": 138,
+      "bottom": 105
+    }
+  },
+  {
+    "id": "golem-magma",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-90ba3908-6507-4ac0-97b8-e503d969b3bd.png",
+    "path": "assets/catalog/construct-illustrations-20261203/golem-magma.png",
+    "width": 1312,
+    "height": 1199,
+    "sourceSha256": "7d38976adbc0af47448caf9866ea87fa829fbfc961c70e952e4e7d60bf5d20d9",
+    "bounds": {
+      "left": 134,
+      "top": 122,
+      "right": 1184,
+      "bottom": 1101
+    },
+    "transparentPixels": 851535,
+    "partialAlphaPixels": 721307,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 134,
+      "top": 122,
+      "right": 127,
+      "bottom": 97
+    }
+  },
+  {
+    "id": "golem-iron",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-e1dec7d7-659d-4b11-850b-a3bdd812085e.png",
+    "path": "assets/catalog/construct-illustrations-20261203/golem-iron.png",
+    "width": 1312,
+    "height": 1199,
+    "sourceSha256": "ae0fe4c0e7f954d3a4e47c62525e74373d634e7e0349142667d5c3089af376b9",
+    "bounds": {
+      "left": 108,
+      "top": 110,
+      "right": 1197,
+      "bottom": 1113
+    },
+    "transparentPixels": 797286,
+    "partialAlphaPixels": 775117,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 108,
+      "top": 110,
+      "right": 114,
+      "bottom": 85
+    }
+  },
+  {
+    "id": "gargoyle",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-70015d05-37d6-4202-bf19-06a489157fe3.png",
+    "path": "assets/catalog/construct-illustrations-20261203/gargoyle.png",
+    "width": 1374,
+    "height": 1145,
+    "sourceSha256": "bfff4201ed20ea3f370ad532cc509e881fa60d5086c4ee4b98cc2aac62336aa6",
+    "bounds": {
+      "left": 68,
+      "top": 33,
+      "right": 1306,
+      "bottom": 1065
+    },
+    "transparentPixels": 670839,
+    "partialAlphaPixels": 901693,
+    "edgeVisiblePixels": 0,
+    "margins": {
+      "left": 68,
+      "top": 33,
+      "right": 67,
+      "bottom": 79
+    }
+  }
+]

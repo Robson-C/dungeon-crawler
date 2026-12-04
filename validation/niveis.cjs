@@ -29,7 +29,7 @@ async function main() {
 
   fresh();
   const initialStrength = run("player.strength");
-  const initialIntellect = run("player.intellect");
+  const initialIntellect = run("player.power");
   assert.equal(run("player.level"), 1);
   assert.equal(run("player.xp"), 0);
   expectBar(0);
@@ -50,10 +50,10 @@ async function main() {
   assert.equal(run("levelUpPending"), 1);
   assert.equal(elements.get("level-up-points").textContent, "1");
   assert.equal(elements.get("level-up-strength-value").textContent, String(initialStrength + 1));
-  elements.get("level-up-intellect").dispatch("click");
+  elements.get("level-up-power").dispatch("click");
   assert.equal(run("player.level"), 2);
   assert.equal(run("player.strength"), initialStrength + 1);
-  assert.equal(run("player.intellect"), initialIntellect + 1);
+  assert.equal(run("player.power"), initialIntellect + 1);
   assert.equal(run("levelUpDialog.open"), false);
   assert.equal(elements.get("level-up-strength").disabled, true);
 
@@ -97,7 +97,7 @@ async function main() {
 
   fresh();
   const multipleInitialStrength = run("player.strength");
-  const multipleInitialIntellect = run("player.intellect");
+  const multipleInitialIntellect = run("player.power");
   run("player.xp=950");
   defeat(21);
   assert.equal(run("player.level"), 4);
@@ -106,17 +106,17 @@ async function main() {
   assert.equal(elements.get("level-up-points").textContent, "6");
   for (let level = 0; level < 3; level++) {
     elements.get("level-up-strength").dispatch("click");
-    elements.get("level-up-intellect").dispatch("click");
+    elements.get("level-up-power").dispatch("click");
   }
   assert.equal(run("levelUpDialog.open"), false);
   assert.equal(run("levelUpPending"), 0);
   assert.equal(run("player.strength"), multipleInitialStrength + 3);
-  assert.equal(run("player.intellect"), multipleInitialIntellect + 3);
+  assert.equal(run("player.power"), multipleInitialIntellect + 3);
 
-  fresh();const pooledIntellect=run("player.intellect");defeat(30);
+  fresh();const pooledIntellect=run("player.power");defeat(30);
   assert.equal(run("levelUpPending"),6);
-  for(let point=0;point<6;point++)elements.get("level-up-intellect").dispatch("click");
-  assert.equal(run("player.intellect"),pooledIntellect+6);
+  for(let point=0;point<6;point++)elements.get("level-up-power").dispatch("click");
+  assert.equal(run("player.power"),pooledIntellect+6);
   assert.equal(run("levelUpDialog.open"),false);
 
   // Apply the bonuses while injured and below full energy, without a frame tick.
@@ -142,7 +142,7 @@ async function main() {
   assert.equal(elements.get("energy-fill").style.transform, "scaleX(" + 57.75 / 110 + ")");
   run("regenerateResources(500)");
   assert(Math.abs(run("player.health") - (71.25+110*.05*.11**.2*.5)) < 1e-8);
-  assert(Math.abs(run("player.energy") - 58.96) < 1e-8);
+  assert(Math.abs(run("player.energy") - (57.75+110*.05*.11**.2*.5)) < 1e-8);
   defeat(10);
   elements.get("level-up-stamina").dispatch("click");
   elements.get("level-up-willpower").dispatch("click");
@@ -151,7 +151,7 @@ async function main() {
   assert.equal(run("player.maxHealth"), 120);
   assert.equal(run("player.maxEnergy"), 120);
   assert(Math.abs(run("player.health") - (81.25+110*.05*.11**.2*.5)) < 1e-8);
-  assert(Math.abs(run("player.energy") - 68.96) < 1e-8);
+  assert(Math.abs(run("player.energy") - (67.75+110*.05*.11**.2*.5)) < 1e-8);
   elements.get("reset").dispatch("click");
   assert.equal(run("player.stamina"), run("initialCharacterStats(player.race,player.characterClass).stamina"));
   assert.equal(run("player.willpower"), run("initialCharacterStats(player.race,player.characterClass).willpower"));
@@ -195,12 +195,12 @@ async function main() {
     for(const [stat,value]of Object.entries(own))assert.equal(elements.get(`level-up-${stat}-value`).textContent,String(value),stat+" excludes items");
   }
   equipFixture("ring",{stat:"strength",value:2},[
-    {stat:"strength",value:3},{stat:"stamina",value:2},{stat:"willpower",value:3},{stat:"intellect",value:4}
+    {stat:"strength",value:3},{stat:"stamina",value:2},{stat:"willpower",value:3},{stat:"power",value:4}
   ]);
   equipFixture("necklace",{stat:"strength",value:1},[
-    {stat:"stamina",value:1},{stat:"willpower",value:1},{stat:"intellect",value:1}
+    {stat:"stamina",value:1},{stat:"willpower",value:1},{stat:"power",value:1}
   ]);
-  const gear={strength:6,stamina:3,willpower:4,intellect:5};
+  const gear={strength:6,stamina:3,willpower:4,power:5};
   run("gainExperience(experiencePerLevel*2)");expectOwnValues();
   for(const [stat,bonus]of Object.entries(gear)){
     assert.equal(run(`player.${stat}`),own[stat]+bonus,"Full player attributes retain the equipped bonus");
@@ -219,7 +219,7 @@ async function main() {
   inventory.show();drag(slot("ring"),bag.find(button=>!button.children.length));inventory.close();
   run("gainExperience(experiencePerLevel)");expectOwnValues();
   for(const [stat,value]of Object.entries(own))assert.equal(run(`player.${stat}`),value,"Removing items keeps the intrinsic allocation");
-  elements.get("level-up-intellect").dispatch("click");elements.get("level-up-intellect").dispatch("click");
+  elements.get("level-up-power").dispatch("click");elements.get("level-up-power").dispatch("click");
 
   console.log(JSON.stringify({
     result: "passed",

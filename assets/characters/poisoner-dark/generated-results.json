@@ -1,0 +1,67 @@
+[
+  {
+    "key": "east",
+    "status": "generated",
+    "generatedSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-8a0d-7441-bcee-b89522ff9be7/exec-8b933f49-fb60-4143-9a20-352ccff10380.png"
+  },
+  {
+    "key": "south",
+    "status": "generated",
+    "generatedSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-8a0d-7441-bcee-b89522ff9be7/exec-7b565c15-0977-43c7-b8fe-26551dfba1b2.png"
+  },
+  {
+    "key": "north",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "southeast",
+    "status": "failed",
+    "error": "image generation failed: application network permission was revoked"
+  },
+  {
+    "key": "northeast",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "lateral-0",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "lateral-1",
+    "status": "generated",
+    "generatedSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-8a0d-7441-bcee-b89522ff9be7/exec-14178ec1-706e-4442-ab0f-d068355a6a5b.png"
+  },
+  {
+    "key": "lateral-2",
+    "status": "generated",
+    "generatedSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-8a0d-7441-bcee-b89522ff9be7/exec-487c2964-121a-45e6-bc04-d719fa30b3ad.png"
+  },
+  {
+    "key": "lateral-3",
+    "status": "generated",
+    "generatedSource": "C:/Users/robson.colaco/.codex/generated_images/01a21e09-8a0d-7441-bcee-b89522ff9be7/exec-43a45bc0-231f-4c08-8d98-d95961e49945.png"
+  },
+  {
+    "key": "lateral-4",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "lateral-5",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "lateral-6",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  },
+  {
+    "key": "lateral-7",
+    "status": "failed",
+    "error": "image generation failed: http 401 Unauthorized: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Missing bearer or basic authentication in header\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": null\\n  }\\n}\")"
+  }
+]

@@ -1,0 +1,408 @@
+{
+  "origin": "pre-import Main worktree, captured before any production edit",
+  "sourceSha256": "c7b07a015b82c409280eeb15338c2841b8e7a92053069b6035c935635b7fdff5",
+  "posesPerOrigin": 72,
+  "weapon": "shortSword",
+  "origins": [
+    {
+      "race": "human",
+      "job": "adventurer",
+      "sha256": "7c31d295ce47955fa52d5647e124155b8e60b2e3f3e837ba87f041b38bb5c06d"
+    },
+    {
+      "race": "human",
+      "job": "guardian",
+      "sha256": "8dc2bb90c1981164c70fe1ae7c41be0947e3cba08c27141bc5590e7bcf243eab"
+    },
+    {
+      "race": "human",
+      "job": "elementalist",
+      "sha256": "3153aa5f9fc396460716c575d0b2daae96d3d7a105e23a6af9acff59f28f9349"
+    },
+    {
+      "race": "human",
+      "job": "alchemist",
+      "sha256": "2055619616da5c5026e41021e98c82dccdb7afc89fd3b400e562f984fa7e5435"
+    },
+    {
+      "race": "human",
+      "job": "berserker",
+      "sha256": "7579fd821fe8bb81a4f61df2b0eb3d94e9be71f937f11494d7be343bc87a26d1"
+    },
+    {
+      "race": "human",
+      "job": "healer",
+      "sha256": "8f538801343fe566c9831ff95d253dd547eceea94d7c429168cd5c0b45e176f1"
+    },
+    {
+      "race": "goblin",
+      "job": "guardian",
+      "sha256": "6d3b13cc193aa51d2e95c0dfcb94911d9957cf4c12f551eda8d9f114f3634296"
+    },
+    {
+      "race": "goblin",
+      "job": "elementalist",
+      "sha256": "220af8317e4b09b3127c9f6279f6a804ab3cac10d07d6783c2b9e6decd8e3fb6"
+    },
+    {
+      "race": "goblin",
+      "job": "alchemist",
+      "sha256": "1d1b07d5fc5d6e6531b5a65d789ba8c3ff4f9533da65cc24fcacc47d8a81e81c"
+    },
+    {
+      "race": "goblin",
+      "job": "berserker",
+      "sha256": "55d370af97f714f35f9c376e613208c016ee34a5b801e71cf62dfc129ccf834a"
+    },
+    {
+      "race": "goblin",
+      "job": "healer",
+      "sha256": "83c7288b3fb843f0e1d5e48c3950b61370f14da15fd1240a118391a4c65a5490"
+    },
+    {
+      "race": "goblin",
+      "job": "blacksmith",
+      "sha256": "39a96163aaa92b3ed2bc987d12d1619b9ca06a4c97923afcebd2285d9f01a6c3"
+    },
+    {
+      "race": "skeleton",
+      "job": "adventurer",
+      "sha256": "fc5f4b52d6848ddaa68bad738879bb5f93482732f41cab687ba3e5f7a34d6252"
+    },
+    {
+      "race": "skeleton",
+      "job": "guardian",
+      "sha256": "8a6a2ba545882d1c632d9a2dcd724093d1cae4da67434692aa48d6ac02d3c1a6"
+    },
+    {
+      "race": "skeleton",
+      "job": "elementalist",
+      "sha256": "c138ab105ddcc03ad746d4c2961c421a134a89815e0d0a04ee5a9bfea4a04c96"
+    },
+    {
+      "race": "skeleton",
+      "job": "alchemist",
+      "sha256": "9fd731b187b49f7c444dc869c9c447882f1cb3b2b12fc3bcfa549fa6e29547f3"
+    },
+    {
+      "race": "skeleton",
+      "job": "berserker",
+      "sha256": "4d7159a3af643e332de2a0f5b82e26107aff8cbf4aa32d64f3b66dc3c7d76d4a"
+    },
+    {
+      "race": "skeleton",
+      "job": "healer",
+      "sha256": "4f78eebfbc928c5057cddc78829fc289688f990c1afd87da5165acbd2855caea"
+    },
+    {
+      "race": "skeleton",
+      "job": "blacksmith",
+      "sha256": "a3f7985326d3bc96bafcce85e8b3fcbb4753793bc3418f51b1e3c761f74e1249"
+    },
+    {
+      "race": "skeleton",
+      "job": "scholar",
+      "sha256": "fc5f4b52d6848ddaa68bad738879bb5f93482732f41cab687ba3e5f7a34d6252"
+    },
+    {
+      "race": "skeleton",
+      "job": "monk",
+      "sha256": "fc5f4b52d6848ddaa68bad738879bb5f93482732f41cab687ba3e5f7a34d6252"
+    },
+    {
+      "race": "skeleton",
+      "job": "accumulator",
+      "sha256": "fc5f4b52d6848ddaa68bad738879bb5f93482732f41cab687ba3e5f7a34d6252"
+    },
+    {
+      "race": "draconic",
+      "job": "adventurer",
+      "sha256": "218d3464413e3ed2f1af753f285ba2808bdfbd3ca75ac8f21b3d48a6adaa2d14"
+    },
+    {
+      "race": "draconic",
+      "job": "guardian",
+      "sha256": "15cf210e98ea6511629fa3a8dfc996d838cd38e503d7f89a00fbc7637a162e45"
+    },
+    {
+      "race": "draconic",
+      "job": "elementalist",
+      "sha256": "fd6dc6bcf01887957903ec4b8b8896fa11639f4dd0d57f9ac520e4596eed872e"
+    },
+    {
+      "race": "draconic",
+      "job": "alchemist",
+      "sha256": "1d84430f554b3d1625e1de34e33bac227e6086fc222978a541a3e15557b1a2a4"
+    },
+    {
+      "race": "draconic",
+      "job": "berserker",
+      "sha256": "cd02fc0bb6c16f173eab8fa0d2c57945c56bc98ac6aa6278480bb1c5b1fe529b"
+    },
+    {
+      "race": "draconic",
+      "job": "healer",
+      "sha256": "1e61af23354d54e844809203448501e7650111fed717c510adb4f99fc944bdc6"
+    },
+    {
+      "race": "draconic",
+      "job": "blacksmith",
+      "sha256": "27161816b99e9717523528bfd89c002fd8e1a7f7f1bd2673edfc8043e86916f5"
+    },
+    {
+      "race": "draconic",
+      "job": "scholar",
+      "sha256": "218d3464413e3ed2f1af753f285ba2808bdfbd3ca75ac8f21b3d48a6adaa2d14"
+    },
+    {
+      "race": "draconic",
+      "job": "monk",
+      "sha256": "218d3464413e3ed2f1af753f285ba2808bdfbd3ca75ac8f21b3d48a6adaa2d14"
+    },
+    {
+      "race": "draconic",
+      "job": "accumulator",
+      "sha256": "218d3464413e3ed2f1af753f285ba2808bdfbd3ca75ac8f21b3d48a6adaa2d14"
+    },
+    {
+      "race": "demon",
+      "job": "adventurer",
+      "sha256": "960b62e08ba6e52adc65a39e87f214de6fb9f5f3224da203ef0d2f2454846fd5"
+    },
+    {
+      "race": "demon",
+      "job": "guardian",
+      "sha256": "d60a2def8f8899fbf875e412baf7457c28b621c2c8f43c5c1eaec5d7e4884ba7"
+    },
+    {
+      "race": "demon",
+      "job": "elementalist",
+      "sha256": "57e2a2482e9d2f434644baa8e592d7016bb3db68635c0b970fa2af398f2a3e7d"
+    },
+    {
+      "race": "demon",
+      "job": "alchemist",
+      "sha256": "177a103ccadd250c26712b6543d9e95e954ec8dc0a73cbffa5a269ce6a664a5e"
+    },
+    {
+      "race": "demon",
+      "job": "berserker",
+      "sha256": "fa4106955bb91781598be39b55bdd07cc344384dffc4cde4108812b091551dd6"
+    },
+    {
+      "race": "demon",
+      "job": "healer",
+      "sha256": "c3a1bb7018eca09a8de7c8edd6c118643427324b34344d8d3a13a2571063310d"
+    },
+    {
+      "race": "demon",
+      "job": "blacksmith",
+      "sha256": "3bb70f97b47da19559ceeeb442dc3b5536ebeb1e88dd586339fb684a99300300"
+    },
+    {
+      "race": "demon",
+      "job": "scholar",
+      "sha256": "960b62e08ba6e52adc65a39e87f214de6fb9f5f3224da203ef0d2f2454846fd5"
+    },
+    {
+      "race": "demon",
+      "job": "monk",
+      "sha256": "960b62e08ba6e52adc65a39e87f214de6fb9f5f3224da203ef0d2f2454846fd5"
+    },
+    {
+      "race": "demon",
+      "job": "accumulator",
+      "sha256": "960b62e08ba6e52adc65a39e87f214de6fb9f5f3224da203ef0d2f2454846fd5"
+    },
+    {
+      "race": "vampire",
+      "job": "adventurer",
+      "sha256": "bfcfb23c611df32831b0ebceadb9deb7f03daab52b0a6024f142e8c383004a04"
+    },
+    {
+      "race": "vampire",
+      "job": "guardian",
+      "sha256": "6700b500f56f83fc5b12260e0c99110eea041b44953207c9ead9c98878da0fe9"
+    },
+    {
+      "race": "vampire",
+      "job": "elementalist",
+      "sha256": "28dcd21e0234c8d2eb0130943c8e7d9c7af785dc5c977afd16337d631ab52459"
+    },
+    {
+      "race": "vampire",
+      "job": "alchemist",
+      "sha256": "49edd50e8276f91837d75a379a86cd52a049738b41adf6a0f5ca16d4552918e6"
+    },
+    {
+      "race": "vampire",
+      "job": "berserker",
+      "sha256": "d179422e4c8a272affeba786bef88d02426d5c6f0ec16073594c9b1fecea24a6"
+    },
+    {
+      "race": "vampire",
+      "job": "healer",
+      "sha256": "740ae432765a8756da448c7855f144f966f3bf07dfee912bb7f4e722d7f02cbe"
+    },
+    {
+      "race": "vampire",
+      "job": "blacksmith",
+      "sha256": "34d5f2dc2bc63d08aa68cfa783a06e28859a1fda8384f77122c9165ac007ebb7"
+    },
+    {
+      "race": "vampire",
+      "job": "scholar",
+      "sha256": "bfcfb23c611df32831b0ebceadb9deb7f03daab52b0a6024f142e8c383004a04"
+    },
+    {
+      "race": "vampire",
+      "job": "monk",
+      "sha256": "bfcfb23c611df32831b0ebceadb9deb7f03daab52b0a6024f142e8c383004a04"
+    },
+    {
+      "race": "vampire",
+      "job": "accumulator",
+      "sha256": "bfcfb23c611df32831b0ebceadb9deb7f03daab52b0a6024f142e8c383004a04"
+    },
+    {
+      "race": "ghost",
+      "job": "adventurer",
+      "sha256": "639d06c1f7a8eba2798c2e0efa8fca4e7c875e9516ced65285726f11aa6654fa"
+    },
+    {
+      "race": "ghost",
+      "job": "guardian",
+      "sha256": "fa75f6ceb4d8b7718eb38ed4e3c4144ddc5e719eb45d484369bcae1d8397824d"
+    },
+    {
+      "race": "ghost",
+      "job": "elementalist",
+      "sha256": "b313aedfd149efea872943f7ff9592de5dda02e8a9df4d1f8317052a1ffb7d7e"
+    },
+    {
+      "race": "ghost",
+      "job": "alchemist",
+      "sha256": "ab16058aab341a26a9789c07f7879493436e6d214270487cdcd28fce1fd540b7"
+    },
+    {
+      "race": "ghost",
+      "job": "berserker",
+      "sha256": "d604e763af79c28e4e21a87eaf5eb2151a33c81f342833f094def80248218f67"
+    },
+    {
+      "race": "ghost",
+      "job": "healer",
+      "sha256": "6aed1ee93b5213cb7cacb1262015aea16ce0eda545ca86b53a4d2799e37eba40"
+    },
+    {
+      "race": "ghost",
+      "job": "blacksmith",
+      "sha256": "06433218d9d856efa4cf07be27147a5bf7a359b7cd2315336a011fd80b8f303a"
+    },
+    {
+      "race": "ghost",
+      "job": "scholar",
+      "sha256": "639d06c1f7a8eba2798c2e0efa8fca4e7c875e9516ced65285726f11aa6654fa"
+    },
+    {
+      "race": "ghost",
+      "job": "monk",
+      "sha256": "639d06c1f7a8eba2798c2e0efa8fca4e7c875e9516ced65285726f11aa6654fa"
+    },
+    {
+      "race": "ghost",
+      "job": "accumulator",
+      "sha256": "639d06c1f7a8eba2798c2e0efa8fca4e7c875e9516ced65285726f11aa6654fa"
+    },
+    {
+      "race": "robot",
+      "job": "adventurer",
+      "sha256": "7c31d295ce47955fa52d5647e124155b8e60b2e3f3e837ba87f041b38bb5c06d"
+    },
+    {
+      "race": "robot",
+      "job": "guardian",
+      "sha256": "8dc2bb90c1981164c70fe1ae7c41be0947e3cba08c27141bc5590e7bcf243eab"
+    },
+    {
+      "race": "robot",
+      "job": "elementalist",
+      "sha256": "3153aa5f9fc396460716c575d0b2daae96d3d7a105e23a6af9acff59f28f9349"
+    },
+    {
+      "race": "robot",
+      "job": "alchemist",
+      "sha256": "2055619616da5c5026e41021e98c82dccdb7afc89fd3b400e562f984fa7e5435"
+    },
+    {
+      "race": "robot",
+      "job": "berserker",
+      "sha256": "7579fd821fe8bb81a4f61df2b0eb3d94e9be71f937f11494d7be343bc87a26d1"
+    },
+    {
+      "race": "robot",
+      "job": "healer",
+      "sha256": "8f538801343fe566c9831ff95d253dd547eceea94d7c429168cd5c0b45e176f1"
+    },
+    {
+      "race": "anomaly",
+      "job": "adventurer",
+      "sha256": "7c31d295ce47955fa52d5647e124155b8e60b2e3f3e837ba87f041b38bb5c06d"
+    },
+    {
+      "race": "anomaly",
+      "job": "guardian",
+      "sha256": "8dc2bb90c1981164c70fe1ae7c41be0947e3cba08c27141bc5590e7bcf243eab"
+    },
+    {
+      "race": "anomaly",
+      "job": "elementalist",
+      "sha256": "3153aa5f9fc396460716c575d0b2daae96d3d7a105e23a6af9acff59f28f9349"
+    },
+    {
+      "race": "anomaly",
+      "job": "alchemist",
+      "sha256": "2055619616da5c5026e41021e98c82dccdb7afc89fd3b400e562f984fa7e5435"
+    },
+    {
+      "race": "anomaly",
+      "job": "berserker",
+      "sha256": "7579fd821fe8bb81a4f61df2b0eb3d94e9be71f937f11494d7be343bc87a26d1"
+    },
+    {
+      "race": "anomaly",
+      "job": "healer",
+      "sha256": "8f538801343fe566c9831ff95d253dd547eceea94d7c429168cd5c0b45e176f1"
+    },
+    {
+      "race": "snowman",
+      "job": "adventurer",
+      "sha256": "7c31d295ce47955fa52d5647e124155b8e60b2e3f3e837ba87f041b38bb5c06d"
+    },
+    {
+      "race": "snowman",
+      "job": "guardian",
+      "sha256": "8dc2bb90c1981164c70fe1ae7c41be0947e3cba08c27141bc5590e7bcf243eab"
+    },
+    {
+      "race": "snowman",
+      "job": "elementalist",
+      "sha256": "3153aa5f9fc396460716c575d0b2daae96d3d7a105e23a6af9acff59f28f9349"
+    },
+    {
+      "race": "snowman",
+      "job": "alchemist",
+      "sha256": "2055619616da5c5026e41021e98c82dccdb7afc89fd3b400e562f984fa7e5435"
+    },
+    {
+      "race": "snowman",
+      "job": "berserker",
+      "sha256": "7579fd821fe8bb81a4f61df2b0eb3d94e9be71f937f11494d7be343bc87a26d1"
+    },
+    {
+      "race": "snowman",
+      "job": "healer",
+      "sha256": "8f538801343fe566c9831ff95d253dd547eceea94d7c429168cd5c0b45e176f1"
+    }
+  ]
+}

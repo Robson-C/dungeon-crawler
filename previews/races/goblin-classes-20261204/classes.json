@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "approvedGoblin": "../goblin-ostentador-20261204/goblin-b-esguio.png",
+  "adventurer": "goblin-adventurer.png",
+  "jobs": [
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "source": "previews/classes/guardian-20261202/guardiao-proposta-b.png",
+      "file": "goblin-guardian.png",
+      "reference": "references/human-guardian.png",
+      "status": "generated"
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "source": "previews/classes/elementalist-20261202/elementalista-proposta-b.png",
+      "file": "goblin-elementalist.png",
+      "reference": "references/human-elementalist.png",
+      "status": "generated"
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "source": "previews/classes/poison-dark-20261202/proposta-c.png",
+      "file": "goblin-alchemist.png",
+      "reference": "references/human-alchemist.png",
+      "status": "generated"
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "source": "previews/classes/berserker-20261202/proposta-a.png",
+      "file": "goblin-berserker.png",
+      "reference": "references/human-berserker.png",
+      "status": "generated"
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "source": "previews/classes/healer-striking-20261203/proposta-a.png",
+      "file": "goblin-healer.png",
+      "reference": "references/human-healer.png",
+      "status": "generated"
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "source": "previews/classes/blacksmith-20261203/proposta-c.png",
+      "file": "goblin-blacksmith.png",
+      "reference": "references/human-blacksmith.png",
+      "status": "generated"
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "source": "assets/characters/scholar-librarian/approved-c.png",
+      "file": "goblin-scholar.png",
+      "reference": "references/human-scholar.png",
+      "status": "generated"
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "source": "assets/characters/monk-ascetic/approved-a.png",
+      "file": "goblin-monk.png",
+      "reference": "references/human-monk.png",
+      "status": "generated"
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "source": "assets/characters/accumulator-runestones/approved-a.png",
+      "file": "goblin-accumulator.png",
+      "reference": "references/human-accumulator.png",
+      "status": "generated"
+    }
+  ]
+}

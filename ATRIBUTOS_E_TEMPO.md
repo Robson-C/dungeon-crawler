@@ -1,5 +1,112 @@
 # Atributos, períodos e ticks
 
+> Consolidação posterior de 02/12/2026: a Frente 2 concluiu a recarga por Vontade `base × 100/(100 + max(0, Vontade−10))`, nas duas categorias, e o plano de dez habilidades/evoluções. Entrega integral em [HABILIDADES_FRENTE2_20261202.md](docs/planejamento/HABILIDADES_FRENTE2_20261202.md). Consultar o plano central: Cura é Utilidade na origem e Potência na decisão anterior desta conversa, divergência ainda sem escolha. Não implementar ou tratar as antigas sugestões de recarga/evolução como regras atuais.
+
+> Atualização de 02/12/2026: consultar primeiro [PLANEJAMENTO_COMPARTILHADO.md](PLANEJAMENTO_COMPARTILHADO.md), fonte consolidada das três frentes. Contém as dez raças e regras corrigidas de Fantasma, Demônio e capa de neve. Ordem mais recente: raças/classes antes do equilíbrio das habilidades, depois monstros e itens. As seções abaixo preservam o planejamento anterior e regras implementadas, sem autorizar execução automática. Nas Frentes 2/3, ler a fonte central na Principal conforme COORDENACAO.md; cópia documental não significa sincronização de código.
+
+## Planejamento vigente — quatro atributos e evolução por Poder, 01/12/2026
+
+**Somente planejamento.** O usuário pediu registrar estas decisões, sem implementar; depois ajustar cada habilidade e então planejar raças/classes. Esta seção descreve o alvo futuro. As seções seguintes conservam as regras implementadas e o histórico: o código ainda usa Intelecto, habilidades físicas pela Força, a regeneração antiga de Energia e não possui evolução com 50 Poder. Não interpretar os registros antigos como mudanças já realizadas nesta proposta.
+
+### Identidades dos quatro atributos
+
+| Atributo planejado | Identidade e função | Estilo possível |
+| --- | --- | --- |
+| Força | Dano bruto do ataque básico gratuito, com contribuição da arma | Matar rápido, sem depender continuamente de Energia/recarga |
+| Vigor | Vida máxima, regeneração de Vida e 1 Armadura por 5 Vigor, já incluída no total racial inicial | Ser uma muralha, suportar pressão e vencer pelo desgaste |
+| Vontade | Energia máxima, regeneração de Energia e redução de recarga a calibrar | Encadear habilidades, como foco próprio ou apoio ofensivo/defensivo |
+| Poder | Substitui Intelecto como atributo de potência das habilidades físicas, mágicas e de suporte; libera evolução ao atingir 50 | Habilidades de grande impacto, especialização precoce ou marco para depois diversificar |
+
+São estilos que podem ser extremos ou combinados. Não exigir que toda build mate rápido. Vigor pode aceitar dano baixo em troca da sensação de ser quase imortal; armas e danos elementais de armas/acessórios ajudam a vencer pelo desgaste. Habilidades ofensivas baseadas em sobrevivência são possibilidades futuras, não condição obrigatória para tornar o tank válido. Evitar que regeneração inimiga anule completamente seu dano e torne a luta interminável.
+
+Vontade baixa não deve tornar as habilidades inutilizáveis, e Poder baixo não deve torná-las irrelevantes: uma build de Vontade precisa obter resultado usando habilidades moderadas em sequência. Poder oferece potência por uso; Vontade oferece frequência. Força continua útil no ataque básico e na independência de recursos. Não aumentar todas as recargas automaticamente para fabricar valor para Vontade; conferir primeiro a cadência base e as combinações com proteção/controle.
+
+Base de trabalho a preservar para o próximo balanceamento: 10 nos quatro atributos e Armadura, resistências zero, Vida = Vigor × 10 e Energia = Vontade × 10, antes de modificadores. Manter como referência dois pontos livres por nível, sem aumento automático de todos os atributos ou Armadura. Valores de origens/equipamentos e ritmo de XP serão revisados nas etapas correspondentes; esta referência não é um balanceamento final de raças/classes.
+
+### Regeneração alinhada
+
+Preservar a curva atual da Vida, com ganho percentual decrescente por ponto, e usar **a mesma fórmula para Energia, substituindo Vigor por Vontade**:
+
+`taxa por segundo(a) = 0,05 × (min(100, max(0, a)) / 100)^0,2`
+
+`recuperação = máximo do recurso × taxa × tempo × modificadores aplicáveis`
+
+A taxa cresce até 5% por segundo no atributo 100; acima disso, o máximo e a recuperação absoluta continuam crescendo, mas a taxa percentual não. Regeneração contínua em combate e segundo plano preservada, com frações internas e pulsos atuais. Não aplicar a proposta anterior de recuperação linear de três unidades por ponto a cada dez segundos: ela foi superada pela preferência de manter a curva da Vida. A regra planejada continua usando o máximo efetivo; a proposta anterior de excluir bônus diretos de máximo da recuperação também não é adotada aqui.
+
+| Vigor ou Vontade | Máximo só pelo atributo | Recuperação em 10s pela curva comum, sem bônus |
+| ---: | ---: | ---: |
+| 10 | 100 | 31 |
+| 20 | 200 | 72 |
+| 40 | 400 | 166 |
+| 60 | 600 | 270 |
+| 80 | 800 | 382 |
+| 100 | 1.000 | 500 |
+
+Valores exibidos arredondados para baixo; potencial limitado ao recurso faltante. Bônus próprios, como regeneração de Vida do Vampiro, serão considerados na etapa de raças. Aplicar a mesma curva à Energia não significa aplicar bônus de Vida à Energia.
+
+### Armadura por Vigor, recarga por Vontade e limites defensivos
+
+Atualização confirmada em 02/12/2026: Vigor concede 1 Armadura por 5 pontos. A etapa posterior de habilidades da Frente 2 definiu a fórmula de recarga por Vontade registrada no aviso acima.
+
+- Vigor: contribuição `Vigor efetivo/5`. O total racial inicial já a inclui. Para preservar a tabela aceita, usar componente racial independente `Armadura racial inicial − Vigor racial inicial/5`, somar Vigor efetivo/5 e modificadores diretos uma única vez. Exemplo: Humano com Vigor 10 e Armadura 10 passa a Armadura 11 ao atingir Vigor 15, sem outros bônus. Preservar frações nos cálculos e arredondar só na apresentação. A sugestão antiga de subtrair 10 Vigor e impor piso zero foi superada.
+- Vontade: `recarga = base × 100/(100 + max(0, Vontade efetiva−10))`, aprovada na Frente 2. A tabela de exemplos antiga foi superada. Esqueleto mantém recargas raciais 10% menores; composição/piso com Acumulador ainda exigem alinhamento conforme plano central.
+
+Direção de defesa alinhada: teto de **75% de redução física por Armadura e 75% por resistência elemental**, para herói e inimigos. Manter como referência a curva física `dano × 30 / (30 + Armadura)`; com o teto, 90 Armadura já produz a redução máxima normal. Armadura excedente não melhora a redução normal; reserva contra uma futura quebra de defesa não é funcionalidade existente nem autorizada por este plano. Não prometer utilidade ilimitada para cada atributo.
+
+Cada parcela usa sua defesa: físico usa Armadura; elemental usa a resistência correspondente. Não somar as duas reduções na mesma parcela. Resistências negativas continuam possíveis. Política de piso de dano por parcela/pulso e interações de bônus defensivos ainda precisam de definição; não retirar o mínimo atual por este registro. O teto de defesa não é o teto da taxa de regeneração. Atingir os tetos pode incentivar diversificar a build, mas o momento de atingi-los precisa ser calibrado.
+
+### Poder e habilidades
+
+Poder substitui Intelecto; não acrescenta um quinto atributo. A escala principal das habilidades físicas também migra da Força para Poder. Habilidades mágicas, Cura e proteção passam a usar Poder conforme sua função. Coeficientes e participação do dano da arma em golpes físicos serão definidos por habilidade, não apenas renomeados cegamente.
+
+Poder não cria uma nova defesa mágica. O tipo de efeito continua definindo a resolução: físico pela Armadura, elemental pela resistência, cura/proteção pelas regras próprias. Não aumentar indiscriminadamente alcance, duração, controle, alvos e dano a cada ponto; cada habilidade terá suas escalas explícitas.
+
+Não adotar a sugestão anterior de ataque básico mágico como solução para Intelecto. O usuário quer manter a proposta de combate próximo, sem acrescentar golpes à distância para justificar o quarto atributo. As habilidades existentes que já possuem alcance serão revistas individualmente, sem remoção ou expansão automática neste plano.
+
+Poder precisa de acesso inicial a uma habilidade útil para se sustentar como foco; evolução aos 50 não resolve a ausência de habilidade nos níveis anteriores. Como fornecer esse acesso é pendência do planejamento de habilidades/origens, sem assumir que todas as raças/classes receberão habilidade fixa ou que o drop garantirá a solução.
+
+### Evolução com 50 de Poder
+
+Direção aprovada para registro: **50 Poder libera evolução de habilidade**, criando uma meta de especialização além da potência contínua. É possível investir cedo para chegar ao marco, continuar focando em Poder ou diversificar depois. Poder acima de 50 continua aumentando a potência; 50 não é teto do atributo.
+
+Modelo simples proposto e acolhido como planejamento:
+
+- Uma evolução fixa por habilidade, automática ao alcançar o requisito; sem árvore, escolha de ramificação, moeda ou consumo de pontos nesta primeira versão.
+- Habilidades equipadas de raça, classe ou itens podem evoluir; não limitar a uma única habilidade escolhida. Exibir efeito normal e descrição da evolução com o requisito de 50 Poder.
+- Contar Poder total, incluindo equipamentos e modificadores. Ao ficar abaixo de 50, os próximos usos voltam à versão normal. Um efeito já lançado conserva a versão definida na ativação. Essa regra precisa ser especificada/testada para efeitos persistentes e sequências ao detalhar cada habilidade.
+- A evolução altera ou amplia o efeito normal, sem disparar a habilidade inteira duas vezes. Pode trazer alcance, persistência, controle ou proteção além de dano. Recarga permanece principalmente na identidade de Vontade, sem redução geral de recarga como prêmio de evolução.
+- Não planejar neste estágio múltiplos patamares de evolução, requisitos diferentes por habilidade ou escolhas alternativas. São possibilidades futuras citadas pelo usuário, não parte da versão inicial simples.
+
+Com base 10 e dois pontos por nível, investir todos os pontos em Poder chega a 50 no nível 21 sem bônus externos. O andar não equivale ao nível. Raça, classe e equipamentos podem antecipar a evolução; conferir depois se ela acontece cedo o suficiente para recompensar especialização. O marco de 50 está registrado como alvo do plano, não validado ainda em uma campanha balanceada.
+
+### Rascunhos de evolução — revisar habilidade por habilidade antes de fechar
+
+As ideias abaixo preservam a conversa para a próxima etapa. **Não são especificações finais de efeitos, valores ou aprovação de implementação.**
+
+| Habilidade | Ideia de evolução |
+| --- | --- |
+| Golpe Duplo | Segundo corte com mais dano e arco mais amplo; continua com dois cortes |
+| Gancho de Guerra | Breve atordoamento ao terminar de puxar o alvo |
+| Ataque Circular | Área maior e empurrão para afastar inimigos |
+| Pele de Ferro | Proteção elemental adicional durante o efeito, com regra explícita de composição e teto |
+| Sopro de Fogo | Mesmo cone, atingindo mais longe e com aumento moderado de dano; exemplo sugerido pelo usuário |
+| Frasco Venenoso | Veneno persiste brevemente ao sair da poça; renovar sem duplicar pulsos |
+| Prisão de Gelo | Metade da duração, mas não quebra ao receber dano, conforme exemplo do usuário; proposta adicional de manter dano extra só no primeiro acerto, a revisar |
+| Corrente Elétrica | Mais alvos, no máximo um acerto por alvo por lançamento |
+| Orbes Sentinelas | Uma orbe adicional |
+| Isca Ilusória | Suporta mais impactos |
+| Cura | Cura imediata seguida de recuperação adicional ao longo do tempo, limitada à Vida máxima |
+
+Conferir especialmente duração versus recarga com Vontade alta, gelo contínuo, proteção permanente, cura do Curandeiro, regeneração do Vampiro, passiva do Berserker, troca de equipamentos atravessando o marco e habilidades obtidas por diferentes fontes. Manter a diferença entre resistência constante de Vigor e proteção temporária obtida por habilidades.
+
+### Ritmo alinhado e próximos passos
+
+O usuário prefere dificuldade e duração crescentes, com espaço para regeneração, dano por Vida perdida e resistência se manifestarem. Referência para o andar 50: inimigo simples em **5–8 ataques básicos** com build/equipamento adequados; resistente em **9–12**, como hipótese inicial, e chefe opcional permitindo mais de uma sequência de habilidades. Habilidades e sinergias podem encurtar a luta. Builds defensivas podem demorar mais por escolha; não nivelar todas pelo mesmo tempo para matar. Com intervalo básico atual de 0,7s, 5–8 acertos abrangem cerca de 3–5s entre primeiro e último, sem deslocamento. Essas metas não são medições de runs nem garantias para toda build.
+
+Próxima sequência definida pelo usuário: **ajustar cada habilidade, incluindo a evolução e o uso de Poder → planejar raças/classes → voltar aos atributos, efeitos e crescimento dos monstros → equipamentos**. Pool de 50 andares já documentado em docs/inimigos/FAMILIAS_E_TIPOS.md. Rever os números dos atributos junto dessas etapas, sem começar implementação até concluir o planejamento e receber autorização própria.
+
+## Registro das regras implementadas e histórico anterior
+
 Regra definida pelo usuário e aplicada à regeneração em 27/11/2026, na Frente 2. Este documento faz parte dos arquivos locais desta worktree para continuidade em outro computador. Não significa que a versão já foi enviada ao GitHub.
 
 Importada depois para a Principal pelo pedido de juntar as correções das outras conversas. As fórmulas vigentes abaixo incluem o rebalanceamento de Armadura e regeneração de Vida aprovado em 29/11/2026; a Principal conserva seu HUD com barras sem números e os controles por mouse.
@@ -63,7 +170,7 @@ Cada PC aplica Vida += Vida máxima × taxa de Vida por segundo × 0,5; Energia 
 
 A mesma função de regeneração atende herói e todos os monstros vivos, incluindo Vida e Energia, durante combate, movimento e com o inventário aberto. Não há barra de Energia inimiga. A Energia fica preparada para habilidades futuras, sem criar ataques novos. Ela não ocorre no menu, na criação ou após morte e não ressuscita quem chegou a zero. O tick é processado depois dos ataques inimigos do quadro, com verificação de que o personagem ainda está vivo. Uma troca de andar preserva a fração de tempo acumulada. Nova partida reinicia o contador.
 
-O tempo fracionário dos quadros é acumulado e só aplicado quando completa 500ms. Quadros com duração maior podem processar mais de um tick, sem depender de FPS. A perda de foco ou a página oculta pausa a simulação inteira, inclusive IA, efeitos, regeneração e recargas. Quadros já enfileirados ou executados em segundo plano permanecem pausados. A referência do quadro é reiniciada tanto ao suspender quanto ao retornar; o primeiro quadro de retorno só estabelece a nova referência e não concede recuperação retroativa. A fração de PC acumulada em jogo ativo é preservada. Não foi criado timer de sistema ou simulação offline.
+O tempo fracionário é acumulado e aplicado em PCs completos de 500ms, sem depender do FPS. Desde 01/12/2026, perder foco, mudar de janela/aba ou abrir inventário/seletor/mira não pausa uma tentativa ativa: regen, IA, ataques, movimentos, baús, coleta, efeitos e recargas continuam. Apenas a distribuição dos atributos ao subir de nível pausa a simulação inteira. A fração de PC já acumulada é preservada, mas o tempo parado nessa seleção não é recuperado depois.
 
 Os valores reais preservam frações. Por correção posterior solicitada pelo usuário, todos os valores visíveis de atributos e recursos usam inteiros arredondados para baixo: 7,75 aparece como 7. Na ficha do inventário, Vida e Energia exibem somente o máximo arredondado; por exemplo, 73,75 de Vida atual com máximo 120,9 aparece como 120. As barras vermelha/dourada mantêm somente cores, sem números, e acompanham os valores atuais fracionários reais. O arredondamento é somente visual e não interfere na recuperação, no custo das habilidades ou no dano.
 
@@ -150,3 +257,21 @@ O bônus é de cura recebida de habilidades, separado da regeneração por Vigor
 
 
 Ferreiro, etapa 1 (30/11/2026): selecionável com as sete raças, mantendo seus atributos e características raciais. Não recebe multiplicador de dano/cura/regeneração, habilidade fixa de classe ou alteração de itens nesta etapa. As habilidades continuam vindo da raça e dos equipamentos. A característica de reforja está indicada como futura, sem dados, sacrifício ou ressorteio ativos.
+
+
+## Relógio contínuo e segundo plano — 01/12/2026
+
+RAF e o timer de segundo plano compartilham um único timestamp monotônico. O timer solicita atualizações a cada 250ms; callbacks antigos/duplicados não retrocedem nem duplicam o intervalo. A simulação subdivide o tempo em passos de no máximo 50ms para respeitar colisões, ataques e pulsos; cada chamada processa até 1.200 passos (60s de tempo simulado). Intervalos maiores ficam como dívida e são drenados por novas chamadas, sem truncamento e sem bloquear uma chamada indefinidamente. A abertura da seleção de nível descarta somente a dívida posterior ao instante da pausa; os demais eventos do mundo não recebem pausas próprias.
+
+Não é possível obrigar o navegador ou o sistema operacional a executar JavaScript quando suspende a página. Quando as callbacks retornam, o tempo observado é compensado pelo mesmo motor completo, incluindo dano e morte, em vez de conceder apenas cura. Não há progressão depois de fechar/recarregar a página. Ocultar desenhos quando a página está invisível é uma economia de renderização; a simulação continua. Encerrar/abandonar a tentativa para retornar ao menu inicial cancela os drivers, pois essa tentativa não é retomável; abrir uma nova começa um relógio novo.
+
+Referências: https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame e https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API. Testes locais controlam os timestamps e callbacks; não representam uma medição do agendador de um navegador real.
+
+
+## Aplicação funcional das origens — 02/12/2026
+
+A Principal aplicou Poder (substituindo Intelecto), Armadura por Vigor1/5 e a mesma curva de regeneração para Vida/Energia: máximo *0,05*(min(100,max(0,atributo))/100)^0,2 por segundo. Vampiro aplica1,5 depois do teto; regeneração conserva frações e pulsos0,5s. Armadura usa K30 e teto75% de redução (Armadura efetiva até90). Resistências têm teto75; negativos ampliam dano, exceto Elementalista (neutraliza penalidade racial antes dos equipamentos dobrados e limita o resultado final em0..75). A tabela racial/classe já contém a parcela de Vigor inicial; refresh/pontos acrescentam somente a diferença. Troca de equipamento não preenche os máximos acrescidos.
+
+Fantasma tem Vida funcional0 e Energia máxima igual à soma de Vida teórica/Energia, com regeneração apenas pela Vontade; cura de Vida não se converte. Monge usa total=livre+comprometido e parcelas com vencimento próprio de4s: excesso além da reserva livre consome comprometido imediatamente. Recuperação cancela parcelas mais antigas antes de preencher recurso perdido. Fantasma Monge compromete também custos de habilidades, autorizados somente pela Energia livre e com1 restante. Morte tem prioridade sobre veneno/XP no mesmo passo. A sobrevida da neve é consumida imediatamente e não entra na fila do Monge; recuperar Vida não recupera a capa, que exige3s cheios sem dano e sem compromisso pendente.
+
+Regras em character-rules.js e pontos de ligação em game.js/abilities.js. Vontade/recarga e Cura Potência conforme registro corrente do plano compartilhado. Evoluções50P, revisão completa de habilidades, inimigos e itens não foram antecipadas. Preservado o relógio contínuo anterior: somente distribuição de atributos ao subir de nível pausa a simulação.

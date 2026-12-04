@@ -7,7 +7,7 @@ async function main() {
     `${actual} != ${expected}`);
   const resistanceStats = ["fireResistance", "iceResistance", "poisonResistance", "lightningResistance"];
   const cases = [[-150,250],[-100,200],[-30,130],[-10,110],[-.5,100.5],
-    [0,100],[25,75],[99,1],[100,1],[150,1]];
+    [0,100],[25,75],[99,25],[100,25],[150,25]];
   for (const [resistance, expected] of cases)
     near(run(`elementalDamageAfterResistance(100,${resistance})`), expected);
   near(run("elementalDamageAfterResistance(3,-10)"), 3.3);
@@ -18,7 +18,7 @@ async function main() {
   function fresh(extra = {}) {
     run(`startRun(); floor.tiles.fill(1); floor.drops=[];
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:12,intellect:10,stamina:0,willpower:0,titleId:null,finished:false});
+        strength:12,power:10,stamina:0,willpower:0,titleId:null,finished:false});
       floor.enemies=[{...enemySpawn,type:'skeleton',x:178,y:160,health:1000,maxHealth:1000,
         armor:0,state:'recovery',remaining:1000,...${JSON.stringify(extra)}}];
       gameTime=0;previous=null;damageNumbers.length=0;Math.random=()=>.5;updateCamera();`);
@@ -59,7 +59,7 @@ async function main() {
 
   for (const [id, stat, resistance, expected] of [
     ["fire","fireResistance",-30,19.5],
-    ["chain","lightningResistance",-10,13.2],
+    ["chain","lightningResistance",-10,22],
     ["ice","iceResistance",-100,20],
     ["poison","poisonResistance",-50,36]
   ]) {
@@ -73,13 +73,11 @@ async function main() {
 
   // Existing creation and sheet formatters must keep signs and floor fractions.
   fresh();
-  run(`globalThis.savedHumanModifiers={...raceDefinitions.human.modifiers};
-    Object.assign(raceDefinitions.human.modifiers,
-      ${JSON.stringify(Object.fromEntries(resistanceStats.map(stat => [stat,-10])))});
-    updateCharacter();`);
+  run(`globalThis.savedHumanResists=raceDefinitions.human.resists;
+    raceDefinitions.human.resists=[-10,-10,-10,-10];updateCharacter();`);
   for (const stat of resistanceStats)
     assert.equal(elements.get(`creation-${stat}`).textContent, "-10");
-  run("raceDefinitions.human.modifiers=globalThis.savedHumanModifiers;updateCharacter()");
+  run("raceDefinitions.human.resists=globalThis.savedHumanResists;updateCharacter()");
   run(`Object.assign(player,${JSON.stringify(Object.fromEntries(resistanceStats.map(stat => [stat,-30])))});showCharacterSheet()`);
   for (const stat of resistanceStats)
     assert.equal(stats.find(field => field.dataset.stat === stat).textContent, "-30");

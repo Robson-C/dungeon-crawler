@@ -1,0 +1,95 @@
+{
+  "metrics": [
+    {
+      "id": "skeleton",
+      "sourceVisible": [
+        540,
+        640
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.7101609375,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime-current",
+      "sourceVisible": [
+        597,
+        349
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.742177554438861,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime-blue",
+      "sourceVisible": [
+        1214,
+        651
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.3649752883031302,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "ghost",
+      "sourceVisible": [
+        836,
+        1116
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.407260752688172,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "golem-clay",
+      "sourceVisible": [
+        1045,
+        949
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.42400000000000004,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "mushroom",
+      "sourceVisible": [
+        933,
+        1011
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.4495578635014837,
+      "requiresUpscaling": false
+    }
+  ],
+  "note": "Canvas comparison at the same catalog design coordinates; not native browser screenshot. Originals preserved; bounds used only for display."
+}

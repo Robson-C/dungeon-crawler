@@ -2,7 +2,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
-const types=[["scorpion","Escorpião"]];
+const types=[["scorpion","Escorpião Rubro"]];
 
 async function main(){
   const definitions={};

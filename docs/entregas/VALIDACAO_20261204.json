@@ -1,0 +1,118 @@
+{
+  "task": "P-PUBLICACAO-20261204",
+  "date": "2026-12-04",
+  "state": "complete-validated-local-push-pending",
+  "base": "6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c",
+  "integratedCuts": {
+    "front2": "F2-ICONES-PAGINACAO-20261204",
+    "front3": "F3-APLICAR-GOBLIN-20261204"
+  },
+  "tests": [
+    {
+      "suite": "goblin-aventureiro",
+      "exitCode": 0,
+      "seconds": 18.72
+    },
+    {
+      "suite": "hud-retrato-camadas",
+      "exitCode": 0,
+      "seconds": 17.84
+    },
+    {
+      "suite": "integracao-frentes-20261204",
+      "exitCode": 0,
+      "seconds": 15.67
+    },
+    {
+      "suite": "origens-dez",
+      "exitCode": 0,
+      "seconds": 16.1
+    },
+    {
+      "suite": "criacao-atributos",
+      "exitCode": 0,
+      "seconds": 13.2
+    },
+    {
+      "suite": "novas-habilidades",
+      "exitCode": 0,
+      "seconds": 27.88
+    },
+    {
+      "suite": "controle-mental",
+      "exitCode": 0,
+      "seconds": 14.77
+    },
+    {
+      "suite": "habilidades-equipamentos",
+      "exitCode": 0,
+      "seconds": 14.88
+    },
+    {
+      "suite": "pool-50",
+      "exitCode": 0,
+      "seconds": 37.99
+    },
+    {
+      "suite": "catalogo-retratos",
+      "exitCode": 0,
+      "seconds": 13.27
+    },
+    {
+      "suite": "integracao-frentes",
+      "exitCode": 0,
+      "seconds": 18.71
+    },
+    {
+      "suite": "catalogo-menu",
+      "exitCode": 0
+    }
+  ],
+  "syntaxChecks": 158,
+  "runtimeSha256": {
+    "abilities.css": "1e2d4ed83e1c6318b4c95082ff491fd9e4fd9c67b453b8221b42613142c581ad",
+    "abilities.js": "e9ad7503d7bc22194b93b937be6b4fbb7a586c60c68c439933cd916511824415",
+    "active-enemy-art.js": "aeeec5cbc7a901f55caf4c671957f141096b8b3b214860608a2ef0144fa1aa11",
+    "assets/characters/accumulator-runestones/registration.js": "293206b6db395cfc2d7d11b4e17dc26c4e8008bd09c81619e34c933aa29cf274",
+    "assets/characters/accumulator-runestones/renderer.js": "56a34a7b1382202844b88b67dce6c8ca870ef4d79d50e9048a5bd3dd5f03878c",
+    "assets/characters/goblin-explorer/registration.js": "0ba128423f4a69a0125f2af01bdb7effd3b6ecbebe686fe7393cbd0ef8aa42ae",
+    "assets/characters/goblin-explorer/renderer.js": "d1168e229625a2f2e84bc738c3f9a018051e9c1e5e92335be1132ad9944c68a0",
+    "assets/characters/monk-ascetic/registration.js": "ef8978cea2a5b38237edcd3389bc58b42698e779db9f944400fb9c84ab0fe886",
+    "assets/characters/monk-ascetic/renderer.js": "11eeefac2df301b30a357e6bcd61e10db7753bb9079e5ea8b7517461c13030b2",
+    "assets/characters/scholar-librarian/registration.js": "a080187b542b567eb87f2acc1b9e7a30086ae69d97c6164236e338c73ca32d2c",
+    "assets/characters/scholar-librarian/renderer.js": "92e93d0986ec0465cb856d72b97fefe7ba2bb46bd0a11023a0ddc91fd3c6aff1",
+    "assets/fonts/lora.css": "9101e3c0ae800bda0904c694fab8957a58de8f38031e122158bcdca7aa8d6d8f",
+    "assets/fonts/pixelify-sans.css": "57eecea66901cbb17085ab6c2bd5b5d64b9b7c6fcd0cacf270ac8cbd8082d41e",
+    "catalog.css": "7ab91a84f642f94e108bcbf35f156d684c4e136a963d219456e13bda43a9f95d",
+    "catalog.js": "5624b2bd7918554bec4360277fd01037fc428b45036ef5adda45982b820ce55f",
+    "character-rules.js": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa",
+    "chests.js": "2eeb663b6123cf2ed8ce8e26e6176b756e2fb6be92c894f4096b5d4f1efbd74b",
+    "construct-art-data.js": "adef7a4cd88b067ef096c3343f4ffc3b9bcb72103d0c014f884b41ba30163b74",
+    "enemy-art-data.js": "ba911f7aa8e332ace2b296e84f16ac534bb79aec9151f9a64ce4b31f31c626bb",
+    "enemy-definitions.js": "e645fa6a22b03aa911f62bc72a75db93c66a430a19cec21b3544354b6fa06a12",
+    "enemy-pool.js": "d4731f794baa810f77db3b0f97ab17f09f819cc73dd2e9847ce4cdd0c2740b3e",
+    "floor-boss.js": "6700406e44f0c8eebd9e8edb8e2b37d15356a3c10994c53ef5b8338ed4a012e4",
+    "game.js": "81957aef7aaa8cdb89312e27607122b562aa7333c3cb572e7fa9d6afe1860ad2",
+    "gameplay-art.js": "7d53bc0f96f9ca443bdf439e85c3a68c0446774ad3af6ce612e61f1c46b7f621",
+    "ghost-art-data.js": "ed6eb978bcf8e0a6c89a8a0c29eb28c530b93125741752b9bcdfb3e757db2e64",
+    "index.html": "264c114f1d84f572bb63099c619415249738b51f73202a94e6158d04832efc48",
+    "inventory-desktop.css": "27476cedfd9bc750344526b32104bb7de9e6548fd9dacb641698d47551d8d3a3",
+    "inventory.js": "092749d531783cb4223188f615ca3edc83db1b7932e47cea13f0e63ac9f8daf2",
+    "items.js": "6816df6b6fbe01bd6c8b4a19214968a55c651143d12fe05f35b418f9ffb332ab",
+    "natural-art-data.js": "58c153e0e1941ec86f3e48650298b2ecb705ce8c5cee3cf7f0b12d85912496fb",
+    "scorpion-art-data.js": "a77e927609950bdfaf841044124a8ab6c055b6eec664e15944583485bbcf284d",
+    "slime-art-data.js": "8cd97c143f6042dd2c7c118f852784700d5f2d5cc195629ff8d3bd19ef6b877e",
+    "style.css": "f2ef50aa78cf9645a8f8b2ba1e8ff354e31654a58df950f8533b1589aecacd90",
+    "title-view.js": "48b2c98162904b0d32cb0cea1ca7d00f0cca1ca70ca92abbf446ad7cc68834a7",
+    "titles.css": "9354118c886fcf57c983539d7f7e05477a0d98c349fe1ea967c42761d232bd76",
+    "titles.js": "7116d7a91093c5dceb31d60f9ae3acf3bfd951ec03e95885c08fc3b7301f175c",
+    "undead-art-data.js": "0db147b26268b94cd1aa7c76a49ea81bb1a2c4f595ae134905652b06f800f0fd"
+  },
+  "limitations": [
+    "Canvas/DOM local; native browser unavailable",
+    "No hosted deployment verified",
+    "No full-run balance assessment"
+  ],
+  "priorEvidence": "41 integration suites passed before this publication; only changed consumers and cross-system tests repeated here",
+  "correction": "Catalog test initially checked width of hidden skill names; constrained visual size assertions to visible labels, retaining DOM/name/pagination/data checks. No gameplay rule changed."
+}

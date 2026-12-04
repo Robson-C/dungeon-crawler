@@ -1,16 +1,58 @@
 "use strict";
 
 const doubleCutDelayMs = 170;
+const doubleAttackCuts = actor => actor?.power >= 50 ? 3 : 2;
+const icePrisonEvolved = actor => actor?.power >= 50;
+const hookEvolved = actor => actor?.power >= 50;
+const decoyHitCount = actor => actor?.power >= 50 ? 4 : 2;
+// A control window remains on the actor after expiry so delayed pulses can
+// still reject damage that belonged to the interval in which it was an ally.
+function isControlledAlly(actor, time) {
+  return !!actor && actor.health > 0 && actor.controlledFrom <= time && actor.controlledUntil > time;
+}
+const isHostileTarget = (actor, time) => !!actor && actor.health > 0 && !isControlledAlly(actor, time);
+const newSkillVariants = Object.freeze({
+  snowball: [{maxFactor:3},{maxFactor:4}],
+  aura: [{factor:.2,radius:22},{factor:.25,radius:30}],
+  weakness: [{reduction:.25},{reduction:.4}],
+  rage: [{factor:.25},{factor:.5}],
+  mind: [{duration:4000},{duration:6000}]
+});
+function newSkillValues(id, actor) {
+  const evolved = actor?.power >= 50;
+  return {...newSkillVariants[id][evolved ? 1 : 0], evolved};
+}
+function ironSkinValues(actor) {
+  const evolved = actor?.power >= 50;
+  return { evolved, reduction: Math.max(0, actor?.power || 0) * (evolved ? .4 : .25), duration: evolved ? 6000 : 4000 };
+}
+function circularAttackValues(actor, skill) {
+  const evolved = actor?.power >= 50;
+  return { evolved, radius: skill.range * (evolved ? 1.5 : 1), factor: evolved ? 1.8 : skill.factor };
+}
+function fireBreathValues(actor, skill) {
+  const evolved = actor?.power >= 50;
+  return { evolved, range: skill.range * (evolved ? 1.3 : 1), factor: evolved ? 1.8 : skill.factor };
+}
+function chainLightningValues(actor, skill) {
+  const evolved = actor?.power >= 50;
+  return { evolved, factors: Array.from({length:4}, (_,i) => skill.factor + (evolved ? .5 : 0) - i * .5) };
+}
+function poisonFlaskValues(actor, skill) {
+  const evolved = actor?.power >= 50;
+  return { evolved, durationPC: evolved ? 12 : skill.durationPC };
+}
 const combatRules = Object.freeze({ pcMs: 500, armorScale: 30, minimumDamage: 1 });
 const damageColors = Object.freeze({ physical: "#ffe0a4", fire: "#ee5a45",
   lightning: "#e8bf42", poison: "#96d852", ice: "#8cdefb" });
 
 // Re-evaluate at each hit: healing and changes to maximum Life alter the
 // missing-Life proportion. Keep this before mitigation and its minimum damage.
-function outgoingDamageMultiplier(actor) {
-  if (actor?.characterClass !== "berserker" || !Number.isFinite(actor.maxHealth) ||
-      actor.maxHealth <= 0 || !Number.isFinite(actor.health)) return 1;
-  return 2 - Math.max(0, Math.min(1, actor.health / actor.maxHealth));
+function outgoingDamageMultiplier(actor, time = 0) {
+  const weakness = actor?.weakness?.end > time && !isControlledAlly(actor,time) ? 1-actor.weakness.reduction : 1;
+  if (actor?.characterClass !== "berserker") return weakness;
+  const resource = livingResource(actor), maximum = actor[resource === "energy" ? "maxEnergy" : "maxHealth"];
+  return weakness * (Number.isFinite(maximum) && maximum > 0 && Number.isFinite(actor[resource]) ? 1 + Math.min(.5, Math.max(0, 1 - actor[resource] / maximum)) : 1);
 }
 
 // Ability healing is independent of outgoing damage and natural regeneration.
@@ -19,53 +61,58 @@ function abilityHealingPower(actor, raw) {
 }
 
 function receiveAbilityHealing(actor, raw) {
-  if (!actor || actor.finished || !Number.isFinite(actor.health) || actor.health <= 0 ||
-      !Number.isFinite(actor.maxHealth) || actor.maxHealth <= actor.health) return 0;
-  const restored = Math.min(actor.maxHealth - actor.health, abilityHealingPower(actor, raw));
-  actor.health += restored;
-  return restored;
+  return recoverResource(actor, "health", abilityHealingPower(actor, raw));
 }
 
 function physicalDamageAfterArmor(raw, armor = 0) {
   return Math.max(combatRules.minimumDamage,
-    Math.max(0, raw) * combatRules.armorScale / (combatRules.armorScale + Math.max(0, armor)));
+    Math.max(0, raw) * combatRules.armorScale / (combatRules.armorScale + Math.min(90, Math.max(0, armor))));
 }
 
 function elementalDamageAfterResistance(raw, resistance = 0) {
   // Negative percentage points are elemental weakness: -10 takes 110% damage.
   // Keep the upper cap and minimum damage shared by existing elemental hits.
   return Math.max(combatRules.minimumDamage,
-    Math.max(0, raw) * (1 - Math.min(100, resistance) / 100));
+    Math.max(0, raw) * (1 - Math.min(75, resistance) / 100));
 }
 
 const abilityCatalog = [
-  {id:"double",name:"Golpe Duplo",mode:"direction",cost:12,cooldown:3,range:25,stat:"strength",factor:1,color:"#ffe2a0",description:"Dois cortes à frente, cada um com 100% da Força."},
-  {id:"hook",name:"Gancho de Guerra",mode:"direction",cost:15,cooldown:5,range:100,stat:"strength",factor:1,color:"#dfbb88",description:"Projétil atinge o primeiro inimigo e o puxa. Dano igual à Força."},
-  {id:"circle",name:"Ataque Circular",mode:"instant",cost:18,cooldown:4,range:30,stat:"strength",factor:1.5,color:"#ffdd89",description:"Atinge todos ao redor com 150% da Força."},
-  {id:"iron",name:"Pele de Ferro",mode:"instant",cost:15,cooldown:8,range:0,color:"#bdccd0",description:"Armadura adicional igual a 50% da Força por 6s. Não acumula."},
-  {id:"fire",name:"Sopro de Fogo",mode:"direction",cost:18,cooldown:4,range:65,stat:"intellect",factor:1.5,element:"fireResistance",color:"#ff8a32",description:"Cone de fogo causa 150% do Intelecto em cada inimigo."},
-  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"intellect",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 PC (4s), causando 30% do Intelecto por PC (0,5s) dentro dela. Mínimo de 1 por pulso após a resistência."},
-  {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"intellect",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual ao Intelecto."},
-  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"intellect",factor:1.2,element:"lightningResistance",color:"#8dbeff",description:"120% do Intelecto em até 4 alvos, com saltos de até 50 unidades."},
-  {id:"orbs",name:"Orbes Sentinelas",mode:"instant",cost:24,cooldown:8,range:0,stat:"intellect",factor:1,color:"#d09bff",description:"Três orbes por até 10s. Cada uma causa dano mágico igual ao Intelecto ao tocar um inimigo."},
+  {id:"double",name:"Golpe Duplo",mode:"direction",cost:12,cooldown:3,range:25,stat:"power",physical:true,factor:1,color:"#ffe2a0",description:"Dois cortes à frente, cada um com 100% do Poder."},
+  {id:"hook",name:"Gancho de Guerra",mode:"direction",cost:15,cooldown:5,range:100,stat:"power",physical:true,factor:1,color:"#dfbb88",description:"Projétil atinge o primeiro inimigo e o puxa. Dano igual ao Poder."},
+  {id:"circle",name:"Ataque Circular",mode:"instant",cost:18,cooldown:4,range:30,stat:"power",physical:true,factor:1.5,color:"#ffdd89",description:"Atinge todos ao redor com 150% do Poder."},
+  {id:"iron",name:"Pele de Ferro",mode:"instant",cost:15,cooldown:8,range:0,color:"#bdccd0",description:"Reduz cada dano físico em 25% do Poder por 4s, após a Armadura. Não acumula."},
+  {id:"fire",name:"Sopro de Fogo",mode:"direction",cost:18,cooldown:4,range:65,stat:"power",factor:1.5,element:"fireResistance",color:"#ff8a32",description:"Cone de fogo causa 150% do Poder em cada inimigo."},
+  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"power",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 PC (4s), causando 30% do Poder por PC (0,5s) dentro dela. Mínimo de 1 por pulso após a resistência."},
+  {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"power",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual ao Poder."},
+  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"power",factor:2,element:"lightningResistance",color:"#8dbeff",description:"200%, 150%, 100% e 50% do Poder em até 4 alvos, com saltos de até 50 unidades."},
+  {id:"snowball",name:"Bola de Neve",mode:"direction",cost:20,cooldown:6,range:120,stat:"power",factor:1,element:"iceResistance",color:"#b9e9fa",description:"Projétil de gelo cresce nas primeiras 80 unidades: de 100% até 300% do Poder. Velocidade 80, alcance 120."},
+  {id:"aura",name:"Aura de Fogo",mode:"instant",cost:25,cooldown:12,range:0,stat:"power",factor:.2,element:"fireResistance",color:"#ff9b43",description:"Aura móvel de raio 22 por 4s. Causa 20% do Poder de fogo a cada 0,5s, em oito pulsos."},
+  {id:"weakness",name:"Veneno de Fraqueza",mode:"target",cost:20,cooldown:10,range:100,stat:"power",factor:1,element:"poisonResistance",color:"#b2ce73",description:"Causa 100% do Poder de veneno uma vez. Reduz o dano causado pelo inimigo em 25% por 4s."},
+  {id:"rage",name:"Raiva",mode:"instant",cost:15,cooldown:12,range:0,color:"#e68169",description:"Força adicional igual a 25% do Poder por 4s. Autoveneno causa 2% do recurso vital máximo a cada 0,5s; pode matar."},
+  {id:"mind",name:"Controle Mental",mode:"target",cost:30,cooldown:16,range:100,color:"#80d8c0",description:"Transforma um inimigo em aliado por 4s. Um controlado por vez; chefes imunes. Aliados não são alvos nem recebem fogo amigo."},
   {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:"Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até 90 unidades, sem causar dano."},
-  {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"intellect",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Intelecto, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
+  {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"power",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Poder, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
 ];
 
 function createAbilitySystem(api) {
   const bar=document.getElementById("ability-slots"), picker=document.getElementById("ability-picker");
   const choices=document.getElementById("ability-choices");
   const tooltip=document.getElementById("ability-tooltip");
-  const tip=Object.fromEntries(["icon","type","name","key","description","cost","cooldown","power-label","power","note"]
+  const tip=Object.fromEntries(["icon","type","name","key","description","evolution","cost","cooldown","power-label","power","note"]
     .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
   const summaries={
     double:"Desfere dois cortes rápidos à frente.",hook:"Puxa o primeiro inimigo atingido.",
     heal:"Recupera sua Vida imediatamente.",
-    circle:"Golpeia todos os inimigos ao redor.",iron:"Reforça a armadura por 6 s.",
+    circle:"Golpeia todos os inimigos ao redor.",iron:"Reduz o dano físico recebido por 4 s.",
     fire:"Queima os inimigos em um cone à frente.",poison:"Cria uma poça venenosa por 8 PC (4 s).",
     ice:"Congela um alvo por até 3 s. O próximo golpe quebra o gelo.",
     chain:"Descarga que salta entre até 4 inimigos.",
     orbs:"Invoca 3 orbes que atacam inimigos próximos por até 10 s.",
+    snowball:"Lança uma bola de neve que cresce e acumula dano de gelo.",
+    aura:"Chamas acompanham você e queimam os inimigos próximos.",
+    weakness:"Causa um impacto de veneno e enfraquece um inimigo por 4 s.",
+    rage:"Ganha Força por 4 s e sofre autoveneno contínuo, que pode matar.",
+    mind:"Um inimigo vira aliado, segue você e combate outros inimigos.",
     decoy:"Distrai inimigos por até 6 s e resiste a 2 golpes."
   };
   let tooltipSource=null,tooltipSignature="";
@@ -74,9 +121,15 @@ function createAbilitySystem(api) {
   let fixedSlots = [];
   let equipmentSkills = [];
   let iron=null, orbs=[], decoy=null;
+  let aura=null, rage=null, mind=null;
+  const poisonTargets=new Map();
+  const hookPulls=new Map(),hookStuns=new Map();
   const buttons=[];
   const choiceButtons=[];
   const now=()=>api.time();
+  const slotCount=()=>api.player()?.characterClass==="scholar"?6:5;
+  const potency=skill=>abilityPotency(api.player(),skill,api.equippedItems?.()||[]);
+  const cooldown=skill=>abilityCooldown(api.player(),skill,api.equippedItems?.()||[]);
   const cooldownRemaining=skill=>Math.max(0,(cooldowns.get(skill?.id)||0)-now());
   // Project effects from the body while retaining foot coordinates for collision.
   const bodyOffset=10;
@@ -85,7 +138,9 @@ function createAbilitySystem(api) {
   const say=text=>api.notice?.(text);
   const lookup=id=>abilityCatalog.find(skill=>skill.id===id);
   const isFixed = index => index >= 0 && index < fixedSlots.length;
-  const alive=()=>api.enemies().filter(enemy=>enemy.health>0);
+  const living=()=>api.enemies().filter(enemy=>enemy.health>0);
+  const alive=()=>living().filter(enemy=>isHostileTarget(enemy,now()));
+  const snapshot=skill=>({power:Math.max(0,api.player().power||0)*potency(skill),...newSkillValues(skill.id,api.player())});
   function hideTooltip(){
     tooltipSource?.button.removeAttribute("aria-describedby");
     tooltipSource=null;tooltipSignature="";tooltip.hidden=true;
@@ -104,30 +159,73 @@ function createAbilitySystem(api) {
     if(!tooltipSource)return;
     const skill=tooltipSource.skill(),p=api.player();
     if(!skill||!p||p.finished||tooltipSource.button.hidden){hideTooltip();return;}
-    const signature=[skill.id,p.strength,p.intellect,p.characterClass,p.health,p.maxHealth,tooltipSource.key].join("|");
+    const signature=[skill.id,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
     if(signature===tooltipSignature)return;
     tooltipSignature=signature;
+    tooltip.dataset.ability=skill.id;
     const elements={fireResistance:"Fogo",poisonResistance:"Veneno",iceResistance:"Gelo",lightningResistance:"Elétrico"};
     tip.icon.src=`assets/abilities/${skill.id}.webp`;
-    tip.type.textContent=elements[skill.element]||(skill.stat==="strength"?"Físico":skill.stat?"Mágico":"Suporte");
+    tip.type.textContent=elements[skill.element]||(skill.physical?"Físico":skill.stat?"Mágico":"Suporte");
     tip.name.textContent=skill.name;tip.description.textContent=summaries[skill.id];
-    tip.cost.textContent=String(Math.floor(skill.cost));tip.cooldown.textContent=`${Math.floor(skill.cooldown)} s`;
+    const cuts=skill.id==="double"?doubleAttackCuts(p):0;
+    const circle=skill.id==="circle"?circularAttackValues(p,skill):null;
+    const fire=skill.id==="fire"?fireBreathValues(p,skill):null;
+    const chain=skill.id==="chain"?chainLightningValues(p,skill):null;
+    const poison=skill.id==="poison"?poisonFlaskValues(p,skill):null;
+    const ice=skill.id==="ice"&&icePrisonEvolved(p);
+    const hook=skill.id==="hook"&&hookEvolved(p);
+    const skin=skill.id==="iron"?ironSkinValues(p):null;
+    const illusionHits=skill.id==="decoy"?decoyHitCount(p):0;
+    const variant=newSkillVariants[skill.id]?newSkillValues(skill.id,p):null;
+    const newEvolution={snowball:"Acumula mais dano ao crescer.",aura:"Chamas mais amplas e intensas.",weakness:"Reduz ainda mais o dano do inimigo.",rage:"Concede mais Força.",mind:"Controle mais duradouro."};
+    const evolution=variant?.evolved?newEvolution[skill.id]:cuts===3?"Um golpe adicional.":circle?.evolved?"Corte ampliado e mais poderoso.":fire?.evolved?"Chamas mais longas e poderosas.":chain?.evolved?"Descargas mais poderosas.":poison?.evolved?"Poça duradoura e veneno persistente.":ice?"Gelo denso: golpes reduzem sua duração.":hook?"Atordoa por 1s após puxar.":skin?.evolved?"Proteção mais forte e duradoura.":illusionHits===4?"Resiste a 4 golpes.":"";
+    tip.evolution.hidden=!evolution;
+    tip.evolution.textContent=evolution;
+    tip.cost.textContent=String(Math.floor(skill.cost));tip.cooldown.textContent=`${Math.floor(cooldown(skill))} s`;
     tip.key.hidden=!tooltipSource.key;tip.key.textContent=tooltipSource.key||"";
-    const damage=Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*(skill.factor||0)*outgoingDamageMultiplier(p)));
-    const labels={double:"Dano · 2 cortes",poison:"Dano por PC",ice:"Dano ao quebrar gelo",chain:"Dano por alvo",orbs:"Dano por orbe"};
+    const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(p,now())));
+    const damage=damageFor(circle?.factor??fire?.factor??skill.factor??0);
+    const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por PC",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
     tip["power-label"].textContent=labels[skill.id]||"Dano";
-    tip.power.textContent=skill.id==="double"?`${damage} × 2`:String(damage);
+    tip.power.textContent=chain?chain.factors.map(damageFor).join(" → "):skill.id==="double"?`${damage} × ${cuts}`:String(damage);
     tip.note.textContent="Dano base, antes da defesa do alvo.";
-    if(skill.id==="poison")tip.note.textContent="1 PC = 0,5 s. Até 8 pulsos; mínimo de 1 após a resistência.";
+    if(poison){
+      tip.description.textContent=`Cria uma poça venenosa por ${poison.durationPC} PC (${poison.durationPC/2} s).`;
+      tip.note.textContent=`1 PC = 0,5 s. Até ${poison.durationPC} pulsos; mínimo de 1 após a resistência.`;
+    }
+    if(skill.id==="ice"){
+      tip.description.textContent=ice?"Congela um alvo por até 3 s.":summaries.ice;
+      tip.note.textContent="Estilhaça ao terminar. Reaplicar quebra a prisão anterior.";
+    }
     if(skill.healing){
       tip.type.textContent="Recuperação";tip["power-label"].textContent="Cura";
-      tip.power.textContent=String(Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor)));
-      tip.note.textContent="Limitada à Vida máxima. Curandeiro recebe o dobro.";
+      tip.power.textContent=String(p.race==="ghost"?0:Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor*potency(skill))));
+      tip.note.textContent=p.race==="ghost"?"Fantasma não recupera Vida nem Energia com Cura.":"Limitada à Vida máxima. Curandeiro recebe o dobro.";
     }else if(skill.id==="iron"){
-      tip.type.textContent="Proteção";tip["power-label"].textContent="Armadura";
-      tip.power.textContent=`+${Math.floor(p.strength*.5)}`;tip.note.textContent="Não acumula.";
+      tip.type.textContent="Proteção";tip["power-label"].textContent="Redução física";
+      tip.description.textContent=`Reduz o dano físico recebido por ${skin.duration/1000} s.`;
+      tip.power.textContent=String(Math.floor(skin.reduction));tip.note.textContent="Após a Armadura. Não acumula.";
     }else if(skill.id==="decoy"){
-      tip["power-label"].textContent="Resistência da isca";tip.power.textContent="2 golpes";tip.note.textContent="Não causa dano.";
+      tip.description.textContent=`Distrai inimigos por até 6 s e resiste a ${illusionHits} golpes.`;
+      tip["power-label"].textContent="Resistência da isca";tip.power.textContent=`${illusionHits} golpes`;tip.note.textContent="Não causa dano.";
+    }else if(variant){
+      if(skill.id==="snowball"){
+        tip["power-label"].textContent="Dano de gelo";tip.power.textContent=`${damageFor(1)} → ${damageFor(variant.maxFactor)}`;
+        tip.note.textContent="Cresce até 80 unidades. Alcance 120; atinge o primeiro inimigo.";
+      }else if(skill.id==="aura"){
+        tip["power-label"].textContent="Dano por pulso";tip.power.textContent=String(damageFor(variant.factor));
+        tip.note.textContent=`8 pulsos em 4 s. Raio ${variant.radius}. Não acumula.`;
+      }else if(skill.id==="weakness"){
+        tip["power-label"].textContent="Dano único";tip.note.textContent=`Reduz o dano do inimigo em ${Math.round(variant.reduction*100)}% por 4 s.`;
+      }else if(skill.id==="rage"){
+        tip.type.textContent="Fortalecimento";
+        tip["power-label"].textContent="Força extra";tip.power.textContent=`+${Math.floor(Math.max(0,p.power||0)*variant.factor*potency(skill))}`;
+        tip.note.textContent="Autoveneno: 2% do máximo vital por pulso. Pode matar.";
+      }else if(skill.id==="mind"){
+        tip.type.textContent="Controle";
+        tip["power-label"].textContent="Duração";tip.power.textContent=`${variant.duration/1000} s`;
+        tip.note.textContent="Um aliado por vez. Chefes imunes; sem fogo amigo.";
+      }
     }
     tooltip.style.setProperty("--ability-color",skill.color);
     positionTooltip();
@@ -153,12 +251,12 @@ function createAbilitySystem(api) {
   function cancel(){aiming=null;closePicker();render();}
   function usable(){return api.player()&&!api.player().finished&&api.active();}
   function syncEquipment(){
-    const available=[...new Set(api.equipmentAbilities().filter(id=>lookup(id)))];
+    const available=api.player()?.skillTestMode?abilityCatalog.map(skill=>skill.id):[...new Set(api.equipmentAbilities().filter(id=>lookup(id)))];
     const changed=available.join("|")!==equipmentSkills.join("|");
     equipmentSkills=available;
     if(aiming&&!fixedSlots.includes(aiming.id)&&!available.includes(aiming.id))aiming=null;
     if(changed)closePicker();
-    for(let i=fixedSlots.length;i<5;i++)if(!available.includes(slots[i]))slots[i]=null;
+    for(let i=fixedSlots.length;i<slotCount();i++)if(!available.includes(slots[i]))slots[i]=null;
     for(const id of available)if(!slots.includes(id)){
       const empty=slots.findIndex((value,index)=>index>=fixedSlots.length&&!value);
       if(empty<0)break;slots[empty]=id;
@@ -171,14 +269,16 @@ function createAbilitySystem(api) {
     render();
   }
   function render(){
-    const energy=api.player()?.energy??0;
+    bar.style.gridTemplateColumns=`repeat(${slotCount()}, var(--ability-size))`;
+    bar.setAttribute("aria-label",`Habilidades, teclas de 1 a ${slotCount()}`);
     buttons.forEach((button,index)=>{
+      button.hidden=index>=slotCount();
       const skill=lookup(slots[index]),remaining=cooldownRemaining(skill);
       const fixed = isFixed(index);
       button.style.setProperty("--skill-image",skill?`url("assets/abilities/${skill.id}.webp")`:"none");
       button.dataset.aiming=String(!!aiming&&aiming.id===skill?.id);
       button.dataset.cooling=String(remaining>0);
-      button.dataset.energyInsufficient=String(!!skill&&energy<skill.cost);
+      button.dataset.energyInsufficient=String(!!skill&&!canSpendEnergy(api.player(),skill.cost));
       button.dataset.fixed = String(fixed);
       button.setAttribute("aria-haspopup", String(!fixed));
       if (fixed) button.removeAttribute("aria-controls");
@@ -191,7 +291,7 @@ function createAbilitySystem(api) {
     refreshTooltip();
   }
   function assign(index,id){
-    if(!lookup(id)||index<0||index>4)return;
+    if(!lookup(id)||index<0||index>=slotCount())return;
     if (isFixed(index)) {
       say(lookup(slots[index]).name + " é uma habilidade fixa.");
       return;
@@ -200,7 +300,7 @@ function createAbilitySystem(api) {
     slots[index]=id;aiming=null;closePicker();render();
     say(`${index+1}: ${lookup(id).name}. Use a tecla ${index+1}.`);
   }
-  for(let i=0;i<5;i++){
+  for(let i=0;i<6;i++){
     const button=document.createElement("button"),key=document.createElement("b"),timer=document.createElement("small");
     button.type="button";button.className="ability-slot";key.textContent=i+1;
     button.setAttribute("aria-haspopup","true");button.setAttribute("aria-controls","ability-picker");
@@ -218,7 +318,7 @@ function createAbilitySystem(api) {
       aiming=null;editing=i;picker.hidden=false;
       buttons.forEach((b,j)=>b.setAttribute("aria-expanded",j===i?"true":"false"));
       document.getElementById("ability-picker-title").textContent=`Escolher habilidade · Slot ${i+1}`;
-      choiceButtons.find(choice=>!choice.hidden)?.focus();api.stop();render();
+      choiceButtons.find(choice=>!choice.hidden)?.focus();render();
     });
   }
   for(const skill of abilityCatalog){
@@ -234,34 +334,99 @@ function createAbilitySystem(api) {
   document.getElementById("ability-picker-close").addEventListener("click",()=>{closePicker();api.focus();});
   function flash(x,y,r,color,kind="ring",angle=0){effects.push({x,y,r,color,kind,angle,start:now(),end:now()+350});}
   function amount(skill,target,factor=skill.factor){
-    const raw=Math.max(0,api.player()[skill.stat]||0)*factor*outgoingDamageMultiplier(api.player());
-    return skill.stat==="strength"?physicalDamageAfterArmor(raw,target.armor||0):
+    const raw=Math.max(0,api.player()[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(api.player(),now());
+    return skill.physical?physicalDamageAfterArmor(raw,target.armor||0):
       elementalDamageAfterResistance(raw,target[skill.element]||0);
   }
-  function breakIce(target){
-    if(!target.prison)return;
+  function shatterIce(target){
+    if(!target.prison)return false;
     const prison=target.prison;target.prison=null;
-    if(prison.until>now()&&target.health>0){
-      const damage=elementalDamageAfterResistance(prison.power*outgoingDamageMultiplier(api.player()),target.iceResistance||0);
+    if(isHostileTarget(target,now())){
+      const damage=elementalDamageAfterResistance(prison.power*outgoingDamageMultiplier(api.player(),now()),target.iceResistance||0);
       dealDamage(target,damage,damageColors.ice,{kind:"magic",element:"ice"});flash(target.x,target.y,12,"#adf0ff");
+      return true;
     }
+    return false;
+  }
+  function breakIce(target){
+    if(!isHostileTarget(target,now()))return false;
+    const prison=target.prison;if(!prison)return false;
+    if(prison.evolved&&prison.until>now())prison.until=Math.max(now(),prison.until-1000);
+    return !prison.evolved||prison.until<=now()?shatterIce(target):false;
   }
   function dealDamage(target,damage,color,component){
+    if(!isHostileTarget(target,now()))return;
     const living=target.health>0;
     const before=target.health;
     const adjusted=api.modifyDamage?.(target,damage,component)??damage;
+    if(api.damageEnemy){api.damageEnemy(target,adjusted,color);return;}
     target.health=Math.max(0,target.health-adjusted);
     api.enemyDamaged?.(target,before-target.health);
     api.damageNumber?.(target,before-target.health,color);
     if(living&&target.health===0)api.defeat(target);
   }
-  function hurt(target,skill,factor){
-    if(!target.health)return;
+  function hurt(target,skill,factor,at=now()){
+    if(!isHostileTarget(target,now())||!isHostileTarget(target,at))return;
     const damage=amount(skill,target,factor);if(damage>0)breakIce(target);
-    const color=skill.stat==="strength"?damageColors.physical:
+    if(target.health<=0)return;
+    const color=skill.physical?damageColors.physical:
       damageColors[skill.element?.replace("Resistance","")]||skill.color;
-    dealDamage(target,damage,color,{kind:skill.stat==="strength"?"physical":"magic",
+    dealDamage(target,damage,color,{kind:skill.physical?"physical":"magic",
       element:skill.element?.replace("Resistance","")??null});target.flashUntil=now()+150;
+  }
+  function hurtCaptured(target,skill,power,factor=skill.factor,at=now()){
+    if(!isHostileTarget(target,now())||!isHostileTarget(target,at))return;
+    const raw=Math.max(0,power)*factor*outgoingDamageMultiplier(api.player(),now());
+    const damage=elementalDamageAfterResistance(raw,effectiveResistance(target,skill.element));
+    if(damage>0)breakIce(target);
+    if(target.health<=0)return;
+    dealDamage(target,damage,damageColors[skill.element.replace("Resistance","")],{kind:"magic",element:skill.element.replace("Resistance","")});
+    target.flashUntil=now()+150;
+  }
+  function endRage(){
+    if(rage){rage.actor.strength-=rage.bonus;rage=null;api.refresh();}
+  }
+  function releaseMind(time=now()){
+    if(!mind)return;
+    const enemy=mind.enemy;
+    enemy.controlledUntil=Math.min(enemy.controlledUntil,time);
+    mind=null;api.controlChanged?.(enemy);
+  }
+  function dominate(enemy,values){
+    releaseMind();
+    enemy.prison=null;hookPulls.delete(enemy);hookStuns.delete(enemy);
+    enemy.controlledFrom=now();enemy.controlledUntil=now()+values.duration;
+    mind={enemy,start:now(),end:enemy.controlledUntil,evolved:values.evolved};
+    api.controlChanged?.(enemy);
+  }
+  function syncControl(){
+    if(mind&&(mind.enemy.health<=0||mind.end<=now()||!api.enemies().includes(mind.enemy)))releaseMind();
+  }
+  // Run before orders/AI as well as in tick: expiring buffs cannot leak into
+  // a basic attack, and the poison cost cannot be evaded by changing floors.
+  function prepare(){
+    if(api.paused?.())return;
+    syncControl();
+    if(!rage)return;
+    const effect=rage,p=effect.actor;
+    while(effect.next<=Math.min(now(),effect.end)&&actorAlive(p)){
+      const at=effect.next;effect.next+=combatRules.pcMs;
+      const damage=effect.vitalMaximum*.02*(1-effectiveResistance(p,"poisonResistance")/100);
+      api.selfDamage?.(damage,at,damageColors.poison);
+      if(p.finished||!actorAlive(p))return;
+    }
+    if(rage===effect&&now()>=effect.end)endRage();
+  }
+  function tickAura(){
+    const effect=aura;if(!effect)return true;
+    while(effect.next<=Math.min(now(),effect.end)){
+      const at=effect.next;effect.next+=combatRules.pcMs;
+      for(const enemy of alive())if(Math.hypot(enemy.x-api.player().x,enemy.y-api.player().y)<=effect.radius+enemy.radius&&api.line(api.player(),enemy,0))
+        hurtCaptured(enemy,lookup("aura"),effect.power,effect.factor,at);
+      if(api.paused?.())return false;
+    }
+    if(now()>=effect.end)aura=null;
+    return true;
   }
   function cone(skill,angle,range,halfAngle,factor){
     const p=api.player();
@@ -277,46 +442,70 @@ function createAbilitySystem(api) {
     if(skill.mode==="direction"){const origin=bodyOrigin();return Math.hypot(point.x-origin.x,point.y-origin.y)>1;}
     const enemy=skill.mode==="target"?targetAt(point):null;
     const destination=enemy||point;
-    return (skill.mode!=="target"||!!enemy)&&(skill.mode==="ground"||Math.hypot(destination.x-p.x,destination.y-p.y)<=skill.range)&&
+    return (skill.mode!=="target"||!!enemy)&&!(skill.id==="mind"&&enemy?.isBoss)&&(skill.mode==="ground"||Math.hypot(destination.x-p.x,destination.y-p.y)<=skill.range)&&
       api.floorClear(destination.x,destination.y,skill.mode==="ground"?(skill.id==="decoy"?api.decoyRadius:2):0)&&api.line(p,destination,0);
   }
-  function targetAt(point){return api.targetAt(point);}
+  function targetAt(point){const target=api.targetAt(point);return isHostileTarget(target,now())?target:null;}
   function cast(skill,point){
     if(!usable())return false;
     const p=api.player();
     if(cooldownRemaining(skill)>0){aiming=null;say("Habilidade em recarga.");render();return false;}
     if(!valid(skill,point)){cancel();say("Mira cancelada.");return false;}
-    if(p.energy<skill.cost){say("Energia insuficiente.");return false;}
-    if(skill.healing&&(p.health<=0||p.health>=p.maxHealth)){
+    if(!canSpendEnergy(p,skill.cost)){say("Energia insuficiente.");return false;}
+    if(skill.healing&&p.race!=="ghost"&&(!actorAlive(p)||freeResource(p,"health")>=p.maxHealth)){
       say(p.health<=0?"Não é possível curar após a morte.":"Vida já está cheia.");render();return false;
     }
-    cooldowns.set(skill.id,now()+skill.cooldown*1000);p.energy-=skill.cost;aiming=null;api.stop();
+    if(!spendEnergy(p,skill.cost,now()))return false;
+    cooldowns.set(skill.id,now()+cooldown(skill)*1000);aiming=null;api.stop();
     const angle=skill.mode==="direction"?directionAngle(point):Math.atan2(point.y-p.y,point.x-p.x);if(skill.mode==="direction"||skill.mode==="target")api.face(angle);
     if(skill.healing){
-      receiveAbilityHealing(p,Math.max(0,p[skill.stat]||0)*skill.factor);
+      receiveAbilityHealing(p,Math.max(0,p[skill.stat]||0)*skill.factor*potency(skill));
       effects.push({kind:"heal",start:now(),end:now()+600});
     }else if(skill.id==="double"){
-      api.beginDouble(angle);cone(skill,angle,25,.85);
-      scheduled.push({at:now()+doubleCutDelayMs,id:"double",angle});
+      const cuts=doubleAttackCuts(p);
+      api.beginDouble(angle,cuts);
+      // Lock only the number of cuts at cast time; damage keeps its existing
+      // per-impact attribute/modifier lookup, including gear changes and Fury.
+      for(let cut=1;cut<cuts;cut++)scheduled.push({at:now()+doubleCutDelayMs*cut,id:"double",angle});
+      cone(skill,angle,25,.85);
     }else if(skill.id==="circle"){
-      for(const enemy of alive())if(Math.hypot(enemy.x-p.x,enemy.y-p.y)<=30+enemy.radius&&api.line(p,enemy,0))hurt(enemy,skill);
-      effects.push({kind:"circular",start:now(),end:now()+350,angle:api.heading()});
+      const {radius,factor}=circularAttackValues(p,skill);
+      for(const enemy of alive())if(Math.hypot(enemy.x-p.x,enemy.y-p.y)<=radius+enemy.radius&&api.line(p,enemy,0))hurt(enemy,skill,factor);
+      effects.push({kind:"circular",start:now(),end:now()+350,angle:api.heading(),radius});
     }else if(skill.id==="iron"){
-      if(iron)p.armor-=iron.bonus;
-      const bonus=p.strength*.5;p.armor+=bonus;iron={bonus,start:now(),end:now()+6000};
-    }else if(skill.id==="fire")cone(skill,angle,65,Math.PI/6);
-    else if(skill.id==="hook")missiles.push({x:p.x,y:p.y,origin:{x:p.x,y:p.y},angle,traveled:0,skill});
-    else if(skill.id==="poison")effects.push({x:p.x,y:p.y,to:{x:point.x,y:point.y},color:skill.color,kind:"flask",start:now(),end:now()+350});
+      const {evolved,reduction,duration}=ironSkinValues(p);
+      iron={evolved,reduction,start:now(),end:now()+duration};
+    }else if(skill.id==="fire"){
+      const {range,factor}=fireBreathValues(p,skill);
+      cone(skill,angle,range,Math.PI/6,factor);
+    }else if(skill.id==="hook")missiles.push({x:p.x,y:p.y,origin:{x:p.x,y:p.y},angle,traveled:0,skill,evolved:hookEvolved(p)});
+    else if(skill.id==="poison")effects.push({x:p.x,y:p.y,to:{x:point.x,y:point.y},color:skill.color,kind:"flask",start:now(),end:now()+350,...poisonFlaskValues(p,skill)});
     else if(skill.id==="ice"){
-      const enemy=targetAt(point);enemy.prison={start:now(),until:now()+3000,power:p.intellect};enemy.state="idle";enemy.remaining=0;
+      const enemy=targetAt(point),prison={start:now(),until:now()+3000,power:p.power*potency(skill),evolved:icePrisonEvolved(p)};
+      shatterIce(enemy);
+      if(enemy.health>0){enemy.prison=prison;enemy.state="idle";enemy.remaining=0;}
     }else if(skill.id==="chain"){
+      const {factors}=chainLightningValues(p,skill);
       let target=targetAt(point),from=p;const hit=new Set();
       for(let i=0;i<4&&target;i++){
-        hit.add(target);hurt(target,skill);effects.push({x:from.x,y:from.y,to:{x:target.x,y:target.y},kind:"bolt",color:skill.color,start:now(),end:now()+400});
+        hit.add(target);hurt(target,skill,factors[i]);effects.push({x:from.x,y:from.y,to:{x:target.x,y:target.y},kind:"bolt",color:skill.color,start:now(),end:now()+400});
         from=target;target=alive().filter(e=>!hit.has(e)&&Math.hypot(e.x-from.x,e.y-from.y)<=50&&api.line(from,e,0)).sort((a,b)=>Math.hypot(a.x-from.x,a.y-from.y)-Math.hypot(b.x-from.x,b.y-from.y))[0];
       }
     }else if(skill.id==="orbs")orbs=[0,1,2].map(i=>({phase:i*Math.PI*2/3,end:now()+10000}));
-    else if(skill.id==="decoy")decoy={x:point.x,y:point.y,health:2,end:now()+6000,
+    else if(skill.id==="snowball")missiles.push({x:p.x,y:p.y,angle,traveled:0,skill,speed:80,...snapshot(skill)});
+    else if(skill.id==="aura")aura={...snapshot(skill),start:now(),end:now()+4000,next:aura?.end>now()?aura.next:now()+combatRules.pcMs};
+    else if(skill.id==="weakness"){
+      const enemy=targetAt(point),values=snapshot(skill);
+      hurtCaptured(enemy,skill,values.power);
+      if(enemy.health>0)enemy.weakness={reduction:values.reduction,end:now()+4000};
+    }else if(skill.id==="rage"){
+      const next=rage?.end>now()?rage.next:now()+combatRules.pcMs,values=snapshot(skill);
+      endRage();
+      const bonus=values.power*values.factor;
+      p.strength+=bonus;
+      rage={...values,actor:p,bonus,vitalMaximum:p[livingResource(p)==="energy"?"maxEnergy":"maxHealth"],start:now(),end:now()+4000,next};
+    }else if(skill.id==="mind")dominate(targetAt(point),snapshot(skill));
+    else if(skill.id==="decoy")decoy={x:point.x,y:point.y,health:decoyHitCount(p),end:now()+6000,
       direction:api.heading(),moving:false,stride:0,order:null,appearance:api.decoyAppearance()};
     say(`${skill.name} utilizada.`);api.refresh();render();return true;
   }
@@ -326,23 +515,110 @@ function createAbilitySystem(api) {
     const skill=lookup(slots[index]);if(!skill)return;
     closePicker();aiming=null;
     if(cooldownRemaining(skill)>0){say("Habilidade em recarga.");render();return;}
-    if(api.player().energy<skill.cost){say("Energia insuficiente.");render();return;}
+    if(!canSpendEnergy(api.player(),skill.cost)){say("Energia insuficiente.");render();return;}
     if(skill.mode==="instant")cast(skill,api.player());
-    else{aiming=skill;api.stop();say(`${skill.name} — ${modes[skill.mode]}. Clique para usar. Clique inválido, botão direito ou Esc cancelam.`);render();}
+    else{aiming=skill;say(`${skill.name} — ${modes[skill.mode]}. Clique para usar. Clique inválido, botão direito ou Esc cancelam.`);render();}
   }
   function reset(){
-    if(iron&&api.player())api.player().armor-=iron.bonus;
+    endRage();releaseMind();aura=null;
     iron=null;orbs=[];decoy=null;effects=[];missiles=[];scheduled=[];cooldowns.clear();aiming=null;closePicker();
+    poisonTargets.clear();
+    hookPulls.clear();hookStuns.clear();
     fixedSlots = api.fixedAbilities();
-    slots = Array.from({length:5},(_,index)=>fixedSlots[index]||null);
+    slots = Array.from({length:slotCount()},(_,index)=>fixedSlots[index]||null);
     syncEquipment();
   }
   function clearFloor(){
+    releaseMind();
+    if(api.player()?.finished){endRage();aura=null;}
     effects=[];missiles=[];scheduled=[];orbs=[];decoy=null;aiming=null;closePicker();
+    poisonTargets.clear();
+    hookPulls.clear();hookStuns.clear();
+  }
+  function beginHookPull(enemy,missile){
+    const p=api.player(),distance=Math.hypot(p.x-enemy.x,p.y-enemy.y),length=Math.max(0,distance-14);
+    const fraction=distance>0?length/distance:0;
+    hookPulls.set(enemy,{from:{x:enemy.x,y:enemy.y},to:{x:enemy.x+(p.x-enemy.x)*fraction,y:enemy.y+(p.y-enemy.y)*fraction},
+      anchor:{x:p.x,y:p.y},start:now(),end:now()+Math.min(1000,length/(missile.skill.range-14)*1000),evolved:missile.evolved});
+    enemy.state="idle";enemy.remaining=0;enemy.moving=false;
+  }
+  function tickHooks(){
+    const time=now(),enemies=alive();
+    for(const [enemy,until]of hookStuns)if(!enemies.includes(enemy)||until<=time)hookStuns.delete(enemy);
+    for(const [enemy,pull]of hookPulls){
+      if(!enemies.includes(enemy)){hookPulls.delete(enemy);continue;}
+      const progress=pull.end<=pull.start?1:Math.max(0,Math.min(1,(time-pull.start)/(pull.end-pull.start)));
+      const desired={x:pull.from.x+(pull.to.x-pull.from.x)*progress,y:pull.from.y+(pull.to.y-pull.from.y)*progress};
+      let blocked=false,remaining=Math.hypot(desired.x-enemy.x,desired.y-enemy.y);
+      // Sweep the body's whole route even when a frame advances a large interval.
+      while(remaining>1e-7){
+        const step=Math.min(3,remaining),x=enemy.x+(desired.x-enemy.x)*step/remaining,y=enemy.y+(desired.y-enemy.y)*step/remaining;
+        if(!api.enemyCanStand(enemy,x,y)){blocked=true;break;}
+        enemy.x=x;enemy.y=y;remaining=Math.hypot(desired.x-enemy.x,desired.y-enemy.y);
+      }
+      if(blocked||progress>=1){
+        hookPulls.delete(enemy);
+        if(pull.evolved)hookStuns.set(enemy,Math.max(hookStuns.get(enemy)||0,time+1000));
+      }
+    }
+  }
+  const hookControlled=enemy=>enemy.health>0&&(hookPulls.has(enemy)||(hookStuns.get(enemy)||0)>now());
+  function tickPoison(){
+    const time=now(),pools=effects.filter(effect=>effect.kind==="poison"),enemies=living();
+    const lastPoolEnd=Math.max(0,...pools.map(pool=>pool.end));
+    const contacts=new Map();
+    for(const enemy of poisonTargets.keys())if(!enemies.includes(enemy))poisonTargets.delete(enemy);
+    for(const enemy of enemies){
+      const touching=pools.filter(pool=>Math.hypot(enemy.x-pool.x,enemy.y-pool.y)<=pool.r&&api.line(pool,enemy,0));
+      contacts.set(enemy,touching);
+      let state=poisonTargets.get(enemy);
+      if(!state){
+        const pending=touching.filter(pool=>pool.tick<=pool.end);
+        if(!pending.length)continue;
+        state={next:Math.min(...pending.map(pool=>pool.tick)),evolvedUntil:0,residualUntil:0,evolvedInside:false};
+        poisonTargets.set(enemy,state);
+      }
+      const evolved=touching.filter(pool=>pool.evolved&&pool.start<=time&&time<=pool.end);
+      if(evolved.length)state.evolvedUntil=Math.max(state.evolvedUntil,...evolved.map(pool=>pool.end));
+      else if(state.evolvedInside)state.residualUntil=Math.min(time+2000,state.evolvedUntil);
+      state.evolvedInside=!!evolved.length;
+    }
+    function advancePools(through){
+      for(const pool of pools){
+        const end=Math.min(through,pool.end);
+        if(pool.tick<=end)pool.tick+=(Math.floor((end-pool.tick)/combatRules.pcMs)+1)*combatRules.pcMs;
+      }
+    }
+    // One clock per enemy preserves the cadence through overlap, exits and re-entry.
+    // Pool clocks only seed newly exposed enemies; a second pool cannot add a pulse.
+    for(;;){
+      const at=Math.min(Infinity,...Array.from(poisonTargets.values(),state=>
+        state.next<=Math.min(time,Math.max(lastPoolEnd,state.residualUntil))?state.next:Infinity));
+      if(!Number.isFinite(at))break;
+      for(const [enemy,state]of poisonTargets){
+        if(state.next!==at)continue;
+        state.next+=combatRules.pcMs;
+        if(enemy.health<=0)continue;
+        const inside=(contacts.get(enemy)||[]).filter(pool=>pool.start<at&&at<=pool.end);
+        const evolved=inside.filter(pool=>pool.evolved);
+        if(evolved.length)state.evolvedUntil=Math.max(state.evolvedUntil,...evolved.map(pool=>pool.end));
+        const skill=lookup("poison");
+        if(inside.length)hurt(enemy,skill,undefined,at);
+        else if(at<=state.residualUntil)hurt(enemy,skill,skill.factor/2,at);
+      }
+      advancePools(at);
+      // Finish this pulse for all exposed enemies before respecting the level-up pause.
+      if(api.paused?.())return false;
+    }
+    advancePools(time);
+    for(const [enemy,state]of poisonTargets)
+      if(enemy.health<=0||(lastPoolEnd<=time&&state.residualUntil<=time))poisonTargets.delete(enemy);
+    return true;
   }
   function tick(dt){
     const p=api.player();if(!p||p.finished||api.paused?.())return;
-    if(iron&&now()>=iron.end){p.armor-=iron.bonus;iron=null;api.refresh();}
+    prepare();if(p.finished)return;
+    if(iron&&now()>=iron.end){iron=null;api.refresh();}
     for(const event of [...scheduled]){
       if(event.at>now())continue;
       scheduled.splice(scheduled.indexOf(event),1);
@@ -351,33 +627,27 @@ function createAbilitySystem(api) {
     }
     for(const effect of effects){
       if(effect.kind==="flask"&&effect.end<=now()&&!effect.landed){
-        const duration=lookup("poison").durationPC*combatRules.pcMs;
-        effect.landed=true;effects.push({x:effect.to.x,y:effect.to.y,r:28,color:effect.color,kind:"poison",start:effect.end,end:effect.end+duration,tick:effect.end+combatRules.pcMs});
-      }
-      if(effect.kind==="poison")while(effect.tick<=Math.min(now(),effect.end)){
-        for(const enemy of alive())if(Math.hypot(enemy.x-effect.x,enemy.y-effect.y)<=effect.r&&api.line(effect,enemy,0))hurt(enemy,lookup("poison"));
-        effect.tick+=combatRules.pcMs;
-        if(api.paused?.()){render();return;}
+        const duration=effect.durationPC*combatRules.pcMs;
+        effect.landed=true;effects.push({x:effect.to.x,y:effect.to.y,r:28,color:effect.color,kind:"poison",start:effect.end,end:effect.end+duration,tick:effect.end+combatRules.pcMs,evolved:effect.evolved});
       }
     }
+    if(!tickPoison()){render();return;}
+    if(!tickAura()){render();return;}
     effects=effects.filter(effect=>effect.end>now());
     for(const missile of missiles){
-      let remaining=Math.min(dt*220,missile.skill.range-missile.traveled);
+      let remaining=Math.min(dt*(missile.speed||220),missile.skill.range-missile.traveled);
       while(remaining>0&&!missile.done){
         const step=Math.min(remaining,3),x=missile.x+Math.cos(missile.angle)*step,y=missile.y+Math.sin(missile.angle)*step;
         remaining-=step;missile.traveled+=step;
-        if(!api.floorClear(x,y,1)){missile.done=true;break;}
+        const snow=missile.skill.id==="snowball",growth=Math.min(1,missile.traveled/80),hitRadius=snow?3+6*growth:2;
+        if(!api.floorClear(x,y,snow?hitRadius:1)){missile.done=true;break;}
         missile.x=x;missile.y=y;
-        const enemy=alive().find(e=>Math.hypot(e.x-x,e.y-y)<=e.radius+2);
+        const enemy=alive().find(e=>Math.hypot(e.x-x,e.y-y)<=e.radius+hitRadius);
         if(enemy){
-          hurt(enemy,missile.skill);missile.done=true;
-          if(enemy.health){
-            const distance=Math.hypot(enemy.x-p.x,enemy.y-p.y),stop=14;
-            for(let d=3;d<distance-stop;d+=3){
-              const nx=enemy.x+(p.x-enemy.x)*3/Math.hypot(p.x-enemy.x,p.y-enemy.y),ny=enemy.y+(p.y-enemy.y)*3/Math.hypot(p.x-enemy.x,p.y-enemy.y);
-              if(!api.enemyCanStand(enemy,nx,ny))break;enemy.x=nx;enemy.y=ny;
-            }
-          }
+          if(snow)hurtCaptured(enemy,missile.skill,missile.power,1+(missile.maxFactor-1)*growth);
+          else hurt(enemy,missile.skill);
+          missile.done=true;
+          if(!snow&&enemy.health)beginHookPull(enemy,missile);
         }
         if(missile.traveled>=missile.skill.range)missile.done=true;
       }
@@ -386,6 +656,7 @@ function createAbilitySystem(api) {
       }
     }
     missiles=missiles.filter(missile=>!missile.done);
+    tickHooks();
     orbs=orbs.filter(orb=>{
       if(api.paused?.())return true;
       if(orb.end<=now())return false;
@@ -396,18 +667,26 @@ function createAbilitySystem(api) {
     if(api.paused?.()){render();return;}
     if(decoy&&(decoy.end<=now()||decoy.health<=0))decoy=null;
     if(decoy)api.updateDecoy(decoy,dt);
-    for(const enemy of alive())if(enemy.prison?.until<=now())enemy.prison=null;
+    for(const enemy of alive())if(enemy.prison?.until<=now()){
+      shatterIce(enemy);
+      if(api.paused?.()){render();return;}
+    }
     render();
   }
   function ironTone(){
     return iron?Math.max(0,Math.min(1,(now()-iron.start)/100,(iron.end-now())/180)):0;
+  }
+  // Only the physical component enters here, after Armor and its offensive
+  // minimum. This protection can reach zero; shield/debt/resource handling follows.
+  function reducePhysicalDamage(damage){
+    return Math.max(0,damage-(iron&&now()<iron.end?iron.reduction:0));
   }
   function circularPose(){
     const effect=effects.find(effect=>effect.kind==="circular"&&effect.start<=now()&&effect.end>now());
     if(!effect)return null;
     const phase=(now()-effect.start)/(effect.end-effect.start);
     const travel=Math.min(1,phase/.88),sweep=travel*travel*(3-2*travel);
-    return {phase,sweep,angle:effect.angle-Math.PI/2+Math.PI*2*sweep};
+    return {phase,sweep,angle:effect.angle-Math.PI/2+Math.PI*2*sweep,scale:(effect.radius??30)/30};
   }
   function drawCircular(ctx,layer){
     const pose=circularPose(),p=api.player();
@@ -416,11 +695,12 @@ function createAbilitySystem(api) {
     const tail=Math.min(2.1,pose.sweep*Math.PI*2)*Math.min(1,(1-pose.phase)/.18);
     const front=angle=>Math.sin(angle)>=0;
     const belongs=angle=>(layer==="front")===front(angle);
+    const scale=pose.scale;
     const point=(angle,r)=>({x:p.x+Math.cos(angle)*r,y:p.y-9+Math.sin(angle)*r*.56});
     if(fade<=0)return;
     ctx.save();
-    ctx.beginPath();ctx.rect(p.x-40,layer==="front"?p.y-9:p.y-49,80,40);ctx.clip();
-    const tip=point(pose.angle,25),end=point(pose.angle-tail,25);
+    ctx.beginPath();ctx.rect(p.x-40*scale,layer==="front"?p.y-9:p.y-9-40*scale,80*scale,40*scale);ctx.clip();
+    const tip=point(pose.angle,25*scale),end=point(pose.angle-tail,25*scale);
     const fill=ctx.createLinearGradient(end.x,end.y,tip.x,tip.y);
     fill.addColorStop(0,"#c8dad300");fill.addColorStop(.45,"#c8dad35c");
     fill.addColorStop(.8,"#e7efe5bf");fill.addColorStop(1,"#fff1ce22");
@@ -428,7 +708,7 @@ function createAbilitySystem(api) {
     for(let index=0;index<=36;index++){
       const fraction=index/36,angle=pose.angle-tail*fraction;
       const width=Math.pow(Math.sin(Math.PI*fraction),.7);
-      outer.push(point(angle,25+width));inner.push(point(angle,25-5*width));
+      outer.push(point(angle,(25+width)*scale));inner.push(point(angle,(25-5*width)*scale));
     }
     ctx.globalAlpha=fade;ctx.fillStyle=fill;
     ctx.beginPath();ctx.moveTo(outer[0].x,outer[0].y);
@@ -469,6 +749,33 @@ function createAbilitySystem(api) {
     if(!api.player())return;
     ctx.save();
     for(const effect of effects)if(effect.kind==="poison")drawPoisonPuddle(ctx,effect);
+    if(aura&&aura.end>now())drawAura(ctx);
+    ctx.restore();
+  }
+  function drawSnowball(ctx,missile){
+    const r=3+6*Math.min(1,missile.traveled/80),x=missile.x,y=missile.y-9;
+    ctx.save();ctx.fillStyle="#0a1d2666";ctx.beginPath();ctx.ellipse(x,y+9,r,r*.35,0,0,Math.PI*2);ctx.fill();
+    const fill=ctx.createRadialGradient(x-r*.35,y-r*.4,r*.1,x,y,r);
+    fill.addColorStop(0,"#ffffff");fill.addColorStop(.6,"#d8edf5");fill.addColorStop(1,"#6a9eb6");
+    ctx.fillStyle=fill;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+    ctx.translate(x,y);ctx.rotate(missile.traveled/Math.max(3,r));ctx.strokeStyle="#91bed180";ctx.lineWidth=.6;
+    for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(0,0,r*.7,r*(.25+i*.14),i,0,Math.PI);ctx.stroke();}
+    ctx.fillStyle="#effcff99";for(let i=0;i<4;i++)ctx.fillRect(Math.sin(i*3)*r*.7,Math.cos(i*2)*r*.7,.7,.7);
+    ctx.restore();
+  }
+  function drawAura(ctx){
+    const p=api.player(),time=(now()-aura.start)/1000,fade=Math.min(1,time*7,(aura.end-now())/180);
+    ctx.save();ctx.globalCompositeOperation="lighter";
+    const glow=ctx.createRadialGradient(p.x,p.y,2,p.x,p.y,aura.radius);
+    glow.addColorStop(0,"#f65d1510");glow.addColorStop(.8,"#f67b2320");glow.addColorStop(1,"#f67b2300");
+    ctx.fillStyle=glow;ctx.globalAlpha=fade;ctx.fillRect(p.x-aura.radius,p.y-aura.radius,aura.radius*2,aura.radius*2);
+    for(let i=0;i<18;i++){
+      const a=i*Math.PI*2/18+time*.35,r=aura.radius*(.65+.2*Math.sin(i*7)),x=p.x+Math.cos(a)*r,y=p.y+Math.sin(a)*r*.7;
+      const h=4+3*(.5+.5*Math.sin(time*12+i)),w=1.8;
+      ctx.globalAlpha=fade*(.45+.2*Math.sin(time*8+i));ctx.fillStyle=i%3?"#ff7b27":"#ffdb81";
+      ctx.beginPath();ctx.moveTo(x-w,y);ctx.quadraticCurveTo(x-3,y-h*.5,x+Math.sin(time*8+i)*2,y-h);
+      ctx.quadraticCurveTo(x+3,y-h*.4,x+w,y);ctx.closePath();ctx.fill();
+    }
     ctx.restore();
   }
   function draw(ctx,point){
@@ -487,19 +794,20 @@ function createAbilitySystem(api) {
       else ctx.arc(effect.x,effect.y,effect.r*(.5+phase*.5),0,Math.PI*2);
       ctx.fill();ctx.stroke();
     }
-    for(const missile of missiles){
-      const origin=bodyOrigin(),tip={x:missile.x,y:missile.y-bodyOffset};
-      const dx=tip.x-origin.x,dy=tip.y-origin.y,length=Math.hypot(dx,dy),angle=Math.atan2(dy,dx);
-      ctx.save();ctx.translate(origin.x,origin.y);ctx.rotate(angle);
-      // Alternating iron links, rather than a single straight beam.
-      for(let d=2,index=0;d<length-4;d+=3.1,index++){
-        ctx.beginPath();ctx.ellipse(d,Math.sin(d*.12+now()/130)*.35,2,index%2?.55:1,0,0,Math.PI*2);
-        ctx.lineWidth=.9;ctx.strokeStyle="#182126";ctx.stroke();
-        ctx.lineWidth=.45;ctx.strokeStyle=index%2?"#a5b2ad":"#d2c19a";ctx.stroke();
-      }
-      ctx.translate(length,0);drawHook(ctx);ctx.restore();
-    }
+    for(const missile of missiles)if(missile.skill.id==="snowball")drawSnowball(ctx,missile);else drawHookTether(ctx,{x:missile.x,y:missile.y-bodyOffset});
+    for(const enemy of hookPulls.keys())if(enemy.health>0)drawHookTether(ctx,{x:enemy.x,y:enemy.y-bodyOffset});
     for(const enemy of alive())if(enemy.prison)drawIcePrison(ctx,enemy);
+    for(const enemy of living()){
+      const allied=isControlledAlly(enemy,now());
+      if(!allied&&!(enemy.weakness?.end>now()))continue;
+      const x=enemy.x,y=enemy.y-(api.enemyHeight?.(enemy)||24)-5;
+      ctx.fillStyle=allied?"#83efd6":"#b8d473";ctx.beginPath();ctx.moveTo(x,y-3);ctx.lineTo(x+2,y);ctx.lineTo(x,y+3);ctx.lineTo(x-2,y);ctx.closePath();ctx.fill();
+    }
+    if(rage&&rage.end>now()){
+      ctx.save();ctx.fillStyle="#d5747abb";
+      for(let i=0;i<6;i++){const t=(now()/650+i/6)%1;ctx.globalAlpha=1-t;ctx.fillRect(p.x+Math.sin(i*3)*7,p.y-3-t*20,1,2);}
+      ctx.restore();
+    }
     for(const orb of orbs){const a=now()/450+orb.phase;ctx.fillStyle="#d09bff";ctx.shadowColor="#b77dff";ctx.shadowBlur=5;ctx.beginPath();ctx.arc(p.x+Math.cos(a)*19,p.y-7+Math.sin(a)*19,3,0,Math.PI*2);ctx.fill();}ctx.shadowBlur=0;
     if(aiming){
       const validPoint=valid(aiming,point);
@@ -509,21 +817,35 @@ function createAbilitySystem(api) {
       else if(aiming.mode==="target"){const enemy=targetAt(point);ctx.arc(enemy?.x??point.x,enemy?.y??point.y,enemy?enemy.radius+5:7,0,Math.PI*2);}
       else{
         const origin=bodyOrigin(),a=directionAngle(point);
-        if(aiming.id==="hook"){
+        if(aiming.id==="hook"||aiming.id==="snowball"){
           let length=0;
-          for(let d=2;d<=aiming.range;d+=2){if(!api.floorClear(p.x+Math.cos(a)*d,p.y+Math.sin(a)*d,1))break;length=d;}
+          for(let d=2;d<=aiming.range;d+=2){if(!api.floorClear(p.x+Math.cos(a)*d,p.y+Math.sin(a)*d,aiming.id==="snowball"?3+6*Math.min(1,d/80):1))break;length=d;}
           ctx.save();ctx.translate(origin.x,origin.y);ctx.rotate(a);
           ctx.beginPath();ctx.moveTo(0,-2);ctx.lineTo(length,-2);ctx.lineTo(length,2);ctx.lineTo(0,2);ctx.closePath();ctx.fill();ctx.stroke();
-          ctx.globalAlpha=.65;ctx.translate(length,0);drawHook(ctx);ctx.restore();
+          ctx.globalAlpha=.65;ctx.translate(length,0);
+          if(aiming.id==="hook")drawHook(ctx);else{ctx.fillStyle="#deeff5";ctx.beginPath();ctx.arc(0,0,3,0,Math.PI*2);ctx.fill();}
+          ctx.restore();
           ctx.beginPath();
         }else{
           const half=aiming.id==="double"?.85:Math.PI/6;
-          ctx.moveTo(origin.x,origin.y);ctx.arc(origin.x,origin.y,aiming.range,a-half,a+half);ctx.closePath();
+          const range=aiming.id==="fire"?fireBreathValues(p,aiming).range:aiming.range;
+          ctx.moveTo(origin.x,origin.y);ctx.arc(origin.x,origin.y,range,a-half,a+half);ctx.closePath();
         }
       }
       ctx.fill();ctx.stroke();
     }
     ctx.restore();
+  }
+  function drawHookTether(ctx,tip){
+    const origin=bodyOrigin(),dx=tip.x-origin.x,dy=tip.y-origin.y,length=Math.hypot(dx,dy),angle=Math.atan2(dy,dx);
+    ctx.save();ctx.translate(origin.x,origin.y);ctx.rotate(angle);
+    // Alternating iron links, rather than a single straight beam.
+    for(let d=2,index=0;d<length-4;d+=3.1,index++){
+      ctx.beginPath();ctx.ellipse(d,Math.sin(d*.12+now()/130)*.35,2,index%2?.55:1,0,0,Math.PI*2);
+      ctx.lineWidth=.9;ctx.strokeStyle="#182126";ctx.stroke();
+      ctx.lineWidth=.45;ctx.strokeStyle=index%2?"#a5b2ad":"#d2c19a";ctx.stroke();
+    }
+    ctx.translate(length,0);drawHook(ctx);ctx.restore();
   }
   function drawHook(ctx){
     ctx.lineJoin="round";ctx.fillStyle="#83918d";ctx.strokeStyle="#172327";ctx.lineWidth=.65;
@@ -695,7 +1017,7 @@ function createAbilitySystem(api) {
     ctx.globalAlpha=.65*fade;ctx.strokeStyle="#d9f8ff";ctx.lineWidth=.8;ctx.beginPath();ctx.arc(cx,cy,12,0,Math.PI*2);ctx.stroke();ctx.restore();
   }
   function getDecoy(){return decoy&&decoy.health>0&&decoy.end>now()?decoy:null;}
-  return {activate,assign,reset,cancel,clearFloor,tick,drawGround,draw,breakIce,targetAt,ironTone,circularPose,drawCircular,getDecoy,syncEquipment,
+  return {activate,assign,reset,cancel,clearFloor,tick,prepare,syncControl,drawGround,draw,breakIce,targetAt,ironTone,reducePhysicalDamage,circularPose,drawCircular,getDecoy,syncEquipment,hookControlled,
     confirm(point){return aiming?cast(aiming,point):false;},
     isAiming:()=>!!aiming,isPicking:()=>!picker.hidden,
     frozen:enemy=>!!enemy.prison&&enemy.prison.until>now(),
@@ -703,5 +1025,7 @@ function createAbilitySystem(api) {
     hitDecoy(){if(getDecoy()&&--decoy.health===0)decoy=null;},
     commandDecoy(point){return !!(usable()&&!aiming&&picker.hidden&&getDecoy()&&api.commandDecoy(decoy,point));},
     refresh:render,
-    inspect:()=>({slots:[...slots],fixedSlots:[...fixedSlots],equipmentSkills:[...equipmentSkills],aiming:aiming?.id,editing,iron,orbs:orbs.length,decoy,effects,missiles,cooldowns,scheduled})};
+    inspect:()=>({slots:[...slots],fixedSlots:[...fixedSlots],equipmentSkills:[...equipmentSkills],aiming:aiming?.id,editing,iron,orbs:orbs.length,decoy,effects,missiles,cooldowns,scheduled,aura,
+      rage:rage?{...rage,actor:undefined}:null,mind:mind?{start:mind.start,end:mind.end,evolved:mind.evolved,targetIndex:api.enemies().indexOf(mind.enemy)}:null,
+      pulls:Array.from(hookPulls,([enemy,pull])=>({...pull,targetIndex:api.enemies().indexOf(enemy)})),stuns:Array.from(hookStuns,([enemy,until])=>({targetIndex:api.enemies().indexOf(enemy),until}))})};
 }

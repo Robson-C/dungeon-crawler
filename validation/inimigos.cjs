@@ -1,3 +1,4 @@
+const cp=require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
@@ -8,10 +9,11 @@ const root=path.resolve(__dirname,"..");
 
 async function main() {
   const {run,calls,loaded,elements,raster}=await setup();
-  const definitions=run("enemyArtData");
+  // Original five atlas/pose regressions; pool-50 covers all 24 active types.
+  const definitions=run("Object.fromEntries(['skeleton','slime','rat','beetle','armor'].map(type=>[type,enemyArtData[type]]))");
   const ids=Object.keys(definitions);
   assert.equal(ids.length,5);
-  const poolRanges=run("enemyPoolByDepth");
+  const poolRanges=run("legacyEnemyPoolByDepth");
   assert.equal(JSON.stringify(poolRanges.map(pool=>[pool.from,pool.to])),JSON.stringify([[1,2],[3,4],[5,6],[7,8],[9,10]]));
   for(const pool of poolRanges){
     assert(pool.entries.length>0);
@@ -27,10 +29,10 @@ async function main() {
     11:["skeleton","slime","rat","beetle","armor"]
   };
   for(const [depth,allowed] of Object.entries(expectedPool)){
-    assert.equal(JSON.stringify(run("enemyPoolFor("+depth+").entries.map(entry=>entry.id)")),JSON.stringify(allowed));
+    assert.equal(JSON.stringify(run("legacyEnemyPoolByDepth.find(pool=>"+depth+">=pool.from&&"+depth+"<=pool.to)?.entries.map(entry=>entry.id)||legacyEnemyPoolByDepth.at(-1).entries.map(entry=>entry.id)")),JSON.stringify(allowed));
     const sampled=new Set();
-    for(let seed=0;seed<256;seed++) for(let index=0;index<10;index++) sampled.add(run("enemyTypeAt("+seed+","+depth+","+index+")"));
-    assert.equal(JSON.stringify([...sampled].sort()),JSON.stringify([...allowed].sort()),"Pool reaches every type by depth "+depth);
+    for(let seed=0;seed<256;seed++) for(let index=0;index<10;index++) sampled.add(run("enemyTypeAt("+seed+","+(50+Number(depth))+","+index+")"));
+    assert.equal(JSON.stringify([...sampled].sort()),JSON.stringify(["skeleton","slime","rat","beetle","armor"].sort()),"Legacy pool above 50 reaches every original type");
   }
   let sourceFrames=0,draws=0;
   for(const [id,definition] of Object.entries(definitions)) {
@@ -90,7 +92,7 @@ async function main() {
     assert(run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")>=8&&run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")<=15);
     assert.equal(run("actualFloor.enemies.filter(enemy=>enemy.isBoss).length"),1);
     for(const enemy of run("actualFloor.enemies")) {
-      const expected=expectedProfiles[enemy.type];assert(expected);
+      const expected=expectedProfiles[enemy.type]||[10,1,1,1,1,1,1];
       const growth=seed%12;assert.equal(enemy.level,growth+1);
       const health=(expected[0]+Math.floor((growth+1)/2)*10)*(enemy.isBoss?2:1);
       assert.equal(enemy.health,health);assert.equal(enemy.maxHealth,health);
@@ -100,10 +102,10 @@ async function main() {
       assert.equal(enemy.poisonResistance,expected[5]);assert.equal(enemy.lightningResistance,expected[6]);
       assert(run(`actualFloor.tiles[tileAt(${enemy.x},${enemy.y})]`));
     }
-    const types=run("actualFloor.enemies.map(e=>e.type)");types.forEach(id=>{assert(ids.includes(id));seen.add(id);});
+    const types=run("actualFloor.enemies.map(e=>e.type)");types.forEach(id=>{assert(run(`availableEnemyTypes.includes('${id}')`));seen.add(id);});
     assert.equal(run(`JSON.stringify(generateFloor(${seed},${seed%12+1}))`),run("JSON.stringify(actualFloor)"),"Seed reproduces the map, positions and variants");
   }
-  assert.equal(seen.size,5,"All families reachable");
+  assert.equal(seen.size,8,"All eight types introduced through floor 12 are reachable");
 
   run("floor.tiles.fill(1);player.finished=false;player.x=200;player.y=200;clearPlayerOrder();clearSwings();");
   for(const id of ids)for(const direction of directions) {
@@ -155,15 +157,16 @@ async function main() {
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);`);
     assert.equal(run("floor.enemies[0].health"),0,id+" receives sword damage");
   }
-  // Real frame loop includes all five available types without repeating source updates.
+  // Real frame loop includes all available types without repeating source updates.
   run(`player.x=400;player.y=240;player.finished=false;player.health=100;floor.tiles.fill(1);clearSwings();
     floor.enemies=availableEnemyTypes.map((type,i)=>({...enemySpawn,type,x:350+i*22,y:270,stride:0}));
     floor.stairs={left:800,right:830,top:400,bottom:430};gameTime=0;previous=null;clearPlayerOrder();frame(0);frame(50);`);
-  assert.equal(run("floor.enemies.length"),5);
+  assert.equal(run("floor.enemies.length"),24);
   const result={result:"passed",sourceFrames,draws,seedComparisons:100,directions:8,types:5,
     cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, seeded pool/count and all five approved combat profiles",
     limitation:"Local Canvas/DOM tests; browser visual verification pending"};
-  fs.writeFileSync(path.join(root,"docs/inimigos/validacao-animacoes.json"),JSON.stringify(result,null,2)+"\n");
+  const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/integracao-frentes-20261203/tests"],{cwd:root,encoding:"utf8"}).trim();
+  fs.mkdirSync(evidence,{recursive:true});fs.writeFileSync(path.join(evidence,"validacao-animacoes.json"),JSON.stringify(result,null,2)+"\n");
   console.log(JSON.stringify(result,null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

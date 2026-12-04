@@ -1,0 +1,37 @@
+{
+  "result": "passed",
+  "frames": 16,
+  "poses": 800,
+  "grips": 32,
+  "footChecks": 32,
+  "mirrors": 32,
+  "preserved": 128,
+  "trajectories": [
+    {
+      "job": "adventurer",
+      "leg": "near",
+      "rangeX": 148,
+      "rangeY": 56
+    },
+    {
+      "job": "adventurer",
+      "leg": "far",
+      "rangeX": 175,
+      "rangeY": 61
+    },
+    {
+      "job": "guardian",
+      "leg": "near",
+      "rangeX": 146,
+      "rangeY": 55
+    },
+    {
+      "job": "guardian",
+      "leg": "far",
+      "rangeX": 175,
+      "rangeY": 61
+    }
+  ],
+  "weapons": 25,
+  "limitation": "Pontos de perna medidos manualmente e inspecionados em pranchas; testes não substituem avaliação humana da animação. Canvas/DOM simulados; navegador nativo não validado."
+}

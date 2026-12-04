@@ -1,8 +1,34 @@
 # Chaos Crawl — plano das próximas etapas
 
+> **Integração local de 03/12/2026:** importadas as entregas concluídas das Frentes 2 e 3: pool de 24 tipos/1–50, catálogo/retratos/nomes e seis humanos (incluindo Curandeiro Hierofante). Preservadas regras 10×10/Poder/passivas/reforja/relógio/baús. Perfis novos base 1 e fallback legado após 50 são provisórios. Sem commit/push ou sincronização reversa. A matriz de estados da referência e o fechamento da integração prevalecem sobre fotografias anteriores de “não integrado” ou “Curandeiro apenas prévia”.
+
+## Situação vigente — 03/12/2026
+
+A ordem de design continua origens → habilidades/evoluções → inimigos → itens, com etapas já executadas discriminadas em [ESTADO_DOS_SISTEMAS.md](docs/referencia/ESTADO_DOS_SISTEMAS.md). Ler [DOCUMENTACAO.md](DOCUMENTACAO.md) para funcionamento/interações atuais. Esta lista não inicia tarefas automaticamente.
+
+Origens10×10, Poder/passivas, regen/recarga por Vontade, reforja e relógio contínuo estão ativos na Principal local; baús/Fantasma corrigidos. Cura=Potência já decidido. Evoluções50P, nova tabela de dez habilidades, retirada de Orbes e curva final de monstros/itens continuam planejadas. Pool1–50 está em andamento na Frente2; cinco novas aparências humanas estão concluídas na Frente3 e ainda não integradas. A versão publicada permanece6ecff3d, sem essas mudanças locais.
+
+**Os registros abaixo são históricos.** Suas expressões “não implementado”, “aguarda decisão” e estados antigos de arte não prevalecem sobre matriz, código e decisões posteriores. Continuam preservados para recuperar propostas/autorizações, não para confundir a próxima tarefa.
+
+## Histórico das próximas etapas
+
+> Consolidação posterior de 02/12/2026: plano de Vontade e dez habilidades concluído na Frente 2, agora disponível integralmente na Principal em [HABILIDADES_FRENTE2_20261202.md](docs/planejamento/HABILIDADES_FRENTE2_20261202.md), com referências e conciliação em PLANEJAMENTO_COMPARTILHADO.md. Fórmula aprovada: `base × 100/(100 + max(0, Vontade−10))`. Categoria de Cura permanece divergente (Potência aqui, Utilidade na origem), aguardando decisão. Nenhum código importado ou implementado. Descrições das dez classes aceitas com precisão de resistências elementais do Elementalista.
+
+> Referência vigente de 02/12/2026: [PLANEJAMENTO_COMPARTILHADO.md](PLANEJAMENTO_COMPARTILHADO.md) consolida direção, dez raças, dez classes propostas, estados aplicados e pendências. A ordem mais recente é raças → classes → habilidades/evoluções → monstros → itens. Ler o plano central e os três STATUS_FRENTE.md antes de assumir uma tarefa. A lista histórica abaixo não é fila de execução automática nem comprova estado atual de integração.
+
+Fechamento racial de 02/12/2026: dez tabelas/descrições aceitas, 1 Armadura por 5 Vigor sem duplicar Armadura inicial; regras finais de Fantasma/Cura/Berserker, Robô, Anomalia, slot Goblin e capa de neve documentadas na seção **Fechamento racial e orientação de implementação** do plano central. O usuário indicou a Frente 3 para sprites/raças, começando pelas prévias; a Principal continua no planejamento. Não alterar código nesta tarefa de registro nem antecipar curva de recarga, que fica para as habilidades. A origem registrou durante a conferência a escolha A Explorador e início autorizado do atlas somente Humano/Aventureiro, em andamento; demais classes/raças ainda fora desse escopo visual.
+
+Atualização de fluxos de classes em 02/12/2026: seção **Fluxos das classes — decisões posteriores** do plano central consolida Monge (recurso livre/comprometido e recuperação/morte), Fantasma Monge (custos só pela Energia livre amarela e perda verde gradual), Acumulador por categorias, Elementalista com piso final zero, Alquimista com três níveis de veneno e −4 Força, Ferreiro confirmado com raridade igual ou superior. Primeira tabela de atributos das dez classes registrada como proposta em revisão. O usuário informou que classificação e planejamento das habilidades estão na Frente 2; não impor categorias localmente. Antes de implementar, confrontar os planos das frentes e apresentar divergências/lacunas. Registro documental não publica nem integra código.
+
+Atualização posterior de 02/12/2026: o usuário aceitou a **tabela revisada das dez classes** e pediu registro sem implementação. Valores exatos de Humano + classe, custos/benefícios e parâmetros de passivas na seção **Tabela numérica revisada das classes — aceita para planejamento**, em PLANEJAMENTO_COMPARTILHADO.md; substituem a primeira tabela acima. Dez descrições curtas foram acrescentadas para avaliação, sem repetir os atributos do painel. Nenhuma atribuição de categorias à revelia da Frente 2, nenhum código alterado e nenhuma afirmação de equilíbrio testado em partidas.
+
 Registrado em 29/11/2026 a pedido do usuário. Este documento é um plano de trabalho; cada etapa registra sua própria implementação e validação. A ordem da lista original não inicia automaticamente nenhuma etapa.
 
 ## 1. Melhorar o dano mágico
+
+Atualização de planejamento em 01/12/2026: [quatro atributos e evolução por Poder](ATRIBUTOS_E_TEMPO.md#planejamento-vigente--quatro-atributos-e-evolução-por-poder-01122026). Força = dano básico; Vigor = sobrevivência/desgaste; Vontade = Energia/frequência de habilidades; Poder substitui Intelecto e governa potência de habilidades físicas, mágicas e suporte, com evolução automática planejada a partir de 50. Regeneração de Energia seguirá a curva da Vida; teto defensivo proposto de 75% para Armadura e elementos. Coeficientes de Armadura por Vigor e recarga por Vontade permanecem sugestões para calibrar. Tudo documental, sem implementação.
+
+Próxima ordem explícita: ajustar cada habilidade e sua evolução → raças/classes → monstros → itens, concluindo o planejamento antes de implementar. O documento reúne os onze rascunhos de evolução, distingue decisões de hipóteses e conserva as fórmulas vigentes em seção própria. Não iniciar automaticamente a próxima etapa.
 
 - [ ] Revisar como o dano mágico funciona e como progride durante a partida.
 - [ ] Definir a fórmula e o equilíbrio com os atributos, habilidades e resistências antes de implementar.
@@ -49,7 +75,7 @@ Etapas funcionais aplicadas em 30/11/2026 na Principal: Demônio, Vampiro e Fant
 | --- | --- | --- |
 | Demônio | Raça | Resistência a fogo, fraqueza a gelo e habilidade fixa Pele de Ferro. |
 | Vampiro | Raça | Bônus de **50% sobre a regeneração total calculada**, podendo ultrapassar o limite comum: **5%/s passa a 7,5%/s**. |
-| Ferreiro | Classe | Etapa 1 aplicada nas sete raças: seleção, sprites completos e retratos, sem bônus provisório ou habilidade fixa. Reforja ainda pendente. |
+| Ferreiro | Classe | Seleção e arte nas sete raças. Reforja de um extra por sacrifício aplicada em 01/12/2026, sem habilidade ativa fixa; conferência visual nativa pendente. |
 | Curandeiro | Classe | Cura fixa instantânea em si mesmo e dobro da cura recebida de habilidades. Sem bônus adicional de regeneração natural. Aplicado às sete raças. |
 | Berserker | Classe | Passiva de +1% de dano por 1% de Vida perdida, antes das defesas. Sem habilidade fixa da classe; Golpe Duplo continua disponível por equipamentos. Aplicado às sete raças. |
 | Fantasma | Raça | Isca Ilusória fixa, aplicada nas quatro classes atuais. |
@@ -70,13 +96,17 @@ Etapas funcionais aplicadas em 30/11/2026 na Principal: Demônio, Vampiro e Fant
 - [ ] Definir potência, duração exata, custo, recarga, aplicação e eventual acumulação de cada efeito.
 - [ ] Manter a unidade de PC de 0,5s em consideração ao definir os pulsos dos efeitos contínuos, sem confundir dano por pulso com dano por segundo.
 
-## 8. Expandir as famílias de inimigos até o andar 30
+## 8. Planejar as famílias de inimigos até o andar 50
 
 - [x] Registrar as seis famílias e os 24 tipos aprovados e separar família de tipo no código, preservando os cinco inimigos atuais. Aplicado localmente na Frente 3 em 30/11/2026; detalhes em `docs/inimigos/FAMILIAS_E_TIPOS.md`. Esta organização não conclui as artes, animações, balanceamento ou distribuição abaixo.
 
-- [ ] Criar ao menos **dois novos inimigos ou variantes por família**.
-- [ ] Distribuir o conjunto pelos andares para completar, por enquanto, o conteúdo até o **andar 30**.
+- [x] Preparar artes/animações dos 24 tipos nas seis famílias; os dezenove candidatos permanecem exclusivos das prévias. Naturais concluídos localmente em 01/12/2026.
+- [x] Registrar uma proposta detalhada de pool dos **50 andares**, ampliando o horizonte anterior de trinta. Tabela, estreias, regras candidatas de sorteio e pendências em [Famílias e tipos — plano do pool](docs/inimigos/FAMILIAS_E_TIPOS.md#plano-detalhado-do-pool--andares-1-a-50).
+- [ ] Revisar e fechar a distribuição junto dos demais planos, antes de implementar. Todos os tipos são apresentados até o andar 40; 41–50 recombinam conteúdo conhecido.
+- [ ] Implementar o pool somente após concluir o planejamento e receber autorização própria.
 - [ ] Definir atributos, habilidades e faixas de aparição de cada variante, mantendo o sistema de atributos compartilhado com o herói como referência para o balanceamento.
+
+Direção explícita de 01/12/2026: por enquanto apenas documentação. Ordem de planejamento: pool de inimigos → valores base e modificadores de raças/classes → atributos e crescimento dos inimigos → itens. O ajuste dos equipamentos será feito por último para calibrar sua contribuição à progressão; conferir antes se Vida/Armadura/regeneração dos inimigos não produzem uma diferença excessiva. Não iniciar a próxima implementação ou o balanceamento das origens automaticamente. As regras numéricas propostas de composição são hipóteses, não testes de equilíbrio concluídos.
 
 ## 9. Chefe opcional perto da escada
 
@@ -111,12 +141,27 @@ Aplicação local na Frente 2 em 30/11/2026, após confirmação explícita: bas
 Nenhuma plataforma ou tecnologia de aplicativo foi escolhida por este plano.
 
 
-## Ferreiro — reforja planejada para a segunda etapa
+## Ferreiro — reforja, segunda etapa
 
-A etapa 1 adicionou somente a classe e sua arte. O sistema abaixo permanece planejado e não está implementado; exige proposta/validação e aprovação próprias antes de editar inventário ou itens.
+A etapa 1 adicionou somente a classe e sua arte. A segunda etapa foi proposta e aprovada em 01/12/2026: dados por extra, slot de sacrifício por arraste e confirmação pelo botão Reforjar. Implementação funcional aplicada na Principal; resultados e limitação visual na revisão operacional.
 
 - Um dado ao lado de cada atributo extra permite ressorteá-lo individualmente: três extras, três dados.
 - O sacrifício deve ser um equipamento da mesma categoria e de raridade igual ou superior ao item trabalhado: Épico pode servir para Raro; Raro não pode servir para Épico.
 - O resultado é um novo sorteio, sem escolher o atributo desejado; pode repetir ou piorar.
 - Preservar nível, raridade, status base e os demais atributos do item.
-- Confirmar o fluxo de escolha/sacrifício e os detalhes do sorteio ao aprovar essa etapa; a inclusão jogável da classe não autoriza consumo ou ressorteio de equipamentos.
+- O alvo pode estar equipado ou na mochila. O sacrifício vem da mochila e permanece reservado no slot original até confirmar; cancelar não consome nem ressorteia.
+- O drop é processado antes do clique sintetizado ao soltar; esse clique não fecha o slot. Um clique fora separado cancela. Fechar o inventário, perder foco ou reiniciar também cancela.
+- Usar nível e tabelas de extras do alvo, incluindo os pesos da posição para colares/anéis. Manter a habilidade e a instância do item. Nenhuma Pérola ou Energia adicional é cobrada.
+
+
+Atualização vigente em 01/12/2026: a reforja descrita acima está funcional na Principal; as referências anteriores a reforja futura descrevem a etapa visual de 30/11. Falta a avaliação interativa/visual nativa, pois o navegador interno não inicializou. Nenhuma nova habilidade, raça, balanceamento, integração de frente ou publicação foi incluída nesta etapa.
+
+
+## Regra global de pausa — aplicada em 01/12/2026
+
+Por confirmação explícita do usuário, somente a distribuição de atributos ao subir de nível pausa uma tentativa ativa. Abrir inventário, reforja, seletor/mira ou alternar janela/aba não congela movimento, ataques, IA, efeitos, recargas, baús/coleta e recursos. RAF/timer compartilham relógio e compensam intervalos observados sem duplicar, preservando dívida em lotes finitos. Retomar após distribuição não compensa o período que ficou pausado. Encerramento/abandono termina a tentativa; não é um menu de pausa retomável. Testes e limites reais do agendamento de navegador estão documentados em ATRIBUTOS_E_TEMPO.md e na revisão operacional.
+
+
+## Etapa funcional das origens — 02/12/2026
+
+Principal executa o escopo confirmado de dez raças/dez classes com placeholders visuais, migração para Poder e passivas/slots. Não depende de aguardar sprites da Frente 3; `characterAppearance` separa o visual e as regras. Cura é Potência por decisão posterior ao snapshot da Frente 2. Evoluções50P, reescrita/balanceamento das habilidades e pool1–50 não estão sendo antecipados. Estado e validações na revisão operacional/status e bateria vigente em validation/README.md. Artes definitivas e integração dependem de pedido próprio; sem publicação.

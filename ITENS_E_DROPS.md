@@ -164,3 +164,19 @@ Pérolas representam a parcela de vendas da pontuação. A venda usa somente a r
 Em game.js, runScoreRules centraliza perFloor=100, enemyPerDepth=10 e perPearl=1. runStats.enemyPoints acumula abates junto do contador protegido por dropRolled. calculateRunScore compõe as parcelas a partir desse acumulador, da maior profundidade e das Pérolas. finishRun registra um resultado imutável em runStats.result com contadores, parcelas e total; a tela final usa esse registro. Uma nova partida zera acumuladores, Pérolas e resultado. O sistema de títulos usa essa pontuação final para sortear um faltante da faixa correspondente e gravar somente o perfil de desbloqueios; detalhes em TITULOS_E_PERFIL.md. A integração inclui a grade de títulos na criação e a apresentação da recompensa final. Recordes e salvamento de partida não foram implementados.
 
 Exemplo: alcançar o andar 3 após derrotar um inimigo no 1, dois no 2 e um no 3 gera 200 de avanço e 80 de abates. Vender dois itens normais soma 2: total 282. Uma venda de cada raridade soma 1 + 2 + 3 = 6. Validar com node validation/pontuacao.cjs, node validation/venda-itens.cjs e as integrações do README. As regras de pausa por nível continuam preservadas.
+
+
+## Reforja do Ferreiro — 01/12/2026
+
+Exclusiva da classe Ferreiro com personagem vivo e inventário ativo. Um dado no popup de cada extra abre o slot de sacrifício e o botão Reforjar. O alvo pode estar equipado ou na mochila; dano/status base não recebem dados. O material vem somente da mochila, precisa ter a mesma categoria e raridade igual ou superior (Normal < Raro < Épico). Um Épico pode servir a um Raro, mas um Raro não serve a um Épico. Nível do material não limita nem melhora o sorteio.
+
+O material permanece reservado na sua posição original até confirmar; nenhum item é removido ao arrastar. O drop é validado antes do clique sintetizado ao soltar. Esse clique é ignorado; um clique fora separado cancela e libera a reserva. Fechar inventário, perder foco ou reiniciar também cancela. Itens inválidos são rejeitados sem consumo.
+
+Somente ao confirmar é sorteado um substituto para aquele índice de extra: distribuição atual da categoria, pesos da posição para colares/anéis e escala do nível do alvo. Pode repetir, piorar ou duplicar outro extra, como nos drops atuais. Não há escolha do resultado, prévia de sorteio, transferência dos atributos do material, sorteio de raridade/habilidade ou pagamento de Energia/Pérolas. Preservados instância, aparência, nível, raridade, dano/status base, habilidade concedida e demais extras.
+
+Confirmação revalida classe/estado, alvo, extra e material reservado. O consumo é único; confirmação repetida não executa outra transação. Falha de sorteio não consome; falha de atualização devolve a mesma instância do material e os extras anteriores. Reforja equipada recalcula os bônus, limita Vida/Energia aos máximos e preserva as habilidades. Cancelar não oferece resultado sorteado para tentar de novo gratuitamente.
+
+
+## Integração das origens — 02/12/2026
+
+Status Intelecto migrado para Poder em base/extras, ícone e título, sem alterar chances, níveis, modelos ou pesos. Goblin tem sétimo equipamento normal, abaixo do personagem entre botas/anel, aceitando anel ou colar; participa dos mesmos cálculos e concessão de habilidades. Não cria categoria de drop nova. Acumulador conta fontes equipadas de mesmo ID, incluindo esse slot, sem contar mochila ou fontes raciais/de classe. Interface de reforja preservada para Ferreiro; Fantasma é considerado vivo pela Energia. Arte de itens não mudou.

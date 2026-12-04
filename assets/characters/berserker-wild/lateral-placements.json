@@ -1,0 +1,140 @@
+[
+  {
+    "job": "berserker",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/berserker-0.png",
+        "bounds": {
+          "left": 199,
+          "top": 108,
+          "width": 859,
+          "height": 984
+        },
+        "scale": 0.23983739837398374,
+        "left": 48,
+        "top": 28,
+        "width": 206,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/berserker-1.png",
+        "bounds": {
+          "left": 258,
+          "top": 121,
+          "width": 603,
+          "height": 987
+        },
+        "scale": 0.23505572441742653,
+        "left": 65,
+        "top": 32,
+        "width": 142,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/berserker-2.png",
+        "bounds": {
+          "left": 331,
+          "top": 68,
+          "width": 471,
+          "height": 1158
+        },
+        "scale": 0.20207253886010362,
+        "left": 106,
+        "top": 30,
+        "width": 95,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/berserker-3.png",
+        "bounds": {
+          "left": 246,
+          "top": 98,
+          "width": 824,
+          "height": 1013
+        },
+        "scale": 0.2349457058242843,
+        "left": 62,
+        "top": 26,
+        "width": 194,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/berserker-4.png",
+        "bounds": {
+          "left": 208,
+          "top": 113,
+          "width": 894,
+          "height": 997
+        },
+        "scale": 0.23671013039117353,
+        "left": 53,
+        "top": 28,
+        "width": 212,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/berserker-5.png",
+        "bounds": {
+          "left": 264,
+          "top": 129,
+          "width": 605,
+          "height": 946
+        },
+        "scale": 0.2452431289640592,
+        "left": 61,
+        "top": 32,
+        "width": 148,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/berserker-6.png",
+        "bounds": {
+          "left": 318,
+          "top": 81,
+          "width": 497,
+          "height": 1085
+        },
+        "scale": 0.21566820276497695,
+        "left": 99,
+        "top": 30,
+        "width": 107,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/berserker-7.png",
+        "bounds": {
+          "left": 204,
+          "top": 103,
+          "width": 783,
+          "height": 1013
+        },
+        "scale": 0.2349457058242843,
+        "left": 52,
+        "top": 26,
+        "width": 184,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

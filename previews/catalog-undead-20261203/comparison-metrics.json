@@ -1,0 +1,65 @@
+{
+  "metrics": [
+    {
+      "id": "skeleton",
+      "sourceVisible": [
+        540,
+        640
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.7101609375,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "skeleton-skull",
+      "sourceVisible": [
+        917,
+        1217
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.3734617912900575,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "skeleton-worn-armor",
+      "sourceVisible": [
+        876,
+        1246
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.3647696629213483,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "skeleton-full-armor",
+      "sourceVisible": [
+        754,
+        1120
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.40580625,
+      "requiresUpscaling": false
+    }
+  ],
+  "note": "Canvas comparison at the same catalog design coordinates; not native browser screenshot. Originals preserved; bounds used only for display."
+}

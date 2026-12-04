@@ -1,0 +1,26 @@
+{
+  "tool": "image_gen integrado",
+  "skill": "imagegen",
+  "date": "2026-12-03",
+  "authorization": "User explicitly requested direct catalog application without preview approval; preserve existing ghost/armor portraits",
+  "generations": [
+    {
+      "id": "ghost-sword",
+      "prompt": "Use case: stylized-concept. Asset: one full creature portrait for the Chaos Crawl bestiary, isolated on true transparent RGBA background. Image1 is the approved ghost illustration: match its detailed hand-painted fantasy RPG finish, tattered ivory-grey hooded shroud, pale blue/turquoise spectral body and glowing turquoise eyes. Image2 is ONLY identity reference: the ghost-with-sword animation sheet; reconstruct ONE detailed creature, NOT a sprite sheet or enlarged pixel frame. Subject: the ESPECTRO DUELISTA, same species as approved ghost, floating complete wispy tapered lower body with no feet; hooded haunted face and exactly two spectral arms. One hand visibly grips the hilt of ONE long slender steel sword, the sword crosses diagonally forward and downward toward the right with entire tip clearly visible, other clawlike hand near torso. Correct fingers gripping hilt, straight continuous blade, no second sword/shield/armor. Three-quarter view facing right, readable clean silhouette. Keep whole creature, shroud tips, hands and complete sword within central75percent with generous empty transparent margin all around. Native high resolution at least1200px edge, crisp painted cloth weave, frayed hems and steel highlights to reduce clearly into a440px parchment panel. No scenery, ground, shadow plane, text, parchment, border, fog surrounding creature, particles, smoke cloud, aura, broad outer glow or atmospheric gradient. Ghost may itself be translucent with defined tendrils; pixels beyond its silhouette must be alpha0. Match reference style, not photoreal or 3D render. Output only ONE isolated illustrated ghost swordsman.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/ghost.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/ghost-sword.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-79e641f6-13af-45d1-92be-7412a1dd3fb1.png"
+    },
+    {
+      "id": "ghost-knight",
+      "prompt": "Use case: stylized-concept. Asset: ONE full-body CAVALEIRO ESPECTRAL bestiary portrait for Chaos Crawl, isolated on genuinely transparent RGBA background. Image1 is ONLY style/material reference: the approved possessed empty rusty armor concept, finely detailed hand-painted fantasy RPG illustration with sharp controlled brown outlines and painted steel. Image2 is ONLY identity reference: existing spectral knight sprite sheet; newly paint ONE complete large detailed knight, not a sheet or enlarged sprite. Subject: massive haunted knight in dark aged brown-grey steel plate armor with broad layered pauldrons and closed angular medieval helmet, a supernatural orange/yellow flame burns INSIDE the empty helmet and emerges above it as a short clearly bounded plume. No human face/skull/flesh. Exactly two arms, two armored legs, boots and gauntlets, coherent joints. Holds ONE huge two-handed battle axe diagonally across his body with BOTH gauntlets firmly gripping same continuous wooden shaft; one broad heavy curved axe head at upper right, entire blade and lower shaft visible. Preserve oversized axe and helmet-fire identity from sheet. Powerful three-quarter pose facing right, balanced feet separated. Native high definition, fine scratches, dents, rivets, overlapping metal plates, warm highlights confined to material. Do not copy reference armor's mace, hood, small teal eyes or torn cloth instead of full knight armor. Whole knight plus axe head/haft/boots/fire plume must fit central75-80percent of canvas with ample transparent margin all sides. Clean isolated cutout: alpha0 beyond silhouette, no smoky haze, aura, diffuse orange halo, atmospheric gradient, fog, surrounding flames, sparks, ground, cast-shadow plane, scene, UI, text, frame or parchment. Fire ONLY grows from helmet openings and top, clear short flame contours fully inside image. Same crisp painted game concept finish as approved references, not photorealistic or3D. Native source at least1200px long edge for reducing to440px on a parchment book.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/concepts/armadura-possuida.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/ghost-knight.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-f1aeb256-14c3-4710-bfc0-ae82556f2a78.png"
+    }
+  ]
+}

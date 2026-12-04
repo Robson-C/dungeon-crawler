@@ -1,0 +1,80 @@
+{
+  "metrics": [
+    {
+      "id": "slime-blue",
+      "sourceVisible": [
+        1214,
+        651
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.3649752883031302,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime",
+      "sourceVisible": [
+        1241,
+        693
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.35703464947622887,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime-fire",
+      "sourceVisible": [
+        1184,
+        731
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.374222972972973,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime-ice",
+      "sourceVisible": [
+        1353,
+        872
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.327479674796748,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "slime-lightning",
+      "sourceVisible": [
+        1410,
+        822
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.31424113475177307,
+      "requiresUpscaling": false
+    }
+  ],
+  "note": "Canvas comparison at the same catalog design coordinates; not native browser screenshot. Originals preserved; bounds used only for display."
+}

@@ -11,7 +11,7 @@ async function main() {
     run(`abilities.reset();clearPlayerOrder();clearSwings();doubleUntil=0;gameTime=0;previous=null;
       floor.tiles.fill(1);floor.enemies=[];floor.drops=[];regenerationElapsedMs=0;
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:20,intellect:20,stamina:0,willpower:0,finished:false});game.hidden=false;
+        strength:20,power:20,stamina:0,willpower:0,finished:false});game.hidden=false;
       floor.stairs={left:800,right:832,top:400,bottom:432};updateCamera();`);
     equipAbility(id);run(`abilities.assign(0,'${id}')`);
   }

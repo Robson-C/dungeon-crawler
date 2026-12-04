@@ -5,14 +5,38 @@ const root=path.resolve(__dirname,".."),evidence=cp.execFileSync("git",["rev-par
 fs.mkdirSync(path.resolve(root,evidence),{recursive:true});
 async function main(){
   const {run,elements,document,inventory,loaded,raster}=await setup();
+  run("drawRoom=()=>{};drawMinimap=()=>{}");
+  // Check actual alpha, not a painted checkerboard or white center.
+  const coverImage=await raster.loadImage(path.join(root,"assets/catalog/skills/reinforced-stone-frame.png"));
+  assert.equal(coverImage.width,coverImage.height);
+  const alphaCanvas=raster.createCanvas(coverImage.width,coverImage.height),alphaCtx=alphaCanvas.getContext("2d");alphaCtx.drawImage(coverImage,0,0);
+  const cw=coverImage.width,ch=coverImage.height,pixels=alphaCtx.getImageData(0,0,cw,ch).data,alpha=(x,y)=>pixels[(y*cw+x)*4+3];
+  for(const [x,y]of [[cw>>1,ch>>1],[2,2],[cw-3,2],[2,ch-3],[cw-3,ch-3]])assert.equal(alpha(x,y),0,"Center and four corner cutouts must be transparent");
+  // Extraction can retain alpha1 quantization noise; reject any visible coverage.
+  for(let y=Math.floor(ch*.15);y<ch*.85;y++)for(let x=Math.floor(cw*.15);x<cw*.85;x++)assert(alpha(x,y)<=1,"Interior must remain visually transparent");
   const get=id=>elements.get(id),click=id=>get(id).dispatch("click"),state=()=>run("gameCatalogView.state()");
   const markup=fs.readFileSync(path.join(root,"index.html"),"utf8");
   const label=id=>get(id).textContent||markup.match(new RegExp('id="'+id+'"[^>]*>([^<]*)<'))?.[1]||"";
   const data=id=>Object.fromEntries(get(id).children.map(row=>[row.children[0].children.at(-1).textContent,row.children[1].textContent]));
   const tabs=["items","enemies","skills"],view=id=>click("catalog-tab-"+id);
+  const undead=["skeleton","skeleton-skull","skeleton-worn-armor","skeleton-full-armor"];
+  const undeadNames=["Esqueleto Decapitado","Esqueleto Errante","Esqueleto Saqueador","Esqueleto Legionário"];
+  const slimes=["slime-blue","slime","slime-fire","slime-ice","slime-lightning"];
+  const slimeNames=["Slime Límpido","Slime Venenoso","Slime Incandescente","Slime Glacial","Slime Relâmpago"];
+  const monsters=["rat","beetle","scorpion"];
+  const monsterNames=["Rato Voraz","Besouro Couraçado","Escorpião Rubro"];
+  const ghosts=["ghost","ghost-sword","armor","ghost-knight"];
+  const ghostNames=["Alma Penada","Espectro Duelista","Armadura Assombrada","Cavaleiro Espectral"];
+  const constructs=["golem-clay","golem-rock","golem-magma","golem-iron","gargoyle"];
+  const constructNames=["Golem de Argila","Colosso Rochoso","Colosso de Magma","Sentinela de Ferro","Gárgula Vigilante"];
+  const naturals=["mushroom","carnivorous-plant","ent"];
+  const naturalNames=["Cogumelo Errante","Planta Devoradora","Druida"];
+  const catalogEnemies=[...undead,...slimes,...monsters,...ghosts,...constructs,...naturals];
+  const bookMembers=family=>Array.from(run(`enemyTypesForFamily(${JSON.stringify(family)})`)).slice(0,({undead:4,slimes:5,monsters:3,ghosts:4,constructs:5,naturals:3})[family]||1);
   function selectEnemy(type){
+    assert(catalogEnemies.includes(type),"Only approved family pages are in the book");
     const family=run(`enemyTypes[${JSON.stringify(type)}].family`);
-    const members=run(`enemyTypesForFamily(${JSON.stringify(family)})`);
+    const members=bookMembers(family);
     get("catalog-enemy-list").children.find(button=>button.dataset.family===family).dispatch("click");
     for(let i=0;i<members.indexOf(type);i++)click("catalog-enemy-next");
     assert.equal(state().enemy,type);
@@ -24,7 +48,7 @@ async function main(){
   assert(markup.includes('<div id="catalog-skill-portrait"><img id="catalog-skill-art"'));
   inventory.close();run("showMenu()");
   run("inventoryView.addItem(createItemInstance(createDroppedItem(1,()=>.3),()=>.3))");
-  const snapshot=()=>run("JSON.stringify({player,enemies:floor.enemies,items:itemCatalog,skills:abilityCatalog,enemyBaseAttributes,equipped:Object.fromEntries(itemDropCategories.map(key=>[key,inventoryView.getEquipped(key)]))})")
+  const snapshot=()=>run("JSON.stringify({player,enemies:floor.enemies,items:itemCatalog,skills:abilityCatalog,enemyBaseAttributes,enemyTypes,availableEnemyTypes,enemyPoolRows,equipped:Object.fromEntries(itemDropCategories.map(key=>[key,inventoryView.getEquipped(key)]))})")
     +JSON.stringify(get("bag-slots").children.map(button=>[button.attrs["aria-label"],button.children.map(icon=>icon.style.background)]));
   const before=snapshot();
   run("globalThis.catalogTestRandom=Math.random;Math.random=()=>{throw Error('The read-only catalog must not consume randomness')}");
@@ -49,13 +73,22 @@ async function main(){
     if(category==="ring"||category==="necklace")assert(get("catalog-item-base").textContent.includes("60%"));
     if(["head","armor","boots"].includes(category))assert.equal(get("catalog-item-base").textContent,"Armadura +1");
   }
-  // All five profiles use the live level function, including resources/resists.
+  // Six complete families; the live pool is unchanged.
   view("enemies");assert(get("catalog-items").hidden&&!get("catalog-enemies").hidden);
-  assert.equal(get("catalog-enemy-list").children.length,4,"Only families with available artwork appear");
-  for(const type of run("availableEnemyTypes")){
+  assert.equal(get("catalog-enemy-list").children.length,6,"All six families have live artwork");
+  assert.equal(run("availableEnemyTypes.length"),24);
+  assert.equal(run("enemyPoolRows.length"),50);
+  assert.equal(get("catalog-enemy-list").style["--enemy-family-count"],6);
+  for(const type of catalogEnemies){
     selectEnemy(type);
     assert.equal(get("catalog-enemy-name").textContent,run(`enemyTypes[${JSON.stringify(type)}].name`));
-    const members=run(`enemyTypesForFamily(enemyTypes[${JSON.stringify(type)}].family)`),index=members.indexOf(type);
+    if(undead.includes(type))assert.equal(get("catalog-enemy-name").textContent,undeadNames[undead.indexOf(type)]);
+    if(slimes.includes(type))assert.equal(get("catalog-enemy-name").textContent,slimeNames[slimes.indexOf(type)]);
+    if(monsters.includes(type))assert.equal(get("catalog-enemy-name").textContent,monsterNames[monsters.indexOf(type)]);
+    if(ghosts.includes(type))assert.equal(get("catalog-enemy-name").textContent,ghostNames[ghosts.indexOf(type)]);
+    if(constructs.includes(type))assert.equal(get("catalog-enemy-name").textContent,constructNames[constructs.indexOf(type)]);
+    if(naturals.includes(type))assert.equal(get("catalog-enemy-name").textContent,naturalNames[naturals.indexOf(type)]);
+    const members=bookMembers(run(`enemyTypes[${JSON.stringify(type)}].family`)),index=members.indexOf(type);
     for(const [arrow,disabled]of [["catalog-enemy-previous",index===0],["catalog-enemy-next",index===members.length-1]]){
       assert.equal(get(arrow).disabled,disabled);
       assert.equal(get(arrow).attrs["aria-disabled"],String(disabled));
@@ -64,7 +97,7 @@ async function main(){
     for(const level of [1,2,5,50,100]){
       get("catalog-enemy-level").value=String(level);get("catalog-enemy-level").dispatch("change");
       const expected=run(`enemyStatsAtLevel(${JSON.stringify(type)},${level})`),values=data("catalog-enemy-stats");
-      for(const [label,key]of Object.entries({Vida:"maxHealth",Energia:"maxEnergy",Força:"strength",Vigor:"stamina",Vontade:"willpower",Intelecto:"intellect",Armadura:"armor"}))assert.equal(values[label],String(Math.floor(expected[key])));
+      for(const [label,key]of Object.entries({Vida:"maxHealth",Energia:"maxEnergy",Força:"strength",Vigor:"stamina",Vontade:"willpower",Poder:"power",Armadura:"armor"}))assert.equal(values[label],String(Math.floor(expected[key])));
       const res=data("catalog-enemy-resistances");for(const [label,key]of Object.entries({Fogo:"fireResistance",Gelo:"iceResistance",Veneno:"poisonResistance",Raio:"lightningResistance"}))assert.equal(res[label],expected[key]+"%");
     }
   }
@@ -72,29 +105,70 @@ async function main(){
   click("catalog-level-down");assert.equal(state().level,1);click("catalog-level-up");assert.equal(state().level,2);
   get("catalog-enemy-level").value="5.9";get("catalog-enemy-level").dispatch("change");assert.equal(state().level,5);
   get("catalog-enemy-level").value="NaN";get("catalog-enemy-level").dispatch("change");assert.equal(get("catalog-enemy-level").value,"5");
-  const family=state().enemy;click("catalog-enemy-next");assert.equal(state().enemy,family);click("catalog-enemy-previous");assert.equal(state().enemy,family);
-  selectEnemy("rat");click("catalog-enemy-next");assert.equal(state().enemy,"beetle");
-  click("catalog-enemy-next");assert.equal(state().enemy,"beetle");
-  click("catalog-enemy-previous");assert.equal(state().enemy,"rat");
-  click("catalog-enemy-previous");assert.equal(state().enemy,"rat");
+  // Follow all complete families in both directions, including bounds and index reset.
+  const preservedLevel=state().level;
+  for(const [family,members]of [["undead",undead],["slimes",slimes],["monsters",monsters],["ghosts",ghosts],["constructs",constructs],["naturals",naturals]]){
+    selectEnemy(members[0]);
+    for(const type of members.slice(1)){click("catalog-enemy-next");assert.equal(state().enemy,type);assert.equal(state().level,preservedLevel);}
+    assert(get("catalog-enemy-next").disabled);click("catalog-enemy-next");assert.equal(state().enemy,members.at(-1));
+    for(const type of members.slice(0,-1).reverse()){click("catalog-enemy-previous");assert.equal(state().enemy,type);assert.equal(state().level,preservedLevel);}
+    assert(get("catalog-enemy-previous").disabled);click("catalog-enemy-previous");assert.equal(state().enemy,members[0]);
+    selectEnemy(members.at(-1));selectEnemy(family==="naturals"?"rat":"mushroom");
+    get("catalog-enemy-list").children.find(button=>button.dataset.family===family).dispatch("click");
+    assert.equal(state().enemy,members[0]);assert.equal(state().level,preservedLevel);
+  }
   view("skills");assert.equal(get("catalog-skill-name").textContent,"Sopro de Fogo");
   assert(get("catalog-skills-previous").disabled);click("catalog-skills-previous");assert.equal(state().skillPage,0);
   const seenSkills=new Set();
-  for(let i=0;i<2;i++){
+  assert.equal(run("JSON.stringify(Object.keys(catalogSkillEvolutions).sort())"),run("JSON.stringify(abilityCatalog.map(x=>x.id).sort())"),"Every skill has a copy field");
+  const skillPages=Math.ceil(run("abilityCatalog.length")/8);
+  for(let i=0;i<skillPages;i++){
     for(const button of get("catalog-skill-grid").children){
       button.dispatch("click");const id=state().skill;seenSkills.add(id);
       const expected=run(`abilityCatalog.find(x=>x.id===${JSON.stringify(id)})`),values=data("catalog-skill-stats");
       assert.equal(values.Custo,expected.cost+" de Energia");assert.equal(values.Recarga,expected.cooldown+" s");
       assert.equal(get("catalog-skill-name").textContent,expected.name);
-      const original=["fire","ice","chain","poison","double","decoy","heal"].includes(id)?`assets/catalog/skill-${id}.png`:`assets/abilities/${id}.webp`;
-      assert.equal(button.children[0].src,original);assert.equal(get("catalog-skill-art").src,original);
-      if(id==="poison"){assert.equal(values.Dano,"30% do Intelecto/PC");assert(get("catalog-skill-description").textContent.includes("8 PC (4 s)"));}
+      const body=run(`catalogSkillEvolutions[${JSON.stringify(id)}]`).trim();
+      const hasEvolution=true,evolution=get("catalog-skill-evolution");
+      assert.equal(Boolean(body),hasEvolution,"Every active skill has evolution copy (Cura is planned)");
+      if(id==="heal")assert(body.startsWith("Planejada:"),"Pending mechanics must be identified");
+      assert.equal(evolution.hidden,!hasEvolution);
+      assert.equal(evolution.textContent,hasEvolution?`Evolução — 50 Poder\n${body}`:"");
+      assert.equal(get("catalog-skill-copy").dataset.hasEvolution,String(hasEvolution));
+      // Filling only the text must enable the common block for every skill.
+      const savedCopy=run(`catalogSkillEvolutions[${JSON.stringify(id)}]`);
+      run(`catalogSkillEvolutions[${JSON.stringify(id)}]="Descrição de evolução para teste."`);
+      button.dispatch("click");
+      assert.equal(get("catalog-skill-evolution").hidden,false);
+      assert.equal(get("catalog-skill-evolution").textContent,"Evolução — 50 Poder\nDescrição de evolução para teste.");
+      run(`catalogSkillEvolutions[${JSON.stringify(id)}]="   "`);
+      button.dispatch("click");
+      assert.equal(get("catalog-skill-evolution").hidden,true);
+      assert.equal(get("catalog-skill-evolution").textContent,"");
+      assert.equal(get("catalog-skill-copy").dataset.hasEvolution,"false");
+      run(`catalogSkillEvolutions[${JSON.stringify(id)}]=${JSON.stringify(savedCopy)}`);
+      button.dispatch("click");
+      const original=["snowball","aura","weakness","rage","mind"].includes(id)?`assets/abilities/${id}.webp`:`assets/catalog/skills/${id}.webp`;
+      assert.equal(button.children.length,4,"Gallery must have picture, cover, separate plate and live text");
+      assert.equal(button.children[3].tagName.toLowerCase(),"span");
+      assert.equal(button.children[3].className,"catalog-skill-label");
+      assert.equal(button.children[3].textContent,expected.name);
+      assert.equal(button.children[3].dataset.i18n,`skills.${id}.name`);
+      assert.equal(button.children[2].src,"assets/catalog/skills/nameplate-stone-reinforced-matched.png");
+      assert.equal(button.children[2].className,"catalog-skill-nameplate");
+      assert.equal(button.children[1].src,"assets/catalog/skills/reinforced-stone-frame.png");
+      assert.equal(button.children[1].className,"catalog-skill-cover");
+      assert.equal(button.children[0].src,original);
+      assert.equal(button.children[0].className,"catalog-skill-picture");
+      assert.equal(button.attrs["aria-label"],expected.name);
+      assert.equal(get("catalog-skill-art").src,original);
+      if(id==="poison"){assert.equal(values.Dano,"30% do Poder/PC");assert(get("catalog-skill-description").textContent.includes("8 PC (4 s)"));}
     }
     click("catalog-skills-next");
   }
   assert.equal(seenSkills.size,run("abilityCatalog.length"));
-  assert.equal(state().skillPage,1);assert(get("catalog-skills-next").disabled);click("catalog-skills-next");assert.equal(state().skillPage,1);
-  click("catalog-skills-previous");assert.equal(get("catalog-skills-page").textContent,"1 / 2");
+  assert.equal(state().skillPage,skillPages-1);assert(get("catalog-skills-next").disabled);click("catalog-skills-next");assert.equal(state().skillPage,skillPages-1);
+  for(let i=1;i<skillPages;i++)click("catalog-skills-previous");assert.equal(get("catalog-skills-page").textContent,`1 / ${skillPages}`);
   for(const button of get("catalog-skill-filters").children){button.dispatch("click");assert.equal(state().skillPage,0);assert(get("catalog-skill-grid").children.length);}
   get("catalog-tab-skills").dispatch("keydown",{key:"ArrowRight"});assert.equal(state().view,"items");
   get("catalog-tab-items").dispatch("keydown",{key:"End"});assert.equal(state().view,"skills");
@@ -132,8 +206,8 @@ async function main(){
     const img=loaded.get(src),scale=Math.max(w/img.width,h/img.height);
     ctx.save();chamfer(x,y,w,h,c,bottom);ctx.clip();ctx.drawImage(img,x+w/2-img.width*scale/2,y+h/2-img.height*scale/2,img.width*scale,img.height*scale);ctx.restore();
   }
-  function fitText(value,x,y,w,h,size,lineHeight=1,align="center",context="",center=true){
-    ctx.font=`600 ${size}px "Catalog Lora"`;ctx.textAlign=align;ctx.textBaseline="alphabetic";ctx.fillStyle="#ffe5b0";
+  function fitText(value,x,y,w,h,size,lineHeight=1,align="center",context="",center=true,color="#ffe5b0"){
+    ctx.font=`600 ${size}px "Catalog Lora"`;ctx.textAlign=align;ctx.textBaseline="alphabetic";ctx.fillStyle=color;
     const lines=[];for(const source of String(value).split("\n")){let line="";for(const word of source.split(" ")){
       if(line&&ctx.measureText(line+" "+word).width>w){lines.push(line);line=word;}else line+=(line?" ":"")+word;
     }lines.push(line);}
@@ -144,6 +218,7 @@ async function main(){
       ctx.fillText(line,align==="left"?x:align==="right"?x+w:x+w/2,baseline);
     });
     skillLayouts.push({skill:state().skill,context,value,lines:lines.length,height:lines.length*lineBox,available:h});
+    return lines.length*lineBox;
   }
   function paintPager(kind){
     const x=1672*(kind==="items"?.336:.3645)-198,y=941*(kind==="items"?.925:.866);
@@ -152,7 +227,13 @@ async function main(){
       const cx=x+offset+44,cy=y+28;ctx.fillStyle="#e7ad46";ctx.beginPath();ctx.moveTo(cx+sign*11.5,cy);ctx.lineTo(cx-sign*11.5,cy-14);ctx.lineTo(cx-sign*11.5,cy+14);ctx.closePath();ctx.fill();ctx.restore();
     }
     draw("assets/catalog/items/badge.png",x+110,y,176,56);
-    fitText(get(`catalog-${kind}-page`).textContent,x+122,y,152,56,32,1,"center","pager-"+kind);
+    const counter=get(`catalog-${kind}-page`),parts=counter.children;
+    assert.equal(parts.length,3);
+    assert.equal(parts[1].textContent," / ");
+    assert.equal(counter.textContent,`${parts[0].textContent} / ${parts[2].textContent}`);
+    fitText(parts[0].textContent,x+138,y,45,56,32,1,"center","pager-current-"+kind);
+    fitText(parts[2].textContent,x+213,y,45,56,32,1,"center","pager-total-"+kind);
+    ctx.save();ctx.translate(x+198,y+28);ctx.rotate(25*Math.PI/180);ctx.fillStyle="#ffe5b0";ctx.fillRect(-1.5,-14,3,28);ctx.restore();
   }
   function itemText(value,x,y,w,h,size,lineHeight=1.08,context=""){
     ctx.font=`600 ${size}px "Catalog Lora"`;ctx.fillStyle="#ffe5b0";ctx.textAlign="center";ctx.textBaseline="middle";
@@ -203,7 +284,7 @@ async function main(){
   const enemyLayouts=[];
   async function paintEnemy(){
     draw("assets/catalog/enemies/background.png",0,0,1672,941);
-    get("catalog-enemy-list").children.forEach((b,i)=>{const y=941*.258+i*((941*.587-48)/5+12),h=(941*.587-48)/5;draw("assets/catalog/enemies/family.png",1672*.086,y,1672*.141,h);contain(b.children[0].src,152,y+8,70,h-16);text(b.children[1].textContent,223,y+25,142,25,"#ffe5b0","center",58);});
+    get("catalog-enemy-list").children.forEach((b,i)=>{const n=get("catalog-enemy-list").children.length,y=941*.258+i*((941*.587-(n-1)*12)/n+12),h=(941*.587-(n-1)*12)/n;draw("assets/catalog/enemies/family.png",1672*.086,y,1672*.141,h);contain(b.children[0].src,152,y+8,70,h-16);text(b.children[1].textContent,223,y+25,142,25,"#ffe5b0","center",58);});
     const size=Number(get("catalog-enemy-name").style["--name-size"]);
     const title=get("catalog-enemy-name").textContent,titleX=1672*.268,titleWidth=1672*.274,titleLine=941*(.23+.07)-.5;
     ctx.font=`600 ${size}px "Catalog Lora"`;ctx.textBaseline="alphabetic";const titleBaseline=titleLine-8-ctx.measureText("Ágj").actualBoundingBoxDescent;
@@ -238,10 +319,10 @@ async function main(){
     }
     text("Resistências",1672*.613,941*.578,1672*.25,38,"#3a190a");
     text(label("catalog-enemy-growth"),995,779,472,20,"#42230f");
-    ctx.globalAlpha=.28;ctx.fillStyle="#713b19";for(const [x,sign]of [[456,-1],[1472,1]]){ctx.beginPath();ctx.moveTo(x+sign*12.5,820);ctx.lineTo(x-sign*12.5,805.5);ctx.lineTo(x-sign*12.5,834.5);ctx.closePath();ctx.fill();}ctx.globalAlpha=1;
+    ctx.fillStyle="#713b19";for(const [x,sign,arrow]of [[456,-1,"previous"],[1472,1,"next"]]){ctx.globalAlpha=get("catalog-enemy-"+arrow).disabled?.28:1;ctx.beginPath();ctx.moveTo(x+sign*12.5,820);ctx.lineTo(x-sign*12.5,805.5);ctx.lineTo(x-sign*12.5,834.5);ctx.closePath();ctx.fill();}ctx.globalAlpha=1;
   }
   view("enemies");get("catalog-enemy-level").value="1";get("catalog-enemy-level").dispatch("change");
-  for(const [i,id]of run("Object.keys(enemyArtData)").entries()){
+  for(const [i,id]of catalogEnemies.entries()){
     selectEnemy(id);await paintEnemy();
     fs.writeFileSync(path.join(enemyEvidence,id+".png"),canvas.toBuffer("image/png"));
     if(i===0)fs.writeFileSync(path.resolve(root,evidence,"inimigos-aplicado.png"),canvas.toBuffer("image/png"));
@@ -255,16 +336,34 @@ async function main(){
     get("catalog-skill-filters").children.forEach((b,i)=>{const x=1672*.127+i*(fw+18),y=941*.2147,h=941*.0457;
       draw("assets/catalog/items/badge.png",x,y,fw,h);fitText(b.textContent,x+12,y,fw-24,h,27,1,"center","filter");
     });
-    const gw=(1672*.605-36)/3,gh=(941*.576-18)/2;
+    const gw=(1672*.605-54)/4,rowHeight=(941*.576-18)/2;
     get("catalog-skill-grid").children.forEach((b,i)=>{
-      const x=1672*.062+i%3*(gw+18),y=941*.2678+Math.floor(i/3)*(gh+18);
-      ctx.save();chamfer(x,y,gw,gh,18);ctx.clip();draw("assets/catalog/skill-card.png",x,y,gw,gh);
-      cover(b.children[0].src,x+12,y+12,gw-24,gh-24-43,10,false);
-      draw("assets/catalog/items/heading.png",x+12,y+gh-55,gw-24,43);
-      fitText(b.children[1].textContent,x+24,y+gh-55,gw-48,43,28,1.05,"center","card");ctx.restore();
+      const x=1672*.062+i%4*(gw+18),y=941*.2678+Math.floor(i/4)*(rowHeight+18)+(rowHeight-gw)/2;
+      ctx.save();chamfer(x,y,gw,gw,gw*.053);ctx.clip();
+      ctx.fillStyle="#101a19";ctx.fillRect(x,y,gw,gw);
+      const img=loaded.get(b.children[0].src);assert.equal(img.width,img.height);
+      draw(b.children[0].src,x,y,gw,gw);
+      draw(b.children[1].src,x,y,gw,gw);
+      const plate=loaded.get(b.children[2].src),plateW=gw*.84,plateH=plateW*plate.height/plate.width;
+      assert(plate.width/plate.height>4,"Blank card must retain its horizontal proportions");
+      const plateX=x+(gw-plateW)/2,plateY=y+gw*0.902141-plateH;
+      const plateStyle=fs.readFileSync(path.join(root,"catalog.css"),"utf8").match(/\.catalog-skill-nameplate \{([^}]+)\}/)[1];
+      if(!plateStyle.includes("display:none"))draw(b.children[2].src,plateX,plateY,plateW,plateH);
+      const label=b.children[3].textContent,safeWidth=plateW-gw*.16;
+      ctx.font='600 18px "Catalog Lora"';
+      const metrics=ctx.measureText(label);
+      const labelStyle=fs.readFileSync(path.join(root,"catalog.css"),"utf8").match(/\.catalog-skill-label \{([^}]+)\}/)[1];
+      if(!labelStyle.includes("display:none")){
+        assert(metrics.width<=safeWidth,"Visible name must clear the plate corner braces: "+label);
+        assert(metrics.actualBoundingBoxAscent+metrics.actualBoundingBoxDescent<=plateH*.75,"Visible name must clear top/bottom rim: "+label);
+        fitText(label,plateX+gw*.08,plateY,safeWidth,plateH,18,1,"center","card-label");
+      }
+      ctx.restore();
     });
     const px=1672*.743,py=941*.2455,pw=1672*.14,ph=941*.202;
-    draw("assets/catalog/items/slot.png",px,py,pw,ph);cover(get("catalog-skill-art").src,px+10,py+10,pw-20,ph-20,10);
+    draw("assets/catalog/items/slot.png",px,py,pw,ph);
+    ctx.save();chamfer(px+16,py+16,pw-32,ph-32,10);ctx.clip();
+    contain(get("catalog-skill-art").src,px+16,py+16,pw-32,ph-32);ctx.restore();
     fitText(get("catalog-skill-name").textContent,1672*.695,941*.464,1672*.248,941*.051,Number(get("catalog-skill-name").style["--name-size"]||42),1.1,"center","name");
     draw("assets/catalog/items/badge.png",1672*.762,941*.525,1672*.13,941*.045);
     fitText(get("catalog-skill-element").textContent,1672*.762+12,941*.525,1672*.13-24,941*.045,28,1,"center","element");
@@ -276,7 +375,14 @@ async function main(){
       fitText(v,sx+20+termWidth,sy+2+i*rh,sw-34-termWidth,rh,24,1,"right","stat-value");
       if(i<3){ctx.strokeStyle="#7e6a49";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(sx+14,sy+2+(i+1)*rh);ctx.lineTo(sx+sw-14,sy+2+(i+1)*rh);ctx.stroke();}
     });
-    fitText(get("catalog-skill-description").textContent,1672*.706,941*.785,1672*.226,941*.12,Number(get("catalog-skill-description").style.fontSize.match(/\d+/)[0]),1.25,"center","description",false);
+    const evolution=get("catalog-skill-evolution"),hasEvolution=!evolution.hidden;
+    const copyTop=941*.76,copyHeight=941*.14,copyWidth=1672*.226,font=hasEvolution?18:24,lineHeight=hasEvolution?1.15:1.25;
+    const descriptionHeight=fitText(get("catalog-skill-description").textContent,1672*.706,copyTop,copyWidth,copyHeight,font,lineHeight,"center","description",false);
+    if(hasEvolution){
+      const evolutionTop=copyTop+descriptionHeight+6,available=copyHeight-descriptionHeight-6;
+      const height=fitText(evolution.textContent,1672*.706,evolutionTop,copyWidth,available,font,lineHeight,"center","evolution",false,"#ffad52");
+      assert(evolutionTop+height<=941*.90+1,"Every evolution must stay above the inner bottom frame");
+    }
     paintPager("skills");
   }
   view("skills");get("catalog-skill-filters").children[0].dispatch("click");
@@ -296,11 +402,28 @@ async function main(){
   assert(!/#game-catalog\[data-view="skills"\] #catalog-(?:back|tab-)/.test(css),"All tabs must share header geometry");
   assert(css.includes(".catalog-page-count { display:grid;place-items:center"));
   assert(css.includes(".catalog-page-arrow:disabled")&&css.includes("cursor:var(--cursor-point)"));
+  assert(/id="catalog-skill-copy">\s*<p id="catalog-skill-description"><\/p>\s*<p id="catalog-skill-evolution" hidden><\/p>\s*<\/div>/.test(html),"Descriptions must share normal flow in one block");
+  assert(!css.includes('#catalog-skill-description { position:absolute'),"Paragraphs must not overlap by absolute positioning");
+  for(const selector of ["#catalog-skill-art"]){
+    const rule=css.slice(css.indexOf(selector),css.indexOf("}",css.indexOf(selector)));
+    assert(rule.includes("object-fit:contain"),"Full illustration must remain visible: "+selector);
+  }
+  assert(/\.catalog-skill-cover \{[^}]*z-index:2;inset:0;[^}]*width:100%;height:100%;/.test(css),"Cover must match base bounds above picture");
+  assert(/\.catalog-skill-picture \{[^}]*inset:0;[^}]*width:100%;height:100%;/.test(css),"Picture must match the base bounds");
+  assert(css.includes(".catalog-skill-button::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline)"),"All painted layers must share the corner cutout");
+  const slotRule=css.slice(css.indexOf("#game-catalog .catalog-skill-button {"),css.indexOf("}",css.indexOf("#game-catalog .catalog-skill-button {")));
+  assert(slotRule.includes("background:transparent")&&slotRule.includes("overflow:visible"),"Parent must cast an unclipped glow from child alpha, not an opaque square");
+  assert(/\.catalog-skill-nameplate \{[^}]*z-index:3;left:50%;bottom:9.7859%;width:84%;height:auto;transform:translateX\(-50%\)/.test(css),"Card must be centered near bottom as independent layer, without stretching");
+  assert(/\.catalog-skill-label \{[^}]*z-index:4;left:50%;bottom:9.7859%;width:84%;height:auto;aspect-ratio:2172 \/ 342/.test(css),"Text and plate must share the same bounds");
+  assert(/\.catalog-skill-label \{[^}]*display:none/.test(css),"Slot names must be hidden for icon-only layout");
+  assert(css.includes("grid-template-columns:minmax(0,1fr) calc(14 * var(--cu)) minmax(0,1fr)"),"Page numbers must flank a centered separator symmetrically");
+  assert(css.includes(".catalog-page-divider::before")&&css.includes("rotate(25deg)"),"Separator must be centered independently of font baseline");
+  assert(/\.catalog-skill-nameplate \{[^}]*display:none/.test(css),"Trial must hide only the nameplate while retaining live text");
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length);
   for(const match of (html+css).matchAll(/(?:src|href)="([^"#]+)"|url\("([^"]+)"\)/g)){
     const file=match[1]||match[2];if(!file.startsWith("data:"))assert(fs.existsSync(path.join(root,file)),"Missing local asset: "+file);
   }
-  console.log(JSON.stringify({result:"passed",items:seen.size,itemPages:pages,skills:seenSkills.size,enemyProfiles:familiesCount(),cases:"read-only browsing, all filters/pages, live skill values and enemy levels, keyboard tabs, Escape/back/focus, unchanged game state, menu-to-run regression",evidence,limitation:"Canvas artwork/text composition and simulated DOM events; native browser/CSS layout unavailable"},null,2));
+  console.log(JSON.stringify({result:"passed",items:seen.size,itemPages:pages,skills:seenSkills.size,enemyProfiles:catalogEnemies.length,activeEnemyTypes:run("availableEnemyTypes.length"),cases:"read-only browsing, all filters/pages, live skill values and enemy levels, keyboard tabs, Escape/back/focus, unchanged game state, menu-to-run regression",evidence,limitation:"Canvas artwork/text composition and simulated DOM events; native browser/CSS layout unavailable"},null,2));
   function familiesCount(){return run("Object.keys(enemyArtData).length");}
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

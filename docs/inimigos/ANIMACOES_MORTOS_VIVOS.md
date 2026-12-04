@@ -1,5 +1,7 @@
 # Animações dos Mortos-vivos — 30/11/2026
 
+> **Nomes vigentes — 03/12/2026:** `skeleton` = Esqueleto Decapitado; `skeleton-skull` = Esqueleto Errante; `skeleton-worn-armor` = Esqueleto Saqueador; `skeleton-full-armor` = Esqueleto Legionário. Nomes de apresentação atualizados no jogo, metadados/preparadores e prévias. IDs e caminhos técnicos permanecem estáveis. Descrições de aparência e nomes em registros/prompts/imagens históricos conservam a procedência da arte; não são os nomes de apresentação vigentes.
+
 Escopo aprovado: preparar as três versões aprovadas com movimento em oito direções, repouso e golpe no padrão do esqueleto atual; a armadura conservada empunha uma espada. Ossos, costelas e rosto permanecem expostos. Não altera atributos, alcance, balanceamento ou distribuição dos inimigos nas partidas.
 
 ## Abrir a prévia offline

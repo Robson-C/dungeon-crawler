@@ -9,7 +9,7 @@ async function main(){
     run(`floor.tiles.fill(1);floor.enemies=[];floor.drops=[];
       floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:12,intellect:10,armor:10,stamina:0,willpower:0,finished:false});
+        strength:12,power:10,armor:10,stamina:0,willpower:0,finished:false});
       damageNumbers.length=0;damageNumberSerial=0;gameTime=0;previous=null;Math.random=()=>.5;
       drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};updateCamera();`);
   }
@@ -29,12 +29,12 @@ async function main(){
 
   assert.equal(run("combatRules.pcMs"),500);assert.equal(run("attributeTiming.tickMs"),500);
   assert.equal(run("attributeTiming.periodMs"),10000);
-  for(const [armor,expected]of [[0,20],[5,120/7],[10,15],[20,12],[40,60/7],[1000000,1]])
+  for(const [armor,expected]of [[0,20],[5,120/7],[10,15],[20,12],[40,60/7],[1000000,5]])
     near(run(`physicalDamageAfterArmor(20,${armor})`),expected);
   assert.equal(run("physicalDamageAfterArmor(0,100)"),1);
   assert.equal(run("physicalDamageAfterArmor(10,-10)"),10);
   for(const resistance of [-150,-100,-30,-10,0,25,50,75,100,150])
-    near(run(`elementalDamageAfterResistance(3,${resistance})`),Math.max(1,3*(1-Math.min(100,resistance)/100)));
+    near(run(`elementalDamageAfterResistance(3,${resistance})`),Math.max(1,3*(1-Math.min(75,resistance)/100)));
 
   fresh();enemy({armor:1000000});run("player.strength=0");hit();
   assert.equal(run("floor.enemies[0].health"),999);
@@ -61,8 +61,8 @@ async function main(){
   assert(run("damageNumbers.every(n=>n.value>0)"));
 
   const spells=[
-    ["double",18,"#ffe0a4"],["circle",13.5,"#ffe0a4"],["hook",9,"#ffe0a4"],
-    ["fire",7.5,"#ee5a45"],["chain",6,"#e8bf42"],["ice",5,"#8cdefb"]
+    ["double",15,"#ffe0a4"],["circle",11.25,"#ffe0a4"],["hook",7.5,"#ffe0a4"],
+    ["fire",7.5,"#ee5a45"],["chain",10,"#e8bf42"],["ice",5,"#8cdefb"]
   ];
   for(const [id,expected,color]of spells){
     fresh();enemy({armor:10,fireResistance:50,lightningResistance:50,iceResistance:50});cast(id);

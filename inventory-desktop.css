@@ -202,3 +202,10 @@
     filter: none;
   }
 }
+
+/* Goblin's seventh slot is a normal accessory between the boots and ring. */
+@media (min-width: 701px) {
+  #inventory .equipment-slot[data-equipment="accessory"] { --x: 212; --y: 316; --equipment-placeholder-row: 60%; }
+  #inventory[data-extra-accessory="true"] .equipment-preview { --y: 108; --h: 200; }
+}
+#inventory .equipment-slot[hidden] { display: none; }

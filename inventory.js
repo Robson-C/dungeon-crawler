@@ -1,6 +1,6 @@
 "use strict";
 
-function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, describeAbility }) {
+function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, describeAbility, canReforge = () => false }) {
   const bagGrid = dialog.querySelector("#bag-slots");
   const feedback = dialog.querySelector("#inventory-feedback");
   const sellArea = dialog.querySelector("#sell-dropzone");
@@ -22,11 +22,42 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
   let selected = null;
   let drag = null;
   let inspected = null;
+  let forge = null;
+  let hoverTimer = null;
+  let ignoredDragClick = null;
+  const forgePanel = document.getElementById("item-reforge");
+  const forgeExtra = document.getElementById("reforge-extra");
+  const forgeSlot = document.getElementById("reforge-sacrifice");
+  const forgeName = document.getElementById("reforge-sacrifice-name");
+  const forgeHint = document.getElementById("reforge-hint");
+  const forgeConfirm = document.getElementById("reforge-confirm");
+  const forgeTarget = { button: forgeSlot };
+
+  function cancelForge() {
+    forge?.donorSlot?.button.classList.remove("reforge-reserved");
+    forge = null;
+    forgePanel.hidden = true;
+    forgeConfirm.disabled = true;
+    forgeSlot.replaceChildren();
+    forgeSlot.removeAttribute("data-occupied");
+    forgeSlot.setAttribute("aria-label", "Arraste da mochila o equipamento de sacrifício");
+    ignoredDragClick = null;
+  }
 
   function hideTooltip() {
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+    cancelForge();
     inspected?.button.removeAttribute("aria-describedby");
     inspected = null;
     tooltip.hidden = true;
+  }
+
+  function leaveTooltip() {
+    if (forge) return;
+    if (tooltip.dataset.reforge !== "true") { hideTooltip(); return; }
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => { if (!forge) hideTooltip(); }, 180);
   }
 
   function positionTooltip() {
@@ -45,7 +76,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
   const statShapes = {
     damage: '<path d="m9 3 13 13-2 2L7 5Zm-3 4 13 13-2 2L4 9Z"/><path d="m3 16 5 5m-2-7 5 5m5-16 5 5m-7-2 5 5" fill="none"/>',
     armor: '<path d="m12 2 9 4-2 10-7 6-7-6L3 6Z"/><path d="m12 5 6 3-1.5 7L12 19.5 7.5 15 6 8Z" fill="#334448"/><path d="M12 5v14.5l4.5-4.5L18 8Z" fill="#8b9591"/>',
-    intellect: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0Z"/><path d="M12 6v14M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1" fill="none" stroke="#3b4442"/>',
+    power: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0Z"/><path d="M12 6v14M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1" fill="none" stroke="#3b4442"/>',
     strength: '<path d="m5 17-2-6 3-1V5h3v5-7h3v7-7h3v7-5h3v8l-2 6H8Z"/><path d="M6 10h11M8 19v3h8v-3" fill="none"/>',
     stamina: '<path d="m3 16 4-9 4-1 1 4-3 2 4 2 4-5 4 2-2 8-6 3-8-2Z"/><path d="m7 7 1-4 4 1-1 4"/>',
     willpower: '<path d="m12 2 2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5Z"/><path d="m3 21 5-5m10-1 3 4" fill="none"/>',
@@ -68,6 +99,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
   }
 
   function showTooltip(slot) {
+    if (forge) return;
     hideTooltip();
     if (!dialog.open || drag || !slot.item) return;
     const { item } = slot;
@@ -87,18 +119,24 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     tooltipRarity.dataset.rarity = item.rarity || "";
     tooltipMeta.hidden = !tooltipLevel.textContent && !tooltipRarity.textContent;
     if (item.damage) rows.push({stat: "damage", text: `Dano ${damageText(item.damage)}`});
-    const stats = [...(item.baseStat ? [item.baseStat] : []), ...(item.extras ?? [])];
-    for (const extra of stats) {
+    const stats = [...(item.baseStat ? [{extra:item.baseStat,index:null}] : []),
+      ...(item.extras ?? []).map((extra,index) => ({extra,index}))];
+    for (const {extra,index} of stats) {
       const definition = rules?.extraStats.find(option => option.stat === extra.stat) ||
         (rules?.baseStat?.stat === extra.stat ? rules.baseStat : null);
       if (!definition) continue;
-      rows.push({stat: extra.stat, text: extra.damage ? `${definition.label} ${damageText(extra.damage)}`
+      rows.push({stat: extra.stat, index, text: extra.damage ? `${definition.label} ${damageText(extra.damage)}`
         : `${definition.label} +${Math.floor(extra.value)}`});
     }
     tooltipStats.hidden = !rows.length;
     tooltipStats.textContent = rows.map(row => row.text).join("\n");
     tooltipStatusList.hidden = !rows.length;
-    tooltipStatusList.replaceChildren(...rows.map(({stat, text}) => {
+    const reforging = canReforge();
+    tooltip.dataset.reforge = String(reforging && rows.some(row => row.index != null && canReforgeExtra(item,row.index)));
+    tooltipStatusList.setAttribute("aria-hidden", String(tooltip.dataset.reforge !== "true"));
+    tooltipStats.setAttribute("aria-hidden", String(tooltip.dataset.reforge === "true"));
+    tooltip.setAttribute("role", tooltip.dataset.reforge === "true" ? "group" : "tooltip");
+    tooltipStatusList.replaceChildren(...rows.map(({stat, text, index}) => {
       const row = document.createElement("div");
       row.className = "item-tooltip-stat-row";
       const symbol = document.createElement("img");
@@ -110,6 +148,15 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
       const label = document.createElement("span");
       label.textContent = text;
       row.append(symbol, label);
+      if (reforging && index != null && canReforgeExtra(item,index)) {
+        row.classList.add("reforgable");
+        const die = document.createElement("button");
+        die.type = "button";die.className = "reforge-die";die.dataset.extraIndex = String(index);
+        die.setAttribute("aria-label", `Reforjar ${text}`);
+        die.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="7" cy="7" r="1.4"/><circle cx="17" cy="7" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="7" cy="17" r="1.4"/><circle cx="17" cy="17" r="1.4"/></g></svg>';
+        die.addEventListener("click", () => openForge(slot,index,text,die));
+        row.append(die);
+      }
       return row;
     }));
     const skill = item.grantedAbility && describeAbility(item.grantedAbility);
@@ -123,6 +170,77 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     positionTooltip();
   }
 
+  function openForge(slot, index, text, opener) {
+    if (!dialog.open || drag || !canReforge() || !canReforgeExtra(slot.item,index)) return;
+    cancelForge();clearTimeout(hoverTimer);select(null);
+    forge = { slot, item:slot.item, index, opener, originalExtra:slot.item.extras[index], donorSlot:null, donorItem:null };
+    forgeExtra.textContent = text;
+    forgeName.textContent = "Arraste um equipamento";
+    forgeHint.textContent = "Mesma categoria e raridade igual ou superior. O equipamento será consumido.";
+    forgePanel.hidden = false;
+    positionTooltip();
+  }
+
+  function validDonor(source) {
+    return !!forge && canReforge() && bag.includes(source) && source.item !== forge.item &&
+      canSacrificeForReforge(forge.item,source.item,forge.index);
+  }
+
+  function reserveDonor(source) {
+    if (!validDonor(source)) {
+      forgeHint.textContent = "Use um item da mochila, da mesma categoria e de raridade igual ou superior.";
+      return false;
+    }
+    forge.donorSlot?.button.classList.remove("reforge-reserved");
+    forge.donorSlot = source;forge.donorItem = source.item;
+    source.button.classList.add("reforge-reserved");
+    const icon = source.icon.cloneNode(true);icon.className = "inventory-icon";
+    forgeSlot.replaceChildren(icon);forgeSlot.setAttribute("data-occupied", "");
+    forgeSlot.setAttribute("aria-label", `Sacrifício: ${source.item.name}`);
+    forgeName.textContent = source.item.name;
+    forgeHint.textContent = "Será consumido ao confirmar. O novo atributo pode repetir ou piorar.";
+    forgeConfirm.disabled = false;
+    return true;
+  }
+
+  function confirmForge() {
+    if (!forge || drag) return;
+    const work = forge, item = work.item, donor = work.donorSlot;
+    if (!dialog.open || !canReforge() || work.slot.item !== item ||
+        item.extras?.[work.index] !== work.originalExtra || !validDonor(donor) || donor.item !== work.donorItem) {
+      hideTooltip();return;
+    }
+    let replacement;
+    try { replacement = rollReforgedExtra(item,work.index); }
+    catch { forgeHint.textContent = "Reforja indisponível. Nenhum item foi consumido.";return; }
+    if (!replacement) return;
+    const previous = item.extras, sacrifice = donor.item;
+    hideTooltip();
+    donor.item = null;
+    item.extras = previous.map((extra,index) => index === work.index ? replacement : extra);
+    draw(donor);draw(work.slot);
+    try { onChange(); }
+    catch {
+      item.extras = previous;donor.item = sacrifice;draw(donor);draw(work.slot);
+      try { onChange(); } catch { /* Preserve both items even if the refresh remains unavailable. */ }
+      feedback.textContent = "Reforja indisponível. Nenhum item foi consumido.";return;
+    }
+    feedback.textContent = `${item.name} reforjado. ${sacrifice.name} consumido.`;
+    showTooltip(work.slot);
+  }
+  forgeConfirm.addEventListener("click", confirmForge);
+  tooltip.addEventListener("pointerenter", () => { clearTimeout(hoverTimer); });
+  tooltip.addEventListener("pointerleave", leaveTooltip);
+  document.addEventListener("pointerdown", () => { ignoredDragClick = null; }, true);
+  document.addEventListener("click", event => {
+    if (!forge) return;
+    if (ignoredDragClick != null && event.detail !== 0 &&
+        (event.pointerId == null || event.pointerId === ignoredDragClick)) {
+      ignoredDragClick = null;return;
+    }
+    if (!forgePanel.contains(event.target) && !forge.opener?.contains(event.target)) hideTooltip();
+  });
+
   function register(button, label, category = null, initialItem = null) {
     const icon = document.createElement("span");
     icon.className = "inventory-icon";
@@ -135,11 +253,11 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     button.addEventListener("pointerdown", event => beginDrag(event, slot));
     button.addEventListener("pointerenter", () => showTooltip(slot));
     button.addEventListener("pointerleave", () => {
-      if (inspected === slot && document.activeElement !== button) hideTooltip();
+      if (inspected === slot && document.activeElement !== button) leaveTooltip();
     });
     button.addEventListener("focus", () => showTooltip(slot));
     button.addEventListener("blur", () => {
-      if (inspected === slot) hideTooltip();
+      if (inspected === slot) leaveTooltip();
     });
     return slot;
   }
@@ -188,13 +306,18 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
 
   function canMove(source, target) {
     if (!source.item || !target || source === target) return false;
+    if (forge) return target === forgeTarget && validDonor(source);
     if (target === sellTarget) return canSell() && saleValue(source.item) > 0;
-    if (target.category) return !source.category && target.category === source.item.category;
+    if (target.button.hidden) return false;
+    const accepts = (slot, item) => !item || !slot.category || slot.category === item.category ||
+      (slot.category === "accessory" && ["ring","necklace"].includes(item.category));
+    if (target.category) return accepts(target, source.item) && accepts(source, target.item);
     return !source.category || !target.item;
   }
 
   function moveItem(source, target) {
     if (!target || target === source) return false;
+    if (forge && target === forgeTarget) return reserveDonor(source);
     if (target === sellTarget) return sellItem(source);
     if (!canMove(source, target)) {
       feedback.textContent = source.category
@@ -244,7 +367,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
   }
 
   function activate(target) {
-    if (drag) return;
+    if (drag || forge) return;
     if (selected === target) {
       select(null);
       feedback.textContent = "Seleção cancelada.";
@@ -262,7 +385,8 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
   function beginDrag(event, source) {
     if (drag || !dialog.open || !source.item || !event.isPrimary || event.button !== 0) return;
     const { pointerId, clientX: x, clientY: y } = event;
-    hideTooltip();
+    if (forge && source.category) return;
+    if (!forge) hideTooltip();
     source.button.setPointerCapture(pointerId);
     drag = { source, pointerId, startX: x, startY: y, x, y, ghost: null, target: null };
     document.documentElement.classList.add("holding-item");
@@ -270,6 +394,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
 
   function slotAt(x, y) {
     const hit = document.elementFromPoint(x, y);
+    if (forge && hit && forgeSlot.contains(hit)) return forgeTarget;
     if (hit && sellArea.contains(hit)) return sellTarget;
     const button = hit?.closest("button");
     return slotsByButton.get(button);
@@ -323,9 +448,13 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     if (!drag || event.pointerId !== drag.pointerId) return;
     if (event.button != null && event.button !== 0) { clearDrag(); return; }
     const { source, ghost } = drag;
+    const forgePointer = forge && ghost ? drag.pointerId : null;
     const target = ghost && dialog.open ? slotAt(event.clientX, event.clientY) : null;
     clearDrag();
     if (target) moveItem(source, target);
+    // Pointer capture may synthesize the click on the source or the dialog.
+    // First finish the drop and reserve its item; then ignore only that gesture's click.
+    if (forgePointer != null && forge) ignoredDragClick = forgePointer;
   });
   for (const type of ["pointercancel", "lostpointercapture"]) {
     dialog.addEventListener(type, event => {
@@ -337,7 +466,9 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     hideTooltip();
   });
   window.addEventListener("resize", positionTooltip);
-  window.addEventListener("scroll", hideTooltip, true);
+  window.addEventListener("scroll", event => {
+    if (event.target === window || event.target === document || !tooltip.contains(event.target)) hideTooltip();
+  }, true);
   dialog.addEventListener("close", () => {
     clearDrag();
     hideTooltip();
@@ -345,6 +476,11 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     feedback.textContent = "";
   });
   return {
+    setExtraAccessory(enabled) {
+      const slot = equipment.find(slot => slot.category === "accessory");
+      slot.button.hidden = !enabled;
+      dialog.dataset.extraAccessory = String(enabled);
+    },
     clearBag() {
       clearDrag();
       hideTooltip();
@@ -365,6 +501,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
       return equipment.find(slot => slot.category === category)?.item ?? null;
     },
     getEquippedItems() { return equipment.map(slot => slot.item).filter(Boolean); },
+    containsOverlayTarget(target) { return !tooltip.hidden && tooltip.contains(target); },
     reset() {
       clearDrag();
       hideTooltip();

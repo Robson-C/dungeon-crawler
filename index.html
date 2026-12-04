@@ -15,7 +15,24 @@
   <script src="inventory.js" defer></script>
   <script src="enemy-definitions.js" defer></script>
   <script src="enemy-art-data.js" defer></script>
+  <script src="undead-art-data.js" defer></script>
+  <script src="slime-art-data.js" defer></script>
+  <script src="scorpion-art-data.js" defer></script>
+  <script src="ghost-art-data.js" defer></script>
+  <script src="construct-art-data.js" defer></script>
+  <script src="natural-art-data.js" defer></script>
+  <script src="active-enemy-art.js" defer></script>
+  <script src="enemy-pool.js" defer></script>
+  <script src="assets/characters/scholar-librarian/registration.js" defer></script>
+  <script src="assets/characters/scholar-librarian/renderer.js" defer></script>
+  <script src="assets/characters/monk-ascetic/registration.js" defer></script>
+  <script src="assets/characters/monk-ascetic/renderer.js" defer></script>
+  <script src="assets/characters/accumulator-runestones/registration.js" defer></script>
+  <script src="assets/characters/accumulator-runestones/renderer.js" defer></script>
+  <script src="assets/characters/goblin-explorer/registration.js" defer></script>
+  <script src="assets/characters/goblin-explorer/renderer.js" defer></script>
   <script src="gameplay-art.js" defer></script>
+  <script src="character-rules.js" defer></script>
   <script src="abilities.js" defer></script>
   <script src="chests.js" defer></script>
   <script src="floor-boss.js" defer></script>
@@ -88,7 +105,10 @@
         <h3 id="catalog-skill-name"></h3>
         <span id="catalog-skill-element" class="catalog-plaque"></span>
         <dl id="catalog-skill-stats"></dl>
-        <p id="catalog-skill-description"></p>
+        <div id="catalog-skill-copy">
+          <p id="catalog-skill-description"></p>
+          <p id="catalog-skill-evolution" hidden></p>
+        </div>
         <nav id="catalog-skills-pagination" class="catalog-pagination" aria-label="Paginação de habilidades">
           <button type="button" id="catalog-skills-previous" class="catalog-page-arrow is-previous" aria-label="Página anterior de habilidades">Anterior</button>
           <span id="catalog-skills-page" class="catalog-page-count" aria-live="polite"></span>
@@ -107,7 +127,7 @@
           <div><dt>Força</dt><dd id="creation-strength"></dd></div>
           <div><dt>Vigor</dt><dd id="creation-stamina"></dd></div>
           <div><dt>Vontade</dt><dd id="creation-willpower"></dd></div>
-          <div><dt>Intelecto</dt><dd id="creation-intellect"></dd></div>
+          <div><dt>Poder</dt><dd id="creation-power"></dd></div>
         </dl>
         <dl class="creation-resistances" aria-label="Resistências elementais">
           <div class="fire"><dt>Fogo</dt><dd id="creation-fireResistance"></dd></div>
@@ -149,10 +169,14 @@
             <label><input type="radio" name="race" value="human" checked>Humano</label>
             <label><input type="radio" name="race" value="goblin">Goblin</label>
             <label><input type="radio" name="race" value="skeleton">Esqueleto</label>
-            <label><input type="radio" name="race" value="draconic">Dracônico</label>
+            <label><input type="radio" name="race" value="draconic">Dragão</label>
             <label><input type="radio" name="race" value="demon">Demônio</label>
             <label><input type="radio" name="race" value="vampire">Vampiro</label>
             <label><input type="radio" name="race" value="ghost">Fantasma</label>
+            <label><input type="radio" name="race" value="robot">Robô</label>
+            <label><input type="radio" name="race" value="anomaly">Anomalia</label>
+            <label><input type="radio" name="race" value="snowman">Boneco de Neve</label>
+
           </div>
         </fieldset>
         <fieldset class="creation-class">
@@ -178,10 +202,15 @@
             <label><input type="radio" name="class" value="berserker">Berserker</label>
             <label><input type="radio" name="class" value="healer">Curandeiro</label>
             <label><input type="radio" name="class" value="blacksmith">Ferreiro</label>
+            <label><input type="radio" name="class" value="scholar">Estudioso</label>
+            <label><input type="radio" name="class" value="monk">Monge</label>
+            <label><input type="radio" name="class" value="accumulator">Acumulador</label>
+
           </div>
         </fieldset>
       </div>
       <div class="character-actions">
+        <label class="skill-test-option"><input type="checkbox" id="skill-test-mode"> Testar todas as habilidades</label>
         <button type="button" id="back-character">Voltar</button>
         <button type="button" id="start">Entrar na masmorra</button>
       </div>
@@ -191,7 +220,7 @@
       <p>Clique no chão para andar. Clique em um inimigo para se aproximar e atacar; clique em outro ponto para mudar a ordem.</p>
       <p>Observe a preparação do golpe de cada inimigo para desviar. A vida inicial depende da raça e classe escolhidas.</p>
       <p>Inimigos derrotados concedem XP conforme seu nível em relação ao herói. No mesmo nível, dão de 70 a 130 XP; inimigos mais fortes dão mais e os mais fracos, menos. A cada 1.000 XP, receba dois pontos para distribuir nos atributos pelos botões +. Pode repetir o mesmo atributo. A partida fica pausada até usar todos os pontos.</p>
-      <p>Equipamentos encontrados têm 20% de chance de conceder uma habilidade. Equipe o item para usá-la e clique nos slots livres para escolher entre as habilidades dos equipamentos atuais. Dracônico começa com Sopro de Fogo fixo e Alquimista com Frasco Venenoso fixo. As teclas <kbd>1–5</kbd> ativam; habilidades com mira aguardam um clique. Botão direito ou <kbd>Esc</kbd> cancela a mira. <kbd>R</kbd> recupera Energia para teste.</p>
+      <p>Equipamentos encontrados têm 20% de chance de conceder uma habilidade. Equipe o item para usá-la e clique nos slots livres para escolher entre as habilidades dos equipamentos atuais. Dragão começa com Sopro de Fogo fixo e Alquimista com Frasco Venenoso fixo. As teclas <kbd>1–5</kbd> ativam; habilidades com mira aguardam um clique. Botão direito ou <kbd>Esc</kbd> cancela a mira. <kbd>R</kbd> recupera Energia para teste.</p>
       <p>Com uma Isca Ilusória ativa e sem mira aberta, clique com o botão direito no chão para movê-la. Ela copia sua aparência com 50% de transparência e desaparece no segundo golpe ou após 6 segundos.</p>
       <p>Explore as salas e pise na escada para descer. Você pode deixar inimigos para trás.</p>
       <p>Clique em um item no chão para se aproximar e recolher. Se a mochila estiver cheia, ele permanece no chão.</p>
@@ -211,7 +240,7 @@
         <div class="level-up-attribute"><span>Força</span><strong id="level-up-strength-value">0</strong><button type="button" id="level-up-strength" aria-label="Aumentar Força"><span aria-hidden="true">+</span></button></div>
         <div class="level-up-attribute"><span>Vigor</span><strong id="level-up-stamina-value">0</strong><button type="button" id="level-up-stamina" aria-label="Aumentar Vigor"><span aria-hidden="true">+</span></button></div>
         <div class="level-up-attribute"><span>Vontade</span><strong id="level-up-willpower-value">0</strong><button type="button" id="level-up-willpower" aria-label="Aumentar Vontade"><span aria-hidden="true">+</span></button></div>
-        <div class="level-up-attribute"><span>Intelecto</span><strong id="level-up-intellect-value">0</strong><button type="button" id="level-up-intellect" aria-label="Aumentar Intelecto"><span aria-hidden="true">+</span></button></div>
+        <div class="level-up-attribute"><span>Poder</span><strong id="level-up-power-value">0</strong><button type="button" id="level-up-power" aria-label="Aumentar Poder"><span aria-hidden="true">+</span></button></div>
       </div>
     </dialog>
     <div id="game" hidden>
@@ -267,6 +296,7 @@
               <button type="button" class="equipment-slot" data-equipment="necklace">Colar</button>
               <button type="button" class="equipment-slot" data-equipment="boots">Botas</button>
               <button type="button" class="equipment-slot" data-equipment="ring">Anel</button>
+              <button type="button" class="equipment-slot" data-equipment="accessory" hidden>Anel ou colar</button>
             </div>
           </section>
           <div class="character-status">
@@ -281,7 +311,7 @@
               <div><dt>Força</dt><dd data-stat="strength"></dd></div>
               <div><dt>Vigor</dt><dd data-stat="stamina"></dd></div>
               <div><dt>Força de vontade</dt><dd data-stat="willpower"></dd></div>
-              <div><dt>Intelecto</dt><dd data-stat="intellect"></dd></div>
+              <div><dt>Poder</dt><dd data-stat="power"></dd></div>
               <div class="fire"><dt><span class="resistance-long">Resistência a fogo</span><abbr title="Resistência a fogo">Res. fogo</abbr></dt><dd data-stat="fireResistance"></dd></div>
               <div class="ice"><dt><span class="resistance-long">Resistência a gelo</span><abbr title="Resistência a gelo">Res. gelo</abbr></dt><dd data-stat="iceResistance"></dd></div>
               <div class="poison"><dt><span class="resistance-long">Resistência a veneno</span><abbr title="Resistência a veneno">Res. veneno</abbr></dt><dd data-stat="poisonResistance"></dd></div>
@@ -314,8 +344,8 @@
           <canvas id="hud-portrait-canvas" width="152" height="152" aria-hidden="true"></canvas>
         </div>
         <div class="resource-bars" aria-label="Recursos do personagem">
-          <div id="health" class="resource-bar health-bar" role="progressbar" aria-label="Vida" aria-valuemin="0"><div class="resource-track"><span id="health-fill" aria-hidden="true"></span></div></div>
-          <div id="energy" class="resource-bar energy-bar" role="progressbar" aria-label="Energia" aria-valuemin="0"><div class="resource-track"><span id="energy-fill" aria-hidden="true"></span></div></div>
+          <div id="health" class="resource-bar health-bar" role="progressbar" aria-label="Vida" aria-valuemin="0"><div class="resource-track"><span id="health-fill" aria-hidden="true"></span><span id="health-debt" class="resource-debt" aria-hidden="true"></span><span id="health-overlife" aria-hidden="true"></span></div></div>
+          <div id="energy" class="resource-bar energy-bar" role="progressbar" aria-label="Energia" aria-valuemin="0"><div class="resource-track"><span id="energy-fill" aria-hidden="true"></span><span id="energy-debt" class="resource-debt" aria-hidden="true"></span></div></div>
         </div>
       </div>
       <div id="minimap" aria-label="Mapa do andar">
@@ -343,7 +373,7 @@
     </section>
     </div>
   </main>
-  <div id="item-tooltip" role="tooltip" hidden>
+  <div id="item-tooltip" role="tooltip" aria-labelledby="item-tooltip-name" hidden>
     <div id="item-tooltip-meta">
       <span id="item-tooltip-level"></span>
       <span class="item-tooltip-divider" aria-hidden="true"></span>
@@ -352,7 +382,16 @@
     <div id="item-tooltip-art" aria-hidden="true"></div>
     <strong id="item-tooltip-name"></strong>
     <p id="item-tooltip-stats"></p>
-    <div id="item-tooltip-status-list" aria-hidden="true"></div>
+    <div id="item-tooltip-status-list"></div>
+    <section id="item-reforge" aria-label="Reforjar atributo extra" hidden>
+      <strong id="reforge-title">Reforjar</strong>
+      <p id="reforge-extra"></p>
+      <button type="button" id="reforge-sacrifice" aria-label="Arraste da mochila o equipamento de sacrifício"></button>
+      <span id="reforge-sacrifice-name">Arraste um equipamento</span>
+      <p id="reforge-hint" role="status" aria-live="polite">Mesma categoria e raridade igual ou superior.</p>
+      <button type="button" id="reforge-confirm" disabled>Reforjar</button>
+      <span class="reforge-cancel-hint">Clique fora para cancelar.</span>
+    </section>
     <div id="item-tooltip-bottom" class="item-tooltip-divider" aria-hidden="true"></div>
     <div id="item-tooltip-ability" hidden>
       <img id="item-tooltip-ability-icon" alt="" aria-hidden="true" width="28" height="28">
@@ -366,6 +405,7 @@
       <span id="ability-tooltip-key" hidden></span>
     </div>
     <p id="ability-tooltip-description"></p>
+    <p id="ability-tooltip-evolution" hidden></p>
     <dl class="ability-tooltip-resources">
       <div><dt>Energia</dt><dd id="ability-tooltip-cost"></dd></div>
       <div><dt>Recarga</dt><dd id="ability-tooltip-cooldown"></dd></div>

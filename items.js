@@ -648,7 +648,7 @@ const weaponDropRules = {
     { stat: "strength", label: "Força", value: 1 },
     { stat: "stamina", label: "Vigor", value: 1 },
     { stat: "willpower", label: "Vontade", value: 1 },
-    { stat: "intellect", label: "Intelecto", value: 1 },
+    { stat: "power", label: "Poder", value: 1 },
     { stat: "armor", label: "Armadura", value: 1 }
   ]
 };
@@ -672,7 +672,7 @@ const accessoryDropRules = {
     { stat: "strength", label: "Força", statRarity: "common", value: 1 },
     { stat: "stamina", label: "Vigor", statRarity: "common", value: 1 },
     { stat: "willpower", label: "Vontade", statRarity: "common", value: 1 },
-    { stat: "intellect", label: "Intelecto", statRarity: "common", value: 1 },
+    { stat: "power", label: "Poder", statRarity: "common", value: 1 },
     { stat: "fireResistance", label: "Resistência a fogo", statRarity: "uncommon", value: 1 },
     { stat: "iceResistance", label: "Resistência a gelo", statRarity: "uncommon", value: 1 },
     { stat: "poisonResistance", label: "Resistência a veneno", statRarity: "uncommon", value: 1 },
@@ -687,7 +687,7 @@ const helmetDropRules = {
   baseStat: { stat: "armor", label: "Armadura", value: 1 },
   rarities: itemRarityRules,
   extraStats: [
-    { stat: "intellect", label: "Intelecto", value: 1, weight: 20 },
+    { stat: "power", label: "Poder", value: 1, weight: 20 },
     { stat: "willpower", label: "Vontade", value: 1, weight: 15 },
     { stat: "maxEnergy", label: "Energia máxima", value: 1, weight: 15 },
     { stat: "fireResistance", label: "Resistência a fogo", value: 1, weight: 10 },
@@ -711,7 +711,7 @@ const armorDropRules = {
     { stat: "strength", label: "Força", value: 1, weight: 5 },
     { stat: "stamina", label: "Vigor", value: 1, weight: 5 },
     { stat: "willpower", label: "Vontade", value: 1, weight: 5 },
-    { stat: "intellect", label: "Intelecto", value: 1, weight: 5 }
+    { stat: "power", label: "Poder", value: 1, weight: 5 }
   ]
 };
 const bootsDropRules = {
@@ -721,7 +721,7 @@ const bootsDropRules = {
     { stat: "stamina", label: "Vigor", value: 1, weight: 20 },
     { stat: "strength", label: "Força", value: 1, weight: 10 },
     { stat: "willpower", label: "Vontade", value: 1, weight: 10 },
-    { stat: "intellect", label: "Intelecto", value: 1, weight: 5 },
+    { stat: "power", label: "Poder", value: 1, weight: 5 },
     { stat: "maxHealth", label: "Vida máxima", value: 1, weight: 10 },
     { stat: "maxEnergy", label: "Energia máxima", value: 1, weight: 5 },
     { stat: "fireResistance", label: "Resistência a fogo", value: 1, weight: 10 },
@@ -785,6 +785,35 @@ function rollAccessoryStat(extraIndex, random, level) {
 function rollCategoryStat(rules, random, level) {
   const options = rules.extraStats.map(definition => ({ definition, weight: definition.weight }));
   return copyItemStat(rollWeightedLoot(options, random).definition, level);
+}
+
+function canReforgeExtra(item, index) {
+  const rules = itemDropRulesByCategory[item?.category];
+  const level = item?.level ?? 1;
+  return !!rules && Number.isSafeInteger(index) && index >= 0 &&
+    Array.isArray(item.extras) && index < item.extras.length &&
+    Number.isSafeInteger(level) && level > 0 &&
+    itemRarityRules.some(rarity => rarity.id === (item.rarity ?? "normal")) &&
+    rules.extraStats.some(definition => definition.stat === item.extras[index]?.stat) &&
+    (rules !== accessoryDropRules || !!rules.weightsByExtra[index]);
+}
+
+function canSacrificeForReforge(item, sacrifice, index) {
+  if (!canReforgeExtra(item, index) || !sacrifice || sacrifice === item ||
+      sacrifice.category !== item.category) return false;
+  const rank = candidate => itemRarityRules.findIndex(rarity => rarity.id === (candidate.rarity ?? "normal"));
+  return rank(sacrifice) >= rank(item);
+}
+
+function rollReforgedExtra(item, index, random = Math.random) {
+  if (!canReforgeExtra(item, index)) return null;
+  const roll = random();
+  if (!Number.isFinite(roll) || roll < 0 || roll >= 1) return null;
+  const rules = itemDropRulesByCategory[item.category], level = item.level ?? 1;
+  if (rules === accessoryDropRules) return rollAccessoryStat(index, () => roll, level);
+  return item.category === "weapon"
+    ? copyItemStat(rollLootChoice(rules.extraStats, () => roll), level)
+    : rollCategoryStat(rules, () => roll, level);
 }
 
 function createDroppedItem(floorNumber, random = Math.random) {

@@ -122,7 +122,7 @@ for (const [,tag,attrs,id] of html.matchAll(/<([a-z][a-z0-9]*)\b([^>]*\bid="([^"
   }
   elements.set(id, element);
 }
-const equipment = ["head","weapon","armor","necklace","boots","ring"].map(category => {
+const equipment = ["head","weapon","armor","necklace","boots","ring","accessory"].map(category => {
   const element = new Element("button");
   element.dataset.equipment = category;
   element.textContent = category;
@@ -146,6 +146,28 @@ Object.assign(document.documentElement, { clientWidth:1280, clientHeight:720 });
 elements.get("item-tooltip").bounds = { width:240, height:190 };
 document.elementFromPoint = () => document.hit;
 const window = new Element();
+let clockNow = 0, clockTimerSerial = 0, frameSerial = 0;
+const clockTimers = new Map(), queuedFrames = new Map();
+window.setTimeout = (callback,delay) => {
+  const id=++clockTimerSerial;clockTimers.set(id,{callback,due:clockNow+delay});return id;
+};
+window.clearTimeout = id => clockTimers.delete(id);
+const backgroundClock = {
+  set(value) { clockNow=value; },
+  now: () => clockNow,
+  pending: () => clockTimers.size,
+  frames: () => queuedFrames.size,
+  next(value) {
+    clockNow=value;
+    const next=[...clockTimers].filter(([,timer])=>timer.due<=clockNow).sort((a,b)=>a[1].due-b[1].due)[0];
+    if(!next)return false;
+    clockTimers.delete(next[0]);next[1].callback();return true;
+  },
+  advance(value) {
+    let count=0;while(this.next(value)){if(++count>10000)throw Error('Unbounded background timer loop');}return count;
+  },
+  callback: () => [...clockTimers.values()][0]?.callback
+};
 const profileStorageData = new Map();
 const profileStorage = {
   getItem: key => profileStorageData.get(key) ?? null,
@@ -153,6 +175,8 @@ const profileStorage = {
   removeItem: key => profileStorageData.delete(key)
 };
 const sandbox = vm.createContext({
+  performance: { now: () => clockNow },
+  setTimeout, clearTimeout,
   document, window, console, Uint8Array, Uint32Array, Int16Array, localStorage: profileStorage,
   Path2D: raster.Path2D, DOMMatrix: raster.DOMMatrix,
   getComputedStyle: () => ({ width: "48px", height: "48px" }),
@@ -163,7 +187,8 @@ const sandbox = vm.createContext({
     get naturalHeight() { return this.surface?.height || 0; }
   },
   crypto: { getRandomValues(values) { values[0] = 19061; return values; } },
-  requestAnimationFrame() { return 1; }, cancelAnimationFrame() {}
+  requestAnimationFrame(callback) { const id=++frameSerial;queuedFrames.set(id,callback);return id; },
+  cancelAnimationFrame(id) { queuedFrames.delete(id); }
 });
 const run = code => vm.runInContext(code, sandbox);
 
@@ -174,7 +199,9 @@ async function setup({ profile = null } = {}) {
       loaded.set("assets/"+file.replaceAll("\\","/"), await raster.loadImage(path.join(root,"assets",file)));
     }
   }
-  for (const file of ["titles.js","title-view.js","items.js","inventory.js","enemy-definitions.js","enemy-art-data.js","gameplay-art.js","abilities.js","chests.js","floor-boss.js","game.js","catalog.js"]) {
+  // Exercise the production entry point, including imported art modules, in
+  // exactly the same order instead of maintaining a second, stale script list.
+  for (const file of [...html.matchAll(/<script\s+src="([^"]+)"[^>]*><\/script>/g)].map(match=>match[1])) {
     run(fs.readFileSync(path.join(root,file),"utf8"));
   }
   elements.get("play").dispatch("click");
@@ -219,7 +246,7 @@ async function setup({ profile = null } = {}) {
     if (bag[index].children.length) drag(bag[index], elements.get("sell-dropzone"));
     if (!wasOpen) inventory.close();
   }
-  return {run,bag,weaponSlot,inventory,drag,equipAbility,clickWorld,elements,equipment,document,window,calls,races,classes,raster,loaded,stats,profileStorage};
+  return {run,bag,weaponSlot,inventory,drag,equipAbility,clickWorld,elements,equipment,document,window,calls,races,classes,raster,loaded,stats,profileStorage,backgroundClock};
 }
 
 function itemName(slot) { return slot.attrs["aria-label"]?.split(": ").slice(1).join(": "); }

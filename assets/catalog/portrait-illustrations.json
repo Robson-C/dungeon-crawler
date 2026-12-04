@@ -1,0 +1,330 @@
+[
+  {
+    "id": "slime-blue",
+    "source": "assets/catalog/portrait-sources/slime-blue.png",
+    "sourceSha256": "b07c9c13116c46c0008287981267c6fc10433cc46424107a499fa5d32c485b28",
+    "crop": {
+      "left": 228,
+      "top": 141,
+      "width": 1214,
+      "height": 651
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-portraits-20261202/prompts.json"
+  },
+  {
+    "id": "ghost",
+    "source": "assets/catalog/portrait-sources/ghost.png",
+    "sourceSha256": "b7ca658f1d38978dc6e922b5dbae4b314209802646960882d0f6ed9641a774b6",
+    "crop": {
+      "left": 228,
+      "top": 65,
+      "width": 836,
+      "height": 1116
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-portraits-20261202/prompts.json"
+  },
+  {
+    "id": "golem-clay",
+    "source": "assets/catalog/portrait-sources/golem-clay.png",
+    "sourceSha256": "8f4cf208d1cb5cdf083c03dd680fc8d59a7bdf556d2cad83aaba180b74f91184",
+    "crop": {
+      "left": 135,
+      "top": 134,
+      "width": 1045,
+      "height": 949
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-portraits-20261202/prompts.json"
+  },
+  {
+    "id": "mushroom",
+    "source": "assets/catalog/portrait-sources/mushroom.png",
+    "sourceSha256": "78b529ec56c288ba2dfe8719799542af4c50494bd7802799b1933e72ffbc9382",
+    "crop": {
+      "left": 150,
+      "top": 89,
+      "width": 933,
+      "height": 1011
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-portraits-20261202/prompts.json"
+  },
+  {
+    "id": "skeleton-skull",
+    "source": "assets/catalog/portrait-sources/skeleton-skull.png",
+    "sourceSha256": "31e7b9eef75e5627d63e1fd71d40318900545ee47363fe3c0ba30632575a1723",
+    "crop": {
+      "left": 173,
+      "top": 22,
+      "width": 917,
+      "height": 1217
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-undead-20261203/prompts.json"
+  },
+  {
+    "id": "skeleton-worn-armor",
+    "source": "assets/catalog/portrait-sources/skeleton-worn-armor.png",
+    "sourceSha256": "4e25589be26f02ffcfa7ba14269ecd13cc46fc28d26cc6b792f7fee9f2f53560",
+    "crop": {
+      "left": 203,
+      "top": 7,
+      "width": 876,
+      "height": 1246
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-undead-20261203/prompts.json"
+  },
+  {
+    "id": "skeleton-full-armor",
+    "source": "assets/catalog/portrait-sources/skeleton-full-armor.png",
+    "sourceSha256": "2a5903635d87992ec4880121c15dac5574319c2e46dd53a3d101e356e61b5859",
+    "crop": {
+      "left": 254,
+      "top": 70,
+      "width": 754,
+      "height": 1120
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-undead-20261203/prompts.json"
+  },
+  {
+    "id": "slime",
+    "source": "assets/catalog/portrait-sources/slime.png",
+    "sourceSha256": "2411dc2f2f7c076ede6f72d935f9959060072616f77e84389eed5fe359f7baa1",
+    "crop": {
+      "left": 214,
+      "top": 116,
+      "width": 1241,
+      "height": 693
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-slimes-20261203/prompts.json"
+  },
+  {
+    "id": "slime-fire",
+    "source": "assets/catalog/portrait-sources/slime-fire.png",
+    "sourceSha256": "b6ce5b27e7141ab5d099f578ccf3718252254615cbdf38c406235d22eb065802",
+    "crop": {
+      "left": 241,
+      "top": 98,
+      "width": 1184,
+      "height": 731
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-slimes-20261203/prompts.json"
+  },
+  {
+    "id": "slime-ice",
+    "source": "assets/catalog/portrait-sources/slime-ice.png",
+    "sourceSha256": "a74973fb1c80fdcd2b8864953a21b5698886c7cf497fcadb7e9b68635bc006c1",
+    "crop": {
+      "left": 158,
+      "top": 31,
+      "width": 1353,
+      "height": 872
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-slimes-20261203/prompts.json"
+  },
+  {
+    "id": "slime-lightning",
+    "source": "assets/catalog/portrait-sources/slime-lightning.png",
+    "sourceSha256": "3b6485f2b38810cd791b3b7be2c91c97920765a8800940028cef2c21bbe8ea39",
+    "crop": {
+      "left": 75,
+      "top": 98,
+      "width": 1410,
+      "height": 822
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-slimes-20261203/prompts.json"
+  },
+  {
+    "id": "scorpion",
+    "source": "assets/catalog/portrait-sources/scorpion.png",
+    "sourceSha256": "2d63d4fbfe50020b1ab8557fe7f1ba33e09dc1e3a4a1fea5ca3b917e85efcce7",
+    "crop": {
+      "left": 216,
+      "top": 88,
+      "width": 1071,
+      "height": 880
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "previews/catalog-monsters-20261203/prompts.json"
+  },
+  {
+    "id": "ghost-sword",
+    "source": "assets/catalog/portrait-sources/ghost-sword.png",
+    "sourceSha256": "004e9f832b6177deed57fe888c4ebb71ab84ada20f3115c2a48d719b6c035386",
+    "crop": {
+      "left": 81,
+      "top": 53,
+      "width": 935,
+      "height": 1254
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/ghost-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "ghost-knight",
+    "source": "assets/catalog/portrait-sources/ghost-knight.png",
+    "sourceSha256": "1b8c0f60e92dfcec1ed29dafb4f823e70d8e039065085124d5bc03245e93f5f0",
+    "crop": {
+      "left": 55,
+      "top": 18,
+      "width": 1118,
+      "height": 1261
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/ghost-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "golem-rock",
+    "source": "assets/catalog/portrait-sources/golem-rock.png",
+    "sourceSha256": "7f5efbcad03064c39ad6ed47a37ea016f113d2d6f070ed342678be3aada4f1a1",
+    "crop": {
+      "left": 139,
+      "top": 114,
+      "width": 1035,
+      "height": 980
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/construct-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "golem-magma",
+    "source": "assets/catalog/portrait-sources/golem-magma.png",
+    "sourceSha256": "7d38976adbc0af47448caf9866ea87fa829fbfc961c70e952e4e7d60bf5d20d9",
+    "crop": {
+      "left": 134,
+      "top": 122,
+      "width": 1051,
+      "height": 980
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/construct-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "golem-iron",
+    "source": "assets/catalog/portrait-sources/golem-iron.png",
+    "sourceSha256": "ae0fe4c0e7f954d3a4e47c62525e74373d634e7e0349142667d5c3089af376b9",
+    "crop": {
+      "left": 108,
+      "top": 110,
+      "width": 1090,
+      "height": 1004
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/construct-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "gargoyle",
+    "source": "assets/catalog/portrait-sources/gargoyle.png",
+    "sourceSha256": "bfff4201ed20ea3f370ad532cc509e881fa60d5086c4ee4b98cc2aac62336aa6",
+    "crop": {
+      "left": 68,
+      "top": 33,
+      "width": 1239,
+      "height": 1033
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/construct-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "carnivorous-plant",
+    "source": "assets/catalog/portrait-sources/carnivorous-plant.png",
+    "sourceSha256": "2028d838b30d5e4eafb5f9544c34780a2ff908f65894f14142fd318d6ef46f1b",
+    "crop": {
+      "left": 108,
+      "top": 41,
+      "width": 1067,
+      "height": 1110
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/natural-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  },
+  {
+    "id": "ent",
+    "source": "assets/catalog/portrait-sources/ent.png",
+    "sourceSha256": "cec90f3b5a01d4d0c6dcad9b25349093380b5de58f19d3417dddcc3c394d2a2a",
+    "crop": {
+      "left": 160,
+      "top": 26,
+      "width": 995,
+      "height": 1129
+    },
+    "maxWidth": 1200,
+    "maxHeight": 1280,
+    "quality": 96,
+    "approvedOn": "2026-12-03",
+    "reference": "assets/catalog/natural-illustrations-20261203/prompts.json",
+    "approval": "Aplicação direta autorizada pelo usuário; sem etapa separada de aprovação da prévia."
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "source": "game.js before pool activation, HEAD 6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c",
+  "profiles": {
+    "skeleton": {
+      "strength": 27,
+      "stamina": 4,
+      "willpower": 2,
+      "intellect": 2,
+      "armor": 5,
+      "fireResistance": 0,
+      "iceResistance": 25,
+      "poisonResistance": 50,
+      "lightningResistance": 0
+    },
+    "slime": {
+      "strength": 21,
+      "stamina": 7,
+      "willpower": 1,
+      "intellect": 2,
+      "armor": 2,
+      "fireResistance": 25,
+      "iceResistance": 0,
+      "poisonResistance": 75,
+      "lightningResistance": 0
+    },
+    "rat": {
+      "strength": 23,
+      "stamina": 3,
+      "willpower": 1,
+      "intellect": 1,
+      "armor": 1,
+      "fireResistance": 0,
+      "iceResistance": 0,
+      "poisonResistance": 25,
+      "lightningResistance": 0
+    },
+    "beetle": {
+      "strength": 24,
+      "stamina": 5,
+      "willpower": 1,
+      "intellect": 1,
+      "armor": 6,
+      "fireResistance": 0,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 25
+    },
+    "armor": {
+      "strength": 30,
+      "stamina": 7,
+      "willpower": 2,
+      "intellect": 3,
+      "armor": 7,
+      "fireResistance": 25,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 50
+    }
+  },
+  "picker": "function enemyTypeAt(seed, number, index) {\r\n  let value = (seed ^ Math.imul(number, 0x9e3779b1) ^ Math.imul(index + 1, 0x85ebca6b)) >>> 0;\r\n  value = Math.imul(value ^ (value >>> 16), 0x7feb352d) >>> 0;\r\n  const pool = enemyPoolFor(number);\r\n  const totalWeight = pool.entries.reduce((sum, entry) => sum + entry.weight, 0);\r\n  let roll = (value / 4294967296) * totalWeight;\r\n  for (const entry of pool.entries) {\r\n    roll -= entry.weight;\r\n    if (roll < 0) return entry.id;\r\n  }\r\n  return pool.entries.at(-1).id;\r\n}\r\n",
+  "populate": "function populateFloor(integer, seed, number) {\r\n  const roll = integer(1, 100);\r\n  const style = roll <= 16 ? \"halls\" : roll <= 31 ? \"junction\" : roll <= 46 ? \"open\" : \"organic\";\r\n  const { tiles, rooms, hub } = carveLayout(integer, style) || {};\r\n  if (!tiles || !rooms?.length) return null;\r\n  fillThinIslands(tiles);\r\n  const entry = hub && integer(0, 1) ? rooms[0] : rooms[integer(0, rooms.length - 1)];\r\n  // Rounded/irregular masks can end in single-cell tips. Start inside a broad\r\n  // part of the same room rather than accepting any isolated walkable cell.\r\n  const fitsSpawn = id => [id, id - 1, id - columns, id - columns - 1].some(origin => {\r\n    const col = origin % columns;\r\n    return origin >= 0 && col >= 0 && col < columns - 1 &&\r\n      tiles[origin] && tiles[origin + 1] && tiles[origin + columns] && tiles[origin + columns + 1];\r\n  });\r\n  let spawnId = (entry.cy + integer(-2, 2)) * columns + entry.cx + integer(-2, 2);\r\n  if (!tiles[spawnId] || !fitsSpawn(spawnId)) {\r\n    const candidates = [];\r\n    for (let row = Math.max(1, entry.cy - 4); row <= Math.min(rows - 2, entry.cy + 4); row++)\r\n      for (let col = Math.max(1, entry.cx - 4); col <= Math.min(columns - 2, entry.cx + 4); col++)\r\n        if (tiles[row * columns + col] && fitsSpawn(row * columns + col)) candidates.push(row * columns + col);\r\n    if (!candidates.length) return null;\r\n    spawnId = candidates[integer(0, candidates.length - 1)];\r\n  }\r\n  const spawn = tileCenter(spawnId);\r\n  const distances = distancesFrom(tiles, tileAt(spawn.x, spawn.y));\r\n  const ordered = distances.filter(d => d >= 0).sort();\r\n  const protectedDistance = ordered[Math.ceil(ordered.length / 4) - 1];\r\n  const landings = [], guardSites = [];\r\n  for (let id = 0; id < tiles.length; id++) {\r\n    if (!tiles[id]) continue;\r\n    const p = tileCenter(id);\r\n    if (Math.hypot(p.x - spawn.x, p.y - spawn.y) > enemyRules.notice + tileSize) guardSites.push(id);\r\n    if (distances[id] <= protectedDistance) continue;\r\n    // A 5×5 landing leaves a walkable ring around the 3×3 stair footprint.\r\n    // Include the extra row touched by the marker above the steps in the distance check.\r\n    let fits = true;\r\n    for (let dy = -2; dy <= 2 && fits; dy++) for (let dx = -2; dx <= 2 && fits; dx++) {\r\n      const cell = id + dy * columns + dx;\r\n      fits = tiles[cell] === 1 && (Math.abs(dx) > 1 || dy === 2 || distances[cell] > protectedDistance);\r\n    }\r\n    if (fits) landings.push(id);\r\n  }\r\n  // Retry with the next layout from the same seed if placement is impossible.\r\n  if (!landings.length) return null;\r\n  const landing = tileCenter(landings[integer(0, landings.length - 1)]);\r\n  const stairs = { left: landing.x - 16, right: landing.x + 16, top: landing.y - 14, bottom: landing.y + 15 };\r\n  const enemies = [], total = integer(8, 15);\r\n  while (enemies.length < total && guardSites.length) {\r\n    const p = tileCenter(guardSites.splice(integer(0, guardSites.length - 1), 1)[0]);\r\n    if (Math.hypot(p.x - landing.x, p.y - landing.y) < 36 ||\r\n        enemies.some(e => Math.hypot(p.x - e.x, p.y - e.y) < 35)) continue;\r\n    const type = enemyTypeAt(seed, number, enemies.length);\r\n    const stats = enemyStatsAtLevel(type, number);\r\n    enemies.push({ ...enemySpawn, ...stats, ...p, type, family: enemyTypes[type].family, maxHealth: stats.health,\r\n      moving: false, stride: 0, lookDirection: Math.PI, recoveryDuration: enemyRules.recovery });\r\n  }\r\n  if (enemies.length < total) return null;\r\n  return { tiles, spawn, stairs, enemies, drops: [], pathOrigin: -1, paths: null,\r\n    layoutStyle: style, roomShapes: rooms.map(room => room.shape) };\r\n}\r\n\r\n",
+  "generate": "function generateFloor(seed, number) {\r\n  let state = (seed ^ Math.imul(number, 0x9e3779b1)) >>> 0;\r\n  function integer(min, max) {\r\n    state = (Math.imul(1664525, state) + 1013904223) >>> 0;\r\n    return min + Math.floor(state / 4294967296 * (max - min + 1));\r\n  }\r\n  let layout;\r\n  do {\r\n    layout = populateFloor(integer, seed, number);\r\n    if (!layout) continue;\r\n    layout.appearance = gameplayArt.appearance(seed, number, columns, rows);\r\n    layout.chests = createFloorChests(layout, seed, number);\r\n    if (!addFloorBoss(layout, seed, number)) layout = null;\r\n  } while (!layout);\r\n  return layout;\r\n}\r\n\r\n"
+}

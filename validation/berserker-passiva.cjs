@@ -14,8 +14,8 @@ async function main() {
   let scalarCases = 0, combatCases = 0;
   for (const race of races) for (const max of [1, 90, 100, 347.5, 1000]) for (const fraction of [1, .9, .75, .5, .1, .01, 0, -1, 2]) {
     const health = max * fraction;
-    near(run(`outgoingDamageMultiplier({race:${JSON.stringify(race.value)},characterClass:'berserker',health:${health},maxHealth:${max}})`),
-      1 + Math.max(0, Math.min(1, 1 - fraction)), `${race.value}/${fraction}`);
+    near(run(`outgoingDamageMultiplier({race:${JSON.stringify(race.value)},characterClass:'berserker',health:${health},maxHealth:${max},energy:${health},maxEnergy:${max}})`),
+      1 + Math.max(0, Math.min(.5, 1 - fraction)), `${race.value}/${fraction}`);
     scalarCases++;
   }
   for (const characterClass of classes.filter(option => option.value !== "berserker")) {
@@ -30,7 +30,7 @@ async function main() {
     run(`abilities.reset();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];clearSwings();clearPlayerOrder();
       gameTime=0;previous=null;regenerationElapsedMs=0;doubleUntil=0;player.titleId=null;
       Object.assign(player,{race:'human',characterClass:'berserker',x:160,y:160,health:${health},maxHealth:100,
-        energy:1000,maxEnergy:1000,strength:20,intellect:10,stamina:0,willpower:0,armor:10,finished:false});
+        energy:1000,maxEnergy:1000,strength:20,power:20,stamina:0,willpower:0,armor:10,finished:false});
       player.equipmentBonuses.elementalDamage={};Math.random=()=>0;updateCamera();`);
   };
   const enemy = (extra = {}) => run(`floor.enemies=[{...enemySpawn,x:178,y:160,health:1000,maxHealth:1000,
@@ -39,7 +39,7 @@ async function main() {
   const cast = (id, point = {x:178,y:160}) => {
     equipAbility(id);
     // Equipment refreshes attributes; set the controlled combat fixture after it.
-    run(`Object.assign(player,{strength:20,intellect:10});abilities.assign(0,'${id}');abilities.activate(0)`);
+    run(`Object.assign(player,{strength:20,power:${['double','hook','circle','iron'].includes(id)?20:10}});abilities.assign(0,'${id}');abilities.activate(0)`);
     if (run("abilities.inspect().aiming")) assert(run(`abilities.confirm(${JSON.stringify(point)})`));
   };
   const hit = () => run("swing={direction:0,started:gameTime,checked:0,hit:false,x:160,y:160};checkSwordHit(gameTime+150)");
@@ -49,7 +49,7 @@ async function main() {
     fresh(health);enemy();
     const weapon = run("inventoryView.getEquipped('weapon').damage.min");
     const strength = run("player.strength");
-    hit();near(1000-hp(), (strength+weapon)*(2-health/100)*.5, "Basic attack");combatCases++;
+    hit();near(1000-hp(), (strength+weapon)*(1+Math.min(.5,1-health/100))*.5, "Basic attack");combatCases++;
     near(run("calculateDamage(20,{damage:{min:2,max:2}},30)"), 11, "Enemy/default attack unchanged");
   }
   fresh();enemy();
@@ -67,8 +67,8 @@ async function main() {
 
   // Magic still bypasses Armor; resistance is applied after the class factor.
   fresh();enemy({armor:999999});cast("fire",{x:210,y:160});near(1000-hp(),11.25);combatCases++;
-  fresh();enemy();cast("chain");near(1000-hp(),13.5);combatCases++;
-  fresh();enemy({x:179});cast("orbs");run("abilities.tick(0)");near(1000-hp(),15);combatCases++;
+  fresh();enemy();cast("chain");near(1000-hp(),22.5);combatCases++;
+  fresh();enemy({x:179});cast("aura");run("gameTime=500;abilities.tick(0)");near(1000-hp(),1.5);combatCases++;
   fresh(100);enemy();cast("ice");run("player.health=50;abilities.breakIce(floor.enemies[0])");near(1000-hp(),7.5);
   run("abilities.breakIce(floor.enemies[0])");near(1000-hp(),7.5);combatCases++;
   fresh();enemy({x:200});cast("poison",{x:200,y:160});
@@ -76,9 +76,9 @@ async function main() {
   run("player.health=100;gameTime=1350;abilities.tick(.05)");near(1000-hp(),5.625);combatCases++;
 
   // The post-mitigation minimum must not receive a second multiplier.
-  fresh(1);enemy({fireResistance:100});cast("fire",{x:210,y:160});near(1000-hp(),1);combatCases++;
-  fresh(1);enemy({armor:999999});cast("double");near(1000-hp(),1);combatCases++;
-  fresh(50);cast("iron");near(run("player.armor"),20,"Protection is not damage");combatCases++;
+  fresh(1);enemy({fireResistance:100});cast("fire",{x:210,y:160});near(1000-hp(),5.625);combatCases++;
+  fresh(1);enemy({armor:999999});cast("double");near(1000-hp(),7.5);combatCases++;
+  fresh(50);cast("iron");near(run("player.armor"),10,"Protection is separate from Armor");near(run("abilities.inspect().iron.reduction"),5,"Fury does not amplify protection");combatCases++;
 
   // Equip actual item instances to verify elemental components and changing maximum Life.
   fresh();
@@ -96,17 +96,17 @@ async function main() {
   const before=run("player.health"),oldMax=run("player.maxHealth");
   equip("armor",[{stat:"maxHealth",value:100}]);near(run("player.health"),before,"Equipping does not heal");
   assert.equal(run("player.maxHealth"),oldMax+100);
-  near(run("outgoingDamageMultiplier(player)"),2-before/(oldMax+100));combatCases++;
+  near(run("outgoingDamageMultiplier(player)"),1+Math.min(.5,1-before/(oldMax+100)));combatCases++;
   const armorSlot=equipment.find(button=>button.dataset.equipment==="armor");
   drag(armorSlot,bag.find(button=>!button.children.length));near(run("player.maxHealth"),oldMax);
-  near(run("outgoingDamageMultiplier(player)"),2-before/oldMax);inventory.close();combatCases++;
+  near(run("outgoingDamageMultiplier(player)"),1+Math.min(.5,1-before/oldMax));inventory.close();combatCases++;
 
   // Hovered power updates as Life changes, keeps fractions internal and floors visible values.
-  fresh(50);equipAbility("double");run("Object.assign(player,{health:50,maxHealth:100,strength:11.9});abilities.assign(0,'double')");
+  fresh(50);equipAbility("double");run("Object.assign(player,{health:50,maxHealth:100,strength:11.9,power:11.9});abilities.assign(0,'double')");
   const slot=elements.get("ability-slots").children[0];slot.dispatch("pointerenter");
   assert.equal(elements.get("ability-tooltip-power").textContent,"17 × 2");
   run("player.health=100;abilities.refresh()");assert.equal(elements.get("ability-tooltip-power").textContent,"11 × 2");
-  run("player.health=25;abilities.refresh()");assert.equal(elements.get("ability-tooltip-power").textContent,"20 × 2");
+  run("player.health=25;abilities.refresh()");assert.equal(elements.get("ability-tooltip-power").textContent,"17 × 2");
   near(run("player.strength"),11.9);slot.dispatch("pointerleave");combatCases++;
   const result={result:"passed",scalarCases,combatCases,cases:"Live missing-Life ratio, seven races, base/elemental/physical/magic/ongoing/delayed hits before defenses, floors and fractions, titles, healing/max-Life equipment, unchanged support/cost/cooldown/default damage, reactive tooltips"};
   fs.writeFileSync(path.join(evidence,"passive-results.json"),JSON.stringify(result,null,2)+"\n");

@@ -10,10 +10,10 @@ async function main() {
   function fresh(race = "human", characterClass = "adventurer") {
     inventory.close();
     run(`abilities.reset();inventoryView.reset();clearPlayerOrder();clearSwings();doubleUntil=0;
-      gameTime=0;previous=null;regenerationElapsedMs=0;playerMoved=false;stride=0;lastDirection=0;idleStarted=null;
+      gameTime=0;previous=null;regenerationElapsedMs=0;player.resourceDebt=[];playerMoved=false;stride=0;lastDirection=0;idleStarted=null;
       floor.tiles.fill(1);floor.enemies=[];floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{race:'${race}',characterClass:'${characterClass}',x:160,y:160,health:100,maxHealth:100,
-        energy:100,maxEnergy:100,strength:20,intellect:20,stamina:0,willpower:0,finished:false,flashUntil:0});
+        energy:100,maxEnergy:100,strength:20,power:20,stamina:0,willpower:0,finished:false,flashUntil:0});
       game.hidden=false;abilities.reset();updateCamera();`);
     elapsed = 0;
   }
@@ -22,8 +22,8 @@ async function main() {
     window.dispatch("keydown", { code: "Digit5" });
     clickWorld(x, y);
     assert(run("abilities.getDecoy()"), "The illusion spawns at a valid point");
-    assert.equal(run("player.energy"), 84);
-    assert.equal(run("abilities.inspect().cooldowns.get('decoy')"), 7000);
+    assert.equal(run("freeResource(player,'energy')"), 84);
+    assert.equal(run("abilities.inspect().cooldowns.get('decoy')"), run("abilityCooldown(player,abilityCatalog.find(s=>s.id==='decoy'))*1000"));
   }
   function right(x, y) {
     const bounds = room.getBoundingClientRect(), camera = run("camera"), view = run("view");
@@ -85,7 +85,7 @@ async function main() {
   assert.equal(run("JSON.stringify(abilities.getDecoy().order)"), savedOrder);inventory.close();
   run("gainExperience(experiencePerLevel)");assert(elements.get("level-up").open);right(208, 210);
   assert.equal(run("JSON.stringify(abilities.getDecoy().order)"), savedOrder, "The level choice blocks new clone orders");
-  elements.get("level-up-strength").dispatch("click");elements.get("level-up-intellect").dispatch("click");
+  elements.get("level-up-strength").dispatch("click");elements.get("level-up-power").dispatch("click");
   right(208, 210);assert.equal(run("abilities.getDecoy().order.target.y"), 210);
   fresh();clickWorld(220, 180);right(220, 180);assert.equal(run("playerOrder"), null, "Without an illusion right-click keeps its old function");
 

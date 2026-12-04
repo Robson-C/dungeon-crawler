@@ -5,6 +5,7 @@ const {setup,itemName} = require("./harness.cjs");
 
 async function main() {
   const {run,bag,inventory,clickWorld,elements,window, equipAbility} = await setup();
+  run("drawRoom=()=>{};drawMinimap=()=>{}");
   const room=elements.get("room"),button=elements.get("open-inventory");
   let elapsed=0;
   function scene(extra="") {
@@ -119,7 +120,9 @@ async function main() {
   button.dispatch("click");button.dispatch("click");assert(!inventory.open);
   assert.equal(button.getAttribute("aria-expanded"),"false");
   clickWorld(230,80);window.dispatch("keydown",{code:"Escape"});assert.equal(run("playerOrder"),null);
-  clickWorld(230,80);(window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("playerOrder"),null);
+  clickWorld(230,80);const focusOrder=run("playerOrder");assert(focusOrder);
+  (window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("playerOrder"),focusOrder);
+  window.dispatch("keydown",{code:"Escape"});assert.equal(run("playerOrder"),null);
   for(const code of ["KeyW","KeyA","KeyS","KeyD","ArrowRight","Space"])window.dispatch("keydown",{code});
   const position=run("JSON.stringify({x:player.x,y:player.y})");run("frame(1500);frame(1550)");
   assert.equal(run("JSON.stringify({x:player.x,y:player.y})"),position);

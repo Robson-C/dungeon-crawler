@@ -1,0 +1,41 @@
+{
+  "tool": "image_gen integrado",
+  "date": "2026-12-03",
+  "scope": "Prévia apenas; preservar Rato e Besouro atuais; não aplicar nomes/setas",
+  "attempts": [
+    {
+      "attempt": 1,
+      "selected": false,
+      "prompt": "Create ONE NEW high-definition bestiary portrait of the RED SCORPION for Chaos Crawl, a whole creature isolated on a genuine transparent RGBA background. Image1 (rat) and image2 (beetle) are FINISH references: detailed hand-painted 2D fantasy RPG creature concept illustration, crisp controlled brown outlines, readable chunky shapes, finely painted material texture. They are not subjects to include. Image3 is IDENTITY reference ONLY: the existing scorpion animation sheet. Reconstruct ONE full scorpion with native high-resolution details, NOT a sprite sheet or enlarged sprite. Preserve warm dark reddish-brown and amber chitin armor, subtle tiny turquoise eyes, low elongated segmented body, exactly EIGHT walking legs (four attached to each side), TWO large separate front pincers, ONE long segmented tail attached to the rear abdomen and arched up over the back, ending in a sharp hooked stinger. Do not confuse pincers with walking legs. Every limb must connect coherently to the body, no extra pincers/legs/tails. Three-quarter front view facing slightly right, tail arch and stinger clearly readable behind/above body, both pincers distinct in front. Render sharp overlapping chitin plates, small scratches, warm highlights and believable joints, maintain the sheet's creature identity. Entire figure including rear legs, claw tips and stinger inside the canvas with generous empty transparent margin on ALL sides; creature occupies only central75–80percent. No shadow plane, no ground, no environment, no surrounding haze/aura/glow, no poison cloud or spray, no particles, no text/border/parchment/UI. Reference beetle has atmospheric halo: do NOT copy that halo; actual alpha0 outside the creature. No clothing/weapons or armor equipment, no photorealism, no plastic3Drender, no pixelart. Crisp native-detailed portrait with at least1200px long edge, suitable for reducing to440px on parchment with the same painted finish as references.",
+      "references": [
+        "assets/enemies/concepts/rato.png",
+        "assets/enemies/concepts/carapaca.png",
+        "assets/enemies/sources/scorpion.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-3778465a-afd5-4f5a-9e89-d23443748330.png",
+      "reason": "Não selecionado: halo/névoa externo"
+    },
+    {
+      "attempt": 2,
+      "selected": false,
+      "prompt": "Generate ONE new detailed RED SCORPION portrait for the Chaos Crawl bestiary. Image1 RAT is ONLY the reference for crisp clean hand-painted 2D fantasy game rendering and isolated transparent edges; do not include a rat. Image2 SCORPION SHEET is ONLY the character shape/color reference: reconstruct one newly detailed full creature, not a sheet or enlarged frame. Reddish brown/amber polished chitin with sharp painted seams, overlapping armor segments and subtle scratches, low elongated abdomen, tiny turquoise eyes. Correct arthropod structure: exactly eight walking legs (four pairs) attached to sides of body, plus two separate large front pincers, plus ONE single segmented tail attached at rear abdomen and arching up over its back, with one hooked sharp stinger. Arrange readable three-quarter front-right pose, nearer four legs separated and far-side four legs coherently placed, avoid inventing floating limb tips. Claws are visibly separate from walking legs. Entire scorpion with tail tip, every visible leg tip and both pincers fully contained with generous empty margin. Actual clean transparent RGBA alpha0 outside creature, tightly isolated paper-cut illustration like the RAT reference. ABSOLUTELY NO AURA/HALO/SMOKE/FOG/BLOOM/AMBIENT COLOR CLOUD outside silhouette; lighting confined to chitin itself, clear outline. No cast shadow, no floor, no ground, no gradient background, no soft outer glow, no particles or venom spray. Do not copy colored alpha noise from animation sheet. No text, labels, frame, UI, weapons or extra creatures. Native high-resolution painting with clear detail at440px in parchment book; at least1200px source long edge. Keep figure inside central75–80percent of canvas including tall tail, never clipped. Stylized painted RPG art matching rat, not photorealistic, not3D, no pixelart.",
+      "references": [
+        "assets/enemies/concepts/rato.png",
+        "assets/enemies/sources/scorpion.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-4e5c59c0-5059-46af-a7b4-39804ed6f660.png",
+      "reason": "Não selecionado: halo/névoa externo"
+    },
+    {
+      "attempt": 3,
+      "selected": true,
+      "prompt": "A single sharp hand-painted fantasy SCORPION character illustration on TRUE TRANSPARENT BACKGROUND, a clean isolated cutout asset. Match the crisp outlines and non-atmospheric painting finish of image1 skeleton; no skeleton in output. Use image2 scorpion sheet only for identity: dark red-brown amber carapace, small turquoise eyes, eight walking legs, two strong front pincers and ONE jointed tail arcing up over its back with hooked stinger. Draw just ONE complete creature, three-quarter view facing right, all claws/feet/tail inside central75percent of canvas. Simple even diffuse lighting confined to the creature, hand-painted broad color shapes and small fine chitin details. Absolute alpha0 empty pixels outside the hard outlined silhouette. NO orange lighting halo, no glow around object, NO atmospheric lighting, NO bloom, NO smoky haze, NO fog, NO shadows or floor, NO surrounding color gradient, no particles, no background texture. This is a catalog cutout like the supplied skeleton, NOT a cinematic image. Chitin is matte reddish-brown with softly painted highlights, not emissive or molten. Keep tail/pincers/8legs attached naturally and entire silhouette visible. Native source detail, at least1200px. No text, UI, grid, scenery, extra animals or sheet.",
+      "references": [
+        "assets/enemies/concepts/esqueleto-sem-cabeca.png",
+        "assets/enemies/sources/scorpion.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-069b9ccf-9009-4bb2-a991-2305d2aeff13.png",
+      "reason": "Recorte limpo selecionado para avaliação"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "status": "partial-only",
+  "poses": 1600,
+  "movingAttacks": 600,
+  "grips": 64,
+  "unarmed": 64,
+  "protectedFiles": 1279,
+  "sources": [
+    {
+      "key": "east",
+      "width": 1323,
+      "height": 1189,
+      "clear": 1203674,
+      "solid": 294971,
+      "sha256": "290080f399776da106da4dccfb436b4788724243568cff0a9c519dc158796bd4",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "south",
+      "width": 1323,
+      "height": 1189,
+      "clear": 1149947,
+      "solid": 312863,
+      "sha256": "abd99d214dde7ed3015334c70b88905b71af584ad62fc407ad30ea3df2dc9e0c",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "north",
+      "width": 1323,
+      "height": 1189,
+      "clear": 1217269,
+      "solid": 274449,
+      "sha256": "2ae1962300e2c4bc3aa61b0510003a0f465e24094b898a2f3d10e2830e5e46fa",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "southeast",
+      "width": 1323,
+      "height": 1189,
+      "clear": 1207045,
+      "solid": 280023,
+      "sha256": "016d62cbc4bdd6a5bc97a3e9fa48be89808997927d0925fa992e992f912d05d0",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "northeast",
+      "width": 1323,
+      "height": 1189,
+      "clear": 1153126,
+      "solid": 303343,
+      "sha256": "9fdc500eda5dd51478586bbfb5b74d8c1e75836fafc83548feb254d89e103c60",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-0",
+      "width": 1322,
+      "height": 1190,
+      "clear": 1277196,
+      "solid": 275177,
+      "sha256": "ee6b865f408ef13d13a44fc1611cc2b7f34e70de7e0f8d437ce9bbd7bd8f5efb",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-2",
+      "width": 1230,
+      "height": 1278,
+      "clear": 1307930,
+      "solid": 246990,
+      "sha256": "8503473c134bd13e02c7219af4b59a4e06db3af7913ccc17acc23c1723e4240d",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-3",
+      "width": 1322,
+      "height": 1190,
+      "clear": 1315607,
+      "solid": 240585,
+      "sha256": "5d4e19192538011885b1351d8fffc48a2f6528c8596485a0cb347b471d2cb989",
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-7",
+      "width": 1322,
+      "height": 1190,
+      "clear": 1290152,
+      "solid": 261618,
+      "sha256": "7425025e7d9c2a764e873b3fcd0257902f564a8e770090d4a0ce94168b6412ae",
+      "exactOriginalCopy": true
+    }
+  ],
+  "missingLateralFrames": [
+    1,
+    4,
+    5,
+    6
+  ],
+  "limitations": "Directional art only. No final animation validation, no eight-frame lateral atlas, no native browser playback. Alpha is a registration check, not anatomical proof."
+}

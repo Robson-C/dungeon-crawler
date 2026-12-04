@@ -129,17 +129,17 @@ async function main() {
   assert(run("floor.chests[0].opened"));assert(inventory.open);
 
   // Pausing keeps the release pending; resuming emits it once. End/death cannot open.
-  for(const pause of ["focus","level","hidden"]) {
+  for(const pause of ["level","hidden"]) {
     fresh(264,168);approach();
-    if(pause==="focus")window.dispatch("blur");
     if(pause==="level")run("gainExperience(experiencePerLevel)");
     if(pause==="hidden")run("game.hidden=true");
     step(20);assert.equal(run("floor.drops.length"),0);
-    if(pause==="focus")window.dispatch("focus");
     if(pause==="level")for(let i=0;i<2;i++)elements.get("level-up-strength").dispatch("click");
     if(pause==="hidden")run("game.hidden=false;previous=null");
     step(8);assert.equal(run("floor.drops.length"),2,pause);
   }
+  fresh(264,168);approach();window.dispatch("blur");step(20);
+  assert.equal(run("floor.drops.length"),2,"Chest opening and release continue without focus");window.dispatch("focus");
   for(const condition of ["player.health=0","player.finished=true"]) {
     fresh(264,168);run(condition);assert(!run("openChest(floor.chests[0],0)"));assert.equal(run("floor.drops.length"),0);
   }

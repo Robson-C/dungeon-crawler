@@ -57,7 +57,7 @@ async function main() {
     floor.enemies=[{...enemySpawn,type:'skeleton',x:178,y:160,health:1,armor:0}];
     swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);checkSwordHit(200);`);
   points(0,10,0);assert.equal(run("runStats.defeated"),1);
-  fresh();run("floor.tiles.fill(1);Object.assign(player,{x:160,y:160,intellect:10});floor.enemies=[{...enemySpawn,type:'skeleton',x:180,y:160,health:1}]");
+  fresh();run("floor.tiles.fill(1);Object.assign(player,{x:160,y:160,power:10});floor.enemies=[{...enemySpawn,type:'skeleton',x:180,y:160,health:1}]");
   equipAbility("fire");
   run("abilities.assign(0,'fire');abilities.activate(0);abilities.confirm({x:200,y:160})");
   points(0,10,0);assert.equal(run("runStats.defeated"),1);

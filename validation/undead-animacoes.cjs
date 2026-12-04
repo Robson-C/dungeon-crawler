@@ -52,11 +52,11 @@ async function main(){
   assert(animation.pages>8&&animation.pages<=72);assert.equal(animation.pageHeight,880);assert.equal(animation.width,1440);
   assert.equal(animation.delay.reduce((sum,value)=>sum+value,0),3600);assert.equal(animation.loop,0);
   const current=vm.runInNewContext(fs.readFileSync(path.join(root,"enemy-art-data.js"),"utf8")+";enemyArtData");
-  assert.equal(Object.keys(current).length,5,"Live enemy art registry remains unchanged");
+  assert.equal(Object.keys(current).length,5,"Original five-atlas file remains separate from active assembly");
   const state=vm.runInNewContext(fs.readFileSync(path.join(root,"enemy-definitions.js"),"utf8")+";({enemyTypes,availableEnemyTypes})");
-  for(const id of ids){assert.equal(state.enemyTypes[id].available,false);assert(!state.availableEnemyTypes.includes(id));}
+  for(const id of ids){assert.equal(state.enemyTypes[id].available,true);assert(state.availableEnemyTypes.includes(id));}
   const gameHtml=fs.readFileSync(path.join(root,"index.html"),"utf8");
-  assert(!gameHtml.includes('src="undead-art-data.js"'),"Candidate art is isolated from live gameplay");
+  assert(gameHtml.includes('src="undead-art-data.js"'),"Approved art is now loaded by live gameplay");
   const page=fs.readFileSync(path.join(root,"previews/undead/index.html"),"utf8");
   assert(page.includes('<base href="../../">'));
   for(const match of page.matchAll(/(?:src|href)="([^"#]+)"|url\('([^']+)'\)/g)){
@@ -64,7 +64,7 @@ async function main(){
     assert(fs.existsSync(path.join(root,file)),`Offline resource exists: ${file}`);
   }
   console.log(JSON.stringify({result:"passed",types:3,checkedFrames,draws,directions:8,animationPages:animation.pages,durationMs:3600,
-    cases:"Transparent complete cells, four distinct running poses per view, eight-direction crops/mirroring and idle/windup/contact/recovery using the real game renderer; offline references and gameplay isolation",
+    cases:"Transparent complete cells, four distinct running poses per view, eight-direction crops/mirroring and idle/windup/contact/recovery using the real game renderer; offline references and active registration",
     limitation:"Local Canvas/metadata checks; native browser controls and visual playtest unverified"}));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

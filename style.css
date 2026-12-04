@@ -173,13 +173,38 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
   pointer-events: none;
 }
 .character-art[data-appearance="human-adventurer"] {
-  background-image: url("assets/human-adventurer-cartoon.webp");
-  background-size: 900% 600%;
+  background-image: url("assets/characters/explorer/human-adventurer.webp");
+  background-size: 900% 500%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-guardian"] {
-  background-image: url("assets/human-guardian-cartoon.webp");
-  background-size: 500% 500%;
+  background-image: url("assets/characters/guardian-steel/human-guardian.webp");
+  background-size: 900% 500%;
+  background-position: 0% 0%;
+}
+.character-art[data-appearance="human-elementalist"] {
+  background-image: url("assets/characters/elementalist-split/human-elementalist.webp");
+  background-size: 900% 500%;
+  background-position: 0% 0%;
+}
+.character-art[data-appearance="human-alchemist"] {
+  background-image: url("assets/characters/poisoner-dark/human-alchemist.webp");
+  background-size: 900% 500%;
+  background-position: 0% 0%;
+}
+.character-art[data-appearance="human-berserker"] {
+  background-image: url("assets/characters/berserker-wild/human-berserker.webp");
+  background-size: 900% 500%;
+  background-position: 0% 0%;
+}
+.character-art[data-appearance="human-healer"] {
+  background-image: url("assets/characters/healer-hierophant/human-healer.webp");
+  background-size: 900% 500%;
+  background-position: 0% 0%;
+}
+.character-art[data-appearance="human-blacksmith"] {
+  background-image: url("assets/characters/blacksmith-master/human-blacksmith.webp");
+  background-size: 900% 500%;
   background-position: 0% 0%;
 }
 #preview {
@@ -324,6 +349,8 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 .character-actions #start { left: 38.1%; width: 38.9%; }
 .character-actions button:hover { background: #ffda8b14; filter: none; }
 .character-actions button:focus-visible { outline: none; background: #ffda8b40; }
+.skill-test-option { position: absolute; left: 78%; top: 88%; width: 20%; display: flex; align-items: center; gap: .4cqw; padding: .6cqw; font: clamp(8px, 1.1cqw, 13px) var(--creation-font); color: #efd09b; background: #07191cc9; border: 1px solid #886536; }
+.skill-test-option input { flex: none; accent-color: #c79548; width: 1.2cqw; height: 1.2cqw; }
 dialog { max-width: min(390px, 90vw); padding: 25px; color: #eee3cc; background: #1c2522; border: 1px solid #98835a; line-height: 1.5; }
 dialog::backdrop { background: #0b1111ce; }
 .dialog-rune { color: #e9ae62; font-size: 28px; line-height: 1; text-shadow: 0 0 12px #e9ae6266; }
@@ -607,9 +634,27 @@ dialog::backdrop { background: #0b1111ce; }
 }
 #item-tooltip-ability-icon { flex: 0 0 28px; width: 28px; height: 28px; object-fit: contain; }
 #item-tooltip-ability-name { min-width: 0; text-align: left; }
+#item-tooltip[data-reforge="true"] { pointer-events: auto; overflow-y: auto; }
+.item-tooltip-stat-row.reforgable { grid-template-columns: 23px minmax(0, 1fr) 28px; }
+.reforge-die { width: 28px; height: 28px; padding: 2px; border: 1px solid #776c53; background: #142326; color: #e6c78b; }
+.reforge-die svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+.reforge-die:hover, .reforge-die:focus-visible { background: #36403b; color: #fff0c5; outline: 1px solid #d6ac68; }
+#item-reforge { margin-top: 12px; padding-top: 12px; border-top: 1px solid #77775a75; }
+#item-reforge[hidden] { display: none; }
+#reforge-title { display: block; color: #f2c87d; font-size: 16px; }
+#reforge-extra { margin: 5px 0 10px; }
+#reforge-sacrifice { display: grid; place-items: center; width: 70px; height: 70px; margin: 0 auto 7px; padding: 3px; border: 2px solid #3b4848; border-top-color: #081416; border-left-color: #081416; background: #101b1f url("assets/inventory-carved-stone.png") center / 300% 300%; }
+#reforge-sacrifice .inventory-icon { width: 100%; height: 100%; pointer-events: none; }
+#reforge-sacrifice.inventory-drop-target { outline: 2px solid #edc27a; }
+#reforge-sacrifice-name { display: block; font-size: 13px; color: #efdfbe; }
+#reforge-hint { margin: 8px 0; color: #c4c7bb; font-size: 12px; }
+#reforge-confirm { width: 100%; padding: 7px; border: 1px solid #9f8756; background: #34403b; color: #ffe3a8; font: 600 14px "Lora", Georgia, serif; }
+#reforge-confirm:disabled { opacity: .45; }
+.reforge-cancel-hint { display: block; margin-top: 6px; font-size: 11px; color: #bcb8a9; }
+.reforge-reserved .inventory-icon { opacity: .4; }
 .inventory-drag-ghost {
   position: fixed;
-  z-index: 10;
+  z-index: 21;
   display: block;
   height: auto;
   pointer-events: none;
@@ -1053,4 +1098,43 @@ html.holding-item, html.holding-item * { cursor: var(--cursor-closed) !important
   main { --game-gutter: 80px; margin-block: 4px; }
   #game > header { padding-bottom: 4px; gap: 4px; }
   #game > header h1 { font-size: clamp(17px, 4vw, 25px); }
+}
+
+/* Committed resource is still present, but unavailable, until its green part decays. */
+#player-hud .resource-track span { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+#player-hud .resource-track .resource-debt { transform: none; background: #5b9b65; width: 0; }
+#player-hud #health-overlife { transform: none; background: #b3b8ba; width: 0; height: 100%; top: 0; }
+#player-hud .resource-bar[data-ghost="true"] .resource-track { background: #5b6064; }
+#player-hud .resource-bar[data-ghost="true"] #health-fill { background: #5b6064; }
+@media (max-width: 700px) {
+  #inventory[data-extra-accessory="true"] .equipment-preview { grid-row: 1 / span 2; }
+  #inventory .equipment-slot[data-equipment="accessory"] { grid-column: 2; grid-row: 3; justify-self: center; width: var(--equipment-slot-size); --equipment-placeholder-row: 60%; z-index: 2; }
+}
+
+/* The empty Goblin accessory slot shows both categories it accepts. */
+#inventory .equipment-slot[data-equipment="accessory"]:not([data-occupied]) .equipment-placeholder {
+  position: relative;
+  width: 84%;
+  max-width: 84%;
+  aspect-ratio: auto;
+  background: none;
+}
+#inventory .equipment-slot[data-equipment="accessory"]:not([data-occupied]) .equipment-placeholder::before,
+#inventory .equipment-slot[data-equipment="accessory"]:not([data-occupied]) .equipment-placeholder::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 48%;
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  background: url("assets/inventory-items-painted.png") no-repeat;
+  background-size: 300% 600%;
+}
+#inventory .equipment-slot[data-equipment="accessory"]:not([data-occupied]) .equipment-placeholder::before {
+  left: 0;
+  background-position: 0% 60%;
+}
+#inventory .equipment-slot[data-equipment="accessory"]:not([data-occupied]) .equipment-placeholder::after {
+  right: 0;
+  background-position: 0% 100%;
 }

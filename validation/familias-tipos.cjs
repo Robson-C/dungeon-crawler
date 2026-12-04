@@ -7,12 +7,56 @@ const root = path.resolve(__dirname,"..");
 async function main(){
   const {run,inventory} = await setup();
   const families=run("enemyFamilies"),types=run("enemyTypes"),active=run("availableEnemyTypes");
+  const undeadNames={skeleton:"Esqueleto Decapitado","skeleton-skull":"Esqueleto Errante",
+    "skeleton-worn-armor":"Esqueleto Saqueador","skeleton-full-armor":"Esqueleto Legionário"};
+  for(const [id,name]of Object.entries(undeadNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    const preparer=fs.readFileSync(path.join(root,id==="skeleton"?"tools/prepare-enemy-atlases.cjs":"tools/prepare-undead-atlases.cjs"),"utf8");
+    assert(preparer.includes(JSON.stringify(name)),"Future preparation preserves the approved name");
+  }
+  const slimeNames={"slime-blue":"Slime Límpido",slime:"Slime Venenoso","slime-fire":"Slime Incandescente",
+    "slime-ice":"Slime Glacial","slime-lightning":"Slime Relâmpago"};
+  for(const [id,name]of Object.entries(slimeNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    const preparer=fs.readFileSync(path.join(root,id==="slime"?"tools/prepare-enemy-atlases.cjs":"tools/prepare-slime-atlases.cjs"),"utf8");
+    assert(preparer.includes(JSON.stringify(name)),"Preparation preserves the Slime name");
+  }
+  const monsterNames={rat:"Rato Voraz",beetle:"Besouro Couraçado",scorpion:"Escorpião Rubro"};
+  for(const [id,name]of Object.entries(monsterNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    const preparer=fs.readFileSync(path.join(root,id==="scorpion"?"tools/prepare-scorpion-atlas.cjs":"tools/prepare-enemy-atlases.cjs"),"utf8");
+    assert(preparer.includes(JSON.stringify(name)),"Preparation preserves the Monster name");
+  }
+  const ghostNames={ghost:"Alma Penada","ghost-sword":"Espectro Duelista",armor:"Armadura Assombrada","ghost-knight":"Cavaleiro Espectral"};
+  for(const [id,name]of Object.entries(ghostNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    const preparer=fs.readFileSync(path.join(root,id==="armor"?"tools/prepare-enemy-atlases.cjs":"tools/prepare-ghost-enemy-atlases.cjs"),"utf8");
+    assert(preparer.includes(JSON.stringify(name)),"Preparation preserves the Ghost name");
+  }
+  const constructNames={"golem-clay":"Golem de Argila","golem-rock":"Colosso Rochoso","golem-magma":"Colosso de Magma","golem-iron":"Sentinela de Ferro",gargoyle:"Gárgula Vigilante"};
+  const constructPreparer=fs.readFileSync(path.join(root,"tools/prepare-construct-atlases.cjs"),"utf8");
+  for(const [id,name]of Object.entries(constructNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    assert(constructPreparer.includes(JSON.stringify(name)),"Preparation preserves the Construct name");
+  }
+  const naturalNames={mushroom:"Cogumelo Errante","carnivorous-plant":"Planta Devoradora",ent:"Druida"};
+  const naturalPreparer=fs.readFileSync(path.join(root,"tools/prepare-natural-atlases.cjs"),"utf8");
+  for(const [id,name]of Object.entries(naturalNames)){
+    assert.equal(types[id].name,name);
+    assert.equal(run(`enemyArtData[${JSON.stringify(id)}].name`),name);
+    assert(naturalPreparer.includes(JSON.stringify(name)),"Preparation preserves the Natural name");
+  }
   const expected={undead:4,slimes:5,monsters:3,ghosts:4,constructs:5,naturals:3};
   assert.deepEqual(Object.keys(families),Object.keys(expected));
   assert.equal(Object.keys(types).length,24);
-  assert.equal(Object.values(types).filter(type=>!type.available).length,19);
-  assert.equal(JSON.stringify(active),JSON.stringify(["skeleton","slime","rat","beetle","armor"]));
-  assert.equal(JSON.stringify(Object.keys(run("enemyArtData"))),JSON.stringify(active));
+  assert.equal(Object.values(types).filter(type=>!type.available).length,0);
+  assert.equal(active.length,24);
+  assert.equal(JSON.stringify(Object.keys(run("enemyArtData")).sort()),JSON.stringify([...active].sort()));
   assert.equal(JSON.stringify(Object.keys(run("enemyBaseAttributes"))),JSON.stringify(active));
   for(const [family,count]of Object.entries(expected)){
     const members=Object.values(types).filter(type=>type.family===family);
@@ -45,7 +89,7 @@ async function main(){
     return entries.at(-1).id;
   };
   let seededChecks=0,generated=0;
-  for(const seed of [0,1,19061,0xffffffff])for(let depth=1;depth<=30;depth++)for(let index=0;index<16;index++){
+  for(const seed of [0,1,19061,0xffffffff])for(let depth=51;depth<=80;depth++)for(let index=0;index<16;index++){
     assert.equal(run(`enemyTypeAt(${seed},${depth},${index})`),originalTypeAt(seed,depth,index));seededChecks++;
   }
   inventory.close();
@@ -57,9 +101,9 @@ async function main(){
     assert.equal(bosses[0].family,types[bosses[0].type].family);
     floor.enemies.filter(enemy=>!enemy.isBoss).forEach((enemy,index)=>{
       assert(active.includes(enemy.type));assert.equal(enemy.family,types[enemy.type].family);
-      assert.equal(enemy.type,originalTypeAt(19061,depth,index));
+      assert.equal(enemy.type,run(`enemyEncounter(19061,${depth},${floor.enemies.filter(e=>!e.isBoss).length}).types[${index}]`));
       const stats=run(`enemyStatsAtLevel('${enemy.type}',${depth})`);
-      for(const key of ["health","maxHealth","strength","armor","stamina","willpower","intellect"])
+      for(const key of ["health","maxHealth","strength","armor","stamina","willpower","power"])
         assert.equal(enemy[key],stats[key]);
       generated++;
     });
@@ -67,6 +111,6 @@ async function main(){
   // The metadata is standalone and usable by art tools without DOM or game code.
   const standalone=vm.runInNewContext(fs.readFileSync(path.join(root,"enemy-definitions.js"),"utf8")+";Object.keys(enemyTypes).length");
   assert.equal(standalone,24);
-  console.log(JSON.stringify({result:"passed",families:6,types:24,active:5,planned:19,seededChecks,generated}));
+  console.log(JSON.stringify({result:"passed",families:6,types:24,active:24,planned:0,seededChecks,generated}));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

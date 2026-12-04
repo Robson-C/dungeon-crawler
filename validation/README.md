@@ -1,10 +1,117 @@
 # Validação local
 
+## Bateria vigente para dez raças/classes — 02/12/2026
+
+A etapa funcional usa as tabelas aceitas no planejamento compartilhado: 100 combinações, Poder, passivas, recurso comprometido, slots adicionais e arte provisória. `origens-dez.cjs` cobre regras especiais e as poses; `criacao-atributos.cjs` cobre painel, seletores/sorteio, recursos e partida; `titulos-integracao.cjs` cruza 100 origens com 30 títulos. Os comandos abaixo são a bateria desta versão, com DOM/Canvas locais; não comprovam CSS/eventos em navegador nativo.
+
+```powershell
+$checks = @(
+  'origens-dez',
+  'criacao-atributos',
+  'ferreiro-reforja',
+  'segundo-plano',
+  'controles-mouse',
+  'inteiros-golpe-duplo',
+  'regeneracao',
+  'reacao-jogador',
+  'pausa-nivel',
+  'inventario-acoes-continuas',
+  'habilidades',
+  'recarga-habilidades',
+  'curandeiro-cura',
+  'berserker-passiva',
+  'isca-controlavel',
+  'cancelamento-mira',
+  'tooltip-habilidades',
+  'habilidades-equipamentos',
+  'regras-combate',
+  'resistencias-negativas',
+  'bonus-equipamentos',
+  'niveis',
+  'pontuacao',
+  'drops',
+  'drop-animacao',
+  'coleta-automatica',
+  'baus',
+  'fantasma-baus',
+  'combate-inicial',
+  'catalogo-menu',
+  'integracao-frentes',
+  'titulos-integracao',
+  'hud-retrato-camadas'
+)
+foreach ($check in $checks) {
+  node (Join-Path validation ($check + ".cjs"))
+  if ($LASTEXITCODE -ne 0) { throw "Falhou: $check" }
+}
+```
+
+Os testes de regras/tabelas de origem anteriores (`demonio`, `vampiro`, `fantasma`, `berserker`, `curandeiro`, `ferreiro` e `habilidades-fixas`) e registros abaixo correspondem às entregas históricas de sete origens e não são critérios desta rodada: dependiam de estatísticas neutras, Pele de Ferro racial do Demônio, Isca racial do Fantasma e/ou sete sprites distintos por classe. Foram preservados como histórico, sem ajustar expectativas para declarar artificialmente sucesso. As regras atuais são verificadas pelas três suítes citadas e pelas regressões de cura/passiva/reforja. Não confundir seus números antigos com o conteúdo ativo.
+
+## Regressão baús/Fantasma — 03/12/2026
+
+`fantasma-baus.cjs` valida abertura por clique nas dez classes com Fantasma, espera de 240 ms, dois itens independentes, entrega única, pouso/coleta e bloqueio por morte/encerramento. Também cobre Humano com Energia zero. A suíte falhou na versão anterior e passou após as duas guardas de baús adotarem actorAlive. Bateria acima passa a listar 33 suítes; nesta correção foram executadas fantasma-baus, baus e coleta-automatica, não a bateria completa.
+
+## Integração das Frentes 2 e 3 — 03/12/2026
+
+A bateria de 33 suítes acima continua aplicável às regras atuais. A integração acrescenta o pool de 24 tipos/1–50, 11 retratos aprovados/navegação de quatro Mortos-vivos e cinco Slimes e seis aparências humanas. Executar também os comandos abaixo, em série. Os resultados efetivamente executados, tentativas e limites ficam na revisão operacional e em codex-evidence/integracao-frentes-20261203; esta lista descreve cobertura disponível.
+
+```powershell
+$integrationChecks = @(
+  'pool-50', 'familias-tipos', 'chefe-andar', 'perfis-inimigos',
+  'progressao-inimigos', 'catalogo-retratos', 'titulos-familias',
+  'baus-colisao', 'mapas-organicos', 'alerta-patrulha', 'natural-animacoes',
+  'undead-animacoes', 'slime-animacoes', 'scorpion-animacoes',
+  'ghost-animacoes', 'construct-animacoes', 'crescimento-vida', 'inimigos',
+  'humano-explorador', 'humano-guardiao-aco', 'humano-elementalista-b',
+  'humano-alquimista-c', 'humano-berserker-a', 'humano-curandeiro-a',
+  'corrida-lateral-oito'
+)
+foreach ($check in $integrationChecks) {
+  node (Join-Path validation ($check + ".cjs"))
+  if ($LASTEXITCODE -ne 0) { throw "Falhou: $check" }
+}
+```
+
+São 58 suítes distintas no conjunto. Testes importados usam Poder e preservam os IDs das criaturas. pool-50 conserva a fixture histórica do gerador, migrando apenas a chave de Intelecto ao comparar os cinco perfis anteriores. progressao-inimigos usa fixture controlada para isolar recursos e duelos, com a curva comum de Energia e relógio contínuo; origens-dez verifica as tabelas das 100 combinações reais. Os testes de arte preservam os hashes históricos de assets e pixels; hashes de código da origem são históricos, pois as regras da Principal foram combinadas deliberadamente. A integridade funcional é conferida contra o backup da Principal e pelas regressões atuais. Nenhum snapshot histórico de fonte foi reescrito para declarar preservação artificial.
+
+Testes de poses geram pranchas/animações locais. Esses arquivos não comprovam CSS, eventos ou playback de navegador nativo. O resultado de dificuldade permanece provisório mesmo quando todos os testes funcionais passam.
+
+## Golpe Duplo — evolução aos 50 Poder, 03/12/2026
+
+`node validation/golpe-duplo-evolucao.cjs` verifica o terceiro corte aos 50 Poder efetivo, inclusive equipamento; versão fixada ao lançar com dano dinâmico por impacto; animação 470/705 ms; uma cobrança de Energia/recarga; cliques repetidos e movimento; Fúria/título/Armadura; Goblin/Acumulador; Fantasma/Monge; tooltip laranja e limpeza. Usa Canvas real/DOM simulado, sem afirmar playback nativo. É uma suíte adicional às 58 da integração; não modifica as expectativas históricas do Duplo normal. Resultados desta etapa ficam em codex-evidence/golpe-duplo-evolucao-20261203, no Git privado.
+
+## Ataque Circular — evolução aos 50 Poder, 03/12/2026
+
+`node validation/circular-evolucao.cjs` cobre o requisito por Poder efetivo/equipamento, raio 30→45 com inclusão do corpo, paredes, alvos mortos, dano 150→180% e ausência de multiplicador por quantidade. Verifica Fúria/título/Armadura, Acumulador/Goblin, Fantasma/Monge, um custo/recarga por ID, tooltip laranja e raio do efeito preservado ao trocar itens. Compara cinco desenhos normais com hashes anteriores em `validation/fixtures/circular-normal-render.json`; a fixture pública permite repetir sem depender do Git privado. Mudanças futuras deliberadas nessa aparência exigem revisar as amostras com sua fonte, sem atualizar hashes para ocultar erro. Há 60 suítes disponíveis incluindo essa e a do Duplo; resultados desta tarefa e limites ficam na revisão operacional. Canvas/DOM local não é playback de navegador.
+
+## Sopro de Fogo — evolução aos 50 Poder, 03/12/2026
+
+`node validation/sopro-fogo-evolucao.cjs` cobre seis limiares de Poder efetivo, oito direções, alcance65→84,5 incluindo raio corporal, cone de60graus inalterado, paredes e mortos. Confere dano150→180%, resistências positivas/negativas e teto75, Armadura ignorada, Fúria/título/Acumulador, Fantasma/Monge, Energia revalidada, recarga compartilhada, equipamento antes/depois de mirar/lançar, tooltip e limpeza. Compara mira normal e cinco fases de chama com hashes pré-mudança em `validation/fixtures/sopro-normal-render.json`; não depende de backup privado. Disponíveis 61 suítes incluindo as três evoluções; isso não afirma execução de todas. A regressão de tooltip das duas evoluções anteriores passa a usar Corrente como habilidade ainda sem evolução, sem remover suas demais verificações. Evidências no Git privado em codex-evidence/sopro-fogo-evolucao-20261203; Canvas/DOM simulados não comprovam playback nativo.
+
+## Corrente Elétrica — evolução aos 50 Poder, 03/12/2026
+
+`node validation/corrente-eletrica-evolucao.cjs` cobre seis fronteiras de Poder efetivo, quatro acertos decrescentes200/150/100/50% ou250/200/150/100%, início no alvo clicado, próximo mais perto vivo/sem repetir, limites110/50, paredes/mortos/recompensa e alcance além do inicial por saltos. Confere resistência elétrica por alvo/Armadura ignorada/mínimo, Fúria/título/Acumulador, Fantasma/Monge, Energia revalidada/custo único/recarga compartilhada, equipamento/mira/tooltip e limpeza. Cinco fases visuais comparadas aos hashes anteriores em `validation/fixtures/corrente-normal-render.json`. Layout pequeno de valores em linha própria com quebra, só para Corrente, conferido em código/CSS/DOM; não equivale a navegador nativo. Disponíveis62suítes incluindo quatro evoluções; não afirma execução de todas. Testes anteriores passam a usar Gancho como exemplo ainda sem evolução; expectativas numéricas da Corrente foram ajustadas somente para a regra explicitamente aprovada. Evidências no Git privado, codex-evidence/corrente-eletrica-evolucao-20261203.
+
+## Frasco Venenoso — evolução aos 50 Poder, 03/12/2026
+
+`node validation/frasco-venenoso-evolucao.cjs` cobre normal4s/8PC, evoluída6s/12PC, fator30%/residual15%, seis fronteiras, entrada/saída/reentrada, sobreposição defasada sem soma/aceleração, mistura de versões e prazos por alvo sem extensão por poça distante. Confere passos16/50/125/1000ms, resistência/teto/mínimo/Armadura ignorada, Poder/Fúria/Acumulador/título dinâmicos, passiva do Alquimista independente, rota Gelo, pausa de nível sem repetição, recursos/equipamento/tooltip/limpeza. Seis fases da animação normal preservadas por hashes em `validation/fixtures/frasco-normal-render.json`. Disponíveis63suítes incluindo cinco evoluções; não afirma execução de todas. Evidências no Git privado em codex-evidence/frasco-venenoso-evolucao-20261203. Canvas/DOM local não é playback nativo nem prova de equilíbrio de runs.
+
+## Prisão de Gelo — evolução aos 50 Poder, 04/12/2026
+
+`node validation/prisao-gelo-evolucao.cjs` cobre seis fronteiras, 3s normais/densos, −1s por impacto, básico de cinco componentes uma vez, cortes individuais, pulsos Frasco cheio/residual e passivo Alquimista, dano zero sem impacto, término/reaplicação/letalidade sem repetição de XP/loot/números vazios. Confere versão e Poder×potência guardados versus modificadores atuais, resistência/Armadura ignorada, pausa entre expirações, recursos/equipamento/mira/tooltip/limpeza. Seis fases de cristais normais comparadas à fixture pré-mudança `validation/fixtures/gelo-normal-render.json`. Os testes de habilidades/Frasco atualizam somente as expectativas autorizadas de expiração natural e veneno unificado. Disponíveis64suítes incluindo seis evoluções; execução real discriminada na revisão, sem afirmar bateria completa. Canvas/DOM local não comprova playback nativo. Evidências: codex-evidence/prisao-gelo-evolucao-20261204 no Git privado.
+
+## Gancho de Guerra — evolução aos 50 Poder, 04/12/2026
+
+`node validation/gancho-guerra-evolucao.cjs` cobre seis fronteiras de Poder, dano físico, arraste proporcional de até1s sem teleporte, destino no impacto, oito direções e varredura por paredes/corpos/baús/herói/chefe. Confere colisão do primeiro vivo, stun1s após chegada/interrupção, bloqueio real de IA/ataque, dano durante arraste/morte, recast/Gelo, pausa/foco/inventário, Poder dinâmico no impacto versus evolução ao lançar, Utilidade/recarga, Fantasma/Monge, equipamento/mira/tooltip/limpeza. Cinco quadros do voo/corrente anteriores preservados na fixture pública `validation/fixtures/gancho-normal-flight.json`. Testes das evoluções anteriores usam Pele como exemplo ainda sem evolução, mantendo demais verificações. Disponíveis65suítes; execução real no fechamento, sem alegar bateria completa ou playback nativo. Evidências em codex-evidence/gancho-guerra-evolucao-20261204 no Git privado.
+
+## Histórico das etapas anteriores
+
 Integração da Principal em 30/11/2026: 49 combinações de personagem, 75 itens (25 armas) e 11 habilidades. `habilidades-equipamentos.cjs` usa os tamanhos reais dos catálogos, cobrindo 825 combinações. `novas-armas.cjs` percorre agora todas as sete raças e sete classes: 31.360 poses das dez armas recebidas. As contagens menores em registros anteriores descrevem as etapas de origem.
 
-`titulos-familias.cjs` compara os cinco títulos antigos aos 24 tipos registrados, incluindo inimigos gerados com o novo campo de família; mantém exatamente os alvos antigos, sem ampliar os bônus às variantes. `familias-tipos.cjs` confere também a família do chefe e mantém separadas as expectativas dos inimigos comuns. Os dezesseis inimigos novos com animações continuam exclusivos das prévias; o jogo mantém cinco tipos ativos em quatro famílias do catálogo.
+`titulos-familias.cjs` compara os cinco títulos antigos aos 24 tipos registrados, incluindo inimigos gerados com o novo campo de família; mantém exatamente os alvos antigos, sem ampliar os bônus às variantes. `familias-tipos.cjs` confere também a família do chefe e mantém separadas as expectativas dos inimigos comuns. Os dezenove inimigos novos com animações continuam exclusivos das prévias; o jogo mantém cinco tipos ativos em quatro famílias do catálogo.
 
-`familias-tipos.cjs` verifica as seis famílias, os 24 tipos, sua ordem aprovada e disponibilidade (cinco atuais, 19 planejados), carregamento offline e ausência de atributos fictícios para os tipos pendentes. Compara 1.920 escolhas por seed com o algoritmo anterior até o andar 30 e confere família, tipo e atributos de 48 inimigos gerados em quatro andares. `catalogo-menu.cjs` cobre o agrupamento em quatro famílias disponíveis e a navegação Rato/Besouro sem sair de Monstros; as famílias sem arte ficam fora da consulta.
+`familias-tipos.cjs` verifica as seis famílias, os 24 tipos, sua ordem aprovada e disponibilidade (cinco ativos, 19 candidatos com arte em prévias), carregamento offline e ausência de atributos fictícios para os tipos pendentes. Compara 1.920 escolhas por seed com o algoritmo anterior até o andar 30 e confere família, tipo e atributos de 48 inimigos gerados em quatro andares. `catalogo-menu.cjs` cobre o agrupamento em quatro famílias disponíveis e a navegação Rato/Besouro sem sair de Monstros; as famílias sem membros ativos ficam fora da consulta.
 
 `caminhada-setores.cjs` verifica 128 casos de seleção de direção, incluindo os dois lados dos limites de cada setor e voltas completas. Compara 4.096 desenhos reais de corpo/arma com as poses centrais de seus setores, nas dezesseis combinações, em repouso, quatro fases de corrida e três fases de golpe. Também percorre 17 destinos por eventos de clique simulados, conferindo trajetória contínua, chegada e orientação final. Usa o mesmo Canvas/DOM local do harness; não valida eventos ou layout em navegador nativo.
 
@@ -26,6 +133,7 @@ node validation/berserker-passiva.cjs
 node validation/curandeiro.cjs
 node validation/curandeiro-cura.cjs
 node validation/ferreiro.cjs
+node validation/ferreiro-reforja.cjs
 node validation/foco-jogo.cjs
 node validation/catalogo-menu.cjs
 node validation/titulos.cjs
@@ -261,7 +369,7 @@ Integração de 29/11/2026: títulos usam a mesma escala de 10 Vida/Energia por 
 No cenário final de regeneracao.cjs, o piso é explicitamente livre antes do ataque letal. Isso isola a prioridade morte/regeneração da geometria aleatória do mapa 56×56; as expectativas de zero Vida e partida encerrada permanecem iguais.
 
 
-Foco, ferramentas removidas e novas faixas de títulos (29/11/2026): foco-jogo.cjs cobre blur com um quadro já enfileirado, intervalos longos repetidos, visibilitychange sem blur, retorno de foco enquanto a página ainda está oculta, bloqueio de comandos, congelamento real de veneno/IA/recursos/recarga, primeiro quadro de retorno sem compensação, fração de PC, interação com pausa de nível e inventário ainda ativo quando a janela tem foco. Confere ausência do rodapé/gerador/R, preservação do catálogo principal e avisos transitórios no jogo. As fixtures que concediam itens pelos botões antigos agora usam somente a API de inventário dentro da VM de validação; nenhum gerador novo foi exposto ao jogador.
+Foco e segundo plano (regra atual de 01/12/2026): foco-jogo.cjs é a entrada de segundo-plano.cjs. Cobre relógio comum RAF/timer, callbacks atrasados, perda de foco/visibilidade sem pausa, regen parcial, ordens em andamento, inimigos/retaliação/morte, veneno/recargas, baús/coleta, troca de andar, menus/mira ativos, suspensão longa com dívida limitada por lote, ausência de dupla contagem e ciclo de reinício/encerramento. Somente a distribuição de atributos pausa, sem acumular o tempo parado. Mantidas as verificações de comandos sem foco, rodapé/gerador/R removidos e avisos transitórios. O harness oferece relógio e callbacks de fundo controlados, além de temporizadores reais separados para o hover da reforja; não liga timers de simulação reais durante testes.
 
 Títulos têm agora cinco entradas em 0–500 e cinco em 501–1.000, sem passagem de faixa ao esgotar. titulos.cjs confere a composição dos grupos, os limites 500/501/1000/1001, sorteio uniforme, esgotamento e carregamento de desbloqueios antigos sem revogação. fim-partida-titulos.cjs percorre oito conclusões nos totais 0/500/501/1000/1001/3000/3001/282 com os fluxos reais de pontuação, recompensa e recarga do perfil. Os testes de cancelamento por blur retornam o foco explicitamente antes de seguir a próxima cena. Evidências desta etapa: .git/codex-evidence/foco-rodape-titulos-20261129.
 
@@ -298,3 +406,40 @@ Chefe de andar: chefe-andar.cjs confere 840 mapas em sete profundidades até 100
 
 
 Ampliação para 75 itens (30/11/2026): novas-armas.cjs confere as dez armas adicionadas, 25 armas/50 equipamentos, IDs/arquivos/alpha/transparência e empunhadura sobre parte sólida. Exercita 10.240 desenhos (dez armas × dezesseis origens × oito direções × oito poses de repouso/corrida/golpe), oitenta registros de ponto/rotação/espelhamento, noventa casos de loot por profundidade/raridade e dez trocas reais com recusa de slot incompatível e preservação da instância/status. Confere ausência da arma removida, registro anterior das quinze armas legadas, cartões/detalhes dos 75 itens e gera armas-no-jogo.png/golpes-oito-direcoes.png em .git/codex-evidence/dez-armas-20261130. As pranchas usam o renderer real; não são screenshots do navegador. armas-aleatorias, drops, drop-animacao e habilidades-equipamentos passam a esperar 75 itens e 750 combinações de item/habilidade; as regras probabilísticas permanecem anteriores.
+
+
+Reforja: `node validation/ferreiro-reforja.cjs` cobre 324 combinações de categoria/raridade e 558 casos de sorteio nas tabelas de extras, três posições e três níveis. Percorre exclusividade de classe, dado por extra, acesso ao popup sem fechar inventário, travessia do mouse, drop antes do clique capturado, cancelamento simples/fora do painel, reserva sem remoção, rejeição de material, confirmação dupla, RNG apenas na confirmação, item/extra obsoleto, morte/pausa/menu/foco/reinício, falhas de RNG e atualização, resultado idêntico permitido, alvo equipado, habilidade e máximos de recursos. O harness fornece os temporizadores padrão; o teste liga explicitamente a ancestralidade estática relevante, pois seu parser de IDs não constrói uma árvore HTML nativa. São eventos simulados; não comprovam layout/eventos nativos.
+
+
+`node validation/foco-jogo.cjs` exercita o novo relógio contínuo. As expectativas antigas de cancelar golpes/ordens em blur e congelar baús/coleta foram substituídas por continuidade. pausa-nivel.cjs mantém eventos concorrentes no mesmo passo de física (até 50ms), sem pressupor que o motor salte vários ataques anteriores em um quadro longo. As composições gráficas dos demais testes usam o mesmo renderer; regras temporais usam relógio controlado. Não houve mudança de layout nem dependência de navegador nesta etapa.
+
+Naturais (01/12/2026): `node --max-old-space-size=256 validation/natural-animacoes.cjs` cobre os três tipos, 120 quadros RGBA, margens livres, quatro passos/três poses de ataque distintos por vista e 216 seleções reais de pose/direção/espelhamento. Confere seis casos dos modos da prévia, ambas as escalas, arquivos offline, duração/loop e isolamento dos candidatos em relação ao pool ativo. Preparação por `node tools/prepare-natural-atlases.cjs`; composição por `node --max-old-space-size=384 tools/preview-naturals.cjs`. Prévia em `previews/naturals/index.html`, fontes/prompts e limites em `docs/inimigos/ANIMACOES_NATURAIS.md`. São Canvas/VM locais; os controles HTML não foram testados em navegador nativo. `familias-tipos.cjs` preserva os cinco tipos ativos, 1920 casos de seed e 48 inimigos gerados. Os 24 tipos têm arte preparada, mas dezenove continuam fora das partidas.
+
+
+## Integração das Frentes2/3 —04/12/2026
+
+`integracao-frentes-20261204.cjs` usa fixture capturada do renderer da Principal antes da importação:80aparências/5.760poses preservadas,100combinações de seleção e os três consumidores mundo/inventário/HUD das cinco artes novas. Fixture em `validation/fixtures/integracao-frentes-20261204.json`; SHA do renderer anterior documentado nela, sem exigir backups privados para rodar o teste normal.
+
+Novas verificações específicas: `humano-ferreiro-c`, `humano-estudioso-c`, `humano-monge-a`, `humano-acumulador-a`, `goblin-aventureiro`. Seis regressões humanas anteriores continuam ativas; somente aparências substituídas deliberadamente saem de suas expectativas legadas. Recibos de preservação do checkout7×7 pertencem à origem e não exigem restaurar regras antigas na Principal. Aqui, a fixture80/100 e os testes funcionais verificam preservação atual. Fontes/atlas/alpha/mãos/25armas continuam testados.
+
+Entrega validada em41suítes distintas (11visuais +30funcionais/integração),55tentativas registradas e última execução de todas aprovada. Bateria ampla com fontes fixas, seguida de repetições dirigidas após somente nomes de apresentação/crop do Goblin e plaquinha do catálogo; nenhum cálculo de combate foi alterado para passar. Sintaxe61arquivos e git diff --check aprovados. Logs/hashes/limites no Git privado `codex-evidence/integracao-frentes-20261204`, revisão operacional da Principal. Canvas/DOM não substituem navegador nativo, playtest ou aprovação estética.
+
+Comandos centrais: `node validation/integracao-frentes-20261204.cjs`, `node validation/catalogo-menu.cjs`, `node validation/catalogo-retratos.cjs`, `node validation/familias-tipos.cjs` e os cinco testes de arte acima. Usam o runtime/dependências já descritos neste guia. Catálogo atual:15habilidades/oito por página/duas páginas gerais e24inimigos. Registros datados abaixo são históricos quando superados.
+
+
+## Cinco habilidades e equipes — versão local de04/12/2026
+
+`novas-habilidades.cjs`:23casos,500ativações em100combinações, cinco tooltips; limiares49/50Poder, números/captura/modificadores, pulsos/reaplicação, defesa/recursos/Fantasma/Monge, equipamento/repetições, teste livre, paredes e transições. `controle-mental.cjs`:31cenários de seleção/clique/dano sem fogo amigo, projéteis/áreas/venenos anteriores, Gelo/Gancho/Fraqueza, IA/follow/linha de visão, imunidade de chefe, mortes/XP/drop únicos, expiração/andar/run/pausa/segundo plano.
+
+Comandos: `node validation/novas-habilidades.cjs` e `node validation/controle-mental.cjs`, usando o runtime/dependências descritos abaixo. A bateria final desta entrega executou41suítes seriais sobre hashes fixos dos seis arquivos de produção alterados:41/41passaram. Relação completa, tentativas e logs em `codex-evidence/cinco-habilidades-implementacao-20261204` no Git privado e fechamento `P-SKILLS5-IMPL-20261204` da revisão operacional. Renderizações Canvas inspecionadas; navegador nativo/playtest não executados.
+
+Consumidores atualizados: quinze habilidades/75ações no seletor,1125pares item/habilidade, três páginas do catálogo e264mortes tipo×habilidade na integração. Orbes foi trocada por Aura nos casos ativos. Expectativa legada da Corrente em resistência negativa corrigida para os200%P já existentes antes desta tarefa, sem mudança desse dano. Imagem rastreada de validação restaurada ao estado anterior após arquivar a nova evidência. As baterias datadas abaixo continuam registros das etapas anteriores.
+## Pele de Ferro — revisão e evolução de04/12/2026
+
+`node validation/pele-ferro-evolucao.cjs`: limiar50Poder, proteção fixa após Armadura/zero/frações, isolamento elemental, captura/reaplicação/expiração, sobrevida/Fantasma/Monge, Utilidade, equipamentos/andar/reset, pausa/segundo plano, tooltip e seis referências Canvas anteriores. A fixture visual usa as fontes anteriores preservadas no backup da tarefa, replay isolado com a suavização high do jogo. Canvas/DOM simulados não comprovam reprodução em navegador nativo nem equilíbrio de uma run inteira. Resultados realmente executados/evidências ficam na revisão operacional.
+
+O roteiro histórico `efeitos-ferro-circular.cjs` conserva expectativas do antigo bônus de Armadura e não foi executado nesta etapa. A suíte específica acima é a referência atual para a proteção e sua evolução; as seis imagens anteriores foram reproduzidas das fontes preservadas, sem reescrever arte.
+
+## Isca Ilusória — evolução de04/12/2026
+
+`node validation/isca-ilusoria-evolucao.cjs`: seis limiares de Poder, impactos conectados/errados dos24tipos, simultâneos, duração/reaplicação, Poder/equipamento ao confirmar e após lançar, atração/movimento, Utilidade/recarga/recursos/Fantasma-Monge, troca de fonte/limpeza, pausa/segundo plano e tooltip laranja. Compara quatro poses normais/evoluídas pelo mesmo renderer sem mudar sprite/opacidade. `isca-controlavel.cjs` continua cobrindo caminhos/controles e100combinações atuais. Canvas/DOM simulado não comprova playback/layout nativo nem equilíbrio de run completa. Resultados reais no fechamento da revisão operacional.

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "slime",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-6ca46aad-955e-4fc6-93db-eb7d402a65f8.png",
+    "path": "previews\\catalog-slimes-20261203\\slime.png",
+    "width": 1671,
+    "height": 941,
+    "transparentPixels": 1003772,
+    "bounds": {
+      "left": 214,
+      "top": 116,
+      "right": 1454,
+      "bottom": 808
+    },
+    "visibleWidth": 1241,
+    "visibleHeight": 693,
+    "margin": {
+      "left": 214,
+      "top": 116,
+      "right": 216,
+      "bottom": 132
+    }
+  },
+  {
+    "id": "slime-fire",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-ed1f57f5-e615-4818-8b33-d84907761c3f.png",
+    "path": "previews\\catalog-slimes-20261203\\slime-fire.png",
+    "width": 1672,
+    "height": 941,
+    "transparentPixels": 1032671,
+    "bounds": {
+      "left": 241,
+      "top": 98,
+      "right": 1424,
+      "bottom": 828
+    },
+    "visibleWidth": 1184,
+    "visibleHeight": 731,
+    "margin": {
+      "left": 241,
+      "top": 98,
+      "right": 247,
+      "bottom": 112
+    }
+  },
+  {
+    "id": "slime-ice",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-38bd93fc-af19-4703-87bc-512456e19bcd.png",
+    "path": "previews\\catalog-slimes-20261203\\slime-ice.png",
+    "width": 1671,
+    "height": 941,
+    "transparentPixels": 844474,
+    "bounds": {
+      "left": 158,
+      "top": 31,
+      "right": 1510,
+      "bottom": 902
+    },
+    "visibleWidth": 1353,
+    "visibleHeight": 872,
+    "margin": {
+      "left": 158,
+      "top": 31,
+      "right": 160,
+      "bottom": 38
+    }
+  },
+  {
+    "id": "slime-lightning",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-87daaf6f-624e-4a00-963c-1f74f0a47502.png",
+    "path": "previews\\catalog-slimes-20261203\\slime-lightning.png",
+    "width": 1573,
+    "height": 1000,
+    "transparentPixels": 825887,
+    "bounds": {
+      "left": 75,
+      "top": 98,
+      "right": 1484,
+      "bottom": 919
+    },
+    "visibleWidth": 1410,
+    "visibleHeight": 822,
+    "margin": {
+      "left": 75,
+      "top": 98,
+      "right": 88,
+      "bottom": 80
+    }
+  }
+]

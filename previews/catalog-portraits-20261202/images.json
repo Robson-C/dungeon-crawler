@@ -1,0 +1,74 @@
+[
+  {
+    "id": "slime-blue",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-2d491f08-1993-4308-844b-e684d75a1133.png",
+    "path": "previews\\catalog-portraits-20261202\\slime-blue.png",
+    "width": 1672,
+    "height": 941,
+    "alpha": true,
+    "transparentPixels": 1042312,
+    "partialAlphaPixels": 530169,
+    "bounds": {
+      "left": 228,
+      "top": 141,
+      "right": 1441,
+      "bottom": 791
+    },
+    "visibleWidth": 1214,
+    "visibleHeight": 651
+  },
+  {
+    "id": "ghost",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-6440f7da-a98f-4268-a936-0c0ed1e6ba8a.png",
+    "path": "previews\\catalog-portraits-20261202\\ghost.png",
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "transparentPixels": 1123996,
+    "partialAlphaPixels": 448012,
+    "bounds": {
+      "left": 228,
+      "top": 65,
+      "right": 1063,
+      "bottom": 1180
+    },
+    "visibleWidth": 836,
+    "visibleHeight": 1116
+  },
+  {
+    "id": "golem-clay",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-8768f704-4737-4b64-8f71-725705d0ea20.png",
+    "path": "previews\\catalog-portraits-20261202\\golem-clay.png",
+    "width": 1312,
+    "height": 1199,
+    "alpha": true,
+    "transparentPixels": 867025,
+    "partialAlphaPixels": 705828,
+    "bounds": {
+      "left": 135,
+      "top": 134,
+      "right": 1179,
+      "bottom": 1082
+    },
+    "visibleWidth": 1045,
+    "visibleHeight": 949
+  },
+  {
+    "id": "mushroom",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-3a40a372-b348-435b-955b-8b668b8c2f46.png",
+    "path": "previews\\catalog-portraits-20261202\\mushroom.png",
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "transparentPixels": 978064,
+    "partialAlphaPixels": 594168,
+    "bounds": {
+      "left": 150,
+      "top": 89,
+      "right": 1082,
+      "bottom": 1099
+    },
+    "visibleWidth": 933,
+    "visibleHeight": 1011
+  }
+]

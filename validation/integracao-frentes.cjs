@@ -10,7 +10,7 @@ async function main(){
       levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();
       floor.tiles.fill(1);floor.drops=[];
       floor.enemies=[{...enemySpawn,type:'${type}',x:178,y:160,health:1,state:'recovery',remaining:1000}];
-      Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:10,intellect:10,armor:10,level:1,xp:0,finished:false});
+      Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:10,power:10,armor:10,level:1,xp:0,finished:false});
       gameTime=0;previous=null;stride=0;game.hidden=false;inventoryView.reset();updateCamera();showHealth();`);
   }
   function cast(id){
@@ -20,14 +20,15 @@ async function main(){
   }
   const types=run("availableEnemyTypes");
   let defeats=0;
-  for(const type of types)for(const mode of ["basic","double","hook","circle","fire","poison","chain","orbs","ice"]){
+  for(const type of types)for(const mode of ["basic","double","hook","circle","fire","poison","chain","aura","snowball","weakness","ice"]){
     fresh(type);
     if(mode==="basic")run("swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150)");
     else{
       cast(mode);
       if(mode==="hook")run("gameTime=50;abilities.tick(.05)");
       if(mode==="poison")run("gameTime=1350;abilities.tick(.05)");
-      if(mode==="orbs")run("abilities.tick(0)");
+      if(mode==="aura")run("gameTime=500;abilities.tick(0)");
+      if(mode==="snowball")run("gameTime=200;abilities.tick(.2)");
       if(mode==="ice")run("abilities.breakIce(floor.enemies[0])");
     }
     assert.equal(run("floor.enemies[0].health"),0,type+" defeated by "+mode);
@@ -71,7 +72,7 @@ async function main(){
   fresh("slime");run("floor.enemies[0].health=100");
   clickWorld(178,155);assert.equal(run("playerOrder.type"),"attack");
   equipAbility("fire");run("abilities.assign(0,'fire')");window.dispatch("keydown",{code:"Digit1"});
-  assert.equal(run("playerOrder"),null);assert(run("abilities.isAiming()"));
+  assert.equal(run("playerOrder.type"),"attack");assert(run("abilities.isAiming()"));
   clickWorld(190,160);
   assert.equal(run("playerOrder"),null);assert(!run("abilities.isAiming()"));
   assert.equal(run("player.energy"),82);assert.equal(elements.get("energy-fill").style.transform,"scaleX(0.82)");

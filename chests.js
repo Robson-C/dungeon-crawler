@@ -102,8 +102,8 @@ function chestAt(point) {
 }
 
 function openChest(chest, now) {
-  if (!chest || !(floor.chests || []).includes(chest) || chest.opened || player.finished ||
-      player.health <= 0 || !gameHasFocus() || levelUpDialog.open || game.hidden ||
+  if (!chest || !(floor.chests || []).includes(chest) || chest.opened || !actorAlive(player) ||
+      levelUpDialog.open || game.hidden ||
       Math.hypot(player.x - chest.x, player.y - chest.y) > chestRules.reach || !clearPath(player, chest, 0)) return false;
   chest.opened = true;chest.openedAt = now;
   tellPlayer("Baú aberto.");
@@ -111,7 +111,7 @@ function openChest(chest, now) {
 }
 
 function updateChests(now) {
-  if (player.finished || player.health <= 0) return;
+  if (!actorAlive(player)) return;
   for (const chest of floor.chests || []) {
     if (!chest.opened || chest.lootReleased || now - chest.openedAt < chestRules.releaseMs) continue;
     // Roll once, retaining exact items if no physical landing is available yet.

@@ -10,18 +10,18 @@ async function main(){
   popup.bounds={width:308,height:315};
   slot.bounds={left:480,right:538,top:640,bottom:698,width:58,height:58};
   const snapshot=()=>run("JSON.stringify({player,state:abilities.inspect()})");
-  const expected={double:["11 × 2","Dano · 2 cortes"],hook:["11","Dano"],circle:["17","Dano"],
-    iron:["+5","Armadura"],fire:["26","Dano"],poison:["5","Dano por PC"],
-    ice:["17","Dano ao quebrar gelo"],chain:["21","Dano por alvo"],orbs:["17","Dano por orbe"],
+  const expected={double:["17 × 2","Dano · 2 cortes"],hook:["17","Dano"],circle:["26","Dano"],
+    iron:["4","Redução física"],fire:["26","Dano"],poison:["5","Dano por PC"],
+    ice:["17","Dano ao quebrar gelo"],chain:["35 → 26 → 17 → 8","Dano por salto"],snowball:["17 → 53","Dano de gelo"],aura:["3","Dano por pulso"],weakness:["17","Dano único"],rage:["+4","Força extra"],mind:["4 s","Duração"],
     decoy:["2 golpes","Resistência da isca"],heal:["17","Cura"]};
   const cards=[];
   for(const skill of run("abilityCatalog")){
-    equipAbility(skill.id);run(`abilities.assign(0,'${skill.id}');Object.assign(player,{strength:11.9,intellect:17.8});abilities.refresh()`);
+    equipAbility(skill.id);run(`abilities.assign(0,'${skill.id}');Object.assign(player,{strength:11.9,power:17.8});abilities.refresh()`);
     const before=snapshot();slot.dispatch("pointerenter");
     assert(!popup.hidden);assert.equal(slot.getAttribute("aria-describedby"),"ability-tooltip");
     assert(!slot.title,"No native browser title may remain on a skill slot");
     assert.equal(text("name"),skill.name);assert.equal(text("cost"),String(skill.cost));
-    assert.equal(text("cooldown"),skill.cooldown+" s");assert.equal(text("key"),"1");
+    assert.equal(text("cooldown"),Math.floor(run(`abilityCooldown(player,abilityCatalog.find(s=>s.id==='${skill.id}'))`))+" s");assert.equal(text("key"),"1");
     assert.equal(text("power"),expected[skill.id][0]);assert.equal(text("power-label"),expected[skill.id][1]);
     assert.equal(elements.get("ability-tooltip-icon").src,`assets/abilities/${skill.id}.webp`);
     assert(!text("description").includes("%")&&!text("description").includes("Clique"),"Descriptions stay short and describe the effect");
@@ -32,7 +32,7 @@ async function main(){
   }
   equipAbility("fire");run("abilities.assign(0,'fire')");
   slot.focus();assert(!popup.hidden,"Keyboard focus exposes the same game tooltip");
-  run("player.intellect=21.9;abilities.refresh()");assert.equal(text("power"),"32","Displayed damage tracks current attributes, rounded down");
+  run("player.power=21.9;abilities.refresh()");assert.equal(text("power"),"32","Displayed damage tracks current attributes, rounded down");
   slot.dispatch("blur");assert(popup.hidden);
   for(const bounds of [
     {left:0,right:58,top:640,bottom:698,width:58,height:58},
@@ -114,7 +114,7 @@ async function main(){
   });
   const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/tooltip-habilidades-20261128"],{cwd:root,encoding:"utf8"}).trim();
   fs.mkdirSync(evidence,{recursive:true});fs.writeFileSync(path.join(evidence,"paineis.png"),board.toBuffer("image/png"));
-  console.log(JSON.stringify({result:"passed",skills:11,cases:"Current floored damage/buffs; energy and cooldown; no native title; hover/focus/leave/click/scroll/blur/Esc; edges and resize; picker, equipment removal, fixed origin, death and restart; no state mutation",evidence,
+  console.log(JSON.stringify({result:"passed",skills:15,cases:"Current floored damage/buffs; energy and cooldown; no native title; hover/focus/leave/click/scroll/blur/Esc; edges and resize; picker, equipment removal, fixed origin, death and restart; no state mutation",evidence,
     limitation:"Simulated DOM/events and Canvas contact sheet; native browser layout remains unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

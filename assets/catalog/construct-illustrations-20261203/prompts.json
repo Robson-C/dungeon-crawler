@@ -1,0 +1,44 @@
+{
+  "tool": "image_gen integrado",
+  "skill": "imagegen",
+  "date": "2026-12-03",
+  "authorization": "Aplicação direta de cinco nomes e quatro novas artes autorizada; Golem de Argila preservado",
+  "generations": [
+    {
+      "id": "golem-rock",
+      "prompt": "Use case: stylized-concept. Asset: ONE detailed full-body COLOSSO ROCHOSO creature portrait for the Chaos Crawl bestiary, true transparent RGBA cutout. Image1 approved clay golem is ONLY finish/style reference: crisp controlled hand-painted fantasy RPG illustration, broad readable form and fine painted material details. Image2 rock golem animation sheet is ONLY identity reference: reconstruct ONE native-detailed figure, not a sheet or enlarged sprite. A massive squat humanoid entirely assembled of angular grey-brown rock slabs and boulders, extremely broad stone shoulders, small recessed rocky head with two small turquoise eyes, enormous heavy fists, two thick legs and two broad feet. Exactly two arms/two legs; coherent rock joints with dark seams and subtle turquoise glints between a few stones, solid stone not flesh. Same hunched powerful silhouette as sheet. Rock has sharp chips, layered facets, small cracks and warm reflected highlights; distinguish grey-brown stone from orange clay. Three-quarter facing right, both arms and fists and both feet fully visible, balanced standing pose. No equipment, weapon, cloth, gems, vegetation, floor, backdrop, smoke, aura, diffuse halo, ground shadow, text, frame, UI or parchment. All figure must fit inside central75-80percent, empty transparent margin on every side. Even diffuse light confined to creature; empty pixels beyond outline alpha0. Native high-resolution source at least1200px edge suitable for reduction to440px on parchment. Hand-painted detailed game art, no photorealism, no3Drender, no pixelart.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/golem-clay.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/golem-rock.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5bad95b4-487c-49aa-9a5e-8d14a15de4c2.png"
+    },
+    {
+      "id": "golem-magma",
+      "prompt": "Use case: stylized-concept. Asset: ONE detailed full-body COLOSSO DE MAGMA creature portrait for Chaos Crawl bestiary, genuinely transparent RGBA background. Image1 is approved clay golem illustration as FINISH/style reference only, crisp controlled hand-painted fantasy RPG shape/material detail. Image2 magma golem animation sheet is IDENTITY only, reconstruct a single detailed native figure, NOT a sheet or enlarged sprite. A massive squat humanoid made of angular dark charcoal basalt slabs, very broad boulder shoulders, small recessed rock head with glowing orange eyes, huge two rock fists, two heavy legs and feet. Thick orange-yellow molten magma veins clearly visible in cracks between plates across torso, shoulders, arms and legs, especially central chest seam. Dark cooled crust contrasts molten internal seams. Exactly2arms/2legs coherent joints, hunched sturdy silhouette like sheet. Three-quarter facing right, both fists and feet fully visible. Fine rock chips/cracks and painted warm molten highlights, defined solid silhouette. Light confined to magma cracks and adjacent stone, no lava dripping into floor or external flame/aura/smoke/particles/halo. No ground/shadow plane, background, text, frame, UI, parchment, scenery, weapons or clothing. True alpha0 pixels outside sharply defined silhouette. Entire creature inside central75-80percent of canvas, generous clear transparent margin all around. Native high resolution at least1200px edge for reducing to440px on parchment. Hand-painted detailed game art, not photorealistic, not3Drender or pixelart. Magma is painted inside cracks, never a broad orange atmosphere around creature.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/golem-clay.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/golem-magma.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-90ba3908-6507-4ac0-97b8-e503d969b3bd.png"
+    },
+    {
+      "id": "golem-iron",
+      "prompt": "Use case: stylized-concept. Asset: ONE detailed full-body SENTINELA DE FERRO bestiary portrait for Chaos Crawl on TRUE TRANSPARENT RGBA background. Image1 approved clay golem provides only hand-painted fantasy RPG FINISH/style: clear chunky shapes, finely painted material texture and crisp outlined silhouette. Image2 iron golem sprite sheet is ONLY identity: reconstruct ONE whole detailed metal construct, not a sheet or enlargement. A massive short broad humanoid automaton made entirely of dark grey iron plates with weathered brown edges, round rivets, thick overlapping pauldrons, rounded head inset in neck collar, two cyan slit eyes, ONE round turquoise energy core embedded in upper chest. Heavy two articulated metal arms ending in huge clenched blocky fists; two thick legs with broad metal feet. Correct coherent metal joints, both fists and both feet visible, squat powerful stance, three-quarter facing right. Native painted scratches/dents/steel highlights/rivets, clearly machine construction unlike the rock golems, no human body/cloth/leather or skeleton inside. Same shape and core as sheet. No weapon, shield, extra limbs, accessories, hoses or extra floating parts. Lighting only on surface/core, no surrounding glow cloud/halo/smoke, no sparks, scene, floor, shadow plane, text, frame, parchment or UI. Alpha0 outside silhouette. Whole figure fits central75-80percent with generous transparent margin every side, never clip feet/fists/shoulders. Native high-res at least1200px long edge for440px parchment presentation. Detailed painted2D game concept art, not photorealistic, no3Drender or pixelart.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/golem-clay.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/golem-iron.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-e1dec7d7-659d-4b11-850b-a3bdd812085e.png"
+    },
+    {
+      "id": "gargoyle",
+      "prompt": "Use case: stylized-concept. Asset: ONE full-body GÁRGULA VIGILANTE creature illustration for Chaos Crawl bestiary on true transparent RGBA. Image1 approved clay golem is ONLY rendering FINISH reference, crisp detailed hand-painted fantasy RPG material, bold readable silhouette. Image2 gargoyle animation sheet is IDENTITY reference only; reconstruct ONE newly painted detailed creature, not sheet or enlarged sprite. A squat crouching monstrous gargoyle carved entirely of weathered grey-brown stone blocks, hunched back, short horns, angular snarling beast face, tiny turquoise eyes, exactly TWO thick clawed forearms and TWO powerful bent hind legs, TWO small batlike stone wings attached to back and folded upward, ONE curled stone tail visible at side. Match reference chunky stony terrestrial statue-monster, no flight pose, feet planted, not muscular flesh/skin or live dragon. Three-quarter facing right, compact strong stance, hands and feet separated and all visible. Both wings and their tips, horns, tail and every claw fully contained. Fine chisel marks, chips, cracks, worn carved stone wing ridges/membranes; clear joint structure and head silhouette. No base/pedestal, ground, shadow plane, architecture, scenery, smoke, diffuse halo, aura, glow cloud, flames, particles, text, frame, UI, parchment, weapons or clothing. Eyes only have small confined cyan highlights. Empty pixels outside figure alpha0. Figure occupies central75-80percent with generous transparent margin ALL sides. Native high-resolution art at least1200px edge suitable for reducing to440px parchment. Painted2D game concept finish, not photorealistic, not3Drender or pixelart.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/golem-clay.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/gargoyle.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-70015d05-37d6-4202-bf19-06a489157fe3.png"
+    }
+  ]
+}

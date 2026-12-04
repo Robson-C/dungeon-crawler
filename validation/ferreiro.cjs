@@ -43,7 +43,7 @@ async function main() {
     races.forEach(option=>option.checked=option===raceOption);
     classes.forEach(option=>option.checked=option.value==="blacksmith");run("updateCharacter()");
     assert.equal(elements.get("class-current").textContent,"Ferreiro");
-    assert.equal(elements.get("class-trait-description").textContent,"Especialista em reforjar equipamentos. Reforja em breve.");
+    assert.equal(elements.get("class-trait-description").textContent,"Reforja um atributo extra sacrificando um equipamento da mesma categoria e de raridade igual ou superior.");
     assert.equal(elements.get("preview").style.backgroundImage,`url("${asset}")`);
     assert.equal(run("hudPortraitAppearance"),key);
     faces.drawImage(elements.get("hud-portrait-canvas").surface,ri*180+14,12,152,152);
@@ -114,7 +114,7 @@ async function main() {
   assert.equal(checksums.size,7,"Seven distinct racial sheets");
   assert.equal(failures.length,0,JSON.stringify(failures));
   const result={result:"passed",races:7,classes:7,poses,weaponCases,gripChecks:gripChecks.length,combatCases,
-    cases:"Seven Ferreiros, actual click movement/basic attacks, independent racial stats and fixed skills, no fixed class skill; racial skill preserved; reforge remains future, real portraits, 8-direction idle/run/attack, 15 actual weapon swaps per race, empty inventory and restart",
+    cases:"Seven Ferreiros, actual click movement/basic attacks, independent racial stats and fixed skills, no fixed class skill; racial skill preserved; reforge covered by ferreiro-reforja.cjs, real portraits, 8-direction idle/run/attack, actual weapon swaps per race, empty inventory and restart",
     limitation:"Real Canvas drawing and simulated DOM/events; native browser verification pending"};
   fs.writeFileSync(path.join(evidence,"art-results.json"),JSON.stringify(result,null,2)+"\n");
   console.log(JSON.stringify(result,null,2));

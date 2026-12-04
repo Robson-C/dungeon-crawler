@@ -1,0 +1,197 @@
+{
+  "result": "passed",
+  "date": "2026-12-04",
+  "tool": "image_gen built-in; deterministic composition only",
+  "generated": 9,
+  "reusedApproved": 1,
+  "classes": [
+    {
+      "id": "adventurer",
+      "name": "Aventureiro",
+      "file": "goblin-adventurer.png",
+      "sha256": "3ca5d76e27f297f45dda78d23b93ee4db9b3bf91914c3c27f0614db9feba136d",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 172,
+        "top": 90,
+        "width": 639,
+        "height": 1296
+      },
+      "transparentPixels": 1054557,
+      "solidPixels": 496355,
+      "exactOriginalCopy": true,
+      "reusedApproved": true
+    },
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "file": "goblin-guardian.png",
+      "sha256": "d9db0a38c1d3af7febef4b8cc263746f075dcd42083f76524be318cc1ecf9448",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 167,
+        "top": 81,
+        "width": 651,
+        "height": 1295
+      },
+      "transparentPixels": 1029984,
+      "solidPixels": 503864,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "file": "goblin-elementalist.png",
+      "sha256": "72a91b31b602e07c93f05d8cbd64f4a773c3d2e6bcfcf0bbfa430b03712cff29",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 227,
+        "top": 87,
+        "width": 588,
+        "height": 1300
+      },
+      "transparentPixels": 1089765,
+      "solidPixels": 460081,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "file": "goblin-alchemist.png",
+      "sha256": "9e342391d01eda4626c66f7552e756a58868701efcb8d2249affc167e0fdabd7",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 231,
+        "top": 83,
+        "width": 576,
+        "height": 1304
+      },
+      "transparentPixels": 1114964,
+      "solidPixels": 436778,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "file": "goblin-berserker.png",
+      "sha256": "17a79db760ce5b94ec1d38c50696dd5fd0febbb9d7484f3cadd54611a85754e0",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 232,
+        "top": 79,
+        "width": 570,
+        "height": 1309
+      },
+      "transparentPixels": 1108495,
+      "solidPixels": 431327,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "file": "goblin-healer.png",
+      "sha256": "dc5bd974015cc54baf7a3fbc1b9257ad0888a04b434afef6bfb2c036d9756305",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 231,
+        "top": 88,
+        "width": 582,
+        "height": 1299
+      },
+      "transparentPixels": 1040771,
+      "solidPixels": 510178,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "file": "goblin-blacksmith.png",
+      "sha256": "3b197d99cb9c3dd91f2944592d535317b9ef90b1da1afaaa592351166559f0a8",
+      "width": 1083,
+      "height": 1452,
+      "bounds": {
+        "left": 231,
+        "top": 82,
+        "width": 576,
+        "height": 1317
+      },
+      "transparentPixels": 1116550,
+      "solidPixels": 429008,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "file": "goblin-scholar.png",
+      "sha256": "ee2e988b8775cf01dc74e32e9f5ecc1b7eae0894f931c6a0a784effb0b92b902",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 231,
+        "top": 85,
+        "width": 582,
+        "height": 1304
+      },
+      "transparentPixels": 1120875,
+      "solidPixels": 423616,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "file": "goblin-monk.png",
+      "sha256": "dbbaa9b585451b7a18130ddbee35dfa19b3a41f59859db17bd990feb9d7afacd",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 230,
+        "top": 84,
+        "width": 578,
+        "height": 1270
+      },
+      "transparentPixels": 1141609,
+      "solidPixels": 410311,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "file": "goblin-accumulator.png",
+      "sha256": "f12efb3f7855dfb082c32f8af65a9027aae0a5eb481dee8319e140d903099f8b",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 231,
+        "top": 84,
+        "width": 585,
+        "height": 1303
+      },
+      "transparentPixels": 1120077,
+      "solidPixels": 426117,
+      "exactOriginalCopy": true,
+      "reusedApproved": false
+    }
+  ],
+  "board": [
+    2000,
+    1320
+  ],
+  "smallHeight": 112,
+  "costumeReferencesExact": 9,
+  "scope": "Stationary previews only; not integrated into active game",
+  "limitations": "Identity and outfit consistency inspected visually; hashes/alpha do not establish anatomy. No animation, gameplay or native browser test."
+}

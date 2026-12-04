@@ -1,0 +1,142 @@
+[
+  {
+    "job": "adventurer",
+    "frame": 1,
+    "side": "near",
+    "from": [
+      217,
+      248
+    ],
+    "to": [
+      204,
+      254
+    ],
+    "distance": 14.317821063276353
+  },
+  {
+    "job": "adventurer",
+    "frame": 2,
+    "side": "far",
+    "from": [
+      209,
+      210
+    ],
+    "to": [
+      203,
+      215
+    ],
+    "distance": 7.810249675906654
+  },
+  {
+    "job": "adventurer",
+    "frame": 5,
+    "side": "far",
+    "from": [
+      220,
+      247
+    ],
+    "to": [
+      205,
+      252
+    ],
+    "distance": 15.811388300841896
+  },
+  {
+    "job": "adventurer",
+    "frame": 6,
+    "side": "near",
+    "from": [
+      209,
+      211
+    ],
+    "to": [
+      206,
+      219
+    ],
+    "distance": 8.54400374531753
+  },
+  {
+    "job": "adventurer",
+    "frame": 7,
+    "side": "far",
+    "from": [
+      99,
+      245
+    ],
+    "to": [
+      86,
+      255
+    ],
+    "distance": 16.401219466856727
+  },
+  {
+    "job": "guardian",
+    "frame": 1,
+    "side": "near",
+    "from": [
+      216,
+      247
+    ],
+    "to": [
+      204,
+      254
+    ],
+    "distance": 13.892443989449804
+  },
+  {
+    "job": "guardian",
+    "frame": 2,
+    "side": "far",
+    "from": [
+      204,
+      209
+    ],
+    "to": [
+      199,
+      215
+    ],
+    "distance": 7.810249675906654
+  },
+  {
+    "job": "guardian",
+    "frame": 5,
+    "side": "far",
+    "from": [
+      219,
+      248
+    ],
+    "to": [
+      206,
+      254
+    ],
+    "distance": 14.317821063276353
+  },
+  {
+    "job": "guardian",
+    "frame": 6,
+    "side": "far",
+    "from": [
+      159,
+      247
+    ],
+    "to": [
+      157,
+      250
+    ],
+    "distance": 3.605551275463989
+  },
+  {
+    "job": "guardian",
+    "frame": 7,
+    "side": "far",
+    "from": [
+      100,
+      248
+    ],
+    "to": [
+      86,
+      256
+    ],
+    "distance": 16.1245154965971
+  }
+]

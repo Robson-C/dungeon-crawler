@@ -20,7 +20,7 @@ const enemyDropChance = 0.5;
 const dropAnimation = { flight: 420, bounce: 180, deathFade: 180 };
 const titleProgress = createTitleProgress();
 const baseCharacterStats = Object.freeze({
-  armor: 10, strength: 10, stamina: 10, willpower: 10, intellect: 10,
+  armor: 10, strength: 10, stamina: 10, willpower: 10, power: 10,
   fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0
 });
 
@@ -33,96 +33,25 @@ function withFullResources(attributes) {
   const maximums = resourceMaximums(attributes);
   return { ...attributes, ...maximums, health: maximums.maxHealth, energy: maximums.maxEnergy };
 }
-const raceDefinitions = {
-  human: {
-    name: "Humano",
-    modifiers: { strength: 1, intellect: 1, stamina: -1 },
-    description: "+1 Força e +1 Intelecto. −1 Vigor."
-  },
-  goblin: {
-    name: "Goblin",
-    modifiers: { stamina: 2, armor: -1 },
-    description: "+2 Vigor. −1 Armadura."
-  },
-  skeleton: {
-    name: "Esqueleto",
-    modifiers: { willpower: 2, stamina: -1 },
-    description: "+2 Vontade. −1 Vigor."
-  },
-  draconic: {
-    name: "Dracônico",
-    fixedAbility: "fire",
-    modifiers: { strength: 2, fireResistance: 10, willpower: -2 },
-    description: "+2 Força e +10 de resistência a fogo. −2 Vontade. Sopro de Fogo fixo."
-  },
-  demon: {
-    name: "Demônio",
-    fixedAbility: "iron",
-    modifiers: {},
-    description: "Pele de Ferro fixa. Reforça sua proteção por tempo limitado."
-  },
-  vampire: {
-    name: "Vampiro",
-    modifiers: {},
-    healthRegenerationMultiplier: 1.5,
-    description: "+50% regeneração de vida"
-  },
-  ghost: {
-    name: "Fantasma",
-    fixedAbility: "decoy",
-    modifiers: {},
-    description: "Isca Ilusória fixa. Cria uma cópia para distrair os inimigos."
-  }
-};
-const classDefinitions = {
-  adventurer: {
-    name: "Aventureiro",
-    modifiers: { strength: 1, stamina: 1, willpower: -1 },
-    description: "+1 Força e +1 Vigor. −1 Vontade."
-  },
-  guardian: {
-    name: "Guardião",
-    modifiers: { armor: 2, stamina: 1, intellect: -2 },
-    description: "+2 Armadura e +1 Vigor. −2 Intelecto."
-  },
-  elementalist: {
-    name: "Elementalista",
-    modifiers: { willpower: 1, strength: -2, fireResistance: 10, iceResistance: 10,
-      lightningResistance: 10 },
-    description: "+1 Vontade e +10 nas resistências a fogo, gelo e elétrica. −2 Força."
-  },
-  alchemist: {
-    name: "Alquimista",
-    fixedAbility: "poison",
-    modifiers: { intellect: 1, willpower: 1, poisonResistance: 30, armor: -2 },
-    description: "+1 Intelecto, +1 Vontade e +30 de resistência a veneno. −2 Armadura. Frasco Venenoso fixo."
-  },
-  berserker: {
-    name: "Berserker",
-    modifiers: {},
-    description: "+1% de dano para cada 1% de Vida perdida. Sem habilidade fixa."
-  },
-  healer: {
-    name: "Curandeiro",
-    fixedAbility: "heal",
-    modifiers: {},
-    description: "Recebe o dobro da cura de habilidades. Cura fixa."
-  },
-  blacksmith: {
-    name: "Ferreiro",
-    modifiers: {},
-    description: "Especialista em reforjar equipamentos. Reforja em breve."
-  }
-};
-
 // Resistances store percentage points. Equipment adds to these values after
 // the run's race, class and level values have been created.
 function initialCharacterStats(race, characterClass, titleId = null) {
-  const stats = { ...baseCharacterStats };
-  for (const definition of [raceDefinitions[race], classDefinitions[characterClass]]) {
-    for (const [stat, modifier] of Object.entries(definition.modifiers)) stats[stat] += modifier;
+  const racial = raceDefinitions[race], job = classDefinitions[characterClass];
+  const stats = { ...baseCharacterStats, ...racial.values };
+  for (const stat of originStats) stats[stat] += job.values[stat] - 10;
+  const directArmor = stats.armor - stats.stamina / 5;
+  for (const [index, stat] of resistanceKeys.entries()) {
+    stats[stat] = (racial.resists?.[index] || 0) + (job.resists?.[index] || 0);
+    if (characterClass === "elementalist") stats[stat] = Math.max(0, stats[stat]);
   }
-  return statsWithTitle(withFullResources(stats), titleId, resourcesPerAttribute);
+  const result = statsWithTitle(withFullResources(stats), titleId, resourcesPerAttribute);
+  result.armor = directArmor + result.stamina / 5 + (activeTitle(titleId)?.effects.stats?.armor || 0);
+  if (race === "ghost") {
+    result.theoreticalMaxHealth = result.maxHealth;
+    result.maxEnergy += result.maxHealth; result.energy = result.maxEnergy;
+    result.health = result.maxHealth = 0;
+  }
+  return result;
 }
 
 function initialFixedAbilities(race, characterClass) {
@@ -147,25 +76,32 @@ const enemyBehaviorRules = { alertMs: 2000, alertMultiplier: 2,
   patrolIntervalMs: 10000, patrolChance: .5, patrolMinTiles: 1, patrolMaxTiles: 3,
   patrolReturnTolerance: 2, patrolBlockedMs: 2000 };
 const enemySpawn = { radius: 6, health: targetMaxHealth, maxHealth: targetMaxHealth,
-  strength: 1, stamina: 0, willpower: 0, intellect: 0, armor: 0, energy: 0, maxEnergy: 0,
+  strength: 1, stamina: 0, willpower: 0, power: 0, armor: 0, energy: 0, maxEnergy: 0,
   fireResistance: 0, iceResistance: 0, poisonResistance: 0,
   lightningResistance: 0, flashUntil: 0, state: "idle",
   direction: Math.PI, remaining: 0 };
 const enemyBaseAttributes = {
   // Elemental values are percentage points. Zero is the type's open side;
   // resistances are deliberately modest so equipment remains valuable.
-  skeleton: { strength: 27, stamina: 4, willpower: 2, intellect: 2, armor: 5, fireResistance: 0, iceResistance: 25,
+  skeleton: { strength: 27, stamina: 4, willpower: 2, power: 2, armor: 5, fireResistance: 0, iceResistance: 25,
     poisonResistance: 50, lightningResistance: 0 },
-  slime: { strength: 21, stamina: 7, willpower: 1, intellect: 2, armor: 2, fireResistance: 25, iceResistance: 0,
+  slime: { strength: 21, stamina: 7, willpower: 1, power: 2, armor: 2, fireResistance: 25, iceResistance: 0,
     poisonResistance: 75, lightningResistance: 0 },
-  rat: { strength: 23, stamina: 3, willpower: 1, intellect: 1, armor: 1, fireResistance: 0, iceResistance: 0,
+  rat: { strength: 23, stamina: 3, willpower: 1, power: 1, armor: 1, fireResistance: 0, iceResistance: 0,
     poisonResistance: 25, lightningResistance: 0 },
-  beetle: { strength: 24, stamina: 5, willpower: 1, intellect: 1, armor: 6, fireResistance: 0, iceResistance: 25,
+  beetle: { strength: 24, stamina: 5, willpower: 1, power: 1, armor: 6, fireResistance: 0, iceResistance: 25,
     poisonResistance: 0, lightningResistance: 25 },
-  armor: { strength: 30, stamina: 7, willpower: 2, intellect: 3, armor: 7, fireResistance: 25, iceResistance: 25,
+  armor: { strength: 30, stamina: 7, willpower: 2, power: 3, armor: 7, fireResistance: 25, iceResistance: 25,
     poisonResistance: 0, lightningResistance: 50 }
 };
-const enemyGrowthStats = ["strength", "stamina", "willpower", "intellect", "armor"];
+const enemyGrowthStats = ["strength", "stamina", "willpower", "power", "armor"];
+
+// Missing profiles are explicitly provisional. Keep all five existing profiles exact.
+const provisionalEnemyTypes = Object.freeze(availableEnemyTypes.filter(type=>!enemyBaseAttributes[type]));
+for (const type of provisionalEnemyTypes) {
+  enemyBaseAttributes[type] = { strength:1, stamina:1, willpower:1, power:1, armor:1,
+    fireResistance:1, iceResistance:1, poisonResistance:1, lightningResistance:1 };
+}
 
 // Type attributes are the only base numbers. Future variants supply additive
 // attribute bonuses here, then inherit the same level growth and resource rules.
@@ -186,7 +122,7 @@ const enemyBaseStats = Object.fromEntries(Object.keys(enemyBaseAttributes)
 // Edit this table to balance the enemy pool. The first matching depth range is
 // used, and the final range continues indefinitely after its upper bound.
 // Weights are relative, so they do not need to add up to 100.
-const enemyPoolByDepth = [
+const legacyEnemyPoolByDepth = [
   { from: 1, to: 2, entries: [{ id: "skeleton", weight: 60 }, { id: "slime", weight: 40 }] },
   { from: 3, to: 4, entries: [{ id: "skeleton", weight: 40 }, { id: "slime", weight: 35 }, { id: "rat", weight: 25 }] },
   { from: 5, to: 6, entries: [{ id: "skeleton", weight: 30 }, { id: "slime", weight: 20 }, { id: "rat", weight: 35 }, { id: "beetle", weight: 15 }] },
@@ -195,12 +131,14 @@ const enemyPoolByDepth = [
 ];
 
 function enemyPoolFor(number) {
-  return enemyPoolByDepth.find(pool => number >= pool.from && number <= pool.to) ||
-    (number < enemyPoolByDepth[0].from ? enemyPoolByDepth[0] : enemyPoolByDepth.at(-1));
+  if (Number.isInteger(number) && number>=1 && number<=50) return enemyPoolByDepth[number-1];
+  return legacyEnemyPoolByDepth.find(pool => number >= pool.from && number <= pool.to) ||
+    (number < legacyEnemyPoolByDepth[0].from ? legacyEnemyPoolByDepth[0] : legacyEnemyPoolByDepth.at(-1));
 }
 
 // A separate cosmetic stream preserves map generation and the number of enemies.
-function enemyTypeAt(seed, number, index) {
+function enemyTypeAt(seed, number, index, total = 15) {
+  if (Number.isInteger(number) && number>=1 && number<=50) return enemyEncounter(seed,number,total).types[index%total];
   let value = (seed ^ Math.imul(number, 0x9e3779b1) ^ Math.imul(index + 1, 0x85ebca6b)) >>> 0;
   value = Math.imul(value ^ (value >>> 16), 0x7feb352d) >>> 0;
   const pool = enemyPoolFor(number);
@@ -574,11 +512,12 @@ function populateFloor(integer, seed, number) {
   const landing = tileCenter(landings[integer(0, landings.length - 1)]);
   const stairs = { left: landing.x - 16, right: landing.x + 16, top: landing.y - 14, bottom: landing.y + 15 };
   const enemies = [], total = integer(8, 15);
+  const encounter = number>=1 && number<=50 ? enemyEncounter(seed,number,total) : null;
   while (enemies.length < total && guardSites.length) {
     const p = tileCenter(guardSites.splice(integer(0, guardSites.length - 1), 1)[0]);
     if (Math.hypot(p.x - landing.x, p.y - landing.y) < 36 ||
         enemies.some(e => Math.hypot(p.x - e.x, p.y - e.y) < 35)) continue;
-    const type = enemyTypeAt(seed, number, enemies.length);
+    const type = encounter ? encounter.types[enemies.length] : enemyTypeAt(seed, number, enemies.length);
     const stats = enemyStatsAtLevel(type, number);
     enemies.push({ ...enemySpawn, ...stats, ...p, type, family: enemyTypes[type].family, maxHealth: stats.health,
       moving: false, stride: 0, lookDirection: Math.PI, recoveryDuration: enemyRules.recovery });
@@ -628,7 +567,7 @@ const game = document.getElementById("game");
 const instructions = document.getElementById("instructions");
 const levelUpDialog = document.getElementById("level-up");
 const levelUpPrompt = document.getElementById("level-up-prompt");
-const levelUpStats = ["strength", "stamina", "willpower", "intellect"];
+const levelUpStats = ["strength", "stamina", "willpower", "power"];
 const levelUpOptions = levelUpStats.map(stat =>
   document.getElementById("level-up-" + stat));
 const levelUpValues = levelUpStats.map(stat => document.getElementById("level-up-" + stat + "-value"));
@@ -654,6 +593,7 @@ const inventoryView = createInventoryView(inventory, {
   // Starting equipment and catalog models without a rarity count as normal.
   getSaleValue: item => itemSaleValues.get(item.rarity) ?? itemSaleValues.get("normal"),
   canSell: canSellInventoryItem,
+  canReforge: () => canSellInventoryItem() && player.characterClass === "blacksmith" && actorAlive(player),
   describeAbility: id => abilityCatalog.find(skill => skill.id === id),
   onChange: () => {
     if (!player) return;
@@ -690,10 +630,10 @@ hudPortraitSource.height = 144;
 // Keep these with the character artwork; local-file canvases cannot reliably
 // expose image pixels, so portrait framing must never depend on readback.
 const hudPortraitCrops = {
-  "human-adventurer": [65.24, 28.24, 59.52],
-  "human-guardian": [51.23, 7.98, 72.54],
-  "human-elementalist": [59.57, 25.82, 63.86],
-  "human-alchemist": [53.66, 21.16, 70.68],
+  "human-adventurer": [66, 12, 41],
+  "human-guardian": [66, 12, 41],
+  "human-elementalist": [66, 12, 41],
+  "human-alchemist": [66, 12, 41],
   "goblin-adventurer": [52.38, 16.28, 75.24],
   "goblin-guardian": [42.68, 17.22, 86.64],
   "goblin-elementalist": [39.68, 19.52, 86.64],
@@ -718,21 +658,21 @@ const hudPortraitCrops = {
   "ghost-guardian": [47, 11, 78],
   "ghost-elementalist": [46, 11, 80],
   "ghost-alchemist": [46, 10, 82],
-  "human-berserker": [46, 10, 80],
+  "human-berserker": [66, 12, 41],
   "goblin-berserker": [42, 10, 86],
   "skeleton-berserker": [45, 10, 82],
   "draconic-berserker": [44, 8, 86],
   "demon-berserker": [45, 8, 84],
   "vampire-berserker": [46, 10, 82],
   "ghost-berserker": [46, 10, 82],
-  "human-healer": [46, 10, 80],
+  "human-healer": [66, 12, 41],
   "goblin-healer": [42, 10, 86],
   "skeleton-healer": [45, 10, 82],
   "draconic-healer": [44, 8, 86],
   "demon-healer": [45, 8, 84],
   "vampire-healer": [46, 10, 82],
   "ghost-healer": [46, 10, 82],
-  "human-blacksmith": [46, 10, 80],
+  "human-blacksmith": [66, 12, 41],
   "goblin-blacksmith": [42, 10, 86],
   "skeleton-blacksmith": [45, 10, 82],
   "draconic-blacksmith": [44, 8, 86],
@@ -751,13 +691,18 @@ let ignoreWorldClick = false;
 let feedbackUntil = 0;
 let player;
 let previous = null;
+let simulationDebtMs = 0;
+let renderFrameId = null;
+let backgroundTimerId = null;
+let clockGeneration = 0;
+const gameClockRules = Object.freeze({ stepMs:50, maxSteps:1200, backgroundIntervalMs:250 });
 let gameWindowFocused = document.hasFocus?.() ?? true;
 function gameHasFocus() { return gameWindowFocused && !document.hidden; }
 let gameTime = 0;
 let regenerationElapsedMs = 0;
 let levelUpPending = 0; // Unspent points: two for every level gained.
 
-const equipmentNumericStats = ["armor", "strength", "stamina", "willpower", "intellect",
+const equipmentNumericStats = ["armor", "strength", "stamina", "willpower", "power",
   "fireResistance", "iceResistance", "poisonResistance", "lightningResistance",
   "maxHealth", "maxEnergy"];
 const elementalDamageStats = [
@@ -767,9 +712,9 @@ const elementalDamageStats = [
 
 function emptyEquipmentBonuses() {
   return {
-    armor: 0, strength: 0, stamina: 0, willpower: 0, intellect: 0,
+    armor: 0, strength: 0, stamina: 0, willpower: 0, power: 0,
     fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0,
-    maxHealth: 0, maxEnergy: 0,
+    maxHealth: 0, maxEnergy: 0, elementalSources: [],
     elementalDamage: Object.fromEntries(elementalDamageStats.map(([, element]) =>
       [element, { min: 0, max: 0 }]))
   };
@@ -779,6 +724,7 @@ function addEquipmentStat(bonuses, entry) {
   if (!entry?.stat) return;
   const elemental = elementalDamageStats.find(([stat]) => stat === entry.stat);
   if (elemental && entry.damage) {
+    bonuses.elementalSources.push({type:elemental[1], ...entry.damage});
     const range = bonuses.elementalDamage[elemental[1]];
     range.min += Number.isFinite(entry.damage.min) ? entry.damage.min : 0;
     range.max += Number.isFinite(entry.damage.max) ? entry.damage.max : 0;
@@ -818,27 +764,95 @@ function rollEquipmentElementalDamage(target) {
   return rollEquipmentElementalHits(target).reduce((total, hit) => total + hit.damage, 0);
 }
 
+// Roll each source before conversion or defense. Anomaly delivers one type only.
+function rollBasicAttackHits(target, now = gameTime) {
+  // Keep this calculator usable with a plain defense profile as well as a live
+  // creature. Actual contacts/deaths are validated in checkSwordHit/damage.
+  if(isControlledAlly(target,now))return [];
+  const range = inventoryView.getEquipped("weapon")?.damage;
+  const physical = Math.max(0, player.strength + (range ? range.min + Math.floor(Math.random() * (range.max - range.min + 1)) : 0));
+  const raw = {physical};
+  for (const source of player.equipmentBonuses.elementalSources || []) {
+    raw[source.type] = (raw[source.type] || 0) + source.min + Math.floor(Math.random() * (source.max - source.min + 1));
+  }
+  if (player.race === "demon") raw.fire = (raw.fire || 0) + (player.strength + player.power) * .2 * (.7 + Math.random() * .6);
+  if (player.race === "robot") {
+    tickCharacterPassives(player, now);
+    player.overload = (player.overload || 0) + 1;
+    player.overloadNextDecay = now + 1000;
+    if (player.overload >= 3) { raw.lightning = (raw.lightning || 0) + physical * .45; player.overload = 0; }
+  }
+  const types = ["physical","fire","ice","poison","lightning"];
+  let components = raw;
+  if (player.race === "anomaly") {
+    const type = types[Math.min(4, Math.floor(Math.random() * 5))];
+    components = {[type]:Object.values(raw).reduce((total, amount) => total + amount, 0)};
+  }
+  return types.filter(type => components[type] > 0).map(type => {
+    const value = components[type];
+    const damage = type === "physical" ? physicalDamageAfterArmor(value * outgoingDamageMultiplier(player,now), target.armor) :
+      elementalDamageAfterResistance(value * outgoingDamageMultiplier(player,now), effectiveResistance(target,type + "Resistance"));
+    return {type, damage:titleDamage(player,target,damage,{kind:type === "physical" ? "physical" : "elemental",element:type === "physical" ? null : type}), color:damageColors[type]};
+  });
+}
+function applyAlchemistPoison(target, now) {
+  if (player.characterClass !== "alchemist" || !isHostileTarget(target,now)) return;
+  const old = target.alchemistPoison;
+  target.alchemistPoison = {levels:Math.min(3,(old && old.until > now ? old.levels : 0) + 1),
+    until:now + 2000, tick:old && old.until > now ? old.tick : now + 500,
+    power:player.power * .05 * (.7 + Math.random() * .6)};
+}
+function tickAlchemistPoison(now) {
+  for (const target of floor.enemies) {
+    const poison = target.alchemistPoison;
+    if (!poison || target.health <= 0) continue;
+    while (poison.tick <= Math.min(now, poison.until)) {
+      if(isControlledAlly(target,now)||isControlledAlly(target,poison.tick)){poison.tick+=500;continue;}
+      const raw = poison.power * poison.levels * outgoingDamageMultiplier(player,now);
+      const damage = titleDamage(player,target,Math.max(0,raw * (1 - effectiveResistance(target,"poisonResistance") / 100)),{kind:"elemental",element:"poison"});
+      const firstRow = damage > 0 && abilities.breakIce(target) ? 1 : 0;
+      if (target.health > 0) {
+        applyEnemyDamage(target,damage,now,player,damageColors.poison,firstRow);
+      }
+      poison.tick += 500;
+      if (target.health === 0) { dropEnemyItem(target,now); break; }
+      if (levelUpDialog.open) return;
+    }
+    if (now >= poison.until) target.alchemistPoison = null;
+  }
+}
+
 function refreshEquipmentBonuses() {
   if (!player) return;
   const previous = player.equipmentBonuses || emptyEquipmentBonuses();
-  // Remove only the prior equipment contribution. Temporary effects such as
-  // Pele de Ferro remain in player.armor while the gear is being swapped.
+  // Remove only prior gear contributions: Rage's temporary Strength stays.
+  // Pele de Ferro keeps its separate cast-time protection as well.
   for (const stat of equipmentNumericStats) {
     if (stat === "maxHealth" || stat === "maxEnergy") continue;
-    player[stat] -= previous[stat] || 0;
+    const factor = player.characterClass === "elementalist" && resistanceKeys.includes(stat) ? 2 : 1;
+    player[stat] -= (previous[stat] || 0) * factor;
   }
+  player.armor -= (previous.stamina || 0) / 5;
   player.maxHealth -= (previous.maxHealth || 0) + (previous.stamina || 0) * resourcesPerAttribute;
   player.maxEnergy -= (previous.maxEnergy || 0) + (previous.willpower || 0) * resourcesPerAttribute;
 
   const next = collectEquipmentBonuses();
   for (const stat of equipmentNumericStats) {
     if (stat === "maxHealth" || stat === "maxEnergy") continue;
-    player[stat] += next[stat] || 0;
+    const factor = player.characterClass === "elementalist" && resistanceKeys.includes(stat) ? 2 : 1;
+    player[stat] += (next[stat] || 0) * factor;
   }
   player.maxHealth += (next.maxHealth || 0) + (next.stamina || 0) * resourcesPerAttribute;
   player.maxEnergy += (next.maxEnergy || 0) + (next.willpower || 0) * resourcesPerAttribute;
-  player.health = Math.min(player.health, player.maxHealth);
-  player.energy = Math.min(player.energy, player.maxEnergy);
+  player.armor += (next.stamina || 0) / 5;
+  if (player.race === "ghost") {
+    const previousHealth = (previous.maxHealth || 0) + (previous.stamina || 0) * resourcesPerAttribute;
+    const nextHealth = (next.maxHealth || 0) + (next.stamina || 0) * resourcesPerAttribute;
+    player.theoreticalMaxHealth += nextHealth - previousHealth;
+    player.maxEnergy += nextHealth - previousHealth;
+    player.maxHealth = player.health = 0;
+  }
+  clampCharacterResources(player);
   player.equipmentBonuses = next;
 }
 const runStats = { maxDepth: 1, defeated: 0, enemyPoints: 0, result: null, titleReward: null };
@@ -885,6 +899,8 @@ function openLevelUpChoice() {
   if (levelUpDialog.open) return;
   previous = null;
   levelUpDialog.showModal();
+  simulationDebtMs = 0;
+  scheduleBackgroundTick();
   levelUpOptions[0]?.focus();
 }
 
@@ -892,8 +908,11 @@ function chooseLevelUpAttribute(stat) {
   if (!levelUpDialog.open || !levelUpPending || player.finished || !levelUpStats.includes(stat)) return;
   player[stat] += 1;
   if (stat === "stamina") {
-    player.maxHealth += resourcesPerAttribute;
-    player.health += resourcesPerAttribute;
+    player.armor += 1 / 5;
+    if (player.race === "ghost") {
+      player.theoreticalMaxHealth += resourcesPerAttribute;
+      player.maxEnergy += resourcesPerAttribute; player.energy += resourcesPerAttribute;
+    } else { player.maxHealth += resourcesPerAttribute; player.health += resourcesPerAttribute; }
   } else if (stat === "willpower") {
     player.maxEnergy += resourcesPerAttribute;
     player.energy += resourcesPerAttribute;
@@ -906,6 +925,7 @@ function chooseLevelUpAttribute(stat) {
     previous = null;
     levelUpDialog.close();
     canvas.focus();
+    scheduleBackgroundTick();
   }
 }
 
@@ -930,7 +950,11 @@ levelUpOptions.forEach((button, index) => {
     chooseLevelUpAttribute(levelUpStats[index]));
 });
 levelUpDialog.addEventListener("cancel", event => event.preventDefault());
-levelUpDialog.addEventListener("close", () => { previous = null; });
+levelUpDialog.addEventListener("close", () => {
+  // Native close events may arrive after the clock has already resumed.
+  // Never reset that resumed timestamp or lose the next background interval.
+  if (previous === null) scheduleBackgroundTick();
+});
 
 function healthRegenerationPerSecond(stamina) {
   // Fraction of maximum health per second; Vigor above 100 only adds maximum health.
@@ -938,22 +962,20 @@ function healthRegenerationPerSecond(stamina) {
 }
 
 function regenerateActorResources(actor, fraction) {
-  if (!actor || actor.health <= 0) return;
+  if (!actorAlive(actor)) return;
   for (const [resource, maximum, attribute] of [["health", "maxHealth", "stamina"],
     ["energy", "maxEnergy", "willpower"]]) {
     const limit = actor[maximum] || 0;
     const rate = Math.max(0, actor[attribute] || 0);
     if (limit <= 0 || rate <= 0) continue;
-    const recovery = resource === "health"
-      ? healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000 *
-        (raceDefinitions[actor.race]?.healthRegenerationMultiplier ?? 1)
-      : rate * .02 * fraction;
-    actor[resource] = Math.min(limit, (actor[resource] || 0) + limit * recovery);
+    const recovery = healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000 *
+      (resource === "health" ? (raceDefinitions[actor.race]?.healthRegenerationMultiplier ?? 1) : 1);
+    recoverResource(actor, resource, limit * recovery);
   }
 }
 
 function regenerateResources(elapsedMs) {
-  if (!player || player.finished || player.health <= 0 || game.hidden || !gameHasFocus() || levelUpDialog.open ||
+  if (!player || player.finished || !actorAlive(player) || game.hidden || levelUpDialog.open ||
       !Number.isFinite(elapsedMs) || elapsedMs <= 0) return;
   regenerationElapsedMs += elapsedMs;
   const ticks = Math.floor((regenerationElapsedMs + 1e-7) / attributeTiming.tickMs);
@@ -983,8 +1005,9 @@ const decoyFigure = document.createElement("canvas");
 decoyFigure.width = decoyFigure.height = 256;
 const abilities = createAbilitySystem({
   player: () => player, enemies: () => floor?.enemies || [], time: () => gameTime,
-  paused: () => levelUpDialog.open || !gameHasFocus(),
+  paused: () => levelUpDialog.open,
   fixedAbilities: () => initialFixedAbilities(player?.race, player?.characterClass),
+  equippedItems: () => inventoryView.getEquippedItems(),
   equipmentAbilities: () => inventoryView.getEquippedItems().map(item => item.grantedAbility).filter(Boolean),
   availableChanged: ids => { if (player) player.spells = ids.map(id => abilityCatalog.find(skill => skill.id === id).name); },
   active: () => !game.hidden && gameHasFocus() && !inventory.open && !levelUpDialog.open,
@@ -992,7 +1015,20 @@ const abilities = createAbilitySystem({
   stop: () => { clearPlayerOrder(); clearSwings(); }, focus: () => canvas.focus(),
   line: (a, b, r) => clearPath(a, b, r), floorClear: (x, y, r) => clearMovementFloor(x, y, r),
   damageNumber: (target, amount, color) => addDamageNumber(target, amount, color),
+  damageEnemy: (target, amount, color) => applyEnemyDamage(target,amount,gameTime,player,color),
+  selfDamage: (amount,time,color) => {
+    receiveCharacterDamage(player,amount,time);addDamageNumber(player,amount,color);showHealth();
+    if(!actorAlive(player))finishRun();
+  },
+  controlChanged: enemy => {
+    enemy.state="idle";enemy.remaining=0;enemy.moving=false;enemy.lastSeenPlayer=null;
+    enemyPursuitRoutes.delete(enemy);
+    const behavior=enemyBehaviors.get(enemy);
+    if(behavior){behavior.patrol=null;behavior.nextPatrolAt=gameTime+enemyBehaviorRules.patrolIntervalMs;}
+    if(playerOrder?.type==="attack"&&playerOrder.target===enemy)clearPlayerOrder();
+  },
   enemyDamaged: (target, amount) => alertEnemyFromDamage(target, amount, gameTime),
+  enemyHeight: enemy => (enemyArtData[enemy.type]?.height??25)*(enemy.visualScale||1),
   modifyDamage: (target, amount, component) => titleDamage(player, target, amount, component),
   enemyCanStand: (enemy, x, y) => clearMovementFloor(x, y, enemy.radius) &&
     !chestBlocksPath(enemy, { x, y }, enemy.radius) &&
@@ -1006,10 +1042,11 @@ const abilities = createAbilitySystem({
   commandDecoy, updateDecoy,
   drawWeapon: (context, x, y, angle) => gameplayArt.equippedWeapon(context,
     inventoryView.getEquipped("weapon"), x, y, angle),
-  beginDouble: angle => {
-    clearSwings(); doubleUntil = gameTime + doubleCutDelayMs * 2;
-    doubleAnimationUntil = gameTime + doubleCutDelayMs + swingDuration;
+  beginDouble: (angle, cuts = 2) => {
+    clearSwings(); doubleUntil = gameTime + doubleCutDelayMs * cuts;
+    doubleAnimationUntil = gameTime + (doubleCutDelayMs + swingDuration) * cuts / 2;
     swing = { direction: angle, started: gameTime, checked: 0, hit: true, ability: true,
+      sequenceStarted: gameTime, cuts,
       x: player.x, y: player.y };
   },
   defeat: target => dropEnemyItem(target, gameTime), targetAt: point => enemyAt(point),
@@ -1038,6 +1075,12 @@ function addDamageNumber(target, amount, color = damageColors.physical, stackInd
   });
 }
 
+function expireDamageNumbers(now) {
+  for (let index=damageNumbers.length-1;index>=0;index--) {
+    if (now>=damageNumbers[index].end) damageNumbers.splice(index,1);
+  }
+}
+
 function drawDamageNumbers(now) {
   ctx.save();
   ctx.textAlign = "center";
@@ -1055,9 +1098,7 @@ function drawDamageNumbers(now) {
     ctx.fillText(String(number.value), number.x, y);
   }
   ctx.restore();
-  for (let index = damageNumbers.length - 1; index >= 0; index--) {
-    if (now >= damageNumbers[index].end) damageNumbers.splice(index, 1);
-  }
+  expireDamageNumbers(now);
 }
 
 // Stable stone texture for each tile position.
@@ -1242,17 +1283,19 @@ function updateCharacter() {
   hurtCtx.fillRect(0, 0, hurtSprite.width, hurtSprite.height);
   const preview = document.getElementById("preview");
   const inventoryPortrait = document.getElementById("inventory-portrait");
-  const appearance = `${race.value}-${characterClass.value}`;
+  const visual = characterAppearance(race.value, characterClass.value);
+  const appearance = `${visual.race}-${visual.characterClass}`;
   preview.dataset.appearance = inventoryPortrait.dataset.appearance = hudPortrait.dataset.appearance = appearance;
-  const existingHuman = race.value === "human" && ["adventurer","guardian"].includes(characterClass.value);
-  const customSheet = existingHuman ? "" : `url("assets/characters/${race.value}-${characterClass.value}.webp")`;
+  const existingHuman = visual.race === "human" && ["adventurer","guardian","elementalist","alchemist","berserker","healer","blacksmith"].includes(visual.characterClass);
+  const additionalProfile = additionalCharacterProfiles[appearance];
+  const customSheet = additionalProfile ? `url("${additionalProfile.sheet}")` : existingHuman ? "" : `url("assets/characters/${appearance}.webp")`;
   preview.style.backgroundImage = customSheet;
   preview.style.backgroundSize = existingHuman ? "" : "900% 500%";
   inventoryPortrait.style.setProperty("--character-sheet", customSheet);
-  if (!existingHuman) gameplayArt.prepareCharacter(race.value, characterClass.value);
+  if (!existingHuman) gameplayArt.prepareCharacter(visual.race, visual.characterClass);
   const stats = initialCharacterStats(race.value, characterClass.value, titleProgress.getProfile().selectedTitle);
   for (const stat of ["health", "energy", ...Object.keys(baseCharacterStats)]) {
-    document.getElementById(`creation-${stat}`).textContent = formatResource(stats[stat]);
+    document.getElementById(`creation-${stat}`).textContent = formatResource(resistanceKeys.includes(stat) ? effectiveResistance(stats, stat, characterClass.value) : stats[stat]);
   }
   for (const [type, definitions] of [["race", raceDefinitions], ["class", classDefinitions]]) {
     const options = characterOptions(type);
@@ -1280,7 +1323,7 @@ function drawHudPortrait() {
   const appearance = hudPortrait.dataset.appearance;
   if (!appearance || hudPortraitAppearance === appearance) return;
   hudPortraitAppearance = null;
-  const crop = hudPortraitCrops[appearance];
+  const crop = additionalCharacterProfiles[appearance]?.crop || hudPortraitCrops[appearance];
   if (!crop) return;
   const [race, characterClass] = appearance.split("-");
   const ink = hudPortraitCanvas.getContext("2d");
@@ -1293,22 +1336,25 @@ function drawHudPortrait() {
   ink.imageSmoothingEnabled = true;
   ink.imageSmoothingQuality = "high";
   const source = hudPortraitSource.getContext("2d");
+  const detail = ["human-adventurer", "human-guardian", "human-elementalist", "human-alchemist", "human-berserker", "human-healer", "human-blacksmith"].includes(appearance) || additionalCharacterProfiles[appearance] ? 2 : 1;
+  hudPortraitSource.width = 160 * detail;
+  hudPortraitSource.height = 144 * detail;
   source.resetTransform();
-  source.clearRect(0, 0, 160, 144);
-  const scale = 118 / 21;
+  source.clearRect(0, 0, 160 * detail, 144 * detail);
+  const scale = 118 / 21 * detail;
   source.setTransform(scale, 0, 0, scale, 0, 0);
   // Fixed three-quarter pose, without a weapon or a walk animation.
-  const painted = gameplayArt.character(source, 80 / scale, 132 / scale, race, characterClass,
+  const painted = gameplayArt.character(source, 80 * detail / scale, 132 * detail / scale, race, characterClass,
     Math.PI / 4, true, 0, false, null, null);
   // Retry on subsequent frames if this character's image is still loading.
   if (!painted) return;
   const [cropX, cropY, side] = crop;
-  ink.drawImage(hudPortraitSource, cropX, cropY, side, side, 0, 0, 152, 152);
+  ink.drawImage(hudPortraitSource, cropX * detail, cropY * detail, side * detail, side * detail, 0, 0, 152, 152);
   hudPortraitAppearance = appearance;
 }
 
 function bladePose(x, y, elapsed) {
-  const phase = Math.min(1, Math.max(0, elapsed / swingDuration));
+  const phase = Math.min(1, Math.max(0, elapsed / (swing.duration || swingDuration)));
   const cut = Math.min(1, Math.max(0, (phase - 0.15) / 0.62));
   const sweep = cut * cut * (3 - 2 * cut);
   const angle = swing.direction - 1.08 + 2.16 * sweep;
@@ -1321,7 +1367,20 @@ function bladePose(x, y, elapsed) {
 function calculateDamage(strength = 0, weapon = null, armor = 0, attacker = null) {
   const range = weapon?.damage;
   const weaponDamage = range ? range.min + Math.floor(Math.random() * (range.max - range.min + 1)) : 0;
-  return physicalDamageAfterArmor((strength + weaponDamage) * outgoingDamageMultiplier(attacker), armor);
+  return physicalDamageAfterArmor((strength + weaponDamage) * outgoingDamageMultiplier(attacker,gameTime), armor);
+}
+
+// All damage to a floor creature passes this team check, including delayed
+// player damage and the new enemy-versus-ally route. Rewards remain exactly once.
+function applyEnemyDamage(target, damage, now, source = player, color = damageColors.physical, row = 0) {
+  if(!target||target.health<=0||damage<=0||!Number.isFinite(damage)||source===target)return 0;
+  const sourceFriendly=source===player||isControlledAlly(source,now);
+  if(sourceFriendly===isControlledAlly(target,now))return 0;
+  const before=target.health;target.health=Math.max(0,before-damage);
+  if(source===player)alertEnemyFromDamage(target,before-target.health,now);
+  addDamageNumber(target,before-target.health,color,row);target.flashUntil=now+150;
+  if(target.health===0)dropEnemyItem(target,now);
+  return before-target.health;
 }
 
 // Keep the original sampled trail for the remaining pixel sprites.
@@ -1521,18 +1580,37 @@ function enemyAttackConnects(target, dx, dy) {
 }
 
 function reactToEnemyHit(attacker) {
-  if (player.finished || player.health <= 0 || game.hidden || playerMoved || playerOrder ||
-      !gameHasFocus() || levelUpDialog.open ||
-      abilities.isAiming() || abilities.isPicking()) return;
+  if (player.finished || !actorAlive(player) || game.hidden || playerMoved || playerOrder ||
+      levelUpDialog.open) return;
   playerOrder = { type: "attack", target: attacker };
+}
+
+function enemyVictim(target,now){
+  const allied=isControlledAlly(target,now);
+  const limit=target.state==="idle"||target.state==="patrol"?enemyRules.notice:enemyRules.loseInterest;
+  const candidates=floor.enemies.filter(other=>other!==target&&other.health>0&&
+    isControlledAlly(other,now)!==allied&&Math.hypot(other.x-target.x,other.y-target.y)<=limit&&clearPath(target,other,0));
+  candidates.sort((a,b)=>Math.hypot(a.x-target.x,a.y-target.y)-Math.hypot(b.x-target.x,b.y-target.y));
+  if(allied)return candidates[0]||null;
+  const illusion=abilities.lure(target);if(illusion)return illusion;
+  const ally=candidates[0];
+  return ally&&(!clearPath(target,player,0)||Math.hypot(ally.x-target.x,ally.y-target.y)<Math.hypot(player.x-target.x,player.y-target.y))?ally:player;
 }
 
 function updateEnemy(target, now, dt) {
   target.moving = false;
   if (!target.health || player.finished) return;
-  if (abilities.frozen(target)) return;
+  abilities.syncControl();
+  if (abilities.frozen(target) || abilities.hookControlled(target)) return;
   const behavior = enemyBehaviorFor(target, now);
-  const victim = abilities.lure(target) || player;
+  const victim = enemyVictim(target,now);
+  if(!victim){
+    target.state="idle";target.remaining=0;
+    if(Math.hypot(target.x-player.x,target.y-player.y)>24){
+      const goal=pursuitPoint(target,player);if(goal)moveEnemyStep(target,goal,dt);
+    }
+    return;
+  }
   const dx = victim.x - target.x, dy = victim.y - target.y;
   const distance = Math.hypot(dx, dy);
   const remembered = target.lastSeenPlayer;
@@ -1555,18 +1633,19 @@ function updateEnemy(target, now, dt) {
     if (target.state === "windup") {
       if (enemyAttackConnects(target, dx, dy) && clearPath(target, victim, 0)) {
         if (victim !== player) {
-          abilities.hitDecoy(); target.state = "recovery";
+          if(victim===abilities.getDecoy())abilities.hitDecoy();
+          else applyEnemyDamage(victim,calculateDamage(target.strength??1,target.weapon,victim.armor,target),now,target);
+          target.state = "recovery";
           target.remaining += enemyRules.recovery;
           target.recoveryDuration = enemyRules.recovery;
           return;
         }
-        const damage = calculateDamage(target.strength ?? 1, target.weapon, player.armor);
-        const healthBeforeHit = player.health;
-        player.health = Math.max(0, player.health - damage);
-        addDamageNumber(player, healthBeforeHit - player.health, "#ff8270");
+        const damage = abilities.reducePhysicalDamage(calculateDamage(target.strength ?? 1, target.weapon, player.armor,target));
+        receiveCharacterDamage(player, damage, now);
+        addDamageNumber(player, damage, "#ff8270");
         player.flashUntil = now + 240;
         showHealth();
-        if (player.health === 0) finishRun();
+        if (!actorAlive(player)) finishRun();
         else reactToEnemyHit(target);
       }
       target.state = "recovery";
@@ -1820,22 +1899,16 @@ function checkSwordHit(now) {
     const pose = bladePose(swing.x + fraction * (x - swing.x), swing.y + fraction * (y - swing.y), t);
     const ux = Math.cos(pose.angle), uy = Math.sin(pose.angle);
     for (const target of floor.enemies) {
-      if (!target.health) continue;
+      if (!isHostileTarget(target,now)) continue;
       const dx = target.x - pose.cx, dy = target.y - 8 - pose.cy;
       const along = Math.max(6, Math.min(pose.reach, dx * ux + dy * uy));
       if (Math.hypot(dx - along * ux, dy - along * uy) > target.radius || !clearPath(player, target, 0)) continue;
-      const hits = [{ type: "physical",
-        damage: titleDamage(player, target,
-          calculateDamage(player.strength, inventoryView.getEquipped("weapon"), target.armor, player), { kind: "physical" }),
-        color: damageColors.physical }, ...rollEquipmentElementalHits(target)];
-      const firstRow = abilities.frozen(target) ? 1 : 0;
-      abilities.breakIce(target);
+      const hits = rollBasicAttackHits(target, now);
+      applyAlchemistPoison(target, now);
+      const firstRow = hits.some(hit => hit.damage > 0) && abilities.breakIce(target) ? 1 : 0;
       for (const [index, hit] of hits.entries()) {
         if (target.health <= 0) break;
-        const healthBeforeHit = target.health;
-        target.health = Math.max(0, target.health - hit.damage);
-        alertEnemyFromDamage(target, healthBeforeHit - target.health, now);
-        addDamageNumber(target, healthBeforeHit - target.health, hit.color, firstRow + index);
+        applyEnemyDamage(target,hit.damage,now,player,hit.color,firstRow+index);
       }
       if (target.health === 0) dropEnemyItem(target, now);
       target.flashUntil = now + 120;
@@ -2197,7 +2270,7 @@ function playerOverDrop(drop) {
 
 function collectGroundDrop(drop, now) {
   const index = floor.drops.indexOf(drop);
-  if (index < 0 || player.finished || player.health <= 0 ||
+  if (index < 0 || player.finished || !actorAlive(player) ||
       !playerOverDrop(drop) || dropPose(drop, now).airborne) return false;
   // Keep the same item instance on the floor unless the bag accepts it.
   if (!inventoryView.addItem(drop.item)) return false;
@@ -2214,10 +2287,9 @@ function collectPlayerTileDrops(now) {
 }
 
 function updatePlayerOrder(now, dt) {
-  if (!playerOrder || !gameHasFocus() || levelUpDialog.open ||
-      player.finished || abilities.isAiming() || abilities.isPicking()) return;
+  if (!playerOrder || levelUpDialog.open || player.finished) return;
   const order = playerOrder;
-  if ((order.type === "attack" && (!order.target.health || !floor.enemies.includes(order.target))) ||
+  if ((order.type === "attack" && (!isHostileTarget(order.target,now) || !floor.enemies.includes(order.target))) ||
       (order.type === "chest" && (order.target.opened || !(floor.chests || []).includes(order.target))) ||
       (order.type === "pickup" && !floor.drops.includes(order.target))) { clearPlayerOrder(); return; }
   // Loot is collected in its cell, including when its landing point hugs a wall.
@@ -2280,7 +2352,7 @@ function enemyAt(point) {
   return [...floor.enemies].sort((a, b) => b.y - a.y).find(target => {
     const scale = target.visualScale || 1;
     const height = (enemyArtData[target.type]?.height ?? 25) * scale;
-    return target.health > 0 && Math.abs(point.x - target.x) <= Math.max(10 * scale, height * .55) &&
+    return isHostileTarget(target,gameTime) && Math.abs(point.x - target.x) <= Math.max(10 * scale, height * .55) &&
       point.y >= target.y - height && point.y <= target.y + 3 * scale;
   });
 }
@@ -2310,7 +2382,7 @@ canvas.addEventListener("click", event => {
     return;
   }
   const enemy = enemyAt(point);
-  // The active double-cut sequence owns its attack input until both animations
+  // The active double/triple sequence owns its attack input until all animations
   // finish. Movement orders can still be issued during that sequence.
   if (enemy && gameTime < doubleAnimationUntil) return;
   abilities.cancel();
@@ -2344,6 +2416,14 @@ function drawInventoryFigure() {
 }
 
 function updateSimulation(now, dt) {
+  expireDamageNumbers(now);
+  if (!player.finished) {
+    tickCharacterPassives(player, now);
+    if (!actorAlive(player)) { showHealth(); finishRun(); return; }
+    abilities.prepare();if(player.finished)return;
+    tickAlchemistPoison(now);
+    if (levelUpDialog.open) return;
+  }
   if (!player.finished) {
     const { x, y } = player;
     updatePlayerOrder(now, dt);
@@ -2358,11 +2438,20 @@ function updateSimulation(now, dt) {
   if (swing) {
     if (!swing.ability) checkSwordHit(now);
     if (levelUpDialog.open) return;
-    if (swing.ability && now - swing.started >= doubleCutDelayMs && now < doubleUntil) { swing.started = now; swing.hit = true; }
-    if (now - swing.started >= swingDuration) swing = null;
+    if (swing.ability && swing.cuts===3) {
+      const cut=Math.min(2,Math.floor((now-swing.sequenceStarted)/doubleCutDelayMs));
+      swing.started=swing.sequenceStarted+cut*doubleCutDelayMs;
+      // Preserve the first two strokes; give the added stroke its recovery so
+      // the complete evolved animation lasts exactly 150% of the normal one.
+      swing.duration=cut===2?doubleAnimationUntil-swing.started:swingDuration;
+      if(now>=doubleAnimationUntil)swing=null;
+    } else {
+      if (swing.ability && now - swing.started >= doubleCutDelayMs && now < doubleUntil) { swing.started = now; swing.hit = true; }
+      if (now - swing.started >= swingDuration) swing = null;
+    }
   }
   abilities.tick(Math.min(dt, 0.05));
-  if (levelUpDialog.open) return;
+  if (levelUpDialog.open || player.finished) return;
   for (const enemy of floor.enemies) {
     updateEnemy(enemy, now, dt);
     if (levelUpDialog.open) return;
@@ -2376,15 +2465,68 @@ function updateSimulation(now, dt) {
   }
 }
 
-function frame(timestamp) {
-  if (game.hidden) return;
-  const paused = levelUpDialog.open || !gameHasFocus();
-  const dt = paused || previous === null ? 0 : (timestamp - previous) / 1000;
-  previous = paused ? null : timestamp;
-  if (!paused) {
-    gameTime += dt * 1000;
-    updateSimulation(gameTime, dt);
+function advanceGameClock(timestamp) {
+  if (!Number.isFinite(timestamp) || game.hidden || !player || player.finished) return;
+  if (levelUpDialog.open) { previous = null;simulationDebtMs = 0;return; }
+  if (previous === null) {
+    previous = timestamp;
+    updateSimulation(gameTime,0);
+    return;
   }
+  // RAF and the background timer share a monotonic time base. Stale queued
+  // callbacks cannot rewind time or count an interval twice.
+  if (timestamp > previous) { simulationDebtMs += timestamp-previous;previous = timestamp; }
+  for (let count=0;count<gameClockRules.maxSteps && simulationDebtMs>1e-7;count++) {
+    if (game.hidden || player.finished || levelUpDialog.open) break;
+    const step = Math.min(gameClockRules.stepMs,simulationDebtMs);
+    simulationDebtMs = Math.max(0,simulationDebtMs-step);
+    gameTime += step;
+    updateSimulation(gameTime,step/1000);
+  }
+  if (levelUpDialog.open) { previous = null;simulationDebtMs = 0; }
+  if (player.finished || game.hidden) simulationDebtMs = 0;
+}
+
+function scheduleRenderFrame() {
+  if (renderFrameId !== null || game.hidden || document.hidden) return;
+  const generation = clockGeneration;
+  renderFrameId = requestAnimationFrame(timestamp => {
+    if (generation !== clockGeneration) return;
+    renderFrameId = null;frame(timestamp);
+  });
+}
+
+function scheduleBackgroundTick() {
+  const needed = player && !player.finished && !game.hidden && !levelUpDialog.open &&
+    (!gameHasFocus() || simulationDebtMs>1e-7);
+  if (!needed) {
+    if (backgroundTimerId !== null) window.clearTimeout(backgroundTimerId);
+    backgroundTimerId = null;return;
+  }
+  if (backgroundTimerId !== null) return;
+  if (previous === null) previous = performance.now();
+  const generation = clockGeneration;
+  backgroundTimerId = window.setTimeout(() => {
+    if (generation !== clockGeneration) return;
+    backgroundTimerId = null;
+    advanceGameClock(performance.now());
+    scheduleBackgroundTick();
+  },simulationDebtMs>1e-7 ? 0 : gameClockRules.backgroundIntervalMs);
+}
+
+function stopGameClock() {
+  clockGeneration++;
+  if (renderFrameId !== null) cancelAnimationFrame(renderFrameId);
+  if (backgroundTimerId !== null) window.clearTimeout(backgroundTimerId);
+  renderFrameId = backgroundTimerId = null;
+  previous = null;simulationDebtMs = 0;
+}
+
+function frame(timestamp) {
+  if (game.hidden || !player) return;
+  advanceGameClock(timestamp);
+  scheduleBackgroundTick();
+  if (document.hidden) return;
   const now = gameTime;
   showHealth();
   if (now >= feedbackUntil) gameFeedback.hidden = true;
@@ -2413,7 +2555,7 @@ function frame(timestamp) {
     y: player.y + Math.sin(lastDirection) * 40 });
   drawDamageNumbers(now);
   if (inventory.open) drawInventoryFigure();
-  if (!player.finished) requestAnimationFrame(frame);
+  if (!player.finished) scheduleRenderFrame();
 }
 
 function clearSwings() {
@@ -2429,8 +2571,18 @@ function showHealth() {
     const amount = Math.max(0, Math.min(maximum, current));
     bar.setAttribute("aria-valuemax", maximum);
     bar.setAttribute("aria-valuenow", amount);
-    fill.style.transform = `scaleX(${maximum > 0 ? amount / maximum : 0})`;
+    const resource = bar === healthDisplay ? "health" : "energy";
+    const pending = committedResource(player,resource);
+    const free = Math.max(0,amount-pending);
+    fill.style.transform = `scaleX(${maximum > 0 ? free / maximum : 0})`;
+    const debt = document.getElementById(`${resource}-debt`);
+    debt.style.left = `${maximum > 0 ? free / maximum * 100 : 0}%`;
+    debt.style.width = `${maximum > 0 ? pending / maximum * 100 : 0}%`;
+    bar.dataset.ghost = String(player.race === "ghost" && resource === "health");
+    bar.setAttribute("aria-valuetext", `${formatResource(free)} livre; ${formatResource(pending)} pendente`);
   }
+  const overlife = document.getElementById("health-overlife");
+  overlife.style.width = `${player.maxHealth > 0 ? (player.overlife || 0) / player.maxHealth * 100 : 0}%`;
   showExperience();
 }
 
@@ -2529,7 +2681,7 @@ function drawMinimap() {
 
 function showCharacterSheet() {
   for (const field of inventory.querySelectorAll("[data-stat]")) {
-    const value = player[field.dataset.stat];
+    const value = resistanceKeys.includes(field.dataset.stat) ? effectiveResistance(player, field.dataset.stat) : player[field.dataset.stat];
     field.textContent = field.dataset.stat === "energy" ? formatResource(player.maxEnergy)
       : field.dataset.stat === "xp" ? `${formatResource(player.xp)}/${experiencePerLevel}`
       : typeof value === "number" ? formatResource(value) : value;
@@ -2559,6 +2711,8 @@ function finishRun() {
   runStats.titleReward ??= titleProgress.completeRun(result);
   titleView.showReward(runStats.titleReward);
   player.finished = true;
+  simulationDebtMs = 0;
+  scheduleBackgroundTick();
   levelUpPending = 0;
   resetLevelUpChoice();
   if (levelUpDialog.open) levelUpDialog.close();
@@ -2600,6 +2754,7 @@ inventoryButton.addEventListener("click", toggleInventory);
 document.addEventListener("pointerdown", event => {
   ignoreWorldClick = false;
   if (inventory.open && event.isPrimary && event.button === 0 && !inventory.contains(event.target) &&
+      !inventoryView.containsOverlayTarget(event.target) &&
       !inventoryButton.contains(event.target)) {
     ignoreWorldClick = event.target === canvas;
     inventory.close();
@@ -2617,7 +2772,7 @@ window.addEventListener("keydown", event => {
     if (!event.repeat) toggleInventory();
     return;
   }
-  const skillKey = /^(?:Digit|Numpad)([1-5])$/.exec(event.code);
+  const skillKey = /^(?:Digit|Numpad)([1-6])$/.exec(event.code);
   if (skillKey) {
     if (inventory.open) return;
     event.preventDefault(); if (!event.repeat) abilities.activate(Number(skillKey[1]) - 1);
@@ -2641,14 +2796,16 @@ window.addEventListener("keydown", event => {
 });
 window.addEventListener("blur", () => {
   gameWindowFocused = false;
-  abilities.cancel(); clearPlayerOrder(); clearSwings(); playerMoved = false; stride = 0; previous = null;
+  scheduleBackgroundTick();
 });
-window.addEventListener("focus", () => { gameWindowFocused = true; previous = null; });
+window.addEventListener("focus", () => {
+  gameWindowFocused = true;advanceGameClock(performance.now());
+  scheduleBackgroundTick();scheduleRenderFrame();
+});
 document.addEventListener("visibilitychange", () => {
-  previous = null;
-  if (document.hidden) {
-    abilities.cancel(); clearPlayerOrder(); clearSwings(); playerMoved = false; stride = 0;
-  } else gameWindowFocused = document.hasFocus?.() ?? gameWindowFocused;
+  if (!document.hidden) gameWindowFocused = document.hasFocus?.() ?? gameWindowFocused;
+  advanceGameClock(performance.now());
+  scheduleBackgroundTick();scheduleRenderFrame();
 });
 function enterFloor(number) {
   abilities.clearFloor(); mousePoint = null; doubleUntil = 0;
@@ -2666,12 +2823,12 @@ function enterFloor(number) {
   clearPlayerOrder();
   clearSwings();
   stride = 0;
-  previous = null;
   updateCamera();
   drawMinimap();
 }
 
 function startRun() {
+  stopGameClock();
   titleView.hideTooltip();
   levelUpPending = 0;
   runStats.maxDepth = 1;
@@ -2692,11 +2849,13 @@ function startRun() {
     race: race.value, characterClass: characterClass.value,
     titleId,
     ...initialCharacterStats(race.value, characterClass.value, titleId),
-    equipmentBonuses: emptyEquipmentBonuses(),
+    equipmentBonuses: emptyEquipmentBonuses(), resourceDebt: [], overlife: 0, snowReadyAt: 3000, overload: 0,
+    skillTestMode: !!document.getElementById("skill-test-mode").checked,
     finished: false, level: 1, xp: 0, manaPearls: 0,
     spells: initialFixedAbilities(race.value, characterClass.value)
       .map(id => abilityCatalog.find(skill => skill.id === id).name)
   };
+  inventoryView.setExtraAccessory(player.race === "goblin");
   inventoryView.reset();
   gameTime = 0;
   basicAttackReadyAt = 0;
@@ -2711,10 +2870,11 @@ function startRun() {
   showHealth();
   end.hidden = true;
   canvas.focus();
-  requestAnimationFrame(frame);
+  scheduleRenderFrame();scheduleBackgroundTick();
 }
 
 function showMenu() {
+  stopGameClock();
   titleView.hideTooltip();
   abilities.cancel();
   levelUpPending = 0;
@@ -2730,6 +2890,7 @@ function showMenu() {
 }
 
 play.addEventListener("click", () => {
+  document.getElementById("skill-test-mode").checked=false;
   randomizeCharacter();
   menu.hidden = true;
   characterCreate.hidden = false;

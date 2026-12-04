@@ -1,0 +1,140 @@
+[
+  {
+    "job": "elementalist",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/elementalist-0.png",
+        "bounds": {
+          "left": 172,
+          "top": 28,
+          "width": 976,
+          "height": 1134
+        },
+        "scale": 0.20811287477954143,
+        "left": 46,
+        "top": 28,
+        "width": 203,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/elementalist-1.png",
+        "bounds": {
+          "left": 244,
+          "top": 24,
+          "width": 668,
+          "height": 1118
+        },
+        "scale": 0.2075134168157424,
+        "left": 69,
+        "top": 32,
+        "width": 139,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/elementalist-2.png",
+        "bounds": {
+          "left": 258,
+          "top": 23,
+          "width": 602,
+          "height": 1262
+        },
+        "scale": 0.18541996830427893,
+        "left": 96,
+        "top": 30,
+        "width": 112,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/elementalist-3.png",
+        "bounds": {
+          "left": 229,
+          "top": 28,
+          "width": 909,
+          "height": 1134
+        },
+        "scale": 0.20987654320987653,
+        "left": 65,
+        "top": 26,
+        "width": 191,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/elementalist-4.png",
+        "bounds": {
+          "left": 326,
+          "top": 10,
+          "width": 844,
+          "height": 992
+        },
+        "scale": 0.23790322580645162,
+        "left": 58,
+        "top": 28,
+        "width": 201,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/elementalist-5.png",
+        "bounds": {
+          "left": 231,
+          "top": 33,
+          "width": 722,
+          "height": 1112
+        },
+        "scale": 0.20863309352517986,
+        "left": 58,
+        "top": 32,
+        "width": 151,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/elementalist-6.png",
+        "bounds": {
+          "left": 286,
+          "top": 4,
+          "width": 622,
+          "height": 1162
+        },
+        "scale": 0.20137693631669534,
+        "left": 85,
+        "top": 30,
+        "width": 125,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/elementalist-7.png",
+        "bounds": {
+          "left": 246,
+          "top": 28,
+          "width": 845,
+          "height": 1133
+        },
+        "scale": 0.21006178287731686,
+        "left": 52,
+        "top": 26,
+        "width": 178,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

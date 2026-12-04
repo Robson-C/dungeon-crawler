@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "description": "Clean originals matching the existing HUD icons; catalog derivatives only, no UI mockup crops.",
+  "entries": [
+    {
+      "id": "double",
+      "source": "assets/catalog/skills/sources/double.png",
+      "sourceSha256": "b42199fda846f784ccb0eba55efdf4fdda0f38e30e12e8defa7cf99bc3ec6ae0",
+      "output": "assets/catalog/skills/double.webp",
+      "hud": "assets/abilities/double.webp",
+      "hudSha256": "cf688a13c3c2c99ed79a31f09f69e9d1e234b25f45784b0c4d0f44172b458aa5",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-c511d125-393a-4236-92d3-97a587e2faa0.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "hook",
+      "source": "assets/catalog/skills/sources/hook.png",
+      "sourceSha256": "49d13a16c0180a68ab3ff5e077b4d9ab23628a3fddec0b3ff0332f8d5a234204",
+      "output": "assets/catalog/skills/hook.webp",
+      "hud": "assets/abilities/hook.webp",
+      "hudSha256": "0060a018bf39c80660e9664b3f06bcd35c5c9a19fc90393bcb62534b92493fd0",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-bdba7efe-6def-4ae1-aa8f-dbd52c85909c.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "circle",
+      "source": "assets/catalog/skills/sources/circle.png",
+      "sourceSha256": "e78c10ccd61539ae263ce711367cc80893dc0d8fe813d136fa49de4a062decd9",
+      "output": "assets/catalog/skills/circle.webp",
+      "hud": "assets/abilities/circle.webp",
+      "hudSha256": "85336f03c84b70175ff9d21b92f24d24ef54f85e3ed827c89282e1a7ea1c0b39",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5d6b8225-719e-45c4-ac3e-c12b5dcac8c1.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "iron",
+      "source": "assets/catalog/skills/sources/iron.png",
+      "sourceSha256": "3621f90663036f947714b5105d0f1dec0e034fb93ea33752b07620237fe988b0",
+      "output": "assets/catalog/skills/iron.webp",
+      "hud": "assets/abilities/iron.webp",
+      "hudSha256": "f33efeadab42da7270dd2a282d337b85aa7f7cfde19694f05fabaeae2b73b876",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-003f78f4-d6bf-460d-9450-168fc47f5a41.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "fire",
+      "source": "assets/catalog/skills/sources/fire.png",
+      "sourceSha256": "0ec2042f4768b1f8e1e40a175900ab6859a7ab45b0f54a161ed348a4176caa06",
+      "output": "assets/catalog/skills/fire.webp",
+      "hud": "assets/abilities/fire.webp",
+      "hudSha256": "14862cbc4e0c745936c5eba460765dcdf346367568d00b8672921cf1405da86e",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-113582a5-1114-478a-bcc7-5c41f97bc871.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "poison",
+      "source": "assets/catalog/skills/sources/poison.png",
+      "sourceSha256": "5e8b2756d3cd833e62bbf09a233519aea3102dc2a0e704b94ee5ed10febcfc76",
+      "output": "assets/catalog/skills/poison.webp",
+      "hud": "assets/abilities/poison.webp",
+      "hudSha256": "f78668e2771c1042ec5af41fe3e202e59be8386de23df2f2e3523b7f5382a893",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-ab3e479d-bb20-4b0e-a2f5-6ee93cbb3294.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "ice",
+      "source": "assets/catalog/skills/sources/ice.png",
+      "sourceSha256": "acb0d8709a7cd86cc5d15bd9fc43c764994eb6a8e55db66f599f891e09186b20",
+      "output": "assets/catalog/skills/ice.webp",
+      "hud": "assets/abilities/ice.webp",
+      "hudSha256": "91c958210a0c09e3a640bdffa91daac272b512d89073bfba400b8e9664c5d2de",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-0f3cadb1-4992-465a-9609-1f21845dcecb.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "chain",
+      "source": "assets/catalog/skills/sources/chain.png",
+      "sourceSha256": "e10cb56d3e9ef092c9dbee7ab7728189d385e45bfcf23a7269d0ad046978d45e",
+      "output": "assets/catalog/skills/chain.webp",
+      "hud": "assets/abilities/chain.webp",
+      "hudSha256": "4af1429f44882707dbb8a3fc66845ae6a365b525201d0c107434092762bc2628",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-596282fe-d4fc-4b1d-b1d8-75cceb1df87d.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "orbs",
+      "source": "assets/catalog/skills/sources/orbs.png",
+      "sourceSha256": "24f6866ffe92aaf170787417de654b81c2e47e88cc4d6c5cbb30d0994a223adc",
+      "output": "assets/catalog/skills/orbs.webp",
+      "hud": "assets/abilities/orbs.webp",
+      "hudSha256": "810072b424884fe6733083f3e8242d88a0fd9d7ee169829f683267b7ec8a3b55",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-9cbc091c-7d19-4915-86f2-f0a99e15a045.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "decoy",
+      "source": "assets/catalog/skills/sources/decoy.png",
+      "sourceSha256": "803a01b736651c5a5119ff23ee901b398a77e6eadc28863c9db844f0d3f39a16",
+      "output": "assets/catalog/skills/decoy.webp",
+      "hud": "assets/abilities/decoy.webp",
+      "hudSha256": "59843e18de74cfe9e88367eaa2fcac91ae86bbca5337a77b003f232a13f9b38c",
+      "original": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-8d7e4914-6596-4eac-b01c-79c119a52ad9.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    },
+    {
+      "id": "heal",
+      "source": "assets/catalog/skills/sources/heal.png",
+      "sourceSha256": "4f85d5e0e97cba84dc2a44af25cf9264d7e50cf03f563481ea902d44cf5b7174",
+      "output": "assets/catalog/skills/heal.webp",
+      "hud": "assets/abilities/heal.webp",
+      "hudSha256": "df4adb6db034db03e163f8a3718cefd258ce6eae430917004f5e4367e7392c7b",
+      "original": "assets/catalog/skill-heal.png",
+      "approvedIdentity": "Existing gameplay icon; original/HUD comparison inspected 04/12/2026"
+    }
+  ]
+}

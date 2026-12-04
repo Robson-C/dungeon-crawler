@@ -1,0 +1,278 @@
+[
+  {
+    "job": "adventurer",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/adventurer-0.png",
+        "bounds": {
+          "left": 196,
+          "top": 31,
+          "width": 947,
+          "height": 1132
+        },
+        "scale": 0.20848056537102475,
+        "left": 51,
+        "top": 28,
+        "width": 197,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/adventurer-1.png",
+        "bounds": {
+          "left": 199,
+          "top": 29,
+          "width": 712,
+          "height": 1109
+        },
+        "scale": 0.20919747520288548,
+        "left": 58,
+        "top": 32,
+        "width": 149,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/adventurer-2.png",
+        "bounds": {
+          "left": 112,
+          "top": 29,
+          "width": 759,
+          "height": 1246
+        },
+        "scale": 0.18780096308186195,
+        "left": 66,
+        "top": 30,
+        "width": 143,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/adventurer-3.png",
+        "bounds": {
+          "left": 183,
+          "top": 37,
+          "width": 947,
+          "height": 1123
+        },
+        "scale": 0.21193232413178986,
+        "left": 54,
+        "top": 26,
+        "width": 201,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/adventurer-4.png",
+        "bounds": {
+          "left": 343,
+          "top": 12,
+          "width": 846,
+          "height": 990
+        },
+        "scale": 0.2383838383838384,
+        "left": 58,
+        "top": 28,
+        "width": 202,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/adventurer-5.png",
+        "bounds": {
+          "left": 239,
+          "top": 37,
+          "width": 714,
+          "height": 1106
+        },
+        "scale": 0.20976491862567812,
+        "left": 59,
+        "top": 32,
+        "width": 150,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/adventurer-6.png",
+        "bounds": {
+          "left": 206,
+          "top": 12,
+          "width": 698,
+          "height": 1153
+        },
+        "scale": 0.20294882914137033,
+        "left": 68,
+        "top": 30,
+        "width": 142,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/adventurer-7.png",
+        "bounds": {
+          "left": 240,
+          "top": 30,
+          "width": 856,
+          "height": 1129
+        },
+        "scale": 0.2108060230292294,
+        "left": 52,
+        "top": 26,
+        "width": 180,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  },
+  {
+    "job": "guardian",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/guardian-0.png",
+        "bounds": {
+          "left": 192,
+          "top": 25,
+          "width": 952,
+          "height": 1132
+        },
+        "scale": 0.20848056537102475,
+        "left": 50,
+        "top": 28,
+        "width": 198,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/guardian-1.png",
+        "bounds": {
+          "left": 196,
+          "top": 21,
+          "width": 717,
+          "height": 1116
+        },
+        "scale": 0.2078853046594982,
+        "left": 58,
+        "top": 32,
+        "width": 149,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/guardian-2.png",
+        "bounds": {
+          "left": 104,
+          "top": 23,
+          "width": 759,
+          "height": 1253
+        },
+        "scale": 0.18675179569034317,
+        "left": 65,
+        "top": 30,
+        "width": 142,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/guardian-3.png",
+        "bounds": {
+          "left": 174,
+          "top": 29,
+          "width": 970,
+          "height": 1133
+        },
+        "scale": 0.21006178287731686,
+        "left": 53,
+        "top": 26,
+        "width": 204,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/guardian-4.png",
+        "bounds": {
+          "left": 341,
+          "top": 13,
+          "width": 854,
+          "height": 991
+        },
+        "scale": 0.23814328960645811,
+        "left": 60,
+        "top": 28,
+        "width": 203,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/guardian-5.png",
+        "bounds": {
+          "left": 236,
+          "top": 35,
+          "width": 715,
+          "height": 1108
+        },
+        "scale": 0.20938628158844766,
+        "left": 59,
+        "top": 32,
+        "width": 150,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/guardian-6.png",
+        "bounds": {
+          "left": 207,
+          "top": 8,
+          "width": 698,
+          "height": 1159
+        },
+        "scale": 0.20189818809318377,
+        "left": 69,
+        "top": 30,
+        "width": 141,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/guardian-7.png",
+        "bounds": {
+          "left": 231,
+          "top": 26,
+          "width": 865,
+          "height": 1138
+        },
+        "scale": 0.20913884007029876,
+        "left": 50,
+        "top": 26,
+        "width": 181,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

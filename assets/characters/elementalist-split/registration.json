@@ -1,0 +1,72 @@
+{
+  "class": "human-elementalist",
+  "concept": "B — Casaco dividido",
+  "cell": [
+    320,
+    288
+  ],
+  "sheet": "human-elementalist.webp",
+  "rows": [
+    "east",
+    "south",
+    "north",
+    "southeast",
+    "northeast"
+  ],
+  "columns": [
+    "idle",
+    "run contact",
+    "run passing",
+    "run opposite contact",
+    "run opposite passing",
+    "attack windup",
+    "attack contact",
+    "attack follow-through",
+    "recovery"
+  ],
+  "lateralSheet": "elementalist.webp",
+  "lateralFrames": 8,
+  "strideCycle": 36,
+  "lateralStridePerFrame": 4.5,
+  "otherStridePerFrame": 9,
+  "worldScale": 0.08898305084745763,
+  "baseline": 264,
+  "lateralGrips": [
+    [
+      184,
+      140
+    ],
+    [
+      183,
+      140
+    ],
+    [
+      181,
+      140
+    ],
+    [
+      168,
+      147
+    ],
+    [
+      184,
+      148
+    ],
+    [
+      181,
+      151
+    ],
+    [
+      172,
+      142
+    ],
+    [
+      174,
+      144
+    ]
+  ],
+  "weaponHandling": "Separate equipped image with unchanged size; full body and weapon mirrored together for western views.",
+  "artPreparation": "Whole-figure crop, uniform scale and registration only. No limb manipulation.",
+  "scope": "Only human-elementalist. All other appearances/mechanics preserved by pre-task pixel references and protected hashes.",
+  "visualReview": "Registration boards E/S/N/SE/NE and eight lateral drawings inspected, actual renderer contact sheet and HUD portrait inspected. Naturalness still subject to player evaluation; no native browser available."
+}

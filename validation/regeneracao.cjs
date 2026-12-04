@@ -3,6 +3,7 @@ const {setup} = require("./harness.cjs");
 
 async function main() {
   const {run,elements,window,inventory,stats, equipAbility} = await setup();
+  run("drawRoom=()=>{};drawMinimap=()=>{}");
   const near=(value,expected,message)=>assert(Math.abs(value-expected)<1e-8,message||`${value} expected ${expected}`);
   const hp=(vigor,seconds=0.5,max=100)=>max*.05*(Math.min(100,Math.max(0,vigor))/100)**.2*seconds;
   function fresh(vigor=10,vontade=10) {
@@ -12,27 +13,27 @@ async function main() {
   }
   fresh();
   run("regenerateResources(499)");near(run("player.health"),20);near(run("player.energy"),30);
-  run("regenerateResources(1)");near(run("player.health"),20+hp(10));near(run("player.energy"),31);
-  run("regenerateResources(500)");near(run("player.health"),20+hp(10,1));near(run("player.energy"),32);
-  run("regenerateResources(9000)");near(run("player.health"),20+hp(10,10));near(run("player.energy"),50);
+  run("regenerateResources(1)");near(run("player.health"),20+hp(10));near(run("player.energy"),30+hp(10));
+  run("regenerateResources(500)");near(run("player.health"),20+hp(10,1));near(run("player.energy"),30+hp(10,1));
+  run("regenerateResources(9000)");near(run("player.health"),20+hp(10,10));near(run("player.energy"),30+hp(10,10));
   near(run("regenerationElapsedMs"),0);
   for(const [vigor,vontade] of [[15,5],[0,0],[7.5,12.5],[-10,-10]]) {
     fresh(vigor,vontade);run("regenerateResources(10000)");
-    near(run("player.health"),20+hp(vigor,10));near(run("player.energy"),30+Math.max(0,vontade)*2);
+    near(run("player.health"),20+hp(vigor,10));near(run("player.energy"),30+hp(vontade,10));
   }
   // Results depend on elapsed time, not FPS, and preserve a partial tick.
   for(const step of [10,20,50,100,250,500,1000]) {
     fresh(15,5);for(let time=0;time<10000;time+=step)run(`regenerateResources(${step})`);
-    near(run("player.health"),20+hp(15,10));near(run("player.energy"),40);
+    near(run("player.health"),20+hp(15,10));near(run("player.energy"),30+hp(5,10));
   }
   fresh();run("regenerateResources(1250)");near(run("player.health"),20+hp(10,1));near(run("regenerationElapsedMs"),250);
   run("player.stamina=20;player.willpower=5;regenerateResources(250)");
-  near(run("player.health"),20+hp(10,1)+hp(20));near(run("player.energy"),32.5);
+  near(run("player.health"),20+hp(10,1)+hp(20));near(run("player.energy"),30+hp(10,1)+hp(5));
   fresh();run("player.health=99.9;player.energy=99.8;regenerateResources(10000)");
   near(run("player.health"),100);near(run("player.energy"),100);
   // A full bar doesn't accumulate extra healing that can be withdrawn later.
   run("player.health=90;player.energy=80;regenerateResources(499)");near(run("player.health"),90);
-  run("regenerateResources(1)");near(run("player.health"),90+hp(10));near(run("player.energy"),81);
+  run("regenerateResources(1)");near(run("player.health"),90+hp(10));near(run("player.energy"),80+hp(10));
   fresh();run("player.finished=true;regenerateResources(10000)");near(run("player.health"),20);near(run("player.energy"),30);
   fresh();run("player.health=0;regenerateResources(10000)");near(run("player.health"),0);near(run("player.energy"),30);
   fresh();run("game.hidden=true;regenerateResources(10000)");near(run("player.health"),20);
@@ -44,32 +45,32 @@ async function main() {
   near(Number(elements.get("health-fill").style.transform.slice(7,-1)),(20+hp(15))/100);
   assert.equal(elements.get("inventory-health").textContent,"100");
   assert.equal(elements.get("energy").textContent,"");
-  assert.equal(elements.get("energy").getAttribute("aria-valuenow"),"30.5");
-  assert.equal(elements.get("energy-fill").style.transform,"scaleX(0.305)");
+  near(Number(elements.get("energy").getAttribute("aria-valuenow")),30+hp(5));
+  assert.equal(elements.get("energy-fill").style.transform,`scaleX(${(30+hp(5))/100})`);
   assert.equal(stats.find(field=>field.dataset.stat==="energy").textContent,"100");
   inventory.close();
   // Test real frame timing and a skill expenditure followed by regeneration.
   fresh();run("frame(0);frame(250)");near(run("player.energy"),30);
-  run("frame(500)");near(run("player.energy"),31);
-  equipAbility("iron");run("abilities.assign(0,'iron')");window.dispatch("keydown",{code:"Digit1"});near(run("player.energy"),16);
-  run("frame(1000)");near(run("player.energy"),17);
+  run("frame(500)");near(run("player.energy"),30+hp(10));
+  equipAbility("iron");run("abilities.assign(0,'iron')");window.dispatch("keydown",{code:"Digit1"});near(run("player.energy"),15+hp(10));
+  run("frame(1000)");near(run("player.energy"),15+hp(10,1));
   // The imported regeneration and Principal's aim energy guard work together.
   fresh(10,10);inventory.close();
   equipAbility("double");run("player.energy=11;abilities.assign(0,'double')");
   window.dispatch("keydown",{code:"Digit1"});assert(!run("abilities.isAiming()"));
   run("regenerateResources(499)");window.dispatch("keydown",{code:"Digit1"});
   assert(!run("abilities.isAiming()"));near(run("player.energy"),11);
-  run("regenerateResources(1)");near(run("player.energy"),12);
+  run("regenerateResources(1)");near(run("player.energy"),11+hp(10));
   window.dispatch("keydown",{code:"Digit1"});assert(run("abilities.isAiming()"));
-  assert.equal(run("abilities.confirm({x:200,y:150})"),true);near(run("player.energy"),0);
+  assert.equal(run("abilities.confirm({x:200,y:150})"),true);near(run("player.energy"),hp(10)-1);
   assert.equal(elements.get("energy").textContent,"");
-  assert.equal(elements.get("energy-fill").style.transform,"scaleX(0)");
+  near(Number(elements.get("energy-fill").style.transform.slice(7,-1)),(hp(10)-1)/100);
   // Changing floor doesn't restart a partially elapsed tick.
   fresh();run("regenerateResources(300);enterFloor(2);floor.enemies=[];regenerateResources(200)");near(run("player.health"),20+hp(10));
-  // Focus loss does not award off-screen wall-clock catch-up.
-  fresh();run("frame(0);frame(300)");window.dispatch("blur");run("frame(301);frame(90000)");near(run("player.health"),20);
-  window.dispatch("focus");run("frame(90001)");near(run("player.health"),20);
-  run("frame(90201)");near(run("player.health"),20+hp(10));
+  // Focus loss keeps the simulation and fractional PC running.
+  fresh();run("frame(0);frame(300)");window.dispatch("blur");run("frame(301);frame(1000)");near(run("player.health"),20+2*hp(10));
+  window.dispatch("focus");run("frame(1000)");near(run("player.health"),20+2*hp(10));
+  run("frame(1500)");near(run("player.health"),20+3*hp(10));
   // New run clears the remainder and starts with the selected full resources.
   fresh();run("regenerateResources(499);startRun();floor.enemies=[];");near(run("regenerationElapsedMs"),0);
   near(run("player.health"),run("player.maxHealth"));near(run("player.energy"),run("player.maxEnergy"));

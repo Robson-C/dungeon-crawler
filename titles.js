@@ -22,11 +22,11 @@ const titleCatalog = freezeTitleData([
   { id: "caca-ratos", name: "Caça-ratos", group: "initial-family", description: "+30% de dano contra a família Rato.", effects: { familyDamage: { rat: .3 } } },
   { id: "racha-cascos", name: "Racha-cascos", group: "initial-family", description: "+30% de dano contra a família Carapaça.", effects: { familyDamage: { beetle: .3 } } },
   { id: "dissolve-gosmas", name: "Dissolve-gosmas", group: "initial-family", description: "+30% de dano contra a família Gosma.", effects: { familyDamage: { slime: .3 } } },
-  { id: "exorcista", name: "Exorcista", group: "initial-family", description: "+30% de dano contra a família Armadura possuída.", effects: { familyDamage: { armor: .3 } } },
+  { id: "exorcista", name: "Exorcista", group: "initial-family", description: "+30% de dano contra a família Armadura Assombrada.", effects: { familyDamage: { armor: .3 } } },
   { id: "braco-forte", name: "Braço forte", group: "initial", description: "+1 Força.", effects: { stats: { strength: 1 } } },
   { id: "tenaz", name: "Tenaz", group: "initial", description: "+1 Vigor.", effects: { stats: { stamina: 1 } } },
   { id: "resoluto", name: "Resoluto", group: "initial", description: "+1 Vontade.", effects: { stats: { willpower: 1 } } },
-  { id: "erudito", name: "Erudito", group: "initial", description: "+1 Intelecto.", effects: { stats: { intellect: 1 } } },
+  { id: "erudito", name: "Erudito", group: "initial", description: "+1 Poder.", effects: { stats: { power: 1 } } },
   { id: "reforcado", name: "Reforçado", group: "initial", description: "+2 Armadura.", effects: { stats: { armor: 2 } } },
 
   { id: "piromante", name: "Piromante", group: "intermediate", description: "+20% de dano de fogo.", effects: { elementDamage: { fire: .2 } } },
@@ -41,15 +41,15 @@ const titleCatalog = freezeTitleData([
   { id: "isolante", name: "Isolante", group: "intermediate", description: "+15 de resistência elétrica.", effects: { stats: { lightningResistance: 15 } } },
 
   { id: "berserker", name: "Berserker", group: "advanced", description: "+3 Força e −2 Armadura.", effects: { stats: { strength: 3, armor: -2 } } },
-  { id: "arquimago", name: "Arquimago", group: "advanced", description: "+3 Intelecto e −2 Força.", effects: { stats: { intellect: 3, strength: -2 } } },
+  { id: "arquimago", name: "Arquimago", group: "advanced", description: "+3 Poder e −2 Força.", effects: { stats: { power: 3, strength: -2 } } },
   { id: "colosso", name: "Colosso", group: "advanced", description: "+3 Vigor e −2 Vontade.", effects: { stats: { stamina: 3, willpower: -2 } } },
   { id: "oraculo", name: "Oráculo", group: "advanced", description: "+3 Vontade e −2 Vigor.", effects: { stats: { willpower: 3, stamina: -2 } } },
   { id: "bastiao", name: "Bastião", group: "advanced", description: "+5 Armadura e −2 Força.", effects: { stats: { armor: 5, strength: -2 } } },
   { id: "elemental", name: "Elemental", group: "advanced", description: "+10 nas resistências a fogo, gelo, veneno e elétrica.", effects: { stats: { fireResistance: 10, iceResistance: 10, poisonResistance: 10, lightningResistance: 10 } } },
   { id: "duelista", name: "Duelista", group: "advanced", description: "+15% de dano físico.", effects: { physicalDamage: .15 } },
   { id: "devastador", name: "Devastador", group: "advanced", description: "+10% em todo dano causado.", effects: { allDamage: .1 } },
-  { id: "sobrevivente", name: "Sobrevivente", group: "advanced", description: "+2 Vigor e +2 Vontade; −2 Força e −2 Intelecto.", effects: { stats: { stamina: 2, willpower: 2, strength: -2, intellect: -2 } } },
-  { id: "equilibrado", name: "Equilibrado", group: "advanced", description: "+1 Força, Vigor, Vontade e Intelecto.", effects: { stats: { strength: 1, stamina: 1, willpower: 1, intellect: 1 } } }
+  { id: "sobrevivente", name: "Sobrevivente", group: "advanced", description: "+2 Vigor e +2 Vontade; −2 Força e −2 Poder.", effects: { stats: { stamina: 2, willpower: 2, strength: -2, power: -2 } } },
+  { id: "equilibrado", name: "Equilibrado", group: "advanced", description: "+1 Força, Vigor, Vontade e Poder.", effects: { stats: { strength: 1, stamina: 1, willpower: 1, power: 1 } } }
 ].map(title => ({ available: true, ...title,
   unlock: title.unlock ?? { kind: "score", ...titleScoreBands.find(band => band.id === title.group) } })));
 

@@ -24,7 +24,7 @@ async function main() {
   assert.equal(run("titleProgress.getProfile().unlockedTitles.length"),30);
   assert(!run("selectHeroTitle('missao-01')"));assert(!run("selectHeroTitle('not-a-title')"));
 
-  const statKeys=["health","energy","maxHealth","maxEnergy","armor","strength","stamina","willpower","intellect","fireResistance","iceResistance","poisonResistance","lightningResistance"];
+  const statKeys=["health","energy","maxHealth","maxEnergy","armor","strength","stamina","willpower","power","fireResistance","iceResistance","poisonResistance","lightningResistance"];
   const titles=run("titleCatalog.filter(title=>title.available).map(title=>title.id)");
   let originChecks=0;
   for(const race of races.map(option=>option.value))for(const job of classes.map(option=>option.value))for(const title of titles) {
@@ -32,9 +32,11 @@ async function main() {
     const expected=run(`initialCharacterStats('${race}','${job}')`);
     for(const [stat,value]of Object.entries(modifiers))if(stat!=="maxHealth"&&stat!=="maxEnergy")expected[stat]+=value;
     const health=(modifiers.maxHealth??0)+(modifiers.stamina??0)*10,energy=(modifiers.maxEnergy??0)+(modifiers.willpower??0)*10;
-    expected.health+=health;expected.maxHealth+=health;expected.energy+=energy;expected.maxEnergy+=energy;
+    expected.armor+=(modifiers.stamina??0)/5;
+    if(race==='ghost'){expected.energy+=energy+health;expected.maxEnergy+=energy+health;}
+    else {expected.health+=health;expected.maxHealth+=health;expected.energy+=energy;expected.maxEnergy+=energy;}
     const actual=run(`initialCharacterStats('${race}','${job}','${title}')`);
-    for(const key of statKeys)assert.equal(actual[key],expected[key],`${race}/${job}/${title} ${key}`);
+    for(const key of statKeys)approx(actual[key],expected[key]);
     originChecks++;
   }
   function fresh(title=null) {
@@ -61,22 +63,23 @@ async function main() {
   run("enterFloor(2)");assert.equal(run("player.titleId"),"tenaz");assert.equal(run("player.maxHealth"),maximum);
 
   function damageFixture(title,type="skeleton",x=180) {
-    fresh(title);run(`Object.assign(player,{strength:20,intellect:10,energy:500,maxEnergy:500});
+    fresh(title);run(`Object.assign(player,{strength:20,power:10,energy:500,maxEnergy:500});
       floor.enemies=[{...enemySpawn,type:'${type}',x:${x},y:160,health:1000,maxHealth:1000,armor:3}];`);
   }
   function skillDamage(title,id,type="skeleton") {
-    damageFixture(title,type,id==="orbs"?179:id==="double"||id==="circle"?180:200);
+    damageFixture(title,type,id==="aura"?179:id==="double"||id==="circle"?180:200);
     equipAbility(id);inventory.close();
     run(`abilities.assign(0,'${id}');abilities.activate(0);if(abilities.isAiming())abilities.confirm({x:200,y:150})`);
     if(id==="double")run("gameTime=170;abilities.tick(.05)");
     if(id==="hook")for(let time=50;time<=600;time+=50)run(`gameTime=${time};abilities.tick(.05)`);
     if(id==="poison")run("gameTime=350;abilities.tick(.05);gameTime=1350;abilities.tick(.05)");
     if(id==="ice")run("abilities.breakIce(floor.enemies[0])");
-    if(id==="orbs")run("abilities.tick(0)");
+    if(id==="aura")run("gameTime=500;abilities.tick(0)");
+    if(id==="snowball")run("gameTime=1000;abilities.tick(1)");
     const damage=1000-run("floor.enemies[0].health");assert(damage>0,`${id} must cause real damage`);return damage;
   }
   let skillChecks=0;
-  for(const id of ["double","circle","hook","fire","poison","ice","chain","orbs"]) {
+  for(const id of ["double","circle","hook","fire","poison","ice","chain","aura","snowball","weakness"]) {
     const base=skillDamage(null,id);
     approx(skillDamage("quebra-ossos",id),base*1.3);approx(skillDamage("devastador",id),base*1.1);
     approx(skillDamage("duelista",id),base*(["double","circle","hook"].includes(id)?1.15:1));
@@ -88,19 +91,19 @@ async function main() {
   }
   function swordDamage(title,armor=5) {
     damageFixture(title,"skeleton",178);run(`floor.enemies[0].armor=${armor};
-      floor.enemies[0].fireResistance=50;player.equipmentBonuses.elementalDamage.fire={min:4,max:4};
+      floor.enemies[0].fireResistance=50;player.equipmentBonuses.elementalDamage.fire={min:4,max:4};player.equipmentBonuses.elementalSources=[{type:"fire",min:4,max:4}];
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150)`);
     return 1000-run("floor.enemies[0].health");
   }
   approx(swordDamage(null),20);approx(swordDamage("quebra-ossos"),26);
   approx(swordDamage("devastador"),22);approx(swordDamage("duelista"),22.7);approx(swordDamage("piromante"),20.4);
-  approx(swordDamage("duelista",100),21*30/130*1.15+2,"Armor mitigates the physical component before its title bonus");
-  approx(swordDamage("duelista",1000),3.15,"Minimum physical damage and fire remain separate before title bonuses");
+  approx(swordDamage("duelista",100),21*.25*1.15+2,"Armor mitigates the physical component before its title bonus");
+  approx(swordDamage("duelista",1000),21*.25*1.15+2,"Minimum physical damage and fire remain separate before title bonuses");
   damageFixture("quebra-ossos","skeleton",176);run(`Object.assign(player,{health:100,maxHealth:100,armor:10});
     Object.assign(floor.enemies[0],{state:'windup',remaining:0,direction:Math.PI,strength:18});updateEnemy(floor.enemies[0],0,.01)`);
   assert.equal(run("player.health"),86.5,"Outgoing title damage cannot multiply incoming attacks");
   run("finishRun()");assert(run("selectHeroTitle('reforcado')"));run("startRun()");assert.equal(run("player.titleId"),"reforcado");
-  assert.equal(run("player.armor"),12,"A new title replaces the prior choice instead of stacking");
+  assert.equal(run("player.armor"),13,"A new title replaces the prior choice instead of stacking");
   run("finishRun()");assert.equal(run("createTitleProgress().getProfile().selectedTitle"),"reforcado");
   console.log(JSON.stringify({result:"passed",originChecks,actualHeroTitles:30,skillChecks,
     cases:"Completed-only profile writes, one reward per actual death, locked/live selection guards, all origins × 30 titles, hero snapshots, equipment/levels/regeneration/floors, every damaging skill and weapon component, incoming damage preserved, title replacement and reload",

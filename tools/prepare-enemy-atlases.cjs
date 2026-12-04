@@ -3,11 +3,11 @@ const path = require("node:path");
 const sharp = require(require.resolve("sharp", {paths:[path.dirname(process.execPath)]}));
 const root = path.resolve(__dirname,"..");
 const families = [
-  ["skeleton","esqueleto-sem-cabeca","Esqueleto sem cabeça",21,"swipe"],
-  ["slime","gosma","Gosma",11,"body"],
-  ["rat","rato","Rato",12,"bite"],
-  ["beetle","carapaca","Carapaça",13,"ram"],
-  ["armor","armadura-possuida","Armadura possuída",24,"mace"]
+  ["skeleton","esqueleto-sem-cabeca","Esqueleto Decapitado",21,"swipe"],
+  ["slime","gosma","Slime Venenoso",11,"body"],
+  ["rat","rato","Rato Voraz",12,"bite"],
+  ["beetle","carapaca","Besouro Couraçado",13,"ram"],
+  ["armor","armadura-possuida","Armadura Assombrada",24,"mace"]
 ];
 
 async function main() {

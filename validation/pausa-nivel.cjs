@@ -8,7 +8,7 @@ async function main() {
     run("startRun()");inventory.close();
     run(`floor.tiles.fill(1);floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:160,y:160,health:70,maxHealth:100,energy:200,maxEnergy:200,
-        stamina:10,willpower:10,strength:12,intellect:10,armor:10,finished:false});
+        stamina:10,willpower:10,strength:12,power:10,armor:10,finished:false});
       floor.enemies=[{...enemySpawn,type:'skeleton',x:176,y:160,health:100,state:'recovery',remaining:1000},
         {...enemySpawn,type:'skeleton',x:230,y:160,health:100,state:'recovery',remaining:1000}];
       Math.random=()=>0;gameTime=0;previous=null;playerMoved=false;frame(0);`);
@@ -46,12 +46,12 @@ async function main() {
   spend("strength",1);assert(run("levelUpDialog.open"));
   assert.equal(elements.get("level-up-points").textContent,"1");
   const partial=capture();run("frame(90000)");assert.equal(capture(),partial);
-  spend("intellect",1);assert(!run("levelUpDialog.open"));
+  spend("power",1);assert(!run("levelUpDialog.open"));
   run("frame(120000)");assert.equal(run("gameTime"),100,"The first resumed frame does not count the pause");
   assert.equal(run("abilities.inspect().missiles[0].traveled"),0);
   run("frame(120050)");assert.equal(run("gameTime"),150);
   assert.equal(run("abilities.inspect().missiles[0].traveled"),11);
-  assert.equal(run("abilities.inspect().iron.end"),6100,"Timed effects retain their original simulation deadline");
+  assert.equal(run("abilities.inspect().iron.end"),4100,"Timed effects retain their original simulation deadline");
 
   // Six freely assignable points remain paused through the first five allocations.
   fresh();run("floor.enemies=[];gainExperience(experiencePerLevel*3)");
@@ -66,8 +66,9 @@ async function main() {
   // The kill that levels up resolves before another enemy's ready hit in that same frame.
   fresh();run(`player.xp=experiencePerLevel-1;player.health=20;player.armor=0;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
-      {...enemySpawn,x:144,y:160,health:100,strength:99,state:'windup',direction:0,remaining:.001}];`);
-  clickWorld(178,150);run("frame(0);frame(200)");
+      {...enemySpawn,x:144,y:160,health:100,strength:99,state:'recovery',direction:0,remaining:1000}];`);
+  // Put the blade at impact so both events are due in the same physics step.
+  clickWorld(178,150);run("frame(50);swing.started=-100;floor.enemies[1].state='windup';floor.enemies[1].remaining=.001;frame(100)");
   assert(run("levelUpDialog.open"));assert.equal(run("floor.enemies[0].health"),0);
   assert.equal(run("player.health"),20);assert.equal(run("floor.enemies[1].remaining"),.001);
   run("frame(60000)");assert.equal(run("player.health"),20);
@@ -80,7 +81,7 @@ async function main() {
     floor.enemies=[{...enemySpawn,x:190,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:176,y:160,health:1000,strength:99,state:'recovery',remaining:1000}];
     abilities.assign(0,'poison');abilities.activate(0);abilities.confirm({x:190,y:160});frame(350);
-    floor.enemies[1].state='windup';floor.enemies[1].remaining=.001;floor.enemies[1].direction=Math.PI;
+    floor.enemies[1].state='windup';floor.enemies[1].remaining=.451;floor.enemies[1].direction=Math.PI;
     frame(850);`);
   assert(run("levelUpDialog.open"));assert.equal(run("player.health"),70);
   assert.equal(run("floor.enemies[1].health"),997);
@@ -88,13 +89,13 @@ async function main() {
   spend();run("frame(90000)");assert.equal(run("floor.enemies[1].health"),997,"A frozen poison pulse cannot execute again on resume");
 
   // A level gained on the first cut preserves the scheduled second cut exactly once.
-  fresh();equipAbility("double");run(`player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
+  fresh();equipAbility("double");run(`player.power=12;player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:184,y:166,health:100,state:'recovery',remaining:1000}];
     abilities.assign(0,'double');abilities.activate(0);abilities.confirm({x:190,y:150});`);
   assert(run("levelUpDialog.open"));assert.equal(run("abilities.inspect().scheduled.length"),1);
   const secondHealth=run("floor.enemies[1].health");run("frame(30000)");assert.equal(run("floor.enemies[1].health"),secondHealth);
-  spend();run("frame(60000);frame(60169)");assert.equal(run("floor.enemies[1].health"),secondHealth);
+  spend("power");run("frame(60000);frame(60169)");assert.equal(run("floor.enemies[1].health"),secondHealth);
   run("frame(60170)");assert.equal(run("abilities.inspect().scheduled.length"),0);
   assert(Math.abs(run("floor.enemies[1].health")-(secondHealth-14))<1e-8);
   run("frame(60200)");assert(Math.abs(run("floor.enemies[1].health")-(secondHealth-14))<1e-8);

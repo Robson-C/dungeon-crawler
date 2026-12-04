@@ -3,9 +3,9 @@ const fs=require("node:fs"),path=require("node:path");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
 const types=[
-  ["ghost","Fantasma simples"],
-  ["ghost-sword","Fantasma com espada"],
-  ["ghost-knight","Cavaleiro espectral"]
+  ["ghost","Alma Penada"],
+  ["ghost-sword","Espectro Duelista"],
+  ["ghost-knight","Cavaleiro Espectral"]
 ];
 
 async function main(){

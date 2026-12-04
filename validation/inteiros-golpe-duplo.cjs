@@ -12,7 +12,7 @@ async function main(){
     run(`abilities.reset();inventoryView.reset();clearPlayerOrder();clearSwings();
       regenerationElapsedMs=0;gameTime=0;basicAttackReadyAt=0;previous=null;doubleUntil=0;stride=0;
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:20,stamina:0,willpower:0,armor:10,finished:false});
+        strength:20,power:20,stamina:0,willpower:0,armor:10,finished:false});
       floor.tiles.fill(1);floor.drops=[];
       floor.enemies=[{...enemySpawn,x:178,y:160,health:100,state:'recovery',remaining:1000}];
       floor.stairs={left:800,right:832,top:400,bottom:432};updateCamera();`);
@@ -71,7 +71,8 @@ async function main(){
   fresh();confirmDouble();window.dispatch("keydown",{code:"Escape"});
   assert.equal(run("doubleAnimationUntil"),0);
   clickWorld(178,150,0,2);assert.equal(run("playerOrder.type"),"attack");
-  fresh();confirmDouble();(window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("doubleAnimationUntil"),0);
+  fresh();confirmDouble();const animationEnd=run("doubleAnimationUntil");
+  (window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("doubleAnimationUntil"),animationEnd,"Focus changes preserve a confirmed attack");
   fresh();confirmDouble();run("enterFloor(depth+1)");assert.equal(run("doubleAnimationUntil"),0);
   fresh();confirmDouble();elements.get("reset").dispatch("click");assert.equal(run("doubleAnimationUntil"),0);
 
@@ -81,7 +82,7 @@ async function main(){
   fresh();
   run(`Object.assign(player,{health:73.75,maxHealth:120.9,energy:7.75,maxEnergy:100.9,
     level:1.9,xp:3.99,manaPearls:8.7,armor:16.125,strength:10.75,stamina:15.5,willpower:5.5,
-    intellect:10.25,fireResistance:10.9,iceResistance:20.75,poisonResistance:30.1,lightningResistance:40.5});
+    power:10.25,fireResistance:10.9,iceResistance:20.75,poisonResistance:30.1,lightningResistance:40.5});
     showHealth();showCharacterSheet();`);
   assert.equal(elements.get("inventory-health").textContent,"120");
   assert.equal(stats.find(field=>field.dataset.stat==="energy").textContent,"100");
@@ -97,22 +98,22 @@ async function main(){
     "The display formatter does not floor combat calculations");
   run("regenerateResources(500)");
   assert(Math.abs(run("player.health") - (73.75+120.9*.05*.155**.2*.5)) < 1e-9);
-  assert(Math.abs(run("player.energy") - 8.30495) < 1e-9);
+  assert(Math.abs(run("player.energy") - (7.75+100.9*.05*(5.5/100)**.2*.5)) < 1e-9);
   run("showCharacterSheet()");assert.equal(elements.get("inventory-health").textContent,"120");
   assert.equal(stats.find(field=>field.dataset.stat==="energy").textContent,"100");
 
   // Creation applies the same display rule, preserving fractional definitions internally.
   races.forEach(option=>option.checked=option.value==="human");
   classes.forEach(option=>option.checked=option.value==="adventurer");
-  run(`globalThis.savedHumanModifiers=raceDefinitions.human.modifiers;
-    raceDefinitions.human.modifiers=Object.fromEntries(Object.keys(baseCharacterStats).map(stat=>[stat,.75]));
+  run(`globalThis.savedHumanValues={...raceDefinitions.human.values};
+    for(const key of originStats)raceDefinitions.human.values[key]+=.75;
     updateCharacter();`);
   for(const stat of run("Object.keys(baseCharacterStats)")){
     const value=run(`initialCharacterStats('human','adventurer')[${JSON.stringify(stat)}]`);
     assert.equal(String(elements.get("creation-"+stat).textContent),String(Math.floor(value)));
-    assert.equal(value%1,.75);
   }
-  run("raceDefinitions.human.modifiers=savedHumanModifiers;updateCharacter();Math.random=savedIntegerRandom");
+  assert.equal(run("initialCharacterStats('human','adventurer').power%1"),.75);
+  run("raceDefinitions.human.values=savedHumanValues;updateCharacter();Math.random=savedIntegerRandom");
   console.log(JSON.stringify({result:"passed",doubleClickCases,
     cases:"Repeated confirmation independent of click count or pointer jitter, delayed clicks, all slots, one cost/cooldown and two cuts, normal attack/move accepted, cleanup, floored sheet/creation, precise regeneration and combat retained",
     limitation:"Local DOM/event and Canvas; scenery skipped in logical checks, actors/effects retained; no real browser interaction"},null,2));

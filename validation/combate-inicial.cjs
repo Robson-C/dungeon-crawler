@@ -6,7 +6,7 @@ async function main() {
   const near = (actual, expected) => assert(Math.abs(actual - expected) < 1e-6,
     actual + " differs from " + expected);
   // Timing uses the real frame loop and click handlers. Skip scene artwork here.
-  run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};");
+  run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};");
 
   function fresh(roll = 0) {
     elements.get("reset").dispatch("click");
@@ -84,7 +84,8 @@ async function main() {
   (window.dispatch("blur"),window.dispatch("focus"));
   clickWorld(176, 155);
   run("frame(900)");
-  assert.equal(run("swing"), null);
+  assert.equal(run("swing.started"),700,"The confirmed attack continues through focus changes");
+  assert.equal(run("basicAttackReadyAt"),1400);
   run("enterFloor(depth+1)");
   assert.equal(run("basicAttackReadyAt"), 1400);
   elements.get("reset").dispatch("click");

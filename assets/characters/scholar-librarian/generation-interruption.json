@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "completed": 9,
+  "failed": [
+    {
+      "key": "lateral-1",
+      "error": "application network permission was revoked"
+    },
+    {
+      "key": "lateral-4",
+      "error": "http 401 Unauthorized: missing bearer/basic authentication"
+    },
+    {
+      "key": "lateral-5",
+      "error": "http 401 Unauthorized: missing bearer/basic authentication"
+    },
+    {
+      "key": "lateral-6",
+      "error": "http 401 Unauthorized: missing bearer/basic authentication"
+    }
+  ],
+  "policy": "No provider fallback or retry around revoked permission. Preserve outputs and resume only when normal tool access returns."
+}

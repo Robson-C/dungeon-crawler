@@ -1,0 +1,31 @@
+{
+  "errors": [],
+  "trajectories": [
+    {
+      "job": "adventurer",
+      "leg": "near",
+      "rangeX": 148,
+      "rangeY": 56
+    },
+    {
+      "job": "adventurer",
+      "leg": "far",
+      "rangeX": 175,
+      "rangeY": 61
+    },
+    {
+      "job": "guardian",
+      "leg": "near",
+      "rangeX": 146,
+      "rangeY": 55
+    },
+    {
+      "job": "guardian",
+      "leg": "far",
+      "rangeX": 175,
+      "rangeY": 61
+    }
+  ],
+  "footChecks": 32,
+  "grips": 32
+}

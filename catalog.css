@@ -69,10 +69,14 @@ main:has(#game-catalog:not([hidden])) {
 .catalog-page-arrow.is-previous::before { clip-path:polygon(100% 0,0 50%,100% 100%); }
 #game-catalog .catalog-page-arrow:hover:not(:disabled) { filter:brightness(1.25); }
 #game-catalog .catalog-page-arrow:disabled { filter:brightness(.55) saturate(.5);cursor:var(--cursor-point); }
-.catalog-page-count { display:grid;place-items:center;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat;font-size:calc(32 * var(--cu));font-weight:600;font-variant-numeric:tabular-nums;line-height:1;text-align:center; }
-/* The five creature families remain on the book's stone index. */
+.catalog-page-count { display:grid;place-items:center;grid-template-columns:minmax(0,1fr) calc(14 * var(--cu)) minmax(0,1fr);column-gap:calc(8 * var(--cu));box-sizing:border-box;padding:0 calc(28 * var(--cu));background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat;font-size:calc(32 * var(--cu));font-weight:600;font-variant-numeric:lining-nums tabular-nums;line-height:1;text-align:center; }
+.catalog-page-number { display:block;line-height:1; }
+.catalog-page-divider { position:relative;display:block;width:calc(14 * var(--cu));height:calc(28 * var(--cu));font-size:0; }
+.catalog-page-divider::before { content:"";position:absolute;left:50%;top:50%;width:calc(3 * var(--cu));height:calc(28 * var(--cu));background:#ffe5b0;transform:translate(-50%,-50%) rotate(25deg);pointer-events:none; }
+
+/* All available creature families share the book's stone index. */
 #catalog-enemies :is(h3,h4) { font-weight:600; }
-#catalog-enemy-list { position:absolute;left:8.6%;top:25.8%;width:14.1%;height:58.7%;display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:calc(12 * var(--cu)); }
+#catalog-enemy-list { position:absolute;left:8.6%;top:25.8%;width:14.1%;height:58.7%;display:grid;grid-template-rows:repeat(var(--enemy-family-count,5),minmax(0,1fr));gap:calc(12 * var(--cu)); }
 #catalog-enemy-list button { display:flex;align-items:center;gap:calc(5 * var(--cu));padding:0;font-size:calc(25 * var(--cu));line-height:1.05;min-height:0; }
 #game-catalog #catalog-enemy-list button { border:0;border-image:none;padding:calc(8 * var(--cu));background:url("assets/catalog/enemies/family.png") center/100% 100% no-repeat; }
 #catalog-enemy-list img { width:33%;height:100%;object-fit:contain;min-width:0; }
@@ -110,12 +114,20 @@ main:has(#game-catalog:not([hidden])) {
 /* Gallery cards share the illustration/label balance of the approved sample. */
 #catalog-skill-filters { left:12.7%;top:21.47%;width:48.9%;height:4.57%;gap:calc(18 * var(--cu)); }
 #game-catalog #catalog-skill-filters .catalog-plaque { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat;padding:0 calc(12 * var(--cu));font-size:calc(27 * var(--cu)); }
-#catalog-skill-grid { position:absolute;left:6.2%;top:26.78%;width:60.5%;height:57.6%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(18 * var(--cu)); }
-#game-catalog .catalog-skill-button { display:grid;grid-template-rows:minmax(0,1fr) calc(43 * var(--cu));min-width:0;min-height:0;border:0;padding:calc(12 * var(--cu));overflow:hidden;clip-path:polygon(calc(18 * var(--cu)) 0,calc(100% - 18 * var(--cu)) 0,100% calc(18 * var(--cu)),100% calc(100% - 18 * var(--cu)),calc(100% - 18 * var(--cu)) 100%,calc(18 * var(--cu)) 100%,0 calc(100% - 18 * var(--cu)),0 calc(18 * var(--cu)));background:url("assets/catalog/skill-card.png") center/100% 100% no-repeat;color:#ffe5b0; }
-.catalog-skill-button img { display:block;min-width:0;min-height:0;width:100%;height:100%;object-fit:cover;pointer-events:none;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% 100%,0 100%,0 calc(10 * var(--cu))); }
-.catalog-skill-button span { min-width:0;display:grid;place-items:center;padding:0 calc(12 * var(--cu));font-size:calc(28 * var(--cu));line-height:1.05;text-shadow:0 2px 2px #000;background:url("assets/catalog/items/heading.png") center/100% 100% no-repeat; }
+/* Base and illustration share the exact same square bounds. */
+#catalog-skill-grid { position:absolute;left:6.2%;top:26.78%;width:60.5%;height:57.6%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(18 * var(--cu)); }
+/* Clip the painted layers, then let the transparent parent cast the contour glow. */
+#game-catalog .catalog-skill-button { --skill-outline:polygon(5.3% 0,94.7% 0,100% 5.3%,100% 94.7%,94.7% 100%,5.3% 100%,0 94.7%,0 5.3%);position:relative;isolation:isolate;align-self:center;min-width:0;min-height:0;width:100%;height:auto;aspect-ratio:1;border:0;border-image:none;border-radius:0;padding:0;overflow:visible;background:transparent; }
+.catalog-skill-button::before { content:"";position:absolute;z-index:0;inset:0;background:#101a19;pointer-events:none; }
+.catalog-skill-button::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline); }
+.catalog-skill-picture { position:absolute;z-index:1;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none; }
+.catalog-skill-cover { position:absolute;z-index:2;inset:0;display:block;width:100%;height:100%;pointer-events:none; }
+.catalog-skill-nameplate { position:absolute;z-index:3;left:50%;bottom:9.7859%;width:84%;height:auto;transform:translateX(-50%);display:none;pointer-events:none; }
+/* Editable text layer; same footprint as the plate, with room for its end caps. */
+.catalog-skill-label { position:absolute;z-index:4;left:50%;bottom:9.7859%;width:84%;height:auto;aspect-ratio:2172 / 342;box-sizing:border-box;transform:translateX(-50%);display:none;align-items:center;justify-content:center;padding:0 8%;color:#ffe5b0;font-family:inherit;font-size:calc(var(--skill-label-size,18) * var(--cu));font-weight:600;line-height:1;white-space:nowrap;text-align:center;text-shadow:0 calc(1 * var(--cu)) calc(2 * var(--cu)) #000;pointer-events:none; }
+#game-catalog .catalog-skill-button:hover { background:transparent; }
 #catalog-skill-portrait { position:absolute;left:74.3%;top:24.55%;width:14%;height:20.2%;background:url("assets/catalog/items/slot.png") center/100% 100% no-repeat; }
-#catalog-skill-art { position:absolute;inset:calc(10 * var(--cu));width:calc(100% - 20 * var(--cu));height:calc(100% - 20 * var(--cu));object-fit:cover;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% calc(100% - 10 * var(--cu)),calc(100% - 10 * var(--cu)) 100%,calc(10 * var(--cu)) 100%,0 calc(100% - 10 * var(--cu)),0 calc(10 * var(--cu))); }
+#catalog-skill-art { position:absolute;inset:calc(16 * var(--cu));width:calc(100% - 32 * var(--cu));height:calc(100% - 32 * var(--cu));object-fit:contain;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% calc(100% - 10 * var(--cu)),calc(100% - 10 * var(--cu)) 100%,calc(10 * var(--cu)) 100%,0 calc(100% - 10 * var(--cu)),0 calc(10 * var(--cu))); }
 #game-catalog #catalog-skill-name { position:absolute;left:69.5%;top:46.4%;width:24.8%;height:5.1%;display:grid;place-items:center;font-size:calc(var(--name-size,42) * var(--cu));text-align:center;line-height:1.1; }
 #catalog-skill-element { position:absolute;left:76.2%;top:52.5%;width:13%;height:4.5%;display:grid;place-items:center;font-size:calc(28 * var(--cu));line-height:1; }
 #game-catalog #catalog-skill-element { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat; }
@@ -126,4 +138,9 @@ main:has(#game-catalog:not([hidden])) {
 #game-catalog #catalog-skill-stats { position:absolute;left:70.5%;top:58.3%;width:23%;height:15%;font-size:calc(26 * var(--cu));display:grid;grid-template-rows:repeat(4,1fr);border:calc(2 * var(--cu)) solid #816643;padding:0 calc(12 * var(--cu));background:#080e10a0; }
 #catalog-skill-stats div:not(:last-child) { border-bottom:calc(1 * var(--cu)) solid #7e6a49; }
 #catalog-skill-stats dd { font-size:calc(24 * var(--cu)); }
-#game-catalog #catalog-skill-description { position:absolute;left:70.6%;top:78.5%;width:22.6%;height:12%;font-size:calc(24 * var(--cu));text-align:center;line-height:1.25; }
+/* Both paragraphs share the safe space between the divider and inner frame.
+   Normal flow prevents overlap; text length never selects a different layout. */
+#catalog-skill-copy { position:absolute;left:70.6%;top:76%;width:22.6%;height:14%;display:flex;flex-direction:column;gap:calc(6 * var(--cu));text-align:center;font-size:calc(24 * var(--cu));line-height:1.25; }
+#catalog-skill-copy[data-has-evolution="true"] { font-size:calc(18 * var(--cu));line-height:1.15; }
+#catalog-skill-copy p { flex:none; }
+#game-catalog #catalog-skill-evolution { color:#ffad52;white-space:pre-line; }

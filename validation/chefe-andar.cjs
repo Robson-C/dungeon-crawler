@@ -24,7 +24,7 @@ async function main(){
     const expected=run(`enemyStatsAtLevel('${boss.type}',${level})`);
     assert.equal(boss.level,level);assert.equal(boss.maxHealth,expected.maxHealth*2);assert.equal(boss.health,boss.maxHealth);
     assert.equal(boss.visualScale,1.5);assert.equal(boss.radius,9);
-    for(const stat of ["strength","armor","stamina","intellect","willpower","energy","maxEnergy","fireResistance","iceResistance","poisonResistance","lightningResistance"])
+    for(const stat of ["strength","armor","stamina","power","willpower","energy","maxEnergy","fireResistance","iceResistance","poisonResistance","lightningResistance"])
       assert.equal(boss[stat],expected[stat],"Normal family stat: "+stat);
     const stair={x:(map.stairs.left+map.stairs.right)/2,y:(map.stairs.top+map.stairs.bottom)/2};
     const distance=Math.hypot(boss.x-stair.x,boss.y-stair.y)/16;
@@ -76,7 +76,7 @@ async function main(){
 
   for (const skill of ['fire','poison']) {
     fresh(15);equipAbility(skill);
-    run(`Math.random=()=>.5;player.intellect=100;abilities.assign(0,'${skill}');abilities.activate(0);
+    run(`Math.random=()=>.5;player.power=100;abilities.assign(0,'${skill}');abilities.activate(0);
       abilities.confirm({x:178,y:${skill==='poison'?160:150}});`);
     for (let time=0;time<=1500;time+=50) run(`frame(${time})`);
     assert.equal(run("floor.enemies[0].health"),0);
@@ -130,7 +130,7 @@ async function main(){
     for(const scale of [1,1.5]){
       calls.length=0;run(`ctx.resetTransform();globalThis.paintBoss={...enemySpawn,...enemyStatsAtLevel('${type}',1),
         type:'${type}',x:100,y:100,visualScale:${scale},direction:${direction},lookDirection:${direction},moving:true,stride:7};bossDrawTarget(paintBoss,100)`);
-      const call=calls.find(call=>call.src===run(`enemyArtData.${type}.image`));assert(call);captures.push(call);
+      const call=calls.find(call=>call.src===run(`enemyArtData['${type}'].image`));assert(call);captures.push(call);
       assert.equal(context.getTransform().a,1);assert.equal(context.getTransform().d,1);
     }
     const normal=captures[0],boss=captures[1];

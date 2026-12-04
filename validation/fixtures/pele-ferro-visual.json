@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "normal-lateral": "f3d71ea8bd420c0d5f2a5c11bdce8d8d2794b42a42ebc9a656e617e0a8c956ec",
+    "normal-costas": "66f8d841de34dfbf3bc0721eba881d3464d8040085908cec94eddc5824a312e3",
+    "normal-corrida": "1ade606a34bd5279256bc2c470ceefc03896cd56fc74b493fb44f8d32bd1e0c0",
+    "ferro-lateral": "387ad57b42f550b33cd68ae59f85753dc739e9c4d17143e445b9515f43b43174",
+    "ferro-costas": "f736af975666219b9cdd90f45b1b72df0f31a77234ecf045d4850195779d2324",
+    "ferro-corrida": "d33bd96749066c534378566d0e5d28224d65cb5ed08a646290cf622dc3aa7af7"
+  },
+  "description": "Player body/tint before the Iron gameplay revision, three poses with and without tint; Canvas/DOM harness"
+}

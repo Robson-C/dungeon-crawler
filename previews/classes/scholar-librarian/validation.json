@@ -1,0 +1,156 @@
+{
+  "result": "passed",
+  "preservationScope": "integration fixture",
+  "poses": 1800,
+  "movingAttacks": 600,
+  "grips": 72,
+  "lateralPoses": 400,
+  "lateralGrips": 16,
+  "unarmedPoses": 72,
+  "protectedFiles": 0,
+  "sources": [
+    {
+      "key": "east",
+      "sha256": "290080f399776da106da4dccfb436b4788724243568cff0a9c519dc158796bd4",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1203674,
+      "solidPixels": 294971,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "south",
+      "sha256": "abd99d214dde7ed3015334c70b88905b71af584ad62fc407ad30ea3df2dc9e0c",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1149947,
+      "solidPixels": 312863,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "north",
+      "sha256": "2ae1962300e2c4bc3aa61b0510003a0f465e24094b898a2f3d10e2830e5e46fa",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1217269,
+      "solidPixels": 274449,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "southeast",
+      "sha256": "016d62cbc4bdd6a5bc97a3e9fa48be89808997927d0925fa992e992f912d05d0",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1207045,
+      "solidPixels": 280023,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "northeast",
+      "sha256": "9fdc500eda5dd51478586bbfb5b74d8c1e75836fafc83548feb254d89e103c60",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1153126,
+      "solidPixels": 303343,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-0",
+      "sha256": "ee6b865f408ef13d13a44fc1611cc2b7f34e70de7e0f8d437ce9bbd7bd8f5efb",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1277196,
+      "solidPixels": 275177,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-1",
+      "sha256": "218c245b8edff927fccc94252fae7cd5172fdfba0c917b7a652c2900424dad8a",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1321426,
+      "solidPixels": 237348,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-2",
+      "sha256": "8503473c134bd13e02c7219af4b59a4e06db3af7913ccc17acc23c1723e4240d",
+      "width": 1230,
+      "height": 1278,
+      "clearPixels": 1307930,
+      "solidPixels": 246990,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-3",
+      "sha256": "5d4e19192538011885b1351d8fffc48a2f6528c8596485a0cb347b471d2cb989",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1315607,
+      "solidPixels": 240585,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-4",
+      "sha256": "6e7615a7817d0381503e3b1edb4074a646c59c0c4b2ff8123ef2199d58e441e1",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1302231,
+      "solidPixels": 253589,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-5",
+      "sha256": "aa9b187107f1f44d9e5f0d5eda7237ffbeb98fac824bc1a98b37d7ffeaad314b",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1326829,
+      "solidPixels": 228967,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-6",
+      "sha256": "5be3eeffdff39bcda55ae1c054a36f7b9c67d877bb23f6123b20f0b118c72778",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1251650,
+      "solidPixels": 300805,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-7",
+      "sha256": "7425025e7d9c2a764e873b3fcd0257902f564a8e770090d4a0ce94168b6412ae",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1290152,
+      "solidPixels": 261618,
+      "exactOriginalCopy": true
+    }
+  ],
+  "offlineScripts": [
+    "items.js",
+    "gameplay-art.js",
+    "assets/characters/scholar-librarian/registration.js",
+    "assets/characters/scholar-librarian/renderer.js",
+    "previews/classes/scholar-librarian/preview.js"
+  ],
+  "previewControls": {
+    "weapons": 25,
+    "empty": true,
+    "pause": true,
+    "resume": true,
+    "environment": "simulated DOM and real Canvas"
+  },
+  "atlas": [
+    2880,
+    1440
+  ],
+  "lateral": [
+    2560,
+    288
+  ],
+  "animationFrames": 36,
+  "lateralFrames": 8,
+  "weapons": 25,
+  "limitations": "Art module only; not integrated into active game. Real Canvas/weapon renderer with simulated DOM. Alpha confirms registration touches opaque pixels, not anatomical correctness. Naturalness requires user evaluation; no native browser playback."
+}

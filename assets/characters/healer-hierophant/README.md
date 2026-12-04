@@ -1,0 +1,11 @@
+# Humano/Curandeiro — Hierofante
+
+Escopo confirmado em03/12/2026: somente human/healer com o traje A da segunda rodada (`previews/classes/healer-striking-20261203/proposta-a.png`), robe vinho, estola branco-osso e gola estruturada. Nome Curandeiro, habilidades, atributos e demais origens preservados.
+
+Atlas completo `human-healer.webp`:2880×1440, nove colunas×cinco vistas (leste/sul/norte/sudeste/nordeste), células320×288. Colunas: repouso, quatro passadas, preparação/contato/continuação do golpe e recuperação. Espelhamento conjunto do corpo/arma completa oito direções. Atlas lateral `healer.webp`:2560×288, oito quadros independentes. Ciclo36unidades,4,5por quadro lateral,9nas demais vistas; escala21/236 e base264. As25armas continuam separadas, sem mudança de tamanho ou regras.
+
+`sources/` preserva fontes e guias de pose. `prompts.json` registra prompts completos/referências/caminhos/estados da geração por image_gen integrado; sem CLI/API externa. `tools/prepare-healer-hierophant-{atlas,lateral}.cjs` só recortam/escalam uniformemente/registram a figura inteira; não deformam articulações. Executar ambos na raiz para reproduzir. Pranchas registration-* e healer-registration documentam a montagem. registration.json registra mãos/ângulos/escala; preservation.json guarda3.456poses de48outras combinações e15hashes de arquivos anteriores.
+
+Teste: `node validation/humano-curandeiro-a.cjs`. Prévia offline `previews/classes/healer-hierophant/index.html`:25armas/sem arma/pausa, oito direções de repouso/corrida/golpe parado/em movimento. WebP animado, prancha, retrato e validation.json no mesmo diretório. Estado real de conclusão/testes na revisão e STATUS_FRENTE.md. Canvas real/DOM simulado; não comprova reprodução interativa nativa. Navegador interno estava indisponível; nenhum navegador externo ou controle do PC.
+
+Backup seletivo em `git rev-parse --git-path codex-backups/humano-curandeiro-a-20261203`. Reverter apenas trechos próprios/new assets depois de conferir dependências posteriores; manter entregas anteriores. Não integrado, sem commit/push. Integração futura exige pedido e deve preservar regras/characterAppearance mais recentes da Principal, sem substituir arquivos inteiros pela base antiga desta origem.

@@ -1,0 +1,20 @@
+{
+  "result": "passed",
+  "poses": 1800,
+  "movingAttacks": 600,
+  "grips": 72,
+  "preservedAppearances": 45,
+  "otherPoses": 3240,
+  "unarmedPoses": 72,
+  "lateralPoses": 400,
+  "lateralGrips": 16,
+  "protectedArtwork": 9,
+  "weapons": 25,
+  "atlas": [
+    2880,
+    1440
+  ],
+  "animationFrames": 36,
+  "lateralFrames": 8,
+  "limitations": "Renderer real Canvas, DOM/eventos simulados. Não é validação interativa no navegador."
+}

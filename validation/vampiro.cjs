@@ -150,7 +150,8 @@ async function main() {
   assert.equal(run("player.stamina"),12);assert.equal(run("player.willpower"),10);
   run("player.health=1;player.energy=0;regenerationElapsedMs=0;regenerateResources(500)");
   near(run("player.health"),1+120*.05*(12/100)**.2*.5*1.5);near(run("player.energy"),1);
-  inventory.close();const pausedHealth=run("player.health");window.dispatch("blur");run("regenerateResources(10000)");near(run("player.health"),pausedHealth);window.dispatch("focus");
+  inventory.close();const backgroundHealth=run("player.health");window.dispatch("blur");run("regenerateResources(10000)");
+  near(run("player.health"),Math.min(120,backgroundHealth+120*.05*(12/100)**.2*10*1.5));window.dispatch("focus");
   run("enterFloor(2)");assert.equal(run("player.race"),"vampire");
   run("player.health=1;regenerationElapsedMs=0;regenerateResources(500)");near(run("player.health"),1+120*.05*(12/100)**.2*.5*1.5);
   fs.writeFileSync(path.join(evidence,"vampiro-oito-direcoes.png"),board.toBuffer("image/png"));

@@ -3,9 +3,9 @@ const fs=require("node:fs"),path=require("node:path");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
 const types=[
-  ["skeleton-skull","Esqueleto com crânio"],
-  ["skeleton-worn-armor","Esqueleto com armadura desgastada"],
-  ["skeleton-full-armor","Esqueleto com armadura conservada"]
+  ["skeleton-skull","Esqueleto Errante"],
+  ["skeleton-worn-armor","Esqueleto Saqueador"],
+  ["skeleton-full-armor","Esqueleto Legionário"]
 ];
 
 async function main(){

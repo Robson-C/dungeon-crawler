@@ -1,0 +1,8 @@
+# Snapshots das frentes — corte de 04/12/2026
+
+Cópias históricas somente para continuidade em outro computador. Não são reservas vivas, não sincronizam código e não substituem o status das worktrees quando disponíveis.
+
+- [Frente 2 — status](frente2/STATUS_FRENTE.md) e [histórico](frente2/REVISAO_OPERACIONAL.md): último corte F2-ICONES-PAGINACAO-20261204, concluído e integrado para esta publicação.
+- [Frente 3 — status](frente3/STATUS_FRENTE.md) e [histórico](frente3/REVISAO_OPERACIONAL.md): Goblin/Aventureiro concluído. Suas artes e integração equivalente já estão ativas na Principal; enquadramento do retrato conciliado.
+
+Links relativos dentro desses snapshots eram relativos às worktrees de origem. Para regras atuais consulte [DOCUMENTACAO.md](../../DOCUMENTACAO.md). Referências a backups privados não são arquivos incluídos neste repositório. Prévias não aplicadas e alternativas históricas continuam na origem; a [prancha aprovada de dez trajes Goblin](../../previews/races/goblin-classes-20261204/README.md) acompanha esta versão para retomar as próximas animações, sem ativá-las.

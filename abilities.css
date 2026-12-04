@@ -36,6 +36,7 @@
 #ability-tooltip-name { display: block; color: #f2cf91; font-size: 17px; line-height: 1.15; text-shadow: 0 2px 3px #000; }
 #ability-tooltip-key { align-self: start; min-width: 21px; padding: 1px 5px; border: 1px solid #8f774b; color: #f2cf91; text-align: center; font-size: 12px; }
 #ability-tooltip-description { margin: 14px 0 12px; padding-top: 11px; border-top: 1px solid #a585494d; color: #ddd4be; }
+#ability-tooltip-evolution { margin: -4px 0 12px; color: #f3a34d; }
 .ability-tooltip-resources { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 10px; }
 .ability-tooltip-resources > div { padding: 7px 10px; border: 1px solid #8a734440; background: #0004; }
 .ability-tooltip-resources dt { color: #b9b29e; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
@@ -44,5 +45,7 @@
 .ability-tooltip-power { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 10px; border-left: 3px solid var(--ability-color, #b39a66); background: #0004; }
 #ability-tooltip-power-label { color: #c8c3b0; font-size: 12px; }
 #ability-tooltip-power { color: #fae9bd; font-size: 17px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#ability-tooltip[data-ability="chain"] .ability-tooltip-power { flex-direction: column; align-items: stretch; gap: 5px; }
+#ability-tooltip[data-ability="chain"] #ability-tooltip-power { white-space: normal; overflow-wrap: anywhere; }
 #ability-tooltip-note { margin: 10px 0 0; color: #a6b3aa; font-size: 10px; line-height: 1.4; text-align: center; }
 @container (max-width:700px) { .ability-slot { border-width: 3px; } }

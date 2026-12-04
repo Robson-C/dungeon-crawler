@@ -7,15 +7,15 @@ async function main(){
  // Avoid repainting terrain during state/command checks; restore it for all eleven visual scenes.
  run("globalThis.skillValidationDrawRoom=drawRoom;globalThis.skillValidationDrawMinimap=drawMinimap;drawRoom=()=>{};drawMinimap=()=>{}");
  const room=elements.get("room"),choices=elements.get("ability-choices"),bar=elements.get("ability-slots");
- assert.equal(choices.children.length,11);assert.equal(bar.children.length,5);
+ assert.equal(choices.children.length,15);assert.equal(bar.children.filter(button=>!button.hidden).length,5);
  // The timeline scenarios assert game state, not scenery pixels. Avoid retaining
  // repeated native terrain snapshots in Node/Canvas; restore the real painter
  // for the explicit visual checks below. Physics, combat and frame timing run normally.
  const fresh=()=>run(`abilities.reset();floor.tiles.fill(1);floor.enemies=[];gameTime=0;previous=null;
-  Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:20,intellect:10,stamina:0,willpower:0,armor:10,finished:false});
+  Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,strength:20,power:10,stamina:0,willpower:0,armor:10,finished:false});
   floor.stairs={left:800,right:830,top:400,bottom:430};game.hidden=false;inventory.close();clearSwings();clearPlayerOrder();doubleUntil=0;regenerationElapsedMs=0;floor.drops=[];updateCamera();`);
  const enemies=data=>run(`floor.enemies=${JSON.stringify(data)}.map(e=>({...enemySpawn,x:180,y:160,health:100,armor:0,...e}));`);
- const equip=(id,slot=0,category="ring")=>{equipAbility(id,category);run(`abilities.assign(${slot},'${id}')`);};
+ const equip=(id,slot=0,category="ring")=>{equipAbility(id,category);run(`player.power=${["double","hook","circle","iron"].includes(id)?20:10};abilities.assign(${slot},'${id}')`);};
  const key=(n=1)=>window.dispatch("keydown",{code:"Digit"+n});
  const selectCast=(id,point={x:180,y:160})=>{equip(id);key();return run(`abilities.confirm(${JSON.stringify(point)})`);};
  const hp=i=>run(`floor.enemies[${i}].health`);
@@ -36,12 +36,12 @@ async function main(){
  fresh();enemies([{x:180,y:160},{x:140,y:160},{x:160,y:185},{x:210,y:160}]);equip("circle");key();
  assert.deepEqual([hp(0),hp(1),hp(2),hp(3)],[70,70,70,100]);
  // All five numeric shortcuts reach their slot; duplicate skills share cooldown.
- fresh();for(let i=0;i<5;i++)equip("iron",i);key(5);assert.equal(run("player.armor"),20);
- key(2);assert.equal(run("player.armor"),20);assert.equal(run("player.energy"),85);
- run("gameTime=6000;abilities.tick(.05)");assert.equal(run("player.armor"),10);
- run("gameTime=8000");key(3);assert.equal(run("player.armor"),20);
- run("abilities.inspect().cooldowns.clear()");key(1);assert.equal(run("player.armor"),20,"Reapplication refreshes armor without stacking");
- run("abilities.reset()");assert.equal(run("player.armor"),10,"Reset removes temporary armor");
+ fresh();for(let i=0;i<5;i++)equip("iron",i);key(5);assert.equal(run("player.armor"),10);near(run("abilities.inspect().iron.reduction"),5);
+ key(2);assert.equal(run("player.energy"),85);near(run("abilities.inspect().iron.reduction"),5);
+ run("gameTime=4000;abilities.tick(.05)");assert.equal(run("abilities.inspect().iron"),null);assert.equal(run("player.armor"),10);
+ run("gameTime=8000");key(3);near(run("abilities.inspect().iron.reduction"),5);
+ run("abilities.inspect().cooldowns.clear()");key(1);near(run("abilities.inspect().iron.reduction"),5,"Reapplication replaces protection without stacking");
+ run("abilities.reset()");assert.equal(run("abilities.inspect().iron"),null);assert.equal(run("player.armor"),10,"Reset cannot subtract Armor");
  fresh();enemies([{x:190,y:160,fireResistance:50},{x:190,y:190},{x:150,y:160},{x:240,y:160}]);
  assert(selectCast("fire",{x:210,y:160}));assert.equal(hp(0),92.5);assert.equal(hp(1),100);assert.equal(hp(2),100);assert.equal(hp(3),100);
  fresh();enemies([{x:200,y:160,poisonResistance:25},{x:230,y:160}]);
@@ -57,13 +57,14 @@ async function main(){
  run("abilities.breakIce(floor.enemies[0])");assert.equal(hp(0),95);assert.equal(run("abilities.frozen(floor.enemies[0])"),false);
  run("abilities.breakIce(floor.enemies[0])");assert.equal(hp(0),95);
  fresh();enemies([{x:180,y:160},{x:220,y:160},{x:260,y:160},{x:300,y:160},{x:340,y:160}]);
- assert(selectCast("chain",{x:180,y:160}));assert.deepEqual([0,1,2,3,4].map(hp),[88,88,88,88,100]);
+ assert(selectCast("chain",{x:180,y:160}));assert.deepEqual([0,1,2,3,4].map(hp),[80,85,90,95,100]);
  fresh();enemies([{x:200,y:160}]);assert(selectCast("hook",{x:250,y:160}));
  for(let i=1;i<12;i++)run(`gameTime=${i*50};abilities.tick(.05)`);
  assert.equal(hp(0),80);assert(run("floor.enemies[0].x")<190,"Hook pulls enemy");assert(run("floor.enemies[0].x")>=174,"Hook respects player collision");
- fresh();enemies([{x:179,y:160}]);equip("orbs");key();assert.equal(run("abilities.inspect().orbs"),3);
- run("abilities.tick(0)");assert.equal(hp(0),90);assert.equal(run("abilities.inspect().orbs"),2);
- run("gameTime=10000;abilities.tick(.05)");assert.equal(run("abilities.inspect().orbs"),0);
+ fresh();enemies([{x:179,y:160}]);equip("aura");key();assert(run("abilities.inspect().aura"));
+ run("abilities.tick(0)");assert.equal(hp(0),100);
+ run("gameTime=500;abilities.tick(0)");assert.equal(hp(0),98);
+ run("gameTime=4000;abilities.tick(0)");assert.equal(hp(0),84);assert.equal(run("abilities.inspect().aura"),null);
  fresh();enemies([{x:200,y:160,strength:99}]);assert(selectCast("decoy",{x:210,y:160}));
  assert(run("abilities.lure(floor.enemies[0])"));
  run("floor.enemies[0].state='windup';floor.enemies[0].remaining=.01;floor.enemies[0].direction=0;updateEnemy(floor.enemies[0],100,.02)");
@@ -160,8 +161,8 @@ async function main(){
  fresh();equip("fire");key();window.dispatch("keydown",{code:"Escape"});assert(!run("abilities.isAiming()"));
  bar.children[0].dispatch("click");window.dispatch("keydown",{code:"Escape"});assert.equal(elements.get("ability-picker").hidden,true);
  fresh();run("player.energy=0");window.dispatch("keydown",{code:"KeyR"});assert.equal(run("player.energy"),0,"R cannot refill energy");
- // Frozen target expires without bonus damage when no hit breaks it.
- fresh();enemies([{x:180,y:160}]);selectCast("ice");run("gameTime=3000;abilities.tick(.05)");assert(!run("abilities.frozen(floor.enemies[0])"));assert.equal(hp(0),100);
+ // Natural expiration shatters once even without an incoming hit.
+ fresh();enemies([{x:180,y:160}]);selectCast("ice");run("gameTime=3000;abilities.tick(.05)");assert(!run("abilities.frozen(floor.enemies[0])"));assert.equal(hp(0),90);
  // Areas and projectiles respect walls, even with a large tick.
  fresh();enemies([{x:200,y:160}]);run("floor.tiles[tileAt(184,160)]=0");selectCast("fire",{x:220,y:160});assert.equal(hp(0),100);
  fresh();enemies([{x:200,y:160}]);run("floor.tiles[tileAt(184,160)]=0");selectCast("hook",{x:220,y:160});run("gameTime=1000;abilities.tick(1)");assert.equal(hp(0),100);assert.equal(run("abilities.inspect().missiles.length"),0);
@@ -172,11 +173,11 @@ async function main(){
  // Render every ability effect and targeting shape through the real Canvas.
  run("drawRoom=skillValidationDrawRoom;drawMinimap=skillValidationDrawMinimap");
  const output=raster.createCanvas(1000,600),ink=output.getContext("2d");let draws=0;
- for(const [index,id]of ["double","hook","circle","iron","fire","poison","ice","chain","orbs","decoy","heal"].entries()){
+ for(const [index,id]of ["double","hook","circle","iron","fire","poison","ice","chain","snowball","aura","weakness","rage","mind","decoy","heal"].entries()){
    fresh();enemies([{x:185,y:160},{x:205,y:170}]);equip(id);if(id==="heal")run("player.health=50");key();run("if(abilities.isAiming())abilities.confirm({x:185,y:160});gameTime=100;abilities.tick(.05);ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);ctx.setTransform(6,0,0,6,-160*6+canvas.width/2,-160*6+canvas.height/2);drawRoom(gameTime,160-view.width/2,160-view.height/2);abilities.drawGround(ctx);drawPlayer(gameTime);if(abilities.getDecoy())drawDecoy(ctx,abilities.getDecoy());abilities.draw(ctx,{x:185,y:160});");
    const x=index%5*200,y=Math.floor(index/5)*200;ink.drawImage(room.surface,room.width/2-110,room.height/2-110,220,220,x,y+20,200,180);ink.fillStyle="#f4dab0";ink.font="13px sans-serif";ink.fillText(id,x+6,y+15);draws++;
  }
  const out=path.join(__dirname,"output");fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"habilidades.png"),output.toBuffer("image/png"));
- console.log(JSON.stringify({result:"passed",skills:11,dropdownChoices:55,draws,energyAimCases,cases:"Physical and magical scaling, no weapon damage, armor/resists, costs/cooldowns, aim energy threshold/exact cost/recheck, freeze/break, poison ticks, chain, hook, orbs, decoy, iron expiry, cancel, mouse arrival/routing/chase, reset/death",browser:"not tested"},null,2));
+ console.log(JSON.stringify({result:"passed",skills:15,dropdownChoices:75,draws,energyAimCases,cases:"Physical and magical scaling, no weapon damage, armor/resists, costs/cooldowns, aim energy threshold/exact cost/recheck, freeze/break, poison ticks, chain, hook, aura, decoy, iron expiry, cancel, mouse arrival/routing/chase, reset/death",browser:"not tested"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

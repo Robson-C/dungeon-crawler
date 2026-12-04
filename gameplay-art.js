@@ -1,5 +1,21 @@
 "use strict";
 
+function characterAppearance(race, characterClass) {
+  const visualRace = ["robot","anomaly","snowman"].includes(race) ? "human" : race;
+  return {race: visualRace,
+    characterClass: visualRace !== "human" && ["scholar","monk","accumulator"].includes(characterClass) ? "adventurer" : characterClass};
+}
+
+
+// Imported complete art modules. Rules continue to use the real race/class IDs.
+// Crops are measured in the same 160x144 portrait coordinates as legacy art.
+const additionalCharacterProfiles = {
+  "human-scholar": {sheet:"assets/characters/scholar-librarian/human-scholar.webp",crop:[66,12,41]},
+  "human-monk": {sheet:"assets/characters/monk-ascetic/human-monk.webp",crop:[66,12,41]},
+  "human-accumulator": {sheet:"assets/characters/accumulator-runestones/human-accumulator.webp",crop:[66,12,41]},
+  "goblin-adventurer": {sheet:"assets/characters/goblin-explorer/goblin-adventurer.webp",crop:[51,10,67]}
+};
+
 // Crops and foot anchors measured from the transparent atlas (4 poses × 2 actors).
 // A shared scale per actor preserves the crouch in the attack pose.
 const gameplayActorHeights = [405, 345];
@@ -65,6 +81,15 @@ const gameplayFloorSeams = {
 
 // Illustration only: world coordinates and collision footprints remain in game.js.
 function createGameplayArt() {
+  // Pass only the shared weapon/view API: do not invoke the modules' default
+  // createGameplayArt() argument recursively. Offline previews may load one only.
+  const sharedArt = {characterView,equippedWeapon};
+  const additionalArt = {
+    "human-scholar": typeof createScholarLibrarianArt === "function" ? createScholarLibrarianArt(sharedArt) : null,
+    "human-monk": typeof createMonkAsceticArt === "function" ? createMonkAsceticArt(sharedArt) : null,
+    "human-accumulator": typeof createAccumulatorRunestonesArt === "function" ? createAccumulatorRunestonesArt(sharedArt) : null,
+    "goblin-adventurer": typeof createGoblinExplorerArt === "function" ? createGoblinExplorerArt(sharedArt) : null
+  };
   const terrainThemes = [
     { id: "slate", source: "slate", patchTiles: 4, solid: "#0b12199e", light: "#aca99b73", shade: "#050c14b0", shadow: "#070e16", outsideBase: "#20282b", outsideLight: "#566064", outsideShade: "#11181b", outsideCrack: "#0c1012" },
     { id: "limestone", source: "limestone", patchTiles: 3, solid: "#27261fa6", light: "#d7cfb875", shade: "#171b15b0", shadow: "#242118", outsideBase: "#555046", outsideLight: "#817665", outsideShade: "#302c28", outsideCrack: "#25211e" },
@@ -86,9 +111,18 @@ function createGameplayArt() {
   const diagonalRunner = new Image();
   const slasher = new Image();
   const guardianSheet = new Image();
-  const guardianAttackBody = new Image();
   const adventurerSheet = new Image();
-  const adventurerAttackBody = new Image();
+  const elementalistSheet = new Image();
+  const elementalistLateralSheet = new Image();
+  const alchemistSheet = new Image();
+  const alchemistLateralSheet = new Image();
+  const berserkerSheet = new Image();
+  const berserkerLateralSheet = new Image();
+  const hierophantSheet = new Image();
+  const hierophantLateralSheet = new Image();
+  const masterSmithSheet = new Image();
+  const masterSmithLateralSheet = new Image();
+  const lateralRunSheets = { adventurer: new Image(), guardian: new Image() };
   const itemSprites = new Map();
   const characterSheets = new Map();
   const enemySheets = new Map();
@@ -109,10 +143,21 @@ function createGameplayArt() {
   verticalRunner.src = "assets/player-vertical.png";
   diagonalRunner.src = "assets/player-diagonal.png";
   slasher.src = "assets/player-slash.png";
-  guardianSheet.src = "assets/human-guardian-body.webp";
-  guardianAttackBody.src = "assets/human-guardian-body-slash.webp";
-  adventurerSheet.src = "assets/human-adventurer-cartoon.webp";
-  adventurerAttackBody.src = "assets/human-adventurer-body-slash.webp";
+  guardianSheet.src = "assets/characters/guardian-steel/human-guardian.webp";
+  adventurerSheet.src = "assets/characters/explorer/human-adventurer.webp";
+  elementalistSheet.src = "assets/characters/elementalist-split/human-elementalist.webp";
+  elementalistLateralSheet.src = "assets/characters/elementalist-split/elementalist.webp";
+  alchemistSheet.src = "assets/characters/poisoner-dark/human-alchemist.webp";
+  alchemistLateralSheet.src = "assets/characters/poisoner-dark/alchemist.webp";
+  berserkerSheet.src = "assets/characters/berserker-wild/human-berserker.webp";
+  berserkerLateralSheet.src = "assets/characters/berserker-wild/berserker.webp";
+  hierophantSheet.src = "assets/characters/healer-hierophant/human-healer.webp";
+  hierophantLateralSheet.src = "assets/characters/healer-hierophant/healer.webp";
+  masterSmithSheet.src = "assets/characters/blacksmith-master/human-blacksmith.webp";
+  masterSmithLateralSheet.src = "assets/characters/blacksmith-master/blacksmith.webp";
+  for (const [job, image] of Object.entries(lateralRunSheets)) {
+    image.src = `assets/characters/lateral-run-eight/${job}.webp`;
+  }
   itemSprite(gameItems.shortSword);
   directionalSlasher.src = "assets/player-directional-slash.webp";
   props.src = "assets/gameplay-props.png";
@@ -129,10 +174,11 @@ function createGameplayArt() {
   }
 
   function prepareCharacter(race, characterClass) {
+    ({race, characterClass} = characterAppearance(race, characterClass));
     const key = `${race}-${characterClass}`;
     if (!characterSheets.has(key)) {
       const image = new Image();
-      image.src = `assets/characters/${key}.webp`;
+      image.src = additionalCharacterProfiles[key]?.sheet || `assets/characters/${key}.webp`;
       characterSheets.set(key, image);
     }
     return characterSheets.get(key);
@@ -183,7 +229,11 @@ function createGameplayArt() {
     const direction = target.state === "windup" || target.state === "recovery"
       ? target.direction : target.lookDirection ?? target.direction;
     const view = enemyView(direction);
-    const pose = enemyPose(target);
+    let pose = enemyPose(target);
+    if (!target.moving && target.state === "idle" &&
+        (target.type === "slime-fire" || target.type === "slime-lightning")) {
+      pose = [0,1,0,4][Math.floor(now/240)%4];
+    }
     const frame = definition.frames[view.row * 8 + pose];
     const scale = definition.height / definition.referenceHeight;
     context.save();
@@ -192,8 +242,27 @@ function createGameplayArt() {
     context.ellipse(target.x, target.y, 5.5, 1.8, 0, 0, Math.PI * 2);
     context.fill();
     context.restore();
-    return drawFigure(context, image, frame, scale, frame.ground, target.x, target.y,
+    context.save();
+    if (target.type === "golem-magma") context.filter = `brightness(${1+.12*(.5+.5*Math.sin(now*Math.PI*2/1200))})`;
+    const drawn = drawFigure(context, image, frame, scale, frame.ground, target.x, target.y,
       view.facing, now < target.flashUntil, enemyIdleBob(target, now));
+    context.restore();
+    if (drawn && target.type === "ghost-knight" && !target.moving &&
+        target.state !== "windup" && target.state !== "recovery") {
+      // Same flame overlay used by the approved preview; body/helmet stay in idle.
+      const idle=definition.frames[view.row*8],cut=[75,65,65,61,65][view.row];
+      const fire=definition.frames[view.row*8+Math.floor(now/140)%5],solid=cut-14;
+      context.save();context.translate(target.x,target.y+enemyIdleBob(target,now));context.scale(view.facing,1);
+      context.drawImage(image,fire.x,fire.y,192,solid,-idle.anchorX*scale,-idle.ground*scale,192*scale,solid*scale);
+      for (let band=0;band<14;band++) {
+        context.globalAlpha*=(14-band)/15;
+        context.drawImage(image,fire.x,fire.y+solid+band,192,1,
+          -idle.anchorX*scale,(solid+band-idle.ground)*scale,192*scale,scale);
+        context.globalAlpha/=(14-band)/15;
+      }
+      context.restore();
+    }
+    return drawn;
   }
 
   function terrainTile(context, image, index, x, y, width, height) {
@@ -953,84 +1022,206 @@ function createGameplayArt() {
 
   // East, south, north, southeast, northeast. Grips and blade angles are
   // registered to each body drawing and shared by every equipped weapon.
-  const guardianMotionFrames = [
-    [[96,72], [101,76], [103,67], [95,83], [97,71]],
-    [[77,85], [72,84], [64,85], [66,86], [76,83]],
-    [[101,76], [106,52], [106,51], [108,57], [108,52]],
-    [[96,75], [99,78], [99,71], [96,85], [95,76]],
-    [[101,69], [108,55], [104,52], [104,60], [105,58]]
-  ].map((row, r) => row.map(([fistX, fistY], c) => ({
-    x: c * 160, y: r * 144, w: 160, h: 144, anchorX: 80, fistX, fistY,
-    weaponAngle: -Math.PI / 4, weaponBehind: r === 2 || r === 4
+  const guardianFrames = [
+    [[144,174,10],[114,169,-35],[213,122,-50],[207,132,-50],[145,150,-35],[123,89,-125],[243,105,0],[232,160,55],[145,174,10]],
+    [[135,177,70],[153,151,30],[160,149,-20],[133,154,80],[134,153,75],[116,91,-110],[215,106,10],[188,160,70],[134,177,70]],
+    [[213,171,60],[219,151,-50],[219,118,-80],[228,129,-75],[226,117,-75],[214,81,-150],[244,90,-60],[245,147,20],[215,166,60]],
+    [[147,174,25],[147,165,-35],[149,159,-50],[199,143,-50],[130,171,-35],[117,92,-125],[234,109,-5],[227,159,45],[148,175,25]],
+    [[205,169,20],[227,116,-50],[225,118,-50],[145,149,-40],[229,107,-55],[123,83,-145],[239,85,-45],[242,137,10],[210,166,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
   })));
 
-  // Measured grips for the adventurer's locomotion frames, in the same five views.
-  const adventurerFrames = [
-    [[80,96], [107,88], [108,84], [109,88], [99,88]],
-    [[64,100], [70,91], [65,80], [73,86], [72,100]],
-    [[111,100], [112,89], [104,90], [105,89], [104,88]],
-    [[76,100], [96,100], [95,90], [100,90], [88,100]],
-    [[80,98], [88,94], [106,80], [113,82], [109,86]]
-  ].map((row, r) => row.map(([fistX, fistY], c) => ({
-    x: c * 160, y: r * 144, w: 160, h: 144, anchorX: 80, fistX, fistY,
-    weaponAngle: -Math.PI / 4, weaponBehind: r === 2 || r === 4
+  // Explorer: intact drawings at twice the legacy source resolution. Only
+  // Human/Adventurer uses these measured grips; world size and weapon size stay
+  // unchanged. Rows E/S/N/SE/NE; idle, four steps, three swing poses, recovery.
+  const explorerFrames = [
+    [[145,174,10],[124,169,-35],[209,126,-50],[211,132,-50],[145,152,-35],[129,92,-125],[239,99,0],[227,159,55],[144,173,10]],
+    [[132,178,70],[150,150,30],[164,150,-20],[133,153,80],[133,151,75],[118,89,-110],[225,106,10],[196,156,70],[132,178,70]],
+    [[209,168,60],[220,153,-50],[214,113,-80],[226,126,-75],[223,114,-75],[214,80,-150],[245,91,-60],[247,143,20],[209,168,60]],
+    [[147,173,25],[145,164,-35],[150,154,-50],[199,133,-50],[127,171,-35],[117,89,-125],[238,99,-5],[222,156,45],[147,173,25]],
+    [[202,169,20],[222,113,-50],[219,118,-50],[139,151,-40],[225,104,-55],[123,85,-145],[244,87,-45],[245,133,10],[206,161,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
   })));
-  const adventurerAttackFrames = [
-    [[96,96,-55], [108,98,0], [108,126,35], [96,105,-50]],
-    [[81,116,35], [75,125,90], [55,125,150], [80,110,-50]],
-    [[44,68,-140], [89,64,-95], [115,69,-45], [106,87,-60]],
-    [[85,96,-30], [104,112,20], [93,137,55], [104,105,-50]],
-    [[38,71,-150], [112,69,-35], [124,104,10], [108,86,-55]]
-  ].map((row, r) => row.map(([fistX, fistY, angle], c) => ({
-    x: c * 192, y: r * 176, w: 192, h: 176, anchorX: 80, fistX, fistY,
-    weaponAngle: angle * Math.PI / 180, weaponBehind: r === 2 || r === 4
+  // Measured only for the Human/Elementalist's split-coat whole-body art.
+  const elementalistFrames = [
+    [[143,171,10],[120,170,-35],[211,122,-50],[210,133,-50],[135,154,-35],[128,89,-125],[233,107,0],[238,164,55],[140,166,10]],
+    [[134,174,70],[150,148,30],[157,146,-20],[140,153,80],[129,154,75],[122,91,-110],[216,108,10],[190,159,70],[137,170,70]],
+    [[211,166,60],[221,152,-50],[219,115,-80],[226,129,-75],[223,114,-75],[215,82,-150],[245,86,-60],[244,139,20],[213,162,60]],
+    [[135,168,25],[138,152,-35],[141,156,-50],[185,139,-50],[131,171,-35],[118,91,-125],[233,109,-5],[222,162,45],[133,168,25]],
+    [[203,166,20],[217,118,-50],[218,118,-50],[146,155,-40],[225,109,-55],[123,83,-145],[239,89,-45],[239,152,10],[205,165,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
   })));
-  const guardianAttackFrames = [
-    [[96,94,-55], [108,96,0], [109,126,35], [99,105,-50]],
-    [[77,116,35], [76,112,90], [67,120,150], [83,109,-50]],
-    [[48,69,-140], [90,54,-95], [116,67,-45], [111,87,-60]],
-    [[89,93,-30], [106,112,20], [94,134,55], [106,107,-50]],
-    [[42,71,-150], [110,69,-35], [114,102,10], [110,87,-55]]
-  ].map((row, r) => row.map(([fistX, fistY, angle], c) => ({
-    x: c * 192, y: r * 176, w: 192, h: 176, anchorX: 80, fistX, fistY,
-    weaponAngle: angle * Math.PI / 180, weaponBehind: r === 2 || r === 4
-  })));
-
-  function guardian(context, x, y, direction, moving, stride, flashing, blade, item = gameItems.shortSword) {
-    if (!ready(guardianSheet) || !ready(guardianAttackBody)) return false;
+  const elementalistLateralHands = [[184,140],[183,140],[181,140],[168,147],[184,148],[181,151],[172,142],[174,144]];
+  function elementalist(context, x, y, direction, moving, stride, flashing, blade, item) {
+    if (!ready(elementalistSheet)) return false;
     const { row, facing: sign } = characterView(direction);
-    const scale = 21 / 118;
-    if (blade || !moving) {
-      let pose = 3;
-      if (blade && blade.phase < .83) {
-        const step = blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2;
-        pose = sign > 0 ? step : 2 - step;
-      }
-      drawEquippedPose(context, guardianAttackBody, guardianAttackFrames[row][pose],
-        scale, 154, x, y, sign, flashing, item);
+    if (row === 0 && moving && !blade && ready(elementalistLateralSheet)) {
+      const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+      const [fistX, fistY] = elementalistLateralHands[pose];
+      const frame = {x:pose*320,y:0,w:320,h:288,anchorX:160,fistX,fistY,
+        weaponAngle:-35*Math.PI/180,handCover:18};
+      drawEquippedPose(context,elementalistLateralSheet,frame,21/236,264,x,y,sign,flashing,item);
       return true;
     }
-    const pose = 1 + Math.floor(stride / 9) % 4;
-    drawEquippedPose(context, guardianSheet, guardianMotionFrames[row][pose], scale, 132, x, y, sign, flashing, item);
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context,elementalistSheet,elementalistFrames[row][pose],21/236,264,x,y,sign,flashing,item);
+    return true;
+  }
+  // Human/Alchemist C: complete painted figures, with a separate equipped weapon.
+  const alchemistFrames = [
+    [[142,174,10],[119,166,-35],[211,122,-50],[208,130,-50],[137,158,-35],[125,89,-125],[235,100,0],[230,160,55],[140,173,10]],
+    [[130,177,70],[147,150,30],[154,149,-20],[131,153,80],[125,151,75],[120,91,-110],[214,105,10],[194,155,70],[129,174,70]],
+    [[210,167,60],[224,153,-50],[218,112,-80],[224,129,-75],[221,117,-75],[217,80,-150],[240,86,-60],[245,154,20],[211,168,60]],
+    [[141,169,25],[137,152,-35],[143,148,-50],[192,135,-50],[125,161,-35],[125,84,-125],[232,95,-5],[224,153,45],[133,163,25]],
+    [[204,173,20],[218,123,-50],[215,121,-50],[139,155,-40],[222,108,-55],[127,84,-145],[242,86,-45],[250,143,10],[208,168,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
+  })));
+  const alchemistLateralHands = [[183,139],[182,139],[183,131],[160,135],[180,140],[186,148],[172,131],[175,135]];
+  function alchemist(context, x, y, direction, moving, stride, flashing, blade, item) {
+    if (!ready(alchemistSheet)) return false;
+    const { row, facing: sign } = characterView(direction);
+    if (row === 0 && moving && !blade && ready(alchemistLateralSheet)) {
+      const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+      const [fistX, fistY] = alchemistLateralHands[pose];
+      const frame = {x:pose*320,y:0,w:320,h:288,anchorX:160,fistX,fistY,
+        weaponAngle:-35*Math.PI/180,handCover:18};
+      drawEquippedPose(context,alchemistLateralSheet,frame,21/236,264,x,y,sign,flashing,item);
+      return true;
+    }
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context,alchemistSheet,alchemistFrames[row][pose],21/236,264,x,y,sign,flashing,item);
+    return true;
+  }
+  // Human/Berserker A: intact drawings with measured grips, not joint animation.
+  const berserkerFrames = [
+    [[146,180,10],[118,168,-35],[212,127,-50],[210,141,-50],[142,164,-35],[125,94,-125],[242,104,0],[230,167,55],[147,181,10]],
+    [[130,175,70],[149,147,30],[154,146,-20],[132,154,80],[128,152,75],[120,89,-110],[220,100,10],[195,152,70],[131,172,70]],
+    [[213,172,60],[224,157,-50],[218,116,-80],[225,113,-75],[225,116,-75],[216,80,-150],[244,84,-60],[240,159,20],[212,168,60]],
+    [[142,174,25],[141,165,-35],[146,154,-50],[195,139,-50],[126,173,-35],[121,87,-125],[238,109,-5],[220,162,45],[138,176,25]],
+    [[205,171,20],[221,119,-50],[220,119,-50],[144,160,-40],[223,112,-55],[126,83,-145],[244,86,-45],[244,145,10],[209,166,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
+  })));
+  const berserkerLateralHands = [[185,138],[184,139],[179,131],[167,141],[184,146],[181,151],[174,134],[180,135]];
+  function berserker(context, x, y, direction, moving, stride, flashing, blade, item) {
+    if (!ready(berserkerSheet)) return false;
+    const { row, facing: sign } = characterView(direction);
+    if (row === 0 && moving && !blade && ready(berserkerLateralSheet)) {
+      const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+      const [fistX, fistY] = berserkerLateralHands[pose];
+      const frame = {x:pose*320,y:0,w:320,h:288,anchorX:160,fistX,fistY,
+        weaponAngle:-35*Math.PI/180,handCover:18};
+      drawEquippedPose(context,berserkerLateralSheet,frame,21/236,264,x,y,sign,flashing,item);
+      return true;
+    }
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context,berserkerSheet,berserkerFrames[row][pose],21/236,264,x,y,sign,flashing,item);
+    return true;
+  }
+  // Human/Healer Hierophant: whole-body poses with measured weapon grips.
+  const hierophantFrames = [
+    [[146,174,10],[122,168,-35],[213,122,-50],[205,133,-50],[147,159,-35],[126,92,-125],[238,100,0],[231,162,55],[148,168,10]],
+    [[134,174,70],[152,150,30],[154,149,-20],[136,157,80],[128,155,75],[121,82,-110],[222,99,10],[193,158,70],[137,169,70]],
+    [[211,166,60],[230,151,-50],[221,114,-80],[222,129,-75],[222,118,-75],[215,82,-150],[233,72,-60],[245,139,20],[213,157,60]],
+    [[143,170,25],[138,154,-35],[143,152,-50],[195,141,-50],[121,162,-35],[121,92,-125],[231,100,-5],[225,158,45],[141,171,25]],
+    [[202,169,20],[218,118,-50],[218,119,-50],[144,155,-40],[219,111,-55],[122,83,-145],[241,86,-45],[242,137,10],[208,166,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
+  })));
+  const hierophantLateralHands = [[184,136],[184,140],[176,130],[166,144],[178,146],[179,146],[172,129],[178,136]];
+  function hierophant(context, x, y, direction, moving, stride, flashing, blade, item) {
+    if (!ready(hierophantSheet)) return false;
+    const { row, facing: sign } = characterView(direction);
+    if (row === 0 && moving && !blade && ready(hierophantLateralSheet)) {
+      const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+      const [fistX, fistY] = hierophantLateralHands[pose];
+      const frame = {x:pose*320,y:0,w:320,h:288,anchorX:160,fistX,fistY,
+        weaponAngle:-35*Math.PI/180,handCover:18};
+      drawEquippedPose(context,hierophantLateralSheet,frame,21/236,264,x,y,sign,flashing,item);
+      return true;
+    }
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context,hierophantSheet,hierophantFrames[row][pose],21/236,264,x,y,sign,flashing,item);
+    return true;
+  }
+  // Human/Master Blacksmith: tools stay on the belt, equipped weapon is separate.
+  const masterSmithFrames = [
+    [[137,172,10],[118,165,-35],[210,119,-50],[214,136,-50],[133,154,-35],[127,87,-125],[233,103,0],[230,163,55],[130,169,10]],
+    [[126,171,70],[151,143,30],[161,143,-20],[128,151,80],[124,154,75],[120,91,-110],[215,100,10],[188,150,70],[127,167,70]],
+    [[211,166,60],[227,155,-50],[220,114,-80],[222,115,-75],[224,114,-75],[218,80,-150],[238,76,-60],[245,140,20],[215,166,60]],
+    [[132,172,25],[127,156,-35],[131,152,-50],[198,137,-50],[104,165,-35],[121,84,-125],[235,97,-5],[218,155,45],[132,167,25]],
+    [[207,168,20],[222,118,-50],[220,119,-50],[146,155,-40],[221,108,-55],[128,82,-145],[239,92,-45],[240,139,10],[207,166,20]]
+  ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
+    x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
+  })));
+  const masterSmithLateralHands = [[183,136],[183,139],[177,132],[165,133],[183,146],[180,147],[169,134],[178,133]];
+  function masterSmith(context, x, y, direction, moving, stride, flashing, blade, item) {
+    if (!ready(masterSmithSheet)) return false;
+    const { row, facing: sign } = characterView(direction);
+    if (row === 0 && moving && !blade && ready(masterSmithLateralSheet)) {
+      const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+      const [fistX, fistY] = masterSmithLateralHands[pose];
+      const frame = {x:pose*320,y:0,w:320,h:288,anchorX:160,fistX,fistY,
+        weaponAngle:-35*Math.PI/180,handCover:18};
+      drawEquippedPose(context,masterSmithLateralSheet,frame,21/236,264,x,y,sign,flashing,item);
+      return true;
+    }
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context,masterSmithSheet,masterSmithFrames[row][pose],21/236,264,x,y,sign,flashing,item);
+    return true;
+  }
+  // Eight independently drawn lateral phases. One cycle still spans the same
+  // 36 world units as the old four poses; attack and other views use their
+  // original atlases. The whole pose/weapon is mirrored together for west.
+  const lateralRunHands = {
+    adventurer: [[185,140],[180,140],[176,143],[167,139],[185,147],[183,153],[165,145],[176,138]],
+    guardian: [[186,139],[180,146],[179,144],[170,143],[184,147],[182,155],[167,148],[170,140]]
+  };
+  function lateralRun(context, x, y, job, sign, stride, flashing, item) {
+    const sheet = lateralRunSheets[job];
+    if (!ready(sheet)) return false;
+    const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
+    const [fistX, fistY] = lateralRunHands[job][pose];
+    const frame = { x: pose * 320, y: 0, w: 320, h: 288, anchorX: 160,
+      fistX, fistY, weaponAngle: -35 * Math.PI / 180, handCover: 18 };
+    drawEquippedPose(context, sheet, frame, 21 / 236, 264, x, y, sign, flashing, item);
+    return true;
+  }
+  function guardian(context, x, y, direction, moving, stride, flashing, blade, item = gameItems.shortSword) {
+    if (!ready(guardianSheet)) return false;
+    const { row, facing: sign } = characterView(direction);
+    if (row === 0 && moving && !blade && lateralRun(context, x, y, "guardian", sign, stride, flashing, item)) return true;
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    drawEquippedPose(context, guardianSheet, guardianFrames[row][pose], 21 / 236, 264, x, y, sign, flashing, item);
     return true;
   }
 
   function adventurer(context, x, y, direction, moving, stride, flashing, blade, item = gameItems.shortSword) {
-    if (!ready(adventurerSheet) || !ready(adventurerAttackBody)) return false;
+    if (!ready(adventurerSheet)) return false;
     const { row, facing: sign } = characterView(direction);
-    const scale = 21 / 118;
-    if (blade || !moving) {
-      let pose = 3;
-      if (blade && blade.phase < .83) {
-        const step = blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2;
-        pose = sign > 0 ? step : 2 - step;
-      }
-      drawEquippedPose(context, adventurerAttackBody, adventurerAttackFrames[row][pose],
-        scale, 154, x, y, sign, flashing, item);
-      return true;
-    }
-    const frame = adventurerFrames[row][1 + Math.floor(stride / 9) % 4];
-    drawEquippedPose(context, adventurerSheet, frame, scale, 132, x, y, sign, flashing, item);
+    if (row === 0 && moving && !blade && lateralRun(context, x, y, "adventurer", sign, stride, flashing, item)) return true;
+    let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
+    // Mirroring the complete pose also mirrors its blade: keep chronological
+    // wind-up/contact/follow-through on both sides, without swapping hands.
+    drawEquippedPose(context, adventurerSheet, explorerFrames[row][pose], 21 / 236, 264, x, y, sign, flashing, item);
     return true;
   }
 
@@ -1101,11 +1292,31 @@ function createGameplayArt() {
   ];
 
   function character(context, x, y, race, characterClass, direction, moving, stride, flashing, blade, item) {
+    ({race, characterClass} = characterAppearance(race, characterClass));
+    const key = `${race}-${characterClass}`;
+    if (additionalArt[key]) return additionalArt[key].character(context,x,y,race,characterClass,direction,moving,stride,flashing,blade,item);
+    // Keep legacy offline previews usable when they omit the optional modules.
+    if (race === "human" && additionalCharacterProfiles[key]) characterClass = "adventurer";
     if (race === "human" && characterClass === "adventurer") {
       return adventurer(context, x, y, direction, moving, stride, flashing, blade, item);
     }
     if (race === "human" && characterClass === "guardian") {
       return guardian(context, x, y, direction, moving, stride, flashing, blade, item);
+    }
+    if (race === "human" && characterClass === "elementalist") {
+      return elementalist(context, x, y, direction, moving, stride, flashing, blade, item);
+    }
+    if (race === "human" && characterClass === "alchemist") {
+      return alchemist(context, x, y, direction, moving, stride, flashing, blade, item);
+    }
+    if (race === "human" && characterClass === "berserker") {
+      return berserker(context, x, y, direction, moving, stride, flashing, blade, item);
+    }
+    if (race === "human" && characterClass === "healer") {
+      return hierophant(context, x, y, direction, moving, stride, flashing, blade, item);
+    }
+    if (race === "human" && characterClass === "blacksmith") {
+      return masterSmith(context, x, y, direction, moving, stride, flashing, blade, item);
     }
     const sheet = prepareCharacter(race, characterClass);
     if (!ready(sheet)) return false;
@@ -1147,8 +1358,9 @@ function createGameplayArt() {
     if (flashing) context.globalAlpha = .45;
     context.translate(x, y);
     context.scale(sign, 1);
-    context.drawImage(sheet, frame.x + frame.fistX - 5, frame.y + frame.fistY - 5, 10, 10,
-      (frame.fistX - 5 - frame.anchorX) * scale, (frame.fistY - 5 - ground) * scale, 10 * scale, 10 * scale);
+    const cover = frame.handCover || 10, half = cover / 2;
+    context.drawImage(sheet, frame.x + frame.fistX - half, frame.y + frame.fistY - half, cover, cover,
+      (frame.fistX - half - frame.anchorX) * scale, (frame.fistY - half - ground) * scale, cover * scale, cover * scale);
     context.restore();
   }
 

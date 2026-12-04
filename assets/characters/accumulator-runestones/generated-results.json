@@ -1,0 +1,70 @@
+[
+  {
+    "key": "east",
+    "localSource": "sources/east.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-609345fe-4dc5-42e3-aa3b-daad907d53f5.png"
+  },
+  {
+    "key": "south",
+    "localSource": "sources/south.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-5ada9b23-7ebd-4487-8f11-76df1348687a.png"
+  },
+  {
+    "key": "north",
+    "localSource": "sources/north.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-cec8d5c7-2db7-4449-a7f7-492a181c7bb9.png"
+  },
+  {
+    "key": "southeast",
+    "localSource": "sources/southeast.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-0ab9be3f-6736-43e4-84e8-fc50ad4b879d.png"
+  },
+  {
+    "key": "northeast",
+    "localSource": "sources/northeast.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-fe7200a7-d286-4f44-86ab-ae532858d69c.png"
+  },
+  {
+    "key": "lateral-0",
+    "localSource": "sources/accumulator-0.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-a47a740f-c2d7-4b59-902f-d1009dd3cae3.png"
+  },
+  {
+    "key": "lateral-1",
+    "localSource": "sources/accumulator-1.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-af9e6c48-8a9b-465e-b05a-24cb3884a464.png"
+  },
+  {
+    "key": "lateral-2",
+    "localSource": "sources/accumulator-2.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-add7a66d-b42b-4956-b7da-bddf72a9d3e7.png",
+    "previousError": "application network permission was revoked"
+  },
+  {
+    "key": "lateral-3",
+    "localSource": "sources/accumulator-3.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-5f7dca08-9d69-44db-8704-d8dd57517d1e.png"
+  },
+  {
+    "key": "lateral-4",
+    "localSource": "sources/accumulator-4.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-575e72e6-963b-4241-a4dd-9e9d69841e5c.png"
+  },
+  {
+    "key": "lateral-5",
+    "localSource": "sources/accumulator-5.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-d0080b96-5d34-4df6-beff-2636dfbd57b2.png",
+    "previousError": "401 Missing bearer or basic authentication"
+  },
+  {
+    "key": "lateral-6",
+    "localSource": "sources/accumulator-6.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-517e0959-29f1-4b40-a44d-833db8e912d1.png"
+  },
+  {
+    "key": "lateral-7",
+    "localSource": "sources/accumulator-7.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-35fe3325-9717-4779-9192-8ca4f41ba9fa.png",
+    "previousError": "401 Missing bearer or basic authentication"
+  }
+]

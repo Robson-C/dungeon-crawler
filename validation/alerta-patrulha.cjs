@@ -11,7 +11,7 @@ async function main() {
       game.hidden=false;runSeed=39591;depth=1;floor.tiles.fill(1);floor.drops=[];
       floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:${playerX},y:200,health:100,maxHealth:100,energy:500,maxEnergy:500,
-        strength:10,intellect:10,stamina:0,willpower:0,finished:false});
+        strength:10,power:10,stamina:0,willpower:0,finished:false});
       floor.enemies=[{...enemySpawn,type:'skeleton',x:${enemyX},y:200,health:1000,maxHealth:1000,armor:0,stride:0}];
       enemyBehaviorFor(floor.enemies[0],0);`);
     time=0;
@@ -65,11 +65,11 @@ async function main() {
   run("gameTime=2350;abilities.tick(.05)");assert.equal(behavior().alertUntil,4350,"A new poison pulse renews two seconds, without stacking detection multipliers");
   run("floor.enemies[0].x=232;player.x=300");step(4350,0);assert.equal(status(),"idle");
   fresh(260,200);run("floor.enemies[0].fireResistance=100");cast("fire",{x:270,y:200});
-  assert.equal(behavior().alertUntil,2000,"Full resistance retains minimum one and alerts on actual damage");
-  assert.equal(run("floor.enemies[0].health"),999);
+  assert.equal(behavior().alertUntil,2000,"Resistance is capped at 75%; the remaining damage still alerts");
+  assert.equal(run("floor.enemies[0].health"),1000-15*.25);
   fresh(260,200);run("alertEnemyFromDamage(floor.enemies[0],0)");
   assert.equal(behavior().alertUntil,0,"A zero damage notification never alerts");
-  fresh(260,200);run("player.intellect=.1");cast("fire",{x:270,y:200});
+  fresh(260,200);run("player.power=.1");cast("fire",{x:270,y:200});
   assert.equal(behavior().alertUntil,2000,"Low-power attacks keep minimum one and alert");
   fresh(260,200);run("alertEnemyFromDamage(floor.enemies[0],.1)");
   assert.equal(behavior().alertUntil,2000,"A fractional damage notification still alerts");

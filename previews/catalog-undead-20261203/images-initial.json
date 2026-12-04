@@ -1,0 +1,68 @@
+[
+  {
+    "id": "skeleton-skull",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-eeb9ba87-bdeb-4b48-ba7f-2c9224c30a5c.png",
+    "path": "previews\\catalog-undead-20261203\\skeleton-skull.png",
+    "width": 1233,
+    "height": 1275,
+    "transparentPixels": 1162277,
+    "bounds": {
+      "left": 173,
+      "top": 22,
+      "right": 1089,
+      "bottom": 1238
+    },
+    "visibleWidth": 917,
+    "visibleHeight": 1217,
+    "margin": {
+      "left": 173,
+      "top": 22,
+      "right": 143,
+      "bottom": 36
+    }
+  },
+  {
+    "id": "skeleton-worn-armor",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-5d7d06fe-9f99-4e1d-b67f-b121e9069dd8.png",
+    "path": "previews\\catalog-undead-20261203\\skeleton-worn-armor.png",
+    "width": 1233,
+    "height": 1276,
+    "transparentPixels": 1132211,
+    "bounds": {
+      "left": 203,
+      "top": 7,
+      "right": 1078,
+      "bottom": 1252
+    },
+    "visibleWidth": 876,
+    "visibleHeight": 1246,
+    "margin": {
+      "left": 203,
+      "top": 7,
+      "right": 154,
+      "bottom": 23
+    }
+  },
+  {
+    "id": "skeleton-full-armor",
+    "source": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-b9c5778d-0bae-4955-bf50-240225aaef9d.png",
+    "path": "previews\\catalog-undead-20261203\\skeleton-full-armor.png",
+    "width": 1234,
+    "height": 1275,
+    "transparentPixels": 1239182,
+    "bounds": {
+      "left": 254,
+      "top": 70,
+      "right": 1007,
+      "bottom": 1189
+    },
+    "visibleWidth": 754,
+    "visibleHeight": 1120,
+    "margin": {
+      "left": 254,
+      "top": 70,
+      "right": 226,
+      "bottom": 85
+    }
+  }
+]

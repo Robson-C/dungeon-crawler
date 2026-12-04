@@ -1,0 +1,84 @@
+[
+  {
+    "key": "east",
+    "localSource": "sources/east.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-664173be-4aff-4a8d-b81c-18c4e1e76a24.png",
+    "status": "generated"
+  },
+  {
+    "key": "south",
+    "localSource": "sources/south.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-99a8007e-a6fc-40b0-accf-37b5a2cad69b.png",
+    "status": "generated"
+  },
+  {
+    "key": "north",
+    "localSource": "sources/north.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-b92b62fe-23c8-4606-a3dc-db5c793cc7f1.png",
+    "status": "generated"
+  },
+  {
+    "key": "southeast",
+    "localSource": "sources/southeast.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-1ffcb27c-9d8e-41db-8542-a8b539ed5006.png",
+    "status": "generated"
+  },
+  {
+    "key": "northeast",
+    "localSource": "sources/northeast.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-bd8e454c-52f4-4238-b7aa-9663c1ea4c0a.png",
+    "status": "generated"
+  },
+  {
+    "key": "lateral-0",
+    "localSource": "sources/monk-0.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-b98ae49c-4ea1-4257-8a2b-bb96ee6fc95a.png",
+    "status": "generated"
+  },
+  {
+    "key": "lateral-1",
+    "localSource": "sources/monk-1.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-ab9e41e1-e797-42b4-b160-bf677440821b.png",
+    "status": "generated"
+  },
+  {
+    "key": "lateral-2",
+    "localSource": "sources/monk-2.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-10c1b34b-e5ff-40dc-8052-b8cc2c6600b6.png",
+    "status": "generated"
+  },
+  {
+    "key": "lateral-3",
+    "localSource": "sources/monk-3.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-3cc2112f-3622-4608-93d9-be5f477d8af1.png",
+    "status": "generated"
+  },
+  {
+    "key": "lateral-4",
+    "localSource": "sources/monk-4.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-82bd257e-e7ff-46e5-a337-9692bd78abfc.png",
+    "status": "generated",
+    "correctionKey": "lateral-4-opposite-v2"
+  },
+  {
+    "key": "lateral-5",
+    "localSource": "sources/monk-5.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-72ad3c99-9744-4f19-93f3-76bb2e74e4e0.png",
+    "status": "generated",
+    "correctionKey": "lateral-5-opposite-v2"
+  },
+  {
+    "key": "lateral-6",
+    "localSource": "sources/monk-6.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-9ff95d40-8b41-473e-a2f1-57500cbd9b90.png",
+    "status": "generated",
+    "correctionKey": "lateral-6-opposite-v2"
+  },
+  {
+    "key": "lateral-7",
+    "localSource": "sources/monk-7.png",
+    "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-29d79c2f-1bbc-4aec-9c9b-06f8316dffbf.png",
+    "status": "generated",
+    "correctionKey": "lateral-7-opposite-v2"
+  }
+]

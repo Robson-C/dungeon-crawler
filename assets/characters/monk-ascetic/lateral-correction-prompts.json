@@ -1,0 +1,78 @@
+{
+  "tool": "image_gen built-in",
+  "reason": "Clarify near/far leg support so second half does not repeat same leg",
+  "jobs": [
+    {
+      "key": "lateral-4-opposite-v2",
+      "frame": 4,
+      "prompt": "Use case: precise-object-edit. Fix the leg DEPTH / ALTERNATION in one whole-body running frame, not a new character.\nImage1 is approved MONK A outfit/identity. Image2 is the FIRST-HALF running frame that the output must be the OPPOSITE-LEG counterpart of. Image3 is the second-half frame to correct.\nKeep same right-facing profile, exact head/face/hair, ochre crossed tunic, brown waist sash, ivory forearm wraps, brown pants and boots, upper-body lean, EMPTY RIGHT gripping fist in front at waist, empty left hand behind. No weapon/cape/bag. Preserve upper body and hand locations from image3. Draw whole body naturally, no cutout limbs.\nCrucial: first and second half must not look like the SAME leg is cycling twice. Reverse which thigh/calf/boot is CLOSER to the viewer from image2. The near anatomical RIGHT leg lies in front of far left leg at the overlap. Use clearly lighter warm brown on NEAR right trouser leg and boot, distinctly shadowed darker brown on FAR left trouser leg and boot, natural lighting only not different clothing colors. Show distinct two hips-to-boots continuous anatomy with correct occlusion. Do not merely copy the leg layering of image2. Both knees and boots separate. Same smooth detailed painterly fantasy style, compact proportions. True transparent background, no floor, shadow, grid, text or cropped extremities.\nTarget phase: CONTACT: the NEAR RIGHT thigh and shin extend FORWARD toward screen-right with its heel touching ground in front of hip. This entire near forward leg is visibly foreground and brighter. FAR LEFT thigh/leg extend BACK screen-left, toe touching behind, darker and occluded at hip by the near forward thigh. Near forward knee almost straight, no raised knee.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-0.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-4.png"
+      ],
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-82bd257e-e7ff-46e5-a337-9692bd78abfc.png",
+      "localSource": "sources/monk-4.png",
+      "referenceSnapshots": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-0.png",
+        "C:\\Users\\robson.colaco\\.codex\\worktrees\\329d\\dungeon-crawler\\assets\\characters\\monk-ascetic\\sources\\first-pass\\monk-4.png"
+      ]
+    },
+    {
+      "key": "lateral-5-opposite-v2",
+      "frame": 5,
+      "prompt": "Use case: precise-object-edit. Fix the leg DEPTH / ALTERNATION in one whole-body running frame, not a new character.\nImage1 is approved MONK A outfit/identity. Image2 is the FIRST-HALF running frame that the output must be the OPPOSITE-LEG counterpart of. Image3 is the second-half frame to correct.\nKeep same right-facing profile, exact head/face/hair, ochre crossed tunic, brown waist sash, ivory forearm wraps, brown pants and boots, upper-body lean, EMPTY RIGHT gripping fist in front at waist, empty left hand behind. No weapon/cape/bag. Preserve upper body and hand locations from image3. Draw whole body naturally, no cutout limbs.\nCrucial: first and second half must not look like the SAME leg is cycling twice. Reverse which thigh/calf/boot is CLOSER to the viewer from image2. The near anatomical RIGHT leg lies in front of far left leg at the overlap. Use clearly lighter warm brown on NEAR right trouser leg and boot, distinctly shadowed darker brown on FAR left trouser leg and boot, natural lighting only not different clothing colors. Show distinct two hips-to-boots continuous anatomy with correct occlusion. Do not merely copy the leg layering of image2. Both knees and boots separate. Same smooth detailed painterly fantasy style, compact proportions. True transparent background, no floor, shadow, grid, text or cropped extremities.\nTarget phase: DOWN/RECOIL: the NEAR RIGHT foot is planted toward screen-right underneath/slightly in front of hip, weight-bearing knee flexed. FAR LEFT leg bends BACK toward screen-left with heel lifted toward buttock. Near planted thigh and boot must clearly occlude the FAR bent-back thigh, not the reverse.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-1.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-5.png"
+      ],
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-72ad3c99-9744-4f19-93f3-76bb2e74e4e0.png",
+      "localSource": "sources/monk-5.png",
+      "referenceSnapshots": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-1.png",
+        "C:\\Users\\robson.colaco\\.codex\\worktrees\\329d\\dungeon-crawler\\assets\\characters\\monk-ascetic\\sources\\first-pass\\monk-5.png"
+      ]
+    },
+    {
+      "key": "lateral-6-opposite-v2",
+      "frame": 6,
+      "prompt": "Use case: precise-object-edit. Fix the leg DEPTH / ALTERNATION in one whole-body running frame, not a new character.\nImage1 is approved MONK A outfit/identity. Image2 is the FIRST-HALF running frame that the output must be the OPPOSITE-LEG counterpart of. Image3 is the second-half frame to correct.\nKeep same right-facing profile, exact head/face/hair, ochre crossed tunic, brown waist sash, ivory forearm wraps, brown pants and boots, upper-body lean, EMPTY RIGHT gripping fist in front at waist, empty left hand behind. No weapon/cape/bag. Preserve upper body and hand locations from image3. Draw whole body naturally, no cutout limbs.\nCrucial: first and second half must not look like the SAME leg is cycling twice. Reverse which thigh/calf/boot is CLOSER to the viewer from image2. The near anatomical RIGHT leg lies in front of far left leg at the overlap. Use clearly lighter warm brown on NEAR right trouser leg and boot, distinctly shadowed darker brown on FAR left trouser leg and boot, natural lighting only not different clothing colors. Show distinct two hips-to-boots continuous anatomy with correct occlusion. Do not merely copy the leg layering of image2. Both knees and boots separate. Same smooth detailed painterly fantasy style, compact proportions. True transparent background, no floor, shadow, grid, text or cropped extremities.\nTarget phase: PASSING: the NEAR RIGHT knee is raised high FORWARD screen-right, its boot suspended; near thigh comes across IN FRONT of the darker FAR LEFT supporting leg. FAR LEFT leg points DOWN to planted boot beneath hip. Raised near leg is brighter/foreground, planted far leg darker/behind, unlike image2.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-2.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-6.png"
+      ],
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-9ff95d40-8b41-473e-a2f1-57500cbd9b90.png",
+      "localSource": "sources/monk-6.png",
+      "referenceSnapshots": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-2.png",
+        "C:\\Users\\robson.colaco\\.codex\\worktrees\\329d\\dungeon-crawler\\assets\\characters\\monk-ascetic\\sources\\first-pass\\monk-6.png"
+      ]
+    },
+    {
+      "key": "lateral-7-opposite-v2",
+      "frame": 7,
+      "prompt": "Use case: precise-object-edit. Fix the leg DEPTH / ALTERNATION in one whole-body running frame, not a new character.\nImage1 is approved MONK A outfit/identity. Image2 is the FIRST-HALF running frame that the output must be the OPPOSITE-LEG counterpart of. Image3 is the second-half frame to correct.\nKeep same right-facing profile, exact head/face/hair, ochre crossed tunic, brown waist sash, ivory forearm wraps, brown pants and boots, upper-body lean, EMPTY RIGHT gripping fist in front at waist, empty left hand behind. No weapon/cape/bag. Preserve upper body and hand locations from image3. Draw whole body naturally, no cutout limbs.\nCrucial: first and second half must not look like the SAME leg is cycling twice. Reverse which thigh/calf/boot is CLOSER to the viewer from image2. The near anatomical RIGHT leg lies in front of far left leg at the overlap. Use clearly lighter warm brown on NEAR right trouser leg and boot, distinctly shadowed darker brown on FAR left trouser leg and boot, natural lighting only not different clothing colors. Show distinct two hips-to-boots continuous anatomy with correct occlusion. Do not merely copy the leg layering of image2. Both knees and boots separate. Same smooth detailed painterly fantasy style, compact proportions. True transparent background, no floor, shadow, grid, text or cropped extremities.\nTarget phase: UP/PRECONTACT: the NEAR RIGHT thigh rises FORWARD screen-right, knee up with shin beginning to open and boot reaching forward suspended. FAR LEFT leg extends BACK screen-left on toe, darker and behind. Raised forward near thigh clearly occludes far thigh at hip. Keep torso steady.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-3.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-7.png"
+      ],
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-29d79c2f-1bbc-4aec-9c9b-06f8316dffbf.png",
+      "localSource": "sources/monk-7.png",
+      "referenceSnapshots": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/approved-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/assets/characters/monk-ascetic/sources/monk-3.png",
+        "C:\\Users\\robson.colaco\\.codex\\worktrees\\329d\\dungeon-crawler\\assets\\characters\\monk-ascetic\\sources\\first-pass\\monk-7.png"
+      ]
+    }
+  ]
+}

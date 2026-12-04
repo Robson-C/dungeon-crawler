@@ -1,0 +1,26 @@
+{
+  "tool": "image_gen integrado",
+  "skill": "imagegen",
+  "date": "2026-12-03",
+  "authorization": "Aplicação direta confirmada: Cogumelo Errante, Planta Devoradora e Druida; retrato do Cogumelo preservado",
+  "generations": [
+    {
+      "id": "carnivorous-plant",
+      "prompt": "Use case: stylized-concept. Asset: ONE detailed full-body PLANTA DEVORADORA creature illustration for Chaos Crawl bestiary on genuine transparent RGBA background. Image1 approved mushroom is ONLY FINISH/style reference: crisp detailed hand-painted fantasy RPG concept with clear controlled outlines and fine natural material texture. Image2 carnivorous plant animation sheet is ONLY IDENTITY: newly paint ONE whole detailed creature, not a sheet or enlarged sprite. A squat mobile predatory plant: one oversized oval fleshy reddish-brown flytrap-like head with two toothed jaws half open in a grin, ivory triangular teeth, dark red mouth inside; thick curved green stalk supporting head, broad pointed serrated green leaves forming a collar at stalk base and leaf crown on top of head; two short chunky woody root-legs/feet that make it able to walk. Keep reference shape/palette and root feet, no flower pot/base, not humanoid with human arms, no eyes unless already part of plant (reference has none). Three-quarter facing right; mouth/teeth and full leafy silhouette, stalk and all root tips visible. Native painted veins, torn leaf tips, bark texture and subtle glossy organic highlights, match approved mushroom finish. Exactly one head, one continuous stalk, coherent root connections. Figure in central75-80percent with ample transparent margins. NO scenery/floor/ground shadow, halo, smoke/fog/cloud, particles/spores, dripping poison, surrounding aura, text, UI, parchment or frame. Alpha0 beyond silhouette, even diffuse light confined to creature. Native high-resolution at least1200px long edge for reducing clearly into440px parchment panel. Painted2D game art, not photorealistic, not3Drender or pixelart.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/mushroom.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/carnivorous-plant.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-ee41ec24-7a73-4c45-9152-54245e0c0c7a.png"
+    },
+    {
+      "id": "ent",
+      "prompt": "Use case: stylized-concept. Asset: ONE detailed full-body living tree creature portrait for the Chaos Crawl bestiary, named DRUIDA but MUST remain the TREE CREATURE from reference, NOT a human spellcaster. True transparent RGBA background. Image1 approved mushroom is ONLY style/finish reference: detailed hand-painted fantasy RPG, controlled outline, broad readable forms and fine natural textures. Image2 ent animation sheet is IDENTITY only: reconstruct ONE high-resolution whole creature, not a sheet/enlarged sprite. A stout ancient animated tree humanoid composed entirely of twisted brown bark, large trunk torso, knotted angular wooden face with small amber eyes, rootlike wooden beard, branching crown with a few mossy green leaves and tiny muted reddish leaves. Two thick branch-arms ending in oversized gnarled wooden hands; two thick intertwined root-legs/feet. Exactly2arms/2legs; all connect naturally to trunk. Stern expression, hunched powerful tree silhouette, three-quarter facing right, both hands and both root feet clearly readable. Fine bark grooves, knots, cracked wood, small patches of green moss concentrated on shoulders/crown, match sheet identity. No human skin, robe, cloak, hat, staff, weapon or accessories; do not turn into a human druid, do not include mushroom from style reference. All branches/leaf tips/hands/roots fully within central75-80percent, ample transparent margin every side. NO forest/scenery/ground/shadow plane, broad atmospheric halo, fog/cloud/smoke, flying leaves, particles, magical aura, text, UI/frame/parchment. Alpha0 outside figure silhouette. Even diffuse lighting on wood only. Native high resolution at least1200px edge for440px book panel. Hand-painted2D game art, not photorealistic/3Drender/pixelart.",
+      "references": [
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/catalog/portrait-sources/mushroom.png",
+        "C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/assets/enemies/sources/ent.png"
+      ],
+      "output": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-0c5d-7eb1-8b44-cb6dd1510a96\\exec-e95d1ed5-d5e2-45dc-a30b-bdfb67ff8dbc.png"
+    }
+  ]
+}
