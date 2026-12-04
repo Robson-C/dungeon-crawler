@@ -2,7 +2,7 @@
 
 ## Estado
 
-Implementação, integração e revisão concluídas localmente; commit/push autorizados pelo usuário, confirmação remota ainda pendente neste registro. O recibo será acrescentado após verificar a master remota. Nenhuma implantação de site hospedado é parte desta entrega.
+**PUBLICADO NO GITHUB em04/12/2026.** Commit de código, artes e documentação: [`b0c4e23`](https://github.com/Robson-C/dungeon-crawler/commit/b0c4e23ad73081872c4a1482beafbb5d8d5b970f). Push concluído e `git ls-remote origin refs/heads/master` confirmou o mesmo SHA da versão local validada. Este registro posterior altera apenas documentação; nenhuma implantação de site hospedado é parte desta entrega.
 
 ## Conteúdo
 

@@ -1,5 +1,7 @@
 # Catálogo do menu — 29/11/2026
 
+> **PUBLICADO NO GITHUB —04/12/2026:** versão integrada `b0c4e23` na master, com SHA remoto confirmado. [Recibo e limites](../docs/entregas/PUBLICACAO_20261204.md). Avisos de publicação pendente abaixo descrevem etapas anteriores.
+
 > **Entrega consolidada de 04/12/2026 — publicação autorizada:** a candidata da Principal reúne regras10×10,15habilidades,75itens/25armas,pool24tipos/1–50 e artes completas já integradas. Inclui o último corte concluído F2-ICONES-PAGINACAO (ícones sem nome/card e paginação centralizada) e Goblin/Aventureiro da Frente3 com retrato conciliado. [Retomada em outro PC](../CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](../docs/frentes/README.md) e [status do envio](../STATUS_FRENTE.md). Avisos anteriores de “não integrado/não publicado” são históricos; não descrevem novas pendências desta candidata. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam planejadas.
 
 > **Último corte da Frente2 —F2-CARD-CANTONEIRAS-20261204:** acrescentada a plaquinha vazia com cantoneiras douradas como quarta camada independente, mesma posição/proporção da variante discreta preservada. Aplicada para avaliação local, sem texto; não é nova mecânica. Teste catalogo-menu repetido na Principal com quinze habilidades/24tipos.

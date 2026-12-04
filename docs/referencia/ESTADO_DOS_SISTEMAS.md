@@ -1,5 +1,7 @@
 # Estado dos sistemas e integrações
 
+> **PUBLICADO NO GITHUB —04/12/2026:** versão integrada `b0c4e23` na master, com SHA remoto confirmado. [Recibo e limites](../../docs/entregas/PUBLICACAO_20261204.md). Avisos de publicação pendente abaixo descrevem etapas anteriores.
+
 > **Entrega consolidada de 04/12/2026 — publicação autorizada:** a candidata da Principal reúne regras10×10,15habilidades,75itens/25armas,pool24tipos/1–50 e artes completas já integradas. Inclui o último corte concluído F2-ICONES-PAGINACAO (ícones sem nome/card e paginação centralizada) e Goblin/Aventureiro da Frente3 com retrato conciliado. [Retomada em outro PC](../../CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](../../docs/frentes/README.md) e [status do envio](../../STATUS_FRENTE.md). Avisos anteriores de “não integrado/não publicado” são históricos; não descrevem novas pendências desta candidata. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam planejadas.
 
 > **04/12/2026 — P-INTEGRACAO-F23-20261204:** catálogo completo/camadas/cantos/textos da Frente2 e cinco aparências completas adicionais da Frente3 integrados localmente. Regras e15habilidades atuais preservadas; somente sobreposições técnicas foram conciliadas, conforme esclarecimento do usuário. Testes desta versão e limites no fechamento da revisão operacional; não publicado.
@@ -12,8 +14,8 @@
 
 | Local | Versão e alcance |
 | --- | --- |
-| GitHub | Última consulta de origin/master: `6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c`. A integração atual não fez commit/push. Código publicado no repositório não comprova hospedagem. |
-| Principal | master, HEAD 6ecff3d mais alterações locais: regras 10×10/Poder/passivas/reforja/relógio e agora entregas concluídas das Frentes 2 e 3. |
+| GitHub | Versão integrada publicada em04/12/2026: `b0c4e23`, SHA remoto confirmado. Recibo posterior somente documental. Código publicado no repositório não comprova hospedagem. |
+| Principal | master consolidada e publicada: regras10×10/Poder/passivas/reforja/relógio,15habilidades e entregas concluídas das Frentes2/3. |
 | Frente 2 | codex/chaos-frente-2, dc50/dungeon-crawler: base 7×7 mais pool/retratos/catálogo. Sua revisão operacional contém fechamentos posteriores ao status antigo de início. Não recebeu as regras da Principal nesta operação. |
 | Frente 3 | codex/chaos-frente-3/329d: sete humanos ativos e quatro módulos visuais completos entregues. Principal já ligou esses módulos sem copiar regras antigas; F3-APLICAR-GOBLIN-20261204 concluído na origem; a integração equivalente já está ativa na Principal, com retrato alinhado ao fechamento da origem. Nove outras roupas Goblin são estáticas, aprovadas e não animadas. |
 | Produção hospedada | NÃO CONFERIDA; nenhum alvo identificado nesta referência. |

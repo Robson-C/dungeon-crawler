@@ -3052,3 +3052,8 @@ Documentação: README/guia de retomada/AGENTS portátil,14capítulos e planos e
 Não editadas origens, sem subagentes, mensagens, navegador externo, controlePC ou publicação hospedada. Git remoto ainda6ecff3d na conferência; commit/push pendentes somente do envio desta versão final. Preservar histórico: não forçar push nem limpar worktree. Após envio conferir master remota e registrar recibo. Backup/manifesto codex-backups/publicacao-completa-20261204 e evidências homônimas no Git privado.
 
 Conferência do índice Git incluiu os novos arquivos e revelou quatro linhas vazias extras no fim de READMEs/gerador de prévia. Removidas somente linhas finais; sintaxe do gerador reconferida. Sem mudança funcional ou alteração nas origens.
+
+
+## P-PUBLICACAO-20261204 — publicação confirmada
+
+04/12/2026. Commit final de código/artes/documentação `b0c4e23ad73081872c4a1482beafbb5d8d5b970f` criado na master após todas as verificações. Push origin/master concluído de6ecff3d parab0c4e23; consulta independente git ls-remote confirmou exatamente o mesmoSHA. Worktree limpa após o commit. Esta entrada e os recibos atualizam somente documentação para refletir publicação real, sem alterar runtime/testes/artes. Doze suítes e158sintaxes aprovadas, hashes do runtime mantidos. Relatório versionado em docs/entregas, instruções em CONTINUAR_EM_OUTRO_PC.md e AGENTS.md. Frentes2/3 preservadas, sem sincronização reversa; GitHub atualizado não é implantação hospedada. Reserva de implementação encerrada; recibo documental enviado no fluxo autorizado. Nenhuma tarefa de código restante nesta entrega.

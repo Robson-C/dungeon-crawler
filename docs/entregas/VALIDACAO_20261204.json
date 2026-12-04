@@ -1,7 +1,7 @@
 {
   "task": "P-PUBLICACAO-20261204",
   "date": "2026-12-04",
-  "state": "complete-validated-local-push-pending",
+  "state": "published-github-master",
   "base": "6ecff3d5d2bd60a9339a3f1d2e1b5ac896ab253c",
   "integratedCuts": {
     "front2": "F2-ICONES-PAGINACAO-20261204",
@@ -114,5 +114,7 @@
     "No full-run balance assessment"
   ],
   "priorEvidence": "41 integration suites passed before this publication; only changed consumers and cross-system tests repeated here",
-  "correction": "Catalog test initially checked width of hidden skill names; constrained visual size assertions to visible labels, retaining DOM/name/pagination/data checks. No gameplay rule changed."
+  "correction": "Catalog test initially checked width of hidden skill names; constrained visual size assertions to visible labels, retaining DOM/name/pagination/data checks. No gameplay rule changed.",
+  "publishedCodeCommit": "b0c4e23ad73081872c4a1482beafbb5d8d5b970f",
+  "remoteVerified": true
 }

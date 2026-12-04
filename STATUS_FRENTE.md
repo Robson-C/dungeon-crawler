@@ -2,11 +2,11 @@
 
 Atualizado em **04/12/2026**. Estado vivo de responsabilidade e entregas; [regras/estados](DOCUMENTACAO.md), [protocolo](docs/referencia/COORDENACAO_DE_TRABALHOS.md) e [revisão operacional](REVISAO_OPERACIONAL.md).
 
-## P-PUBLICACAO-20261204 — VALIDADA / ENVIO EM ANDAMENTO
+## P-PUBLICACAO-20261204 — CONCLUÍDA / PUBLICADA NO GITHUB
 
-Versão completa integrada e revisada, aguardando confirmação de commit/push da master. Últimos cortes F2-ICONES-PAGINACAO e F3-APLICAR-GOBLIN incorporados, preservando regras10×10/15habilidades. Doze suítes desta candidata e158sintaxes aprovadas; sem navegador nativo ou implantação hospedada. [Relatório/validações](docs/entregas/PUBLICACAO_20261204.md), [retomada em casa](CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](docs/frentes/README.md).
+Versão integrada publicada na **master**, commit de código/artes/documentação `b0c4e23`; SHA remoto conferido após push em04/12/2026. Últimos cortes F2-ICONES-PAGINACAO e F3-APLICAR-GOBLIN incluídos. Doze suítes desta publicação e158sintaxes aprovadas; sem navegador nativo ou implantação hospedada. [Recibo e validações](docs/entregas/PUBLICACAO_20261204.md), [retomar em casa](CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](docs/frentes/README.md).
 
-Autorização explícita do usuário para integrar, revisar, testar, commitar e publicar o conjunto com documentação. Nenhuma implementação pendente dentro desta entrega; Cura evoluída, arte final das cinco habilidades e demais animações Goblin são etapas futuras separadas. Backup/manifesto e logs privados: publicacao-completa-20261204. Frentes preservadas, sem sincronização reversa, subagentes ou controle do PC. Próximo passo: commit e push, conferir SHA remoto e registrar recibo.
+Nenhuma implementação em andamento na Principal. Frentes preservadas, sem sincronização reversa; backups/logs privados publicacao-completa-20261204, relatório portátil versionado. Próximo passo: atualizar master no computador de casa e consultar a documentação antes de iniciar outra tarefa. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam etapas futuras, não pendências desta publicação. Este recibo prevalece sobre avisos históricos abaixo de “não publicado”.
 
 ## Entrega anterior —P-INTEGRACAO-F23-20261204 /CONCLUÍDA
 
