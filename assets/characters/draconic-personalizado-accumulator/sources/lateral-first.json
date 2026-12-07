@@ -1,0 +1,14 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "job": "accumulator",
+  "key": "lateral-first",
+  "localSource": "sources/lateral-first.png",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-accumulator\\identity.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-accumulator\\references\\lateral-first.png"
+  ],
+  "prompt": "Production2Dgame DRACONIC/accumulator wholebodyanimationsheet. EXACT TWO equal columns x TWO equal rows,FOUR FULLBODYFIGURES all STRICTRIGHTFACINGPROFILE3oclock,distinct alternating runphases 0nearcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Pequena assimetria nas curvas dos chifres,uma argola de ouro e moeda antiga,crista desalinhada e expressão calculista. COSTUME:darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6199a1e4-1c28-4382-9dee-087116fd3d78.png",
+  "tool": "imagegen integrated",
+  "sha256": "5de9502f6f94360a8afbf36c314851c2c89dd9d9e25a8335d1ae02f53060deff"
+}

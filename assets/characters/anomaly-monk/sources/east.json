@@ -1,0 +1,14 @@
+{
+  "job": "monk",
+  "key": "east",
+  "localSource": "sources/east.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-monk/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-monk/sources/east.png"
+  ],
+  "prompt": "Production2Dgame ANOMALY/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT SIDE PROFILE facing RIGHT3oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Smooth sides of violet head with narrow rearbound folded crest,one simple darkcord around the solid crest,one darkwood bead bracelet;calm resolute face,not human shavedskin COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-df986821-f24b-476c-b89a-9fb7fb496c12.png",
+  "tool": "imagegen integrated",
+  "task": "P-ANOMALIA-DEZ-20261205",
+  "sha256": "f6fc92aec27b1a5d707d04861759707eb8675982df5e994eae6ca51418c458fc"
+}

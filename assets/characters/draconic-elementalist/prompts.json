@@ -1,0 +1,128 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Elementalista",
+  "requests": [
+    {
+      "job": "elementalist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/east.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same east camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e3b66dbe-b193-44a4-86e2-0a99592fbeca.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "8e4415cb5465c892e17c67698e2617b571e0764d03c189b589c7adc5a0767159"
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. First half run: NEAR arm FORWARD, NEAR leg BACK at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6f8a8bde-6a26-4ad8-8be1-6c6c584bdb7e.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "8f4094fb17a3e0ac413586a3dc1ee57738b34dc37a3a13d1c2ce6c2736c30256"
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. OPPOSITE half run: NEAR arm BACK/DOWN, FAR arm forward; NEAR leg FORWARD at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b165a410-1d37-4bad-aea2-54d8d51664b4.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "0941b035fbe36c548044cb3fddea79a2f66b5c5fdedd67e4d07a3a9059587591"
+    },
+    {
+      "job": "elementalist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/north.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT REAR VIEW facing away12o'clock; BACK of horns/head/shoulders/clothes. NO eyes/nose/face/chest ornaments painted on BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-cea3f680-7d11-4a0f-88f0-60c7bac9854e.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "bc53026aee8c506fb588454828d1f5a7fe8501b985e205c05499e6c9e576cfe0"
+    },
+    {
+      "job": "elementalist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/northeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT REAR THREEQUARTER facing away upper-right1:30. Show broad BACK; at most tiny far profile, NEVER front chest. Especially idle/recovery must show BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-23f4b5ff-4c47-446b-991f-47b8eac01b42.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "bc60dddd775ab35b1a85a6602f6c93c9d4061ac47a681405b4a5238bf3a3e9d6"
+    },
+    {
+      "job": "elementalist",
+      "key": "south",
+      "localSource": "sources/south-initial.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/south.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same south camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e09025ba-1f15-425d-8e1e-c65318692efb.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": false,
+      "sourceSha256": "df3ecc6e689b74449b634a008c06b870e0f9562ee57bf28667f75501a612cd9f"
+    },
+    {
+      "job": "elementalist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/south.png"
+      ],
+      "prompt": "STRICT CAMERA OVERRIDE: ALL NINE HEADS AND TORSOS STRAIGHT TOWARD VIEWER at6o'clock. BOTH EYES equally visible, WIDE MUZZLE CENTERED toward camera, symmetric horns. NEVER profile or threequarter. Image1 provides identity/proportions, NOT head direction. Match frontal pose reference. Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same south camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bb0f1a26-324e-462f-9723-0e6b25ec8f67.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "e4696557be3feeaa9b865264a1d2195454b4d4d61f5f3e9880f7a2de7d160269"
+    },
+    {
+      "job": "elementalist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/southeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same southeast camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0330832d-d119-4eba-9b4e-69404860fce8.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "7f763f89407b8f20f65e99a247bb023ed734ca1105655e58529ab4bd2e7f3497"
+    }
+  ]
+}

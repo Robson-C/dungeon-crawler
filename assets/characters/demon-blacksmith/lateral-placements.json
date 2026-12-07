@@ -1,0 +1,140 @@
+[
+  {
+    "job": "blacksmith",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/blacksmith-0.png",
+        "bounds": {
+          "left": 97,
+          "top": 9,
+          "width": 470,
+          "height": 569
+        },
+        "scale": 0.4147627416520211,
+        "left": 69,
+        "top": 28,
+        "width": 195,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/blacksmith-1.png",
+        "bounds": {
+          "left": 101,
+          "top": 9,
+          "width": 334,
+          "height": 544
+        },
+        "scale": 0.4264705882352941,
+        "left": 78,
+        "top": 32,
+        "width": 142,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/blacksmith-2.png",
+        "bounds": {
+          "left": 142,
+          "top": 12,
+          "width": 339,
+          "height": 576
+        },
+        "scale": 0.40625,
+        "left": 90,
+        "top": 30,
+        "width": 138,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/blacksmith-3.png",
+        "bounds": {
+          "left": 61,
+          "top": 14,
+          "width": 500,
+          "height": 561
+        },
+        "scale": 0.42424242424242425,
+        "left": 61,
+        "top": 26,
+        "width": 212,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/blacksmith-4.png",
+        "bounds": {
+          "left": 81,
+          "top": 9,
+          "width": 522,
+          "height": 572
+        },
+        "scale": 0.4125874125874126,
+        "left": 66,
+        "top": 28,
+        "width": 215,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/blacksmith-5.png",
+        "bounds": {
+          "left": 88,
+          "top": 9,
+          "width": 342,
+          "height": 557
+        },
+        "scale": 0.41651705565529623,
+        "left": 84,
+        "top": 32,
+        "width": 142,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/blacksmith-6.png",
+        "bounds": {
+          "left": 143,
+          "top": 13,
+          "width": 513,
+          "height": 579
+        },
+        "scale": 0.40414507772020725,
+        "left": 94,
+        "top": 30,
+        "width": 207,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/blacksmith-7.png",
+        "bounds": {
+          "left": 0,
+          "top": 16,
+          "width": 585,
+          "height": 576
+        },
+        "scale": 0.4131944444444444,
+        "left": 59,
+        "top": 26,
+        "width": 242,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

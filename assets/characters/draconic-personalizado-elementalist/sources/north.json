@@ -1,0 +1,14 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "job": "elementalist",
+  "key": "north",
+  "localSource": "sources/north.png",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-elementalist\\identity.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-elementalist\\sources\\north.png"
+  ],
+  "prompt": "Production2Dgame DRACONIC/elementalist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact north camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres ligeiramente mais finos e curvados para trás,pequena gema azul na testa,crista mais alinhada e olhar concentrado. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts. CRITICAL CAMERA: ALL NINE FIGURES including idle AND RUNS must show BACK OF HEAD, BACK OF NECK and BACK OF COSTUME. Absolutely NO FACE/EYES/FRONT CHEST in any cell. Image2 may contain wrong legacy fronts: ignore those and make real back-facing north camera in ALL nine cells. 0idleback,1-4runningawayback,5-7attackawayback,8recoveryback.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-13857f01-8b8e-4c2d-a8cb-fd3b978bf9bf.png",
+  "tool": "imagegen integrated",
+  "sha256": "cf60b1628b855caa4b4c1364f8a3aa0186c50e4aae650f2b46104e13a4cbfdfc"
+}

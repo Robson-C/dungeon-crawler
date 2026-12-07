@@ -1,0 +1,128 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Aventureiro",
+  "requests": [
+    {
+      "job": "adventurer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/east.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same east camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a2149b-d863-7b70-abf2-17fb0a103e66/exec-56990535-a930-48b6-b942-dab6a2f125f6.png",
+      "provenance": "Local output recovered after interrupted tool call. File assigned by visual camera/pose classification; exact original request mapping not returned. Planned prompt recorded separately as intended specification, not asserted as exact output receipt.",
+      "recovered": true,
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "40e7936f910520d807118bc2032e78383279f49682482c273ed17a76361e13d7"
+    },
+    {
+      "job": "adventurer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. First half run: NEAR arm FORWARD, NEAR leg BACK at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a2149b-d863-7b70-abf2-17fb0a103e66/exec-727faf6a-83ff-4bc9-8fbe-c5a02323dd34.png",
+      "provenance": "Local output recovered after interrupted tool call. File assigned by visual camera/pose classification; exact original request mapping not returned. Planned prompt recorded separately as intended specification, not asserted as exact output receipt.",
+      "recovered": true,
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "771958fb7b498f31bfb8639644ba7d84f4f21adb95c501c0d61505cc475e03eb"
+    },
+    {
+      "job": "adventurer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. OPPOSITE half run: NEAR arm BACK/DOWN, FAR arm forward; NEAR leg FORWARD at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a2149b-d863-7b70-abf2-17fb0a103e66/exec-af357a40-ca1d-4868-9be5-1534b79c0112.png",
+      "provenance": "Local output recovered after interrupted tool call. File assigned by visual camera/pose classification; exact original request mapping not returned. Planned prompt recorded separately as intended specification, not asserted as exact output receipt.",
+      "recovered": true,
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "e82c76cc3d090c2cce68349f82419762c1cb3937a9c23f08641f32736204e3fa"
+    },
+    {
+      "job": "adventurer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/north.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT REAR VIEW facing away12o'clock; BACK of horns/head/shoulders/clothes. NO eyes/nose/face/chest ornaments painted on BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e64a8628-0872-4ee4-bd58-78c2d641297a.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "fa7f914a6d47709b8c4499db8562e38acb3059964ba1db171a4eabc1b82b1d56"
+    },
+    {
+      "job": "adventurer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/northeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT REAR THREEQUARTER facing away upper-right1:30. Show broad BACK; at most tiny far profile, NEVER front chest. Especially idle/recovery must show BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-125b391c-d687-477e-b226-1a0206df3178.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "bd21921207bd2d096d7ef67e5404a714f66126c18eb4661236c5cbd80fd46cf4"
+    },
+    {
+      "job": "adventurer",
+      "key": "south",
+      "localSource": "sources/south-initial.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/south.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same south camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a2149b-d863-7b70-abf2-17fb0a103e66/exec-f1ac4ee5-0769-4ff3-9fc0-4c83faa92745.png",
+      "provenance": "Local output recovered after interrupted tool call. File assigned by visual camera/pose classification; exact original request mapping not returned. Planned prompt recorded separately as intended specification, not asserted as exact output receipt.",
+      "recovered": true,
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": false,
+      "sourceSha256": "4dfd91ad78ac343d1254b6b3c5551735b0b82aba4abcf33dbaa59d8fc5741a58"
+    },
+    {
+      "job": "adventurer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-south.png"
+      ],
+      "prompt": "Production precise-object-edit. NINE full-body DRAGON C ROBUSTO adventurers in3EQUAL columns x3EQUAL rows, transparent background. IMAGE1 IDENTITY/CLOTHES ONLY; IMAGE2 STRICT FRONT CAMERA/POSES. EVERY HEAD AND TORSO FACE DIRECTLY TOWARD VIEWER at6o'clock, BOTH EYES EQUALLY VISIBLE, centered short wide muzzle straight toward camera, symmetric ivory horns seen from FRONT. NEVER face to right, NEVER threequarter. Rear cloth follows gestures, chest/face stay forward. Exactly dragon identity image1: stocky adult red-copper scaled dragon, short broad squared muzzle/pale ochre chin/amber eyes/TWO thick ivory swept horns,3.8heads tall. Moss green shirt, brown laced leather jerkin/belt/pouches/pants/boots/fingerless gloves, rustorange cloak/brass clasp. No wings/tail/hair/extra jewelry/painted weapon. Empty CLOSED RIGHT FIST. Readorder0idle,1runcontact,2passing,3OPPOSITEcontact,4OPPOSITEpassing,5right-hand windup,6impact,7followthrough,8recovery. Match EXACT frontal image2 anatomy/gestures, replace ONLY identity/clothes. Each cell intact full body at same scale, feet/horns/ears inside generous transparent margins. Painted2D stylized fantasy matchimage1, no floor/shadow/grid/text/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f3bac3dc-865f-4fc8-a249-2de8fa46f161.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "b73470004a62cc1152eb04f44212cb3091a0c969a26c11a376c5d509a77eff5a"
+    },
+    {
+      "job": "adventurer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/southeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same southeast camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b6773f2f-0756-4059-9995-6b495701db9f.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "2adf02139039c19eb20cd08147443b3ab5f2770d4bbe67c834e607018cc34208"
+    }
+  ]
+}

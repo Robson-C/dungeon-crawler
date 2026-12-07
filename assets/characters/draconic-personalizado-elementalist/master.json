@@ -1,0 +1,17 @@
+{
+  "job": "elementalist",
+  "name": "Elementalista",
+  "costume": "midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered",
+  "detail": "Chifres ligeiramente mais finos e curvados para trás,pequena gema azul na testa,crista mais alinhada e olhar concentrado",
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "key": "master",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\previews\\races\\dragon-20261205\\c-robusto.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-elementalist\\approved-costume.png"
+  ],
+  "prompt": "Production2Dgame fullbody DRACONIC/elementalist identity master for ChaosCrawl. Image1 EXACT approved Dragão C Robusto RACE: short BROAD thick reptilian snout,strong angular brow,goldenamber eyes,rustred terracotta scales,creamthroat,thick short ivoryhorns,compact adult3.6heads robustbody,nohumanface/nohumanhair/nohumanears. Image2 EXACT approved CLASSCOSTUME and bodyproportions/pose,do not change clothing. Create personality details only: Chifres ligeiramente mais finos e curvados para trás,pequena gema azul na testa,crista mais alinhada e olhar concentrado. Costume: midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same painting2D fantasy midway cartoon-realism,clear handpaintedshapes,NOTpixel/3D/photo. Fullbody standing neutral3/4 towardright,twoclosedemptyfists,twoarms,twolegs,allhorns/head/fists/boots intact,15%transparentpadding around figure. No weapon/shield/floor/shadow/effects/text/scenery. Shortthick horns may vary gently in silhouette to express class,not become demonhorns or newrace. Keep original approvedartstyle/palette/snout and outfit. True transparentalpha background.",
+  "localSource": "master.png",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-edb430fa-781c-4751-9d05-2bd7b9e4a8b7.png",
+  "tool": "imagegen integrated",
+  "sha256": "b54fffa14af77cb2dbdf747ff018c7001e2170f14fde9a7166115eaaf9cbe17c"
+}

@@ -1,0 +1,142 @@
+{
+  "task": "P-DEMONIO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Elementalista",
+  "requests": [
+    {
+      "job": "elementalist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/east.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/elementalist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT PROFILE facing RIGHT3o'clock,all9figures,side camera. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT CLOTHES:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7d8e1b5e-d561-41d5-9bb9-5661b97ed304.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "37e9e95910fd5bb91b221b3db99e5848b4f3b5204a6374cb396fe3d5bc32d748",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/lateral-first.png"
+      ],
+      "prompt": "Production DEMON/elementalist LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:0nearlegcontact,1passingup,2nearlegback/farlegforwardcontact,3passingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT COSTUME:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6ad73c65-c839-4023-ad29-082edfc48d9f.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "cbf8641f6b98bb5bd81b42a3a022e2db9642459e5505a76e736cee8bbeecd2bf",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production DEMON/elementalist LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT COSTUME:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-74a3b65c-9499-4a35-962f-ade9ee5537b9.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "ce37b62fbd288b849be1cba28142ba16e349c6afb2e3f2c6e3a667e523e978bf",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/north.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/elementalist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT STRAIGHT BACK facing AWAY12o'clock,all9figures.BACK of head/hair/shoulders,no face/eyes/front clasps on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT CLOTHES:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-daa86e03-9914-4683-9d99-c855a6d52480.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "b94172a7ec7d48943c25f6845daf9b18b96982dc60f21f4cb2d225b460572985",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/northeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/elementalist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9figures,back of hair/cape and side only,no front face on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT CLOTHES:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-68ae5219-1aea-4845-9462-5be2dc3b0437.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "3fa64fd916c3f743169b306c4096d79231059810ad5b9b4cb413aa778566c982",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/south.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/elementalist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT FRONT facing viewer6o'clock,all9figures,full face and chest. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT CLOTHES:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e7592915-f344-4308-8867-05fe84453c39.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "60711a63c8cd41ddba3054be7a272f113e9ba7fb06a5dacbfbdb200ea923810b",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-elementalist/sources/southeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/elementalist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER FRONT facing downRIGHT4:30,all9figures,face/chest and near side visible. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive\nEXACT CLOTHES:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-90c3f4d4-e9a9-44bc-9d00-bbf51be6f0aa.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "dcfe1593c02c5b78c895457137b7e9e890cb1775884d93757328be5706c3486d",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "identity": {
+    "source": "master.png",
+    "raceReference": "approved-race.png",
+    "sha256": "f532c91b03c1706b3bc3a151aa1b54423a8fa0102a9f184b760dae463b3b48ac",
+    "inspection": "Identity/outfit/personality confirmed on tenclass contact sheet before animation",
+    "detail": "One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive"
+  },
+  "master": {
+    "job": "elementalist",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/demon-20261205/v2/a-devastador.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png"
+    ],
+    "prompt": "Use case production 2D game selection sprite. ONE intact full-body DEMON, not sheet. True transparent alpha,no floor/shadow/props/text/border. Entire horns/hands/boots with generous margins. Match reference1 APPROVED DEMON A DEVASTADOR racial identity: brick CRIMSON rough skin,inhuman broad squared jaw,heavy deep brow ridges,deep hostile AMBER eyes,two enormous dark charcoal ANGULAR SEGMENTED forward-hooked horns,small lower tusks,pointed ears,coarse black crest. Adult stocky muscular compact build,3.5–4heads tall. Represents DESTRUCTION:threatening,bitter scowl,tense clenched EMPTY fists,no smile,charm or dependable guardian demeanor. No reptilian muzzle/scales/wings/tail. Painted2D midway cartoon/realism,clean bold readable silhouette,broad material shading,not pixelart,photo or3D. Neutral upright game selection pose threequarters facing viewerRIGHT,feet planted,arms down,matching reference1 camera and proportions. Image1 ONLY racial identity/build/art style; do NOT copy adventurer clothes. Image2 ONLY approved class CLOTHING,ignore human face/body/hair/skin. Replace human skin/hands with same crimson demon. Head uncovered,horns/face fully visible. No handheld weapon/shield,magic aura/particles or new equipment. Keep class costume design/colors and approved Demon features strongly consistent while adding the one class personality detail specified below; avoid clutter. Whole figure at least900px tall.\nCLASS Elementalista\nCOSTUME:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood\nPERSONALITY:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-cc0285b9-11da-4f69-8393-e6cc1bf74ed8.png",
+    "tool": "imagegen integrated",
+    "task": "P-DEMONIO-DEZ-20261205",
+    "sha256": "f532c91b03c1706b3bc3a151aa1b54423a8fa0102a9f184b760dae463b3b48ac"
+  },
+  "personality": "One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive"
+}

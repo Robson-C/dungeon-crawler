@@ -1,0 +1,157 @@
+{
+  "task": "P-ANOMALIA-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Guardião",
+  "identity": {
+    "job": "guardian",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "2db7d86dd9158817413ce08ef921387a32c14f35df9ee3bdd17190617c151305",
+    "status": "frozen after tenclass master sheet review",
+    "detail": "Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet",
+    "master": {
+      "job": "guardian",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png"
+      ],
+      "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Guardião\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet\nPERSONALITYDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-17753cec-e637-4fb2-85ea-ba77842a7ed6.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "2db7d86dd9158817413ce08ef921387a32c14f35df9ee3bdd17190617c151305"
+    }
+  },
+  "master": {
+    "job": "guardian",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png"
+    ],
+    "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Guardião\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet\nPERSONALITYDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-17753cec-e637-4fb2-85ea-ba77842a7ed6.png",
+    "tool": "imagegen integrated",
+    "task": "P-ANOMALIA-DEZ-20261205",
+    "sha256": "2db7d86dd9158817413ce08ef921387a32c14f35df9ee3bdd17190617c151305"
+  },
+  "requests": [
+    {
+      "job": "guardian",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/east.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT SIDE PROFILE facing RIGHT3oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e9e6fb17-2c9c-4f6d-87ec-37b21a050b19.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "3ef655e74d6424537f5d025e67cb4fca7c87e7b24d8b498c917e2505c29989da",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9671beb6-8194-4077-886b-1925072180d1.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "4fefedb098f8852e81d35494153ed9fbcd6829473c17a57f67ebafaf054ddfac",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-54414348-032e-4c9c-9c97-9cbb6519009e.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "d992a852fcc4ae1be818d57a5874442e62a83d30c6c6960758147572cd4cd561",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/north.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRAIGHT BACK facing AWAY12oclock,all9;backofhead/coat/armor/cape,no face/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d77220be-1bfe-4ca1-b2a4-1f3bb2f02aa3.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "6dcff898bb1bec7d8460735bade1e4b8b176e01e0f51bd2d6e549785093d4223",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER BACK facing UPRIGHT1:30,all9;backofcrown/coat andsideonly,no fullface/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-fccdba1f-7bbe-4cdc-9f51-2bc8314f1e56.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "961fcb8375e778ef22a01fc78811b1ab587e8c14dba19ad75173dc9a47bc83ab",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/south.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT FRONT facing viewer6oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f4f557ae-bd9b-4295-9bf4-af67cfa6b0d5.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "8e9b864a15b837e245c4ff387833a81d3eef28e349cc3e8beb7c5a21925d1bc9",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/guardian completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER FRONT facing DOWNRIGHT4:30,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet COSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7d3f13d1-ba61-4c52-ae31-ee7dc487bd14.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "910f9c6d6afcea53e72389d8f38823cf6b08989b60b634ac3f57ccd61be1a4e8",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "personality": "Broad compact layered backward crown with low ridges,one narrow darkiron temple brace,firm wide brow and steady stern eyes;core partially visible above steelcollar,never a helmet"
+}

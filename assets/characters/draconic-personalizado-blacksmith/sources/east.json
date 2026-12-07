@@ -1,0 +1,14 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "job": "blacksmith",
+  "key": "east",
+  "localSource": "sources/east.png",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\east.png"
+  ],
+  "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact east camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b632e3de-34a2-4965-8ff9-edc764f254cc.png",
+  "tool": "imagegen integrated",
+  "sha256": "837ee58703fdcbbfa608fa47a0350443fb83588fb4d827b24052ae401a30e3ea"
+}

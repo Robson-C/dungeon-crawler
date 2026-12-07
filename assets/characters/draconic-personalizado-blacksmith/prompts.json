@@ -1,0 +1,159 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Ferreiro",
+  "identity": {
+    "job": "blacksmith",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "9a8e26b6b7b64987b697a3e3af02c8c212c625645bdc293c712008ff4cfaed30",
+    "detail": "Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula",
+    "bounds": [
+      349,
+      44,
+      883,
+      1262
+    ],
+    "margins": [
+      349,
+      44,
+      315,
+      49
+    ],
+    "transparentFraction": 0.7093652739071177,
+    "reviewed": true
+  },
+  "master": {
+    "job": "blacksmith",
+    "name": "Ferreiro",
+    "costume": "sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots",
+    "detail": "Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula",
+    "task": "P-DRAGAO-PERSONALIDADE-20261206",
+    "key": "master",
+    "refs": [
+      "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\previews\\races\\dragon-20261205\\c-robusto.png",
+      "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\approved-costume.png"
+    ],
+    "prompt": "Production2Dgame fullbody DRACONIC/blacksmith identity master for ChaosCrawl. Image1 EXACT approved Dragão C Robusto RACE: short BROAD thick reptilian snout,strong angular brow,goldenamber eyes,rustred terracotta scales,creamthroat,thick short ivoryhorns,compact adult3.6heads robustbody,nohumanface/nohumanhair/nohumanears. Image2 EXACT approved CLASSCOSTUME and bodyproportions/pose,do not change clothing. Create personality details only: Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. Costume: sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Same painting2D fantasy midway cartoon-realism,clear handpaintedshapes,NOTpixel/3D/photo. Fullbody standing neutral3/4 towardright,twoclosedemptyfists,twoarms,twolegs,allhorns/head/fists/boots intact,15%transparentpadding around figure. No weapon/shield/floor/shadow/effects/text/scenery. Shortthick horns may vary gently in silhouette to express class,not become demonhorns or newrace. Keep original approvedartstyle/palette/snout and outfit. True transparentalpha background.",
+    "localSource": "master.png",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-948697eb-e7a0-4004-bb23-fd9b985c2b46.png",
+    "tool": "imagegen integrated",
+    "sha256": "9a8e26b6b7b64987b697a3e3af02c8c212c625645bdc293c712008ff4cfaed30"
+  },
+  "requests": [
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\east.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact east camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b632e3de-34a2-4965-8ff9-edc764f254cc.png",
+      "tool": "imagegen integrated",
+      "sha256": "837ee58703fdcbbfa608fa47a0350443fb83588fb4d827b24052ae401a30e3ea",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\references\\lateral-first.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT TWO equal columns x TWO equal rows,FOUR FULLBODYFIGURES all STRICTRIGHTFACINGPROFILE3oclock,distinct alternating runphases 0nearcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-494902ac-4581-47d5-b430-dfec9984f903.png",
+      "tool": "imagegen integrated",
+      "sha256": "924c66a504d921b6a3a4d0a4e9ba4da62b2e5c703af4fb026d4227b713d4adf7",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\references\\lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT TWO equal columns x TWO equal rows,FOUR FULLBODYFIGURES all STRICTRIGHTFACINGPROFILE3oclock,distinct alternating runphases 4farcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-37ae1664-3636-43d6-b719-1c2e535b3b9a.png",
+      "tool": "imagegen integrated",
+      "sha256": "2ad943391d1fb84926cf11cbb8522461e450b0bdfce147e7bf62a6a04b077b9d",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\north.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact north camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts. CRITICAL CAMERA: ALL NINE FIGURES including idle AND RUNS must show BACK OF HEAD, BACK OF NECK and BACK OF COSTUME. Absolutely NO FACE/EYES/FRONT CHEST in any cell. Image2 may contain wrong legacy fronts: ignore those and make real back-facing north camera in ALL nine cells. 0idleback,1-4runningawayback,5-7attackawayback,8recoveryback.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-2d2ea7c6-79bb-4407-9b28-b7da95b2205e.png",
+      "tool": "imagegen integrated",
+      "sha256": "2c1c5b963d6f306fcc89d68a42291451b642f2be828c680548d0bfdebf78979a",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\northeast.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact northeast camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e6bb9dc6-7ce0-4079-856d-c433b75f12dd.png",
+      "tool": "imagegen integrated",
+      "sha256": "f522a86479b950cee0fdb4630078d962713b3bf0aed72e59e68930dab37ef7b0",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\south.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact south camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4ecb233e-bdef-44b2-80b9-dc29f97bcd14.png",
+      "tool": "imagegen integrated",
+      "sha256": "dd668546cf0317f502bfd49d9d4d225b656aa8edf032bca06371b9ca8a246b78",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "blacksmith",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-blacksmith\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-blacksmith\\sources\\southeast.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/blacksmith wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact southeast camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula. COSTUME:sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1c01533d-c4fc-42d4-ab69-b5b89cdd0625.png",
+      "tool": "imagegen integrated",
+      "sha256": "d3afafaa69146336fd518c4c1c4b37f6db38616f83f8362e6c1ad8277f6d7b27",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

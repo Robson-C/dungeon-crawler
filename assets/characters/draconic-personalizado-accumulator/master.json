@@ -1,0 +1,17 @@
+{
+  "job": "accumulator",
+  "name": "Acumulador",
+  "costume": "darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots",
+  "detail": "Pequena assimetria nas curvas dos chifres,uma argola de ouro e moeda antiga,crista desalinhada e expressão calculista",
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "key": "master",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\previews\\races\\dragon-20261205\\c-robusto.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-accumulator\\approved-costume.png"
+  ],
+  "prompt": "Production2Dgame fullbody DRACONIC/accumulator identity master for ChaosCrawl. Image1 EXACT approved Dragão C Robusto RACE: short BROAD thick reptilian snout,strong angular brow,goldenamber eyes,rustred terracotta scales,creamthroat,thick short ivoryhorns,compact adult3.6heads robustbody,nohumanface/nohumanhair/nohumanears. Image2 EXACT approved CLASSCOSTUME and bodyproportions/pose,do not change clothing. Create personality details only: Pequena assimetria nas curvas dos chifres,uma argola de ouro e moeda antiga,crista desalinhada e expressão calculista. Costume: darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots. Same painting2D fantasy midway cartoon-realism,clear handpaintedshapes,NOTpixel/3D/photo. Fullbody standing neutral3/4 towardright,twoclosedemptyfists,twoarms,twolegs,allhorns/head/fists/boots intact,15%transparentpadding around figure. No weapon/shield/floor/shadow/effects/text/scenery. Shortthick horns may vary gently in silhouette to express class,not become demonhorns or newrace. Keep original approvedartstyle/palette/snout and outfit. True transparentalpha background.",
+  "localSource": "master.png",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-be3ba061-79b0-4d1d-878f-29bc1a603c8d.png",
+  "tool": "imagegen integrated",
+  "sha256": "3fee44728a835f1aed9300b84b15a474096df63195a22a1e43ef6ab86b58f757"
+}

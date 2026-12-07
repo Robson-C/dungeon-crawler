@@ -1,0 +1,14 @@
+{
+  "job": "berserker",
+  "key": "east",
+  "localSource": "sources/east.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/east.png"
+  ],
+  "prompt": "Production complete 2D game sprite sheet DEMON/berserker. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT PROFILE facing RIGHT3o'clock,all9figures,side camera. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:One small chipped horn tip and a thin old cheek scar,untamed coarse black crest;exposed powerful CRIMSON shoulders/arms,furious clenched jaw\nEXACT CLOTHES:Sleeveless brown leather jerkin,grey fur shoulder mantle,red waist sash,brown trousers,forearm linen wraps,brown folded boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7ab41b93-2882-4bfa-8f47-37b16e278439.png",
+  "tool": "imagegen integrated",
+  "task": "P-DEMONIO-DEZ-20261205",
+  "sha256": "02ea51d7bd8e817727411b033cec58377137a604fd8e12a7fd660a6fe0d58385"
+}

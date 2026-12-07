@@ -1,0 +1,157 @@
+{
+  "task": "P-ANOMALIA-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Berserker",
+  "identity": {
+    "job": "berserker",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "4bb150080613304561bdba63e3f7ca132b302b699ffddef06b6fb544192b47b9",
+    "status": "frozen after tenclass master sheet review",
+    "detail": "Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle",
+    "master": {
+      "job": "berserker",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png"
+      ],
+      "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Berserker\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms\nPERSONALITYDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bc58cf4d-440b-4f9e-8879-b27119da35f9.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "4bb150080613304561bdba63e3f7ca132b302b699ffddef06b6fb544192b47b9"
+    }
+  },
+  "master": {
+    "job": "berserker",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png"
+    ],
+    "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Berserker\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms\nPERSONALITYDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bc58cf4d-440b-4f9e-8879-b27119da35f9.png",
+    "tool": "imagegen integrated",
+    "task": "P-ANOMALIA-DEZ-20261205",
+    "sha256": "4bb150080613304561bdba63e3f7ca132b302b699ffddef06b6fb544192b47b9"
+  },
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/east.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT SIDE PROFILE facing RIGHT3oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-65ab7367-6726-47ab-afbb-5003e5432ea5.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "742bbffe018c46c2865075f1e9524cee6b8d5418579b8c7be26f909c10f199cf",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-addfe8ae-3af1-4c8d-ab0d-b981d9b987ab.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "7850821ef87cc0003a8d839181560a16f0a856f7538873430fad1a2e7d40f995",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-deaae49a-3499-4a51-8fa9-669259ac44e0.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "65becf90daea0f8838a08301f1bd3abcdf52f8e1c416deea4c6a50bbb479bc9c",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/north.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRAIGHT BACK facing AWAY12oclock,all9;backofhead/coat/armor/cape,no face/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-de1af945-d9ad-4119-b695-51ed143853ce.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "062e7ed0fba3563e9973972234c9b4fc87c655d9828d2eea4b1772fb7356f26b",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER BACK facing UPRIGHT1:30,all9;backofcrown/coat andsideonly,no fullface/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0d94f9b7-f989-4ef9-871c-927746c499a6.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "954625e497e841e8f3c4578fdaf55d65ed00c245f870c45577de36b0ff38255a",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/south.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT FRONT facing viewer6oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3f65136a-b6cc-4b6d-9939-2b268a24983f.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "ec521c9fade424888da894a4c462efa32213e26abc1b283b5cea3485746a002a",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER FRONT facing DOWNRIGHT4:30,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible VIOLET condensed elemental sinewyarms. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7723f9d2-c080-4415-ba28-e9a7ac267d8b.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "5464879171762c207c5048de5d34115bf7af147bfa1c962b36089421c3f1353e",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "personality": "Wilder larger swept-back jagged crown with long solid ridges,one split notch through near ridge,fiery copper currents stronger at near cheek;wide tense brow and clenchedmouth,fully VIOLET elemental arms,never flesh/red demon muscle"
+}

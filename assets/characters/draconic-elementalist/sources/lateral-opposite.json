@@ -1,0 +1,12 @@
+{
+  "job": "elementalist",
+  "key": "lateral-opposite",
+  "localSource": "sources/lateral-opposite.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/sources/lateral-opposite.png"
+  ],
+  "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/elementalist. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved elementalist costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. OPPOSITE half run: NEAR arm BACK/DOWN, FAR arm forward; NEAR leg FORWARD at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b165a410-1d37-4bad-aea2-54d8d51664b4.png"
+}

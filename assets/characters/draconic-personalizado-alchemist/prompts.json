@@ -1,0 +1,159 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Alquimista",
+  "identity": {
+    "job": "alchemist",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "c11b550942c79fe74d1d2df69bfb7189edd7b26e61d0de6312abe321454f5b97",
+    "detail": "Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa",
+    "bounds": [
+      350,
+      44,
+      888,
+      1266
+    ],
+    "margins": [
+      350,
+      44,
+      300,
+      56
+    ],
+    "transparentFraction": 0.7038124099279932,
+    "reviewed": true
+  },
+  "master": {
+    "job": "alchemist",
+    "name": "Alquimista",
+    "costume": "darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots",
+    "detail": "Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa",
+    "task": "P-DRAGAO-PERSONALIDADE-20261206",
+    "key": "master",
+    "refs": [
+      "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\previews\\races\\dragon-20261205\\c-robusto.png",
+      "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\approved-costume.png"
+    ],
+    "prompt": "Production2Dgame fullbody DRACONIC/alchemist identity master for ChaosCrawl. Image1 EXACT approved Dragão C Robusto RACE: short BROAD thick reptilian snout,strong angular brow,goldenamber eyes,rustred terracotta scales,creamthroat,thick short ivoryhorns,compact adult3.6heads robustbody,nohumanface/nohumanhair/nohumanears. Image2 EXACT approved CLASSCOSTUME and bodyproportions/pose,do not change clothing. Create personality details only: Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. Costume: darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Same painting2D fantasy midway cartoon-realism,clear handpaintedshapes,NOTpixel/3D/photo. Fullbody standing neutral3/4 towardright,twoclosedemptyfists,twoarms,twolegs,allhorns/head/fists/boots intact,15%transparentpadding around figure. No weapon/shield/floor/shadow/effects/text/scenery. Shortthick horns may vary gently in silhouette to express class,not become demonhorns or newrace. Keep original approvedartstyle/palette/snout and outfit. True transparentalpha background.",
+    "localSource": "master.png",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7b32914b-7b79-432d-bbdb-8310c0aa9f27.png",
+    "tool": "imagegen integrated",
+    "sha256": "c11b550942c79fe74d1d2df69bfb7189edd7b26e61d0de6312abe321454f5b97"
+  },
+  "requests": [
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-alchemist\\sources\\east.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact east camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-86e4c039-37a1-4240-b45c-b9e8a6790589.png",
+      "tool": "imagegen integrated",
+      "sha256": "9962d934f2623c3e9f077acdda7a62c8f928962ee6355ea64740b0ce1c185bc5",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\references\\lateral-first.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT TWO equal columns x TWO equal rows,FOUR FULLBODYFIGURES all STRICTRIGHTFACINGPROFILE3oclock,distinct alternating runphases 0nearcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6a654a1e-dad0-4179-898f-196e18c3da22.png",
+      "tool": "imagegen integrated",
+      "sha256": "113ac4e9fdb62024328d7980a08d27808d1e95132cea81fcdb94c708c1e19f2c",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\references\\lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT TWO equal columns x TWO equal rows,FOUR FULLBODYFIGURES all STRICTRIGHTFACINGPROFILE3oclock,distinct alternating runphases 4farcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e17e362c-d012-4e3d-a5a2-3e39b7f86188.png",
+      "tool": "imagegen integrated",
+      "sha256": "233bbdda243dec7ba2d32d3f4d4e61ab2d8eb8ac3b0d3a3c36e9dcf7a4fd8dbc",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-alchemist\\sources\\north.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact north camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts. CRITICAL CAMERA: ALL NINE FIGURES including idle AND RUNS must show BACK OF HEAD, BACK OF NECK and BACK OF COSTUME. Absolutely NO FACE/EYES/FRONT CHEST in any cell. Image2 may contain wrong legacy fronts: ignore those and make real back-facing north camera in ALL nine cells. 0idleback,1-4runningawayback,5-7attackawayback,8recoveryback.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bca268cd-fa6b-4026-a984-be719f246a0f.png",
+      "tool": "imagegen integrated",
+      "sha256": "b44b94aafc5bacd4497e33951fc03ca999172c9dc9d91c6d49e156246c560e82",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-alchemist\\sources\\northeast.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact northeast camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-735bc03e-62b7-4f33-96f9-411a3ad70293.png",
+      "tool": "imagegen integrated",
+      "sha256": "e126a09dfe04e84f21939805dc2a7dcc97d428d0415e749ca81488cfd26a15f2",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-alchemist\\sources\\south.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact south camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b8d7e40b-a7da-4ee0-ad06-043649b29abc.png",
+      "tool": "imagegen integrated",
+      "sha256": "d3dd1e25fc737a1dc18a0a58462c1b7134ccf631317bddd63dc10dcee6965e94",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-DRAGAO-PERSONALIDADE-20261206",
+      "job": "alchemist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-alchemist\\identity.png",
+        "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-alchemist\\sources\\southeast.png"
+      ],
+      "prompt": "Production2Dgame DRACONIC/alchemist wholebodyanimationsheet. EXACT THREE equal columns x THREE equal rows,NINE FULLBODYFIGURES,all exact southeast camera like image2. Rowmajor:0idle,1runcontact,2runpassingup,3oppositecontact,4runpassingdown,5attackwindup,6attackextension,7followthrough,8recover. Image1 EXACT NEW classidentity/personality/costume;image2 ONLY OLD FULLBODY MOTION/CAMERA/layout reference,replace repeatedhorns/crest/expression withimage1. Approved RACE Dragão C Robusto,short BROAD reptiliansnout,rustred terracottascales,creamthroat,amber eyes,thickivoryhorns,compactadult3.6headsrobustbody. PERSONALITY:Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa. COSTUME:darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots. Painted2Dfantasy midwaycartoon/realism,NOTpixel/3D/photo/humanface. Twoarms/twolegs,RIGHTFISTEMPTYreadyforseparateweapon,noheldweapons/shields/effects. Maintain head/horns/accessories/personality in EVERY camera and pose. EVERYwholefigureincludinghorns/crest/fists/cape/boots entirelywithinitsOWNcell,atmost70%cellheight,cleartransparenthorizontalgutterminimum50pxACROSSentiresheetbetweenrows,15%paddingabovehorns/belowboots. Exactequalgrid,widegutters,nocutfigure/nobodyfromneighbor,no detachedparts. True transparentalphaoutsidefigures,nofloor/shadow/text/grid/scenery/particles/aura. Realdistinctwholebodyposes notcopiedframes;noarticulatedcutouts.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6de422fc-914a-4858-b318-1171b2cedac6.png",
+      "tool": "imagegen integrated",
+      "sha256": "2adc849333de8770ae79a9b8b09c24b5d58f7ced39763801b1deb215b9b8d6b8",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

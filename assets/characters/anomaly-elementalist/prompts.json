@@ -1,0 +1,157 @@
+{
+  "task": "P-ANOMALIA-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Elementalista",
+  "identity": {
+    "job": "elementalist",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "5efaf4f94b0d06c1048152783f07c17840b20a641373845a7f2cf1773ea9c79d",
+    "status": "frozen after tenclass master sheet review",
+    "detail": "Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs",
+    "master": {
+      "job": "elementalist",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png"
+      ],
+      "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Elementalista\nCOSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered\nPERSONALITYDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3753e56e-b605-4dd3-9ff9-5a9c04e81ce9.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "5efaf4f94b0d06c1048152783f07c17840b20a641373845a7f2cf1773ea9c79d"
+    }
+  },
+  "master": {
+    "job": "elementalist",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/anomaly-20261205/c-nucleo-caotico.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png"
+    ],
+    "prompt": "Production2Dgame selectionsprite,ONE complete ANOMALY fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/text/weapon. Entirehead/crown/cape/hands/boots inside amplemargins. Image1 ONLY EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. Image2 ONLYexact approvedclasscostume design/colors,IGNOREhumanface/hair/skin/anatomy. Same painted2Dfantasyfinish midwaycartoon/realism,compactadult3.6heads tall,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection THREEQUARTERtowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons,twoarms/twolegs. Head/facevisible,nofullhelmet/hood,handsrecognisable glovesaccordingcostume. No handheldweapon/shield/magic,onlysecuredcostumepropsfromreference. Same scale/proportions asimage1. Wholecharacteratleast900pxtall. Personalize the class with belowdetail while preservingrace,not merely a clothing swap.\nCLASS:Elementalista\nCOSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered\nPERSONALITYDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3753e56e-b605-4dd3-9ff9-5a9c04e81ce9.png",
+    "tool": "imagegen integrated",
+    "task": "P-ANOMALIA-DEZ-20261205",
+    "sha256": "5efaf4f94b0d06c1048152783f07c17840b20a641373845a7f2cf1773ea9c79d"
+  },
+  "requests": [
+    {
+      "job": "elementalist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/east.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT SIDE PROFILE facing RIGHT3oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-470a3d9f-a3a3-4e10-a310-084c3fba0289.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "b7075afc2b01657a4dedf4fd84628bc86382cd0133996a7fbaa951a7de99b05d",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b416284b-61b5-4de1-8a9f-191f0d315bf0.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "15c0dd3c6f229b81e3fda163ee32f357079e02229290136ca4a1682a66199b24",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACT FULLBODY FIGURES. ALLstrictRIGHTFACINGPROFILE3oclock. FOUR distinctrunphases rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-eb2ac82c-e570-4ca6-acae-bd780164107d.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "f91ac8ef206dc1995a148ff01232701f80ce39fbd5adf04a8923f9b0fe4c4c02",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/north.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRAIGHT BACK facing AWAY12oclock,all9;backofhead/coat/armor/cape,no face/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-57cd1dfe-6fb8-4d83-a3ac-33ead03bc854.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "fb3b287bde293da32eb7fe1d1f7439c69d9a0db7baa4482ff27a9e590b57f883",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER BACK facing UPRIGHT1:30,all9;backofcrown/coat andsideonly,no fullface/chest/frontcore/frontornaments. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b7eef2a7-d7e0-446b-8b20-7aadf673e66f.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "101f313edc4c4aa4271adcb8d50fd5d6944d0860124d182f9728f5efb7732533",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/south.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. STRICT FRONT facing viewer6oclock,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ee1ded28-0f86-4d79-8e31-fec3e937d669.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "9849c048d063ce122460cf5e5f57e813910678dce34d0eefc67923e210c90cdb",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "elementalist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/anomaly-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-elementalist/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame ANOMALY/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACT FULLBODY FIGURES. THREEQUARTER FRONT facing DOWNRIGHT4:30,all9. NINE distinctfullbodyposes rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Movements1-4showalternatelegs/arms,notduplicates;windupraisedrightfist,impactextendedrightfist,followthroughrightfistmovedthrougharc. Image1 ONLY EXACT APPROVEDclassidentity/costume/details,IGNOREstandingpose/camera. Image2 ONLY camera,posemovementsandgridlayout,IGNOREvampireface/skin/hair/fangs/anatomy. EXACT APPROVED ANOMALY C CHAOTIC CORE identity:connected SOLID DENSE violet/indigo condensed elemental matter,soft blue and copper currents contained INSIDE exposed body,small WHITEGOLD core at baseofthroat,sharp WHITEGOLD luminous eyes,compact smooth irregular face with pronouncedbrow and firmmouth,coherent overlapping backward curls/ridges of dense violetmatter replacing hair. Opaque shaded bodyvolume,not a transparent ghost,not fog/firecloud. No fleshtone skin,red demonskin,humanhair/horns/scales/robot/skull. No aura/particles/tendrils outsidebody. The body IS dense matter,not a human with a glowing hairstyle. Retain this distinct chaotic nonbiologicalrace in everyclass,with minor coherent crown-shape/personality changes only. CLASSDETAIL:Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Solid coherent crown/head and TWOarms/TWOlegs perfigure,EMPTY CLOSED RIGHTFIST for separatelyrenderedweapon,NOheldweapon/shield/effects/auras. Samepainted2Dstyle,compactadult3.6heads,samebodyscale/proportions/costumeinsideEVERYcell. Everyhead/crown/cape/boot/fist ENTIRELY INSIDEITSOWNcellwithGENEROUStransparentgutters. EXACTtransparentalphaoutsidefigures/no greybackground,paper,floor,shadow,text/grid/frame/no particles. Classfrontpropsstayonlyfront,notontheback. No 2heads/extraarm/duplicatefists,no limbcutouts/collage. Eachposeisonecompletepaintedfigure. Separate every fullfigure bycleargutters,do nottouchneighborcell.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d44fb4d3-f37a-4f52-80f2-fa04e8bb9a82.png",
+      "tool": "imagegen integrated",
+      "task": "P-ANOMALIA-DEZ-20261205",
+      "sha256": "7fd50f70e2b6d65052c129c03ea23c9856013cfab3eb871818b8d88b20e543bd",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "personality": "Higher finer crown of five compact folded whorls,small bluewhite diamond set at forehead;precise focused expression,cyan/copper internal currents organized in fine opposing arcs"
+}

@@ -1,0 +1,128 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Guardião",
+  "requests": [
+    {
+      "job": "guardian",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/east.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same east camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-27069bf5-7fa4-48e5-9972-e6b30cc7a906.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "e38444dcb716b1c510fc57b191c0304d49e1e4a3e75d1c4af09cdbdf445e840b"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. First half run: NEAR arm FORWARD, NEAR leg BACK at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-a4eb71a7-da07-4bb8-9515-b2f07b0e5598.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "fd80928e8d02af5d1daa89911175c7bd948d5e48b1b623b99d8e192e1896efd9"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/lateral-opposite.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. OPPOSITE half run: NEAR arm BACK/DOWN, FAR arm forward; NEAR leg FORWARD at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-64293241-88b6-4452-9903-224e037348e8.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "45abb3621af483ba4695f3d8378b365a71fdff29cea44c52e9a092daf5a04ead"
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/north.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT REAR VIEW facing away12o'clock; BACK of horns/head/shoulders/clothes. NO eyes/nose/face/chest ornaments painted on BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c3ec8fa0-13ae-4552-b021-b9b4948121b9.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "9747825d49e8c239fcaa92b8cff06a882354a90578667a36cc6aeabe8107871b"
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/northeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT REAR THREEQUARTER facing away upper-right1:30. Show broad BACK; at most tiny far profile, NEVER front chest. Especially idle/recovery must show BACK. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1b24fb00-46a9-450b-881c-167709edd37a.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "3522de54ba529c689caba775519638b6167536443f59a1669f1bb13683eb157f"
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "localSource": "sources/south-initial.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/south.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same south camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-15f91e11-0fc2-4249-8cdf-a56f54d6422c.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": false,
+      "sourceSha256": "e55d745e8757aa97a74366eaa2efe3f4b970bc19d182a3fb9f1fde47792feece"
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/south.png"
+      ],
+      "prompt": "STRICT CAMERA OVERRIDE: ALL NINE HEADS AND TORSOS STRAIGHT TOWARD VIEWER at6o'clock. BOTH EYES equally visible, WIDE MUZZLE CENTERED toward camera, symmetric horns. NEVER profile or threequarter. Image1 provides identity/proportions, NOT head direction. Match frontal pose reference. Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same south camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c8b1ed65-4593-4892-a203-e325e7a67517.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "6acd28d77344117f515273bad947392483dba9a76e09f13679aa5ab541b392ae"
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-guardian/sources/southeast.png"
+      ],
+      "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/guardian. Image1 ONLY dragon identity/proportions, IGNORE adventurer clothing. Image2 ONLY approved guardian costume, IGNORE human identity. Image3 ONLY poses/camera, IGNORE Goblin face/body proportions/jewelry. NINE intact full-body figures in THREE EQUAL COLUMNS by THREE EQUAL ROWS. Same southeast camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist melee windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs in1–4. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Head completely uncovered, no helmet/shield. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bf40c8e6-5e8e-44ac-89a7-bc2f5559ff62.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "c0f9d99ae25702a4bb50cf30de4ae4099245a9b4466de40cc129c0edb52eecf9"
+    }
+  ]
+}

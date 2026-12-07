@@ -1,0 +1,17 @@
+{
+  "job": "adventurer",
+  "source": "master.png",
+  "localSource": "identity.png",
+  "sha256": "0e7b4c94c166982c401585e62675a1edb3fea580cabb6974b2c2d422c92dbbaa",
+  "status": "frozen after tenclass master sheet review",
+  "detail": "Original C three coherent overlapping swept-back curls of dense violet elemental matter,whitegold throatcore and sharp warm whitegold eyes;no extra accessory",
+  "master": {
+    "task": "P-ANOMALIA-DEZ-20261205",
+    "job": "adventurer",
+    "key": "master",
+    "localSource": "master.png",
+    "source": "previews/races/anomaly-20261205/c-nucleo-caotico.png",
+    "userSelected": true,
+    "sha256": "0e7b4c94c166982c401585e62675a1edb3fea580cabb6974b2c2d422c92dbbaa"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "job": "elementalist",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/demon-20261205/v2/a-devastador.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-elementalist.png"
+  ],
+  "prompt": "Use case production 2D game selection sprite. ONE intact full-body DEMON, not sheet. True transparent alpha,no floor/shadow/props/text/border. Entire horns/hands/boots with generous margins. Match reference1 APPROVED DEMON A DEVASTADOR racial identity: brick CRIMSON rough skin,inhuman broad squared jaw,heavy deep brow ridges,deep hostile AMBER eyes,two enormous dark charcoal ANGULAR SEGMENTED forward-hooked horns,small lower tusks,pointed ears,coarse black crest. Adult stocky muscular compact build,3.5–4heads tall. Represents DESTRUCTION:threatening,bitter scowl,tense clenched EMPTY fists,no smile,charm or dependable guardian demeanor. No reptilian muzzle/scales/wings/tail. Painted2D midway cartoon/realism,clean bold readable silhouette,broad material shading,not pixelart,photo or3D. Neutral upright game selection pose threequarters facing viewerRIGHT,feet planted,arms down,matching reference1 camera and proportions. Image1 ONLY racial identity/build/art style; do NOT copy adventurer clothes. Image2 ONLY approved class CLOTHING,ignore human face/body/hair/skin. Replace human skin/hands with same crimson demon. Head uncovered,horns/face fully visible. No handheld weapon/shield,magic aura/particles or new equipment. Keep class costume design/colors and approved Demon features strongly consistent while adding the one class personality detail specified below; avoid clutter. Whole figure at least900px tall.\nCLASS Elementalista\nCOSTUME:Long midnight blue coat with cream/gold trim,cream sash,high collar,dark trousers,brown boots,brass fastenings;no hood\nPERSONALITY:One small deep ochre angular rune carved-looking mark on forehead,black crest divided into three coarse spikes;amber hostile eyes,not attractive",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-cc0285b9-11da-4f69-8393-e6cc1bf74ed8.png",
+  "tool": "imagegen integrated",
+  "task": "P-DEMONIO-DEZ-20261205",
+  "sha256": "f532c91b03c1706b3bc3a151aa1b54423a8fa0102a9f184b760dae463b3b48ac"
+}

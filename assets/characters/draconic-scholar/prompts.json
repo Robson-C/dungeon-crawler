@@ -1,0 +1,113 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Estudioso",
+  "requests": [
+    {
+      "job": "scholar",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-scholar/sources/east.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE strict RIGHT SIDE VIEW, face/torso point right at3o'clock. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-247f972a-ad4b-4ff0-8bc6-1cd143ef1184.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "2096b69f83ac36d457e0843c5a272f24c70aa7a6d2c6c97d22c734cdc36b4483"
+    },
+    {
+      "job": "scholar",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm FORWARD, NEAR leg BACK at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3f132a39-b4be-4446-b383-24e32ecc7310.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "e02a45b8bd5a1f8ba44b40141c3c88d70945aed8b78ac76d9cced268aacfc51c"
+    },
+    {
+      "job": "scholar",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm BACK/DOWN, FAR arm forward, NEAR leg FORWARD at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9670d593-e9df-4c61-990d-5bac150e52a6.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "82b8edccc2e18abf88ce6216214204cf7968c12b0fd24bf8f5fa1d57513e5db9"
+    },
+    {
+      "job": "scholar",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-scholar/sources/north.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT STRAIGHT REAR VIEW at12o'clock, facing away. BACK OF HORNS/HEAD/CLOTHES, NO EYES/NO NOSE/NO FACE/chest ornaments on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-bde278ca-75c8-45a3-b75f-01b34e3ded08.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "7ba53f7b16a502656e8846bad52f1402acea98b3a4217a97bea2529c81ff94b9"
+    },
+    {
+      "job": "scholar",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-scholar/sources/northeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT REAR THREEQUARTER toward upper right away at1:30. Show broad BACK of clothes, not front chest. Idle/recovery too. Rear bandoliers/straps PLAIN, no chest tokens on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f0d03a7c-c889-452e-985d-7a1ef56c507b.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "4f710ac954521eb32e5647a831faf9b8e33422966297ea003e16fea56880cbfa"
+    },
+    {
+      "job": "scholar",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-scholar/sources/south.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE HEADS/TORSOS STRICT STRAIGHT FRONT toward viewer at6o'clock. BOTH EYES equally visible, muzzle centered, horns symmetric. NEVER right profile/threequarter. Image1 is identity ONLY not camera. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-31c1e5fc-96d6-43f1-9f33-a91f6c68b86a.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "8b58a5330d57b4d8b6052df0428aebdfd9185f5da5704f0761b70f30e0f23147"
+    },
+    {
+      "job": "scholar",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-scholar.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-scholar/sources/southeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/scholar. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. Front threequarter lower-right, same camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved LIBRARIAN C: BURGUNDY high-collar shirt rolled sleeves, BEIGE fitted buttoned waistcoat, short burgundy tunic tails, brown messenger strap and ONE hip satchel with TWO green/red books secured, brown belt/pants/boots/fingerless gloves. Back of waistcoat plain with strap; books never held. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f960efa0-4814-4915-8523-6b8f7f13872b.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "fd2541d8737c7ddd9a9d58c91d5c1c97db150c0f4ad7f88096e296c6aae84ab1"
+    }
+  ]
+}

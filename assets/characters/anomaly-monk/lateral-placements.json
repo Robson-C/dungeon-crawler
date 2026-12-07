@@ -1,0 +1,140 @@
+[
+  {
+    "job": "monk",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/monk-0.png",
+        "bounds": {
+          "left": 58,
+          "top": 13,
+          "width": 505,
+          "height": 572
+        },
+        "scale": 0.4125874125874126,
+        "left": 54,
+        "top": 28,
+        "width": 208,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/monk-1.png",
+        "bounds": {
+          "left": 94,
+          "top": 13,
+          "width": 354,
+          "height": 573
+        },
+        "scale": 0.4048865619546248,
+        "left": 74,
+        "top": 32,
+        "width": 143,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/monk-2.png",
+        "bounds": {
+          "left": 52,
+          "top": 14,
+          "width": 509,
+          "height": 549
+        },
+        "scale": 0.4262295081967213,
+        "left": 45,
+        "top": 30,
+        "width": 217,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/monk-3.png",
+        "bounds": {
+          "left": 60,
+          "top": 14,
+          "width": 558,
+          "height": 544
+        },
+        "scale": 0.4375,
+        "left": 45,
+        "top": 26,
+        "width": 244,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/monk-4.png",
+        "bounds": {
+          "left": 62,
+          "top": 15,
+          "width": 541,
+          "height": 574
+        },
+        "scale": 0.41114982578397213,
+        "left": 54,
+        "top": 28,
+        "width": 222,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/monk-5.png",
+        "bounds": {
+          "left": 78,
+          "top": 15,
+          "width": 397,
+          "height": 536
+        },
+        "scale": 0.43283582089552236,
+        "left": 66,
+        "top": 32,
+        "width": 172,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/monk-6.png",
+        "bounds": {
+          "left": 67,
+          "top": 15,
+          "width": 447,
+          "height": 564
+        },
+        "scale": 0.4148936170212766,
+        "left": 51,
+        "top": 30,
+        "width": 185,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/monk-7.png",
+        "bounds": {
+          "left": 103,
+          "top": 15,
+          "width": 545,
+          "height": 561
+        },
+        "scale": 0.42424242424242425,
+        "left": 48,
+        "top": 26,
+        "width": 231,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

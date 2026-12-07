@@ -1,0 +1,129 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Berserker",
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/east.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE strict RIGHT SIDE VIEW, face/torso point right at3o'clock. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-7bd7e38b-8aed-4929-a997-8ccfdf8e38b8.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "d37eb8df01a0dfbfbd2f09c8727484c862da871355346efdaf1dc0a22181a5df"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm FORWARD, NEAR leg BACK at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9d507e94-6267-4f69-a607-a70b332e7a1a.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "c845c4d0bdf6024f24e8aa7fc77116dd1a3ca6f07df110f4b5e252a3946c9f0a"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm BACK/DOWN, FAR arm forward, NEAR leg FORWARD at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-983e8c5a-29ed-411d-9c5f-592a19ed50b8.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "5722be83a3fc4da414b59c6c44e256f8f79a9819c5043984b3b33ac07ab9a8c8"
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/north.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT STRAIGHT REAR VIEW at12o'clock, facing away. BACK OF HORNS/HEAD/CLOTHES, NO EYES/NO NOSE/NO FACE/chest ornaments on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-258aff25-c3d0-4261-b752-b46fa528c047.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "a5307728a7d4218f84a464a1d849ddb2ffedd69b6f47fea5bf8454f97b166ffc"
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast-initial-late.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/northeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT REAR THREEQUARTER toward upper right away at1:30. Show broad BACK of clothes, not front chest. Idle/recovery too. Rear bandoliers/straps PLAIN, no chest tokens on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3168393a-706f-439e-9ea4-16d481051faf.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": false,
+      "sourceSha256": "5f5f5bc1b4161ebc1551e4b60d914dd5732d739af7eece122d486bc6e5226ef3"
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/northeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT REAR THREEQUARTER toward upper right away at1:30. Show broad BACK of clothes, not front chest. Idle/recovery too. Rear bandoliers/straps PLAIN, no chest tokens on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "retryReason": "Original request remained pending while all other batch2 views completed.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ee0fffad-6cd9-4235-8e77-211f237068df.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "a73bb91e6c424336c6c7cdfffc2f76dad6d722ebe042cee2a8363d2ae6402c7e"
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/south.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE HEADS/TORSOS STRICT STRAIGHT FRONT toward viewer at6o'clock. BOTH EYES equally visible, muzzle centered, horns symmetric. NEVER right profile/threequarter. Image1 is identity ONLY not camera. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e341867e-852a-4dbc-b500-54892e434ebb.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "335825bcb3a9ff35e1a8a94f30313682c97298bd4b88f504dd432ce9180cbce1"
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-berserker/sources/southeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/berserker. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. Front threequarter lower-right, same camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare red-scaled arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f39f212b-0959-4070-a306-f350c4cdc536.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "7d38b45fbfb615502a628fd10c75f40f3a0ee916e2468553801c20326f084ce9"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "task": "P-DEMONIO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Curandeiro",
+  "requests": [
+    {
+      "job": "healer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/east.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/healer. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT PROFILE facing RIGHT3o'clock,all9figures,side camera. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT CLOTHES:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-00b9d7cd-bc4b-40b8-936f-c1edb7775e98.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "cf5960a219c560275f04553069ffcb2fadc21d638f76611eb5a7c2a3e487663b",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/lateral-first.png"
+      ],
+      "prompt": "Production DEMON/healer LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:0nearlegcontact,1passingup,2nearlegback/farlegforwardcontact,3passingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT COSTUME:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-dd3d7354-d566-4d8a-b040-e2ce38d36d63.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "56cd01e8007d6c2588445fce22009347dc8cb82ebab72e70f11c0454812e72a7",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production DEMON/healer LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT COSTUME:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3034fa4e-3072-47da-aa05-17c03d791bc0.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "a88e9fcb18cc75c2d68b1f95fec7c1e8335c825897025285f3b6e28e93182f9e",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/north.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/healer. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT STRAIGHT BACK facing AWAY12o'clock,all9figures.BACK of head/hair/shoulders,no face/eyes/front clasps on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT CLOTHES:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f0d8e597-26eb-4c2f-bccf-4e68b67ccb22.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "4e9addbf56df7f3d6adbaf6b6af86167235053bd3ebaf05266e878f09d213b47",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/northeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/healer. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9figures,back of hair/cape and side only,no front face on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT CLOTHES:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-588e9417-5db8-4744-99c5-8a1b05bce060.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "4701f0d6dd4ba02a35e15d920413a36a04619ea9771b410d5963a46c36883f28",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/south.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/healer. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT FRONT facing viewer6o'clock,all9figures,full face and chest. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT CLOTHES:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-eeacf4e8-70e7-4551-8fba-c8729431d678.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "a0468ed5b1945c993438923694ceee66c9dacc16b834e55ab87e8e0570dec3b5",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "healer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-healer/sources/southeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/healer. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER FRONT facing downRIGHT4:30,all9figures,face/chest and near side visible. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly\nEXACT CLOTHES:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-16f18ee3-3605-4344-b97c-a03ced797aaf.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "031d7d67f527ea6d503697170db11d58d03454456b205c6f22c297105fed35b0",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "identity": {
+    "source": "master.png",
+    "raceReference": "approved-race.png",
+    "sha256": "7741001c20577d57106fd5e68361a9aa45cea776c2b8f19a778f192ca7a438bd",
+    "inspection": "Identity/outfit/personality confirmed on tenclass contact sheet before animation",
+    "detail": "Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly"
+  },
+  "master": {
+    "job": "healer",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/demon-20261205/v2/a-devastador.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-healer.png"
+    ],
+    "prompt": "Use case production 2D game selection sprite. ONE intact full-body DEMON, not sheet. True transparent alpha,no floor/shadow/props/text/border. Entire horns/hands/boots with generous margins. Match reference1 APPROVED DEMON A DEVASTADOR racial identity: brick CRIMSON rough skin,inhuman broad squared jaw,heavy deep brow ridges,deep hostile AMBER eyes,two enormous dark charcoal ANGULAR SEGMENTED forward-hooked horns,small lower tusks,pointed ears,coarse black crest. Adult stocky muscular compact build,3.5–4heads tall. Represents DESTRUCTION:threatening,bitter scowl,tense clenched EMPTY fists,no smile,charm or dependable guardian demeanor. No reptilian muzzle/scales/wings/tail. Painted2D midway cartoon/realism,clean bold readable silhouette,broad material shading,not pixelart,photo or3D. Neutral upright game selection pose threequarters facing viewerRIGHT,feet planted,arms down,matching reference1 camera and proportions. Image1 ONLY racial identity/build/art style; do NOT copy adventurer clothes. Image2 ONLY approved class CLOTHING,ignore human face/body/hair/skin. Replace human skin/hands with same crimson demon. Head uncovered,horns/face fully visible. No handheld weapon/shield,magic aura/particles or new equipment. Keep class costume design/colors and approved Demon features strongly consistent while adding the one class personality detail specified below; avoid clutter. Whole figure at least900px tall.\nCLASS Curandeiro\nCOSTUME:Burgundy long robe with ivory angular shoulder mantle and ivory front panels,gold trim,brass round clasp,brown belt,brown boots\nPERSONALITY:Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3e169369-aba6-4840-b2e6-8b15dd95e9d2.png",
+    "tool": "imagegen integrated",
+    "task": "P-DEMONIO-DEZ-20261205",
+    "sha256": "7741001c20577d57106fd5e68361a9aa45cea776c2b8f19a778f192ca7a438bd"
+  },
+  "personality": "Small black volcanic-stone sun brooch on chest clasp,one narrow ivory wrap near horn base,short coarse dark swept hair;stern forbidding red demon face,never smiling kindly"
+}

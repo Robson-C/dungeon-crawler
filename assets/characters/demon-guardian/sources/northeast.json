@@ -1,0 +1,14 @@
+{
+  "job": "guardian",
+  "key": "northeast",
+  "localSource": "sources/northeast.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/northeast.png"
+  ],
+  "prompt": "Production complete 2D game sprite sheet DEMON/guardian. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9figures,back of hair/cape and side only,no front face on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:A narrow worn iron reinforcing band around the base of one horn,short tightly brushed back dark hair; massive lowered brow,menacing vigilant expression\nEXACT CLOTHES:Silver steel plate armor,bronze accents,layered pauldrons,gauntlets,tassets,greaves,steel boots,dark red short cape,brown belt;head uncovered. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d47ae9c5-0a6c-48f0-9fbf-7e358a66396d.png",
+  "tool": "imagegen integrated",
+  "task": "P-DEMONIO-DEZ-20261205",
+  "sha256": "581b9dd24f97cb127d44bd90f4d3d9acfd0cff3b6b16661a47468ce8a61a08f9"
+}

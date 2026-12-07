@@ -1,0 +1,140 @@
+[
+  {
+    "job": "alchemist",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/alchemist-0.png",
+        "bounds": {
+          "left": 137,
+          "top": 59,
+          "width": 411,
+          "height": 485
+        },
+        "scale": 0.4865979381443299,
+        "left": 70,
+        "top": 28,
+        "width": 200,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/alchemist-1.png",
+        "bounds": {
+          "left": 138,
+          "top": 61,
+          "width": 298,
+          "height": 483
+        },
+        "scale": 0.4803312629399586,
+        "left": 78,
+        "top": 32,
+        "width": 143,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/alchemist-2.png",
+        "bounds": {
+          "left": 173,
+          "top": 49,
+          "width": 279,
+          "height": 495
+        },
+        "scale": 0.4727272727272727,
+        "left": 90,
+        "top": 30,
+        "width": 132,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/alchemist-3.png",
+        "bounds": {
+          "left": 134,
+          "top": 51,
+          "width": 467,
+          "height": 494
+        },
+        "scale": 0.4817813765182186,
+        "left": 53,
+        "top": 26,
+        "width": 225,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/alchemist-4.png",
+        "bounds": {
+          "left": 121,
+          "top": 42,
+          "width": 463,
+          "height": 501
+        },
+        "scale": 0.47105788423153694,
+        "left": 69,
+        "top": 28,
+        "width": 218,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/alchemist-5.png",
+        "bounds": {
+          "left": 116,
+          "top": 55,
+          "width": 329,
+          "height": 488
+        },
+        "scale": 0.47540983606557374,
+        "left": 82,
+        "top": 32,
+        "width": 156,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/alchemist-6.png",
+        "bounds": {
+          "left": 162,
+          "top": 44,
+          "width": 306,
+          "height": 501
+        },
+        "scale": 0.46706586826347307,
+        "left": 91,
+        "top": 30,
+        "width": 143,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/alchemist-7.png",
+        "bounds": {
+          "left": 130,
+          "top": 46,
+          "width": 505,
+          "height": 499
+        },
+        "scale": 0.47695390781563124,
+        "left": 57,
+        "top": 26,
+        "width": 241,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

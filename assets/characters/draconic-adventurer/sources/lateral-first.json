@@ -1,0 +1,13 @@
+{
+  "job": "adventurer",
+  "key": "lateral-first",
+  "localSource": "sources/lateral-first.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+  ],
+  "prompt": "Use case precise-object-edit. Production complete game sprite sheet for DRAGON/adventurer. Image1 strict dragon identity AND clothing, image2 ONLY poses/camera, ignore Goblin/Alchemist outfit and face. FOUR intact full-body figures in TWO EQUAL COLUMNS by TWO EQUAL ROWS, right-facing SIDE VIEW. First half run: NEAR arm FORWARD, NEAR leg BACK at contact; then compression/passing/flight. Truly alternate leg support. Match reference gestures. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME MUST MATCH: Moss-green rolled-sleeve shirt, brown laced leather jerkin, brown belt/brass buckle/two pouches, brown pants/travel boots/fingerless gloves, rust-orange cloak/single brass clasp. EXACT approved Dragon C adventurer clothes. Complete body drawn in EACH cell, identical scale/costume/proportions, TWO legs distinct, horns/feet/fists wholly inside each cell with ample transparent gutters. No separate limb pieces/collage. Genuine transparent alpha, no floor/shadows/text/grid/borders/scenery/additional props.",
+  "generatedSource": "C:/Users/Robson/.codex/generated_images/01a2149b-d863-7b70-abf2-17fb0a103e66/exec-727faf6a-83ff-4bc9-8fbe-c5a02323dd34.png",
+  "provenance": "Local output recovered after interrupted tool call. File assigned by visual camera/pose classification; exact original request mapping not returned. Planned prompt recorded separately as intended specification, not asserted as exact output receipt.",
+  "recovered": true
+}

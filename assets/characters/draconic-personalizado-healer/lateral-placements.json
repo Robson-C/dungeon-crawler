@@ -1,0 +1,140 @@
+[
+  {
+    "job": "healer",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/healer-0.png",
+        "bounds": {
+          "left": 121,
+          "top": 56,
+          "width": 447,
+          "height": 500
+        },
+        "scale": 0.472,
+        "left": 72,
+        "top": 28,
+        "width": 211,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/healer-1.png",
+        "bounds": {
+          "left": 124,
+          "top": 61,
+          "width": 312,
+          "height": 492
+        },
+        "scale": 0.4715447154471545,
+        "left": 79,
+        "top": 32,
+        "width": 147,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/healer-2.png",
+        "bounds": {
+          "left": 150,
+          "top": 45,
+          "width": 314,
+          "height": 502
+        },
+        "scale": 0.46613545816733065,
+        "left": 82,
+        "top": 30,
+        "width": 146,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/healer-3.png",
+        "bounds": {
+          "left": 135,
+          "top": 48,
+          "width": 485,
+          "height": 498
+        },
+        "scale": 0.4779116465863454,
+        "left": 58,
+        "top": 26,
+        "width": 232,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/healer-4.png",
+        "bounds": {
+          "left": 107,
+          "top": 63,
+          "width": 449,
+          "height": 481
+        },
+        "scale": 0.49064449064449067,
+        "left": 60,
+        "top": 28,
+        "width": 220,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/healer-5.png",
+        "bounds": {
+          "left": 117,
+          "top": 64,
+          "width": 322,
+          "height": 479
+        },
+        "scale": 0.48434237995824636,
+        "left": 70,
+        "top": 32,
+        "width": 156,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/healer-6.png",
+        "bounds": {
+          "left": 143,
+          "top": 52,
+          "width": 311,
+          "height": 483
+        },
+        "scale": 0.484472049689441,
+        "left": 77,
+        "top": 30,
+        "width": 151,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/healer-7.png",
+        "bounds": {
+          "left": 121,
+          "top": 52,
+          "width": 492,
+          "height": 483
+        },
+        "scale": 0.4927536231884058,
+        "left": 38,
+        "top": 26,
+        "width": 242,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

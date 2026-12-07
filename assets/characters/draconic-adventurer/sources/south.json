@@ -1,0 +1,11 @@
+{
+  "job": "adventurer",
+  "key": "south",
+  "localSource": "sources/south.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-south.png"
+  ],
+  "prompt": "Production precise-object-edit. NINE full-body DRAGON C ROBUSTO adventurers in3EQUAL columns x3EQUAL rows, transparent background. IMAGE1 IDENTITY/CLOTHES ONLY; IMAGE2 STRICT FRONT CAMERA/POSES. EVERY HEAD AND TORSO FACE DIRECTLY TOWARD VIEWER at6o'clock, BOTH EYES EQUALLY VISIBLE, centered short wide muzzle straight toward camera, symmetric ivory horns seen from FRONT. NEVER face to right, NEVER threequarter. Rear cloth follows gestures, chest/face stay forward. Exactly dragon identity image1: stocky adult red-copper scaled dragon, short broad squared muzzle/pale ochre chin/amber eyes/TWO thick ivory swept horns,3.8heads tall. Moss green shirt, brown laced leather jerkin/belt/pouches/pants/boots/fingerless gloves, rustorange cloak/brass clasp. No wings/tail/hair/extra jewelry/painted weapon. Empty CLOSED RIGHT FIST. Readorder0idle,1runcontact,2passing,3OPPOSITEcontact,4OPPOSITEpassing,5right-hand windup,6impact,7followthrough,8recovery. Match EXACT frontal image2 anatomy/gestures, replace ONLY identity/clothes. Each cell intact full body at same scale, feet/horns/ears inside generous transparent margins. Painted2D stylized fantasy matchimage1, no floor/shadow/grid/text/collage.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f3bac3dc-865f-4fc8-a249-2de8fa46f161.png"
+}

@@ -1,0 +1,142 @@
+{
+  "task": "P-DEMONIO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Alquimista",
+  "requests": [
+    {
+      "job": "alchemist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/east.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/alchemist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT PROFILE facing RIGHT3o'clock,all9figures,side camera. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT CLOTHES:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f677a2cb-4269-4b20-af35-e8b8c2dfbb00.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "fed970990637dfbb6b27babc5eb1a38bc43583c46ca74f16ddbf299c44bcbc84",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production DEMON/alchemist LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:0nearlegcontact,1passingup,2nearlegback/farlegforwardcontact,3passingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT COSTUME:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-187b754d-5474-4719-8026-152520f9147d.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "d5fd7d2bfafcff3bfa7814c15d42d777c29b7f5c1d64d8c6e8ed75f3124fcc00",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production DEMON/alchemist LATERAL RUNNING cycle. FOUR WHOLE full-body running figures EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS. ALL strict RIGHT-FACING PROFILE3o'clock. Four DIFFERENT phases inrowmajor:4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Clearly alternate near/farfeet,bentoppositearms,contact/airborne/passposes,NOT4duplicates. Image1 EXACT SAME DEMON classidentity/costume/detail,IGNOREstandingpose. Image2 ONLYfourrunningphase/camera/layoutreference,IGNOREdragonanatomy/clothes. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT COSTUME:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. ClosedEMPTYrightfist forweapon renderedseparately,no heldweapon/shield/spell. Entirehorns/hair/boots/cape/handsinside eachcell,generous transparentmargins andgutters,identicalbodyscaleandheadidentity. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/borders/scenery/magic. Individuallypainted fullbodies,no limbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-761a5a25-0855-4239-bc44-586c38a05ec6.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "a53d6988e2ad21e400f4e4320a1d85e183f0014b5899c35d4f0345be2438c303",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/north.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/alchemist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT STRAIGHT BACK facing AWAY12o'clock,all9figures.BACK of head/hair/shoulders,no face/eyes/front clasps on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT CLOTHES:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4a8e9790-9b37-4931-a9d8-6655a30140a0.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "4321a2cb3de9621860794fee02b238b770a4a0f3cb2a27af8074a7282cee6d8f",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/northeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/alchemist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9figures,back of hair/cape and side only,no front face on back. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT CLOTHES:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-cef56ec3-812f-4f7d-85eb-f130f08151bf.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "7a4ad43465f849179e88093cedc14b8aebbb02a10369677efc5adbe119b377a8",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/south.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/alchemist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT FRONT facing viewer6o'clock,all9figures,full face and chest. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT CLOTHES:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b7a50ed5-83fb-44d8-abf2-7dacd3edebe4.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "3396344debd2e73b3a43ad4a5e03f114c3554783d5dac78807ba6cec3a86e54d",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "alchemist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-alchemist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-alchemist/sources/southeast.png"
+      ],
+      "prompt": "Production complete 2D game sprite sheet DEMON/alchemist. NINE intact full-body figures EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER FRONT facing downRIGHT4:30,all9figures,face/chest and near side visible. Rowmajor poses0neutralidle,1running contact nearlegforward,2running passing,3OPPOSITE contact FARlegforward,4OPPOSITE passing,5RIGHT-FIST melee windup,6impact punch/swing,7followthrough,8relaxedrecovery. Real alternating legs1–4,obvious arm/leg swings. Image1 EXACT DEMON identity/classcostume/personality accessory,IGNORE its camera/pose. Image2 ONLY camera/movement/layoutguide,IGNORE dragonhead/anatomy/clothing/palette/ornaments. EXACT approved DEMON A DEVASTADOR identity:coarse brick-crimson skin on face/fingers,inhuman broad squared jaw and heavy ridged brow,hostile recessed amber eyes,small lower tusks,pointed ears,two enormous DARK CHARCOAL ANGULAR segmented forward-hooked horns and coarse black hair. Compact stocky muscular adult3.5–4heads tall,not a human tiefling/model/baby. DESTRUCTION personality,furious severe scowl,never smile/charm/kind expression. No reptile snout/scales/wings/tail. SAME painted2Dart midwaycartoon/realism,broad shading,readable silhouette.\nCLASS DETAIL IN EVERY RELEVANT VIEW:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint\nEXACT CLOTHES:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots. EMPTY CLOSED RIGHT FIST ready for separately rendered weapon,NO painted weapon/shield/magic. SameSCALE/head/torso/costume acrossall9,anatomicalright hand mustmove withthe punchingarm;two distinctlegs. Complete horns/boots/fists/cape whollyinside eachcell withgenerous transparentgutters. One FULLBODY drawing percell,no limbpieces/collage. TRUE TRANSPARENTALPHA,no floor/shadows/text/grid/border/scenery/particles/glow/aura. Front ornaments onlyonfront,not onback. Keep headidentity severe evenonrunningposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1961a37a-3044-4fc1-b1ea-e13d2d6406fb.png",
+      "tool": "imagegen integrated",
+      "task": "P-DEMONIO-DEZ-20261205",
+      "sha256": "e2d8d9db4184c8fec50c5b896a3f66911b825ff0411a18a473c1470b9d1eaebd",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "identity": {
+    "source": "master.png",
+    "raceReference": "approved-race.png",
+    "sha256": "de5e7c6643dd171d2f0597cccfb3928ec8937fde24bd6a86ef6b944f08550d70",
+    "inspection": "Identity/outfit/personality confirmed on tenclass contact sheet before animation",
+    "detail": "Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint"
+  },
+  "master": {
+    "job": "alchemist",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/demon-20261205/v2/a-devastador.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-alchemist.png"
+    ],
+    "prompt": "Use case production 2D game selection sprite. ONE intact full-body DEMON, not sheet. True transparent alpha,no floor/shadow/props/text/border. Entire horns/hands/boots with generous margins. Match reference1 APPROVED DEMON A DEVASTADOR racial identity: brick CRIMSON rough skin,inhuman broad squared jaw,heavy deep brow ridges,deep hostile AMBER eyes,two enormous dark charcoal ANGULAR SEGMENTED forward-hooked horns,small lower tusks,pointed ears,coarse black crest. Adult stocky muscular compact build,3.5–4heads tall. Represents DESTRUCTION:threatening,bitter scowl,tense clenched EMPTY fists,no smile,charm or dependable guardian demeanor. No reptilian muzzle/scales/wings/tail. Painted2D midway cartoon/realism,clean bold readable silhouette,broad material shading,not pixelart,photo or3D. Neutral upright game selection pose threequarters facing viewerRIGHT,feet planted,arms down,matching reference1 camera and proportions. Image1 ONLY racial identity/build/art style; do NOT copy adventurer clothes. Image2 ONLY approved class CLOTHING,ignore human face/body/hair/skin. Replace human skin/hands with same crimson demon. Head uncovered,horns/face fully visible. No handheld weapon/shield,magic aura/particles or new equipment. Keep class costume design/colors and approved Demon features strongly consistent while adding the one class personality detail specified below; avoid clutter. Whole figure at least900px tall.\nCLASS Alquimista\nCOSTUME:Dark brown practical coat,burgundy scarf and split coat tails,black/brown gloves,belt with small potion bottles,brown trousers and tall boots\nPERSONALITY:Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-2d2fdaeb-afc0-46a8-b578-ed800142c158.png",
+    "tool": "imagegen integrated",
+    "task": "P-DEMONIO-DEZ-20261205",
+    "sha256": "de5e7c6643dd171d2f0597cccfb3928ec8937fde24bd6a86ef6b944f08550d70"
+  },
+  "personality": "Brass goggles with one amber lens and one dark green lens resting just below horns,slightly uneven coarse cropped dark hair;sharp suspicious hostile squint"
+}

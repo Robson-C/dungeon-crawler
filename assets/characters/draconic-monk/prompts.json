@@ -1,0 +1,113 @@
+{
+  "task": "P-DRAGAO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Monge",
+  "requests": [
+    {
+      "job": "monk",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-monk/sources/east.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE strict RIGHT SIDE VIEW, face/torso point right at3o'clock. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c53e8934-b9f9-49d2-a77a-a0e44e25184f.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "sourceSha256": "1d52c9963f656f4fa51329b457c71a374f410fa44617f558d9260a0e4f0f70d7"
+    },
+    {
+      "job": "monk",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm FORWARD, NEAR leg BACK at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-475c3ec7-ce3b-4320-91d1-08892accccc9.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "sourceSha256": "a2a0c70201c66086c0c6c6de038460715331e3b0a66ecbfcf3679c62bde2c4fe"
+    },
+    {
+      "job": "monk",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. FOUR COMPLETE full-body figures exactly TWO EQUAL COLUMNS by TWO EQUAL ROWS, right facing SIDE VIEW. NEAR arm BACK/DOWN, FAR arm forward, NEAR leg FORWARD at first contact, then compression/passing/flight. Match exact four poses in image3, two legs clearly alternate support. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3e469e2f-f598-4f84-9a64-82a6665bf218.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "sourceSha256": "aa9a9192fe2553dd32d51393de765d5a648e6ddd269325fbadd1784cfd527fb8"
+    },
+    {
+      "job": "monk",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-monk/sources/north.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT STRAIGHT REAR VIEW at12o'clock, facing away. BACK OF HORNS/HEAD/CLOTHES, NO EYES/NO NOSE/NO FACE/chest ornaments on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d8e53f7d-5e20-40e1-bcd7-3c0261509108.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "sourceSha256": "9ccc8b679a5d112117de9a0525cb0eef778623cc08a8d7f9abcd384dba183c70"
+    },
+    {
+      "job": "monk",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-monk/sources/northeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE STRICT REAR THREEQUARTER toward upper right away at1:30. Show broad BACK of clothes, not front chest. Idle/recovery too. Rear bandoliers/straps PLAIN, no chest tokens on back. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-844d0415-f8fb-4372-b28a-7bcc8090e9fa.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "sourceSha256": "d60a2c011e9bddb9ea635364059a72ba1f677ec5329e6c2d7005d003fc721d4b"
+    },
+    {
+      "job": "monk",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-monk/sources/south.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. ALL NINE HEADS/TORSOS STRICT STRAIGHT FRONT toward viewer at6o'clock. BOTH EYES equally visible, muzzle centered, horns symmetric. NEVER right profile/threequarter. Image1 is identity ONLY not camera. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-92909878-14b7-4b4e-aefc-27323f9cce65.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "sourceSha256": "12f5d3990e7babecd6d3660b21119e41adc3cc25cc793f9c9732eebddfcea4f0"
+    },
+    {
+      "job": "monk",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/dragon-20261205/c-robusto.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-monk.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-monk/sources/southeast.png"
+      ],
+      "prompt": "Production game sprite sheet, precise-object-edit, DRAGON/monk. NINE COMPLETE full-body figures exactly THREE EQUAL COLUMNS by THREE EQUAL ROWS. Front threequarter lower-right, same camera as pose reference. Reading0idle,1run contact,2passing,3OPPOSITE contact other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. Truly alternate near/far legs1–4. Image1 ONLY dragon C identity/proportions, IGNORE adventurer clothes and pose. Image2 ONLY approved class clothing, IGNORE human identity/pose. Image3 ONLY animation gestures/camera, IGNORE Goblin identity/proportions/clothes/jewelry. STRICT SAME DRAGON C ROBUSTO as image1 in every cell: adult broad/stocky humanoid dragon about3.8heads tall, BRICK RED/COPPER scales, broad SHORT SQUARED MUZZLE/powerful jaw, heavy cheek ridges, amber eyes, pale ochre chin, TWO THICK IVORY HORNS sweeping outward/back, tiny lower fang. Preserve head/body proportions, no human face/hair, no Goblin nose/ears. No wings/tail. Painted2D fantasy halfway cartoon/realistic matching references. EMPTY CLOSED RIGHT FIST for separate weapon, never painted weapon/shield/magic. No Goblin necklaces/rings; retain only approved outfit's clasps/ornaments. COSTUME STRICT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare red-scaled fingers/forearms. No hair on head. Every cell whole drawn body SAME SIZE/head/clothes, horns/feet/fists entirely INSIDE generous transparent gutters. Two distinct legs. Empty right gripping fist for interchangeable weapon. No weapon/magic/new props, no collage/limb articulation. True transparent alpha, no floor/shadows/text/grid/borders/scenery.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0c7f2d9f-f4af-4d25-bc44-25fe492bf948.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "sourceSha256": "db44a721459d740aaf7f70a0f9bfbccd938fd4ae07e1f3b4ee72ed01c078e269"
+    }
+  ]
+}

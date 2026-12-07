@@ -1,0 +1,17 @@
+{
+  "job": "berserker",
+  "name": "Berserker",
+  "costume": "sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible rustred draconic scales sinewyarms",
+  "detail": "Crista nucal mais selvagem,ponta de um chifre lascada,pequena cicatriz na face e olhar tenso;sem aumentar brutalmente anatomia",
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "key": "master",
+  "refs": [
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\previews\\races\\dragon-20261205\\c-robusto.png",
+    "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\assets\\characters\\draconic-personalizado-berserker\\approved-costume.png"
+  ],
+  "prompt": "Production2Dgame fullbody DRACONIC/berserker identity master for ChaosCrawl. Image1 EXACT approved Dragão C Robusto RACE: short BROAD thick reptilian snout,strong angular brow,goldenamber eyes,rustred terracotta scales,creamthroat,thick short ivoryhorns,compact adult3.6heads robustbody,nohumanface/nohumanhair/nohumanears. Image2 EXACT approved CLASSCOSTUME and bodyproportions/pose,do not change clothing. Create personality details only: Crista nucal mais selvagem,ponta de um chifre lascada,pequena cicatriz na face e olhar tenso;sem aumentar brutalmente anatomia. Costume: sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible rustred draconic scales sinewyarms. Same painting2D fantasy midway cartoon-realism,clear handpaintedshapes,NOTpixel/3D/photo. Fullbody standing neutral3/4 towardright,twoclosedemptyfists,twoarms,twolegs,allhorns/head/fists/boots intact,15%transparentpadding around figure. No weapon/shield/floor/shadow/effects/text/scenery. Shortthick horns may vary gently in silhouette to express class,not become demonhorns or newrace. Keep original approvedartstyle/palette/snout and outfit. True transparentalpha background.",
+  "localSource": "master.png",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f7721cf3-0263-40b4-a57c-243993f514a0.png",
+  "tool": "imagegen integrated",
+  "sha256": "cbfa811623ff4036c55c0b80d062c8b925ecde2a7176552293cb5537e6fb229b"
+}
