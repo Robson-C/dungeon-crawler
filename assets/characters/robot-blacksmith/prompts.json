@@ -1,0 +1,172 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Ferreiro",
+  "identity": {
+    "source": "master.png",
+    "sha256": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0",
+    "inspected": true,
+    "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation",
+    "localSource": "identity.png",
+    "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /blacksmith. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms.",
+    "reference": "previews/races/goblin-classes-20261204/references/human-blacksmith.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "blacksmith",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b0d76b6a-3dc4-4161-a336-e9243a8a3100.png",
+      "sha256": "26531005ecbbf8f2974f2306454017a23317dfdaee0c8b9d4769456f2ada8ce9",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "blacksmith",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c5e32f3a-820c-42f7-b0f0-3255f8870bf6.png",
+      "sha256": "8590f17e46bd10936470c0ac73748ce987ea7a9af176923346533c4f1d01967b",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "blacksmith",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-f7c3a7e1-a013-4623-88ea-33b8cec16725.png",
+      "sha256": "6318ffd8ad0bc2737b03b521860f37621ad23bac595ff87babdf3bd016619a4b",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "blacksmith",
+      "key": "master",
+      "localSource": "master.png",
+      "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /blacksmith. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms.",
+      "refs": [
+        "previews/races/robot-20261205/a-automato.png",
+        "previews/races/goblin-classes-20261204/references/human-blacksmith.png"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7b7d823a-a926-4746-8f4b-082b384843c9.png",
+      "sha256": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0",
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-11a19792-6826-4018-9a3b-b4122e90072c.png",
+      "sha256": "da149e1c1d909a9230111745973e3b27bda75f13128ba7f847396f7a6c37c885",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "blacksmith",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-94744324-9a73-45b8-81b3-ebebc81995b6.png",
+      "sha256": "bb57a4fcd4b33c6eaf3ee7a29540af4158316122f246dd8e0b5021847bb4cc7f",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "blacksmith",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7314a34d-9a76-4eba-a4dd-e0da113b1b40.png",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      },
+      "sha256": "097d76e76403d6e03216ea33a524baf80fcf8e19c402864eb175c61b6abf8cc9",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/robot-blacksmith/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7381768e-576a-4735-a082-b7de525ec1fa.png",
+      "sha256": "84accdc621cd41cbf2b7821d75d27770e84bef7f87719d78e1447b32c16838dc",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    }
+  ]
+}

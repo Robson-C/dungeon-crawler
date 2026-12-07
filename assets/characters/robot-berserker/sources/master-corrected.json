@@ -1,0 +1,19 @@
+{
+  "job": "berserker",
+  "key": "master-corrected",
+  "localSource": "master-corrected.png",
+  "refs": [
+    "assets/characters/robot-berserker/master.png",
+    "previews/races/robot-20261205/a-automato.png"
+  ],
+  "prompt": "Precise correction of image1, the whole-body Robot Berserker. Keep its rounded A robot head, circular turquoise eyes, brow scar, fur mantle, brown sleeveless leather clothing, belt, ragged red waist cloth, trousers/boots, hands, pose, proportions, painted2D style and every other detail EXACT. ONLY replace BOTH exposed white SNOW upper arms between the shoulder and forearm wraps with fully mechanical aged STEEL-and-BRASS segmented upper arms and elbow joints, matching Robot material and riveted construction in image2 (approved A material reference). No human flesh or snow texture anywhere on arms: hard steel plates, subdued brass joint rings, small rivets. Do not add sleeves, new clothing, weapon, prop, aura, floor, shadow or background. Complete unchanged figure and margins, true transparent alpha. Image1 is edit target, image2 only reference for metal construction. This is a robot, not a snowman or human in a robot helmet.",
+  "correction": "Initial identity mistakenly retained snow texture from source class notes; fix before any animation, retain original attempt for provenance",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5d4b0f9c-7b82-4bc2-8bfa-ebd2a65f777d.png",
+  "sha256": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5",
+  "previousGenerationFailure": {
+    "status": 429,
+    "code": "usage_limit_reached",
+    "resetEpochReported": 1796588048
+  },
+  "correctionAccepted": true
+}

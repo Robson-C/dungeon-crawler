@@ -1,0 +1,13 @@
+{
+  "job": "scholar",
+  "key": "east-corrected",
+  "localSource": "sources/east-corrected.png",
+  "refs": [
+    "assets/characters/robot-scholar/sources/east.png",
+    "assets/characters/robot-scholar/identity.png"
+  ],
+  "prompt": "Precise sprite-sheet correction. Image1 is edit target: 3columns by3rows with NINE whole-body Robot Scholar poses. Keep all nine cells, exact camera/pose/scale/positions, full heads/boots, rounded A mechanical face/monocle, burgundy shirt/tan vest/books/palette and transparent alpha. ONLY repair the CENTER CELL (row2 column2): it mistakenly has THREE arms/hands. Remove the EXTRA rear dangling arm/hand that sticks out to the LEFT behind the body around the hip, so this figure has exactly TWO arms: preserve the near right arm hanging naturally down in front of the hip, and preserve the far left arm bent forward with fist high at chest level. Reconstruct the tiny clothing contour covered by removed arm, no other body/pose changes. Keep center pose's opposite support leg (right knee raised). Other EIGHT cells absolutely unchanged. Image2 identity is reference only. No weapons, grid/text, scene, shadow, background or new limbs. True transparent alpha. One complete3x3sheet, not cropped cell.",
+  "correction": "Extra third arm in east run pose4 found during manual proof inspection before applying class",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b62eebb6-4271-468e-bb31-0f04b3441134.png",
+  "sha256": "dcf529c21b445cfc848073c1874bd9460baa8c9f7a2c9c0375ea6a838c6f9d5b"
+}

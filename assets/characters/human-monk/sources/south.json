@@ -1,0 +1,14 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "job": "monk",
+  "key": "south",
+  "localSource": "sources/south.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/south.png"
+  ],
+  "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1b6d1753-2d62-41cb-bd6c-0d837c7d173c.png",
+  "tool": "imagegen integrated",
+  "sha256": "f8bb522270237f12ed271e147b47715aa0a4e626f9c9decff1f87f7f772bbfa0"
+}

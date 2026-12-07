@@ -1,0 +1,14 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "job": "scholar",
+  "key": "lateral-opposite",
+  "localSource": "sources/lateral-opposite.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/references/lateral-opposite.png"
+  ],
+  "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9160c83b-12d4-49fe-93e9-99b87b54dee9.png",
+  "tool": "imagegen integrated",
+  "sha256": "101e437485ee0e1b8267f6c2167cf19541adad880f6a66fd614003ab1088ca64"
+}

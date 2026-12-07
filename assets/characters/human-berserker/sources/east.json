@@ -1,0 +1,14 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "job": "berserker",
+  "key": "east",
+  "localSource": "sources/east.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-berserker/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/berserker-wild/sources/east.png"
+  ],
+  "prompt": "Production2Dgame HUMAN/berserker completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRICT SIDE PROFILE facing RIGHT3oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer rough copperauburn mane sweptback,one temple shaved slightly,small healed cheekscar;tense jaw/rough brows,adult human determination without demonfeatures. COSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible warm human skintone sinewyarms. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-98d6e518-0b98-4d74-b10a-f15c0748dde7.png",
+  "tool": "imagegen integrated",
+  "sha256": "05b5cd5c227a9c393cbf1f74256f4944dec314131b6abcdafabb5ee8a99414cb"
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "job": "adventurer",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/adventurer-0.png",
+        "bounds": {
+          "left": 79,
+          "top": 30,
+          "width": 509,
+          "height": 535
+        },
+        "scale": 0.4411214953271028,
+        "left": 41,
+        "top": 28,
+        "width": 225,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/adventurer-1.png",
+        "bounds": {
+          "left": 70,
+          "top": 33,
+          "width": 376,
+          "height": 533
+        },
+        "scale": 0.4352720450281426,
+        "left": 45,
+        "top": 32,
+        "width": 164,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/adventurer-2.png",
+        "bounds": {
+          "left": 83,
+          "top": 21,
+          "width": 378,
+          "height": 553
+        },
+        "scale": 0.4231464737793852,
+        "left": 45,
+        "top": 30,
+        "width": 160,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/adventurer-3.png",
+        "bounds": {
+          "left": 56,
+          "top": 25,
+          "width": 558,
+          "height": 532
+        },
+        "scale": 0.4473684210526316,
+        "left": 27,
+        "top": 26,
+        "width": 250,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/adventurer-4.png",
+        "bounds": {
+          "left": 55,
+          "top": 43,
+          "width": 504,
+          "height": 515
+        },
+        "scale": 0.458252427184466,
+        "left": 23,
+        "top": 28,
+        "width": 231,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/adventurer-5.png",
+        "bounds": {
+          "left": 71,
+          "top": 50,
+          "width": 372,
+          "height": 505
+        },
+        "scale": 0.4594059405940594,
+        "left": 30,
+        "top": 32,
+        "width": 171,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/adventurer-6.png",
+        "bounds": {
+          "left": 54,
+          "top": 36,
+          "width": 394,
+          "height": 538
+        },
+        "scale": 0.4349442379182156,
+        "left": 28,
+        "top": 30,
+        "width": 171,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/adventurer-7.png",
+        "bounds": {
+          "left": 44,
+          "top": 36,
+          "width": 559,
+          "height": 493
+        },
+        "scale": 0.4827586206896552,
+        "left": 9,
+        "top": 26,
+        "width": 270,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

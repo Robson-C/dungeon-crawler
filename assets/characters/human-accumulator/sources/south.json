@@ -1,0 +1,14 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "job": "accumulator",
+  "key": "south",
+  "localSource": "sources/south.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-accumulator/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/accumulator-runestones/sources/south.png"
+  ],
+  "prompt": "Production2Dgame HUMAN/accumulator completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Asymmetrically swept auburn forelock,one tiny gold earcuff and small oldsilver coinpendant;raised calculating eyebrow and restrained knowing halfsmile. COSTUME:darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6d303b1d-1858-4b84-88c7-3f0209ce0067.png",
+  "tool": "imagegen integrated",
+  "sha256": "8f379bedb708fd9c2e0e927f7bae128d91c1a36dea291d17013bc75d02876089"
+}

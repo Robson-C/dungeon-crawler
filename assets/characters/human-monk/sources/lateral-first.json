@@ -1,0 +1,14 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "job": "monk",
+  "key": "lateral-first",
+  "localSource": "sources/lateral-first.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/references/lateral-first.png"
+  ],
+  "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4290cd65-133c-4cfd-8022-5b00dc143feb.png",
+  "tool": "imagegen integrated",
+  "sha256": "560668627f047266cf6163e0432391a5667823f6f8f36e77d6c6a20b3740ef22"
+}

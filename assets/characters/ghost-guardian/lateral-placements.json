@@ -1,0 +1,140 @@
+[
+  {
+    "job": "guardian",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/guardian-0.png",
+        "bounds": {
+          "left": 58,
+          "top": 8,
+          "width": 529,
+          "height": 543
+        },
+        "scale": 0.43462246777163904,
+        "left": 31,
+        "top": 28,
+        "width": 230,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/guardian-1.png",
+        "bounds": {
+          "left": 31,
+          "top": 8,
+          "width": 376,
+          "height": 543
+        },
+        "scale": 0.427255985267035,
+        "left": 48,
+        "top": 32,
+        "width": 161,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/guardian-2.png",
+        "bounds": {
+          "left": 66,
+          "top": 24,
+          "width": 399,
+          "height": 553
+        },
+        "scale": 0.4231464737793852,
+        "left": 38,
+        "top": 30,
+        "width": 169,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/guardian-3.png",
+        "bounds": {
+          "left": 28,
+          "top": 24,
+          "width": 581,
+          "height": 548
+        },
+        "scale": 0.4343065693430657,
+        "left": 33,
+        "top": 26,
+        "width": 252,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/guardian-4.png",
+        "bounds": {
+          "left": 45,
+          "top": 12,
+          "width": 513,
+          "height": 534
+        },
+        "scale": 0.4419475655430712,
+        "left": 34,
+        "top": 28,
+        "width": 227,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/guardian-5.png",
+        "bounds": {
+          "left": 45,
+          "top": 15,
+          "width": 378,
+          "height": 532
+        },
+        "scale": 0.43609022556390975,
+        "left": 37,
+        "top": 32,
+        "width": 165,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/guardian-6.png",
+        "bounds": {
+          "left": 25,
+          "top": 28,
+          "width": 425,
+          "height": 559
+        },
+        "scale": 0.4186046511627907,
+        "left": 23,
+        "top": 30,
+        "width": 178,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/guardian-7.png",
+        "bounds": {
+          "left": 10,
+          "top": 30,
+          "width": 592,
+          "height": 517
+        },
+        "scale": 0.46034816247582205,
+        "left": 4,
+        "top": 26,
+        "width": 273,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

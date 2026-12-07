@@ -1,0 +1,12 @@
+{
+  "job": "guardian",
+  "key": "north-clean",
+  "localSource": "sources/north-clean.png",
+  "refs": [
+    "assets/characters/ghost-guardian/sources/north.png"
+  ],
+  "prompt": "Use case: background-extraction. Edit this nine-figure sprite sheet. Preserve ALL nine exact painted characters, costumes, identities, anatomical poses, scale, row/column positions and margins. Remove ONLY exterior gray/cyan cloudy aura, smoke, glow, noise and haze surrounding the bodies. Keep detailed hair, fingers, boots and frayed garment silhouettes, but everything OUTSIDE each physical painted figure must be TRUE FULLY TRANSPARENT alpha0 with a crisp clean alpha edge. No diffuse smoke shadow or halo outside clothing/hair. Do not recolor or wash out characters. Do not change layout, pose or camera. Do not add a grid, floor, backdrop or checkerboard. Keep transparent background.",
+  "reason": "Remove exterior cloudy halo; original retained",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-4c141b09-813e-4585-9360-b6bd58b104a4.png",
+  "sha256": "b0ea2ad821f50f51fca3f93e3ec0a0013ffd03a7448a5891046cb5d73e6e26ac"
+}

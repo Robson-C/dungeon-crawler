@@ -1,0 +1,12 @@
+{
+  "job": "blacksmith",
+  "key": "east-clean",
+  "localSource": "sources/east-clean.png",
+  "refs": [
+    "assets/characters/ghost-blacksmith/sources/east.png"
+  ],
+  "prompt": "Use case: background-extraction. Edit this nine-figure sprite sheet. Preserve ALL nine exact painted characters, costumes, identities, anatomical poses, scale, row/column positions and margins. Remove ONLY exterior gray/cyan cloudy aura, smoke, glow, noise and haze surrounding the bodies. Keep detailed hair, fingers, boots and frayed garment silhouettes, but everything OUTSIDE each physical painted figure must be TRUE FULLY TRANSPARENT alpha0 with a crisp clean alpha edge. No diffuse smoke shadow or halo outside clothing/hair. Do not recolor or wash out characters. Do not change layout, pose or camera. Do not add a grid, floor, backdrop or checkerboard. Keep transparent background.",
+  "reason": "Strict alpha source check found broad residual background alpha1–8; remove exterior haze without changing nine figures",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7d40367f-425f-49cc-ac88-c5bfde06dac9.png",
+  "sha256": "1ed4df94a04ab95a8f9d6920b0ee80b0de6da4e5b855cc29780a3228c2ee7e2e"
+}

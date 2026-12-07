@@ -1,0 +1,120 @@
+{
+  "task": "P-ESQUELETO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "identity": "identity.png",
+  "identitySelection": {
+    "source": "master.png",
+    "sha256": "4bbdb7d6c10d12afb8e3ae312b9ca2e1ef3dd3381348e971675a3bf3b9e277c6",
+    "inspected": true,
+    "reason": "Selected inspected master; immutable identity."
+  },
+  "selectedSourceOverrides": {},
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9d26baa5-01e7-4193-85a7-2cfbd3fc81c7.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "df9cf0b5236491a65c15092320893c0475d3e0013741463c27574ec1cbcbae73"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. First half of8-phase run: near RIGHT arm forward, near RIGHT leg BACK at contact, then compression/passing/flight. All4distinct. Skeleton must run, knees lift, two legs alternate support, no four near-identical idles. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-865f6626-c0db-4cb0-a85b-58d07e4df274.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "7a466f7e7d2fbc0080f3eef2e7f654e64932426aee96bacd9b3f508b1e23a81c"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-dabf8e66-8b60-4a98-ac52-a5e67bcef790.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "b919685f7a5db11a9e3a60e0ada1c85084a922aa524691b3407951829ba03ca0"
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT BACK facing away12o'clock ALL nine. BACK of skull, neck, shoulders and clothes; NO eyes/face/front ornaments on back. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1eb819c0-f445-4fd6-8e4f-154fd9e8fb3a.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "3d544170e5b573cdd5abcaeeaf2a1aef8dd60a705bda33b8b724001775c9aa0d"
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. REAR THREEQUARTER away to upper-right1:30 ALL nine; show BACK shoulder/clothes/skull, NOT chest. Front-only tokens/brooch/rune remain on front, not rear. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-877f4de3-4e46-442d-8938-5d7dde67e82d.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "0eb27ee9630853095ae7674dd18191f9fd512bd31601a915c310e04baacada7e"
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b21c6835-165a-4d04-a993-dbbee69cbe02.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "8a4626748d8400c5d9952dd939036b1702f085c2d7386f3779f9870297f68208"
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-berserker/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-berserker/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. FRONT THREEQUARTER toward lower-right4:30 ALL nine; show FRONT chest and both eye sockets with near socket larger. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Fierce angled bony brow; TWO short dark metal staples repairing a crack along anatomical RIGHT lower jaw, one chipped tooth. No flesh/gore, no giant fangs. Bare upper arms are thin humerus/radius/ulna with visible gaps, NOT a muscular person. CLOTHES EXACT: Approved WILD A: sleeveless brown laced leather vest, ONE grey-brown fur shoulder mantle, bare BARE IVORY BONY arms, beige wrist wraps, short red ragged split waistcloth, brown belt/pouch/pants/boots. No cloak/steel armor/helmet. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. REMOVE ANY BACKGROUND GLOW from reference: only hard character silhouette over zero-alpha empty surrounding pixels, NO brown aura/halo, no underfoot shadow.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-84b5eda9-e030-4e0a-be57-60925122468d.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "a1fef365dcdcad8ee55bfe89c9ace1d90c28c3964d83b37f684841d145e92775"
+    }
+  ]
+}

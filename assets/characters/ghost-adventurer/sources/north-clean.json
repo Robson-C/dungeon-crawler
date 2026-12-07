@@ -1,0 +1,12 @@
+{
+  "job": "adventurer",
+  "key": "north-clean",
+  "localSource": "sources/north-clean.png",
+  "refs": [
+    "assets/characters/ghost-adventurer/sources/north.png"
+  ],
+  "prompt": "Use case: background-extraction. Edit this nine-figure sprite sheet. Preserve ALL nine exact painted characters, costumes, identities, anatomical poses, scale, row/column positions and margins. Remove ONLY exterior gray/cyan cloudy aura, smoke, glow, noise and haze surrounding the bodies. Keep detailed hair, fingers, boots and frayed garment silhouettes, but everything OUTSIDE each physical painted figure must be TRUE FULLY TRANSPARENT alpha0 with a crisp clean alpha edge. No diffuse smoke shadow or halo outside clothing/hair. Do not recolor or wash out characters. Do not change layout, pose or camera. Do not add a grid, floor, backdrop or checkerboard. Keep transparent background.",
+  "reason": "Remove exterior cloudy halo; original retained",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-0914bac5-ee0b-4d87-aac3-01e413ce485e.png",
+  "sha256": "2aab4fe4e4531c25f6efad6d00dbb4ced8140f064838bee929f7ecc5f7038dc9"
+}

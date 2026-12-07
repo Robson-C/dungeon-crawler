@@ -1,0 +1,142 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Elementalista",
+  "identity": {
+    "job": "elementalist",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "e9a66af01c0eb73244264094d052e3ae3e7799049b38c88de1fd0b020d5cef86",
+    "status": "Frozen after technical/style/personality review; complete scope already confirmed",
+    "detail": "Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered"
+  },
+  "master": {
+    "task": "P-HUMANO-PERSONALIDADE-20261206",
+    "job": "elementalist",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/approved-costume.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/human-adventurer.png"
+    ],
+    "prompt": "Use case: identity-preserve, precise-object-edit. Production 2Dfantasy game complete HUMAN selectionsprite. Image1 is this exact alreadyapproved HUMANclass outfit/body/pose/camera/paintedstyle; preserve it. Image2is the HUMAN racial/adventurer style guide ONLY,do notcopy its haircut/faceexpression blindly. Make this class its own PERSON through the specified haircut/subtlefacialpersonality/accessory,not just the same friendlyyoungface in anotheruniform. Stillrecognisably HUMAN,normalroundedears,warm human skintone,auburn/copperbrown hairunlesssmallstreakspecified,adultcompactproportions around3.6heads. Keepbodyproportions/outfit/costumecolors/materials/styleidenticaltoimage1,neutralstandingthreequartertowardsviewerRIGHT,feetplanted,armsdown,TWOemptyCLOSEDfistsreadyforseparateweapons. No newarmour/cape/robe/belt redesign,nostaff/shield/weapon/noheadcoveringhelmet. Same2Dpaintedfantasy midwaycartoon/realism,cleanstrongsilhouette/broadshading;notpixel/photo/3Drender. SingleENTIREFIGUREfullhead,hair,cape,fingers,bootsinsidegenerous10%transparentmargins,min900pxtall. TRULYtransparentbackground,nofloor/castshadow/pedestal/scenery/grid/text/particles/aura. Newsmallaccessoriesarecosmetic,do notaddnewhelditems. Changeonlythe personalitydetails below whilekeepingtheestablishedartdirection.\nCLASS:Elementalista\nCOSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered\nPERSONALITY:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4b01aaea-8b7e-4595-b69a-56e381c69cdd.png",
+    "tool": "imagegen integrated",
+    "sha256": "e9a66af01c0eb73244264094d052e3ae3e7799049b38c88de1fd0b020d5cef86"
+  },
+  "requests": [
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/sources/east.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRICT SIDE PROFILE facing RIGHT3oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b004d877-e2e0-49a7-a227-e86f23e371b0.png",
+      "tool": "imagegen integrated",
+      "sha256": "b3e4483d3665cd8f95517628499f16cee5d83091f3dcc87f1064dd2c9c44898b",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/references/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-981a24d4-540c-41c0-b33e-112ee86f465e.png",
+      "tool": "imagegen integrated",
+      "sha256": "5b1dc62da714ed7e58a85fee0b1cf36dcd5d6c044d6a2bda125e796f9f23cf05",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/references/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-01242e16-5fae-476a-9046-d6129aa3c7c3.png",
+      "tool": "imagegen integrated",
+      "sha256": "88a044250e15f3bb6b1e65fdb82d91c650bd380e40bb5230c94139388c5c5114",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/sources/north.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT BACK facing AWAY12oclock;backofhead/costume only,no fullface/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-43e47934-6bde-437d-b2b4-af7aaac2fade.png",
+      "tool": "imagegen integrated",
+      "sha256": "60763bad929b92949cc8eeb31549ab82137e61a6f3dd786c38b88ef5a95f097b",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER BACK facing UPRIGHT1:30;backofhead/coat andsideonly,no fullface/chest/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6a414098-d29c-4b95-bd00-58bea8261307.png",
+      "tool": "imagegen integrated",
+      "sha256": "ce068bbf14d86299fbd59b99adf4040357cca0e971892ff072b713b4add3dc38",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/sources/south.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f7dbbf54-496b-4c6c-857f-c71cffa3afce.png",
+      "tool": "imagegen integrated",
+      "sha256": "17c5f13c3c9a0278a3224affd5cc135eed33e16f08a2b66823d6c98b6a149431",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "elementalist",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-elementalist/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/elementalist completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER FRONT facing DOWNRIGHT4:30. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered. COSTUME:midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-a0ab097c-349d-4225-9d9b-8013d28bb8ca.png",
+      "tool": "imagegen integrated",
+      "sha256": "2e2b8a9c1f4702b95aaab7eb9735507818bd485a162088cace5b1de29f0e3702",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

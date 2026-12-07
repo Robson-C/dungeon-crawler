@@ -1,0 +1,172 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Curandeiro",
+  "identity": {
+    "source": "master.png",
+    "sha256": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741",
+    "inspected": true,
+    "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation",
+    "localSource": "identity.png",
+    "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /healer. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+    "reference": "previews/races/goblin-classes-20261204/references/human-healer.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "healer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6c237345-af5f-4acf-bf56-5275e535313a.png",
+      "sha256": "98fcc920a1a0f07d3862c0db29a0ddd744aaab4c88e35b98d454dbbb7120d2a9",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "healer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-820412b9-4e0b-428a-a895-143434fa5927.png",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      },
+      "sha256": "8375e965aaa7b71c6b839e7783b39ae632c23f2419756346ca761eb8154cae58",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6a39f2b0-9e73-4aa4-93c7-948ec125b238.png",
+      "sha256": "7cacb591d2fd617df1cffb1b1fd14ce4516c2228c58fed489908bc81122f5528",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "healer",
+      "key": "master",
+      "localSource": "master.png",
+      "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /healer. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "refs": [
+        "previews/races/robot-20261205/a-automato.png",
+        "previews/races/goblin-classes-20261204/references/human-healer.png"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-51dfeca5-efa6-4647-9f2f-1f7077071ab8.png",
+      "sha256": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741",
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "healer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7dcb1c6f-67d8-4bf3-8ac2-879d1fa5eb27.png",
+      "sha256": "2fe998cd05aaa51826efc9ca6a25ce5ac83a0d37f26999b89825449321bbd882",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "healer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-4c96ef2b-d86b-4fbc-af83-380ecdc442a6.png",
+      "sha256": "b421e20e272170e4c5a73ff055c08ff802f6712cf50f0ec9fe25bc6abf3fad13",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    },
+    {
+      "job": "healer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-0e69e80a-2e14-42a5-b934-cf7e3e304510.png",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      },
+      "sha256": "fa7b4051fa098c3b442d3ef37aae31845b6cdd43885cc6d035a934aa02b5766c",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/robot-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-364afc94-f2d8-4f5b-9ba7-5aeb9bcada9e.png",
+      "sha256": "c0190625584c37e61ff113e06765529ac81c7b7e16ea0a1265720c8bddd5cba0",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048,
+        "retryOnlyAfterAvailability": true
+      }
+    }
+  ]
+}

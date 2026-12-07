@@ -1,0 +1,142 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Monge",
+  "identity": {
+    "job": "monk",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "d0c16a8181b06210c0722bd68b3e4f78bdad35535a3b2f3afcd73db0e7a6e1b8",
+    "status": "Frozen after technical/style/personality review; complete scope already confirmed",
+    "detail": "Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow"
+  },
+  "master": {
+    "task": "P-HUMANO-PERSONALIDADE-20261206",
+    "job": "monk",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/approved-costume.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/human-adventurer.png"
+    ],
+    "prompt": "Use case: identity-preserve, precise-object-edit. Production 2Dfantasy game complete HUMAN selectionsprite. Image1 is this exact alreadyapproved HUMANclass outfit/body/pose/camera/paintedstyle; preserve it. Image2is the HUMAN racial/adventurer style guide ONLY,do notcopy its haircut/faceexpression blindly. Make this class its own PERSON through the specified haircut/subtlefacialpersonality/accessory,not just the same friendlyyoungface in anotheruniform. Stillrecognisably HUMAN,normalroundedears,warm human skintone,auburn/copperbrown hairunlesssmallstreakspecified,adultcompactproportions around3.6heads. Keepbodyproportions/outfit/costumecolors/materials/styleidenticaltoimage1,neutralstandingthreequartertowardsviewerRIGHT,feetplanted,armsdown,TWOemptyCLOSEDfistsreadyforseparateweapons. No newarmour/cape/robe/belt redesign,nostaff/shield/weapon/noheadcoveringhelmet. Same2Dpaintedfantasy midwaycartoon/realism,cleanstrongsilhouette/broadshading;notpixel/photo/3Drender. SingleENTIREFIGUREfullhead,hair,cape,fingers,bootsinsidegenerous10%transparentmargins,min900pxtall. TRULYtransparentbackground,nofloor/castshadow/pedestal/scenery/grid/text/particles/aura. Newsmallaccessoriesarecosmetic,do notaddnewhelditems. Changeonlythe personalitydetails below whilekeepingtheestablishedartdirection.\nCLASS:Monge\nCOSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots\nPERSONALITY:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-fa694486-c146-4d8f-8602-bf58bc9189e8.png",
+    "tool": "imagegen integrated",
+    "sha256": "d0c16a8181b06210c0722bd68b3e4f78bdad35535a3b2f3afcd73db0e7a6e1b8"
+  },
+  "requests": [
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/east.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRICT SIDE PROFILE facing RIGHT3oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d724b8ca-ae81-48e9-a90f-f02199490ef3.png",
+      "tool": "imagegen integrated",
+      "sha256": "c6335dd1d4ddb2f2f9b74ee9d8646f0917a3bbebf84f188248b6cf9a3d012e7b",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/references/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4290cd65-133c-4cfd-8022-5b00dc143feb.png",
+      "tool": "imagegen integrated",
+      "sha256": "560668627f047266cf6163e0432391a5667823f6f8f36e77d6c6a20b3740ef22",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/references/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c33da60c-e0f8-40cb-856e-e6ec3bae1845.png",
+      "tool": "imagegen integrated",
+      "sha256": "3bdeec6fe0c86b70f3d0c0f7eeabc786523d7adf36dc02013237311a7435609e",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/north.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT BACK facing AWAY12oclock;backofhead/costume only,no fullface/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b11ab6dc-97e2-445d-8a2a-c56b360ea6fe.png",
+      "tool": "imagegen integrated",
+      "sha256": "aa7a2397162c4d2f0591b76c22c2263705d53c336b2a9ddb901810e79159d8f0",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER BACK facing UPRIGHT1:30;backofhead/coat andsideonly,no fullface/chest/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0f96876b-cd5d-4906-91c5-913df07edaa8.png",
+      "tool": "imagegen integrated",
+      "sha256": "3d7e8ce06077d5f6b18af30cac25ab9542fb3d0e40db88f40569fac89ea11ccf",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/south.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1b6d1753-2d62-41cb-bd6c-0d837c7d173c.png",
+      "tool": "imagegen integrated",
+      "sha256": "f8bb522270237f12ed271e147b47715aa0a4e626f9c9decff1f87f7f772bbfa0",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "monk",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/monk-ascetic/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/monk completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER FRONT facing DOWNRIGHT4:30. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow. COSTUME:ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-3359da63-4275-4118-a76f-d8c93c4871ed.png",
+      "tool": "imagegen integrated",
+      "sha256": "63674b0291979e9f3ae5b7a5deb809b60739c334480ad8842d021c4c57b51343",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "job": "guardian",
+  "key": "master",
+  "localSource": "master.png",
+  "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /guardian. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: A small additional riveted brass brow guard following the existing rounded brow, protective but still curious round turquoise eyes. Keep rounded A face, no new helmet hiding it. COSTUME EXACT: Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+  "refs": [
+    "previews/races/robot-20261205/a-automato.png",
+    "previews/races/goblin-classes-20261204/references/human-guardian.png"
+  ],
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a5908eef-97d3-4878-9186-b71f63f93188.png",
+  "sha256": "a528816c4aa81fe46bc8ccf018fb9d4fbde34e0b783257318d75a4413f951352"
+}

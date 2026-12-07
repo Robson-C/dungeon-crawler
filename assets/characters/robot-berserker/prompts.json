@@ -1,0 +1,153 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Berserker",
+  "identity": {
+    "source": "master-corrected.png",
+    "sha256": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5",
+    "inspected": true,
+    "accepted": true,
+    "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation",
+    "localSource": "identity.png",
+    "prompt": "Precise correction of image1, the whole-body Robot Berserker. Keep its rounded A robot head, circular turquoise eyes, brow scar, fur mantle, brown sleeveless leather clothing, belt, ragged red waist cloth, trousers/boots, hands, pose, proportions, painted2D style and every other detail EXACT. ONLY replace BOTH exposed white SNOW upper arms between the shoulder and forearm wraps with fully mechanical aged STEEL-and-BRASS segmented upper arms and elbow joints, matching Robot material and riveted construction in image2 (approved A material reference). No human flesh or snow texture anywhere on arms: hard steel plates, subdued brass joint rings, small rivets. Do not add sleeves, new clothing, weapon, prop, aura, floor, shadow or background. Complete unchanged figure and margins, true transparent alpha. Image1 is edit target, image2 only reference for metal construction. This is a robot, not a snowman or human in a robot helmet.",
+    "reference": "previews/races/goblin-classes-20261204/references/human-berserker.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-fe1440a5-e273-4ef0-8b3e-42dab68e903b.png",
+      "sha256": "cf0bd65e1b4103b070821b9e678e78b89ab22598f1a43127ba5299adad8d5773",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a529d90b-d185-4b1b-a162-4de0b70c3c45.png",
+      "sha256": "c0a398fc9d7eb4b2b7556b64a39f750a1db143b0ebc1a19db9a541cd4af918f3",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-8171b0cb-7157-4bc6-8e8b-7f34783b61ef.png",
+      "sha256": "47cd1924251d2a62b62aeb1bc80663944e032f000a72e4cc1eff5c23ae28113b",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "master-corrected",
+      "localSource": "master-corrected.png",
+      "refs": [
+        "assets/characters/robot-berserker/master.png",
+        "previews/races/robot-20261205/a-automato.png"
+      ],
+      "prompt": "Precise correction of image1, the whole-body Robot Berserker. Keep its rounded A robot head, circular turquoise eyes, brow scar, fur mantle, brown sleeveless leather clothing, belt, ragged red waist cloth, trousers/boots, hands, pose, proportions, painted2D style and every other detail EXACT. ONLY replace BOTH exposed white SNOW upper arms between the shoulder and forearm wraps with fully mechanical aged STEEL-and-BRASS segmented upper arms and elbow joints, matching Robot material and riveted construction in image2 (approved A material reference). No human flesh or snow texture anywhere on arms: hard steel plates, subdued brass joint rings, small rivets. Do not add sleeves, new clothing, weapon, prop, aura, floor, shadow or background. Complete unchanged figure and margins, true transparent alpha. Image1 is edit target, image2 only reference for metal construction. This is a robot, not a snowman or human in a robot helmet.",
+      "correction": "Initial identity mistakenly retained snow texture from source class notes; fix before any animation, retain original attempt for provenance",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5d4b0f9c-7b82-4bc2-8bfa-ebd2a65f777d.png",
+      "sha256": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5",
+      "previousGenerationFailure": {
+        "status": 429,
+        "code": "usage_limit_reached",
+        "resetEpochReported": 1796588048
+      },
+      "correctionAccepted": true,
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "berserker",
+      "key": "master",
+      "localSource": "master.png",
+      "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /berserker. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles.",
+      "refs": [
+        "previews/races/robot-20261205/a-automato.png",
+        "previews/races/goblin-classes-20261204/references/human-berserker.png"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-095d0df7-3c3a-4e6b-8878-8a6574f618fe.png",
+      "sha256": "1b8cd4faf99e9b3f6aa4eb85fdfe435af834902872b481db13142dd00bb179a1",
+      "accepted": false,
+      "rejection": "Snow texture on exposed upper arms; no animation generated from rejected identity",
+      "acceptedReason": "Attempt retained for provenance; not selected"
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-345f5530-ba2a-4248-98a7-4d64d8f12cde.png",
+      "sha256": "a80a99b2cf49b508e0bad941c59fc0034694fb2e0ef62f005ec62d88912abfd1",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-79ef7843-0589-47b3-b44f-356479af58f0.png",
+      "sha256": "c4b8407a72723ceab7f2675a4814272dc120bef090de4ceda0a5e5ca51ed705e",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-18db37de-cdf8-44ad-8f21-e1319139b492.png",
+      "sha256": "31dcf30ad578524061eb457b181a0a79ef19a8300ad6f0bcfbb429343c3abc23",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/robot-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-4054d932-2b84-4cce-9535-ae39a40ef43c.png",
+      "sha256": "e6a26e5e6b93b32bb34a4a323a58b08ece8e46f1b26d6efb324fef6a83393987",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    }
+  ]
+}

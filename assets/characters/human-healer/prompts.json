@@ -1,0 +1,142 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Curandeiro",
+  "identity": {
+    "job": "healer",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "896904b5da99a01c64b604aad3403f7a973f62ec0bcc20832ea97a1b3f3a89c6",
+    "status": "Frozen after technical/style/personality review; complete scope already confirmed",
+    "detail": "Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression"
+  },
+  "master": {
+    "task": "P-HUMANO-PERSONALIDADE-20261206",
+    "job": "healer",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/approved-costume.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/human-adventurer.png"
+    ],
+    "prompt": "Use case: identity-preserve, precise-object-edit. Production 2Dfantasy game complete HUMAN selectionsprite. Image1 is this exact alreadyapproved HUMANclass outfit/body/pose/camera/paintedstyle; preserve it. Image2is the HUMAN racial/adventurer style guide ONLY,do notcopy its haircut/faceexpression blindly. Make this class its own PERSON through the specified haircut/subtlefacialpersonality/accessory,not just the same friendlyyoungface in anotheruniform. Stillrecognisably HUMAN,normalroundedears,warm human skintone,auburn/copperbrown hairunlesssmallstreakspecified,adultcompactproportions around3.6heads. Keepbodyproportions/outfit/costumecolors/materials/styleidenticaltoimage1,neutralstandingthreequartertowardsviewerRIGHT,feetplanted,armsdown,TWOemptyCLOSEDfistsreadyforseparateweapons. No newarmour/cape/robe/belt redesign,nostaff/shield/weapon/noheadcoveringhelmet. Same2Dpaintedfantasy midwaycartoon/realism,cleanstrongsilhouette/broadshading;notpixel/photo/3Drender. SingleENTIREFIGUREfullhead,hair,cape,fingers,bootsinsidegenerous10%transparentmargins,min900pxtall. TRULYtransparentbackground,nofloor/castshadow/pedestal/scenery/grid/text/particles/aura. Newsmallaccessoriesarecosmetic,do notaddnewhelditems. Changeonlythe personalitydetails below whilekeepingtheestablishedartdirection.\nCLASS:Curandeiro\nCOSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots\nPERSONALITY:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ad7f2134-65ef-47ba-abd8-0aeffa0ab7dd.png",
+    "tool": "imagegen integrated",
+    "sha256": "896904b5da99a01c64b604aad3403f7a973f62ec0bcc20832ea97a1b3f3a89c6"
+  },
+  "requests": [
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/healer-hierophant/sources/east.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRICT SIDE PROFILE facing RIGHT3oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4ac4002e-03b0-44ad-90c1-38241d6557a5.png",
+      "tool": "imagegen integrated",
+      "sha256": "98a6f58f90b6912e6e4fca5d2648eacc04e50341e5a249a141c74da652e8992e",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/references/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b6c76c1a-e48d-4285-98b7-adbb872bfa11.png",
+      "tool": "imagegen integrated",
+      "sha256": "c34fd8f73091bba26b1522262d01ce2e124f5f3c5e7429b9e11fbf628d13af8a",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/references/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4aa51206-e646-42d1-a661-ca5bcb3e34a8.png",
+      "tool": "imagegen integrated",
+      "sha256": "d25d337bb8a1993e74c9cf9ccfb2834e63f4ecb816b0b90a75032a186b884e47",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/healer-hierophant/sources/north.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT BACK facing AWAY12oclock;backofhead/costume only,no fullface/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6fa7ab43-4405-4911-8d30-549544733627.png",
+      "tool": "imagegen integrated",
+      "sha256": "dcd2d97a12acc201de8b37fa790d469323de95b2bf7111b2373c0c4e9edbd1a6",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/healer-hierophant/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER BACK facing UPRIGHT1:30;backofhead/coat andsideonly,no fullface/chest/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0571794d-c658-4aec-bdc8-13e98a7bdee7.png",
+      "tool": "imagegen integrated",
+      "sha256": "13255642be6c2bf399dccae0b327f8f46f27c8f3f8cbafe23d9649686f2c4f49",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/healer-hierophant/sources/south.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-29416cac-ac2d-4b10-a9e2-800385fdfa86.png",
+      "tool": "imagegen integrated",
+      "sha256": "9ae9274dfed7d26e7311c13872db83a73af3cc632d9537c86535f201889bc005",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "healer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-healer/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/healer-hierophant/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/healer completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER FRONT facing DOWNRIGHT4:30. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression. COSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0ebebf12-8022-42cc-947c-6df011aa58c0.png",
+      "tool": "imagegen integrated",
+      "sha256": "1405d2b7a28ba69ef65903ae64bd779fb6199227e570b5b97bab001e554773ee",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

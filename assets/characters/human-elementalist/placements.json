@@ -1,0 +1,1093 @@
+{
+  "cellWidth": 320,
+  "cellHeight": 288,
+  "views": [
+    "east",
+    "south",
+    "north",
+    "southeast",
+    "northeast"
+  ],
+  "placements": [
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 0,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 0,
+        "top": 0,
+        "width": 412,
+        "height": 394
+      },
+      "bounds": {
+        "left": 96,
+        "top": 28,
+        "width": 167,
+        "height": 341
+      },
+      "scale": 0.6920821114369502,
+      "left": 112,
+      "top": 28,
+      "width": 116,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 1,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 412,
+        "top": 0,
+        "width": 476,
+        "height": 394
+      },
+      "bounds": {
+        "left": 82,
+        "top": 47,
+        "width": 289,
+        "height": 322
+      },
+      "scale": 0.6920821114369502,
+      "left": 64,
+      "top": 41,
+      "width": 200,
+      "height": 223,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 2,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 888,
+        "top": 0,
+        "width": 435,
+        "height": 394
+      },
+      "bounds": {
+        "left": 116,
+        "top": 38,
+        "width": 211,
+        "height": 331
+      },
+      "scale": 0.6920821114369502,
+      "left": 87,
+      "top": 32,
+      "width": 146,
+      "height": 229,
+      "baseline": 261
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 3,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 0,
+        "top": 394,
+        "width": 422,
+        "height": 379
+      },
+      "bounds": {
+        "left": 68,
+        "top": 36,
+        "width": 266,
+        "height": 320
+      },
+      "scale": 0.6920821114369502,
+      "left": 84,
+      "top": 43,
+      "width": 184,
+      "height": 221,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 4,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 422,
+        "top": 394,
+        "width": 455,
+        "height": 379
+      },
+      "bounds": {
+        "left": 88,
+        "top": 26,
+        "width": 227,
+        "height": 330
+      },
+      "scale": 0.6920821114369502,
+      "left": 75,
+      "top": 33,
+      "width": 157,
+      "height": 228,
+      "baseline": 261
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 5,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 877,
+        "top": 394,
+        "width": 446,
+        "height": 379
+      },
+      "bounds": {
+        "left": 107,
+        "top": 31,
+        "width": 271,
+        "height": 326
+      },
+      "scale": 0.6920821114369502,
+      "left": 76,
+      "top": 38,
+      "width": 188,
+      "height": 226,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 6,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 0,
+        "top": 773,
+        "width": 412,
+        "height": 416
+      },
+      "bounds": {
+        "left": 53,
+        "top": 35,
+        "width": 271,
+        "height": 335
+      },
+      "scale": 0.6920821114369502,
+      "left": 70,
+      "top": 32,
+      "width": 188,
+      "height": 232,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 7,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 412,
+        "top": 773,
+        "width": 470,
+        "height": 416
+      },
+      "bounds": {
+        "left": 82,
+        "top": 34,
+        "width": 278,
+        "height": 336
+      },
+      "scale": 0.6920821114369502,
+      "left": 65,
+      "top": 31,
+      "width": 192,
+      "height": 233,
+      "baseline": 264
+    },
+    {
+      "view": "east",
+      "row": 0,
+      "pose": 8,
+      "sourceCell": {
+        "file": "sources/east.png",
+        "left": 882,
+        "top": 773,
+        "width": 441,
+        "height": 416
+      },
+      "bounds": {
+        "left": 139,
+        "top": 22,
+        "width": 177,
+        "height": 348
+      },
+      "scale": 0.6920821114369502,
+      "left": 107,
+      "top": 23,
+      "width": 122,
+      "height": 241,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 0,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 0,
+        "top": 0,
+        "width": 430,
+        "height": 398
+      },
+      "bounds": {
+        "left": 132,
+        "top": 28,
+        "width": 164,
+        "height": 343
+      },
+      "scale": 0.6880466472303207,
+      "left": 114,
+      "top": 28,
+      "width": 113,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 1,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 430,
+        "top": 0,
+        "width": 447,
+        "height": 398
+      },
+      "bounds": {
+        "left": 99,
+        "top": 30,
+        "width": 231,
+        "height": 344
+      },
+      "scale": 0.6880466472303207,
+      "left": 89,
+      "top": 27,
+      "width": 159,
+      "height": 237,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 2,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 877,
+        "top": 0,
+        "width": 446,
+        "height": 398
+      },
+      "bounds": {
+        "left": 105,
+        "top": 31,
+        "width": 225,
+        "height": 338
+      },
+      "scale": 0.6880466472303207,
+      "left": 92,
+      "top": 28,
+      "width": 155,
+      "height": 233,
+      "baseline": 261
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 3,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 0,
+        "top": 398,
+        "width": 441,
+        "height": 385
+      },
+      "bounds": {
+        "left": 115,
+        "top": 24,
+        "width": 193,
+        "height": 340
+      },
+      "scale": 0.6880466472303207,
+      "left": 108,
+      "top": 30,
+      "width": 133,
+      "height": 234,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 4,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 441,
+        "top": 398,
+        "width": 434,
+        "height": 385
+      },
+      "bounds": {
+        "left": 113,
+        "top": 24,
+        "width": 205,
+        "height": 333
+      },
+      "scale": 0.6880466472303207,
+      "left": 107,
+      "top": 32,
+      "width": 141,
+      "height": 229,
+      "baseline": 261
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 5,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 875,
+        "top": 398,
+        "width": 448,
+        "height": 385
+      },
+      "bounds": {
+        "left": 104,
+        "top": 25,
+        "width": 252,
+        "height": 333
+      },
+      "scale": 0.6880466472303207,
+      "left": 90,
+      "top": 35,
+      "width": 173,
+      "height": 229,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 6,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 0,
+        "top": 783,
+        "width": 431,
+        "height": 406
+      },
+      "bounds": {
+        "left": 89,
+        "top": 22,
+        "width": 233,
+        "height": 340
+      },
+      "scale": 0.6880466472303207,
+      "left": 85,
+      "top": 30,
+      "width": 160,
+      "height": 234,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 7,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 431,
+        "top": 783,
+        "width": 451,
+        "height": 406
+      },
+      "bounds": {
+        "left": 102,
+        "top": 23,
+        "width": 227,
+        "height": 339
+      },
+      "scale": 0.6880466472303207,
+      "left": 89,
+      "top": 31,
+      "width": 156,
+      "height": 233,
+      "baseline": 264
+    },
+    {
+      "view": "south",
+      "row": 1,
+      "pose": 8,
+      "sourceCell": {
+        "file": "sources/south.png",
+        "left": 882,
+        "top": 783,
+        "width": 441,
+        "height": 406
+      },
+      "bounds": {
+        "left": 138,
+        "top": 22,
+        "width": 174,
+        "height": 341
+      },
+      "scale": 0.6880466472303207,
+      "left": 111,
+      "top": 29,
+      "width": 120,
+      "height": 235,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 0,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 0,
+        "top": 0,
+        "width": 431,
+        "height": 393
+      },
+      "bounds": {
+        "left": 144,
+        "top": 32,
+        "width": 147,
+        "height": 335
+      },
+      "scale": 0.7044776119402985,
+      "left": 118,
+      "top": 28,
+      "width": 104,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 1,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 431,
+        "top": 0,
+        "width": 444,
+        "height": 393
+      },
+      "bounds": {
+        "left": 101,
+        "top": 30,
+        "width": 207,
+        "height": 340
+      },
+      "scale": 0.7044776119402985,
+      "left": 87,
+      "top": 24,
+      "width": 146,
+      "height": 240,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 2,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 875,
+        "top": 0,
+        "width": 448,
+        "height": 393
+      },
+      "bounds": {
+        "left": 103,
+        "top": 30,
+        "width": 193,
+        "height": 335
+      },
+      "scale": 0.7044776119402985,
+      "left": 89,
+      "top": 25,
+      "width": 136,
+      "height": 236,
+      "baseline": 261
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 3,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 0,
+        "top": 393,
+        "width": 440,
+        "height": 386
+      },
+      "bounds": {
+        "left": 106,
+        "top": 24,
+        "width": 199,
+        "height": 335
+      },
+      "scale": 0.7044776119402985,
+      "left": 94,
+      "top": 28,
+      "width": 140,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 4,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 440,
+        "top": 393,
+        "width": 434,
+        "height": 386
+      },
+      "bounds": {
+        "left": 109,
+        "top": 24,
+        "width": 187,
+        "height": 337
+      },
+      "scale": 0.7044776119402985,
+      "left": 99,
+      "top": 24,
+      "width": 132,
+      "height": 237,
+      "baseline": 261
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 5,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 874,
+        "top": 393,
+        "width": 449,
+        "height": 386
+      },
+      "bounds": {
+        "left": 104,
+        "top": 24,
+        "width": 232,
+        "height": 336
+      },
+      "scale": 0.7044776119402985,
+      "left": 86,
+      "top": 27,
+      "width": 163,
+      "height": 237,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 6,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 0,
+        "top": 779,
+        "width": 431,
+        "height": 410
+      },
+      "bounds": {
+        "left": 91,
+        "top": 25,
+        "width": 255,
+        "height": 346
+      },
+      "scale": 0.7044776119402985,
+      "left": 79,
+      "top": 20,
+      "width": 180,
+      "height": 244,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 7,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 431,
+        "top": 779,
+        "width": 454,
+        "height": 410
+      },
+      "bounds": {
+        "left": 87,
+        "top": 25,
+        "width": 260,
+        "height": 346
+      },
+      "scale": 0.7044776119402985,
+      "left": 70,
+      "top": 20,
+      "width": 183,
+      "height": 244,
+      "baseline": 264
+    },
+    {
+      "view": "north",
+      "row": 2,
+      "pose": 8,
+      "sourceCell": {
+        "file": "sources/north.png",
+        "left": 885,
+        "top": 779,
+        "width": 438,
+        "height": 410
+      },
+      "bounds": {
+        "left": 141,
+        "top": 26,
+        "width": 152,
+        "height": 342
+      },
+      "scale": 0.7044776119402985,
+      "left": 116,
+      "top": 23,
+      "width": 107,
+      "height": 241,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 0,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 0,
+        "top": 0,
+        "width": 418,
+        "height": 405
+      },
+      "bounds": {
+        "left": 117,
+        "top": 34,
+        "width": 168,
+        "height": 338
+      },
+      "scale": 0.6982248520710059,
+      "left": 106,
+      "top": 28,
+      "width": 117,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 1,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 418,
+        "top": 0,
+        "width": 450,
+        "height": 405
+      },
+      "bounds": {
+        "left": 87,
+        "top": 40,
+        "width": 255,
+        "height": 339
+      },
+      "scale": 0.6982248520710059,
+      "left": 61,
+      "top": 27,
+      "width": 178,
+      "height": 237,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 2,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 868,
+        "top": 0,
+        "width": 455,
+        "height": 405
+      },
+      "bounds": {
+        "left": 97,
+        "top": 36,
+        "width": 234,
+        "height": 336
+      },
+      "scale": 0.6982248520710059,
+      "left": 72,
+      "top": 26,
+      "width": 163,
+      "height": 235,
+      "baseline": 261
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 3,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 0,
+        "top": 405,
+        "width": 428,
+        "height": 382
+      },
+      "bounds": {
+        "left": 65,
+        "top": 26,
+        "width": 278,
+        "height": 331
+      },
+      "scale": 0.6982248520710059,
+      "left": 70,
+      "top": 33,
+      "width": 194,
+      "height": 231,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 4,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 428,
+        "top": 405,
+        "width": 434,
+        "height": 382
+      },
+      "bounds": {
+        "left": 84,
+        "top": 26,
+        "width": 230,
+        "height": 325
+      },
+      "scale": 0.6982248520710059,
+      "left": 72,
+      "top": 34,
+      "width": 161,
+      "height": 227,
+      "baseline": 261
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 5,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 862,
+        "top": 405,
+        "width": 461,
+        "height": 382
+      },
+      "bounds": {
+        "left": 91,
+        "top": 27,
+        "width": 287,
+        "height": 325
+      },
+      "scale": 0.6982248520710059,
+      "left": 60,
+      "top": 37,
+      "width": 200,
+      "height": 227,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 6,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 0,
+        "top": 787,
+        "width": 412,
+        "height": 402
+      },
+      "bounds": {
+        "left": 59,
+        "top": 29,
+        "width": 268,
+        "height": 336
+      },
+      "scale": 0.6982248520710059,
+      "left": 69,
+      "top": 29,
+      "width": 187,
+      "height": 235,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 7,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 412,
+        "top": 787,
+        "width": 470,
+        "height": 402
+      },
+      "bounds": {
+        "left": 82,
+        "top": 30,
+        "width": 271,
+        "height": 335
+      },
+      "scale": 0.6982248520710059,
+      "left": 54,
+      "top": 30,
+      "width": 189,
+      "height": 234,
+      "baseline": 264
+    },
+    {
+      "view": "southeast",
+      "row": 3,
+      "pose": 8,
+      "sourceCell": {
+        "file": "sources/southeast.png",
+        "left": 882,
+        "top": 787,
+        "width": 441,
+        "height": 402
+      },
+      "bounds": {
+        "left": 123,
+        "top": 25,
+        "width": 176,
+        "height": 341
+      },
+      "scale": 0.6982248520710059,
+      "left": 106,
+      "top": 26,
+      "width": 123,
+      "height": 238,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 0,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 0,
+        "top": 0,
+        "width": 423,
+        "height": 398
+      },
+      "bounds": {
+        "left": 119,
+        "top": 28,
+        "width": 156,
+        "height": 341
+      },
+      "scale": 0.6920821114369502,
+      "left": 113,
+      "top": 28,
+      "width": 108,
+      "height": 236,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 1,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 423,
+        "top": 0,
+        "width": 440,
+        "height": 398
+      },
+      "bounds": {
+        "left": 93,
+        "top": 40,
+        "width": 247,
+        "height": 329
+      },
+      "scale": 0.6920821114369502,
+      "left": 79,
+      "top": 36,
+      "width": 171,
+      "height": 228,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 2,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 863,
+        "top": 0,
+        "width": 460,
+        "height": 398
+      },
+      "bounds": {
+        "left": 93,
+        "top": 36,
+        "width": 231,
+        "height": 335
+      },
+      "scale": 0.6920821114369502,
+      "left": 75,
+      "top": 29,
+      "width": 160,
+      "height": 232,
+      "baseline": 261
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 3,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 0,
+        "top": 398,
+        "width": 428,
+        "height": 386
+      },
+      "bounds": {
+        "left": 68,
+        "top": 28,
+        "width": 258,
+        "height": 335
+      },
+      "scale": 0.6920821114369502,
+      "left": 73,
+      "top": 32,
+      "width": 179,
+      "height": 232,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 4,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 428,
+        "top": 398,
+        "width": 436,
+        "height": 386
+      },
+      "bounds": {
+        "left": 98,
+        "top": 32,
+        "width": 229,
+        "height": 329
+      },
+      "scale": 0.6920821114369502,
+      "left": 81,
+      "top": 33,
+      "width": 158,
+      "height": 228,
+      "baseline": 261
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 5,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 864,
+        "top": 398,
+        "width": 459,
+        "height": 386
+      },
+      "bounds": {
+        "left": 93,
+        "top": 28,
+        "width": 270,
+        "height": 333
+      },
+      "scale": 0.6920821114369502,
+      "left": 61,
+      "top": 34,
+      "width": 187,
+      "height": 230,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 6,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 0,
+        "top": 784,
+        "width": 419,
+        "height": 405
+      },
+      "bounds": {
+        "left": 54,
+        "top": 25,
+        "width": 283,
+        "height": 342
+      },
+      "scale": 0.6920821114369502,
+      "left": 57,
+      "top": 27,
+      "width": 196,
+      "height": 237,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 7,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 419,
+        "top": 784,
+        "width": 474,
+        "height": 405
+      },
+      "bounds": {
+        "left": 82,
+        "top": 25,
+        "width": 292,
+        "height": 342
+      },
+      "scale": 0.6920821114369502,
+      "left": 56,
+      "top": 27,
+      "width": 202,
+      "height": 237,
+      "baseline": 264
+    },
+    {
+      "view": "northeast",
+      "row": 4,
+      "pose": 8,
+      "sourceCell": {
+        "file": "sources/northeast.png",
+        "left": 893,
+        "top": 784,
+        "width": 430,
+        "height": 405
+      },
+      "bounds": {
+        "left": 117,
+        "top": 23,
+        "width": 167,
+        "height": 341
+      },
+      "scale": 0.6920821114369502,
+      "left": 107,
+      "top": 28,
+      "width": 116,
+      "height": 236,
+      "baseline": 264
+    }
+  ]
+}

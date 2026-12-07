@@ -1,0 +1,12 @@
+{
+  "job": "blacksmith",
+  "key": "master",
+  "localSource": "master.png",
+  "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /blacksmith. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms.",
+  "refs": [
+    "previews/races/robot-20261205/a-automato.png",
+    "previews/races/goblin-classes-20261204/references/human-blacksmith.png"
+  ],
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7b7d823a-a926-4746-8f4b-082b384843c9.png",
+  "sha256": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0"
+}

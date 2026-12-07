@@ -1,0 +1,142 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Estudioso",
+  "identity": {
+    "job": "scholar",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "ec63ac6efa99914d0432360821f7fed2ee62a236802f0d179bdb1ad5bca3c264",
+    "status": "Frozen after technical/style/personality review; complete scope already confirmed",
+    "detail": "Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child"
+  },
+  "master": {
+    "task": "P-HUMANO-PERSONALIDADE-20261206",
+    "job": "scholar",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/approved-costume.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/human-adventurer.png"
+    ],
+    "prompt": "Use case: identity-preserve, precise-object-edit. Production 2Dfantasy game complete HUMAN selectionsprite. Image1 is this exact alreadyapproved HUMANclass outfit/body/pose/camera/paintedstyle; preserve it. Image2is the HUMAN racial/adventurer style guide ONLY,do notcopy its haircut/faceexpression blindly. Make this class its own PERSON through the specified haircut/subtlefacialpersonality/accessory,not just the same friendlyyoungface in anotheruniform. Stillrecognisably HUMAN,normalroundedears,warm human skintone,auburn/copperbrown hairunlesssmallstreakspecified,adultcompactproportions around3.6heads. Keepbodyproportions/outfit/costumecolors/materials/styleidenticaltoimage1,neutralstandingthreequartertowardsviewerRIGHT,feetplanted,armsdown,TWOemptyCLOSEDfistsreadyforseparateweapons. No newarmour/cape/robe/belt redesign,nostaff/shield/weapon/noheadcoveringhelmet. Same2Dpaintedfantasy midwaycartoon/realism,cleanstrongsilhouette/broadshading;notpixel/photo/3Drender. SingleENTIREFIGUREfullhead,hair,cape,fingers,bootsinsidegenerous10%transparentmargins,min900pxtall. TRULYtransparentbackground,nofloor/castshadow/pedestal/scenery/grid/text/particles/aura. Newsmallaccessoriesarecosmetic,do notaddnewhelditems. Changeonlythe personalitydetails below whilekeepingtheestablishedartdirection.\nCLASS:Estudioso\nCOSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots\nPERSONALITY:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ca040409-c572-42ae-ac02-64f8a36e1af7.png",
+    "tool": "imagegen integrated",
+    "sha256": "ec63ac6efa99914d0432360821f7fed2ee62a236802f0d179bdb1ad5bca3c264"
+  },
+  "requests": [
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/scholar-librarian/sources/east.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRICT SIDE PROFILE facing RIGHT3oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4d87d01e-7927-420a-ba1b-3f8c2d42836a.png",
+      "tool": "imagegen integrated",
+      "sha256": "c243769631bf08e2307dd2d01df470c1287ee02557ec97ce5d884e6ccb82667d",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/references/lateral-first.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor0nearlegcontact,1passingup,2oppositecontact,3passingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-751d4ce4-2b16-4323-81f7-c398f529c6ab.png",
+      "tool": "imagegen integrated",
+      "sha256": "694961e6ac24874e9f554b1a3b9de97c63b4bedcbf75595bffe660ec9e164d18",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/references/lateral-opposite.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTWO EQUAL COLUMNS x TWO EQUAL ROWS,FOUR INTACTFULLBODYFIGURES,ALLSTRICTRIGHTFACINGPROFILE3oclock. FOUR DISTINCT runningphases,rowmajor4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9160c83b-12d4-49fe-93e9-99b87b54dee9.png",
+      "tool": "imagegen integrated",
+      "sha256": "101e437485ee0e1b8267f6c2167cf19541adad880f6a66fd614003ab1088ca64",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/scholar-librarian/sources/north.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT BACK facing AWAY12oclock;backofhead/costume only,no fullface/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-cd290f87-69c0-43b3-82a6-8b6004082d6d.png",
+      "tool": "imagegen integrated",
+      "sha256": "6395284ac7a137647f7eb2e42c40efe94f3da0b4c499e8b614619c58ea290f76",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/scholar-librarian/sources/northeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER BACK facing UPRIGHT1:30;backofhead/coat andsideonly,no fullface/chest/frontornaments. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-00e754d9-6cbe-45ac-9ccb-c9764966f547.png",
+      "tool": "imagegen integrated",
+      "sha256": "2239bb2db0a47c9ba41cdaf0e6128b3ba83e832ef35a578a9032600a878b7a59",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/scholar-librarian/sources/south.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLSTRAIGHT FRONT facing viewer6oclock. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6690134f-a4f0-4110-8325-e4de3e6ac79d.png",
+      "tool": "imagegen integrated",
+      "sha256": "2aa555e3a07a64c51345bdb13699e07cd4cb469541e64a335df3fcab171f6416",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "task": "P-HUMANO-PERSONALIDADE-20261206",
+      "job": "scholar",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/human-scholar/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/scholar-librarian/sources/southeast.png"
+      ],
+      "prompt": "Production2Dgame HUMAN/scholar completecharacteranimationsheet. EXACTTHREE EQUAL COLUMNS x THREE EQUAL ROWS,NINE INTACTFULLBODYFIGURES,ALLTHREEQUARTER FRONT facing DOWNRIGHT4:30. NINE DISTINCT poses,rowmajor0idle,1runcontactNEARlegforward,2passing,3runOPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Image1 EXACT NEW HUMANclassidentity/personality/outfit;IGNOREstandingpose/camera. Image2 ONLY OLD approvedHUMANclass fullbodyMOVEMENTS/POSES/CAMERA/gridlayout,REPLACE oldrepetitivehair/face with image1. Same HEALTHY HUMANwarm skintone,auburn/copperbrownhair,normalroundedears,adultcompact3.6heads proportions,fullyconnectedwholebody,exact approvedcostume. CLASSDETAIL:Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child. COSTUME:burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots. Same2Dpaintedfantasymidcartoon/realism,NOTpixel/3D/photo. EMPTY CLOSED RIGHTFIST readyforseparateweapon,twoarms/twolegs,noheldweapon/shield/effects. Realalternatinglegs/armsinrunphases,notcopies. Everyfigure/head/hair/cape/fist/boot ENTIRELYwithinOWNCELL;eachfigureatmost70%cellheight,cleartransparenthorizontalgutterbandminimum50pxacrossENTIREsheetbetweenrows,15%paddingabovehead/belowboots. Samebodyscale/style/proportionsincells,wideleft/rightgutters,noclip or neighborfigurepieces. TRUEtransparentalphaoutsidefigures,nofloor/shadows/scenery/text/grid/particles/aura/detachedlimbs/collage. No props appearingonthebackwhenbelongingtofront;cosmeticaccessoriesconsistentinallposes.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ecdfad61-7a54-4e3b-ba0e-c14c0f039a3d.png",
+      "tool": "imagegen integrated",
+      "sha256": "a755825bf77df0381655c3e1efecefae82e6ac6247891ed964c127e06e51cad3",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ]
+}

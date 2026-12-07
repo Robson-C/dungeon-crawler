@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "tool": "imagegen integrated",
+  "requests": [
+    {
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-east.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production game sprite sheet. Image1 identity/costume, image2 ONLY exact camera and whole-body pose layout. Redraw image2 as NINE full-body goblin elementalists in exactly THREE equal columns by THREE equal rows, ample transparent gutters, row-major order. Match image2's east direction for every figure. Pose0 idle,1 running contact near leg forward,2 passing,3 OPPOSITE contact far leg forward,4 OPPOSITE passing,5 RIGHT-handed melee wind-up,6 RIGHT fist impact swing,7 same-hand follow-through,8 relaxed recovery. In poses1-4 near/far legs actually swap roles and arm counter-swing swaps, no repeating same support leg. Keep each complete figure wholly inside its cell, same body scale. Right fist EMPTY, melee weapon is composited by game so swing an imaginary weapon rather than punching a jab. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. No scenery/floor/shadow/grid/text/border/weapon/particles/extra props. REAL transparent alpha. Whole-body anatomy moves naturally, coat tails open to show BOTH legs; no detached limbs, cropping, newly added accessories, humanized face or puppet animation.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1c9d4602-56a6-4c7b-963b-70d0348902d7.png"
+    },
+    {
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-south.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production game sprite sheet. Image1 identity/costume, image2 ONLY exact camera and whole-body pose layout. Redraw image2 as NINE full-body goblin elementalists in exactly THREE equal columns by THREE equal rows, ample transparent gutters, row-major order. Match image2's south direction for every figure. Pose0 idle,1 running contact near leg forward,2 passing,3 OPPOSITE contact far leg forward,4 OPPOSITE passing,5 RIGHT-handed melee wind-up,6 RIGHT fist impact swing,7 same-hand follow-through,8 relaxed recovery. In poses1-4 near/far legs actually swap roles and arm counter-swing swaps, no repeating same support leg. Keep each complete figure wholly inside its cell, same body scale. Right fist EMPTY, melee weapon is composited by game so swing an imaginary weapon rather than punching a jab. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. No scenery/floor/shadow/grid/text/border/weapon/particles/extra props. REAL transparent alpha. Whole-body anatomy moves naturally, coat tails open to show BOTH legs; no detached limbs, cropping, newly added accessories, humanized face or puppet animation.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-2c21cf2c-d2a2-4053-9059-e8097e0ea64b.png"
+    },
+    {
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-north.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production game sprite sheet. Image1 identity/costume, image2 ONLY exact camera and whole-body pose layout. Redraw image2 as NINE full-body goblin elementalists in exactly THREE equal columns by THREE equal rows, ample transparent gutters, row-major order. Match image2's north direction for every figure. Pose0 idle,1 running contact near leg forward,2 passing,3 OPPOSITE contact far leg forward,4 OPPOSITE passing,5 RIGHT-handed melee wind-up,6 RIGHT fist impact swing,7 same-hand follow-through,8 relaxed recovery. In poses1-4 near/far legs actually swap roles and arm counter-swing swaps, no repeating same support leg. Keep each complete figure wholly inside its cell, same body scale. Right fist EMPTY, melee weapon is composited by game so swing an imaginary weapon rather than punching a jab. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. No scenery/floor/shadow/grid/text/border/weapon/particles/extra props. REAL transparent alpha. Whole-body anatomy moves naturally, coat tails open to show BOTH legs; no detached limbs, cropping, newly added accessories, humanized face or puppet animation.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d4deaeb0-2e4a-44ad-a4cd-fefe17eb06bb.png"
+    },
+    {
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-southeast.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production game sprite sheet. Image1 identity/costume, image2 ONLY exact camera and whole-body pose layout. Redraw image2 as NINE full-body goblin elementalists in exactly THREE equal columns by THREE equal rows, ample transparent gutters, row-major order. Match image2's southeast direction for every figure. Pose0 idle,1 running contact near leg forward,2 passing,3 OPPOSITE contact far leg forward,4 OPPOSITE passing,5 RIGHT-handed melee wind-up,6 RIGHT fist impact swing,7 same-hand follow-through,8 relaxed recovery. In poses1-4 near/far legs actually swap roles and arm counter-swing swaps, no repeating same support leg. Keep each complete figure wholly inside its cell, same body scale. Right fist EMPTY, melee weapon is composited by game so swing an imaginary weapon rather than punching a jab. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. No scenery/floor/shadow/grid/text/border/weapon/particles/extra props. REAL transparent alpha. Whole-body anatomy moves naturally, coat tails open to show BOTH legs; no detached limbs, cropping, newly added accessories, humanized face or puppet animation.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ab541b6d-207c-4df0-9690-1895ccfb781b.png"
+    },
+    {
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-explorer/sources/pose-reference-northeast.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production game sprite sheet. Image1 identity/costume, image2 ONLY exact camera and whole-body pose layout. Redraw image2 as NINE full-body goblin elementalists in exactly THREE equal columns by THREE equal rows, ample transparent gutters, row-major order. Match image2's northeast direction for every figure. Pose0 idle,1 running contact near leg forward,2 passing,3 OPPOSITE contact far leg forward,4 OPPOSITE passing,5 RIGHT-handed melee wind-up,6 RIGHT fist impact swing,7 same-hand follow-through,8 relaxed recovery. In poses1-4 near/far legs actually swap roles and arm counter-swing swaps, no repeating same support leg. Keep each complete figure wholly inside its cell, same body scale. Right fist EMPTY, melee weapon is composited by game so swing an imaginary weapon rather than punching a jab. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. No scenery/floor/shadow/grid/text/border/weapon/particles/extra props. REAL transparent alpha. Whole-body anatomy moves naturally, coat tails open to show BOTH legs; no detached limbs, cropping, newly added accessories, humanized face or puppet animation.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-717b8a8c-d2ef-475d-b643-53e7b651389f.png"
+    },
+    {
+      "key": "lateral",
+      "localSource": "sources/lateral.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-elementalist/approved.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/elementalist-split/elementalist-registration.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Eight-frame complete RUN CYCLE game sprite source: EXACTLY FOUR equal columns by TWO equal rows, substantial transparent gutters. Image1 exact goblin identity/costume, image2 only the eight chronological side-facing running poses, ignore labels/grid and human identity. Exact APPROVED goblin from image1: adult olive-green slender compact four-head-tall goblin, amber half-lidded eyes, narrow hooked long nose, long swept pointed ears, short dark slicked-back hair, proud closed smile and tiny lower fangs. Exact NAVY BLUE split long coat with GOLD piping, high collar, three gold fasteners, broad IVORY rolled cuffs, IVORY waist sash tied on his left, teal inner lining, brown trousers, brown cuffed boots, brown fingerless gloves, TWO gold necklaces with green/amber pendants, personal rings. Face uncovered, no hat/hood/cape/steel armor/staff/sword. Both hands EMPTY, right fist closed for separately composited weapons. Render like the approved hand-painted 2D fantasy character, strong silhouette and clean details, no low-res pixel blocks or 3D. ALL figures strict RIGHT side view. NEAR and FAR LEGS MUST SWAP after frame4. Row1 frames0 contact near leg FORWARD,1 down,2 passing far knee high,3 flight. Row2 frames4 contact near leg BACK and far leg FORWARD,5 near heel tucked BACK beside butt and far leg supporting,6 near knee HIGH forward,7 near leg extends FORWARD in flight. Near anatomical RIGHT fist swings forward in row1 and BACK beside hip in row2frames4/5. Far LEFT fist swings oppositely. DO NOT repeat the same near-leg/arm silhouette in both rows. Draw individually distinct complete natural poses, same scale, stable head/torso, boots and coat uncut. Blue coat tails trail left and separate to show legs, white sash attached, jewelry fixed on torso. True transparent background, no floor/shadow/grid/labels/weapon/magic/pedestal/scenery. Each figure isolated inside equal cell for cropping to320x288.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e024676d-2245-4d89-b909-defabe2f458b.png"
+    },
+    {
+      "key": "lateral-opposite",
+      "prompt": "Use case: precise-object-edit. Create FOUR complete new running poses for the approved GOBLIN ELEMENTALIST, exactly TWO equal columns and TWO equal rows, real transparent alpha. Image1 locks identity/costume; image2 shows the existing run cycle whose second half must be replaced. The new four figures all face RIGHT. They MUST SWAP the near arm/leg roles compared with the first row of image2.\nKeep olive-green adult slim goblin, long ears/narrow hooked nose/amber eyes/slick dark hair, same navy-blue long split coat with gold trim, ivory wide cuffs, ivory tied waist sash, brown trousers/boots/gloves, two gold necklaces green/amber gems/rings. No armor or cape. Same stylized painted 2D game art and scale.\nThe RIGHT arm CLOSEST to viewer swings BACK, right EMPTY closed fist beside the BACK HIP toward screen LEFT. The farther LEFT arm swings forward, left empty fist near chest toward RIGHT. In TOP LEFT closest RIGHT leg trails BACK/down-left, farther LEFT leg extended forward/right. TOP RIGHT near RIGHT shin curls BACK/UP with heel near butt, farther LEFT foot supporting beneath hip. BOTTOM LEFT near RIGHT knee swings HIGH forward/right with foot tucked and LEFT leg supports. BOTTOM RIGHT near RIGHT leg extends forward/right in flight, LEFT leg trails back/left. This is the opposite half-cycle of image2, not another redraw of the same forward near arm and leg. Individual complete poses with both legs and sleeves readable. Coat tails/sash attached and moving naturally. Preserve face/hair and torso volume.\nNo weapon, cast shadows/floor/text/grid/border/scenery or standalone limb pieces. Full boots/ears/hair in each equal cell with generous transparent gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-17d2e824-9627-4b59-a6e1-5fed788f8c44.png",
+      "localSource": "sources/lateral-opposite.png",
+      "layout": [
+        2,
+        2
+      ],
+      "replaces": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "refs": [
+        "assets/characters/goblin-elementalist/approved.png",
+        "assets/characters/goblin-elementalist/sources/lateral.png"
+      ]
+    }
+  ]
+}

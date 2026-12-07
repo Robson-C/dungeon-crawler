@@ -1,0 +1,130 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Aventureiro",
+  "identity": {
+    "source": "master.png",
+    "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+    "inspected": true,
+    "reason": "Exact user-approved A Autômato, not regenerated",
+    "localSource": "identity.png",
+    "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: Medium rounded steel head with softly squared lower face, two small circular turquoise glass eyes under a subtle raised brass brow ridge, small articulated jaw plate with one restrained mouth seam. Compact human-reference proportions with approachable attentive personality, not a grinning toy. Small cylindrical neck and simple round wrist joints. Head uncovered; no fake hair.",
+    "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "adventurer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-1f7cc6ba-1077-49be-9e79-bed3b2614943.png",
+      "sha256": "f91ca8f6ce866ee4fe19b0aeebefe7eb15eac996eb104911d6f92b5aaea1c2e7",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-67ebc873-13f6-4f11-94c4-9584d1f4e00c.png",
+      "sha256": "fbeefb10b5446c07bdd825f3c1d7a09de7fa33e3e68387ea4966619d1f2b8779",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6b5413b2-2e7e-4155-9b24-0b215bb8499a.png",
+      "sha256": "d8750042c840b5b1d00ac1bbc3e4b493279b5ef23c833d7ff804e1c1d6465e5d",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "previews/races/robot-20261205/references/human-adventurer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: Medium rounded steel head with softly squared lower face, two small circular turquoise glass eyes under a subtle raised brass brow ridge, small articulated jaw plate with one restrained mouth seam. Compact human-reference proportions with approachable attentive personality, not a grinning toy. Small cylindrical neck and simple round wrist joints. Head uncovered; no fake hair.",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-260dd9a3-5f65-4e2f-bdd4-b1029818d482.png",
+      "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+      "reusedExactApprovedIdentity": true,
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "adventurer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-78f56836-1634-4c72-ad53-8b40c2f9bbd2.png",
+      "sha256": "3bf369d7b742c121615838e0c9cc66cc24e44a59c1f42c7c9dcca819fe4fae8e",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-bc043176-055a-486b-8fa2-8684590c22f0.png",
+      "sha256": "de021b5b52e38181743e40c1e7aadf03b03e9da30d68a772d9a5a4ee165007b1",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-51301916-16a7-481c-9dff-acd33845d9d9.png",
+      "sha256": "997623242544f5e2821b97bdf0f0d25d1d6fc6d211281b26264d366835c1b920",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    },
+    {
+      "job": "adventurer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/robot-adventurer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet ROBOT A AUTOMATON /adventurer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS ROBOT identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME ROBOT A AUTOMATON throughout: rounded aged-steel head, TWO small CIRCULAR turquoise glass eyes, soft raised brass brow, restrained stepped mouth seam, circular brass side hinge, same compact but adult humanlike proportions as identity. Riveted steel/brass fingers/neck/joints, no exposed human skin, hair, beard, ears or snow/bones. Do NOT turn rounded A face into angular robot B or chunky robot C, no human helmet visor. Keep class attire and palette EXACT, no extra Adventurer cloak where absent. Moderate hand-painted2D fantasy finish matching image1, not pixel/3D/photo/vector. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp. CLOSED EMPTY RIGHT fist for separately rendered25weapons; no painted weapon, shield, held tool or spell. Secured belt tools from reference allowed. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-52912ace-93e1-4b29-b017-df2cb8925ecf.png",
+      "sha256": "3e1270975bae0651473f38730dc57c349f581f7406ebe8aceb36162bc7c2b187",
+      "accepted": true,
+      "acceptedReason": "Animation source selected for whole-figure packers"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "job": "accumulator",
+  "key": "master",
+  "localSource": "master.png",
+  "prompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /accumulator. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: TWO small mismatched brass coin pendants at neck over the reference collector outfit, slight curious raised brass brow, same rounded A head/round turquoise eyes/ear hinge. COSTUME EXACT: Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+  "refs": [
+    "previews/races/robot-20261205/a-automato.png",
+    "previews/races/goblin-classes-20261204/references/human-accumulator.png"
+  ],
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6d955387-1e0a-4fde-a10b-589b4981209e.png",
+  "sha256": "61ffe05fce2a17684bbdeae1972a5cf1d14e0b1f3217b7fafe6ca7f263a320b6"
+}

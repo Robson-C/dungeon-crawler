@@ -1,0 +1,120 @@
+{
+  "task": "P-ESQUELETO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "identity": "identity.png",
+  "identitySelection": {
+    "source": "master-retry.png",
+    "sha256": "f4d2990b95b0605c25725a813fa4c04ce6b8d5b1d6e9fd3829dd9374b181e38c",
+    "inspected": true,
+    "reason": "Selected retry after delayed original; immutable identity used by animation."
+  },
+  "selectedSourceOverrides": {},
+  "requests": [
+    {
+      "job": "accumulator",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-accumulator/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-a69da4ce-20c1-4b87-8413-bfc13c97f078.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "81086d6658af3cd89d82a3509cf0e574343479cf8525093af9ed446e618fcf5b"
+    },
+    {
+      "job": "accumulator",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. First half of8-phase run: near RIGHT arm forward, near RIGHT leg BACK at contact, then compression/passing/flight. All4distinct. Skeleton must run, knees lift, two legs alternate support, no four near-identical idles. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-857e8473-2f09-494a-9f20-7d696d4428ca.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "bd42e367b07c306cf1768b6d991da3fb88fc8675561ceb0e234eb9195bd40b1f"
+    },
+    {
+      "job": "accumulator",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f6b3db4d-7139-4d59-b595-2826c82933c8.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "8e1ba22eaf07a15892ae09a3b6ff7ff9848dd9192ff37a82ae131fd3a70a3b6e"
+    },
+    {
+      "job": "accumulator",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-accumulator/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT BACK facing away12o'clock ALL nine. BACK of skull, neck, shoulders and clothes; NO eyes/face/front ornaments on back. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-48dbd74f-79d7-49af-988f-43a66dcaccb7.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "eeb0759c16cc21da5620b893951e10f0d243332aa72fdf3d1259f9c552a6e181"
+    },
+    {
+      "job": "accumulator",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-accumulator/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. REAR THREEQUARTER away to upper-right1:30 ALL nine; show BACK shoulder/clothes/skull, NOT chest. Front-only tokens/brooch/rune remain on front, not rear. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-5aef5b3b-1106-4343-9a91-82c89f46b46b.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "6ccb06589e5ddbff09fd744f7e659433f7c4a33ccf0b0711f605d82ee99e5c9d"
+    },
+    {
+      "job": "accumulator",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-accumulator/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b7ae43e3-a121-428f-acaa-fc849122d8d4.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "3be5fb19cc24a712c2c17e1a290c81aa9ab6378807b9086c4107d70cb704af95"
+    },
+    {
+      "job": "accumulator",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-accumulator/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-accumulator/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/accumulator. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. FRONT THREEQUARTER toward lower-right4:30 ALL nine; show FRONT chest and both eye sockets with near socket larger. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Mischievous discerning sockets; a short visible NECK CORD with THREE mismatched SMALL AMULETS (round brass disk, turquoise bead, tiny ivory triangle), in addition to front runestone bandolier. Back strap plain, ornaments only front. CLOTHES EXACT: Approved RUNESTONES A: dark teal high-collar long split vest/gold stitching/brown toggles, olive shirt elbow-rolled sleeves, brown diagonal bandolier carrying FOUR flat beige hexagonal spiral stones on FRONT, one hip pouch with matching stones, brown belt/pants/boots/fingerless gloves. REAR strap plain leather, NO stones on back. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-fda652bc-a831-4b91-8531-26f52b8820df.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "a5ab241e0faf456591f98068dc4be17bdb1046c5f30f23a44c69a3c062fb8348"
+    }
+  ]
+}

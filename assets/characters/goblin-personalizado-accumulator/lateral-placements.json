@@ -1,0 +1,140 @@
+[
+  {
+    "job": "accumulator",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/accumulator-0.png",
+        "bounds": {
+          "left": 86,
+          "top": 29,
+          "width": 518,
+          "height": 539
+        },
+        "scale": 0.437847866419295,
+        "left": 50,
+        "top": 28,
+        "width": 227,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/accumulator-1.png",
+        "bounds": {
+          "left": 156,
+          "top": 28,
+          "width": 305,
+          "height": 542
+        },
+        "scale": 0.4280442804428044,
+        "left": 96,
+        "top": 32,
+        "width": 131,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/accumulator-2.png",
+        "bounds": {
+          "left": 168,
+          "top": 21,
+          "width": 292,
+          "height": 552
+        },
+        "scale": 0.42391304347826086,
+        "left": 94,
+        "top": 30,
+        "width": 124,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/accumulator-3.png",
+        "bounds": {
+          "left": 48,
+          "top": 21,
+          "width": 553,
+          "height": 538
+        },
+        "scale": 0.4423791821561338,
+        "left": 43,
+        "top": 26,
+        "width": 245,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/accumulator-4.png",
+        "bounds": {
+          "left": 66,
+          "top": 20,
+          "width": 503,
+          "height": 539
+        },
+        "scale": 0.437847866419295,
+        "left": 43,
+        "top": 28,
+        "width": 220,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/accumulator-5.png",
+        "bounds": {
+          "left": 117,
+          "top": 21,
+          "width": 354,
+          "height": 542
+        },
+        "scale": 0.4280442804428044,
+        "left": 66,
+        "top": 32,
+        "width": 152,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/accumulator-6.png",
+        "bounds": {
+          "left": 112,
+          "top": 21,
+          "width": 360,
+          "height": 580
+        },
+        "scale": 0.40344827586206894,
+        "left": 71,
+        "top": 30,
+        "width": 145,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/accumulator-7.png",
+        "bounds": {
+          "left": 45,
+          "top": 22,
+          "width": 567,
+          "height": 525
+        },
+        "scale": 0.4533333333333333,
+        "left": 27,
+        "top": 26,
+        "width": 257,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

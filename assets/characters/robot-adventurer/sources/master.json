@@ -1,0 +1,12 @@
+{
+  "job": "adventurer",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "previews/races/robot-20261205/references/human-adventurer.png"
+  ],
+  "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: Medium rounded steel head with softly squared lower face, two small circular turquoise glass eyes under a subtle raised brass brow ridge, small articulated jaw plate with one restrained mouth seam. Compact human-reference proportions with approachable attentive personality, not a grinning toy. Small cylindrical neck and simple round wrist joints. Head uncovered; no fake hair.",
+  "generatedSource": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-260dd9a3-5f65-4e2f-bdd4-b1029818d482.png",
+  "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+  "reusedExactApprovedIdentity": true
+}
