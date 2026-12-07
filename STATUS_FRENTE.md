@@ -1,4 +1,24 @@
+## P-PUBLICACAO-20261207 — EM VALIDAÇÃO / Principal
+
+Pedido explícito autoriza conferir frentes, validar, commit e push master. Conferidas Frentes2/3 destePC: registros04/12 iguais aos snapshots publicados; entregas finais já integradas, diferenças são bases antigas e histórico. Publicação inclui resolução50%, ferramentas/evidências e documentação/planos07/12. Sem sincronização reversa. Próximo: testes finais e envio, sem forcepush.
+
+## P-DOC-FLUXOS-20261207 — DOCUMENTAÇÃO CONCLUÍDA / Principal
+
+[Planos aceitos](docs/planejamento/PROXIMOS_FLUXOS_20261207.md): ranking/recordes, carregamento do herói e fila lenta automática30s, inventário com comparação/proteção/ordenação cíclica, otimizações e ordem balanceamento→sons→conteúdo. Cura+50%regen/5s definida, ainda não implementada. Matriz/pendências/capítulos reconciliados e matriz antiga arquivada; runtime preservado por hash. Sem código, sincronização, commit ou publicação. Reserva encerrada; próximos serviços aguardam escopo próprio. Detalhes/backup/limites na revisão operacional.
+
+## P-RESOLUCAO-PRODUCAO-20261207 — APLICADO / VALIDADO LOCALMENTE
+
+Principal concluiu a conversão aprovada: 100 combinações, 200 atlas a 50%, estáticos em alta para criação/rosto/inventário; F7 retirado da página normal e F8 preservado. Animações214,89→58,41MiB (−72,82%); estáticos7,35MiB; pacote isolado157,41MiB/899arquivos. Fontes e regras preservadas. [Entrega, comandos, evidências e reversão](docs/desempenho/resolucao-20261207/README.md). Testes:257.400casos de geometria/200quadros estáticos exatos/200fontes SHA/100HUD e inventários em pacote sem fontes/248scripts sintaxe/monitor9quadros. Canvas/DOM e pranchas; navegador interno indisponível, teste visual nativo e rede pendentes. Reserva de implementação encerrada. Sem commit/push/sincronização ou outras frentes editadas. Próximo: avaliação visual do jogador e pedido próprio de publicação; backup seletivo no Git privado resolucao-producao-20261207. Avisos de plano/F7 abaixo são históricos.
+
+## P-PLANO-RESOLUCAO-20261207 — DOCUMENTAÇÃO CONCLUÍDA / Principal
+
+[Plano completo](docs/planejamento/RESOLUCAO_PERSONAGENS_20261207.md) em seis etapas: inventário, geração, ligação, validação, peso/distribuição e fechamento. Inclui estáticos em alta, 100 combinações, carregamento sem atlas originais, offline local, medição e reversão. Pedido autorizado somente documental; implementação geral aguarda aprovação. Experimento F7 anterior preservado. Sem sincronização, commit/push ou edição do jogo. Backup seletivo: Git privado codex-backups/plano-resolucao-20261207. Reserva documental encerrada; detalhes e verificação na revisão operacional. Próximo: aprovação do escopo funcional.
+
 # Chaos Crawl — status da Principal
+
+## P-TESTE-RESOLUCAO-20261207 — CONCLUÍDA / TESTE LOCAL
+
+Humano/Guardião com cópias75%/50%das duas folhas e seletorF7 Original/75%/50%durante a partida. Tamanho/empunhadura preservados; variantes só ao escolher, duas folhas prontas antes de trocar, falha mantém anterior. Originais intactos, demais combinações/regras/carregamento geral preservados. Pacote2,16MiB→1,22MiB(75%)ou0,58MiB(50%).7.800desenhos/25armas/oito direções e104comparaçõesOriginal aprovados; regressão monitor9quadros passou. Canvas/prancha inspecionados, sem playback nativo ou benchmark. [Uso/prévia/tamanhos/limites](previews/humano-guardiao-resolucao-20261207/README.md). Sem commit/push. Backup seletivo/evidências Git privado humano-guardiao-resolucao-20261207. Próximo: usuário comparar ao vivo antes de decidir qualquer otimização geral.
 
 ## P-PUBLICACAO-SYNC-20261206 — CÓDIGO PUBLICADO / FRENTE2 VALIDADA
 

@@ -1,3 +1,7 @@
+## Prioridade de conteúdo — 07/12/2026
+
+Pool ativo:24tipos/andares1–50;51+usa cinco tipos legados. Repetição aceita temporariamente pelo usuário; continuidade/conteúdo novo depois de estabilizar o balanceamento, com sons antes de novos inimigos. [Decisão](../planejamento/PROXIMOS_FLUXOS_20261207.md#4-conteúdo-e-áudio--prioridade-revista). Não alterar pool ou curva por este registro.
+
 # Mundo, geração e transição de andares
 
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.

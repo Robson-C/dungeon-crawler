@@ -1,3 +1,11 @@
+## Próximas otimizações — 07/12/2026
+
+[Planejamento aceito](../planejamento/PROXIMOS_FLUXOS_20261207.md): herói prioritário antes de iniciar, fila automática lenta das demais combinações após30s, cache completo offline, minimapa/retrato armazenados e agrupamento de scripts. Ainda não implementados. A redução50%já existe localmente; armazenamento offline web e limitação de transferência exigem projeto técnico e medição próprios.
+
+> **07/12/2026 — redução aplicada localmente:** [Relatório de personagens a 50%](resolucao-20261207/README.md), 157,41 MiB no pacote temporário, fontes preservadas e estáticos em alta. F8 preservado; sem benchmark nativo/rede/RAM. Sem publicação ou sincronização. Avisos anteriores de otimização não iniciada ficam históricos.
+
+> **Planejamento de otimização — 07/12/2026:** [Sprites a 50% com estáticos em alta](../planejamento/RESOLUCAO_PERSONAGENS_20261207.md). Plano documentado, conversão geral não iniciada. O experimento local F7 adiciona variantes, não reduz o carregamento global. Medição final seguirá os critérios do plano; o monitor F8 e os recibos abaixo são preservados.
+
 # Medidores de desempenho — 06/12/2026
 
 ## Ativo nesta Principal — integração06/12/2026

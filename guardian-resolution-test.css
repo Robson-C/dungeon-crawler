@@ -1,0 +1,9 @@
+#guardian-resolution-test {
+  position:fixed;z-index:20000;right:12px;top:12px;width:min(340px,calc(100vw - 24px));
+  padding:14px;background:#101b1fee;border:1px solid #b99558;color:#f7e8c7;
+  font:14px/1.4 Georgia,serif;
+}
+#guardian-resolution-test[hidden] { display:none; }
+#guardian-resolution-test p { margin:10px 0; }
+#guardian-resolution-test button { padding:7px 12px;margin:3px;font:inherit; }
+#guardian-resolution-test button[aria-pressed="true"] { background:#f4d191;outline:2px solid #fff1cb; }

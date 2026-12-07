@@ -1332,11 +1332,10 @@ function updateCharacter() {
   preview.dataset.appearance = inventoryPortrait.dataset.appearance = hudPortrait.dataset.appearance = appearance;
   const existingHuman = visual.race === "human" && ["adventurer","guardian","elementalist","alchemist","berserker","healer","blacksmith"].includes(visual.characterClass);
   const additionalProfile = additionalCharacterProfiles[appearance];
-  const customSheet = additionalProfile ? `url("${additionalProfile.sheet}")` : existingHuman ? "" : `url("assets/characters/${appearance}.webp")`;
+  const customSheet = `url("${characterResolution.preview(appearance)}")`;
   preview.style.backgroundImage = customSheet;
-  preview.style.backgroundSize = existingHuman ? "" : "900% 500%";
+  preview.style.backgroundSize = "200% 100%";
   inventoryPortrait.style.setProperty("--character-sheet", customSheet);
-  if (!existingHuman) gameplayArt.prepareCharacter(visual.race, visual.characterClass);
   const stats = initialCharacterStats(race.value, characterClass.value, titleProgress.getProfile().selectedTitle);
   for (const stat of ["health", "energy", ...Object.keys(baseCharacterStats)]) {
     document.getElementById(`creation-${stat}`).textContent = formatResource(resistanceKeys.includes(stat) ? effectiveResistance(stats, stat, characterClass.value) : stats[stat]);
@@ -1388,8 +1387,8 @@ function drawHudPortrait() {
   const scale = 118 / 21 * detail;
   source.setTransform(scale, 0, 0, scale, 0, 0);
   // Fixed three-quarter pose, without a weapon or a walk animation.
-  const painted = gameplayArt.character(source, 80 * detail / scale, 132 * detail / scale, race, characterClass,
-    Math.PI / 4, true, 0, false, null, null);
+  const painted = characterResolution.high(source, () => gameplayArt.character(source, 80 * detail / scale, 132 * detail / scale, race, characterClass,
+    Math.PI / 4, true, 0, false, null, null));
   // Retry on subsequent frames if this character's image is still loading.
   if (!painted) return;
   const [cropX, cropY, side] = crop;
@@ -2452,9 +2451,9 @@ function drawInventoryFigure() {
   ink.clearRect(0, 0, 160, 144);
   const scale = 118 / 21;
   ink.scale(scale, scale);
-  const painted = gameplayArt.character(ink, 80 / scale, 132 / scale,
+  const painted = characterResolution.high(ink, () => gameplayArt.character(ink, 80 / scale, 132 / scale,
     player.race, player.characterClass, 0, false, 0, false, null,
-    inventoryView.getEquipped("weapon"));
+    inventoryView.getEquipped("weapon")));
   inventoryFigure.toggleAttribute("data-rendered", painted);
   inventoryFigureCanvas.hidden = !painted;
 }

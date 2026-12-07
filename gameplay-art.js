@@ -339,20 +339,20 @@ function createGameplayArt() {
   verticalRunner.src = "assets/player-vertical.png";
   diagonalRunner.src = "assets/player-diagonal.png";
   slasher.src = "assets/player-slash.png";
-  guardianSheet.src = "assets/characters/guardian-steel/human-guardian.webp";
-  adventurerSheet.src = "assets/characters/explorer/human-adventurer.webp";
-  elementalistSheet.src = "assets/characters/elementalist-split/human-elementalist.webp";
-  elementalistLateralSheet.src = "assets/characters/elementalist-split/elementalist.webp";
-  alchemistSheet.src = "assets/characters/poisoner-dark/human-alchemist.webp";
-  alchemistLateralSheet.src = "assets/characters/poisoner-dark/alchemist.webp";
-  berserkerSheet.src = "assets/characters/berserker-wild/human-berserker.webp";
-  berserkerLateralSheet.src = "assets/characters/berserker-wild/berserker.webp";
-  hierophantSheet.src = "assets/characters/healer-hierophant/human-healer.webp";
-  hierophantLateralSheet.src = "assets/characters/healer-hierophant/healer.webp";
-  masterSmithSheet.src = "assets/characters/blacksmith-master/human-blacksmith.webp";
-  masterSmithLateralSheet.src = "assets/characters/blacksmith-master/blacksmith.webp";
+  setCharacterImageSource(guardianSheet, "assets/characters/human-guardian/human-guardian.webp");
+  setCharacterImageSource(adventurerSheet, "assets/characters/explorer/human-adventurer.webp");
+  setCharacterImageSource(elementalistSheet, "assets/characters/human-elementalist/human-elementalist.webp");
+  setCharacterImageSource(elementalistLateralSheet, "assets/characters/human-elementalist/elementalist.webp");
+  setCharacterImageSource(alchemistSheet, "assets/characters/human-alchemist/human-alchemist.webp");
+  setCharacterImageSource(alchemistLateralSheet, "assets/characters/human-alchemist/alchemist.webp");
+  setCharacterImageSource(berserkerSheet, "assets/characters/human-berserker/human-berserker.webp");
+  setCharacterImageSource(berserkerLateralSheet, "assets/characters/human-berserker/berserker.webp");
+  setCharacterImageSource(hierophantSheet, "assets/characters/human-healer/human-healer.webp");
+  setCharacterImageSource(hierophantLateralSheet, "assets/characters/human-healer/healer.webp");
+  setCharacterImageSource(masterSmithSheet, "assets/characters/human-blacksmith/human-blacksmith.webp");
+  setCharacterImageSource(masterSmithLateralSheet, "assets/characters/human-blacksmith/blacksmith.webp");
   for (const [job, image] of Object.entries(lateralRunSheets)) {
-    image.src = `assets/characters/lateral-run-eight/${job}.webp`;
+    setCharacterImageSource(image, job === "guardian" ? "assets/characters/human-guardian/guardian.webp" : "assets/characters/lateral-run-eight/adventurer.webp");
   }
   itemSprite(gameItems.shortSword);
   directionalSlasher.src = "assets/player-directional-slash.webp";
@@ -374,7 +374,7 @@ function createGameplayArt() {
     const key = `${race}-${characterClass}`;
     if (!characterSheets.has(key)) {
       const image = new Image();
-      image.src = additionalCharacterProfiles[key]?.sheet || `assets/characters/${key}.webp`;
+      setCharacterImageSource(image, additionalCharacterProfiles[key]?.sheet || `assets/characters/${key}.webp`);
       characterSheets.set(key, image);
     }
     return characterSheets.get(key);
@@ -1135,7 +1135,7 @@ function createGameplayArt() {
       context.clip(clip);
     }
     if (flashing) context.globalAlpha = .45;
-    context.drawImage(sheet, frame.x, frame.y, frame.w, frame.h,
+    drawCharacterImage(context,sheet, frame.x, frame.y, frame.w, frame.h,
       -frame.anchorX * scale, -ground * scale, width, height);
     context.restore();
     return true;
@@ -1558,7 +1558,7 @@ function createGameplayArt() {
     context.translate(x, y);
     context.scale(sign, 1);
     const cover = frame.handCover || 10, half = cover / 2;
-    context.drawImage(sheet, frame.x + frame.fistX - half, frame.y + frame.fistY - half, cover, cover,
+    drawCharacterImage(context,sheet, frame.x + frame.fistX - half, frame.y + frame.fistY - half, cover, cover,
       (frame.fistX - half - frame.anchorX) * scale, (frame.fistY - half - ground) * scale, cover * scale, cover * scale);
     context.restore();
   }

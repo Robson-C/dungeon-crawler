@@ -84,7 +84,7 @@
   #inventory-portrait[data-appearance="human-adventurer"] {
     aspect-ratio: 10 / 9;
     height: 77%;
-    background-size: 900% 500%;
+    background-size: 200% 100%;
     transform: translateX(-50%);
   }
 

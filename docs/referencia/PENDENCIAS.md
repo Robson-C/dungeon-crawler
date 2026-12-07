@@ -43,27 +43,36 @@
 | ID | Tipo / sistema | Observado | Intenção ou falta de confirmação | Próximo passo / responsabilidade |
 | --- | --- | --- | --- | --- |
 | P01 | RESOLVIDO / baús — 03/12/2026 | openChest e updateChests agora usam actorAlive(player) | Fantasma vivo abre baús pela Energia; demais regras preservadas | fantasma-baus: dez classes, tempo/liberação única/coleta e quatro bloqueios; baus e coleta-automatica também aprovados. Sem publicação |
-| P02 | Implementação planejada / habilidades | quinze habilidades ativas; nove evoluções anteriores e cinco novas implementadas; Orbes retirada da oferta | Cura evoluída e demais revisões numéricas da tabela antiga continuam planejadas | capítulo05 e STATUS são as fontes vigentes; dados informativos da Frente2 não implementam mecânicas |
+| P02 | PLANEJADA / Cura evoluída | 15habilidades/14evoluções ativas; Cura só imediata | Aos50Poder, regen natural+50%/5s, renova sem acumular; categoria Potência | [Decisão e bordas](../planejamento/PROXIMOS_FLUXOS_20261207.md#6-cura-evoluída--plano-confirmado-execução-pendente) |
 | P03 | Decisão / amostragem e efeitos | Cinco novas capturam Poder/potência/máximo vital ao lançar e consultam Fúria/defesa no impacto/pulso; Gelo/Frasco/Gancho anteriores têm contratos próprios | amostragem do novo lote resolvida em04/12; detalhes de Cura evoluída permanecem no plano futuro | não uniformizar retroativamente habilidades antigas sem escopo aprovado |
-| P04 | PERFIS/CURVA APLICADOS NA PRINCIPAL | 24 tipos/pool1–50; cinco bases preservadas,19 perfis completos e crescimento12/6/2 sobre a base em06/12 | calibração por partidas/grupos/chefes, elementos/habilidades e composição51+ pendentes | resultados e limites em docs/inimigos/balanceamento-20261206/README.md; sem sincronização/publicação |
+| P04 | ATIVO / perfis e curva | 24tipos,1–50, crescimento12/6/2 publicados06/12 | Balanceamento em partidas pendente;51+legado aceito temporariamente | Conteúdo novo após balanceamento e sons |
 | P05 | Apresentação / recarga | Tooltip usa Math.floor da recarga efetiva; contador sobre o botão usa Math.ceil do tempo restante e fica vazio ao terminar. Com 0,5 s, mostram 0 s e 1, respectivamente | usuário pediu inteiros para baixo; o contador atual é uma exceção a essa preferência. Limite real continua 0,5 s | exceção documentada; eventual alteração do contador exige escopo próprio. Nenhuma mudança funcional neste ajuste |
 | P06 | Validação / interface e arte | preenchimento por leitura e revisão com diagnósticos locais dirigidos; navegador nativo não usado | responsividade, hover/gestos, anatomia e fluidez não comprovados | revisão visual própria quando navegador interno disponível, sem alternativa externa |
-| P07 | INTEGRADO / arte; novas origens pendentes | Dez classes humanas, Goblin/Aventureiro integrado e Goblin/Guardião produzido pela Principal ativos em mundo/seleção/inventário/HUD | corpos próprios de Robô/Anomalia/Boneco e animações de oito roupas Goblin ainda pendentes; roupas estáticas estão aprovadas na origem | não confundir módulo concluído/importado com conceitos sem animação; naturalidade nativa não validada |
+| P07 | ATIVO /100aparências | Todas as100combinações completas naPrincipal; fontes publicadas06/12 | Resolução50%local07/12; avaliação visual nativa pendente | Não há nove trajesGoblin ou três corpos raciais faltando nesta cópia |
 | P08 | CALIBRAÇÃO INICIAL APLICADA / verificações automáticas concluídas | 96 trajetórias numéricas comparativas e novos perfis/curva12/6/2 naPrincipal | trajetórias assumem avanço; duelos ofensivos não medem sobrevivência de runs;endgame além50 não fechado | confronto com partidas reais, grupos e chefes após as verificações automáticas |
-| P09 | Planejamento / perfil | perfil só guarda títulos e campos reservados de raças/classes | desbloqueios de origens e recorde persistente não implementados no fluxo lido | definir necessidade antes de nova implementação |
+| P09 | PLANEJADO / ranking e perfil | Perfil atual só títulos e campos reservados | Ranking, recordes, histórico, resultado comparado e reinício rápido aceitos como plano | Definir escopo local/online, critérios e persistência antes de executar |
 | P10 | RESOLVIDO DOCUMENTALMENTE / avisos históricos | avisos de precedência e matriz atual separam regra ativa do histórico; Cura=Potência e origens implementadas na Principal | snapshots antigos preservados como histórico | não reabrir decisão nem tratá-los como versão do código; reconferir após novas implementações |
 | P11 | RESOLVIDA / rotas de dano e Gelo | Desde04/12, básico multicomponente conta uma vez; cada corte/pulso positivo, incluindo passivo do Alquimista, quebra normal ou retira1s da prisão densa | Normal expira/reaplica com estilhaçamento100%P; sem recursão ou recompensa duplicada | Implementado na Principal após confirmação; testes específicos e Frasco atualizados, histórico anterior preservado |
-| P12 | Publicação / hospedagem | GitHub master confirmado em 6ecff3d; Principal contém alterações locais não publicadas; não há alvo hospedado conferido | manter ativo local, integrado e publicado como eixos separados | publicação e integração exigem pedido próprio; não declarar produção pelo nome master |
-| P13 | Títulos / alvo legado | cinco descrições falam família, mas modificador continua no tipo original, sem ampliar às variantes | comportamento documentado; decidir eventual mudança de regra/texto em escopo próprio | conferir ao integrar pool 24; não transformar integração de arte em ampliação silenciosa do bônus |
-| P14 | Texto do catálogo / crescimento | Rodapé ainda diz +1 nos quatro atributos por nível, mas Vigor cresce por floor(nível/2) | A regra efetiva e os testes usam Vigor em níveis pares; descrição de crescimento deve ser revista em escopo próprio | Detectado na composição da integração; nenhuma fórmula alterada |
+| P12 | PUBLICAÇÃO DISTINTA DO LOCAL | Último recibo06/12: código359183c/documentação2fd9537 | Resolução50%07/12 e novos planos ainda locais; remoto não consultado nesta revisão | Publicação/sincronização exigem pedido próprio |
+| P13 | ABERTA / títulos e famílias | titleDamage consulta família e fallback de tipo, mas catálogo usa chaves skeleton/rat/beetle/slime/armor; famílias reais são undead/slimes/monsters/ghosts/constructs/naturals | Bônus continua atingindo tipos legados, não todas as variantes descritas | Corrigir interpretação anterior; decidir grupos/texto/bônus antes de alterar regras |
+| P14 | RESOLVIDA / catálogo de crescimento | index.html/catalog-enemy-growth descreve12%Força/Poder,6%Vigor/Vontade,2%Armadura | Alinhado com curva atual publicada06/12 | Não reabrir antigo texto+1como pendência |
+
+## Novas pendências planejadas — 07/12/2026
+
+- P15: carregamento prioritário do herói, fila lenta após30s e cache completo automático; parâmetros técnicos e tratamento de cache a definir.
+- P16: comparação de itens, proteção contra venda/sacrifício, indicação de habilidade nova/repetida e botão cíclico categoria/nível/nome.
+- P17: cache do fundo do minimapa e da figura de inventário; agrupamento de scripts, ganhos a medir.
+- P18: áudio após balanceamento e antes de conteúdo novo.
+
+Essas tarefas são planejadas; não são bugs implementados/corrigidos nesta documentação. [Detalhes e critérios](../planejamento/PROXIMOS_FLUXOS_20261207.md).
 
 ## Decisões já resolvidas que não devem ser reabertas por cópia antiga
 
 Cura é Potência na Principal, incluindo Acumulador, por decisão posterior registrada no fim do planejamento central. Recarga tem piso operacional 0,5 s no código atual. Vida e sobrevida são distintas. Fantasma não recebe Vida por Cura; custo conserva 1 livre. Isso não decide automaticamente as evoluções futuras.
 
-## Ordem sugerida após esta entrega
+## Ordem vigente — decisão de 07/12/2026
 
-Revisão documental concluída em 03/12/2026; P01 corrigido após autorização posterior; P11 registrado. Pool, catálogo e seis artes humanas já foram integrados em 03/12. Próximas tarefas possíveis: fechar bordas da reescrita de habilidades, balancear os perfis inimigos provisórios sobre a base dos heróis, depois itens, e definir futuras aparências. É proposta de dependências, não início de tarefas ou distribuição automática.
+Ranking/recordes, carregamento automático, inventário e otimizações estão planejados sem atribuição de execução. Balanceamento vem antes de sons; sons antes de novos inimigos/conteúdo. Repetição após50 não é prioridade neste momento. [Fluxos canônicos](../planejamento/PROXIMOS_FLUXOS_20261207.md). Cura evoluída tem regra planejada conhecida, implementação pendente.
 
 ## Limitações
 

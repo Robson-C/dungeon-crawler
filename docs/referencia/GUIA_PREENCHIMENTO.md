@@ -83,3 +83,8 @@ A referência foi ampliada para consulta por sistema e por cópia. Começar pela
 Antes de declarar uma entrega concluída, verificar fontes e símbolos reais da cópia, não somente o status. Confirmar que o código está carregado no fluxo, que os consumidores relevantes foram considerados e que a versão de teste é a mesma. Se a origem ainda está em andamento, registrar código aplicado em andamento; não promover a “pronto para integrar”. Quando uma frente avançar durante a consulta, registrar a última leitura datada sem alterar os arquivos daquela frente.
 
 Um cabeçalho de “revisada” vale para a documentação daquela fotografia, não eternamente para o código. Após implementação posterior, atualizar estado/regra/teste afetados e preservar o parecer histórico. A consolidação atual não executou integração, publicação ou mudanças do jogo.
+
+
+## Reafirmação de07/12/2026 — documentação como guia atual
+
+A cada mudança, conferir código consumidor, atualizar diretamente a tabela atual/pendência e capítulo responsável, e só então registrar o histórico. Avisos novos no topo não bastam quando a tabela ainda diz que uma entrega atual está faltando. Conservar planos futuros identificados e evidências passadas datadas/arquivadas; manter links ao estado vigente. Confirmar publicação pelo recibo/remoto, e integração por cópia; um snapshot antigo das frentes não representa código atual em outro PC. Descrições de catálogo não comprovam efeitos implementados (exemplo: Cura evoluída, planejada+50%regen/5s, ainda sem buff no código em07/12).

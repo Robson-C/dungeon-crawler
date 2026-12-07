@@ -3,8 +3,8 @@
 // Whole-body frames and the existing equippedWeapon renderer share one mirror.
 function createVampireBlacksmithArt(baseArt = createGameplayArt()) {
   const sheet = new Image(), lateral = new Image();
-  sheet.src = 'assets/characters/vampire-blacksmith/vampire-blacksmith.webp';
-  lateral.src = 'assets/characters/vampire-blacksmith/blacksmith.webp';
+  setCharacterImageSource(sheet, 'assets/characters/vampire-blacksmith/vampire-blacksmith.webp');
+  setCharacterImageSource(lateral, 'assets/characters/vampire-blacksmith/blacksmith.webp');
   const ready = image => image.complete && image.naturalWidth > 0;
   const scale = 21 / 236, ground = 264;
   const frames = vampireBlacksmithRegistration.frames.map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
@@ -18,7 +18,7 @@ function createVampireBlacksmithArt(baseArt = createGameplayArt()) {
     context.fillStyle=shadow;context.fillRect(x-9,y-3,18,6);
     context.translate(x,y);context.scale(sign,1);
     if(flashing)context.globalAlpha=.45;
-    context.drawImage(image,frame.x,frame.y,320,288,-160*scale,-ground*scale,320*scale,288*scale);
+    drawCharacterImage(context,image,frame.x,frame.y,320,288,-160*scale,-ground*scale,320*scale,288*scale);
     context.restore();
   }
   function equipped(context,image,frame,x,y,sign,flashing,item) {
@@ -30,7 +30,7 @@ function createVampireBlacksmithArt(baseArt = createGameplayArt()) {
     context.save();context.translate(x,y);context.scale(sign,1);
     if(flashing)context.globalAlpha=.45;
     const half=frame.handCover/2;
-    context.drawImage(image,frame.x+frame.fistX-half,frame.y+frame.fistY-half,frame.handCover,frame.handCover,
+    drawCharacterImage(context,image,frame.x+frame.fistX-half,frame.y+frame.fistY-half,frame.handCover,frame.handCover,
       (frame.fistX-half-160)*scale,(frame.fistY-half-ground)*scale,frame.handCover*scale,frame.handCover*scale);
     context.restore();
   }
@@ -55,7 +55,7 @@ function createVampireBlacksmithArt(baseArt = createGameplayArt()) {
   }
   function portrait(context) {
     if(!ready(sheet))return false;
-    context.drawImage(sheet,0,0,320,288,0,0,320,288);return true;
+    drawCharacterImage(context,sheet,0,0,320,288,0,0,320,288);return true;
   }
   return {draw,character,portrait};
 }

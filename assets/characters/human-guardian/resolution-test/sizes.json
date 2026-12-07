@@ -1,0 +1,38 @@
+[
+  {
+    "original": "assets/characters/human-guardian/human-guardian.webp",
+    "file": "assets/characters/human-guardian/resolution-test/human-guardian-75.webp",
+    "factor": 0.75,
+    "width": 2160,
+    "height": 1080,
+    "originalBytes": 1940990,
+    "bytes": 1095836
+  },
+  {
+    "original": "assets/characters/human-guardian/human-guardian.webp",
+    "file": "assets/characters/human-guardian/resolution-test/human-guardian-50.webp",
+    "factor": 0.5,
+    "width": 1440,
+    "height": 720,
+    "originalBytes": 1940990,
+    "bytes": 521398
+  },
+  {
+    "original": "assets/characters/human-guardian/guardian.webp",
+    "file": "assets/characters/human-guardian/resolution-test/guardian-75.webp",
+    "factor": 0.75,
+    "width": 1920,
+    "height": 216,
+    "originalBytes": 321404,
+    "bytes": 180512
+  },
+  {
+    "original": "assets/characters/human-guardian/guardian.webp",
+    "file": "assets/characters/human-guardian/resolution-test/guardian-50.webp",
+    "factor": 0.5,
+    "width": 1280,
+    "height": 144,
+    "originalBytes": 321404,
+    "bytes": 86036
+  }
+]

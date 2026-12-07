@@ -1,3 +1,7 @@
+## Comparação local Humano/Guardião — 07/12/2026
+
+`node validation/guardiao-resolucao.cjs`: valida seletorF7, atlas75/50 e preservação da empunhadura/Original. Escopo, tamanhos, limites e uso em [prévia](../previews/humano-guardiao-resolucao-20261207/README.md). O teste usa históricoGit2fd9537 como rendererOriginal, e grava somente evidências privadas. Não executa o carregamento/decodificação completo das100origens.
+
 # Integração Goblin + monitor — Principal,06/12/2026
 
 Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e monitor opcional F8. Auditoria encontrou somente essas duas entregas; demais arquivos são documentação, ferramentas, testes e evidências correspondentes. Humano/Dragão, demais origens,25armas e balanceamento dos24inimigos preservados. Passaram 11 verificações:23.616desenhos com25armas,21.600poses de referência composta (91origens desta Principal+9da origem),63fontes/477células,1.406arquivos protegidos/326imports exatos/246scripts, monitor determinístico/on-off e seis regressões de HUD/inventário/Isca/Canvas/catálogo/curva. Canvas/DOM e pranchas; sem playtest nativo nem benchmark real. Origem intacta; integração unilateral, sem sincronização reversa, commit ou publicação.
@@ -616,3 +620,8 @@ validation/sincronizacao-20261205.cjs verifica100corpos/7200poses sem arma anter
 ## Demônio A Devastador —dez classes,05/12/2026
 
 node validation/demon-dez.cjs:dezclasses/26.240desenhos/25armas/oito direções e estados/53mãos/45poses/8laterais/consumidores/atributos/slots;fixture90anterior preserva6.480poses externas. Aceita nomes declasses para lote. Fixtures antigas intactas;testes Goblin/Dragão/Esqueleto excluem apenas demon substituído e coberto pelanova90. HUD atual64. Passaram15regressões atuais,incluindo raças anteriores,origens,Hud,recuperação/Isca. Teste legado demonio.cjs continuaexigindo7raças/7classes e falha perante10atuais desdeHEAD76fee44;não tratado como sucesso. Não confundir com demon-dez.cjs. Relatório/resultados/limites:docs/arte/DEMONIO_DEZ_20261205.md.
+
+
+## Personagens a 50% — 07/12/2026
+
+Uso atual: `node validation/character-resolution-production.cjs` e `node validation/character-resolution-package.cjs` (após `node tools/package-playable.cjs`). Relatório em docs/desempenho/resolucao-20261207/README.md. O teste guardiao-resolucao detecta promoção e encaminha para a cobertura geral; seu ramo antigo só testa a versão experimental F7, já retirada do entrypoint. Fontes e fixtures históricas preservadas.

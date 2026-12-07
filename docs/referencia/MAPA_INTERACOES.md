@@ -96,3 +96,8 @@ Raiva concede Força aditiva, capturada e removida sem apagar bônus do equipame
 | Principal → GitHub | Publicação autorizada e versão completa | Commit remoto verificado | Estar ativo localmente não comprova publicação ou produção hospedada |
 
 Para mudanças futuras, seguir a cadeia até o consumidor final e reconferir morte, pausa, troca de item/andar e limites do recurso. Não há teste exaustivo de todo produto cartesiano de itens/títulos/origens nesta consolidação.
+
+
+## Fronteiras futuras — planejamento07/12/2026
+
+[Plano canônico](../planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking liga resultado imutável, perfil e fim/reinício; comparação/proteção/ordenação liga instância de item, slots, venda, sacrifício e concessão de habilidades; fila de assets liga seleção, pré-início, armazenamento/versionamento e offline, sem pausar simulação; Cura evoluída ligará regeneração natural, Vampiro, Monge, Fantasma e teto, mas ainda não existe no código. Cache de minimapa/retrato precisa invalidar em mudanças e restauração de contexto. Todas essas conexões adicionais são planejadas, não ativas.

@@ -3561,3 +3561,73 @@ Usuário escolheu explicitamente subir em lotes e preservar toda documentação/
 Código consolidado publicado em origin/master no commit 359183c605eb00c64f9827bc3f0d7157084880ee. Três lotes de artes inativas e commit final enviados por avanço normal, com cada retorno conferido no remoto. Todas as fontes, mestras, animações, prévias, fixtures, ferramentas, testes, documentação e planejamento preservados no Git comum; semLFS, redução/exclusão de imagens ou reescrita. Frente2 recebeu a versão publicada, preservou branch/STATUS/REVISAO próprios e passou quatro verificações nesta cópia. Quatro verificações finais passaram naPrincipal; as11da integração e nove do balanceamento permanecem evidências anteriores da mesma versão funcional. Sem playtest nativo ou benchmark real.
 
 Usuário optou por lotes e preservação de todo material para continuar no serviço. Código final 359183c605eb00c64f9827bc3f0d7157084880ee confirmado no remoto; lotes apenas de arquivos novos de artes, sem alterar código/caminhos antigos. Regras, identidade de cada frente e históricoGit preservados. Igualdade compartilhada conferida no fechamento privado e recibo versionado; metadados de base serão apontados ao commit documental final. Sem cópia antiga de código ou stash. Relatório/retomada/testes em docs/publicacoes/20261206/README.md. Snapshot histórico documental daFrente2 versionado para consulta em outroPC; não representa reserva viva.
+
+
+## P-TESTE-RESOLUCAO-20261207 — início aprovado
+
+07/12/2026. Confirmação explícita do escopoF7 e cópias75/50 apenas Humano/Guardião. Conferidos status das frentes destePC (antigos04/12), Principal limpa2fd9537 e fechamento06/12. Sem trabalho conflitante conhecido nas cópias locais. Preservar originais/regras e empunhadura; derivação mecânica comSharp solicitada, sem gerar nova arte. Backup seletivo emGit privado. Sem publicação.
+
+
+## P-TESTE-RESOLUCAO-20261207 — conclusão local
+
+07/12/2026. Escopo aprovado concluído: quatro derivados mecânicos75/50das duas folhasHumano/Guardião, controlador só no renderer próprio e painelF7opcional via dois imports. Tamanho aparente, coordenadas lógicas, arma/tempo/regras preservados. Ativação aguarda ambas as imagens, cachePromise, última seleção prevalece, erro limpa cachepara retry e conserva versão anterior. Original é padrão e conserva pixels antigos. HUD invalida somente cachevisual; criação permaneceOriginal. Controle de eventos impede cliques no painel virarem ações do jogo; não pausa. Carregamento global/offline não modificado; experimento não significa economia real do pacote inicial e aumenta os bytes quando carrega variantes.
+
+Tamanhos principais+lateral:Original2.262.394bytes,75%1.276.348(−43,58%),50%607.434(−73,15%). Dimensões/bytes emsizes.json. Testeguardiao-resolucao passou7.800desenhos,2.600empunhaduras por versão idênticas,104comparaçõesOriginalpixelapixel, carregamento sob demanda, seleção tardia/cancelamento/erro/retry, teclado/painel e isolamento de outras raças. performance-monitor-integracao passou9quadros com mesmo estado de jogo. PranchaOriginal/75/50inspecionada;75próximo,50mais suave, decisão visual final fica com usuário ao vivo. Sem navegação nativa/playtest/benchmark alegados. Não usados subagentes, geraçãoAI, navegador externo ou controlePC.
+
+Dez arquivos protegidos conferidos contraHEAD com normalizaçãoCRLFsomente para textos; WebPoriginais/registro intactos. Renderer/index e registros próprios são únicos arquivos preexistentes alterados; derivados/painel/teste/prévia novos. Documentação/uso/testes adicionados e reserva encerrada. Backup seletivo e evidências noGit privado humano-guardiao-resolucao-20261207, resultados portáteis em previews homônimo. Sem publicação/commit. Próximo seguro: abririndex local, Humano+Guardião, F7, comparar correndo/atacando; aprovação futura necessária para otimização geral. Reversão seletiva descrita na prévia, sem reset/clean ou alterar origens alheias.
+
+
+## P-PLANO-RESOLUCAO-20261207 — início documental
+
+Pedido explícito autoriza planejar e documentar, sem implementar. Reserva no próprio STATUS antes dos documentos. Base 2fd9537 e alterações locais do experimento preservadas. Backup seletivo codex-backups/plano-resolucao-20261207 no Git privado. Frentes 2/3 deste PC consultadas somente por leitura. Plano cobrirá conversão, imagens estáticas, consumidores, carregamento, pacote, testes, limites e reversão. Nenhuma alteração do jogo, sincronização ou publicação.
+
+
+## P-PLANO-RESOLUCAO-20261207 — conclusão documental
+
+Plano completo em docs/planejamento/RESOLUCAO_PERSONAGENS_20261207.md: seis etapas para 100 combinações/200 atlas, fontes preservadas, animações50% e estáticos originais por consumidor, adaptação de coordenadas/mãos/HUD/inventário, retirada de referências antigas, manifesto/pacote mínimo, limites offline, critérios de testes/aceite e reversão. Nenhuma execução geral autorizada por este plano. Índice central, planejamento compartilhado, matriz e desempenho apontam para uma fonte única; STATUS próprio encerrado.
+
+Validação documental: cinco links relativos do plano resolvidos; quatro documentos anteriores preservados integralmente após avisos novos; git diff --check passou. Revisão de coerência com experimento e análise final: 7.800 desenhos referem-se somente a Humano/Guardião; estrutura200atlas não equivale a teste das100combinações; 150–180MiB permanece estimativa. Testes funcionais não reexecutados nesta tarefa apenas documental. Código/artes/imports do experimento anterior não foram editados. Sem navegador, subagentes, edição das outras frentes, sincronização, commit ou push.
+
+Backup seletivo em codex-backups/plano-resolucao-20261207 noGit privado. Reverter somente documento novo e avisos desta tarefa após conferir referências posteriores; não restaurar código nem registros completos sobre novas alterações. Próximo seguro: aprovação de implementação e nova conferência das fontes/reservas; manter local o experimento existente.
+
+
+## P-RESOLUCAO-PRODUCAO-20261207 - inicio aprovado
+
+Usuario pediu aplicar o planejamento completo. Fontes e regras preservadas; reserva no STATUS antes da implementacao. Backup seletivo no Git privado resolucao-producao-20261207; outras frentes consultadas somente por leitura. Sem publicacao.
+
+
+## P-RESOLUCAO-PRODUCAO-20261207 — fechamento local
+
+Implementado o plano aprovado nas100combinações:200atlas derivados50%,100folhas estáticas com duas poses originais cada, dados/manifesto reproduzíveis e adaptador central de source rects;99módulos e Humano/Aventureiro central ligados. Âncoras/armas/regras/destinos intactos. HUD/inventário usam modo estático em alta; CSS/criação consomem estáticos, sem preparar imagens originais. Rotas humanas legadas reaproveitam derivados. F7 fora dos imports; evidências experimentais conservadas. F8 permanece.
+
+Corrigido na revisão local: estáticos inicialmente passaram por compressão intermediária e composição com arredondamento; geração final usa cópia RGBA direta e WebP lossless. Teste final aprovou200quadros com alfa/canais visíveis idênticos. Teste próprio precisou isolar o renderer histórico em outro contextoVM por declaração global duplicada; não foi mudança do jogo ou relaxamento de expectativa.
+
+Validações finais:257.400casos geométricos/25armas reais/oito direções/13estados em99módulos,418.671recortes conferidos e caminho Humano/Aventureiro adicional;200fontes SHA/dimensões preservadas; pacote realtemporário com899arquivos/165.058.000bytes(157,41MiB) testado por Canvas/DOM em100seleções/HUDs/inventários sem originais. Monitor integração9quadros mesmoestado,248scripts sintaxe e diff-check cr-at-eol aprovados. Arquivos protegidos abilities/character-rules/items/inventory/performance-monitor/enemy-definitions idênticos ao backup. Dez pranchas geradas e visão conjunta inspecionada. Relatório/validation.json/playable-manifest emdocs/desempenho/resolucao-20261207.
+
+Navegador interno tentou abririndex e respondeu Local browser access is unavailable for this chat; sem alternativa externa. Visualnativo/playtest/rede/cachefrio e ganho realRAM/FPS não validados; avaliação do jogador pendente. Sem instalaçãoofflineweb/Electron ou novo carregamento por combinação. Projeto mantém fontes;157MiB refere-se ao pacote mínimo separado. Outras frentes consultadas por leitura, sem alteração/sincronização/mensagens/subagentes. Sem commit/push.
+
+Backup seletivo/hashbase emcodex-backups/resolucao-producao-20261207 noGit privado. Reverter somente arquivos/trechos da tarefa após conferir alterações posteriores, sem reset/clean; fontes continuam intactas. Reserva encerrada; próximo seguro avaliarvisual noindex destaPrincipal e só publicar por pedido específico após resolver eventuais falhas.
+
+
+## P-DOC-FLUXOS-20261207 - inicio documental
+
+Pedido explicito autoriza documentacao somente; reserva propria e backup seletivo plano-fluxos-20261207. Outras frentes lidas, sem edicao. Verificacao por hash limitada ao runtime de raiz; varredura ampla de arte interrompida por ser desnecessaria para esta tarefa.
+
+
+## P-DOC-FLUXOS-20261207 — concluída
+
+Pedido explicitamente documental atendido: PROXIMOS_FLUXOS_20261207 como fonte única; ranking/recordes/histórico/fim/reinício, herói prioritário e fila automática30s com interrupção/priorização e cachecompleto, inventário comparar/proteger/ordenarcategoria-nível-nome/sinalizarhabilidade, otimizações minimapa/retrato/scripts, balanceamento antes de sons antes de conteúdo. Parâmetros não definidos ficam propostos/pendentes, sem inventar aprovação de servidor/cota/ordem numérica.
+
+Cura conferida em abilities.js ramo healing, catalog.js/catalogSkillEvolutions.heal e planoHABILIDADES_FRENTE2_20261202: bônus50%regen/5s renova sem acumular conhecido, mas sem buff/timer naPrincipal; categoria Potência preservada. Corrigida afirmação anterior sobre títulos: consulta família existe, chaves do catálogo ainda são tipos antigos; P13 permanece aberta. P14cataloggrowth12/6/2 resolvida, P07arte100 completa e P12publicação histórica atualizadas. Matriz antiga preservada em docs/referencia/historico/ESTADO_ANTES_REVISAO_20261207.md com links relativos ajustados; nova matriz separa basepublicada06/12, resolução50%local07/12, frentes destehost6ecff3d e planos.
+
+Índices/planejamento, capítulos05/07/09/10/11/13/14, mapa de interações, desempenho e guia ligados à fonte atual. Backup seletivo plano-fluxos-20261207 noGit privado. Hash de 36 arquivos runtime de raiz preservado; 4 links do plano resolvidos; diff-check cr-at-eol executado. Revisão por leitura de código/documentos, nenhum teste funcional novo necessário/executado. Remoto/navegador/playtest não consultados nesta tarefa; recibos de06/12são última comprovação de publicação, não nova medição. Frentes somente leitura; sem mensagem/delegação/sync/commit/push.
+
+Reverter só documentos/trechos desta tarefa contra backup após conferir mudanças posteriores; não restaurar runtime. Próximo: definir qual serviço implementar e suas bordas, com aprovação própria.
+
+
+## P-PUBLICACAO-20261207 - inicio autorizado
+
+Usuario pediu subir as mudancas e documentacao. Remoto master conferido2fd9537, igual HEAD. Frentes locais04/12 consultadas:454arquivos comparados ao snapshot da integracao,10diferencas do fechamento posterior (catalogo/paginacao e Goblin), entregas reconhecidas no recibo b0c4e23 e preservadas na consolidacao359183c. Status das duas origens iguais aos snapshots publicados. Sem nova entrega identificada. Preservar fontes/frentes e realizar push normal apos testes.
+
+
+P-PUBLICACAO-20261207: validacoes finais passaram:200fontes/derivados,257400casos geometria,200quadros estaticos exatos,100combinacoes no pacote sem originais,9quadros monitor,248scripts sintaxe e diff-check. Candidata completa pronta para commit/push normal; limites nativos preservados. Recibo docs/publicacoes/20261207.

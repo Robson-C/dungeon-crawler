@@ -1,0 +1,3603 @@
+{
+  "bytes": 165058000,
+  "files": 899,
+  "entries": [
+    {
+      "file": "abilities.css",
+      "bytes": 5017
+    },
+    {
+      "file": "abilities.js",
+      "bytes": 66463
+    },
+    {
+      "file": "active-enemy-art.js",
+      "bytes": 216
+    },
+    {
+      "file": "assets/abilities/aura.webp",
+      "bytes": 7902
+    },
+    {
+      "file": "assets/abilities/chain.webp",
+      "bytes": 6706
+    },
+    {
+      "file": "assets/abilities/circle.webp",
+      "bytes": 8476
+    },
+    {
+      "file": "assets/abilities/decoy.webp",
+      "bytes": 7932
+    },
+    {
+      "file": "assets/abilities/double.webp",
+      "bytes": 7922
+    },
+    {
+      "file": "assets/abilities/fire.webp",
+      "bytes": 7902
+    },
+    {
+      "file": "assets/abilities/heal.webp",
+      "bytes": 22794
+    },
+    {
+      "file": "assets/abilities/hook.webp",
+      "bytes": 6530
+    },
+    {
+      "file": "assets/abilities/ice.webp",
+      "bytes": 8020
+    },
+    {
+      "file": "assets/abilities/iron.webp",
+      "bytes": 6446
+    },
+    {
+      "file": "assets/abilities/mind.webp",
+      "bytes": 7932
+    },
+    {
+      "file": "assets/abilities/orbs.webp",
+      "bytes": 7330
+    },
+    {
+      "file": "assets/abilities/poison.webp",
+      "bytes": 7520
+    },
+    {
+      "file": "assets/abilities/rage.webp",
+      "bytes": 7520
+    },
+    {
+      "file": "assets/abilities/snowball.webp",
+      "bytes": 8020
+    },
+    {
+      "file": "assets/abilities/weakness.webp",
+      "bytes": 7520
+    },
+    {
+      "file": "assets/catalog/enemies/background.png",
+      "bytes": 2430261
+    },
+    {
+      "file": "assets/catalog/enemies/family.png",
+      "bytes": 46392
+    },
+    {
+      "file": "assets/catalog/enemies/level.png",
+      "bytes": 30140
+    },
+    {
+      "file": "assets/catalog/enemy-armor.webp",
+      "bytes": 138390
+    },
+    {
+      "file": "assets/catalog/enemy-beetle.webp",
+      "bytes": 113304
+    },
+    {
+      "file": "assets/catalog/enemy-carnivorous-plant.webp",
+      "bytes": 475044
+    },
+    {
+      "file": "assets/catalog/enemy-ent.webp",
+      "bytes": 560788
+    },
+    {
+      "file": "assets/catalog/enemy-gargoyle.webp",
+      "bytes": 552898
+    },
+    {
+      "file": "assets/catalog/enemy-ghost-knight.webp",
+      "bytes": 466014
+    },
+    {
+      "file": "assets/catalog/enemy-ghost-sword.webp",
+      "bytes": 386842
+    },
+    {
+      "file": "assets/catalog/enemy-ghost.webp",
+      "bytes": 304154
+    },
+    {
+      "file": "assets/catalog/enemy-golem-clay.webp",
+      "bytes": 451072
+    },
+    {
+      "file": "assets/catalog/enemy-golem-iron.webp",
+      "bytes": 478136
+    },
+    {
+      "file": "assets/catalog/enemy-golem-magma.webp",
+      "bytes": 448088
+    },
+    {
+      "file": "assets/catalog/enemy-golem-rock.webp",
+      "bytes": 431048
+    },
+    {
+      "file": "assets/catalog/enemy-mushroom.webp",
+      "bytes": 383426
+    },
+    {
+      "file": "assets/catalog/enemy-rat.webp",
+      "bytes": 78994
+    },
+    {
+      "file": "assets/catalog/enemy-scorpion.webp",
+      "bytes": 311364
+    },
+    {
+      "file": "assets/catalog/enemy-skeleton-full-armor.webp",
+      "bytes": 293498
+    },
+    {
+      "file": "assets/catalog/enemy-skeleton-skull.webp",
+      "bytes": 327512
+    },
+    {
+      "file": "assets/catalog/enemy-skeleton-worn-armor.webp",
+      "bytes": 361726
+    },
+    {
+      "file": "assets/catalog/enemy-skeleton.webp",
+      "bytes": 127982
+    },
+    {
+      "file": "assets/catalog/enemy-slime-blue.webp",
+      "bytes": 291580
+    },
+    {
+      "file": "assets/catalog/enemy-slime-fire.webp",
+      "bytes": 280354
+    },
+    {
+      "file": "assets/catalog/enemy-slime-ice.webp",
+      "bytes": 315306
+    },
+    {
+      "file": "assets/catalog/enemy-slime-lightning.webp",
+      "bytes": 286178
+    },
+    {
+      "file": "assets/catalog/enemy-slime.webp",
+      "bytes": 283922
+    },
+    {
+      "file": "assets/catalog/items/badge.png",
+      "bytes": 13516
+    },
+    {
+      "file": "assets/catalog/items/detail-adaga-de-osso.webp",
+      "bytes": 28884
+    },
+    {
+      "file": "assets/catalog/items/detail-alabarda.webp",
+      "bytes": 25238
+    },
+    {
+      "file": "assets/catalog/items/detail-amuleto-dos-quatro-ventos.webp",
+      "bytes": 50734
+    },
+    {
+      "file": "assets/catalog/items/detail-ancora-partida.webp",
+      "bytes": 53268
+    },
+    {
+      "file": "assets/catalog/items/detail-anel-de-jade.webp",
+      "bytes": 26496
+    },
+    {
+      "file": "assets/catalog/items/detail-anel-de-ossos.webp",
+      "bytes": 51372
+    },
+    {
+      "file": "assets/catalog/items/detail-anel-prismatico.webp",
+      "bytes": 55148
+    },
+    {
+      "file": "assets/catalog/items/detail-armadura-de-ossos.webp",
+      "bytes": 53404
+    },
+    {
+      "file": "assets/catalog/items/detail-aro-de-espinhos.webp",
+      "bytes": 25896
+    },
+    {
+      "file": "assets/catalog/items/detail-aro-lunar.webp",
+      "bytes": 54072
+    },
+    {
+      "file": "assets/catalog/items/detail-avental-do-alquimista.webp",
+      "bytes": 48500
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-de-malha.webp",
+      "bytes": 66042
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-de-montaria.webp",
+      "bytes": 28182
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-de-pele.webp",
+      "bytes": 61070
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-de-placas.webp",
+      "bytes": 28160
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-de-tecido.webp",
+      "bytes": 28818
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-do-alquimista.webp",
+      "bytes": 59546
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-do-vigia.webp",
+      "bytes": 39858
+    },
+    {
+      "file": "assets/catalog/items/detail-botas-draconicas.webp",
+      "bytes": 62758
+    },
+    {
+      "file": "assets/catalog/items/detail-brigantina-negra.webp",
+      "bytes": 44206
+    },
+    {
+      "file": "assets/catalog/items/detail-bussola-antiga.webp",
+      "bytes": 47016
+    },
+    {
+      "file": "assets/catalog/items/detail-capuz-do-explorador.webp",
+      "bytes": 34212
+    },
+    {
+      "file": "assets/catalog/items/detail-capuz-elemental.webp",
+      "bytes": 36544
+    },
+    {
+      "file": "assets/catalog/items/detail-capuz-em-runas.webp",
+      "bytes": 22474
+    },
+    {
+      "file": "assets/catalog/items/detail-cenoura-gigante.webp",
+      "bytes": 34534
+    },
+    {
+      "file": "assets/catalog/items/detail-colar-de-vertebras.webp",
+      "bytes": 39644
+    },
+    {
+      "file": "assets/catalog/items/detail-colete-carmesim.webp",
+      "bytes": 33016
+    },
+    {
+      "file": "assets/catalog/items/detail-coracao-de-brasa.webp",
+      "bytes": 37136
+    },
+    {
+      "file": "assets/catalog/items/detail-cota-de-malha.webp",
+      "bytes": 61148
+    },
+    {
+      "file": "assets/catalog/items/detail-couraca-laminada.webp",
+      "bytes": 27948
+    },
+    {
+      "file": "assets/catalog/items/detail-crystal-sword.webp",
+      "bytes": 25246
+    },
+    {
+      "file": "assets/catalog/items/detail-curved-sabre.webp",
+      "bytes": 33002
+    },
+    {
+      "file": "assets/catalog/items/detail-cutelo-do-alquimista.webp",
+      "bytes": 32820
+    },
+    {
+      "file": "assets/catalog/items/detail-dente-draconico.webp",
+      "bytes": 45284
+    },
+    {
+      "file": "assets/catalog/items/detail-diadema-de-ambar.webp",
+      "bytes": 59426
+    },
+    {
+      "file": "assets/catalog/items/detail-elmo-com-viseira.webp",
+      "bytes": 23660
+    },
+    {
+      "file": "assets/catalog/items/detail-elmo-de-chifres.webp",
+      "bytes": 22710
+    },
+    {
+      "file": "assets/catalog/items/detail-elmo-draconico.webp",
+      "bytes": 56274
+    },
+    {
+      "file": "assets/catalog/items/detail-espada-montante.webp",
+      "bytes": 24960
+    },
+    {
+      "file": "assets/catalog/items/detail-espada-serrilhada.webp",
+      "bytes": 22710
+    },
+    {
+      "file": "assets/catalog/items/detail-florete.webp",
+      "bytes": 25304
+    },
+    {
+      "file": "assets/catalog/items/detail-foice-curta.webp",
+      "bytes": 25750
+    },
+    {
+      "file": "assets/catalog/items/detail-frasco-de-esmeralda.webp",
+      "bytes": 40856
+    },
+    {
+      "file": "assets/catalog/items/detail-frigideira-de-ferro.webp",
+      "bytes": 54488
+    },
+    {
+      "file": "assets/catalog/items/detail-garra-de-ambar.webp",
+      "bytes": 52484
+    },
+    {
+      "file": "assets/catalog/items/detail-gibao-de-couro.webp",
+      "bytes": 27920
+    },
+    {
+      "file": "assets/catalog/items/detail-grevas-de-ossos.webp",
+      "bytes": 56600
+    },
+    {
+      "file": "assets/catalog/items/detail-lamina-de-obsidiana.webp",
+      "bytes": 25210
+    },
+    {
+      "file": "assets/catalog/items/detail-lanca-de-osso.webp",
+      "bytes": 24314
+    },
+    {
+      "file": "assets/catalog/items/detail-maca-de-bronze.webp",
+      "bytes": 26398
+    },
+    {
+      "file": "assets/catalog/items/detail-machado-de-batalha.webp",
+      "bytes": 48076
+    },
+    {
+      "file": "assets/catalog/items/detail-machado-de-ferro.webp",
+      "bytes": 37690
+    },
+    {
+      "file": "assets/catalog/items/detail-machado-draconico.webp",
+      "bytes": 36406
+    },
+    {
+      "file": "assets/catalog/items/detail-manto-elemental.webp",
+      "bytes": 44194
+    },
+    {
+      "file": "assets/catalog/items/detail-martelo-de-guerra.webp",
+      "bytes": 40896
+    },
+    {
+      "file": "assets/catalog/items/detail-martelo-de-pedra.webp",
+      "bytes": 31472
+    },
+    {
+      "file": "assets/catalog/items/detail-mascara-de-ossos.webp",
+      "bytes": 58278
+    },
+    {
+      "file": "assets/catalog/items/detail-mascara-solar.webp",
+      "bytes": 52628
+    },
+    {
+      "file": "assets/catalog/items/detail-medalhao-lunar.webp",
+      "bytes": 46162
+    },
+    {
+      "file": "assets/catalog/items/detail-medalhao-solar.webp",
+      "bytes": 31162
+    },
+    {
+      "file": "assets/catalog/items/detail-pa-de-coveiro.webp",
+      "bytes": 33992
+    },
+    {
+      "file": "assets/catalog/items/detail-peitoral-de-escamas.webp",
+      "bytes": 53428
+    },
+    {
+      "file": "assets/catalog/items/detail-peitoral-de-placas.webp",
+      "bytes": 26044
+    },
+    {
+      "file": "assets/catalog/items/detail-peixe-parrudo.webp",
+      "bytes": 56228
+    },
+    {
+      "file": "assets/catalog/items/detail-pingente-de-jade.webp",
+      "bytes": 29558
+    },
+    {
+      "file": "assets/catalog/items/detail-presa-em-cordao.webp",
+      "bytes": 23564
+    },
+    {
+      "file": "assets/catalog/items/detail-sandalias-do-andarilho.webp",
+      "bytes": 80392
+    },
+    {
+      "file": "assets/catalog/items/detail-selo-da-brasa.webp",
+      "bytes": 48292
+    },
+    {
+      "file": "assets/catalog/items/detail-selo-do-alquimista.webp",
+      "bytes": 47358
+    },
+    {
+      "file": "assets/catalog/items/detail-serpente-de-cobre.webp",
+      "bytes": 57652
+    },
+    {
+      "file": "assets/catalog/items/detail-short-sword.webp",
+      "bytes": 27448
+    },
+    {
+      "file": "assets/catalog/items/detail-sinete-de-bronze.webp",
+      "bytes": 26268
+    },
+    {
+      "file": "assets/catalog/items/detail-spear.webp",
+      "bytes": 14412
+    },
+    {
+      "file": "assets/catalog/items/detail-touca-do-alquimista.webp",
+      "bytes": 72850
+    },
+    {
+      "file": "assets/catalog/items/detail-tridente-de-cobre.webp",
+      "bytes": 28104
+    },
+    {
+      "file": "assets/catalog/items/filter.png",
+      "bytes": 15409
+    },
+    {
+      "file": "assets/catalog/items/heading.png",
+      "bytes": 25737
+    },
+    {
+      "file": "assets/catalog/items/tile-adaga-de-osso.png",
+      "bytes": 33892
+    },
+    {
+      "file": "assets/catalog/items/tile-alabarda.png",
+      "bytes": 31962
+    },
+    {
+      "file": "assets/catalog/items/tile-amuleto-dos-quatro-ventos.png",
+      "bytes": 38918
+    },
+    {
+      "file": "assets/catalog/items/tile-ancora-partida.png",
+      "bytes": 34663
+    },
+    {
+      "file": "assets/catalog/items/tile-anel-de-jade.png",
+      "bytes": 40483
+    },
+    {
+      "file": "assets/catalog/items/tile-anel-de-ossos.png",
+      "bytes": 40875
+    },
+    {
+      "file": "assets/catalog/items/tile-anel-prismatico.png",
+      "bytes": 41684
+    },
+    {
+      "file": "assets/catalog/items/tile-armadura-de-ossos.png",
+      "bytes": 43281
+    },
+    {
+      "file": "assets/catalog/items/tile-aro-de-espinhos.png",
+      "bytes": 39223
+    },
+    {
+      "file": "assets/catalog/items/tile-aro-lunar.png",
+      "bytes": 41681
+    },
+    {
+      "file": "assets/catalog/items/tile-avental-do-alquimista.png",
+      "bytes": 39175
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-de-malha.png",
+      "bytes": 45825
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-de-montaria.png",
+      "bytes": 38759
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-de-pele.png",
+      "bytes": 45200
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-de-placas.png",
+      "bytes": 40100
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-de-tecido.png",
+      "bytes": 40733
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-do-alquimista.png",
+      "bytes": 42777
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-do-vigia.png",
+      "bytes": 38659
+    },
+    {
+      "file": "assets/catalog/items/tile-botas-draconicas.png",
+      "bytes": 44296
+    },
+    {
+      "file": "assets/catalog/items/tile-brigantina-negra.png",
+      "bytes": 39424
+    },
+    {
+      "file": "assets/catalog/items/tile-bussola-antiga.png",
+      "bytes": 40654
+    },
+    {
+      "file": "assets/catalog/items/tile-capuz-do-explorador.png",
+      "bytes": 38419
+    },
+    {
+      "file": "assets/catalog/items/tile-capuz-elemental.png",
+      "bytes": 37942
+    },
+    {
+      "file": "assets/catalog/items/tile-capuz-em-runas.png",
+      "bytes": 38329
+    },
+    {
+      "file": "assets/catalog/items/tile-cenoura-gigante.png",
+      "bytes": 33818
+    },
+    {
+      "file": "assets/catalog/items/tile-colar-de-vertebras.png",
+      "bytes": 37230
+    },
+    {
+      "file": "assets/catalog/items/tile-colete-carmesim.png",
+      "bytes": 36075
+    },
+    {
+      "file": "assets/catalog/items/tile-coracao-de-brasa.png",
+      "bytes": 37062
+    },
+    {
+      "file": "assets/catalog/items/tile-cota-de-malha.png",
+      "bytes": 45161
+    },
+    {
+      "file": "assets/catalog/items/tile-couraca-laminada.png",
+      "bytes": 41436
+    },
+    {
+      "file": "assets/catalog/items/tile-crystal-sword.png",
+      "bytes": 34187
+    },
+    {
+      "file": "assets/catalog/items/tile-curved-sabre.png",
+      "bytes": 33218
+    },
+    {
+      "file": "assets/catalog/items/tile-cutelo-do-alquimista.png",
+      "bytes": 34851
+    },
+    {
+      "file": "assets/catalog/items/tile-dente-draconico.png",
+      "bytes": 38506
+    },
+    {
+      "file": "assets/catalog/items/tile-diadema-de-ambar.png",
+      "bytes": 36327
+    },
+    {
+      "file": "assets/catalog/items/tile-elmo-com-viseira.png",
+      "bytes": 40856
+    },
+    {
+      "file": "assets/catalog/items/tile-elmo-de-chifres.png",
+      "bytes": 36784
+    },
+    {
+      "file": "assets/catalog/items/tile-elmo-draconico.png",
+      "bytes": 41047
+    },
+    {
+      "file": "assets/catalog/items/tile-espada-montante.png",
+      "bytes": 32426
+    },
+    {
+      "file": "assets/catalog/items/tile-espada-serrilhada.png",
+      "bytes": 32957
+    },
+    {
+      "file": "assets/catalog/items/tile-florete.png",
+      "bytes": 32092
+    },
+    {
+      "file": "assets/catalog/items/tile-foice-curta.png",
+      "bytes": 32480
+    },
+    {
+      "file": "assets/catalog/items/tile-frasco-de-esmeralda.png",
+      "bytes": 37087
+    },
+    {
+      "file": "assets/catalog/items/tile-frigideira-de-ferro.png",
+      "bytes": 36722
+    },
+    {
+      "file": "assets/catalog/items/tile-garra-de-ambar.png",
+      "bytes": 42196
+    },
+    {
+      "file": "assets/catalog/items/tile-gibao-de-couro.png",
+      "bytes": 40777
+    },
+    {
+      "file": "assets/catalog/items/tile-grevas-de-ossos.png",
+      "bytes": 43544
+    },
+    {
+      "file": "assets/catalog/items/tile-lamina-de-obsidiana.png",
+      "bytes": 33586
+    },
+    {
+      "file": "assets/catalog/items/tile-lanca-de-osso.png",
+      "bytes": 32923
+    },
+    {
+      "file": "assets/catalog/items/tile-maca-de-bronze.png",
+      "bytes": 33398
+    },
+    {
+      "file": "assets/catalog/items/tile-machado-de-batalha.png",
+      "bytes": 34305
+    },
+    {
+      "file": "assets/catalog/items/tile-machado-de-ferro.png",
+      "bytes": 34656
+    },
+    {
+      "file": "assets/catalog/items/tile-machado-draconico.png",
+      "bytes": 34714
+    },
+    {
+      "file": "assets/catalog/items/tile-manto-elemental.png",
+      "bytes": 39569
+    },
+    {
+      "file": "assets/catalog/items/tile-martelo-de-guerra.png",
+      "bytes": 33665
+    },
+    {
+      "file": "assets/catalog/items/tile-martelo-de-pedra.png",
+      "bytes": 34313
+    },
+    {
+      "file": "assets/catalog/items/tile-mascara-de-ossos.png",
+      "bytes": 43056
+    },
+    {
+      "file": "assets/catalog/items/tile-mascara-solar.png",
+      "bytes": 39584
+    },
+    {
+      "file": "assets/catalog/items/tile-medalhao-lunar.png",
+      "bytes": 40134
+    },
+    {
+      "file": "assets/catalog/items/tile-medalhao-solar.png",
+      "bytes": 37807
+    },
+    {
+      "file": "assets/catalog/items/tile-pa-de-coveiro.png",
+      "bytes": 34595
+    },
+    {
+      "file": "assets/catalog/items/tile-peitoral-de-escamas.png",
+      "bytes": 43580
+    },
+    {
+      "file": "assets/catalog/items/tile-peitoral-de-placas.png",
+      "bytes": 40204
+    },
+    {
+      "file": "assets/catalog/items/tile-peixe-parrudo.png",
+      "bytes": 37557
+    },
+    {
+      "file": "assets/catalog/items/tile-pingente-de-jade.png",
+      "bytes": 37937
+    },
+    {
+      "file": "assets/catalog/items/tile-presa-em-cordao.png",
+      "bytes": 34787
+    },
+    {
+      "file": "assets/catalog/items/tile-sandalias-do-andarilho.png",
+      "bytes": 41274
+    },
+    {
+      "file": "assets/catalog/items/tile-selo-da-brasa.png",
+      "bytes": 40161
+    },
+    {
+      "file": "assets/catalog/items/tile-selo-do-alquimista.png",
+      "bytes": 40056
+    },
+    {
+      "file": "assets/catalog/items/tile-serpente-de-cobre.png",
+      "bytes": 42657
+    },
+    {
+      "file": "assets/catalog/items/tile-short-sword.png",
+      "bytes": 32413
+    },
+    {
+      "file": "assets/catalog/items/tile-sinete-de-bronze.png",
+      "bytes": 39784
+    },
+    {
+      "file": "assets/catalog/items/tile-spear.png",
+      "bytes": 31371
+    },
+    {
+      "file": "assets/catalog/items/tile-touca-do-alquimista.png",
+      "bytes": 40482
+    },
+    {
+      "file": "assets/catalog/items/tile-tridente-de-cobre.png",
+      "bytes": 33257
+    },
+    {
+      "file": "assets/catalog/menu-plaque.png",
+      "bytes": 79998
+    },
+    {
+      "file": "assets/catalog/plaque.png",
+      "bytes": 11788
+    },
+    {
+      "file": "assets/catalog/skills/background.png",
+      "bytes": 2082356
+    },
+    {
+      "file": "assets/catalog/skills/chain.webp",
+      "bytes": 314936
+    },
+    {
+      "file": "assets/catalog/skills/circle.webp",
+      "bytes": 352718
+    },
+    {
+      "file": "assets/catalog/skills/decoy.webp",
+      "bytes": 335632
+    },
+    {
+      "file": "assets/catalog/skills/divider.png",
+      "bytes": 4897
+    },
+    {
+      "file": "assets/catalog/skills/double.webp",
+      "bytes": 342448
+    },
+    {
+      "file": "assets/catalog/skills/fire.webp",
+      "bytes": 345454
+    },
+    {
+      "file": "assets/catalog/skills/heal.webp",
+      "bytes": 293344
+    },
+    {
+      "file": "assets/catalog/skills/hook.webp",
+      "bytes": 295120
+    },
+    {
+      "file": "assets/catalog/skills/ice.webp",
+      "bytes": 357980
+    },
+    {
+      "file": "assets/catalog/skills/iron.webp",
+      "bytes": 303004
+    },
+    {
+      "file": "assets/catalog/skills/items-background.png",
+      "bytes": 1884438
+    },
+    {
+      "file": "assets/catalog/skills/nameplate-stone-reinforced-matched.png",
+      "bytes": 1256504
+    },
+    {
+      "file": "assets/catalog/skills/orbs.webp",
+      "bytes": 350282
+    },
+    {
+      "file": "assets/catalog/skills/poison.webp",
+      "bytes": 338612
+    },
+    {
+      "file": "assets/catalog/skills/reinforced-stone-frame.png",
+      "bytes": 1052080
+    },
+    {
+      "file": "assets/chaos-crawl-characters.png",
+      "bytes": 935879
+    },
+    {
+      "file": "assets/chaos-crawl-creation-floor.png",
+      "bytes": 2067019
+    },
+    {
+      "file": "assets/chaos-crawl-creation.png",
+      "bytes": 2144560
+    },
+    {
+      "file": "assets/chaos-crawl-menu.png",
+      "bytes": 3599573
+    },
+    {
+      "file": "assets/characters/accumulator-runestones/registration.js",
+      "bytes": 2974
+    },
+    {
+      "file": "assets/characters/accumulator-runestones/renderer.js",
+      "bytes": 3403
+    },
+    {
+      "file": "assets/characters/anomaly-accumulator/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/anomaly-accumulator/renderer.js",
+      "bytes": 3401
+    },
+    {
+      "file": "assets/characters/anomaly-adventurer/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/anomaly-adventurer/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/anomaly-alchemist/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/anomaly-alchemist/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/anomaly-berserker/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/anomaly-berserker/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/anomaly-blacksmith/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/anomaly-blacksmith/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/anomaly-elementalist/registration.js",
+      "bytes": 3154
+    },
+    {
+      "file": "assets/characters/anomaly-elementalist/renderer.js",
+      "bytes": 3410
+    },
+    {
+      "file": "assets/characters/anomaly-guardian/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/anomaly-guardian/renderer.js",
+      "bytes": 3374
+    },
+    {
+      "file": "assets/characters/anomaly-healer/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/anomaly-healer/renderer.js",
+      "bytes": 3356
+    },
+    {
+      "file": "assets/characters/anomaly-monk/registration.js",
+      "bytes": 3143
+    },
+    {
+      "file": "assets/characters/anomaly-monk/renderer.js",
+      "bytes": 3338
+    },
+    {
+      "file": "assets/characters/anomaly-scholar/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/anomaly-scholar/renderer.js",
+      "bytes": 3365
+    },
+    {
+      "file": "assets/characters/demon-accumulator/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/demon-accumulator/renderer.js",
+      "bytes": 3385
+    },
+    {
+      "file": "assets/characters/demon-adventurer/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/demon-adventurer/renderer.js",
+      "bytes": 3376
+    },
+    {
+      "file": "assets/characters/demon-alchemist/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/demon-alchemist/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/demon-berserker/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/demon-berserker/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/demon-blacksmith/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/demon-blacksmith/renderer.js",
+      "bytes": 3376
+    },
+    {
+      "file": "assets/characters/demon-elementalist/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/demon-elementalist/renderer.js",
+      "bytes": 3394
+    },
+    {
+      "file": "assets/characters/demon-guardian/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/demon-guardian/renderer.js",
+      "bytes": 3358
+    },
+    {
+      "file": "assets/characters/demon-healer/registration.js",
+      "bytes": 3146
+    },
+    {
+      "file": "assets/characters/demon-healer/renderer.js",
+      "bytes": 3340
+    },
+    {
+      "file": "assets/characters/demon-monk/registration.js",
+      "bytes": 3144
+    },
+    {
+      "file": "assets/characters/demon-monk/renderer.js",
+      "bytes": 3322
+    },
+    {
+      "file": "assets/characters/demon-scholar/registration.js",
+      "bytes": 3146
+    },
+    {
+      "file": "assets/characters/demon-scholar/renderer.js",
+      "bytes": 3349
+    },
+    {
+      "file": "assets/characters/draconic-accumulator/registration.js",
+      "bytes": 3157
+    },
+    {
+      "file": "assets/characters/draconic-accumulator/renderer.js",
+      "bytes": 3409
+    },
+    {
+      "file": "assets/characters/draconic-adventurer/registration.js",
+      "bytes": 3156
+    },
+    {
+      "file": "assets/characters/draconic-adventurer/renderer.js",
+      "bytes": 3400
+    },
+    {
+      "file": "assets/characters/draconic-alchemist/registration.js",
+      "bytes": 3154
+    },
+    {
+      "file": "assets/characters/draconic-alchemist/renderer.js",
+      "bytes": 3391
+    },
+    {
+      "file": "assets/characters/draconic-berserker/registration.js",
+      "bytes": 3154
+    },
+    {
+      "file": "assets/characters/draconic-berserker/renderer.js",
+      "bytes": 3391
+    },
+    {
+      "file": "assets/characters/draconic-blacksmith/registration.js",
+      "bytes": 3153
+    },
+    {
+      "file": "assets/characters/draconic-blacksmith/renderer.js",
+      "bytes": 3400
+    },
+    {
+      "file": "assets/characters/draconic-elementalist/registration.js",
+      "bytes": 3158
+    },
+    {
+      "file": "assets/characters/draconic-elementalist/renderer.js",
+      "bytes": 3418
+    },
+    {
+      "file": "assets/characters/draconic-guardian/registration.js",
+      "bytes": 3153
+    },
+    {
+      "file": "assets/characters/draconic-guardian/renderer.js",
+      "bytes": 3382
+    },
+    {
+      "file": "assets/characters/draconic-healer/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/draconic-healer/renderer.js",
+      "bytes": 3364
+    },
+    {
+      "file": "assets/characters/draconic-monk/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/draconic-monk/renderer.js",
+      "bytes": 3346
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-accumulator/registration.js",
+      "bytes": 3169
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-accumulator/renderer.js",
+      "bytes": 3499
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-alchemist/registration.js",
+      "bytes": 3169
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-alchemist/renderer.js",
+      "bytes": 3481
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-berserker/registration.js",
+      "bytes": 3165
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-berserker/renderer.js",
+      "bytes": 3481
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-blacksmith/registration.js",
+      "bytes": 3167
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-blacksmith/renderer.js",
+      "bytes": 3490
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-elementalist/registration.js",
+      "bytes": 3170
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-elementalist/renderer.js",
+      "bytes": 3508
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-guardian/registration.js",
+      "bytes": 3166
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-guardian/renderer.js",
+      "bytes": 3472
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-healer/registration.js",
+      "bytes": 3163
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-healer/renderer.js",
+      "bytes": 3454
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-monk/registration.js",
+      "bytes": 3162
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-monk/renderer.js",
+      "bytes": 3436
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-scholar/registration.js",
+      "bytes": 3164
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-scholar/renderer.js",
+      "bytes": 3463
+    },
+    {
+      "file": "assets/characters/draconic-scholar/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/draconic-scholar/renderer.js",
+      "bytes": 3373
+    },
+    {
+      "file": "assets/characters/ghost-accumulator/registration.js",
+      "bytes": 3153
+    },
+    {
+      "file": "assets/characters/ghost-accumulator/renderer.js",
+      "bytes": 3470
+    },
+    {
+      "file": "assets/characters/ghost-adventurer/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/ghost-adventurer/renderer.js",
+      "bytes": 3461
+    },
+    {
+      "file": "assets/characters/ghost-alchemist/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/ghost-alchemist/renderer.js",
+      "bytes": 3452
+    },
+    {
+      "file": "assets/characters/ghost-berserker/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/ghost-berserker/renderer.js",
+      "bytes": 3452
+    },
+    {
+      "file": "assets/characters/ghost-blacksmith/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/ghost-blacksmith/renderer.js",
+      "bytes": 3461
+    },
+    {
+      "file": "assets/characters/ghost-elementalist/registration.js",
+      "bytes": 3155
+    },
+    {
+      "file": "assets/characters/ghost-elementalist/renderer.js",
+      "bytes": 3479
+    },
+    {
+      "file": "assets/characters/ghost-guardian/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/ghost-guardian/renderer.js",
+      "bytes": 3443
+    },
+    {
+      "file": "assets/characters/ghost-healer/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/ghost-healer/renderer.js",
+      "bytes": 3425
+    },
+    {
+      "file": "assets/characters/ghost-monk/registration.js",
+      "bytes": 3146
+    },
+    {
+      "file": "assets/characters/ghost-monk/renderer.js",
+      "bytes": 3407
+    },
+    {
+      "file": "assets/characters/ghost-scholar/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/ghost-scholar/renderer.js",
+      "bytes": 3434
+    },
+    {
+      "file": "assets/characters/goblin-explorer/registration.js",
+      "bytes": 2965
+    },
+    {
+      "file": "assets/characters/goblin-explorer/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-accumulator/registration.js",
+      "bytes": 3240
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-accumulator/renderer.js",
+      "bytes": 3473
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-alchemist/registration.js",
+      "bytes": 3238
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-alchemist/renderer.js",
+      "bytes": 3456
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-berserker/registration.js",
+      "bytes": 3241
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-berserker/renderer.js",
+      "bytes": 3456
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-blacksmith/registration.js",
+      "bytes": 3237
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-blacksmith/renderer.js",
+      "bytes": 3463
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-elementalist/registration.js",
+      "bytes": 3242
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-elementalist/renderer.js",
+      "bytes": 3483
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-guardian/registration.js",
+      "bytes": 3235
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-guardian/renderer.js",
+      "bytes": 3447
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-healer/registration.js",
+      "bytes": 3234
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-healer/renderer.js",
+      "bytes": 3433
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-monk/registration.js",
+      "bytes": 3235
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-monk/renderer.js",
+      "bytes": 3412
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-scholar/registration.js",
+      "bytes": 3236
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-scholar/renderer.js",
+      "bytes": 3440
+    },
+    {
+      "file": "assets/characters/human-accumulator/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/human-accumulator/renderer.js",
+      "bytes": 3385
+    },
+    {
+      "file": "assets/characters/human-alchemist/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/human-alchemist/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/human-berserker/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/human-berserker/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/human-blacksmith/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/human-blacksmith/renderer.js",
+      "bytes": 3376
+    },
+    {
+      "file": "assets/characters/human-elementalist/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/human-elementalist/renderer.js",
+      "bytes": 3394
+    },
+    {
+      "file": "assets/characters/human-guardian/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/human-guardian/renderer.js",
+      "bytes": 3358
+    },
+    {
+      "file": "assets/characters/human-healer/registration.js",
+      "bytes": 3145
+    },
+    {
+      "file": "assets/characters/human-healer/renderer.js",
+      "bytes": 3340
+    },
+    {
+      "file": "assets/characters/human-monk/registration.js",
+      "bytes": 3144
+    },
+    {
+      "file": "assets/characters/human-monk/renderer.js",
+      "bytes": 3322
+    },
+    {
+      "file": "assets/characters/human-scholar/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/human-scholar/renderer.js",
+      "bytes": 3349
+    },
+    {
+      "file": "assets/characters/monk-ascetic/registration.js",
+      "bytes": 2968
+    },
+    {
+      "file": "assets/characters/monk-ascetic/renderer.js",
+      "bytes": 3332
+    },
+    {
+      "file": "assets/characters/robot-accumulator/registration.js",
+      "bytes": 3146
+    },
+    {
+      "file": "assets/characters/robot-accumulator/renderer.js",
+      "bytes": 3385
+    },
+    {
+      "file": "assets/characters/robot-adventurer/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/robot-adventurer/renderer.js",
+      "bytes": 3376
+    },
+    {
+      "file": "assets/characters/robot-alchemist/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/robot-alchemist/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/robot-berserker/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/robot-berserker/renderer.js",
+      "bytes": 3367
+    },
+    {
+      "file": "assets/characters/robot-blacksmith/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/robot-blacksmith/renderer.js",
+      "bytes": 3376
+    },
+    {
+      "file": "assets/characters/robot-elementalist/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/robot-elementalist/renderer.js",
+      "bytes": 3394
+    },
+    {
+      "file": "assets/characters/robot-guardian/registration.js",
+      "bytes": 3146
+    },
+    {
+      "file": "assets/characters/robot-guardian/renderer.js",
+      "bytes": 3358
+    },
+    {
+      "file": "assets/characters/robot-healer/registration.js",
+      "bytes": 3143
+    },
+    {
+      "file": "assets/characters/robot-healer/renderer.js",
+      "bytes": 3340
+    },
+    {
+      "file": "assets/characters/robot-monk/registration.js",
+      "bytes": 3140
+    },
+    {
+      "file": "assets/characters/robot-monk/renderer.js",
+      "bytes": 3322
+    },
+    {
+      "file": "assets/characters/robot-scholar/registration.js",
+      "bytes": 3145
+    },
+    {
+      "file": "assets/characters/robot-scholar/renderer.js",
+      "bytes": 3349
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-accumulator-lateral.webp",
+      "bytes": 105208
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-accumulator-main.webp",
+      "bytes": 541838
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-accumulator-static.webp",
+      "bytes": 79318
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-adventurer-lateral.webp",
+      "bytes": 107226
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-adventurer-main.webp",
+      "bytes": 570638
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-adventurer-static.webp",
+      "bytes": 85242
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-alchemist-lateral.webp",
+      "bytes": 93642
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-alchemist-main.webp",
+      "bytes": 526190
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-alchemist-static.webp",
+      "bytes": 77160
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-berserker-lateral.webp",
+      "bytes": 103540
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-berserker-main.webp",
+      "bytes": 544072
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-berserker-static.webp",
+      "bytes": 82654
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-blacksmith-lateral.webp",
+      "bytes": 101046
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-blacksmith-main.webp",
+      "bytes": 525162
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-blacksmith-static.webp",
+      "bytes": 77914
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-elementalist-lateral.webp",
+      "bytes": 95280
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-elementalist-main.webp",
+      "bytes": 540716
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-elementalist-static.webp",
+      "bytes": 72642
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-guardian-lateral.webp",
+      "bytes": 118904
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-guardian-main.webp",
+      "bytes": 594330
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-guardian-static.webp",
+      "bytes": 90798
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-healer-lateral.webp",
+      "bytes": 106336
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-healer-main.webp",
+      "bytes": 609074
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-healer-static.webp",
+      "bytes": 85146
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-monk-lateral.webp",
+      "bytes": 98938
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-monk-main.webp",
+      "bytes": 516604
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-monk-static.webp",
+      "bytes": 73548
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-scholar-lateral.webp",
+      "bytes": 95356
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-scholar-main.webp",
+      "bytes": 516700
+    },
+    {
+      "file": "assets/characters/runtime-50/anomaly-scholar-static.webp",
+      "bytes": 77814
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-accumulator-lateral.webp",
+      "bytes": 97060
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-accumulator-main.webp",
+      "bytes": 555968
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-accumulator-static.webp",
+      "bytes": 80882
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-adventurer-lateral.webp",
+      "bytes": 95440
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-adventurer-main.webp",
+      "bytes": 579368
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-adventurer-static.webp",
+      "bytes": 86420
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-alchemist-lateral.webp",
+      "bytes": 89412
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-alchemist-main.webp",
+      "bytes": 534762
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-alchemist-static.webp",
+      "bytes": 75478
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-berserker-lateral.webp",
+      "bytes": 92412
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-berserker-main.webp",
+      "bytes": 542860
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-berserker-static.webp",
+      "bytes": 82406
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-blacksmith-lateral.webp",
+      "bytes": 91458
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-blacksmith-main.webp",
+      "bytes": 536896
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-blacksmith-static.webp",
+      "bytes": 78004
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-elementalist-lateral.webp",
+      "bytes": 96970
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-elementalist-main.webp",
+      "bytes": 572224
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-elementalist-static.webp",
+      "bytes": 77918
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-guardian-lateral.webp",
+      "bytes": 112214
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-guardian-main.webp",
+      "bytes": 591370
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-guardian-static.webp",
+      "bytes": 88876
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-healer-lateral.webp",
+      "bytes": 101314
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-healer-main.webp",
+      "bytes": 613516
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-healer-static.webp",
+      "bytes": 87486
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-monk-lateral.webp",
+      "bytes": 92758
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-monk-main.webp",
+      "bytes": 543580
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-monk-static.webp",
+      "bytes": 77804
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-scholar-lateral.webp",
+      "bytes": 92970
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-scholar-main.webp",
+      "bytes": 526216
+    },
+    {
+      "file": "assets/characters/runtime-50/demon-scholar-static.webp",
+      "bytes": 79944
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-accumulator-lateral.webp",
+      "bytes": 96776
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-accumulator-main.webp",
+      "bytes": 564620
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-accumulator-static.webp",
+      "bytes": 83864
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-adventurer-lateral.webp",
+      "bytes": 95642
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-adventurer-main.webp",
+      "bytes": 554934
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-adventurer-static.webp",
+      "bytes": 85752
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-alchemist-lateral.webp",
+      "bytes": 94134
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-alchemist-main.webp",
+      "bytes": 542198
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-alchemist-static.webp",
+      "bytes": 83712
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-berserker-lateral.webp",
+      "bytes": 97072
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-berserker-main.webp",
+      "bytes": 543402
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-berserker-static.webp",
+      "bytes": 87224
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-blacksmith-lateral.webp",
+      "bytes": 95686
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-blacksmith-main.webp",
+      "bytes": 553082
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-blacksmith-static.webp",
+      "bytes": 86310
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-elementalist-lateral.webp",
+      "bytes": 97174
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-elementalist-main.webp",
+      "bytes": 568388
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-elementalist-static.webp",
+      "bytes": 86620
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-guardian-lateral.webp",
+      "bytes": 107754
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-guardian-main.webp",
+      "bytes": 576140
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-guardian-static.webp",
+      "bytes": 93306
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-healer-lateral.webp",
+      "bytes": 104410
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-healer-main.webp",
+      "bytes": 637674
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-healer-static.webp",
+      "bytes": 91580
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-monk-lateral.webp",
+      "bytes": 95184
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-monk-main.webp",
+      "bytes": 551910
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-monk-static.webp",
+      "bytes": 83518
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-scholar-lateral.webp",
+      "bytes": 90374
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-scholar-main.webp",
+      "bytes": 531762
+    },
+    {
+      "file": "assets/characters/runtime-50/draconic-scholar-static.webp",
+      "bytes": 83452
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-accumulator-lateral.webp",
+      "bytes": 86730
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-accumulator-main.webp",
+      "bytes": 473082
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-accumulator-static.webp",
+      "bytes": 69770
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-adventurer-lateral.webp",
+      "bytes": 96618
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-adventurer-main.webp",
+      "bytes": 518430
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-adventurer-static.webp",
+      "bytes": 77604
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-alchemist-lateral.webp",
+      "bytes": 90990
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-alchemist-main.webp",
+      "bytes": 479900
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-alchemist-static.webp",
+      "bytes": 70352
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-berserker-lateral.webp",
+      "bytes": 93378
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-berserker-main.webp",
+      "bytes": 502532
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-berserker-static.webp",
+      "bytes": 72626
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-blacksmith-lateral.webp",
+      "bytes": 86536
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-blacksmith-main.webp",
+      "bytes": 474738
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-blacksmith-static.webp",
+      "bytes": 72840
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-elementalist-lateral.webp",
+      "bytes": 92934
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-elementalist-main.webp",
+      "bytes": 480626
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-elementalist-static.webp",
+      "bytes": 70218
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-guardian-lateral.webp",
+      "bytes": 95544
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-guardian-main.webp",
+      "bytes": 509382
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-guardian-static.webp",
+      "bytes": 77608
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-healer-lateral.webp",
+      "bytes": 104896
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-healer-main.webp",
+      "bytes": 514416
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-healer-static.webp",
+      "bytes": 79582
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-monk-lateral.webp",
+      "bytes": 92674
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-monk-main.webp",
+      "bytes": 467700
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-monk-static.webp",
+      "bytes": 67526
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-scholar-lateral.webp",
+      "bytes": 85148
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-scholar-main.webp",
+      "bytes": 449310
+    },
+    {
+      "file": "assets/characters/runtime-50/ghost-scholar-static.webp",
+      "bytes": 66562
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-accumulator-lateral.webp",
+      "bytes": 91496
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-accumulator-main.webp",
+      "bytes": 515678
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-accumulator-static.webp",
+      "bytes": 76622
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-adventurer-lateral.webp",
+      "bytes": 88494
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-adventurer-main.webp",
+      "bytes": 512902
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-adventurer-static.webp",
+      "bytes": 78822
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-alchemist-lateral.webp",
+      "bytes": 88436
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-alchemist-main.webp",
+      "bytes": 497610
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-alchemist-static.webp",
+      "bytes": 69028
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-berserker-lateral.webp",
+      "bytes": 99662
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-berserker-main.webp",
+      "bytes": 537994
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-berserker-static.webp",
+      "bytes": 81142
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-blacksmith-lateral.webp",
+      "bytes": 92430
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-blacksmith-main.webp",
+      "bytes": 493118
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-blacksmith-static.webp",
+      "bytes": 70716
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-elementalist-lateral.webp",
+      "bytes": 100482
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-elementalist-main.webp",
+      "bytes": 541888
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-elementalist-static.webp",
+      "bytes": 78622
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-guardian-lateral.webp",
+      "bytes": 108984
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-guardian-main.webp",
+      "bytes": 569006
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-guardian-static.webp",
+      "bytes": 86194
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-healer-lateral.webp",
+      "bytes": 106496
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-healer-main.webp",
+      "bytes": 601552
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-healer-static.webp",
+      "bytes": 89070
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-monk-lateral.webp",
+      "bytes": 91396
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-monk-main.webp",
+      "bytes": 517780
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-monk-static.webp",
+      "bytes": 78240
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-scholar-lateral.webp",
+      "bytes": 89276
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-scholar-main.webp",
+      "bytes": 491338
+    },
+    {
+      "file": "assets/characters/runtime-50/goblin-scholar-static.webp",
+      "bytes": 69994
+    },
+    {
+      "file": "assets/characters/runtime-50/human-accumulator-lateral.webp",
+      "bytes": 79468
+    },
+    {
+      "file": "assets/characters/runtime-50/human-accumulator-main.webp",
+      "bytes": 484042
+    },
+    {
+      "file": "assets/characters/runtime-50/human-accumulator-static.webp",
+      "bytes": 74030
+    },
+    {
+      "file": "assets/characters/runtime-50/human-adventurer-lateral.webp",
+      "bytes": 78914
+    },
+    {
+      "file": "assets/characters/runtime-50/human-adventurer-main.webp",
+      "bytes": 467742
+    },
+    {
+      "file": "assets/characters/runtime-50/human-adventurer-static.webp",
+      "bytes": 70358
+    },
+    {
+      "file": "assets/characters/runtime-50/human-alchemist-lateral.webp",
+      "bytes": 76284
+    },
+    {
+      "file": "assets/characters/runtime-50/human-alchemist-main.webp",
+      "bytes": 455322
+    },
+    {
+      "file": "assets/characters/runtime-50/human-alchemist-static.webp",
+      "bytes": 67856
+    },
+    {
+      "file": "assets/characters/runtime-50/human-berserker-lateral.webp",
+      "bytes": 82288
+    },
+    {
+      "file": "assets/characters/runtime-50/human-berserker-main.webp",
+      "bytes": 493332
+    },
+    {
+      "file": "assets/characters/runtime-50/human-berserker-static.webp",
+      "bytes": 73662
+    },
+    {
+      "file": "assets/characters/runtime-50/human-blacksmith-lateral.webp",
+      "bytes": 82300
+    },
+    {
+      "file": "assets/characters/runtime-50/human-blacksmith-main.webp",
+      "bytes": 487208
+    },
+    {
+      "file": "assets/characters/runtime-50/human-blacksmith-static.webp",
+      "bytes": 71696
+    },
+    {
+      "file": "assets/characters/runtime-50/human-elementalist-lateral.webp",
+      "bytes": 86230
+    },
+    {
+      "file": "assets/characters/runtime-50/human-elementalist-main.webp",
+      "bytes": 513818
+    },
+    {
+      "file": "assets/characters/runtime-50/human-elementalist-static.webp",
+      "bytes": 77566
+    },
+    {
+      "file": "assets/characters/runtime-50/human-guardian-lateral.webp",
+      "bytes": 86036
+    },
+    {
+      "file": "assets/characters/runtime-50/human-guardian-main.webp",
+      "bytes": 521398
+    },
+    {
+      "file": "assets/characters/runtime-50/human-guardian-static.webp",
+      "bytes": 78538
+    },
+    {
+      "file": "assets/characters/runtime-50/human-healer-lateral.webp",
+      "bytes": 92602
+    },
+    {
+      "file": "assets/characters/runtime-50/human-healer-main.webp",
+      "bytes": 541298
+    },
+    {
+      "file": "assets/characters/runtime-50/human-healer-static.webp",
+      "bytes": 78502
+    },
+    {
+      "file": "assets/characters/runtime-50/human-monk-lateral.webp",
+      "bytes": 75748
+    },
+    {
+      "file": "assets/characters/runtime-50/human-monk-main.webp",
+      "bytes": 453600
+    },
+    {
+      "file": "assets/characters/runtime-50/human-monk-static.webp",
+      "bytes": 68184
+    },
+    {
+      "file": "assets/characters/runtime-50/human-scholar-lateral.webp",
+      "bytes": 77870
+    },
+    {
+      "file": "assets/characters/runtime-50/human-scholar-main.webp",
+      "bytes": 463688
+    },
+    {
+      "file": "assets/characters/runtime-50/human-scholar-static.webp",
+      "bytes": 70018
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-accumulator-lateral.webp",
+      "bytes": 86338
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-accumulator-main.webp",
+      "bytes": 490612
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-accumulator-static.webp",
+      "bytes": 71440
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-adventurer-lateral.webp",
+      "bytes": 94290
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-adventurer-main.webp",
+      "bytes": 518386
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-adventurer-static.webp",
+      "bytes": 77724
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-alchemist-lateral.webp",
+      "bytes": 91166
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-alchemist-main.webp",
+      "bytes": 488050
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-alchemist-static.webp",
+      "bytes": 72282
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-berserker-lateral.webp",
+      "bytes": 99004
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-berserker-main.webp",
+      "bytes": 525834
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-berserker-static.webp",
+      "bytes": 76968
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-blacksmith-lateral.webp",
+      "bytes": 83480
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-blacksmith-main.webp",
+      "bytes": 470524
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-blacksmith-static.webp",
+      "bytes": 67618
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-elementalist-lateral.webp",
+      "bytes": 89922
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-elementalist-main.webp",
+      "bytes": 488542
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-elementalist-static.webp",
+      "bytes": 71000
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-guardian-lateral.webp",
+      "bytes": 97872
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-guardian-main.webp",
+      "bytes": 534798
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-guardian-static.webp",
+      "bytes": 81218
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-healer-lateral.webp",
+      "bytes": 101216
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-healer-main.webp",
+      "bytes": 562576
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-healer-static.webp",
+      "bytes": 83636
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-monk-lateral.webp",
+      "bytes": 83996
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-monk-main.webp",
+      "bytes": 470360
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-monk-static.webp",
+      "bytes": 67652
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-scholar-lateral.webp",
+      "bytes": 81672
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-scholar-main.webp",
+      "bytes": 454186
+    },
+    {
+      "file": "assets/characters/runtime-50/robot-scholar-static.webp",
+      "bytes": 65904
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-accumulator-lateral.webp",
+      "bytes": 74228
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-accumulator-main.webp",
+      "bytes": 442650
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-accumulator-static.webp",
+      "bytes": 65212
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-adventurer-lateral.webp",
+      "bytes": 85192
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-adventurer-main.webp",
+      "bytes": 482978
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-adventurer-static.webp",
+      "bytes": 72704
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-alchemist-lateral.webp",
+      "bytes": 70822
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-alchemist-main.webp",
+      "bytes": 426508
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-alchemist-static.webp",
+      "bytes": 62112
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-berserker-lateral.webp",
+      "bytes": 78654
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-berserker-main.webp",
+      "bytes": 453108
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-berserker-static.webp",
+      "bytes": 72734
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-blacksmith-lateral.webp",
+      "bytes": 75438
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-blacksmith-main.webp",
+      "bytes": 439260
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-blacksmith-static.webp",
+      "bytes": 67920
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-elementalist-lateral.webp",
+      "bytes": 75844
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-elementalist-main.webp",
+      "bytes": 466288
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-elementalist-static.webp",
+      "bytes": 68116
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-guardian-lateral.webp",
+      "bytes": 81776
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-guardian-main.webp",
+      "bytes": 503834
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-guardian-static.webp",
+      "bytes": 79042
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-healer-lateral.webp",
+      "bytes": 80900
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-healer-main.webp",
+      "bytes": 536764
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-healer-static.webp",
+      "bytes": 75224
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-monk-lateral.webp",
+      "bytes": 75308
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-monk-main.webp",
+      "bytes": 432788
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-monk-static.webp",
+      "bytes": 60526
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-scholar-lateral.webp",
+      "bytes": 73382
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-scholar-main.webp",
+      "bytes": 442940
+    },
+    {
+      "file": "assets/characters/runtime-50/skeleton-scholar-static.webp",
+      "bytes": 68962
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-accumulator-lateral.webp",
+      "bytes": 93410
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-accumulator-main.webp",
+      "bytes": 519814
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-accumulator-static.webp",
+      "bytes": 75652
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-adventurer-lateral.webp",
+      "bytes": 98788
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-adventurer-main.webp",
+      "bytes": 542966
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-adventurer-static.webp",
+      "bytes": 82796
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-alchemist-lateral.webp",
+      "bytes": 94642
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-alchemist-main.webp",
+      "bytes": 508538
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-alchemist-static.webp",
+      "bytes": 74384
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-berserker-lateral.webp",
+      "bytes": 103682
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-berserker-main.webp",
+      "bytes": 558114
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-berserker-static.webp",
+      "bytes": 84580
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-blacksmith-lateral.webp",
+      "bytes": 96958
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-blacksmith-main.webp",
+      "bytes": 521640
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-blacksmith-static.webp",
+      "bytes": 76978
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-elementalist-lateral.webp",
+      "bytes": 94778
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-elementalist-main.webp",
+      "bytes": 534504
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-elementalist-static.webp",
+      "bytes": 77988
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-guardian-lateral.webp",
+      "bytes": 104776
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-guardian-main.webp",
+      "bytes": 554986
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-guardian-static.webp",
+      "bytes": 84854
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-healer-lateral.webp",
+      "bytes": 104832
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-healer-main.webp",
+      "bytes": 577248
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-healer-static.webp",
+      "bytes": 84316
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-monk-lateral.webp",
+      "bytes": 90394
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-monk-main.webp",
+      "bytes": 518848
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-monk-static.webp",
+      "bytes": 77380
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-scholar-lateral.webp",
+      "bytes": 91936
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-scholar-main.webp",
+      "bytes": 498236
+    },
+    {
+      "file": "assets/characters/runtime-50/snowman-scholar-static.webp",
+      "bytes": 74268
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-accumulator-lateral.webp",
+      "bytes": 98306
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-accumulator-main.webp",
+      "bytes": 510628
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-accumulator-static.webp",
+      "bytes": 74582
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-adventurer-lateral.webp",
+      "bytes": 97000
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-adventurer-main.webp",
+      "bytes": 555348
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-adventurer-static.webp",
+      "bytes": 82006
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-alchemist-lateral.webp",
+      "bytes": 88666
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-alchemist-main.webp",
+      "bytes": 505158
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-alchemist-static.webp",
+      "bytes": 71190
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-berserker-lateral.webp",
+      "bytes": 93532
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-berserker-main.webp",
+      "bytes": 508442
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-berserker-static.webp",
+      "bytes": 78220
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-blacksmith-lateral.webp",
+      "bytes": 91884
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-blacksmith-main.webp",
+      "bytes": 490524
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-blacksmith-static.webp",
+      "bytes": 73416
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-elementalist-lateral.webp",
+      "bytes": 94754
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-elementalist-main.webp",
+      "bytes": 534894
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-elementalist-static.webp",
+      "bytes": 73730
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-guardian-lateral.webp",
+      "bytes": 109544
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-guardian-main.webp",
+      "bytes": 556454
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-guardian-static.webp",
+      "bytes": 85000
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-healer-lateral.webp",
+      "bytes": 102080
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-healer-main.webp",
+      "bytes": 589674
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-healer-static.webp",
+      "bytes": 82746
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-monk-lateral.webp",
+      "bytes": 93972
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-monk-main.webp",
+      "bytes": 497468
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-monk-static.webp",
+      "bytes": 70122
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-scholar-lateral.webp",
+      "bytes": 92654
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-scholar-main.webp",
+      "bytes": 516040
+    },
+    {
+      "file": "assets/characters/runtime-50/vampire-scholar-static.webp",
+      "bytes": 78206
+    },
+    {
+      "file": "assets/characters/scholar-librarian/registration.js",
+      "bytes": 2984
+    },
+    {
+      "file": "assets/characters/scholar-librarian/renderer.js",
+      "bytes": 3366
+    },
+    {
+      "file": "assets/characters/skeleton-accumulator/registration.js",
+      "bytes": 3157
+    },
+    {
+      "file": "assets/characters/skeleton-accumulator/renderer.js",
+      "bytes": 3409
+    },
+    {
+      "file": "assets/characters/skeleton-adventurer/registration.js",
+      "bytes": 3154
+    },
+    {
+      "file": "assets/characters/skeleton-adventurer/renderer.js",
+      "bytes": 3400
+    },
+    {
+      "file": "assets/characters/skeleton-alchemist/registration.js",
+      "bytes": 3154
+    },
+    {
+      "file": "assets/characters/skeleton-alchemist/renderer.js",
+      "bytes": 3391
+    },
+    {
+      "file": "assets/characters/skeleton-berserker/registration.js",
+      "bytes": 3150
+    },
+    {
+      "file": "assets/characters/skeleton-berserker/renderer.js",
+      "bytes": 3391
+    },
+    {
+      "file": "assets/characters/skeleton-blacksmith/registration.js",
+      "bytes": 3153
+    },
+    {
+      "file": "assets/characters/skeleton-blacksmith/renderer.js",
+      "bytes": 3400
+    },
+    {
+      "file": "assets/characters/skeleton-elementalist/registration.js",
+      "bytes": 3157
+    },
+    {
+      "file": "assets/characters/skeleton-elementalist/renderer.js",
+      "bytes": 3418
+    },
+    {
+      "file": "assets/characters/skeleton-guardian/registration.js",
+      "bytes": 3153
+    },
+    {
+      "file": "assets/characters/skeleton-guardian/renderer.js",
+      "bytes": 3382
+    },
+    {
+      "file": "assets/characters/skeleton-healer/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/skeleton-healer/renderer.js",
+      "bytes": 3364
+    },
+    {
+      "file": "assets/characters/skeleton-monk/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/skeleton-monk/renderer.js",
+      "bytes": 3346
+    },
+    {
+      "file": "assets/characters/skeleton-scholar/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/skeleton-scholar/renderer.js",
+      "bytes": 3373
+    },
+    {
+      "file": "assets/characters/snowman-accumulator/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/snowman-accumulator/renderer.js",
+      "bytes": 3401
+    },
+    {
+      "file": "assets/characters/snowman-adventurer/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/snowman-adventurer/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/snowman-alchemist/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/snowman-alchemist/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/snowman-berserker/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/snowman-berserker/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/snowman-blacksmith/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/snowman-blacksmith/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/snowman-elementalist/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/snowman-elementalist/renderer.js",
+      "bytes": 3410
+    },
+    {
+      "file": "assets/characters/snowman-guardian/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/snowman-guardian/renderer.js",
+      "bytes": 3374
+    },
+    {
+      "file": "assets/characters/snowman-healer/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/snowman-healer/renderer.js",
+      "bytes": 3356
+    },
+    {
+      "file": "assets/characters/snowman-monk/registration.js",
+      "bytes": 3143
+    },
+    {
+      "file": "assets/characters/snowman-monk/renderer.js",
+      "bytes": 3338
+    },
+    {
+      "file": "assets/characters/snowman-scholar/registration.js",
+      "bytes": 3145
+    },
+    {
+      "file": "assets/characters/snowman-scholar/renderer.js",
+      "bytes": 3365
+    },
+    {
+      "file": "assets/characters/vampire-accumulator/registration.js",
+      "bytes": 3148
+    },
+    {
+      "file": "assets/characters/vampire-accumulator/renderer.js",
+      "bytes": 3401
+    },
+    {
+      "file": "assets/characters/vampire-adventurer/registration.js",
+      "bytes": 3152
+    },
+    {
+      "file": "assets/characters/vampire-adventurer/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/vampire-alchemist/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/vampire-alchemist/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/vampire-berserker/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/vampire-berserker/renderer.js",
+      "bytes": 3383
+    },
+    {
+      "file": "assets/characters/vampire-blacksmith/registration.js",
+      "bytes": 3149
+    },
+    {
+      "file": "assets/characters/vampire-blacksmith/renderer.js",
+      "bytes": 3392
+    },
+    {
+      "file": "assets/characters/vampire-elementalist/registration.js",
+      "bytes": 3151
+    },
+    {
+      "file": "assets/characters/vampire-elementalist/renderer.js",
+      "bytes": 3410
+    },
+    {
+      "file": "assets/characters/vampire-guardian/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/vampire-guardian/renderer.js",
+      "bytes": 3374
+    },
+    {
+      "file": "assets/characters/vampire-healer/registration.js",
+      "bytes": 3147
+    },
+    {
+      "file": "assets/characters/vampire-healer/renderer.js",
+      "bytes": 3356
+    },
+    {
+      "file": "assets/characters/vampire-monk/registration.js",
+      "bytes": 3142
+    },
+    {
+      "file": "assets/characters/vampire-monk/renderer.js",
+      "bytes": 3338
+    },
+    {
+      "file": "assets/characters/vampire-scholar/registration.js",
+      "bytes": 3145
+    },
+    {
+      "file": "assets/characters/vampire-scholar/renderer.js",
+      "bytes": 3365
+    },
+    {
+      "file": "assets/creation-selector-plaque.png",
+      "bytes": 204123
+    },
+    {
+      "file": "assets/creation-title-panel.png",
+      "bytes": 2201782
+    },
+    {
+      "file": "assets/creation-title-slot.png",
+      "bytes": 1068924
+    },
+    {
+      "file": "assets/crystal-sword.png",
+      "bytes": 28213
+    },
+    {
+      "file": "assets/cursors/glove-closed.png",
+      "bytes": 3104
+    },
+    {
+      "file": "assets/cursors/glove-open.png",
+      "bytes": 3663
+    },
+    {
+      "file": "assets/cursors/glove-point.png",
+      "bytes": 3048
+    },
+    {
+      "file": "assets/enemies/armor.webp",
+      "bytes": 1177836
+    },
+    {
+      "file": "assets/enemies/beetle.webp",
+      "bytes": 1161828
+    },
+    {
+      "file": "assets/enemies/carnivorous-plant.webp",
+      "bytes": 1151122
+    },
+    {
+      "file": "assets/enemies/ent.webp",
+      "bytes": 1380430
+    },
+    {
+      "file": "assets/enemies/gargoyle.webp",
+      "bytes": 1475686
+    },
+    {
+      "file": "assets/enemies/ghost-knight.webp",
+      "bytes": 786524
+    },
+    {
+      "file": "assets/enemies/ghost-sword.webp",
+      "bytes": 716798
+    },
+    {
+      "file": "assets/enemies/ghost.webp",
+      "bytes": 758186
+    },
+    {
+      "file": "assets/enemies/golem-clay.webp",
+      "bytes": 1029508
+    },
+    {
+      "file": "assets/enemies/golem-iron.webp",
+      "bytes": 1139174
+    },
+    {
+      "file": "assets/enemies/golem-magma.webp",
+      "bytes": 1183266
+    },
+    {
+      "file": "assets/enemies/golem-rock.webp",
+      "bytes": 1069732
+    },
+    {
+      "file": "assets/enemies/mushroom.webp",
+      "bytes": 1067042
+    },
+    {
+      "file": "assets/enemies/rat.webp",
+      "bytes": 1076280
+    },
+    {
+      "file": "assets/enemies/scorpion.webp",
+      "bytes": 897242
+    },
+    {
+      "file": "assets/enemies/skeleton-full-armor.webp",
+      "bytes": 1075592
+    },
+    {
+      "file": "assets/enemies/skeleton-skull.webp",
+      "bytes": 948056
+    },
+    {
+      "file": "assets/enemies/skeleton-worn-armor.webp",
+      "bytes": 1052622
+    },
+    {
+      "file": "assets/enemies/skeleton.webp",
+      "bytes": 1350136
+    },
+    {
+      "file": "assets/enemies/slime-blue.webp",
+      "bytes": 585952
+    },
+    {
+      "file": "assets/enemies/slime-fire.webp",
+      "bytes": 829160
+    },
+    {
+      "file": "assets/enemies/slime-ice.webp",
+      "bytes": 746070
+    },
+    {
+      "file": "assets/enemies/slime-lightning.webp",
+      "bytes": 909232
+    },
+    {
+      "file": "assets/enemies/slime.webp",
+      "bytes": 966528
+    },
+    {
+      "file": "assets/gameplay-actors.png",
+      "bytes": 1271241
+    },
+    {
+      "file": "assets/gameplay-chests.png",
+      "bytes": 1299717
+    },
+    {
+      "file": "assets/gameplay-props.png",
+      "bytes": 438604
+    },
+    {
+      "file": "assets/gameplay-terrain-carved.png",
+      "bytes": 2277735
+    },
+    {
+      "file": "assets/gameplay-terrain-earth.png",
+      "bytes": 1790226
+    },
+    {
+      "file": "assets/gameplay-terrain-limestone.png",
+      "bytes": 2007430
+    },
+    {
+      "file": "assets/gameplay-terrain-slate.png",
+      "bytes": 1856505
+    },
+    {
+      "file": "assets/gameplay-wall-torch.png",
+      "bytes": 703126
+    },
+    {
+      "file": "assets/hud-approved.png",
+      "bytes": 1691098
+    },
+    {
+      "file": "assets/instructions/background.webp",
+      "bytes": 202030
+    },
+    {
+      "file": "assets/inventory-backpack.png",
+      "bytes": 1297068
+    },
+    {
+      "file": "assets/inventory-carved-stone.png",
+      "bytes": 1815696
+    },
+    {
+      "file": "assets/inventory-desktop.png",
+      "bytes": 2909862
+    },
+    {
+      "file": "assets/inventory-frame.png",
+      "bytes": 1286311
+    },
+    {
+      "file": "assets/inventory-items-painted.png",
+      "bytes": 1609909
+    },
+    {
+      "file": "assets/items/adaga-de-osso.png",
+      "bytes": 18683
+    },
+    {
+      "file": "assets/items/alabarda.png",
+      "bytes": 17527
+    },
+    {
+      "file": "assets/items/amuleto-dos-quatro-ventos.webp",
+      "bytes": 9146
+    },
+    {
+      "file": "assets/items/ancora-partida.png",
+      "bytes": 39066
+    },
+    {
+      "file": "assets/items/anel-de-jade.webp",
+      "bytes": 8126
+    },
+    {
+      "file": "assets/items/anel-de-ossos.webp",
+      "bytes": 9074
+    },
+    {
+      "file": "assets/items/anel-prismatico.webp",
+      "bytes": 9374
+    },
+    {
+      "file": "assets/items/armadura-de-ossos.webp",
+      "bytes": 9656
+    },
+    {
+      "file": "assets/items/aro-de-espinhos.webp",
+      "bytes": 7958
+    },
+    {
+      "file": "assets/items/aro-lunar.webp",
+      "bytes": 9046
+    },
+    {
+      "file": "assets/items/avental-do-alquimista.webp",
+      "bytes": 10028
+    },
+    {
+      "file": "assets/items/botas-de-malha.webp",
+      "bytes": 9698
+    },
+    {
+      "file": "assets/items/botas-de-montaria.webp",
+      "bytes": 9030
+    },
+    {
+      "file": "assets/items/botas-de-pele.webp",
+      "bytes": 10062
+    },
+    {
+      "file": "assets/items/botas-de-placas.webp",
+      "bytes": 8500
+    },
+    {
+      "file": "assets/items/botas-de-tecido.webp",
+      "bytes": 9042
+    },
+    {
+      "file": "assets/items/botas-do-alquimista.webp",
+      "bytes": 9280
+    },
+    {
+      "file": "assets/items/botas-do-vigia.webp",
+      "bytes": 8362
+    },
+    {
+      "file": "assets/items/botas-draconicas.webp",
+      "bytes": 10204
+    },
+    {
+      "file": "assets/items/brigantina-negra.webp",
+      "bytes": 8986
+    },
+    {
+      "file": "assets/items/bussola-antiga.webp",
+      "bytes": 8514
+    },
+    {
+      "file": "assets/items/capuz-do-explorador.webp",
+      "bytes": 7646
+    },
+    {
+      "file": "assets/items/capuz-elemental.webp",
+      "bytes": 7830
+    },
+    {
+      "file": "assets/items/capuz-em-runas.webp",
+      "bytes": 6920
+    },
+    {
+      "file": "assets/items/cenoura-gigante.png",
+      "bytes": 32363
+    },
+    {
+      "file": "assets/items/colar-de-vertebras.webp",
+      "bytes": 8040
+    },
+    {
+      "file": "assets/items/colete-carmesim.webp",
+      "bytes": 8292
+    },
+    {
+      "file": "assets/items/coracao-de-brasa.webp",
+      "bytes": 7774
+    },
+    {
+      "file": "assets/items/cota-de-malha.webp",
+      "bytes": 10474
+    },
+    {
+      "file": "assets/items/couraca-laminada.webp",
+      "bytes": 9156
+    },
+    {
+      "file": "assets/items/cutelo-do-alquimista.png",
+      "bytes": 28635
+    },
+    {
+      "file": "assets/items/dente-draconico.webp",
+      "bytes": 9334
+    },
+    {
+      "file": "assets/items/diadema-de-ambar.webp",
+      "bytes": 6886
+    },
+    {
+      "file": "assets/items/elmo-com-viseira.webp",
+      "bytes": 7006
+    },
+    {
+      "file": "assets/items/elmo-de-chifres.webp",
+      "bytes": 7142
+    },
+    {
+      "file": "assets/items/elmo-draconico.webp",
+      "bytes": 10082
+    },
+    {
+      "file": "assets/items/espada-montante.png",
+      "bytes": 19398
+    },
+    {
+      "file": "assets/items/espada-serrilhada.png",
+      "bytes": 21705
+    },
+    {
+      "file": "assets/items/florete.png",
+      "bytes": 18119
+    },
+    {
+      "file": "assets/items/foice-curta.png",
+      "bytes": 18117
+    },
+    {
+      "file": "assets/items/frasco-de-esmeralda.webp",
+      "bytes": 8206
+    },
+    {
+      "file": "assets/items/frigideira-de-ferro.png",
+      "bytes": 54880
+    },
+    {
+      "file": "assets/items/garra-de-ambar.webp",
+      "bytes": 9082
+    },
+    {
+      "file": "assets/items/gibao-de-couro.webp",
+      "bytes": 8542
+    },
+    {
+      "file": "assets/items/grevas-de-ossos.webp",
+      "bytes": 9774
+    },
+    {
+      "file": "assets/items/lamina-de-obsidiana.png",
+      "bytes": 22716
+    },
+    {
+      "file": "assets/items/lanca-de-osso.png",
+      "bytes": 19622
+    },
+    {
+      "file": "assets/items/maca-de-bronze.png",
+      "bytes": 23298
+    },
+    {
+      "file": "assets/items/machado-de-batalha.png",
+      "bytes": 40518
+    },
+    {
+      "file": "assets/items/machado-de-ferro.png",
+      "bytes": 24003
+    },
+    {
+      "file": "assets/items/machado-draconico.png",
+      "bytes": 29090
+    },
+    {
+      "file": "assets/items/manto-elemental.webp",
+      "bytes": 10258
+    },
+    {
+      "file": "assets/items/martelo-de-guerra.png",
+      "bytes": 33816
+    },
+    {
+      "file": "assets/items/martelo-de-pedra.png",
+      "bytes": 24323
+    },
+    {
+      "file": "assets/items/mascara-de-ossos.webp",
+      "bytes": 8586
+    },
+    {
+      "file": "assets/items/mascara-solar.webp",
+      "bytes": 10434
+    },
+    {
+      "file": "assets/items/medalhao-lunar.webp",
+      "bytes": 9736
+    },
+    {
+      "file": "assets/items/medalhao-solar.webp",
+      "bytes": 9228
+    },
+    {
+      "file": "assets/items/pa-de-coveiro.png",
+      "bytes": 33133
+    },
+    {
+      "file": "assets/items/peitoral-de-escamas.webp",
+      "bytes": 10842
+    },
+    {
+      "file": "assets/items/peitoral-de-placas.webp",
+      "bytes": 7830
+    },
+    {
+      "file": "assets/items/peixe-parrudo.png",
+      "bytes": 51519
+    },
+    {
+      "file": "assets/items/pingente-de-jade.webp",
+      "bytes": 8676
+    },
+    {
+      "file": "assets/items/presa-em-cordao.webp",
+      "bytes": 7358
+    },
+    {
+      "file": "assets/items/sandalias-do-andarilho.webp",
+      "bytes": 8744
+    },
+    {
+      "file": "assets/items/selo-da-brasa.webp",
+      "bytes": 8642
+    },
+    {
+      "file": "assets/items/selo-do-alquimista.webp",
+      "bytes": 8666
+    },
+    {
+      "file": "assets/items/serpente-de-cobre.webp",
+      "bytes": 9624
+    },
+    {
+      "file": "assets/items/sinete-de-bronze.webp",
+      "bytes": 8100
+    },
+    {
+      "file": "assets/items/touca-do-alquimista.webp",
+      "bytes": 8052
+    },
+    {
+      "file": "assets/items/tridente-de-cobre.png",
+      "bytes": 25245
+    },
+    {
+      "file": "assets/player-diagonal.png",
+      "bytes": 1690918
+    },
+    {
+      "file": "assets/player-directional-slash.webp",
+      "bytes": 529980
+    },
+    {
+      "file": "assets/player-run.png",
+      "bytes": 1523560
+    },
+    {
+      "file": "assets/player-slash.png",
+      "bytes": 2273823
+    },
+    {
+      "file": "assets/player-vertical.png",
+      "bytes": 1304471
+    },
+    {
+      "file": "assets/sabre-curved.png",
+      "bytes": 32206
+    },
+    {
+      "file": "assets/short-sword.png",
+      "bytes": 21336
+    },
+    {
+      "file": "assets/spear-cartoon.png",
+      "bytes": 17657
+    },
+    {
+      "file": "catalog.css",
+      "bytes": 20144
+    },
+    {
+      "file": "catalog.js",
+      "bytes": 22859
+    },
+    {
+      "file": "character-resolution-data.js",
+      "bytes": 84312
+    },
+    {
+      "file": "character-resolution.js",
+      "bytes": 2325
+    },
+    {
+      "file": "character-rules.js",
+      "bytes": 9466
+    },
+    {
+      "file": "chests.js",
+      "bytes": 5891
+    },
+    {
+      "file": "construct-art-data.js",
+      "bytes": 58671
+    },
+    {
+      "file": "enemy-art-data.js",
+      "bytes": 58646
+    },
+    {
+      "file": "enemy-definitions.js",
+      "bytes": 3482
+    },
+    {
+      "file": "enemy-pool.js",
+      "bytes": 4677
+    },
+    {
+      "file": "floor-boss.js",
+      "bytes": 5277
+    },
+    {
+      "file": "game.js",
+      "bytes": 136717
+    },
+    {
+      "file": "gameplay-art.js",
+      "bytes": 104052
+    },
+    {
+      "file": "ghost-art-data.js",
+      "bytes": 35177
+    },
+    {
+      "file": "index.html",
+      "bytes": 47303
+    },
+    {
+      "file": "instructions-content.js",
+      "bytes": 13791
+    },
+    {
+      "file": "instructions.css",
+      "bytes": 6131
+    },
+    {
+      "file": "instructions.js",
+      "bytes": 5027
+    },
+    {
+      "file": "inventory-desktop.css",
+      "bytes": 7599
+    },
+    {
+      "file": "inventory.js",
+      "bytes": 24169
+    },
+    {
+      "file": "items.js",
+      "bytes": 26896
+    },
+    {
+      "file": "natural-art-data.js",
+      "bytes": 35193
+    },
+    {
+      "file": "performance-monitor.css",
+      "bytes": 1815
+    },
+    {
+      "file": "performance-monitor.js",
+      "bytes": 16988
+    },
+    {
+      "file": "scorpion-art-data.js",
+      "bytes": 11820
+    },
+    {
+      "file": "slime-art-data.js",
+      "bytes": 49279
+    },
+    {
+      "file": "style.css",
+      "bytes": 44524
+    },
+    {
+      "file": "title-view.js",
+      "bytes": 4904
+    },
+    {
+      "file": "titles.css",
+      "bytes": 5619
+    },
+    {
+      "file": "titles.js",
+      "bytes": 11274
+    },
+    {
+      "file": "undead-art-data.js",
+      "bytes": 35233
+    }
+  ],
+  "limitation": "Static dependency closure plus all 100 characters; native flow audit still required"
+}

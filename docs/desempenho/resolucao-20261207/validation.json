@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-12-07",
+  "base": "2fd9537b7205015abacf3ef3f5671ef4d34bf413",
+  "characters": 100,
+  "originalAtlasesPreserved": 200,
+  "staticFramesVisiblePixelExact": 200,
+  "geometryCases": 257400,
+  "sourceBoundsCalls": 418671,
+  "centralAdventurerCases": 320,
+  "packageBytes": 165058000,
+  "packageFiles": 899,
+  "originalAnimationBytes": 225325556,
+  "reducedAnimationBytes": 61246252,
+  "staticBytes": 7706748,
+  "entrypointSyntaxScripts": 248,
+  "protectedFiles": [
+    "abilities.js",
+    "character-rules.js",
+    "items.js",
+    "inventory.js",
+    "performance-monitor.js",
+    "enemy-definitions.js"
+  ],
+  "packageAllOriginsHUDInventory": true,
+  "performanceMonitorIdenticalFrames": 9,
+  "nativeBrowser": false,
+  "browserBlock": "Local browser access is unavailable for this chat",
+  "published": false,
+  "frontsSynced": false
+}

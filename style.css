@@ -168,43 +168,43 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 .character-art {
   aspect-ratio: 10 / 9;
   background: var(--character-sheet, url("assets/chaos-crawl-characters.png")) no-repeat;
-  background-size: 900% 500%;
+  background-size: 200% 100%;
   background-position: 0% 0%;
   pointer-events: none;
 }
 .character-art[data-appearance="human-adventurer"] {
-  background-image: url("assets/characters/explorer/human-adventurer.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-adventurer-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-guardian"] {
-  background-image: url("assets/characters/guardian-steel/human-guardian.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-guardian-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-elementalist"] {
-  background-image: url("assets/characters/elementalist-split/human-elementalist.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-elementalist-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-alchemist"] {
-  background-image: url("assets/characters/poisoner-dark/human-alchemist.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-alchemist-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-berserker"] {
-  background-image: url("assets/characters/berserker-wild/human-berserker.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-berserker-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-healer"] {
-  background-image: url("assets/characters/healer-hierophant/human-healer.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-healer-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 .character-art[data-appearance="human-blacksmith"] {
-  background-image: url("assets/characters/blacksmith-master/human-blacksmith.webp");
-  background-size: 900% 500%;
+  background-image: url("assets/characters/runtime-50/human-blacksmith-static.webp");
+  background-size: 200% 100%;
   background-position: 0% 0%;
 }
 #preview {
@@ -221,7 +221,7 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
   aspect-ratio: 10 / 9;
   transform: translateX(-50%);
 }
-#preview[data-appearance="human-adventurer"] { background-size: 900% 500%; }
+#preview[data-appearance="human-adventurer"] { background-size: 200% 100%; }
 .customize fieldset {
   position: absolute;
   min-width: 0;

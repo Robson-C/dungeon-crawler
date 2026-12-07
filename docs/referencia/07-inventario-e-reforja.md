@@ -1,3 +1,7 @@
+## Melhorias futuras — 07/12/2026
+
+Ativos: arrasto, restrição/troca de slots, tooltip, venda e reforja. Planejados: comparação com equipado, proteção contra venda/sacrifício, indicação de habilidade nova/repetida e botão Organizar cíclico categoria→nível→nome. Uma fila contínua, sem separadores ou lacunas entre categorias. [Regras e casos de borda](../planejamento/PROXIMOS_FLUXOS_20261207.md#3-inventário-comparação-proteção-e-organização). Não implementados; preservar item reservado/arrasto, Goblin e combate contínuo.
+
 # Inventário, venda e reforja
 
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.

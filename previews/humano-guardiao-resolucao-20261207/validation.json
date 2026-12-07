@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "drawings": 7800,
+  "weaponRegistrations": 2600,
+  "originalPixelComparisons": 104,
+  "lazyVariantLoad": true,
+  "lateResponseAndErrorRetry": true,
+  "keyboardAndPanel": true,
+  "nativeBrowser": false,
+  "limitation": "Renderer Canvas, simulated DOM; not native playback or download benchmark"
+}

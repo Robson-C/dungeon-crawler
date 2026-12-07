@@ -1,3 +1,7 @@
+## Cura: estado conferido em07/12/2026
+
+Ativa: cura imediata no ramo `skill.healing` de `abilities.js`, seguida apenas de efeito visual600ms. `catalog.js` marca sua evolução como Planejada. Plano conhecido: aos50Poder, além da cura, +50%regeneração natural de Vida por5s; reutilização renova sem acumular. Cura continua Potência, superando a categoria antiga do snapshot. Não há timer/buff dessa evolução naPrincipal atual. [Decisão, fonte e interações pendentes](../planejamento/PROXIMOS_FLUXOS_20261207.md#6-cura-evoluída--plano-confirmado-execução-pendente). As outras14evoluções estão ativas; nenhum código alterado nesta conferência.
+
 # Habilidades, categorias e evoluções
 
 > **Escala de distância — Frente2, F2-UNIDADE-MAPA-20261204:**1unidade=1célula do mapa56×56=16coordenadas internas. Alcances/raios/velocidades são apresentados nessa escala, sem mudar a geometria ou o combate. Frações exatas com vírgula decimal; valores técnicos explicitamente identificados continuam internos. Padronização local, pendente de integração na Principal.

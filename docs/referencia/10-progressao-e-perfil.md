@@ -1,3 +1,7 @@
+## Ranking e recordes — estado de07/12/2026
+
+`titles.js/createTitleProgress` guarda títulos e campos reservados; `finishRun` encerra e recompensa. Ainda não há ranking/histórico persistente de partidas. [Ranking, recordes e fim de partida](../planejamento/PROXIMOS_FLUXOS_20261207.md#1-ranking-recordes-e-fim-de-partida) aceitos como plano; âmbito local/online e critérios ainda a decidir. Regras10×10/Poder e perfil atual foram publicadas no conjunto06/12; resolução50%é posterior e local. Sem retomada de run criada.
+
 # Progressão, pontuação e persistência
 
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.
@@ -43,7 +47,7 @@ XP adicional no mesmo golpe/efeito pode abrir a distribuição e interromper a c
 
 Desbloquear todos os títulos de uma faixa esgota a recompensa dessa faixa; não avança nem sorteia uma faixa inferior automaticamente. Trocar a seleção de título muda memória do perfil, mas a gravação atual ocorre só ao concluir uma run. Falha de armazenamento não altera o cálculo da pontuação; não inventar um servidor de resultados ou salvar o personagem em localStorage.
 
-unlockedRaces/unlockedClasses são campos reservados sem portão de seleção; todas as origens disponíveis nesta cópia podem ser usadas desde já. Não existe retomada de run nem campo de recorde persistente no perfil atual. As 10 raças/classes da Principal e a revisão de seus títulos para Poder ainda não foram publicadas; o fluxo de pontuação/títulos tem base publicada.
+unlockedRaces/unlockedClasses são campos reservados sem portão de seleção; todas as origens disponíveis nesta cópia podem ser usadas desde já. Não existe retomada de run nem campo de recorde persistente no perfil atual. As 10 raças/classes e a revisão para Poder constam do conjunto publicado em06/12; as próximas alterações do perfil/ranking continuam planejadas.
 
 ## Fontes e cobertura disponível
 

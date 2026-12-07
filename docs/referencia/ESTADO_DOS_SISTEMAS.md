@@ -1,3 +1,7 @@
+> **07/12/2026 — estado vigente da resolução:** Principal local usa animações a 50% nas 100 combinações e estáticos em alta para criação/HUD/inventário. Experimento F7 retirado da página normal. [Entrega](../desempenho/resolucao-20261207/README.md). Testes Canvas/DOM aprovados; conferência nativa bloqueada. Não sincronizado às frentes nem publicado; avisos de redução apenas planejada abaixo são históricos.
+
+> **Estado específico conferido em 07/12/2026 — resolução dos personagens:** Principal local tem somente o experimento F7 Humano/Guardião 75%/50%. [Conversão geral das 100 combinações](../planejamento/RESOLUCAO_PERSONAGENS_20261207.md) está PLANEJADA, não implementada/publicada/sincronizada. Não há comprovação de entrega equivalente nas Frentes 2/3 consultadas. Estimativa de peso não é pacote final medido. Este aviso não altera os estados de outros sistemas.
+
 > **P-PUBLICACAO-SYNC-20261206 — PUBLICADO / DUAS CÓPIAS ATUALIZADAS:** Código consolidado publicado em origin/master no commit 359183c605eb00c64f9827bc3f0d7157084880ee. Três lotes de artes inativas e commit final enviados por avanço normal, com cada retorno conferido no remoto. Todas as fontes, mestras, animações, prévias, fixtures, ferramentas, testes, documentação e planejamento preservados no Git comum; semLFS, redução/exclusão de imagens ou reescrita. Frente2 recebeu a versão publicada, preservou branch/STATUS/REVISAO próprios e passou quatro verificações nesta cópia. Quatro verificações finais passaram naPrincipal; as11da integração e nove do balanceamento permanecem evidências anteriores da mesma versão funcional. Sem playtest nativo ou benchmark real. [Recibo e retomada](../publicacoes/20261206/README.md).
 
 > **P-INTEGRACAO-GOBLIN-MONITOR-20261206 — CONCLUÍDA LOCALMENTE:** Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e monitor opcional F8. Auditoria encontrou somente essas duas entregas; demais arquivos são documentação, ferramentas, testes e evidências correspondentes. Humano/Dragão, demais origens,25armas e balanceamento dos24inimigos preservados. Passaram 11 verificações:23.616desenhos com25armas,21.600poses de referência composta (91origens desta Principal+9da origem),63fontes/477células,1.406arquivos protegidos/326imports exatos/246scripts, monitor determinístico/on-off e seis regressões de HUD/inventário/Isca/Canvas/catálogo/curva. Canvas/DOM e pranchas; sem playtest nativo nem benchmark real. Origem intacta; integração unilateral, sem sincronização reversa, commit ou publicação. [Relatório](../integracoes/goblin-monitor-20261206/README.md).
@@ -58,54 +62,40 @@
 
 ATIVO significa carregado/usado na cópia indicada; não comprova equilíbrio ou ausência de bugs. CONCLUÍDO NA ORIGEM exige fechamento/evidência local; INTEGRADO significa que entrou na Principal por pedido explícito. PRÉVIA não habilita conteúdo; PLANEJADO não é implementação; RESERVADO é estrutura sem fluxo ativo. Mesmo HEAD não significa mesmo código, pois há alterações locais.
 
-## Matriz funcional
+## Matriz funcional vigente — conferida em 07/12/2026
 
-| Sistema ou entrega | Histórico GitHub em 6ecff3d | Versão consolidada atual | Origem / pendência |
-| --- | --- | --- | --- |
-| Menu/criação/controles por mouse | Base ativa | ATIVO | Arte humana integrada da Frente 3; regras atuais próprias |
-| Origens e atributos | 7×7, Intelecto e bônus anteriores | ATIVO: 10×10, Poder e 100 combinações | Frentes mantêm regras antigas; não sincronizadas de volta |
-| Vigor/Armadura, regen e Vontade | Fórmulas anteriores | ATIVO: Vigor/5, curva comum, recarga com piso 0,5 s | [02](02-atributos-e-recursos.md), [05](05-habilidades.md) |
-| Passivas raciais/classes, Fantasma/Monge/sobrevida | Forma anterior | ATIVAS conforme [04](04-racas-classes-e-titulos.md) | Artes próprias de três raças/três classes ainda ausentes |
-| Básico/elementos/resistências | Base ativa | ATIVO com passivas/tetos atuais | Inimigos continuam com ataques físicos, independentemente da arte |
-| Habilidades | 11, incluindo Orbes |15ATIVAS; cinco novas/evoluções e regras no [capítulo05](05-habilidades.md) | Catálogo/camadas da Frente2 agora integrados; mecânicas atuais preservadas |
-| Evoluções das dez habilidades do plano | Ausentes nesse commit | PARCIAL: nove ativas; Cura evoluída pendente. Separadamente, as cinco novas já têm evolução | Responsável/avanço no [STATUS](../../STATUS_FRENTE.md#responsabilidade--evoluções-das-habilidades); sem publicação |
-| Textos de evolução do catálogo | Ausentes nesse commit | INTEGRADOS: bloco comum, quinze entradas alinhadas ao código; Cura evoluída é a única marcada planejada | Frente2 fornece apresentação/textos; Principal preserva os dados atuais e as cinco novas. Texto não ativa mecânica |
-| Retirada de Orbes da oferta | Não aplicada | APLICADA na Principal: sem seleção, catálogo ou pool de habilidades de itens | Fontes e imagens legadas preservadas; não há migração de save de run |
-| Equipes/Controle Mental e acesso de testes | Ausentes | ATIVOS na Principal: aliado sem fogo amigo, IA entre criaturas e checkbox opcional na criação | Custos/recargas/slots fixos preservados; ícones novos provisórios, interface nativa não validada |
-| Itens/raridades/níveis/extras | 75 modelos, 25 armas | ATIVO, com Poder | Nenhum lote novo de itens nesta integração |
-| Inventário/venda/tooltip | Base ativa | ATIVO com acessório do Goblin | [07](07-inventario-e-reforja.md) |
-| Reforja do Ferreiro | Ausente | ATIVA | Não sincronizada nas frentes |
-| Drop/pouso/coleta/baús | Base ativa | ATIVO; Fantasma usa actorAlive | Correção local preservada; loot mantém suas regras |
-| Pool/inimigos | Cinco tipos ativos, faixa repetida em 9+ | ATIVO na Principal: 24 perfis completos, tabela 1–50, crescimento linear 12/6/2 sobre a base | Balanceamento06/12; cinco bases antigas preservadas,19 provisórios substituídos;51+ ainda usa pool legado; não sincronizado comFrente2 |
-| Chefe por andar | ATIVO | ATIVO: tipo dominante, Vida×2/tamanho×1,5, drop 1–3 | Pool integrado alimenta a mesma regra opcional |
-| IA/patrulha/reação/regen inimiga | Base ativa | ATIVA para os 24 tipos | Elementos/novas habilidades e equilíbrio ainda futuros |
-| Mundo/seed/navegação/escadas | ATIVO | ATIVO; geometria preservada | Pool altera composição, não mapa/contagem/retorno |
-| XP/nível/pontuação/títulos/perfil | Base ativa | ATIVO com Poder e regras atuais | Desbloqueios de origens e recorde persistente ainda reservados/planejados |
-| Segundo plano/inventário contínuo | Regra anterior | ATIVO: somente distribuição de nível pausa run viva | Relógio atual preservado; frentes não sincronizadas |
-| Catálogo de inimigos | Cinco tipos em quatro famílias | INTEGRADO: seis famílias/24tipos consultáveis |4Mortos-vivos,5Slimes,3Monstros,4Fantasmas,5Constructos,3Naturais;20retratos dedicados e4anteriores, nomes/metadados alinhados |
-| Nomes dos Mortos-vivos | Nomes antigos | INTEGRADO: Decapitado/Errante/Saqueador/Legionário | IDs/caminhos técnicos preservados |
-| Equilíbrio/continuidade acima de 50 | Não comprovado | PENDENTE | Pool funcional não equivale à curva final; [direção](../../BALANCEAMENTO_ATE_50_E_INFINITO.md) |
+Base local: master `2fd9537` mais otimização de resolução não publicada. A última publicação registrada é o código `359183c` e recibo `2fd9537` de06/12; não houve nova consulta remota nesta revisão. Produção hospedada da otimização não validada. [Matriz anterior arquivada](historico/ESTADO_ANTES_REVISAO_20261207.md); avisos datados anteriores são história.
 
-## Matriz de arte
-
-| Entrega | Estado na Principal | Origem / limite |
+| Sistema | Principal local | Publicação / frentes / próximo passo |
 | --- | --- | --- |
-| Humano/Aventureiro — Explorador | INTEGRADO, ativo | Frente 3; corpo/seleção/inventário/retrato/25 armas |
-| Humano/Guardião — Aço pesado | INTEGRADO, ativo | Frente 3; oito fases laterais corrigidas junto do Aventureiro |
-| Humano/Elementalista — B Casaco dividido | INTEGRADO, ativo | Frente 3 |
-| Humano/Alquimista — C preto/vinho | INTEGRADO, ativo | Frente 3 |
-| Humano/Berserker — A Selvagem | INTEGRADO, ativo | Frente 3 |
-| Humano/Curandeiro — Hierofante | INTEGRADO, ativo | Frente 3; A da segunda rodada, concluído após a primeira fotografia |
-| Humano/Ferreiro — Mestre ferreiro C | INTEGRADO, ativo04/12 | Frente3;25armas, oito direções e oito fases laterais; regras da reforja preservadas |
-| Humano/Estudioso, Monge e Acumulador | INTEGRADOS, ativos04/12 | Módulos completos da Frente3, ligados a mundo/seleção/inventário/HUD; demais raças preservam roupa substituta |
-| Goblin/Aventureiro — B Esguio/Ostentador | INTEGRADO, ativo04/12 | Frente3; demais nove roupas Goblin somente estáticas na origem, sem ativação artificial |
-| Robô/Anomalia/Boneco de Neve | Aparência humana substituta | Usa a roupa humana concluída da classe; isso não cria identidade visual própria dessas raças |
-| Inimigos dos seis grupos, inclusive Naturais | 24 atlas/metadados ativos | Frente 2 ligou artes antes restritas às prévias; nenhuma geração nova nesta integração |
-| Vinte ilustrações dedicadas do catálogo | INTEGRADAS, catálogo24tipos | Fontes/proveniência da Frente2 e quatro artes anteriores preservadas; nenhum equilíbrio numérico novo |
+| Menu, criação, mouse e combate | Ativos | Base publicada06/12; nova tela de carregamento planejada |
+| Raças/classes/atributos/passivas | 10×10, Poder, Vigor/5, Fantasma/Monge/sobrevida e regras atuais ativos | Código consolidado publicado06/12; outras frentes deste host conservam base6ecff3d e mudanças próprias |
+| Habilidades | 15ativas,14evoluções; Orbes fora da oferta | Base publicada; Cura evoluída ainda planejada: regen natural+50%/5s aos50Poder |
+| Controle Mental/equipes/Isca | Ativos; aliados ignorados por dano hostil do herói | Publicados no conjunto06/12; regras não alteradas pela otimização |
+| Equipamentos/loot/reforja | 75modelos/25armas, extras, venda, reforja, coleta e baús ativos | Comparação/proteção/ordenação cíclica/indicação de habilidades planejadas |
+| Inimigos/chefes | 24perfis, crescimento12/6/2; chefes opcionais ativos | Publicados06/12; calibrar antes de conteúdo novo |
+| Pool | 24tipos em1–50; cinco legados após50 | Continuidade postergada pelo usuário até após balanceamento |
+| Mundo e relógio | Seed, escadas e simulação em segundo plano; única pausa deliberada na distribuição de nível | Preservados; fila de download futura não pausa combate |
+| XP, pontuação e perfil | XP/nível/resultado/títulos ativos; perfil persiste títulos e campos reservados | Ranking, recordes e histórico ainda planejados; local/online a definir |
+| Catálogo | Itens/habilidades/24inimigos, crescimento12/6/2 e textos atuais | Integrado e publicado no conjunto06/12; texto de Cura não ativa sua evolução |
+| Resolução dos personagens | 100combinações,200atlas50%, estáticos em alta | Apenas Principal local; pacote157,41MiB testado emCanvas/DOM, sem publicação/sync |
+| Carregamento/offline | Inicialização de todas as combinações; pacote local completo disponível | Fila automática30s e cache offline web planejados; cache comum sem garantia |
+| Desempenho | F8 ativo; terreno já possui cache, minimapa ainda redesenha fundo | Cache de minimapa/retrato e agrupamento de scripts planejados; medir ganho |
+| Áudio | Ausente nos módulos principais consultados | Planejado após balanceamento e antes de novos inimigos |
 
-Novos sprites humanos também atendem os fallbacks resolvidos para esses humanos; isso não cria aparência própria das novas raças. Retratos são independentes da arte em combate. Curandeiro já não está aguardando escolha: o fechamento do Hierofante supera a fotografia anterior.
+## Arte vigente — 07/12/2026
 
-## Integração, fontes e limites
+As100combinações têm atlas próprios; não há roupa humana substituta pendente para Robô/Anomalia/Boneco de Neve nem nove roupas Goblin aguardando animação nesta Principal. Artes completas foram consolidadas/publicadas06/12; resolução50%é alteração local de07/12. As24artes de inimigos e catálogo estão integradas. Ícones definitivos das cinco habilidades novas continuam futuros. [Entrega de resolução](../desempenho/resolucao-20261207/README.md).
+
+## Planos e decisões futuras
+
+Fonte única: [próximos fluxos07/12](../planejamento/PROXIMOS_FLUXOS_20261207.md). Consultar para ranking, download automático após30s, inventário, otimizações, sons/conteúdo e Cura. Nenhum desses novos fluxos foi implementado por esta revisão documental.
+
+## Localização das frentes
+
+Principal: `chaos-principal/dungeon-crawler`, master2fd9537 e alterações locais descritas acima. Frente2: `dc50/dungeon-crawler`, Frente3: `329d/dungeon-crawler`, ambas6ecff3d e alterações próprias, registros consultados04/12. Entregas anteriores integradas no fim de semana não tornam essas cópias locais sincronizadas. Estado de outro computador não foi consultado. Esta tarefa não modifica nem aciona as outras frentes.
+
+## Histórico da integração de 03/12 — fontes e limites
 
 Quatro conflitos combinados por confirmação explícita do usuário: documentos do pool, carregamento do harness, seleção da aparência e regressão do retrato. Preservados characterAppearance e regras dez por dez, reforja, relógio, recursos e baús. Campo provisório Intelecto migrou para Poder. Testes de origem foram conciliados com as regras atuais, mantendo suas evidências históricas. Nenhum plano novo de habilidade foi executado.
 
