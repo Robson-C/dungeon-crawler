@@ -1,6 +1,8 @@
+> **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
+
 # Personagens a 50% — aplicação de 07/12/2026
 
-Responsável: Principal. Autorização: “aplique o planejamento”. Base: master 2fd9537 mais experimento/plano locais. Em validação local; sem integração das frentes ou publicação.
+Responsável: Principal. Autorização: “aplique o planejamento”. Base: master 2fd9537 mais experimento/plano locais. Validação local concluída; publicado em e5382df. Frentes conferidas sem nova entrega, sem sincronização reversa.
 
 ## Organização
 

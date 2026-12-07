@@ -3631,3 +3631,10 @@ Usuario pediu subir as mudancas e documentacao. Remoto master conferido2fd9537, 
 
 
 P-PUBLICACAO-20261207: validacoes finais passaram:200fontes/derivados,257400casos geometria,200quadros estaticos exatos,100combinacoes no pacote sem originais,9quadros monitor,248scripts sintaxe e diff-check. Candidata completa pronta para commit/push normal; limites nativos preservados. Recibo docs/publicacoes/20261207.
+
+
+## P-PUBLICACAO-20261207 — envio confirmado
+
+> **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
+
+Conteúdo completo: 471 arquivos; commit e5382df. Testes finais e limites em docs/publicacoes/20261207/README.md e validacao.json. Originais preservados, backups seletivos privados mantidos. Sem nova entrega das frentes, sem edição das origens. Registro documental posterior mantém runtime intacto; próximo passo seguro é playtest e seleção de nova etapa planejada.

@@ -1,6 +1,8 @@
-## P-PUBLICACAO-20261207 — EM VALIDAÇÃO / Principal
+## P-PUBLICACAO-20261207 — PUBLICADO / Principal
 
-Pedido explícito autoriza conferir frentes, validar, commit e push master. Conferidas Frentes2/3 destePC: registros04/12 iguais aos snapshots publicados; entregas finais já integradas, diferenças são bases antigas e histórico. Publicação inclui resolução50%, ferramentas/evidências e documentação/planos07/12. Sem sincronização reversa. Próximo: testes finais e envio, sem forcepush.
+> **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
+
+[Recibo e validações](docs/publicacoes/20261207/README.md). Reserva encerrada. Backup seletivo preservado; reversão funcional por novo commit, sem apagar originais ou reescrever histórico. Próximo passo: playtest do usuário e escopo próprio para os planos futuros.
 
 ## P-DOC-FLUXOS-20261207 — DOCUMENTAÇÃO CONCLUÍDA / Principal
 

@@ -1,4 +1,6 @@
-> **07/12/2026 — estado vigente da resolução:** Principal local usa animações a 50% nas 100 combinações e estáticos em alta para criação/HUD/inventário. Experimento F7 retirado da página normal. [Entrega](../desempenho/resolucao-20261207/README.md). Testes Canvas/DOM aprovados; conferência nativa bloqueada. Não sincronizado às frentes nem publicado; avisos de redução apenas planejada abaixo são históricos.
+> **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
+
+> **07/12/2026 — estado vigente da resolução:** Principal local usa animações a 50% nas 100 combinações e estáticos em alta para criação/HUD/inventário. Experimento F7 retirado da página normal. [Entrega](../desempenho/resolucao-20261207/README.md). Testes Canvas/DOM aprovados; conferência nativa bloqueada. Publicado no GitHub em e5382df, sem sincronização reversa às frentes; avisos de redução apenas planejada abaixo são históricos.
 
 > **Estado específico conferido em 07/12/2026 — resolução dos personagens:** Principal local tem somente o experimento F7 Humano/Guardião 75%/50%. [Conversão geral das 100 combinações](../planejamento/RESOLUCAO_PERSONAGENS_20261207.md) está PLANEJADA, não implementada/publicada/sincronizada. Não há comprovação de entrega equivalente nas Frentes 2/3 consultadas. Estimativa de peso não é pacote final medido. Este aviso não altera os estados de outros sistemas.
 
@@ -64,7 +66,7 @@ ATIVO significa carregado/usado na cópia indicada; não comprova equilíbrio ou
 
 ## Matriz funcional vigente — conferida em 07/12/2026
 
-Base local: master `2fd9537` mais otimização de resolução não publicada. A última publicação registrada é o código `359183c` e recibo `2fd9537` de06/12; não houve nova consulta remota nesta revisão. Produção hospedada da otimização não validada. [Matriz anterior arquivada](historico/ESTADO_ANTES_REVISAO_20261207.md); avisos datados anteriores são história.
+Base publicada: `e5382df1c27bd08d76e5c198ee1a7444358982ae`, confirmada em origin/master em 07/12 após push normal. Otimização de resolução e documentação incluídas. Produção hospedada não validada. [Matriz anterior arquivada](historico/ESTADO_ANTES_REVISAO_20261207.md); avisos datados anteriores são história.
 
 | Sistema | Principal local | Publicação / frentes / próximo passo |
 | --- | --- | --- |
@@ -78,14 +80,14 @@ Base local: master `2fd9537` mais otimização de resolução não publicada. A 
 | Mundo e relógio | Seed, escadas e simulação em segundo plano; única pausa deliberada na distribuição de nível | Preservados; fila de download futura não pausa combate |
 | XP, pontuação e perfil | XP/nível/resultado/títulos ativos; perfil persiste títulos e campos reservados | Ranking, recordes e histórico ainda planejados; local/online a definir |
 | Catálogo | Itens/habilidades/24inimigos, crescimento12/6/2 e textos atuais | Integrado e publicado no conjunto06/12; texto de Cura não ativa sua evolução |
-| Resolução dos personagens | 100combinações,200atlas50%, estáticos em alta | Apenas Principal local; pacote157,41MiB testado emCanvas/DOM, sem publicação/sync |
+| Resolução dos personagens | 100combinações,200atlas50%, estáticos em alta | Publicado em e5382df; pacote157,41MiB testado emCanvas/DOM; sem sincronização reversa |
 | Carregamento/offline | Inicialização de todas as combinações; pacote local completo disponível | Fila automática30s e cache offline web planejados; cache comum sem garantia |
 | Desempenho | F8 ativo; terreno já possui cache, minimapa ainda redesenha fundo | Cache de minimapa/retrato e agrupamento de scripts planejados; medir ganho |
 | Áudio | Ausente nos módulos principais consultados | Planejado após balanceamento e antes de novos inimigos |
 
 ## Arte vigente — 07/12/2026
 
-As100combinações têm atlas próprios; não há roupa humana substituta pendente para Robô/Anomalia/Boneco de Neve nem nove roupas Goblin aguardando animação nesta Principal. Artes completas foram consolidadas/publicadas06/12; resolução50%é alteração local de07/12. As24artes de inimigos e catálogo estão integradas. Ícones definitivos das cinco habilidades novas continuam futuros. [Entrega de resolução](../desempenho/resolucao-20261207/README.md).
+As100combinações têm atlas próprios; não há roupa humana substituta pendente para Robô/Anomalia/Boneco de Neve nem nove roupas Goblin aguardando animação nesta Principal. Artes completas foram consolidadas/publicadas06/12; resolução50%é alteração publicada em07/12. As24artes de inimigos e catálogo estão integradas. Ícones definitivos das cinco habilidades novas continuam futuros. [Entrega de resolução](../desempenho/resolucao-20261207/README.md).
 
 ## Planos e decisões futuras
 

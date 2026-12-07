@@ -1,3 +1,5 @@
+> **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
+
 ## Decisões vigentes de próximos fluxos — 07/12/2026
 
 [Plano canônico](docs/planejamento/PROXIMOS_FLUXOS_20261207.md): ranking/recordes, carregamento do escolhido e fila automática lenta após30s, comparação/proteção/organização cíclica categoria→nível→nome, indicação de habilidades, otimizações de minimapa/retrato/scripts. Ordem definida: balanceamento→sons→novos inimigos/conteúdo. Cura evoluída+50%regen natural/5s aos50Poder é planejada, não ativa. [Estado real](docs/referencia/ESTADO_DOS_SISTEMAS.md). Este pedido autoriza documentação, não implementação dos novos fluxos nem envio às frentes. Históricos abaixo não sobrepõem essas decisões.
