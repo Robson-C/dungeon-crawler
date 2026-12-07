@@ -1,0 +1,20 @@
+{
+  "job": "healer",
+  "passed": true,
+  "draws": 2624,
+  "weapons": 25,
+  "directions": 8,
+  "runFrames": 8,
+  "consumers": [
+    "selection",
+    "world",
+    "inventory",
+    "HUD",
+    "decoy shared renderer"
+  ],
+  "stats": [
+    9,
+    8
+  ],
+  "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+}

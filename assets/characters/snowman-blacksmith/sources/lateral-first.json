@@ -1,0 +1,12 @@
+{
+  "job": "blacksmith",
+  "key": "lateral-first",
+  "localSource": "sources/lateral-first.png",
+  "refs": [
+    "assets/characters/snowman-blacksmith/identity.png",
+    "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+  ],
+  "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /blacksmith. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Brass protective forge goggles perched on the round snow forehead, TWO tiny charcoal soot flecks at one snowy temple; no melted face, still coal eyes/dotted mouth. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare snow forearms. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-18fb2035-29f2-4d3c-a5b5-3d63b83edf67.png",
+  "sha256": "dc51919c933481b4e7df1749eacc0c51ddcd3c6a8533e1febc308598a0e39814"
+}

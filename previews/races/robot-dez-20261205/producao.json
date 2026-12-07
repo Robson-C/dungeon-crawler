@@ -1,0 +1,701 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "date": "2026-12-05",
+  "race": "robot",
+  "identity": "previews/races/robot-20261205/a-automato.png",
+  "authorization": "User chose a after confirmed scope; execute all ten complete classes without further per-lot gates",
+  "base": "P-SINCRONIZACAO-20261205 plus local Snowman completed; do not replace with bare HEAD",
+  "jobs": [
+    {
+      "id": "adventurer",
+      "name": "Aventureiro",
+      "personality": "Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression.",
+      "costume": "Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /adventurer. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Approved A EXACT: rounded steel head, small circular turquoise lens eyes, soft raised brass eyebrow ridge, restrained stepped mouth seam, circular brass ear hinge, curious approachable expression. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [],
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          12,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "east",
+          "file": "sources/east.png",
+          "sha256": "f91ca8f6ce866ee4fe19b0aeebefe7eb15eac996eb104911d6f92b5aaea1c2e7"
+        },
+        {
+          "key": "lateral-first",
+          "file": "sources/lateral-first.png",
+          "sha256": "fbeefb10b5446c07bdd825f3c1d7a09de7fa33e3e68387ea4966619d1f2b8779"
+        },
+        {
+          "key": "lateral-opposite",
+          "file": "sources/lateral-opposite.png",
+          "sha256": "d8750042c840b5b1d00ac1bbc3e4b493279b5ef23c833d7ff804e1c1d6465e5d"
+        },
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa"
+        },
+        {
+          "key": "north",
+          "file": "sources/north.png",
+          "sha256": "3bf369d7b742c121615838e0c9cc66cc24e44a59c1f42c7c9dcca819fe4fae8e"
+        },
+        {
+          "key": "northeast",
+          "file": "sources/northeast.png",
+          "sha256": "de021b5b52e38181743e40c1e7aadf03b03e9da30d68a772d9a5a4ee165007b1"
+        },
+        {
+          "key": "south",
+          "file": "sources/south.png",
+          "sha256": "997623242544f5e2821b97bdf0f0d25d1d6fc6d211281b26264d366835c1b920"
+        },
+        {
+          "key": "southeast",
+          "file": "sources/southeast.png",
+          "sha256": "3e1270975bae0651473f38730dc57c349f581f7406ebe8aceb36162bc7c2b187"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+        "inspected": true,
+        "reason": "Exact user-approved A Autômato, not regenerated"
+      }
+    },
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "personality": "A small additional riveted brass brow guard following the existing rounded brow, protective but still curious round turquoise eyes. Keep rounded A face, no new helmet hiding it.",
+      "costume": "Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-guardian.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /guardian. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: A small additional riveted brass brow guard following the existing rounded brow, protective but still curious round turquoise eyes. Keep rounded A face, no new helmet hiding it. COSTUME EXACT: Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "south",
+        "north",
+        "southeast",
+        "northeast",
+        "lateral-opposite"
+      ],
+      "validation": {
+        "job": "guardian",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          13
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "a528816c4aa81fe46bc8ccf018fb9d4fbde34e0b783257318d75a4413f951352"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "a528816c4aa81fe46bc8ccf018fb9d4fbde34e0b783257318d75a4413f951352",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "personality": "ONE small circular turquoise crystal inset into the existing brass forehead strip and a few shallow arc etchings around the collar; no aura. Same circular eyes and rounded A head.",
+      "costume": "Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-elementalist.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /elementalist. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: ONE small circular turquoise crystal inset into the existing brass forehead strip and a few shallow arc etchings around the collar; no aura. Same circular eyes and rounded A head. COSTUME EXACT: Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [],
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "east",
+          "file": "sources/east.png",
+          "sha256": "7b3efcc732d7b33edbd077b779766176a555114f3f45af5266c6f45c0c043ab8"
+        },
+        {
+          "key": "lateral-first",
+          "file": "sources/lateral-first.png",
+          "sha256": "067501112856ec02d67beeadcfcddbc2dc52dcae17afef7cbb090e7eb2a8cce0"
+        },
+        {
+          "key": "lateral-opposite",
+          "file": "sources/lateral-opposite.png",
+          "sha256": "b4c90295a4b4cf2771c3c464c59d447315e2338fbcc66fffa2febc8341166d19"
+        },
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "2e08f776d59054eb5e1fb0d2d38a479d029ffc6463e44b37ac81b2eb5123832d"
+        },
+        {
+          "key": "north",
+          "file": "sources/north.png",
+          "sha256": "813c0b4203de4e398f1948c368b075bdadbb2aa9d06b0c33d31e6725761070ed"
+        },
+        {
+          "key": "northeast",
+          "file": "sources/northeast.png",
+          "sha256": "94e8d48d91687b30051708a84107350c0760a53c78b1f4b4bb3641ce204ddf2c"
+        },
+        {
+          "key": "south",
+          "file": "sources/south.png",
+          "sha256": "3d5f4d4f2674b1124be8b4fe79d8ac788fde5a3c5c46ab505be25a0cab8f00e2"
+        },
+        {
+          "key": "southeast",
+          "file": "sources/southeast.png",
+          "sha256": "3f1906a6edc543ee3d85023737c81f113d7fc1e5e65310661adf47198865161c"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "2e08f776d59054eb5e1fb0d2d38a479d029ffc6463e44b37ac81b2eb5123832d",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "personality": "Two small mismatched green and amber alchemy goggles perched ABOVE the original round turquoise eyes on the forehead, same rounded A face and ear hinge.",
+      "costume": "Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-alchemist.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /alchemist. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Two small mismatched green and amber alchemy goggles perched ABOVE the original round turquoise eyes on the forehead, same rounded A face and ear hinge. COSTUME EXACT: Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [],
+      "validation": {
+        "job": "alchemist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "east",
+          "file": "sources/east.png",
+          "sha256": "e86040008723287d33ed032f101d27f1ba9e38b9beec8c808c1c30beae95229d"
+        },
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "2089ed1e35c59c67904cc57d6370831141825797273e1117133e17bf20b13994"
+        },
+        {
+          "key": "north",
+          "file": "sources/north.png",
+          "sha256": "2f596c79bf53e5d68c6c34797f8a622d53d2940f006952976bc25a32da31d20f"
+        },
+        {
+          "key": "southeast",
+          "file": "sources/southeast.png",
+          "sha256": "5dc18ec1de5914f3a87fdc472383ec71b4fae83300faa18f685fc85c664e2b57"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "2089ed1e35c59c67904cc57d6370831141825797273e1117133e17bf20b13994",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "personality": "The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster.",
+      "costume": "Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-berserker.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /berserker. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: The existing brass brow slightly tilted into determined expression and ONE shallow dark scar/gouge near a temple, still rounded A automaton and turquoise eyes, no horn/red-eye monster. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are segmented aged steel plates with subdued brass joints and small rivets, never snow/flesh/human muscles.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "northeast",
+        "lateral-first",
+        "lateral-opposite"
+      ],
+      "validation": {
+        "job": "berserker",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          13,
+          8
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "1b8cd4faf99e9b3f6aa4eb85fdfe435af834902872b481db13142dd00bb179a1"
+        }
+      ],
+      "identity": {
+        "source": "master-corrected.png",
+        "sha256": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5",
+        "inspected": true,
+        "accepted": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "personality": "Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged.",
+      "costume": "Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-healer.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /healer. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Gentle slightly arched brass brow and ONE small gold sun-shaped brooch on the cream mantle, rounded A face and turquoise eyes unchanged. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "south"
+      ],
+      "validation": {
+        "job": "healer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "personality": "Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity.",
+      "costume": "Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-blacksmith.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /blacksmith. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Small protective forge goggles perched above the original eyes and TWO subtle soot smudges at a steel temple, not a new head; same rounded A identity. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare mechanical forearms.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "south"
+      ],
+      "validation": {
+        "job": "blacksmith",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          11,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "personality": "ONE small hinged brass magnifying monocle over a round turquoise eye, attached near the existing ear hinge, thoughtful expression, same rounded A head.",
+      "costume": "Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-scholar.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /scholar. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: ONE small hinged brass magnifying monocle over a round turquoise eye, attached near the existing ear hinge, thoughtful expression, same rounded A head. COSTUME EXACT: Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "lateral-opposite"
+      ],
+      "validation": {
+        "job": "scholar",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "b83fd49d9a2e10615b73a4297f94ea63c191a2c6795a9b4666951c24567b6895"
+        },
+        {
+          "key": "north",
+          "file": "sources/north.png",
+          "sha256": "37f4076dd3e18bb2b5f68c6cee96f154bc02a1e64781711427679682cd774c9c"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "b83fd49d9a2e10615b73a4297f94ea63c191a2c6795a9b4666951c24567b6895",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "personality": "Calm relaxed brass brow and ONE loop of five small dark wooden prayer beads around left wrist, turquoise eyes modestly lit and rounded A head unchanged.",
+      "costume": "Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers and neck mechanical.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-monk.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /monk. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: Calm relaxed brass brow and ONE loop of five small dark wooden prayer beads around left wrist, turquoise eyes modestly lit and rounded A head unchanged. COSTUME EXACT: Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers and neck mechanical.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [],
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "east",
+          "file": "sources/east.png",
+          "sha256": "8d0440fc9ef505599a68a6f23aa4dba63fad25425f78839056fc837953b619ea"
+        },
+        {
+          "key": "lateral-first",
+          "file": "sources/lateral-first.png",
+          "sha256": "85e73400935e2daa19fa8657db42ca4fb34874b71dab636af63c87c26bed9907"
+        },
+        {
+          "key": "lateral-opposite",
+          "file": "sources/lateral-opposite.png",
+          "sha256": "012e42cbb03fbc4e3c0ab171ea3f61b5af312b7b4f85790a10a584d3136060a6"
+        },
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "5667eaf1a51fc9973e365c27e20c4a90d155598c7e738aba1f992c4c4173b72b"
+        },
+        {
+          "key": "north",
+          "file": "sources/north.png",
+          "sha256": "cc9932d806cadb65a95a3e531f622c35d8bfe40b7e69c4490290f336cc1345bd"
+        },
+        {
+          "key": "northeast",
+          "file": "sources/northeast.png",
+          "sha256": "a68b8b356fd4fbd098469c6d5d4fbc160e1caf2f32e20a20ca02333a9da900a0"
+        },
+        {
+          "key": "south",
+          "file": "sources/south.png",
+          "sha256": "7618dc014dc4e3060e31c863678b1014783a2b2142efd5dc4732ce37fc6ac986"
+        },
+        {
+          "key": "southeast",
+          "file": "sources/southeast.png",
+          "sha256": "7e669c253ee4bf2efc99a41874162b400e3f758e0f6552c717974b63f50e315b"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "5667eaf1a51fc9973e365c27e20c4a90d155598c7e738aba1f992c4c4173b72b",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "personality": "TWO small mismatched brass coin pendants at neck over the reference collector outfit, slight curious raised brass brow, same rounded A head/round turquoise eyes/ear hinge.",
+      "costume": "Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-accumulator.png",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl ROBOT A AUTOMATON /accumulator. Image1 is the USER-APPROVED A robot, preserve exact rounded aged-steel head, small CIRCULAR turquoise eyes, raised brass brow, stepped restrained mouth seam, round brass side hinge, riveted steel/brass neck and hands. Not a human in helmet; no skin/hair/face exposed, no bones/snow. Image2 is ONLY approved CLASS COSTUME/colors/materials, ignore its human anatomy, hair, face and accessories not part of outfit. Dress Image1 robot in Image2 costume; preserve class clothing silhouette, do not add Adventurer cloak if not reference. Balanced hand-painted2D fantasy finish matching Image1, moderately cartoon/real, no photo/3D/pixel/vector. One full-body neutral three-quarter front facing RIGHT, both arms lowered, empty closed RIGHT fist ready for separately drawn weapon, both hands visible. Complete head/boots/cape with8%clear transparent margin. TRUE ALPHA, no scenery/floor/shadow/aura/mist/electric sparks/text/grid/extra figures. No weapon/shield/held tool/spell; secured belt tools from outfit allowed. Mechanical steel fingers/neck where uncovered. CLASS DETAIL: TWO small mismatched brass coin pendants at neck over the reference collector outfit, slight curious raised brass brow, same rounded A head/round turquoise eyes/ear hinge. COSTUME EXACT: Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "missingSources": [
+        "south",
+        "north",
+        "northeast",
+        "lateral-first",
+        "lateral-opposite"
+      ],
+      "validation": {
+        "job": "accumulator",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          9,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "masterState": "frozen-inspected",
+      "receipts": [
+        {
+          "key": "master",
+          "file": "master.png",
+          "sha256": "61ffe05fce2a17684bbdeae1972a5cf1d14e0b1f3217b7fafe6ca7f263a320b6"
+        }
+      ],
+      "identity": {
+        "source": "master.png",
+        "sha256": "61ffe05fce2a17684bbdeae1972a5cf1d14e0b1f3217b7fafe6ca7f263a320b6",
+        "inspected": true,
+        "reason": "A rounded steel/brass face, circular turquoise eyes, class clothes and individual detail visually inspected before animation"
+      }
+    }
+  ],
+  "state": "all-ten-active-local-validated",
+  "blocker": {
+    "active": false,
+    "previousCode": "usage_limit_reached",
+    "resolution": "User changed account; all missing sources received, inspected and applied"
+  },
+  "latestProgress": {
+    "stage": "resumed-generating-missing-sources",
+    "chosenIdentity": "A Autômato",
+    "correctedBerserkerIdentity": true,
+    "principalReservation": "vampire B Predador; Demon finished in Principal only",
+    "note": "Do not run partial-progress script while pending generation callbacks are active; use filesystem for availability."
+  }
+}

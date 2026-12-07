@@ -1,0 +1,119 @@
+{
+  "state": "incomplete-image-generation-limit",
+  "identities": [
+    {
+      "job": "guardian",
+      "sha256": "e5ae103b2bdec7e3fe0be5489c2d2703d4247b2126787ed5990e40c344f31b09",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "elementalist",
+      "sha256": "12924ec721aaa3c3332e3816aba5d1f9ce897503787ecef0fadc2de47b96bf74",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "alchemist",
+      "sha256": "23c6dd813d2adb9759eb3829d1593dc7c55f4401826fc8d8cdf468d496f9fa25",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "berserker",
+      "sha256": "664eb34743038c9c7b1a24c839bbab5357b333df6ebbcab823bcff1c2c860a7e",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "healer",
+      "sha256": "12cdf2e20d71f397f51b0372ef847cf14808fb145338e61d0d1a4d47a9a9835f",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "blacksmith",
+      "sha256": "eece0eebda65376c0cda9a837950839e9fbd3d66a51f0710e2737c9a0e6e507b",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "scholar",
+      "sha256": "612e22bc38f61040920ae8ffbf7ad457f9f7e5e45c7b9239ac565c2e48bc7b6a",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "monk",
+      "sha256": "8b298c9a8e268194bb30b441d5a19d86af9b33ef897e844d951069f753af0ded",
+      "sourceAlpha": true,
+      "margins": true
+    },
+    {
+      "job": "accumulator",
+      "sha256": "368a3b941c14436f1f4beee429232d57d03839342c09d019eeb26a5b91b57c25",
+      "sourceAlpha": true,
+      "margins": true
+    }
+  ],
+  "receivedAnimationSources": [
+    {
+      "job": "guardian",
+      "key": "east",
+      "sha256": "63980ed3d49381d191477c2460abc4385681af91c3022854b386f76f7cd396a0"
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "sha256": "572b14696fea6c0730da9fc43d357fa250b6d4e945e0bd4786f2a7dcaff11568"
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "sha256": "9d83130fbb74accbf3aea8adcf818315fa110cea2bc95565db63b2484da5dfb4"
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "sha256": "feed2df19110ea282926df918803f2b72c9e024906dc248d8579455281f6458b"
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "sha256": "c63af741fdb9b0f09652d3f433cbcc6c1eee3e52d6ff4902f75f384b545e4486"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "sha256": "61d1de06cf8216376a1b895c5bc366d0e0e9c274c083c8179d63643ecb825783"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "sha256": "612c1dd0a6ef431f4709c90eb8d6101c97131a06846831e7170e3549c366822f"
+    },
+    {
+      "job": "elementalist",
+      "key": "east",
+      "sha256": "2e6013783a1079eb2b81cc95abd78269f2ed094bfc45be22903b79b68b8d21a7"
+    },
+    {
+      "job": "elementalist",
+      "key": "south",
+      "sha256": "9fd8498619ea3978546a30f42efe1d833fc819896541ae1279c262f4d3f0f158"
+    }
+  ],
+  "missingAnimationSources": 54,
+  "preservedActiveFiles": 134,
+  "preservedOriginsFixture": 91,
+  "runtimeApplied": false,
+  "integratedInPrincipal": false,
+  "nativeBrowser": false,
+  "blocker": {
+    "active": true,
+    "code": "HTTP429 usage_limit_reached",
+    "resetEpoch": 1796600588,
+    "resetBrasilia": "06/12/2026, 20:43:08",
+    "note": "No further image calls or CLI/API fallback; resume only missing files after availability"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "mode": "in-memory integration simulation only; real runtime files not written",
+  "newAndExistingHumanProfile": true,
+  "idempotentImports": true,
+  "newJsParses": true,
+  "realFilesUnchanged": true
+}

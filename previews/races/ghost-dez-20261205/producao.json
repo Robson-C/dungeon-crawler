@@ -1,0 +1,481 @@
+{
+  "task": "F2-FANTASMA-DEZ-20261205",
+  "race": "ghost",
+  "identity": "previews/races/ghost-20261205/v2/b-marcado.png",
+  "base": "Effective synchronized05/12 plus local completed Snowman/Robot; not HEAD alone",
+  "authorization": "User chose B after confirmed all-ten workflow; no per-class approvals required",
+  "opacity": {
+    "body": 0.7,
+    "clothing": 0.7,
+    "sourceAlphaUnmodified": true,
+    "selection": "style.css #preview ghost selector",
+    "world": "ghost renderer multiplies caller alpha; weapon independent",
+    "decoy": 0.35
+  },
+  "state": "all-ten-active-local-validated",
+  "jobs": [
+    {
+      "id": "adventurer",
+      "name": "Aventureiro",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "costume": "Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "personality": "Exact chosen B: worn face with faint fracture lines on temple and cheek, swept-back spectral hair, focused luminous eyes, firmly set mouth and weathered but unyielding stance.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /adventurer. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Exact chosen B: worn face with faint fracture lines on temple and cheek, swept-back spectral hair, focused luminous eyes, firmly set mouth and weathered but unyielding stance. EXACT CLASS COSTUME: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "011b6f9f6c46041fa2bf7731add3932ded396bbd39a9b35b090ba881e8cee2c7",
+        "inspected": true,
+        "accepted": true,
+        "reason": "Exact user-chosen B, not regenerated"
+      }
+    },
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "reference": "previews/races/goblin-classes-20261204/references/human-guardian.png",
+      "costume": "Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "personality": "Same B face, a single repaired crack across the spectral shoulder plate and narrow ice-cyan seam at its edge; protective resolute expression, no helmet hiding face.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /guardian. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, a single repaired crack across the spectral shoulder plate and narrow ice-cyan seam at its edge; protective resolute expression, no helmet hiding face. EXACT CLASS COSTUME: Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "guardian",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          13
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "ecb9ae4cf3befb979f5e3c64967bac51d6bb9981660afe639a65534d01c2f265",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "reference": "previews/races/goblin-classes-20261204/references/human-elementalist.png",
+      "costume": "Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "personality": "Same B face, one small cracked cyan crystal sewn into collar; spectral coat hems fade slightly, no aura or floating particles.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /elementalist. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, one small cracked cyan crystal sewn into collar; spectral coat hems fade slightly, no aura or floating particles. EXACT CLASS COSTUME: Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "50df76beaf1ffe676c8d94e4f418e4824c9388efb1bb4f294b79d436e6f68798",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "reference": "previews/races/goblin-classes-20261204/references/human-alchemist.png",
+      "costume": "Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "personality": "Same B face, small worn smoky-lens goggles perched on forehead, not covering eyes; two spectral green vials secured on belt.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /alchemist. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, small worn smoky-lens goggles perched on forehead, not covering eyes; two spectral green vials secured on belt. EXACT CLASS COSTUME: Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "alchemist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          5,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "cc9d16ebba5a2a375688e06d706e880a8d9179539a42c83a28a3885b620347ca",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "reference": "previews/races/goblin-classes-20261204/references/human-berserker.png",
+      "costume": "Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are spectral silver-cyan, never solid flesh, snow or metal.",
+      "personality": "Same B face with stronger clenched jaw and shallow faded scar across one eyebrow, ragged wrist wraps holding his form together; no rage monster.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /berserker. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face with stronger clenched jaw and shallow faded scar across one eyebrow, ragged wrist wraps holding his form together; no rage monster. EXACT CLASS COSTUME: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are spectral silver-cyan, never solid flesh, snow or metal.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "berserker",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          11,
+          8
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "e5ddbfa0bee259e3468dba66cdfe939bdff6d347fb0fc32d59e1ba211d0c8c14",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "reference": "previews/races/goblin-classes-20261204/references/human-healer.png",
+      "costume": "Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "personality": "Same B face, small cracked amber sun brooch holding mantle together, firm compassionate gaze without losing resolve.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /healer. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, small cracked amber sun brooch holding mantle together, firm compassionate gaze without losing resolve. EXACT CLASS COSTUME: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "healer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "105865f834499be004abae4b236aacbe56815a1e0709c518600c36c9b4c283bb",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "reference": "previews/races/goblin-classes-20261204/references/human-blacksmith.png",
+      "costume": "Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare spectral forearms.",
+      "personality": "Same B face, forge goggles above eyes and a faint soot-like dark mark at temple; spectral apron has visibly repaired seam.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /blacksmith. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, forge goggles above eyes and a faint soot-like dark mark at temple; spectral apron has visibly repaired seam. EXACT CLASS COSTUME: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare spectral forearms.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "blacksmith",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          9,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "60cd4c775b3a54eda9c516404253fc37b165acbefff5c25aa666932bc6446435",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "reference": "previews/races/goblin-classes-20261204/references/human-scholar.png",
+      "costume": "Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "personality": "Same B face, small chipped bronze monocle over one eye and worn spectral book straps; intent thoughtful gaze, not serene.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /scholar. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, small chipped bronze monocle over one eye and worn spectral book straps; intent thoughtful gaze, not serene. EXACT CLASS COSTUME: Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "scholar",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "4b37d21360cf1015a27a242682a176d5a583323aed2c2b6b5d715641acced11b",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "reference": "previews/races/goblin-classes-20261204/references/human-monk.png",
+      "costume": "Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers and neck spectral silver-cyan.",
+      "personality": "Same B face, tight weathered cloth wrist wraps and five pale-blue memory beads secured at wrist; composed BUT determined eyes, no smile.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /monk. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, tight weathered cloth wrist wraps and five pale-blue memory beads secured at wrist; composed BUT determined eyes, no smile. EXACT CLASS COSTUME: Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers and neck spectral silver-cyan.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "96ad957af4f384a89947afb8ec04ee4620258f1a24ab55f9fadff59e599f775b",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "reference": "previews/races/goblin-classes-20261204/references/human-accumulator.png",
+      "costume": "Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "personality": "Same B face, two small worn keepsake pendants secured at chest, mismatched repaired runestone straps; stubborn survivor expression.",
+      "state": "active-local-validated",
+      "masterPrompt": "Use case stylized-concept. Production identity for Chaos Crawl GHOST B MARCADO PELA LUTA /accumulator. Image1 is exact USER-APPROVED GHOST B identity. Preserve worn mature face, temple/cheek fracture lines, resolute luminous eyes, firm jaw, swept-back spectral hair, silver-cyan exposed body. Emotion: PERSISTENCE, attachment to existence, death did not stop him. Not calm/serene/pleasant, not rage monster. Image2 ONLY approved CLASS clothing silhouette/palette, ignore human anatomy/head. Change outfit to class reference, including spectral echoes of all garments with worn seams and frayed fading edges; muted reference colors under cool silver-cyan cast. Whole figure will receive consistent70percent render opacity later; do not fake checkerboard, paint white haze or wash away facial edges. Balanced hand-painted2D fantasy, moderately stylized matching Image1, no photo/3D/vector/pixel. ONE full figure neutral3quarter facingRIGHT, compact adult proportions,2arms/2legs, EMPTY closedRIGHT fist by side and left hand visible, full head/cape/boot soles inside8percent clear margin. True transparent BACKGROUND alpha0; no floor/shadow/fog/particles/aura/text/extra figure, no painted weapon/shield/spell/held prop. Garments echo body spectral nature, no warm human flesh. CLASS PERSONALITY: Same B face, two small worn keepsake pendants secured at chest, mismatched repaired runestone straps; stubborn survivor expression. EXACT CLASS COSTUME: Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "masterState": "frozen-inspected",
+      "validation": {
+        "job": "accumulator",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "1fa13af15f6692d5155fefebda36f32451b943b27ea5259c4a4cbb88351036ae",
+        "inspected": true,
+        "accepted": true,
+        "reason": "B marked face, resolute eyes, class clothes and spectral detail visually inspected before animation"
+      }
+    }
+  ],
+  "blocker": {
+    "active": false
+  }
+}

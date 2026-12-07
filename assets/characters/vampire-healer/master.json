@@ -1,0 +1,14 @@
+{
+  "job": "healer",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/b-predador.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-healer.png"
+  ],
+  "prompt": "Production2Dgame selectionsprite,ONE complete VAMPIRE fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/particles/text/props/weapon. Entirehead/ears/cape/hands/boots comfortablyinsidegenerousmargins. Image1ONLY EXACT APPROVED VAMPIRE B PREDATOR identity:cool ASH-IVORY PALE skin onface/fingers,lean sinewyadultbuild,angularcheekridges/hardjaw,slightlylongpointedears sweptback,deepnarrowREDeyes,two smallsharpUPPERfangs visibleintense hostileupperlip,angularwidowspeak/roughblackhair. An UNDEAD BLOOD PREDATOR,inhumanhunger,coldthreat,no charminghumanhero/elfsmile. No horns/scales/reptilesnout/wings/tail/gore. Painted2Dfantasy midwaycartoon/realism,compactadult3.6heads,height/proportionmatchingimage1,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection threequartertowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons. Image2ONLYapprovedclasscostume design/colors,IGNOREhumanface/hair/skin/build,never inherithumancomplexionorpersonality. Preservepredatoryracewhileaddinguniqueclassdetail. Head/facevisible,nofullhelmet/hood. Nohandheldweapon/shield/magic,onlysecuredcostumepropsasreference. Wholecharacteratleast900pxtall.\nCLASS:Curandeiro\nCOSTUME:burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots\nPERSONALITYDETAIL:Silver teardrop brooch with darkred inset on chestclasp,blackhair bound low behindnape with one short loose forelock;cold clinical predator stare,not a friendly smile",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-6465dc51-be11-4fda-90c6-c871ddc4c247.png",
+  "tool": "imagegen integrated",
+  "task": "P-VAMPIRO-DEZ-20261205",
+  "sha256": "e1d64ceb29a6d2d940d41758a97b34d728498de83e3a994baa45f370550ab12c"
+}

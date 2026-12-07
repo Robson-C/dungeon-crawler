@@ -1,0 +1,14 @@
+{
+  "result": "passed",
+  "preservedActiveFiles": 101,
+  "originalPreviewSources": 3,
+  "classes": 10,
+  "artifactHashes": 236,
+  "protectedRules": "pre-production hashes unchanged",
+  "sharedChanges": [
+    "gameplay-art.js: ten ghost profiles/factories",
+    "index.html: twenty ghost imports",
+    "style.css: ghost selection opacity only"
+  ],
+  "principalEdited": false
+}

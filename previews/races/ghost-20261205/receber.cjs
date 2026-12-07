@@ -1,0 +1,3 @@
+"use strict";
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const[id,source]=process.argv.slice(2),file=path.join(__dirname,'prompts.json'),data=JSON.parse(fs.readFileSync(file));const v=data.variants.find(v=>v.id===id);if(!v)throw Error('Unknown variant');const dest=path.join(__dirname,id+'.png');if(fs.existsSync(dest))throw Error('Keep existing source; version replacements explicitly');fs.copyFileSync(source,dest);v.generatedSource=source;v.file=id+'.png';v.sha256=crypto.createHash('sha256').update(fs.readFileSync(dest)).digest('hex');fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');console.log(JSON.stringify({id,file:v.file,sha256:v.sha256}));

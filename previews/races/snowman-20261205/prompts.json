@@ -1,0 +1,150 @@
+{
+  "task": "F2-NEVE-PREVIA3-20261205",
+  "provider": "built-in image_gen",
+  "state": "awaiting-user-choice",
+  "variants": [
+    {
+      "id": "a-classico",
+      "label": "A — Clássico",
+      "description": "Rounded, familiar snowman construction: medium round packed-snow head, subtly rounded compact torso and sturdy short snow forearms. TWO small round coal eyes, soft snow brow ridge and a subtle restrained smile made from a few tiny coal flecks, short carrot nose. Curious and approachable, a capable adventurer rather than a goofy mascot. Body near the reference height proportions, slightly stockier. Exposed snow is matte and softly granular, not plush fur. Keep the head free of hair/hat.",
+      "prompt": "Use case: game-character concept preview. Create ONE fully rendered full-body Snowman race Adventurer for Chaos Crawl. The supplied HUMAN Adventurer is ONLY the exact reference for outfit, stance, camera view, proportions/readability and approved painting finish, not for human anatomy. Keep its same simple olive-green rolled-sleeve shirt, brown laced leather vest and belt with one square brass buckle, brown trousers and practical brown boots, fingerless brown leather gloves, reddish rust-orange short traveling cape with one round brass brooch. Match the neutral planted stance, relaxed empty hands at the sides ready for a separately rendered weapon, three-quarter front view facing RIGHT. No weapon or shield. Head and every exposed body part are packed white snow with soft blue-grey icy shading, NEVER skin/flesh or natural human hair. Snow limbs must be anatomically readable and capable of holding weapons with snow fingers. One short restrained orange carrot nose and dark small coal/pebble eyes identify a snowman, not a human wearing white makeup. No hat or scarf that would alter the comparable Adventurer outfit. Match the reference's moderately stylized hand-painted 2D fantasy game art, balanced cartoon/realism, clear small-size silhouette, painterly edges and believable stitched leather; not 3D/PBR, photorealism, flat vector, pixel art, toddler/chibi proportions or sticker outline. Only one figure, entirely visible including top of head, cloak hem and both boots; centered on square1024x1024canvas with at least8%clear transparent margin all around. True transparent alpha background; no floor, pedestal, cast shadow, scenery, floating snowflakes, particles, ice aura, text, framing or watermark. Do not mimic a known movie/cartoon snowman. IMPORTANT: clothing and pose stay the same among the three proposed variants; express racial identity through the head, snow construction, proportions and facial personality. Rounded, familiar snowman construction: medium round packed-snow head, subtly rounded compact torso and sturdy short snow forearms. TWO small round coal eyes, soft snow brow ridge and a subtle restrained smile made from a few tiny coal flecks, short carrot nose. Curious and approachable, a capable adventurer rather than a goofy mascot. Body near the reference height proportions, slightly stockier. Exposed snow is matte and softly granular, not plush fur. Keep the head free of hair/hat.",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-0faca8a5-d56f-4fe9-85da-cc65719364de.png",
+      "file": "a-classico.png",
+      "sha256": "9edbb222a5d9815675cf5f2506de5d74e2f2db6cad36506afd788ece96722537",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 283,
+        "top": 83,
+        "width": 622,
+        "height": 1101
+      },
+      "transparentFraction": 0.7298393148305009,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 63,
+          "path": "reducoes/a-classico-112.png",
+          "scale": 0.10172570390554042
+        },
+        {
+          "height": 56,
+          "width": 32,
+          "path": "reducoes/a-classico-56.png",
+          "scale": 0.05086285195277021
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/a-classico-21.png",
+          "scale": 0.01907356948228883
+        }
+      ]
+    },
+    {
+      "id": "b-glacial",
+      "label": "B — Glacial",
+      "description": "Slightly leaner, agile snow adventurer: an oval snow head with gently tapered lower cheeks, slim snow neck and compact athletic torso, subtly faceted icy cheek planes but predominantly white packed snow. TWO small slightly angular dark coal eyes under thin cool-blue natural ice brow ridges; tiny calm determined mouth, short carrot nose. Alert intelligent expression. A couple of small frost ridges formed in the snow at the back of the head, not hair spikes or a crown. Moderately slender compared to the rounded version but not skeletal. No new clothing/accessories.",
+      "prompt": "Use case: game-character concept preview. Create ONE fully rendered full-body Snowman race Adventurer for Chaos Crawl. The supplied HUMAN Adventurer is ONLY the exact reference for outfit, stance, camera view, proportions/readability and approved painting finish, not for human anatomy. Keep its same simple olive-green rolled-sleeve shirt, brown laced leather vest and belt with one square brass buckle, brown trousers and practical brown boots, fingerless brown leather gloves, reddish rust-orange short traveling cape with one round brass brooch. Match the neutral planted stance, relaxed empty hands at the sides ready for a separately rendered weapon, three-quarter front view facing RIGHT. No weapon or shield. Head and every exposed body part are packed white snow with soft blue-grey icy shading, NEVER skin/flesh or natural human hair. Snow limbs must be anatomically readable and capable of holding weapons with snow fingers. One short restrained orange carrot nose and dark small coal/pebble eyes identify a snowman, not a human wearing white makeup. No hat or scarf that would alter the comparable Adventurer outfit. Match the reference's moderately stylized hand-painted 2D fantasy game art, balanced cartoon/realism, clear small-size silhouette, painterly edges and believable stitched leather; not 3D/PBR, photorealism, flat vector, pixel art, toddler/chibi proportions or sticker outline. Only one figure, entirely visible including top of head, cloak hem and both boots; centered on square1024x1024canvas with at least8%clear transparent margin all around. True transparent alpha background; no floor, pedestal, cast shadow, scenery, floating snowflakes, particles, ice aura, text, framing or watermark. Do not mimic a known movie/cartoon snowman. IMPORTANT: clothing and pose stay the same among the three proposed variants; express racial identity through the head, snow construction, proportions and facial personality. Slightly leaner, agile snow adventurer: an oval snow head with gently tapered lower cheeks, slim snow neck and compact athletic torso, subtly faceted icy cheek planes but predominantly white packed snow. TWO small slightly angular dark coal eyes under thin cool-blue natural ice brow ridges; tiny calm determined mouth, short carrot nose. Alert intelligent expression. A couple of small frost ridges formed in the snow at the back of the head, not hair spikes or a crown. Moderately slender compared to the rounded version but not skeletal. No new clothing/accessories.",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a797eea5-af06-4048-ac84-e5c7089cad49.png",
+      "cleanupPrompt": "Precise image edit: retain this EXACT Snowman Adventurer character, head shape, face, clothing, pose, body, hand anatomy and painted style. Remove ONLY the accidental semi-transparent pale snowy/frosty vertical HAZE / ghost shape above and behind the head. All background, including above/around the head, must be perfectly transparent alpha. The whole character silhouette must be clean with a clear transparent margin; no snow smoke, flames, halo, haze, extra face/head, particles, aura or cast shadow. Do not crop or shrink away the top of the real head. Preserve the complete original figure, including boots and cloak, both empty hands, original short carrot nose and oval icy snow head. Output one unchanged full-body figure on square canvas with true transparent background and at least8%margin around the REAL figure. Nothing above the head except transparent pixels.",
+      "previousAttempts": [
+        {
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-65c927fe-0b8e-4634-8083-a3768cabd4ee.png",
+          "reason": "Unrequested pale haze/ghost shape above head, alpha reaching top edge"
+        }
+      ],
+      "file": "b-glacial.png",
+      "sha256": "25e75684205f8125f9a251c6bd136883365bb6019ee6726506afbce83a55ddeb",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 295,
+        "top": 92,
+        "width": 588,
+        "height": 1072
+      },
+      "transparentFraction": 0.7574104174456731,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 61,
+          "path": "reducoes/b-glacial-112.png",
+          "scale": 0.1044776119402985
+        },
+        {
+          "height": 56,
+          "width": 31,
+          "path": "reducoes/b-glacial-56.png",
+          "scale": 0.05223880597014925
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/b-glacial-21.png",
+          "scale": 0.01958955223880597
+        }
+      ]
+    },
+    {
+      "id": "c-robusto",
+      "label": "C — Robusto",
+      "description": "Broad, sturdy snow adventurer: wider rounded-square head formed from wind-packed snow, strong rounded snow cheeks, broad neck and heavier compact torso/forearms, still a mobile biped. TWO small deep-set dark pebble eyes below thick rounded snowy brows, short carrot nose and subtly asymmetrical confident mouth. Weathered but good-natured personality, with a few pale blue ice seams at the temples (natural frozen snow, no tattoos/hair/beard). Boots/outfit identical to the reference, no giant decorative armor. The face must remain unmistakably SNOW, no human flesh sculpted white.",
+      "prompt": "Use case: game-character concept preview. Create ONE fully rendered full-body Snowman race Adventurer for Chaos Crawl. The supplied HUMAN Adventurer is ONLY the exact reference for outfit, stance, camera view, proportions/readability and approved painting finish, not for human anatomy. Keep its same simple olive-green rolled-sleeve shirt, brown laced leather vest and belt with one square brass buckle, brown trousers and practical brown boots, fingerless brown leather gloves, reddish rust-orange short traveling cape with one round brass brooch. Match the neutral planted stance, relaxed empty hands at the sides ready for a separately rendered weapon, three-quarter front view facing RIGHT. No weapon or shield. Head and every exposed body part are packed white snow with soft blue-grey icy shading, NEVER skin/flesh or natural human hair. Snow limbs must be anatomically readable and capable of holding weapons with snow fingers. One short restrained orange carrot nose and dark small coal/pebble eyes identify a snowman, not a human wearing white makeup. No hat or scarf that would alter the comparable Adventurer outfit. Match the reference's moderately stylized hand-painted 2D fantasy game art, balanced cartoon/realism, clear small-size silhouette, painterly edges and believable stitched leather; not 3D/PBR, photorealism, flat vector, pixel art, toddler/chibi proportions or sticker outline. Only one figure, entirely visible including top of head, cloak hem and both boots; centered on square1024x1024canvas with at least8%clear transparent margin all around. True transparent alpha background; no floor, pedestal, cast shadow, scenery, floating snowflakes, particles, ice aura, text, framing or watermark. Do not mimic a known movie/cartoon snowman. IMPORTANT: clothing and pose stay the same among the three proposed variants; express racial identity through the head, snow construction, proportions and facial personality. Broad, sturdy snow adventurer: wider rounded-square head formed from wind-packed snow, strong rounded snow cheeks, broad neck and heavier compact torso/forearms, still a mobile biped. TWO small deep-set dark pebble eyes below thick rounded snowy brows, short carrot nose and subtly asymmetrical confident mouth. Weathered but good-natured personality, with a few pale blue ice seams at the temples (natural frozen snow, no tattoos/hair/beard). Boots/outfit identical to the reference, no giant decorative armor. The face must remain unmistakably SNOW, no human flesh sculpted white.",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-d27299fa-bc5e-455c-9a8e-b067a1f499e6.png",
+      "file": "c-robusto.png",
+      "sha256": "f02ac26914146e3cc6a4d6fd9efd34f69b4e2d14f4693025bdd332aa75f3f328",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 272,
+        "top": 73,
+        "width": 637,
+        "height": 1111
+      },
+      "transparentFraction": 0.7137078414464463,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 64,
+          "path": "reducoes/c-robusto-112.png",
+          "scale": 0.10081008100810081
+        },
+        {
+          "height": 56,
+          "width": 32,
+          "path": "reducoes/c-robusto-56.png",
+          "scale": 0.050405040504050404
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/c-robusto-21.png",
+          "scale": 0.018901890189018902
+        }
+      ]
+    }
+  ],
+  "visualInspection": {
+    "passed": true,
+    "checks": [
+      "full figure and both boots",
+      "shared Adventurer outfit and palette",
+      "snow face and exposed snow fingers, no human skin/hair",
+      "empty hands, no baked weapon",
+      "three-quarter right neutral stance",
+      "transparent background and no haze",
+      "112/56/21px comparison inspected"
+    ],
+    "note": "B unrequested haze removed by image edit before presenting; not applied to runtime"
+  }
+}

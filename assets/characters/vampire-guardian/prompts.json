@@ -1,0 +1,142 @@
+{
+  "task": "P-VAMPIRO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Guardião",
+  "identity": {
+    "task": "P-VAMPIRO-DEZ-20261205",
+    "source": "master.png",
+    "sha256": "c399c3dede12c6046d75b5053965e13a47820d6851f33fef41e4b819e81245b6",
+    "detail": "Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance",
+    "review": "Tenclass contact sheet inspected before animation;identity/costume/personality accepted"
+  },
+  "master": {
+    "job": "guardian",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/b-predador.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png"
+    ],
+    "prompt": "Production2Dgame selectionsprite,ONE complete VAMPIRE fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/particles/text/props/weapon. Entirehead/ears/cape/hands/boots comfortablyinsidegenerousmargins. Image1ONLY EXACT APPROVED VAMPIRE B PREDATOR identity:cool ASH-IVORY PALE skin onface/fingers,lean sinewyadultbuild,angularcheekridges/hardjaw,slightlylongpointedears sweptback,deepnarrowREDeyes,two smallsharpUPPERfangs visibleintense hostileupperlip,angularwidowspeak/roughblackhair. An UNDEAD BLOOD PREDATOR,inhumanhunger,coldthreat,no charminghumanhero/elfsmile. No horns/scales/reptilesnout/wings/tail/gore. Painted2Dfantasy midwaycartoon/realism,compactadult3.6heads,height/proportionmatchingimage1,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection threequartertowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons. Image2ONLYapprovedclasscostume design/colors,IGNOREhumanface/hair/skin/build,never inherithumancomplexionorpersonality. Preservepredatoryracewhileaddinguniqueclassdetail. Head/facevisible,nofullhelmet/hood. Nohandheldweapon/shield/magic,onlysecuredcostumepropsasreference. Wholecharacteratleast900pxtall.\nCLASS:Guardião\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet\nPERSONALITYDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-df35385f-3baf-4394-afe6-ef745e0c345a.png",
+    "tool": "imagegen integrated",
+    "task": "P-VAMPIRO-DEZ-20261205",
+    "sha256": "c399c3dede12c6046d75b5053965e13a47820d6851f33fef41e4b819e81245b6"
+  },
+  "requests": [
+    {
+      "job": "guardian",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/east.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/guardian. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT SIDE PROFILE facing RIGHT3o'clock,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ef272552-b185-40ec-a8ab-c1237c7ecae1.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "6c3caa73ac4527f05da0764107363255a897e0bd8c3b5d8c22b8a2851cdb1473",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/lateral-first.png"
+      ],
+      "prompt": "ProductionVAMPIRE/guardian lateralRUNcycle:FOUR INTACT FULLBODY FIGURES EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS,ALLstrictRIGHTFACINGPROFILE3o'clock. RowmajorFOURdifferentphases:0nearlegcontact,1passingup,2oppositecontact,3passingdown. Obviousoppositelegsandarmsswing,contact/airborne/passing,NOT4duplicates. Image1ONLYexactvampireidentity/costume/accessory,IGNOREstandingpose.Image2ONLYfourrunningposes/camera/layout,IGNOREdemonbody/horns/skin/clothes. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EmptyclosedRIGHTFIST readyforweapon,noheldweapon/shield/magic. Samehead/body SCALEeachcell,fullhead/ears/cape/boots/fistswithampletransparentmargins/gutters. TRUEtransparentalpha,no greybackdrop/paper/fog/shadow/floor/text/grid/frame/particles. Wholepaintedbodyeachcell,nolimbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-31413ea5-e412-4831-8935-0b726520022c.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "93b927c8fd2857452d8bab4567ad0a3f80a18ca908d446851c42cb621625567b",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/lateral-opposite.png"
+      ],
+      "prompt": "ProductionVAMPIRE/guardian lateralRUNcycle:FOUR INTACT FULLBODY FIGURES EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS,ALLstrictRIGHTFACINGPROFILE3o'clock. RowmajorFOURdifferentphases:4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Obviousoppositelegsandarmsswing,contact/airborne/passing,NOT4duplicates. Image1ONLYexactvampireidentity/costume/accessory,IGNOREstandingpose.Image2ONLYfourrunningposes/camera/layout,IGNOREdemonbody/horns/skin/clothes. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EmptyclosedRIGHTFIST readyforweapon,noheldweapon/shield/magic. Samehead/body SCALEeachcell,fullhead/ears/cape/boots/fistswithampletransparentmargins/gutters. TRUEtransparentalpha,no greybackdrop/paper/fog/shadow/floor/text/grid/frame/particles. Wholepaintedbodyeachcell,nolimbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-051a7582-4124-4bb5-8123-3d32a20ed8bf.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "3bd5e385c91b33c5f395653740d9881c3b08c4ba9371d926d1dba5ef787e4eca",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/north.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/guardian. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT STRAIGHT BACK facing AWAY12o'clock,all9;back of hair/ears/shoulders/clothes,no face/eyes/front ornaments on back. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-09241965-f82a-41ca-a798-00fb4321c050.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "260f0fb6718ecd9c5faae0b6246d6d0425ea742467b90b6838922b8cc7189c53",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/northeast.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/guardian. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9;back of hair,cape/coat and side only,no front chest or fullface. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f1f1cb9a-ae92-429d-9821-54d4d8b6362f.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "def29051d17558af871fe782684b016558df19fd341fd3a67dcfa623d79dbf97",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/south.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/guardian. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT FRONT facing viewer6o'clock,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-f5616bc5-3dc2-4c98-b03f-bb62526949de.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "02ee2d71f268fa3d3d57a1a5fdd8c946ca0e52da510117224a5963079b176efa",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-guardian/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-guardian/sources/southeast.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/guardian. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER FRONT facing downRIGHT4:30,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c5be3e3b-2050-491b-905a-51038fa53e53.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "fdee223b306b6aad80267fb82d888155c7bc48c2c04d6ad70df6e334f98aa62d",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "personality": "Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance"
+}

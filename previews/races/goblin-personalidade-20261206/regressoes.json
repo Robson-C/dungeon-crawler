@@ -1,0 +1,57 @@
+{
+  "tests": [
+    {
+      "test": "goblin-personalidade-integridade",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "origens-dez",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "hud-retrato-camadas",
+      "status": 0,
+      "passed": true,
+      "initialFailure": "Old filename assumption rejected goblin-personalizado path; original log preserved"
+    },
+    {
+      "test": "criacao-atributos",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "inventario-acoes-continuas",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "isca-controlavel",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "render-recuperacao",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "ghost-opacidade",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "catalogo-menu",
+      "status": 0,
+      "passed": true
+    },
+    {
+      "test": "instrucoes-tela",
+      "status": 0,
+      "passed": true
+    }
+  ],
+  "complete": true,
+  "passed": true
+}

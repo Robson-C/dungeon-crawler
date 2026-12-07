@@ -1,0 +1,120 @@
+{
+  "task": "P-ESQUELETO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "identity": "identity.png",
+  "identitySelection": {
+    "source": "master.png",
+    "sha256": "f9c03d6ec48b76a78f273b027df47af132172a09a398c5a6a1c03a94ebe888be",
+    "inspected": true,
+    "reason": "Selected inspected master; immutable identity."
+  },
+  "selectedSourceOverrides": {},
+  "requests": [
+    {
+      "job": "guardian",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-82876d82-a808-4453-8b06-bb08d09ec820.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "8c8dbba4a428b385850453466e1f0a79d4005187bbee7d5b43e1b29283b6b9b4"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. First half of8-phase run: near RIGHT arm forward, near RIGHT leg BACK at contact, then compression/passing/flight. All4distinct. Skeleton must run, knees lift, two legs alternate support, no four near-identical idles. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-60a188a2-f0ed-4832-8c67-706f146f9507.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "621f3bdfb12a4fca62d3218c3ceaf610d10dd710f7e5119d1446bd9e2dab87d0"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-88b6de33-1d13-4a63-ae0b-d7c767af1562.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "8b9915241f15f46f7d2ef02d7613617b021e220f79d05d5367f8e9f63037d34e"
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT BACK facing away12o'clock ALL nine. BACK of skull, neck, shoulders and clothes; NO eyes/face/front ornaments on back. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-55f13096-ce42-4747-a706-8d5b8dccee70.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "2ec1f7159c56e979178e5b7dbde7ba4db006a6583ff59b62d3e7e9ec1d7f3d10"
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. REAR THREEQUARTER away to upper-right1:30 ALL nine; show BACK shoulder/clothes/skull, NOT chest. Front-only tokens/brooch/rune remain on front, not rear. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-724e8c97-daef-40b1-9c49-7665dd4ddf5b.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "a2b0a3103831549dced1f99b5b98309e0ba847c70bc2f9ab93a8733310cd2f36"
+    },
+    {
+      "job": "guardian",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-15a7b4c9-e3c8-4339-a125-5a60c574937e.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "b37d625a3646175a0073b0e2fdcfce2e2a3516727f4938366ff40ab3d4f68e69"
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-guardian/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/guardian. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. FRONT THREEQUARTER toward lower-right4:30 ALL nine; show FRONT chest and both eye sockets with near socket larger. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d763f198-825f-4f68-9f50-f78670c9da7b.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "ea3547a1f4e09907ee0162cdb4fb45c0c49c2cc7dd78ebf05632fd0fde72f15f"
+    }
+  ]
+}

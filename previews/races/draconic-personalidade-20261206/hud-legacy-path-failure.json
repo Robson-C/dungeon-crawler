@@ -1,0 +1,8 @@
+{
+  "test": "hud-retrato-camadas",
+  "passed": false,
+  "reason": "Old test assumed draconic-CLASS.webp filename instead of registered draconic-personalizado-CLASS sheet; runtime path already correct",
+  "line": 99,
+  "runtimeChanged": false,
+  "followup": "Use registered profile sheet, preserve unique100/no weapon/cache/no RNG assertions. Old contact sheet copied before rerun is historical, not this result."
+}

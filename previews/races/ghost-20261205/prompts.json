@@ -1,0 +1,134 @@
+{
+  "task": "F2-FANTASMA-PREVIA3-20261205",
+  "tool": "imagegen integrated",
+  "state": "prepared-awaiting-visual-inspection",
+  "authorization": "User confirmo after scope: three previews, after explicit identity selection all ten classes without further per-lot gates",
+  "variants": [
+    {
+      "id": "a-etereo",
+      "label": "A — Etéreo",
+      "caption": "Rosto suave · presença serena",
+      "detail": "A defined softly sculpted humanoid spirit face, subtle nose and closed mouth, smooth cheek planes and calm focused pupil-less luminous eyes. Short swept-back flowing silver-cyan spirit locks formed from a few broad semi-translucent shapes, with restrained wispy tips contained in the head silhouette. Slightly slender neck, compact capable adventurer proportions. Gentle otherworldly expression, not a smiling living youth and not the harsh face of B.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG playable GHOST race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER COSTUME, full-body three-quarter RIGHT-facing pose, scale/proportions and painted2D finish reference; do NOT copy human skin, face or brown hair. Create ONE complete GHOST ADVENTURER, recognizable spectral being rather than a living man tinted blue. Preserve the exact earthy class attire in all variants: moss-olive rolled sleeves, brown laced leather vest, belt/brass buckle/pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do NOT replace outfit with white sheet, hood, robe, armour or new clothing. The exposed head/neck/forearms/fingers consist of softly translucent silver-cyan SPIRIT MATERIAL with slightly dissolving internal contours, softly luminous pupil-less cyan eyes and no living skin texture, blush or human flesh. Subtle translucency contained INSIDE the figure; retain a clear legible silhouette and no diffuse halo/cloud around it. Full humanoid bipedal body with TWO arms and TWO legs inside the clothes, both boot soles visible; no floating tail instead of legs. Hands EMPTY, near right fist gently closed for separately drawn weapons, both arms relaxed/lowered like reference. Same camera/pose/clothes/palette/height across three options; vary face, spectral head construction and personality only. Balanced hand-painted2D fantasy illustration matching reference finish, between cartoon and realism, legible at21px game height, not horror photo, pixel/vector/3D or overly cute mascot. Full head, cloak, fingers and boots entirely within square canvas with8%clear TRANSPARENT margin. TRUE ALPHA, background fully clear. No scene, floor/shadow, aura, fog, particles, orbiting magic, electricity, text, frame, grid, watermark or extra figures. No skull, exposed skeleton/teeth, vampire fangs, horns, elf ears, weapon, shield, held prop, human brown hair, mechanical parts or snow. Spectral hair/head silhouette is part of the spirit, NOT attached external smoke. IDENTITY VARIANT: A defined softly sculpted humanoid spirit face, subtle nose and closed mouth, smooth cheek planes and calm focused pupil-less luminous eyes. Short swept-back flowing silver-cyan spirit locks formed from a few broad semi-translucent shapes, with restrained wispy tips contained in the head silhouette. Slightly slender neck, compact capable adventurer proportions. Gentle otherworldly expression, not a smiling living youth and not the harsh face of B.",
+      "reference": "previews/races/ghost-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-e2afb074-c16c-4050-9eea-59b2822f8617.png",
+      "file": "a-etereo.png",
+      "sha256": "0417e55398c96aa00775893b831b4b1cdfe71150c8c7d828a6f66521c5f4a7db",
+      "nativeSize": [
+        1218,
+        1291
+      ],
+      "visibleBounds": {
+        "left": 264,
+        "top": 47,
+        "width": 608,
+        "height": 1144
+      },
+      "transparentFraction": 0.7258670930109804,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 60,
+          "path": "reducoes/a-etereo-112.png",
+          "scale": 0.0979020979020979
+        },
+        {
+          "height": 56,
+          "width": 30,
+          "path": "reducoes/a-etereo-56.png",
+          "scale": 0.04895104895104895
+        },
+        {
+          "height": 21,
+          "width": 11,
+          "path": "reducoes/a-etereo-21.png",
+          "scale": 0.018356643356643356
+        }
+      ]
+    },
+    {
+      "id": "b-sombrio",
+      "label": "B — Sombrio",
+      "caption": "Traços angulares · olhar intenso",
+      "detail": "A slightly longer angular spectral face, shallow hollow cheek planes, narrow luminous pupil-less eyes set beneath a sharply sculpted spectral brow; small restrained nose/mouth shapes, no skeletal anatomy. Short swept-back SILVER-CYAN spectral crest made of broad solid-looking spirit strands, not horns. Shadowed blue-grey inner planes give a watchful mysterious intense expression without becoming a villain monster. Same underlying outfit/palette/body height as the other options, not a hooded grim reaper.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG playable GHOST race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER COSTUME, full-body three-quarter RIGHT-facing pose, scale/proportions and painted2D finish reference; do NOT copy human skin, face or brown hair. Create ONE complete GHOST ADVENTURER, recognizable spectral being rather than a living man tinted blue. Preserve the exact earthy class attire in all variants: moss-olive rolled sleeves, brown laced leather vest, belt/brass buckle/pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do NOT replace outfit with white sheet, hood, robe, armour or new clothing. The exposed head/neck/forearms/fingers consist of softly translucent silver-cyan SPIRIT MATERIAL with slightly dissolving internal contours, softly luminous pupil-less cyan eyes and no living skin texture, blush or human flesh. Subtle translucency contained INSIDE the figure; retain a clear legible silhouette and no diffuse halo/cloud around it. Full humanoid bipedal body with TWO arms and TWO legs inside the clothes, both boot soles visible; no floating tail instead of legs. Hands EMPTY, near right fist gently closed for separately drawn weapons, both arms relaxed/lowered like reference. Same camera/pose/clothes/palette/height across three options; vary face, spectral head construction and personality only. Balanced hand-painted2D fantasy illustration matching reference finish, between cartoon and realism, legible at21px game height, not horror photo, pixel/vector/3D or overly cute mascot. Full head, cloak, fingers and boots entirely within square canvas with8%clear TRANSPARENT margin. TRUE ALPHA, background fully clear. No scene, floor/shadow, aura, fog, particles, orbiting magic, electricity, text, frame, grid, watermark or extra figures. No skull, exposed skeleton/teeth, vampire fangs, horns, elf ears, weapon, shield, held prop, human brown hair, mechanical parts or snow. Spectral hair/head silhouette is part of the spirit, NOT attached external smoke. IDENTITY VARIANT: A slightly longer angular spectral face, shallow hollow cheek planes, narrow luminous pupil-less eyes set beneath a sharply sculpted spectral brow; small restrained nose/mouth shapes, no skeletal anatomy. Short swept-back SILVER-CYAN spectral crest made of broad solid-looking spirit strands, not horns. Shadowed blue-grey inner planes give a watchful mysterious intense expression without becoming a villain monster. Same underlying outfit/palette/body height as the other options, not a hooded grim reaper.",
+      "reference": "previews/races/ghost-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-afd04512-9ea3-416c-aeec-13f3ac390940.png",
+      "file": "b-sombrio.png",
+      "sha256": "dba5cd1ea5a49505483b0bcf04750ba001f5f7b27d5cbbb0881ed0747343aa22",
+      "nativeSize": [
+        1218,
+        1291
+      ],
+      "visibleBounds": {
+        "left": 260,
+        "top": 43,
+        "width": 600,
+        "height": 1146
+      },
+      "transparentFraction": 0.7343666332154273,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 59,
+          "path": "reducoes/b-sombrio-112.png",
+          "scale": 0.09773123909249563
+        },
+        {
+          "height": 56,
+          "width": 29,
+          "path": "reducoes/b-sombrio-56.png",
+          "scale": 0.04886561954624782
+        },
+        {
+          "height": 21,
+          "width": 11,
+          "path": "reducoes/b-sombrio-21.png",
+          "scale": 0.01832460732984293
+        }
+      ]
+    },
+    {
+      "id": "c-ectoplasmatico",
+      "label": "C — Ectoplasmático",
+      "caption": "Forma fluida · expressão curiosa",
+      "detail": "A moderately broader, softly rounded head built from cohesive translucent ectoplasm, with faint wave-like contours INSIDE its silhouette. Two clean pupil-less luminous eyes and a subtle small nose/mouth impression give an inquisitive watchful expression. A few rounded flowing backward folds create the head crown instead of realistic individual human hair strands; not a bald slime ball. The spectral neck and visible forearms have the same softly fluid cohesive material. No dripping tendrils or particles outside body, no cartoon bedsheet, no goofy smile, still a capable humanoid adventurer with two normal arms/legs.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG playable GHOST race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER COSTUME, full-body three-quarter RIGHT-facing pose, scale/proportions and painted2D finish reference; do NOT copy human skin, face or brown hair. Create ONE complete GHOST ADVENTURER, recognizable spectral being rather than a living man tinted blue. Preserve the exact earthy class attire in all variants: moss-olive rolled sleeves, brown laced leather vest, belt/brass buckle/pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do NOT replace outfit with white sheet, hood, robe, armour or new clothing. The exposed head/neck/forearms/fingers consist of softly translucent silver-cyan SPIRIT MATERIAL with slightly dissolving internal contours, softly luminous pupil-less cyan eyes and no living skin texture, blush or human flesh. Subtle translucency contained INSIDE the figure; retain a clear legible silhouette and no diffuse halo/cloud around it. Full humanoid bipedal body with TWO arms and TWO legs inside the clothes, both boot soles visible; no floating tail instead of legs. Hands EMPTY, near right fist gently closed for separately drawn weapons, both arms relaxed/lowered like reference. Same camera/pose/clothes/palette/height across three options; vary face, spectral head construction and personality only. Balanced hand-painted2D fantasy illustration matching reference finish, between cartoon and realism, legible at21px game height, not horror photo, pixel/vector/3D or overly cute mascot. Full head, cloak, fingers and boots entirely within square canvas with8%clear TRANSPARENT margin. TRUE ALPHA, background fully clear. No scene, floor/shadow, aura, fog, particles, orbiting magic, electricity, text, frame, grid, watermark or extra figures. No skull, exposed skeleton/teeth, vampire fangs, horns, elf ears, weapon, shield, held prop, human brown hair, mechanical parts or snow. Spectral hair/head silhouette is part of the spirit, NOT attached external smoke. IDENTITY VARIANT: A moderately broader, softly rounded head built from cohesive translucent ectoplasm, with faint wave-like contours INSIDE its silhouette. Two clean pupil-less luminous eyes and a subtle small nose/mouth impression give an inquisitive watchful expression. A few rounded flowing backward folds create the head crown instead of realistic individual human hair strands; not a bald slime ball. The spectral neck and visible forearms have the same softly fluid cohesive material. No dripping tendrils or particles outside body, no cartoon bedsheet, no goofy smile, still a capable humanoid adventurer with two normal arms/legs.",
+      "reference": "previews/races/ghost-20261205/references/human-adventurer.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b6208a37-a203-4761-9d6e-3788b36d999c.png",
+      "file": "c-ectoplasmatico.png",
+      "sha256": "80b2dc5b178dd33a94839def0fef945c89ced72cd8262c1d978a2ad9e8e7b263",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 283,
+        "top": 38,
+        "width": 604,
+        "height": 1139
+      },
+      "transparentFraction": 0.7301782620971742,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 59,
+          "path": "reducoes/c-ectoplasmatico-112.png",
+          "scale": 0.09833187006145742
+        },
+        {
+          "height": 56,
+          "width": 30,
+          "path": "reducoes/c-ectoplasmatico-56.png",
+          "scale": 0.04916593503072871
+        },
+        {
+          "height": 21,
+          "width": 11,
+          "path": "reducoes/c-ectoplasmatico-21.png",
+          "scale": 0.018437225636523266
+        }
+      ]
+    }
+  ]
+}

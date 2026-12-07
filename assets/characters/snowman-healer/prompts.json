@@ -1,0 +1,131 @@
+{
+  "task": "F2-NEVE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Curandeiro",
+  "identity": {
+    "source": "master.png",
+    "sha256": "9b7804fab38e016ca82663c3d6fc87c7d08a80b757d1d939f29c777e688b83c7",
+    "inspected": true,
+    "reason": "Classic round snowman, ivory/burgundy robe and blue flower brooch inspected",
+    "localSource": "identity.png",
+    "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+    "reference": "previews/races/goblin-classes-20261204/references/human-healer.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "healer",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-566de274-0cd2-4f5c-946f-73ea65b0550d.png",
+      "sha256": "2bf7b054ce8136c955651045da4411550399efb0d987cebb8e2b3610718bd205",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-780088bd-3c32-43c7-8eee-1e75a57b5ff8.png",
+      "sha256": "96f92be308a0546275dc5eb6f2a3af7cc73de7b59a4655dcfe6a7a7a7ae1165c",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-54398bab-7e6d-493e-80b6-27f8be32c1c7.png",
+      "sha256": "f6c8661e617cf4082962b6856592c5aff83cc93476eacdfa89696fc4354ea975",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "previews/races/snowman-20261205/a-classico.png",
+        "previews/races/goblin-classes-20261204/references/human-healer.png"
+      ],
+      "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-2b1a51a5-4bdd-41d9-855a-f6e0ae979466.png",
+      "retry": "Earlier request failed authentication without image",
+      "sha256": "9b7804fab38e016ca82663c3d6fc87c7d08a80b757d1d939f29c777e688b83c7",
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "healer",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-91b0c3c6-d8ab-4b37-810b-a2dec8e963af.png",
+      "sha256": "70c4790f5a1b6eaa671cd6e69b3e46346dc5ff3968051b5d1d01dffa1f94b1a6",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-19380ceb-184e-4170-8035-3eb724fdbd7e.png",
+      "sha256": "55061313e6c243b42d12b8f85876aefc11071462ab86a500a8c4f4ed1b117e92",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b7cf7abf-9ab0-4aea-8e48-24537a7e4f54.png",
+      "sha256": "0b24615061fd5ca74f259f6ef17542dcd6c963b4ff2a18657fd1ca986c1f1041",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "healer",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/snowman-healer/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /healer. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-9cd52a18-729a-4c77-9069-fa163a0e0ba2.png",
+      "sha256": "5ad9640f8debd5b4ba3f1f9fe2f862ff0e06a492aad83073016c2efb1ae54d38",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    }
+  ]
+}

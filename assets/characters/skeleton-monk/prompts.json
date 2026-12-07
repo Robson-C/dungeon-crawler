@@ -1,0 +1,120 @@
+{
+  "task": "P-ESQUELETO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "identity": "identity.png",
+  "identitySelection": {
+    "source": "master-retry.png",
+    "sha256": "b531600353fa79660d86b55f47a40cd5ba1577b6948a8173b9e581e47a606c79",
+    "inspected": true,
+    "reason": "Selected retry after delayed original; immutable identity used by animation."
+  },
+  "selectedSourceOverrides": {},
+  "requests": [
+    {
+      "job": "monk",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-398958b9-03d1-4bb0-8463-861b3db0ed77.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "2ccc91c7220891fc2120d4df87e9ddf4c20d00f5667e4417f06631e566cdb1d2"
+    },
+    {
+      "job": "monk",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. First half of8-phase run: near RIGHT arm forward, near RIGHT leg BACK at contact, then compression/passing/flight. All4distinct. Skeleton must run, knees lift, two legs alternate support, no four near-identical idles. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b7a58f3b-4f46-42d6-a67d-b71919c1d62f.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "8e4c8a6a925cb8c3ee92030ddbf81dd1148b52bdd9f4f0b50b2d47bc244924e3"
+    },
+    {
+      "job": "monk",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9830e278-0c85-47d5-b79c-50b91daf1c97.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "a895f83c48fbfb09e61be94b97f2651b0f20947d7e8f63bd4218b05f6ae177a9"
+    },
+    {
+      "job": "monk",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT BACK facing away12o'clock ALL nine. BACK of skull, neck, shoulders and clothes; NO eyes/face/front ornaments on back. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-5d6cc426-1968-4055-bda7-f162a54e6321.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "6df4f5b7c690da4fca37539e85f8ab687cae972ce84484917e38277e6a12452f"
+    },
+    {
+      "job": "monk",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. REAR THREEQUARTER away to upper-right1:30 ALL nine; show BACK shoulder/clothes/skull, NOT chest. Front-only tokens/brooch/rune remain on front, not rear. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-b1510b16-084d-4e8c-a428-3b80fc4e397d.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "01cd25d38ac1920172b59152c507bde14ea6e3f10bad56206cb18b68a085c2f5"
+    },
+    {
+      "job": "monk",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-fe032668-ba4b-491a-909f-55a16f347e6a.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "54802fae2d7daabf6387a6877cef3970769fe27d2a9dd55c5342a6169b126106"
+    },
+    {
+      "job": "monk",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. FRONT THREEQUARTER toward lower-right4:30 ALL nine; show FRONT chest and both eye sockets with near socket larger. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-34e32e39-cace-41f5-a6e4-3d56bf0b778f.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "edaf5ef432718c4c4f74fa9ba388b76d67567e2d7744ff134e3a9ad67c436f47"
+    }
+  ]
+}

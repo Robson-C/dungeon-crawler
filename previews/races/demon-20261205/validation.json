@@ -1,0 +1,116 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-classico",
+      "label": "A — Clássico",
+      "file": "a-classico.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 258,
+        "top": 25,
+        "width": 616,
+        "height": 1193
+      },
+      "margins": [
+        258,
+        25,
+        344,
+        73
+      ],
+      "transparentPixels": 1128224,
+      "opaquePixels": 410063,
+      "sha256": "2f1fa4015f39070e8352831d71a23e756e9e3b60e266c1b5441229e2feb0cb96",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "b-astuto",
+      "label": "B — Astuto",
+      "file": "b-astuto.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 281,
+        "top": 14,
+        "width": 589,
+        "height": 1209
+      },
+      "margins": [
+        281,
+        14,
+        348,
+        68
+      ],
+      "transparentPixels": 1160238,
+      "opaquePixels": 382014,
+      "sha256": "48ea0b296e6d795607af90a4552f2f97cd99dcd3577ab635c623e858c65585d1",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "c-robusto",
+      "label": "C — Robusto",
+      "file": "c-robusto.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 219,
+        "top": 20,
+        "width": 672,
+        "height": 1219
+      },
+      "margins": [
+        219,
+        20,
+        327,
+        52
+      ],
+      "transparentPixels": 1064122,
+      "opaquePixels": 479179,
+      "sha256": "9a628098259cc8544def8bdbc722d31c1c6df77525ca4d6d777a0aeb7ab60d1f",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Approved Human adventurer costume/style/pose; previous Demon crimson humanoid skin, amber eyes, dark horns and hair only.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation.",
+  "preservedActiveFiles": [
+    "index.html",
+    "gameplay-art.js",
+    "game.js",
+    "character-rules.js",
+    "abilities.js",
+    "items.js",
+    "inventory.js",
+    "catalog.js",
+    "catalog.css"
+  ],
+  "selection": "pending user choice",
+  "review": {
+    "wholeCharacters": true,
+    "threeQuarterRight": true,
+    "sharedAdventurerOutfit": true,
+    "transparentSources": true,
+    "variantsReadable": true,
+    "userFeedback": "C Robusto transmite segurança; usuário deseja que Demônio represente destruição. Menção à C não é escolha/aprovação.",
+    "selection": null,
+    "status": "visual direction under review; no runtime application"
+  }
+}

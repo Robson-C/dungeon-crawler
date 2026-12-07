@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "job": "guardian",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "elementalist",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "alchemist",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "berserker",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "healer",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "scholar",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "monk",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "job": "accumulator",
+      "pages": 16,
+      "pageHeight": 740,
+      "decoded": [
+        0,
+        7,
+        15
+      ]
+    }
+  ]
+}

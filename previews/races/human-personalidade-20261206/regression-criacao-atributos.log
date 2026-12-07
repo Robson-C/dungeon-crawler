@@ -1,0 +1,7 @@
+{
+  "result": "passed",
+  "combinations": 100,
+  "cases": "All 100 approved race/class combinations, preview and sheet/run consistency, actual damage and regeneration, selectors, restart and combat regression",
+  "limitation": "No browser layout or pointer hit-area verification"
+}
+

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "race": "human",
+  "classes": [
+    "guardian",
+    "elementalist",
+    "alchemist",
+    "berserker",
+    "healer",
+    "blacksmith",
+    "scholar",
+    "monk",
+    "accumulator"
+  ],
+  "sources": 63,
+  "cells": 477,
+  "hands": 477,
+  "warnings": [],
+  "sourceOnly": true,
+  "nativeBrowser": false
+}

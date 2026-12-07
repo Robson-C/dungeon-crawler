@@ -1,0 +1,56 @@
+[
+  {
+    "job": "guardian",
+    "name": "Guardião",
+    "costume": "silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet",
+    "detail": "Short auburn sidepart haircut with closecut temples,subtle shortstubble and one small old brow scar;broader firmer adultface and steady vigilant expression"
+  },
+  {
+    "job": "elementalist",
+    "name": "Elementalista",
+    "costume": "midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered",
+    "detail": "Medium auburn hair swept neatly backward and tied low atnape,thin modest bronze foreheadband;fine thoughtful brows and focused narrow eyes,headuncovered"
+  },
+  {
+    "job": "alchemist",
+    "name": "Alquimista",
+    "costume": "darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots",
+    "detail": "Short disorderly auburn hair with uneven frontforelock,raised brassworkgoggles with amber and green lenses,one small smudge attemple;curious shrewd uneven brow"
+  },
+  {
+    "job": "berserker",
+    "name": "Berserker",
+    "costume": "sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible warm human skintone sinewyarms",
+    "detail": "Longer rough copperauburn mane sweptback,one temple shaved slightly,small healed cheekscar;tense jaw/rough brows,adult human determination without demonfeatures"
+  },
+  {
+    "job": "healer",
+    "name": "Curandeiro",
+    "costume": "burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots",
+    "detail": "Longer auburn hair tied in a low loose knot,one short silver strand at temple,small ivory/gold teardrop brooch on clasp;soft attentive brow and composed firm expression"
+  },
+  {
+    "job": "blacksmith",
+    "name": "Ferreiro",
+    "costume": "sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots",
+    "detail": "Closecropped copperbrown hair,short squared beard/sideburns,raised workgoggles and soot on onecheek;slightly broader adult face and focused eyes"
+  },
+  {
+    "job": "scholar",
+    "name": "Estudioso",
+    "costume": "burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots",
+    "detail": "Neatly sidecombed auburn hair with a small untidy curl,thin round bronze readingglasses;more thoughtful oval face and calm analytical expression,neither elderlyprofessor nor child"
+  },
+  {
+    "job": "monk",
+    "name": "Monge",
+    "costume": "ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots",
+    "detail": "Shaved temples with narrow auburn topknot held by a plain darkcord,small darkwood beadbracelet;quiet resolute expression,strong clearhumanbrow"
+  },
+  {
+    "job": "accumulator",
+    "name": "Acumulador",
+    "costume": "darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots",
+    "detail": "Asymmetrically swept auburn forelock,one tiny gold earcuff and small oldsilver coinpendant;raised calculating eyebrow and restrained knowing halfsmile"
+  }
+]

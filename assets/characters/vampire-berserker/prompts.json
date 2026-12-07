@@ -1,0 +1,142 @@
+{
+  "task": "P-VAMPIRO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Berserker",
+  "identity": {
+    "task": "P-VAMPIRO-DEZ-20261205",
+    "source": "master.png",
+    "sha256": "41e031cf26ffcb381e41a754ea0c4633ab7bd2f34614fad91be717d6be4ccfb9",
+    "detail": "Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin",
+    "review": "Tenclass contact sheet inspected before animation;identity/costume/personality accepted"
+  },
+  "master": {
+    "job": "berserker",
+    "key": "master",
+    "localSource": "master.png",
+    "refs": [
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/b-predador.png",
+      "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-berserker.png"
+    ],
+    "prompt": "Production2Dgame selectionsprite,ONE complete VAMPIRE fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/particles/text/props/weapon. Entirehead/ears/cape/hands/boots comfortablyinsidegenerousmargins. Image1ONLY EXACT APPROVED VAMPIRE B PREDATOR identity:cool ASH-IVORY PALE skin onface/fingers,lean sinewyadultbuild,angularcheekridges/hardjaw,slightlylongpointedears sweptback,deepnarrowREDeyes,two smallsharpUPPERfangs visibleintense hostileupperlip,angularwidowspeak/roughblackhair. An UNDEAD BLOOD PREDATOR,inhumanhunger,coldthreat,no charminghumanhero/elfsmile. No horns/scales/reptilesnout/wings/tail/gore. Painted2Dfantasy midwaycartoon/realism,compactadult3.6heads,height/proportionmatchingimage1,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection threequartertowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons. Image2ONLYapprovedclasscostume design/colors,IGNOREhumanface/hair/skin/build,never inherithumancomplexionorpersonality. Preservepredatoryracewhileaddinguniqueclassdetail. Head/facevisible,nofullhelmet/hood. Nohandheldweapon/shield/magic,onlysecuredcostumepropsasreference. Wholecharacteratleast900pxtall.\nCLASS:Berserker\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms\nPERSONALITYDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin",
+    "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-0ff47076-1995-43e4-8004-5f0ddff184ad.png",
+    "tool": "imagegen integrated",
+    "task": "P-VAMPIRO-DEZ-20261205",
+    "sha256": "41e031cf26ffcb381e41a754ea0c4633ab7bd2f34614fad91be717d6be4ccfb9"
+  },
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/east.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/berserker. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT SIDE PROFILE facing RIGHT3o'clock,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-5154e596-f79b-4c5c-8365-4afe6f633818.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "445ce6011b9138cf9d13dfe67d6080eb7481833054d0e6bcd96165875ba3084c",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/lateral-first.png"
+      ],
+      "prompt": "ProductionVAMPIRE/berserker lateralRUNcycle:FOUR INTACT FULLBODY FIGURES EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS,ALLstrictRIGHTFACINGPROFILE3o'clock. RowmajorFOURdifferentphases:0nearlegcontact,1passingup,2oppositecontact,3passingdown. Obviousoppositelegsandarmsswing,contact/airborne/passing,NOT4duplicates. Image1ONLYexactvampireidentity/costume/accessory,IGNOREstandingpose.Image2ONLYfourrunningposes/camera/layout,IGNOREdemonbody/horns/skin/clothes. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EmptyclosedRIGHTFIST readyforweapon,noheldweapon/shield/magic. Samehead/body SCALEeachcell,fullhead/ears/cape/boots/fistswithampletransparentmargins/gutters. TRUEtransparentalpha,no greybackdrop/paper/fog/shadow/floor/text/grid/frame/particles. Wholepaintedbodyeachcell,nolimbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-eef3e9ed-c799-419e-be80-8f6df44ee8b3.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "7dbd8072cfe002a0696cd619666c2560b776c4a32050541de4616a96d69c805e",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/lateral-opposite.png"
+      ],
+      "prompt": "ProductionVAMPIRE/berserker lateralRUNcycle:FOUR INTACT FULLBODY FIGURES EXACT TWO EQUAL COLUMNS x TWO EQUAL ROWS,ALLstrictRIGHTFACINGPROFILE3o'clock. RowmajorFOURdifferentphases:4farlegcontact,5oppositepassingup,6oppositecontact,7oppositepassingdown. Obviousoppositelegsandarmsswing,contact/airborne/passing,NOT4duplicates. Image1ONLYexactvampireidentity/costume/accessory,IGNOREstandingpose.Image2ONLYfourrunningposes/camera/layout,IGNOREdemonbody/horns/skin/clothes. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EmptyclosedRIGHTFIST readyforweapon,noheldweapon/shield/magic. Samehead/body SCALEeachcell,fullhead/ears/cape/boots/fistswithampletransparentmargins/gutters. TRUEtransparentalpha,no greybackdrop/paper/fog/shadow/floor/text/grid/frame/particles. Wholepaintedbodyeachcell,nolimbpieces/collage.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-95870955-5623-4ac4-a2b7-0cc5e007ae66.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "553b052fadfe080bb7dc166f12946f4f898eaf3420ae7f49a64d7a51ff3cea06",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/north.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/berserker. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT STRAIGHT BACK facing AWAY12o'clock,all9;back of hair/ears/shoulders/clothes,no face/eyes/front ornaments on back. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1a14fa05-562a-4862-82a0-aef2be2a7dd7.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "20ac4a675b24db50e909597012b064c19fa4cba2d672792f087c548289963893",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/northeast.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/berserker. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER BACK facing upRIGHT1:30,all9;back of hair,cape/coat and side only,no front chest or fullface. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-e63ac3fc-c320-4968-b916-e686195b122f.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "dc48a31c99664443119bd7ab582cb02978617e07ce5c5db70d4e2479d9ef2078",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/south.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/berserker. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. STRICT FRONT facing viewer6o'clock,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-48c3f6e7-6398-4021-a5cd-f87e6ef441e3.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "7519a69a2efa0399dfe7d0625553cb1dccc60cd1d22c54f9130470242225e3d0",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": true
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/vampire-berserker/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/demon-berserker/sources/southeast.png"
+      ],
+      "prompt": "Production 2D game complete character animation sheet VAMPIRE/berserker. NINE INTACT FULLBODY FIGURES EXACTLY THREE EQUAL COLUMNS x THREE EQUAL ROWS. THREEQUARTER FRONT facing downRIGHT4:30,all9. Rowmajor0idle,1runningcontactNEARlegforward,2passing,3OPPOSITEcontactFARlegforward,4oppositepassing,5RIGHTFISTmeleeWINDUP,6IMPACTpunch/swing,7FOLLOWTHROUGH,8relaxedRECOVERY. Realalternatelegs1–4,clearbentarm/legmotion. Image1 EXACT vampire classidentity/outfit/accessory,IGNOREcamera/standingpose. Image2ONLYcamera/fullbodymovement/layoutguide,completelyIGNOREred demon anatomy/horns/hair/clothing/props. No demon trait allowed in result. Same APPROVED VAMPIRE B PREDATOR throughout: lean sinewy compactADULT3.6heads,ASH-IVORY PALE flesh on face/ears/hands,hardangularjaw/cheekridges,deep narrowREDeyes,tenseupperlip/smallUPPERcaninefangs,longslightlypointedears sweptback,blackhair/pointedwidowspeak modifiedonlyby classdetail. UNDEAD PREDATORYHUNGER,threateningbrooding expression,neverhumanhealthycomplexion/smile/charminghero. No horns/reptilesnout/scales/wings/tail. Not demon,dragon,goblin,robot,skeleton. Painted2Dfantasy midwaycartoon/realism matchingidentity,broadshading/readablesilhouette,notpixel/3D/photo.\nCLASSDETAIL:Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin\nCOSTUME:sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible PALE IVORY sinewyarms. EMPTY CLOSED RIGHTFIST readyforseparateweapon,no paintedweapon/shield/spell. Samebodyscale/headproportions/clothes inall9,two distinctlegs and hands in each. FULLhead/ears/boots/fists/cape inside EACHcell with generous transparentgutters. ZEROALPHAoutsidefigure and betweenallcells;no greybackgroundpaper/fog/shadows/floor/text/grid/frame/scenery/aura. One individuallypainted intactbody percell,no articulatedlimbpieces/collage. Front ornaments neveronback. No racialdetails fromimage2;followimage1only.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-69a1796b-f447-48b4-a50d-bc1d1292a399.png",
+      "tool": "imagegen integrated",
+      "task": "P-VAMPIRO-DEZ-20261205",
+      "sha256": "433a9675a2a68cce89cf0370a73fecac6acb6b85abe86cc45d4a1001055b5a67",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true
+    }
+  ],
+  "personality": "Rough longer black sweptback mane,tiny old notch on near ear,thin scar over nearcheek;snarling fangs exposed,never horns/scales/muscularreddemonskin"
+}

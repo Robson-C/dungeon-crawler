@@ -1,0 +1,18 @@
+{
+  "task": "P-PERSONALIDADE-RACAS-20261206",
+  "requested": "Implement three personalized races",
+  "time": "2026-12-06 12:45 America/Sao_Paulo",
+  "requestedMissingSource": "human-guardian/sources/lateral-opposite.png",
+  "result": "HTTP429 usage_limit_reached",
+  "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1796600589,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":1440,\\\"resets_in_seconds\\\":28641}}\")",
+  "resetsAt": 1796600589,
+  "resetsLocal": "2026-12-06 20:43:09 America/Sao_Paulo",
+  "runtimeChanged": false,
+  "receivedNewImages": 0,
+  "remaining": {
+    "humanSources": 57,
+    "goblinSources": 54,
+    "draconic": "planned; no masters or animation sources"
+  },
+  "integrationDependency": "resolved: Robot/Snowman/Ghost complete in Principal"
+}

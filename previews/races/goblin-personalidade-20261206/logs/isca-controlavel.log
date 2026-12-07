@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "poses": 400,
+  "hitCases": 24,
+  "preview": "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\.git\\worktrees\\Hack-Slash1\\codex-evidence\\isca-controlavel-20261127\\isca.gif",
+  "cases": "Copied body/weapon, exact half alpha, independent right-click routes and player order, detours, new/invalid/unreachable destinations, aim priority, inventory, miss/two impacts, expiry/floor/death/reset",
+  "limitation": "Local DOM/events and Canvas; browser interaction not measured"
+}

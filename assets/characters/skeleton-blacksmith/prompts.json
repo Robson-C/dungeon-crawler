@@ -1,0 +1,155 @@
+{
+  "task": "P-ESQUELETO-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "identity": "identity.png",
+  "identitySelection": {
+    "source": "master-retry.png",
+    "sha256": "fe94fd190e681f68432ae9dbc25e47ee404c975581ca9039404af138522a2985",
+    "inspected": true,
+    "reason": "Selected retry after delayed original; immutable identity used by animation."
+  },
+  "selectedSourceOverrides": {
+    "east": "sources/east-retry.png",
+    "south": "sources/south-retry.png"
+  },
+  "requests": [
+    {
+      "job": "blacksmith",
+      "key": "east",
+      "localSource": "sources/east-retry.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. NO background glow/halo/aura, empty alpha gutters.",
+      "retryReason": "Original remained pending while later classes completed; candidate retained for inspection.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-13fb4b5b-e028-4642-be1c-b36f06f0e03d.png",
+      "originalIntendedOutput": "sources/east-retry.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "0665e355c8521fca0c6b2db15ac06489cddb0ede18beed7e7d05b2cfe6857d5b"
+    },
+    {
+      "job": "blacksmith",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW, face at3o'clock, same camera ALL nine cells. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ed89905c-5b3a-469a-b0db-b43a355b4827.png",
+      "originalIntendedOutput": "sources/east.png",
+      "accepted": false,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "cfaddcf2e3acb5f50d251622bea7a60be7f2e56a9f7e3322e028c3cc4828964b"
+    },
+    {
+      "job": "blacksmith",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. First half of8-phase run: near RIGHT arm forward, near RIGHT leg BACK at contact, then compression/passing/flight. All4distinct. Skeleton must run, knees lift, two legs alternate support, no four near-identical idles. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-62e8d240-8130-4d5a-a07e-32eb4a7d1510.png",
+      "originalIntendedOutput": "sources/lateral-first.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "888e7a3453cea2c49d2a7e2d1d63e5456993caab274ea57e787c9913add1d1aa"
+    },
+    {
+      "job": "blacksmith",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-c750363a-421c-4461-981a-8d6f0c3b5b1a.png",
+      "originalIntendedOutput": "sources/lateral-opposite.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "baf44ade557bad949d0bf59e82cbdaedae22f16ef65b7d827258ac667d8a4666"
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT BACK facing away12o'clock ALL nine. BACK of skull, neck, shoulders and clothes; NO eyes/face/front ornaments on back. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4d066bcf-267a-4948-8c1e-4294e09aea14.png",
+      "originalIntendedOutput": "sources/north.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "e7c70e1346e08fa61b3a40eb0cab41cd6ae56a0fb42a2e4bde87f6f9254bc429"
+    },
+    {
+      "job": "blacksmith",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. REAR THREEQUARTER away to upper-right1:30 ALL nine; show BACK shoulder/clothes/skull, NOT chest. Front-only tokens/brooch/rune remain on front, not rear. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-d41304d1-5cf0-4a67-b98e-3a4febfb5654.png",
+      "originalIntendedOutput": "sources/northeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "f705e21ab487aad4156252d8d3c40bfce46b86a45cd83966e965c6b60a338608"
+    },
+    {
+      "job": "blacksmith",
+      "key": "south",
+      "localSource": "sources/south-retry.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. NO background glow/halo/aura, empty alpha gutters.",
+      "retryReason": "Original remained pending while later classes completed; candidate retained for inspection.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-9e21b100-74c1-4220-b5bf-75f1a4f91162.png",
+      "originalIntendedOutput": "sources/south-retry.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "253f6fabeebe07702e0f47f724206682fc548d16149d4c0e2aef4c50efde65c6"
+    },
+    {
+      "job": "blacksmith",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-4ab1612e-68c0-43f8-a305-f29119870e8a.png",
+      "originalIntendedOutput": "sources/south.png",
+      "accepted": false,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "2d5532668bfb95ab906be9449e80a2ce07a8bd49db4325ff771768ff260ef0f8"
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-blacksmith/identity.png",
+        "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-blacksmith/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SKELETON/blacksmith. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. FRONT THREEQUARTER toward lower-right4:30 ALL nine; show FRONT chest and both eye sockets with near socket larger. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Practical concentrated sockets; thick leather/brass goggles LIFTED onto forehead/top of bare skull with strap round skull; both eye sockets remain uncovered. Slight soot marks on ivory bones, forearms entirely thin exposed bones. CLOTHES EXACT: Approved MASTER C: charcoal grey shirt sleeves rolled to elbows, exposed BARE IVORY BONY forearms, brown leather split BIB APRON/riveted straps and crossed back straps, brown belt/pants/boots/fingerless gloves. Small hammer/tongs SECURED to hip loops, never held. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-1813f708-05c7-4b3d-99a0-68877a66f26f.png",
+      "originalIntendedOutput": "sources/southeast.png",
+      "accepted": true,
+      "promptRecordedAfterCall": true,
+      "sourceSha256": "7293fd37664f6a0e5638263e301a21c392794ae9cb73131e75af40f7c444eeb1"
+    }
+  ]
+}

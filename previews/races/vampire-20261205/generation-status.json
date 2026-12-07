@@ -1,0 +1,15 @@
+{
+  "task": "P-VAMPIRO-PREVIA3-20261205",
+  "status": "complete:three previews generated after user account change;awaiting choice",
+  "tool": "imagegen integrated",
+  "imagesGenerated": 3,
+  "attempts": "Initial three-request batch produced no files; one diagnostic repeat of A returned HTTP429 usage_limit_reached. Initial Promise.allSettled failures were not printed,so no individual initial-error details are claimed.",
+  "next": "Await explicit A/B/C selection;then ten classes are already authorized",
+  "cliUsed": false,
+  "modelOrPermissionChanged": false,
+  "previousInterruption": {
+    "status": "interrupted:usage_limit_reached",
+    "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1796588048,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":null,\\\"resets_in_seconds\\\":80274}}\")",
+    "attempts": "Initial three-request batch produced no files; one diagnostic repeat of A returned HTTP429 usage_limit_reached. Initial Promise.allSettled failures were not printed,so no individual initial-error details are claimed."
+  }
+}

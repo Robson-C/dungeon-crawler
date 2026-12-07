@@ -1,0 +1,63 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "status": "Completed locally; nine classes active and validated, no publication",
+  "preserveAdventurer": true,
+  "race": "Dragão C Robusto,mesmo focinho curto/cor/proporções",
+  "jobs": [
+    {
+      "job": "guardian",
+      "name": "Guardião",
+      "costume": "silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet",
+      "detail": "Chifres um pouco mais compactos e voltados para cima,uma braçadeira de ferro num chifre,testa e expressão vigilantes;focinho curto robusto original preservado"
+    },
+    {
+      "job": "elementalist",
+      "name": "Elementalista",
+      "costume": "midnightblue longcoat with cream/goldtrim,brassfastenings,creamsash,darktrousers,brownboots;headuncovered",
+      "detail": "Chifres ligeiramente mais finos e curvados para trás,pequena gema azul na testa,crista mais alinhada e olhar concentrado"
+    },
+    {
+      "job": "alchemist",
+      "name": "Alquimista",
+      "costume": "darkbrown practicalcoat,burgundyscarf/splitcoattails,brownblackgloves,beltwithsmallpotionbottles,browntrousers/tallboots",
+      "detail": "Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa"
+    },
+    {
+      "job": "berserker",
+      "name": "Berserker",
+      "costume": "sleevelessbrownleatherjerkin,greyfurshouldermantle,redwaistsash,browntrousers,linenforearmwraps,brownfoldedboots;visible rustred draconic scales sinewyarms",
+      "detail": "Crista nucal mais selvagem,ponta de um chifre lascada,pequena cicatriz na face e olhar tenso;sem aumentar brutalmente anatomia"
+    },
+    {
+      "job": "healer",
+      "name": "Curandeiro",
+      "costume": "burgundylongrobe with ivoryangularshouldermantle/frontpanels,goldtrim,roundbrassclasp,brownbelt/boots",
+      "detail": "Chifres de curvas mais suaves e simétricas,crista mais baixa e pequeno broche claro no fecho;expressão atenta"
+    },
+    {
+      "job": "blacksmith",
+      "name": "Ferreiro",
+      "costume": "sootdarkrolledsleeveshirt,wornbrownleatherapron,two modesttools secured to belt,browntrousers,leatherwristguards,brownboots",
+      "detail": "Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula"
+    },
+    {
+      "job": "scholar",
+      "name": "Estudioso",
+      "costume": "burgundyrolledsleeveshirt,tanfittedvest/diagonalstrap,brownbeltwithtwosmallbooks,browntrousers/leatherbracers/boots",
+      "detail": "Monóculo com corrente,chifres mais estreitos e um pequeno anel gravado,crista organizada e olhar analítico"
+    },
+    {
+      "job": "monk",
+      "name": "Monge",
+      "costume": "ochreorangewrappedmartialtunic,darkbrownwaistsash,linenforearm/handwraps,browntrousers/boots",
+      "detail": "Chifres varridos mais rente à cabeça,uma faixa simples em um chifre,crista reduzida e contas no pulso;expressão firme serena"
+    },
+    {
+      "job": "accumulator",
+      "name": "Acumulador",
+      "costume": "darkteallongvest over oliverolledsleeveshirt,brownleatherstraps/belt,pouchwithroundstonetokens,roundrunestones strappeddiagonallyacrosschest,browntrousers/boots",
+      "detail": "Pequena assimetria nas curvas dos chifres,uma argola de ouro e moeda antiga,crista desalinhada e expressão calculista"
+    }
+  ],
+  "updated": "2026-12-06T20:21:44.501Z"
+}

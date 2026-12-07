@@ -1,0 +1,15 @@
+{
+  "job": "elementalist",
+  "key": "lateral-opposite",
+  "localSource": "sources/lateral-opposite-retry.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-elementalist/master.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+  ],
+  "prompt": "Production complete game sprite sheet SKELETON/elementalist. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Serene focused sockets; ONE short turquoise engraved diamond-shaped rune on center forehead, a quiet inlaid mark, NOT floating magic or aura. Bare skull. CLOTHES EXACT: Approved SPLIT COAT B: long navy/royal blue split coat with gold piping/toggle closures, high collar, IVORY cuff bands and broad ivory sash, grey trousers and brown travel boots. No cloak/hat/staff/magic. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. NO background glow/halo/aura, empty alpha gutters.",
+  "retryReason": "Original remained pending while later classes completed; candidate retained for inspection.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-ae579a58-2699-4b49-a258-16fe31e8bbe8.png",
+  "originalIntendedOutput": "sources/lateral-opposite-retry.png",
+  "accepted": true,
+  "promptRecordedAfterCall": true
+}

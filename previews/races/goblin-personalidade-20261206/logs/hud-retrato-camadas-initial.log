@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(painted.some(call=>call.src.includes(`${visual.race}-${visual.characterClass}.webp`)))
+
+    at main (C:\Users\Robson\.codex\worktrees\65a2\Hack Slash\validation\hud-retrato-camadas.cjs:99:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

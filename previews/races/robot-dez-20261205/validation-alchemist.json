@@ -1,0 +1,30 @@
+{
+  "result": "passed",
+  "preservedOrigins": 90,
+  "preservedPoses": 6480,
+  "classes": [
+    {
+      "job": "alchemist",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        7,
+        10
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    }
+  ],
+  "totalDraws": 2624,
+  "scope": "essential batch checks",
+  "nativeBrowser": false
+}

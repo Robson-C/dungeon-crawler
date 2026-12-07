@@ -1,0 +1,14 @@
+{
+  "job": "guardian",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/b-predador.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/goblin-classes-20261204/references/human-guardian.png"
+  ],
+  "prompt": "Production2Dgame selectionsprite,ONE complete VAMPIRE fullbody,not sheet.TRUEtransparentalpha,nofloor/shadow/scenery/particles/text/props/weapon. Entirehead/ears/cape/hands/boots comfortablyinsidegenerousmargins. Image1ONLY EXACT APPROVED VAMPIRE B PREDATOR identity:cool ASH-IVORY PALE skin onface/fingers,lean sinewyadultbuild,angularcheekridges/hardjaw,slightlylongpointedears sweptback,deepnarrowREDeyes,two smallsharpUPPERfangs visibleintense hostileupperlip,angularwidowspeak/roughblackhair. An UNDEAD BLOOD PREDATOR,inhumanhunger,coldthreat,no charminghumanhero/elfsmile. No horns/scales/reptilesnout/wings/tail/gore. Painted2Dfantasy midwaycartoon/realism,compactadult3.6heads,height/proportionmatchingimage1,strongsilhouette/broadshading,notpixelart/photo/3D. Neutral standingselection threequartertowardsviewerRIGHT,feetplanted,armsdown,EMPTYCLOSEDfistsforseparateweapons. Image2ONLYapprovedclasscostume design/colors,IGNOREhumanface/hair/skin/build,never inherithumancomplexionorpersonality. Preservepredatoryracewhileaddinguniqueclassdetail. Head/facevisible,nofullhelmet/hood. Nohandheldweapon/shield/magic,onlysecuredcostumepropsasreference. Wholecharacteratleast900pxtall.\nCLASS:Guardião\nCOSTUME:silversteel breastplate/pauldrons/gauntlets/tassets/greaves/boots,darkquiltedunderlayer,short darkredcape,brown belt;nohelmet\nPERSONALITYDETAIL:Short black hair clipped close at sides and sweptback fiercely;small old slashscar across near eyebrow,one small darksteel triangular earring;stern predatory vigilance",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-df35385f-3baf-4394-afe6-ef745e0c345a.png",
+  "tool": "imagegen integrated",
+  "task": "P-VAMPIRO-DEZ-20261205",
+  "sha256": "c399c3dede12c6046d75b5053965e13a47820d6851f33fef41e4b819e81245b6"
+}

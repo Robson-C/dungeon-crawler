@@ -1,0 +1,27 @@
+{
+  "task": "P-VAMPIRO-PREVIA3-20261205",
+  "tool": "imagegen integrated",
+  "dir": "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205",
+  "common": "Use case: production stylized 2D fantasy game selection sprite for Chaos Crawl. ONE SINGLE complete VAMPIRE ADVENTURER, not a sheet, portrait composition. TRUE transparent alpha background, no floor/shadow/scenery/frame/text/particles/aura/blood or handheld object. Entire head,ears,cape,hands and boots contained with generous10% transparent margins. Neutral standing selection pose THREEQUARTER toward viewerRIGHT,feet planted,arms down,EMPTY CLOSED fists ready for separately rendered weapons. Compact ADULT proportions around3.6heads tall and readable silhouette. Painted2D fantasy halfway cartoon and realism, broad controlled shading, not pixel art,photorealism or3D render. Image1 ONLY exact approved adventurer CLOTHING,pose,camera,artfinish; IGNORE its friendly human face/skin/hair/personality. Image2 ONLY racial palette/identity (pale undead skin,red eyes,black hair,pointed ears,small fangs),IGNORE old chibi proportions and grid. Output ONE figure, NEVER copy a grid. A supernatural UNDEAD BLOOD PREDATOR, recognisably vampire through head/skin/eyes/fangs even without gothic costume. Cool ash-ivory skin on face and visible fingers,deep red narrow irises with small black pupils,dark recessed eye sockets,sharp cheekplanes,distinct elongated slightly pointed ears,two small UPPER CANINE FANGS visible in tense lips,black/dark charcoal hair. No friendly smile or charming hero face; quiet threatening hunger,not a handsome normal human merely wearing colored contacts. No horns,beast muzzle,scales,wings,tail,wolf traits,skull-only skeleton or gore. SAME CLOTHES in ALL3concepts,exactly image1:rust-orange travel cape with one round brass clasp,moss-olive rolled-sleeve shirt,brown laced sleeveless leather jerkin,brown belt with rectangular brass buckle and modest hip pouches,brown trousers,brown folded leather boots,brown fingerless gloves exposing PALE fingers. No noble cloak redesign,cravat,suit,crown,armor,necklace,jewelry,weapon or props. Same pose/palette/outfit/camera/artstyle allvariants; vary only racial face/build/hair/attitude as next. Whole figure source at least900pixels tall; clean readable facial shapes survive reduction.",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/human-adventurer.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/previews/races/vampire-20261205/references/vampire-current.png"
+  ],
+  "variants": [
+    {
+      "key": "a-aristocratico",
+      "label": "A — Aristocrático",
+      "detail": "A ARISTOCRATIC AND THREATENING: angular narrow adult face,prominent high cheekbones,slightly long sharp straight nose,defined tapered jaw. Jetblack hair sleekly swept backward with a pronounced pointed widow's peak and short swept nape. Pale cool ivory skin with grey-lilac shadows and almost bloodless lips;red eyes under low deliberate brows. Rigid upright posture and cold predatory stare as if measuring prey,not calm trustworthy or flirtatious. Mouth tight with subtle two upperfang tips visible,NO smile. Medium lean build,same functional adventurer clothes,no noble costume."
+    },
+    {
+      "key": "b-predador",
+      "label": "B — Predador",
+      "detail": "B DARK PREDATOR: lean sinewy build,slightly forward shoulders and lowered chin but same planted neutral selection stance. Stronger pronounced cheek ridges,hard angular jaw,deeply sunken narrow RED eyes and tense upper lip exposing two unmistakable sharp upperfangs,small hostile snarl rather than smile. Short rough black hair swept back unevenly with angular widow's peak,sharply pointed ears angled backward. Ash-ivory skin,heavier grey shadows around temples and eye sockets. Inhuman hunger and stealthy animal-like intent in EXPRESSION ONLY,not werewolf snout,not demon horns,not brutish orc. Same palette,outfit,camera and compact adultproportions."
+    },
+    {
+      "key": "c-cadaverico",
+      "label": "C — Cadavérico",
+      "detail": "C CADAVEROUS: gaunt long narrow head,very hollow cheeks,prominent bony brow/temples and long thin hooked human-shaped nose. Severe receding hairline with sparse sweptback darkcharcoal hair at crown/sides,almost bare pale forehead;ears longer/thinner/sharply pointed. Skin extremely pale cold greyb ivory,almost waxlike,lifeless lips with two small distinct uppercanine fangs visible,deep red eyes sunk into dark hollow sockets. Ancient unsettling undead presence,patient hunger,not a friendly oldman or skull skeleton. Slender adultbody but clothing fits normally. Same exact adventurerclothes/pose/palette/camera. No diseased wounds,zombie gore,necklaces or monster fur."
+    }
+  ]
+}

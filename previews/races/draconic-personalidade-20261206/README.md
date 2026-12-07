@@ -1,0 +1,15 @@
+> **Produção concluída — 06/12/2026:** Humano e Dragão concluídos localmente nas nove classes não-Aventureiro de cada raça, com personalidade própria em todas as animações. Por raça: 63 fontes aceitas, 18 atlas, 477 poses/mãos revistas e 23.616 desenhos com 25 armas. Preservação das 91 outras origens e seis regressões finais aprovadas para cada produção. Três Aventureiros e regras intactos. Goblin concluído na Frente 2, ainda não importado após essa produção. Sem playtest nativo, sincronização, commit ou publicação.
+
+Dragão: Guardião com chifres compactos/aro de ferro; Elementalista com gema/crista alinhada; Alquimista com óculos/anel de chifre; Berserker com crista selvagem/chifre lascado/cicatriz; Curandeiro com chifres suaves/broche; Ferreiro com chifres gastos/óculos/aro de bronze; Estudioso com monóculo/corrente; Monge com faixa no chifre/contas; Acumulador com chifres assimétricos/anel dourado. Trajes e identidade C Robusto preservados. 45 poses principais e oito laterais por classe, oito direções, seleção/mundo/inventário/HUD/renderizador da Isca. Nenhum membro montado por código. A folha north inicial do Guardião foi rejeitada e refeita inteira por imagegen: original e recibo mantidos, fonte escolhida em source-selection.json. 21 avisos de margem estreita preservados no relatório das fontes; todas as figuras inteiras e sem contato com borda. Mãos escondidas nas costas usam projeção do fim do antebraço, declarada na inspeção.
+
+# Dragão — personalidade nas nove classes
+
+Escopo confirmado em P-PERSONALIDADE-RACAS-20261206: preservar o Aventureiro C Robusto e os trajes, variar chifres/crista/rosto/acessórios com a personalidade de cada classe e levar os detalhes a todas as animações. Principal responsável; Goblin pertence à Frente 2.
+
+Estado atual em `generation-status.json` e `STATUS_FRENTE.md`. `pending-sources.json` é a fila efetiva, sem refazer fontes recebidas. `masters-plan.json` e `sources-plan.json` guardam prompts/referências; recibos e SHA256 ficam com cada imagem em `assets/characters/draconic-personalizado-CLASSE`.
+
+Cada classe tem 45 poses principais e oito fases laterais. Preparação conserva figuras inteiras, recorta/reduz uniformemente e mede mãos sem montar membros. Registros e pranchas documentam os 53 pontos por classe. A seleção explícita de uma fonte refeita usa `source-selection.json`: Guardião/north inicial tinha poses frontais, foi rejeitada e refeita inteira; original e recibo preservados.
+
+Validação por classe: `node validation/draconic-personalidade.cjs CLASSE`. Validação final das nove: omitir a classe. Cobre 25 armas, oito direções, seleção/mundo/inventário/HUD/renderizador da Isca e preserva 91 origens de uma fixture capturada antes da troca. Não regravar a fixture para aprovar. Integridade de fontes: `node tools/check-personality-sources.cjs draconic-personalizado`. Regras/Aventureiros/scripts: `node tools/check-personality-protected.cjs`.
+
+Somente classes completas e revistas entram no runtime. Resultados parciais não concluem o lote. Canvas/DOM e inspeção das pranchas não equivalem a playtest nativo. Sem sincronização automática, commit ou publicação.

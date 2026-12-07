@@ -1,0 +1,106 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-aristocratico",
+      "label": "A — Aristocrático",
+      "file": "a-aristocratico.png",
+      "width": 1070,
+      "height": 1470,
+      "bounds": {
+        "left": 147,
+        "top": 65,
+        "width": 694,
+        "height": 1315
+      },
+      "margins": [
+        147,
+        65,
+        229,
+        90
+      ],
+      "transparentPixels": 1020380,
+      "opaquePixels": 517780,
+      "sha256": "1a34b1e1fb284d3d49d8c2ccd1f7aacf1e14f04941b9d760b395495a8dbd0105",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "b-predador",
+      "label": "B — Predador",
+      "file": "b-predador.png",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 247,
+        "top": 47,
+        "width": 619,
+        "height": 1194
+      },
+      "margins": [
+        247,
+        47,
+        333,
+        71
+      ],
+      "transparentPixels": 1117602,
+      "opaquePixels": 422357,
+      "sha256": "b82eff8a83df4e5da9bd2c54b58c66cd60cb6116bca30be8649bff091cd39737",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "c-cadaverico",
+      "label": "C — Cadavérico",
+      "file": "c-cadaverico.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 162,
+        "top": 60,
+        "width": 680,
+        "height": 1291
+      },
+      "margins": [
+        162,
+        60,
+        244,
+        97
+      ],
+      "transparentPixels": 1048492,
+      "opaquePixels": 486006,
+      "sha256": "e9601649f3c9f8f323840eda18cc6f6f34cbf335af4eb4a6a1a602e3abb91e91",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Approved Human adventurer costume/style/pose; previous Vampire pale skin,red eyes,black hair,fangs only.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation.",
+  "preservedActiveFiles": [
+    "index.html",
+    "gameplay-art.js",
+    "game.js",
+    "abilities.js",
+    "character-rules.js",
+    "items.js",
+    "inventory.js",
+    "catalog.js",
+    "catalog.css"
+  ],
+  "selection": "pending user choice"
+}

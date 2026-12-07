@@ -1,0 +1,210 @@
+{
+  "result": "passed",
+  "preservedOrigins": 90,
+  "preservedPoses": 6480,
+  "classes": [
+    {
+      "job": "adventurer",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        11,
+        9
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "guardian",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        9,
+        11
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "elementalist",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        9,
+        8
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "alchemist",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        6,
+        8
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "berserker",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        12,
+        6
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "healer",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        9,
+        8
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "blacksmith",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        10,
+        7
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "scholar",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        9,
+        7
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "monk",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        9,
+        10
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    },
+    {
+      "job": "accumulator",
+      "passed": true,
+      "draws": 2624,
+      "weapons": 25,
+      "directions": 8,
+      "runFrames": 8,
+      "consumers": [
+        "selection",
+        "world",
+        "inventory",
+        "HUD",
+        "decoy shared renderer"
+      ],
+      "stats": [
+        8,
+        7
+      ],
+      "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+    }
+  ],
+  "totalDraws": 26240,
+  "scope": "all ten classes",
+  "nativeBrowser": false
+}

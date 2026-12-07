@@ -1,0 +1,91 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-equilibrado",
+      "label": "A — Equilibrado",
+      "file": "a-equilibrado.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 154,
+        "top": 29,
+        "width": 690,
+        "height": 1360
+      },
+      "margins": [
+        154,
+        29,
+        242,
+        59
+      ],
+      "transparentPixels": 999633,
+      "opaquePixels": 534718,
+      "sha256": "0f8a8a333cab3ef49e95013c04111a68645bc81107e656c66c1e4a5b4d6d1fcd",
+      "derivedHeights": [
+        112,
+        56
+      ]
+    },
+    {
+      "key": "b-esguio",
+      "label": "B — Esguio",
+      "file": "b-esguio.png",
+      "width": 1034,
+      "height": 1521,
+      "bounds": {
+        "left": 149,
+        "top": 11,
+        "width": 635,
+        "height": 1471
+      },
+      "margins": [
+        149,
+        11,
+        250,
+        39
+      ],
+      "transparentPixels": 1033909,
+      "opaquePixels": 491817,
+      "sha256": "ab67442f43ed4c7b86d722a3a7170eca994a8c29ad38fb9d89028e996da7b490",
+      "derivedHeights": [
+        112,
+        56
+      ]
+    },
+    {
+      "key": "c-robusto",
+      "label": "C — Robusto",
+      "file": "c-robusto.png",
+      "width": 1136,
+      "height": 1385,
+      "bounds": {
+        "left": 174,
+        "top": 39,
+        "width": 715,
+        "height": 1314
+      },
+      "margins": [
+        174,
+        39,
+        247,
+        32
+      ],
+      "transparentPixels": 948777,
+      "opaquePixels": 586971,
+      "sha256": "1d602bb71122fca470c7393802b56d04fd07b4b367abf49d72565dc91e66edf3",
+      "derivedHeights": [
+        112,
+        56
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Active Human adventurer first southeast pose extracted intact; approved Goblin style; current Draconic palette/head reference.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation."
+}

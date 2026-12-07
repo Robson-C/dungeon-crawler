@@ -1,0 +1,34 @@
+{
+  "result": "passed",
+  "method": "Unmodified source painted with Canvas globalAlpha .7; measurement uses single-channel eroded silhouette and final rendered alpha. Original interior opacity limitation retained.",
+  "records": [
+    {
+      "id": "a-desafiador",
+      "sourceFile": "a-desafiador.png",
+      "sourcePartialInteriorFraction": 0.18296138302649304,
+      "renderOpacity": 0.7,
+      "renderPartialInteriorFraction": 1,
+      "renderPartialClothingFraction": 1,
+      "maxRenderAlpha": 179
+    },
+    {
+      "id": "b-marcado",
+      "sourceFile": "b-marcado.png",
+      "sourcePartialInteriorFraction": 0.15560989578075848,
+      "renderOpacity": 0.7,
+      "renderPartialInteriorFraction": 1,
+      "renderPartialClothingFraction": 1,
+      "maxRenderAlpha": 179
+    },
+    {
+      "id": "c-obstinado",
+      "sourceFile": "c-obstinado.png",
+      "sourcePartialInteriorFraction": 0.16286097757816065,
+      "renderOpacity": 0.7,
+      "renderPartialInteriorFraction": 1,
+      "renderPartialClothingFraction": 1,
+      "maxRenderAlpha": 179
+    }
+  ],
+  "runtimeApplied": false
+}

@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: human-adventurer draws its registered portrait sheet
+    at main (C:\Users\Robson\.codex\worktrees\65a2\Hack Slash\validation\hud-retrato-camadas.cjs:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

@@ -1,0 +1,106 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-classico",
+      "label": "A — Clássico",
+      "file": "a-classico.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 268,
+        "top": 97,
+        "width": 601,
+        "height": 1105
+      },
+      "margins": [
+        268,
+        97,
+        349,
+        89
+      ],
+      "transparentPixels": 1170469,
+      "opaquePixels": 371972,
+      "sha256": "c9560024922aca26b5f3185b464be18c2858cc26839ac758d499da8c204e8697",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "b-esguio",
+      "label": "B — Esguio",
+      "file": "b-esguio.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 199,
+        "top": 75,
+        "width": 600,
+        "height": 1300
+      },
+      "margins": [
+        199,
+        75,
+        287,
+        73
+      ],
+      "transparentPixels": 1110809,
+      "opaquePixels": 427755,
+      "sha256": "1588977849e17aa21946c7c77be3d4153ce93ecb012a8e1656d10c3688267c66",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "c-veterano",
+      "label": "C — Veterano",
+      "file": "c-veterano.png",
+      "width": 1218,
+      "height": 1292,
+      "bounds": {
+        "left": 248,
+        "top": 76,
+        "width": 635,
+        "height": 1135
+      },
+      "margins": [
+        248,
+        76,
+        335,
+        81
+      ],
+      "transparentPixels": 1138162,
+      "opaquePixels": 405404,
+      "sha256": "f0a895ad74f063145d9da38cf860f9e8996313d0b4e74fc6ebe9d8e13c2c18aa",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Approved Human adventurer costume/style/pose; current Skeleton racial bone/skull/eye palette only.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation.",
+  "preservedActiveFiles": [
+    "game.js",
+    "gameplay-art.js",
+    "index.html",
+    "items.js",
+    "abilities.js",
+    "character-rules.js",
+    "inventory.js",
+    "catalog.js",
+    "catalog.css"
+  ],
+  "selection": "B Esguio chosen by user; full ten-class production authorized separately"
+}

@@ -1,0 +1,180 @@
+{
+  "task": "F2-FANTASMA-PREVIA3-V2-20261205",
+  "tool": "imagegen integrated",
+  "state": "B-selected-all-ten-completed-local",
+  "authorization": "User confirmed revised direction: transparency in body AND clothing, grit/persistence/attachment to existence; preserve V1, no runtime changes",
+  "variants": [
+    {
+      "id": "a-desafiador",
+      "label": "A — Desafiador",
+      "caption": "Olhar firme · recusa em desaparecer",
+      "detail": "Defined spectral cheekbones and strong jaw, angular taut brows above focused pupil-less luminous eyes, tightly set straight mouth, chin advanced. Head upright, stubborn fearless forward gaze. Short swept-back spirit hair, a few restrained sharp tufts. Refusal and grit rather than serene nobility or evil anger.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl playable GHOST / ADVENTURER identity redesign V2. Image1 is the previous preview, ONLY reference for painted2D finish, class outfit silhouette, full-body three-quarter RIGHT-facing camera and adult compact proportions. It was REJECTED because opaque ordinary clothes and serene expression felt like a calm living man tinted blue. Redesign into a visibly semi-transparent whole spirit whose driving emotion is TENACITY and attachment to his own existence: death did not stop him. Not peaceful, content, goofy, demonic or a rage monster. Same clothing silhouette across all three variants: rolled-sleeve tunic, laced vest/belt/pouches/trousers/boots and short travel cloak/clasp. But ALL these garments are now spectral echoes attached to the spirit, not solid normal equipment: desaturated muted rust/olive/brown under a cold silver-cyan cast, gently worn seams, a few frayed fading cloth edges, translucent broad surfaces. Actual partial ALPHA through head/body/arms/hands AND CLOAK/TUNIC/VEST/TROUSERS/BOOTS, visibly see underlying background through broad interior areas, roughly60-75percent opacity across subject while keeping crisp readable key facial and garment edges. Background alpha0; do not paint checkerboard to simulate it, no cloudy rectangular backdrop. A persistent spectral silhouette remains readable at21px height. Eyes sharply focused, brows tense, lips closed and firmly set, chin slightly forward, posture grounded and braced with shoulders subtly forward and near right EMPTY fist clenched at side. Exactly TWOarms/TWOlegs, complete full head, both hands and boot soles, no weapon or held prop. A capable adventurer refusing to fade, no fragile resignation. Entire face/neck/arms/fingers are spectral silver-cyan material, no human skin texture or warm fleshtone, exposed skeleton/teeth, fangs, horns, snow/metal. Short windswept spectral hair as cohesive translucent strands, NOT a huge flame/aura. More existence-worn than young handsome model. No injury/gore. Hand-painted2D balanced stylized fantasy matching approved game art, between cartoon/realism, not3D/photo/vector/pixel. Single whole figure on square TRANSPARENT canvas with8percent clear margin around head/cape/hands/boot soles. No floor, shadow, detached fog/particles/sparks/aura, lettering, logos, grid or other figures. No new robes/hood/armor, no floating tail instead of legs. Same attire, stance, camera and opacity standard in each variant; vary facial construction, signs of endurance and emotional personality. IDENTITY: Defined spectral cheekbones and strong jaw, angular taut brows above focused pupil-less luminous eyes, tightly set straight mouth, chin advanced. Head upright, stubborn fearless forward gaze. Short swept-back spirit hair, a few restrained sharp tufts. Refusal and grit rather than serene nobility or evil anger.",
+      "reference": "previews/races/ghost-20261205/b-sombrio.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5841fd92-60a4-4fad-a209-9d218dbaa39e.png",
+      "file": "a-desafiador.png",
+      "sha256": "c4c92040b1feac3d25a8e26b2ca927f2312dba2ff67a0c31704efab191d86098",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 251,
+        "top": 47,
+        "width": 630,
+        "height": 1141
+      },
+      "transparentFraction": 0.7268841779670286,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 62,
+          "path": "reducoes/a-desafiador-112.png",
+          "scale": 0.09815950920245399
+        },
+        {
+          "height": 56,
+          "width": 31,
+          "path": "reducoes/a-desafiador-56.png",
+          "scale": 0.049079754601226995
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/a-desafiador-21.png",
+          "scale": 0.018404907975460124
+        }
+      ],
+      "originalAttempt": {
+        "file": "a-desafiador.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5841fd92-60a4-4fad-a209-9d218dbaa39e.png",
+        "sha256": "c4c92040b1feac3d25a8e26b2ca927f2312dba2ff67a0c31704efab191d86098",
+        "reason": "Broad clothing interiors remained mostly opaque"
+      },
+      "correctionPrompt": "correcao-alfa-prompt.json",
+      "opacityEditAttempt": {
+        "file": "a-desafiador-alfa.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b0e309fd-a175-4efe-9707-c706548c233f.png",
+        "sha256": "05c9e81c481e8e86965f368c4eb9eafd5791e5c56508f55acc41fbd9708341e1",
+        "reason": "Edit did not produce broad interior partial alpha; original V2 retained for sharper painting."
+      },
+      "previewOpacity": 0.7
+    },
+    {
+      "id": "b-marcado",
+      "label": "B — Marcado pela luta",
+      "caption": "Desgaste visível · vontade intacta",
+      "detail": "Slightly mature weathered spectral face with faint nonbloody fracture-like fading lines at one cheek and temple, deep resolute eyes under a furrowed brow, closed mouth set despite exhaustion. One cheek a little more hollow but no skull. Hair swept back unevenly with a few broken-looking spectral locks; worn cloak edge echoes repeated struggle. Looks battle-tested and exhausted but utterly unyielding, not defeated or tranquil.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl playable GHOST / ADVENTURER identity redesign V2. Image1 is the previous preview, ONLY reference for painted2D finish, class outfit silhouette, full-body three-quarter RIGHT-facing camera and adult compact proportions. It was REJECTED because opaque ordinary clothes and serene expression felt like a calm living man tinted blue. Redesign into a visibly semi-transparent whole spirit whose driving emotion is TENACITY and attachment to his own existence: death did not stop him. Not peaceful, content, goofy, demonic or a rage monster. Same clothing silhouette across all three variants: rolled-sleeve tunic, laced vest/belt/pouches/trousers/boots and short travel cloak/clasp. But ALL these garments are now spectral echoes attached to the spirit, not solid normal equipment: desaturated muted rust/olive/brown under a cold silver-cyan cast, gently worn seams, a few frayed fading cloth edges, translucent broad surfaces. Actual partial ALPHA through head/body/arms/hands AND CLOAK/TUNIC/VEST/TROUSERS/BOOTS, visibly see underlying background through broad interior areas, roughly60-75percent opacity across subject while keeping crisp readable key facial and garment edges. Background alpha0; do not paint checkerboard to simulate it, no cloudy rectangular backdrop. A persistent spectral silhouette remains readable at21px height. Eyes sharply focused, brows tense, lips closed and firmly set, chin slightly forward, posture grounded and braced with shoulders subtly forward and near right EMPTY fist clenched at side. Exactly TWOarms/TWOlegs, complete full head, both hands and boot soles, no weapon or held prop. A capable adventurer refusing to fade, no fragile resignation. Entire face/neck/arms/fingers are spectral silver-cyan material, no human skin texture or warm fleshtone, exposed skeleton/teeth, fangs, horns, snow/metal. Short windswept spectral hair as cohesive translucent strands, NOT a huge flame/aura. More existence-worn than young handsome model. No injury/gore. Hand-painted2D balanced stylized fantasy matching approved game art, between cartoon/realism, not3D/photo/vector/pixel. Single whole figure on square TRANSPARENT canvas with8percent clear margin around head/cape/hands/boot soles. No floor, shadow, detached fog/particles/sparks/aura, lettering, logos, grid or other figures. No new robes/hood/armor, no floating tail instead of legs. Same attire, stance, camera and opacity standard in each variant; vary facial construction, signs of endurance and emotional personality. IDENTITY: Slightly mature weathered spectral face with faint nonbloody fracture-like fading lines at one cheek and temple, deep resolute eyes under a furrowed brow, closed mouth set despite exhaustion. One cheek a little more hollow but no skull. Hair swept back unevenly with a few broken-looking spectral locks; worn cloak edge echoes repeated struggle. Looks battle-tested and exhausted but utterly unyielding, not defeated or tranquil.",
+      "reference": "previews/races/ghost-20261205/b-sombrio.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-05bbd3dc-5a05-43f6-bc32-9c9df1a5b846.png",
+      "file": "b-marcado.png",
+      "sha256": "011b6f9f6c46041fa2bf7731add3932ded396bbd39a9b35b090ba881e8cee2c7",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 242,
+        "top": 40,
+        "width": 653,
+        "height": 1181
+      },
+      "transparentFraction": 0.6830277084621078,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 62,
+          "path": "reducoes/b-marcado-112.png",
+          "scale": 0.09483488569009314
+        },
+        {
+          "height": 56,
+          "width": 31,
+          "path": "reducoes/b-marcado-56.png",
+          "scale": 0.04741744284504657
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/b-marcado-21.png",
+          "scale": 0.017781541066892465
+        }
+      ],
+      "originalAttempt": {
+        "file": "b-marcado.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-05bbd3dc-5a05-43f6-bc32-9c9df1a5b846.png",
+        "sha256": "011b6f9f6c46041fa2bf7731add3932ded396bbd39a9b35b090ba881e8cee2c7",
+        "reason": "Broad clothing interiors remained mostly opaque"
+      },
+      "correctionPrompt": "correcao-alfa-prompt.json",
+      "opacityEditAttempt": {
+        "file": "b-marcado-alfa.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-782a4495-ce21-47af-b8f1-ea0da0214c69.png",
+        "sha256": "e279f1788bed9b5515599b2f19fcc2156b03ff07b0c35471a440728d12540b04",
+        "reason": "Edit did not produce broad interior partial alpha; original V2 retained for sharper painting."
+      },
+      "previewOpacity": 0.7
+    },
+    {
+      "id": "c-obstinado",
+      "label": "C — Obstinado",
+      "caption": "Mandíbula cerrada · apego à existência",
+      "detail": "Broader compact face with squared soft-edged jaw, asymmetrically lowered brows, intense clean pupil-less eyes and clenched closed mouth. Small crease at the nose bridge conveys stubborn determination rather than rage. Shorter backward spectral hair in a few broad compact folds. Slightly hunched braced shoulders, fist tight; tenacious survivor holding himself together, not a cute angry mascot or beast.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl playable GHOST / ADVENTURER identity redesign V2. Image1 is the previous preview, ONLY reference for painted2D finish, class outfit silhouette, full-body three-quarter RIGHT-facing camera and adult compact proportions. It was REJECTED because opaque ordinary clothes and serene expression felt like a calm living man tinted blue. Redesign into a visibly semi-transparent whole spirit whose driving emotion is TENACITY and attachment to his own existence: death did not stop him. Not peaceful, content, goofy, demonic or a rage monster. Same clothing silhouette across all three variants: rolled-sleeve tunic, laced vest/belt/pouches/trousers/boots and short travel cloak/clasp. But ALL these garments are now spectral echoes attached to the spirit, not solid normal equipment: desaturated muted rust/olive/brown under a cold silver-cyan cast, gently worn seams, a few frayed fading cloth edges, translucent broad surfaces. Actual partial ALPHA through head/body/arms/hands AND CLOAK/TUNIC/VEST/TROUSERS/BOOTS, visibly see underlying background through broad interior areas, roughly60-75percent opacity across subject while keeping crisp readable key facial and garment edges. Background alpha0; do not paint checkerboard to simulate it, no cloudy rectangular backdrop. A persistent spectral silhouette remains readable at21px height. Eyes sharply focused, brows tense, lips closed and firmly set, chin slightly forward, posture grounded and braced with shoulders subtly forward and near right EMPTY fist clenched at side. Exactly TWOarms/TWOlegs, complete full head, both hands and boot soles, no weapon or held prop. A capable adventurer refusing to fade, no fragile resignation. Entire face/neck/arms/fingers are spectral silver-cyan material, no human skin texture or warm fleshtone, exposed skeleton/teeth, fangs, horns, snow/metal. Short windswept spectral hair as cohesive translucent strands, NOT a huge flame/aura. More existence-worn than young handsome model. No injury/gore. Hand-painted2D balanced stylized fantasy matching approved game art, between cartoon/realism, not3D/photo/vector/pixel. Single whole figure on square TRANSPARENT canvas with8percent clear margin around head/cape/hands/boot soles. No floor, shadow, detached fog/particles/sparks/aura, lettering, logos, grid or other figures. No new robes/hood/armor, no floating tail instead of legs. Same attire, stance, camera and opacity standard in each variant; vary facial construction, signs of endurance and emotional personality. IDENTITY: Broader compact face with squared soft-edged jaw, asymmetrically lowered brows, intense clean pupil-less eyes and clenched closed mouth. Small crease at the nose bridge conveys stubborn determination rather than rage. Shorter backward spectral hair in a few broad compact folds. Slightly hunched braced shoulders, fist tight; tenacious survivor holding himself together, not a cute angry mascot or beast.",
+      "reference": "previews/races/ghost-20261205/b-sombrio.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-03cec01a-d401-43f4-b357-26bf37a8f7cf.png",
+      "file": "c-obstinado.png",
+      "sha256": "cbf7296392b9dea68b603a1d9dccdb7f91695f6b4367e38a320d929315ee7405",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 250,
+        "top": 67,
+        "width": 629,
+        "height": 1121
+      },
+      "transparentFraction": 0.6984965494786699,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 63,
+          "path": "reducoes/c-obstinado-112.png",
+          "scale": 0.09991079393398751
+        },
+        {
+          "height": 56,
+          "width": 31,
+          "path": "reducoes/c-obstinado-56.png",
+          "scale": 0.049955396966993755
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/c-obstinado-21.png",
+          "scale": 0.01873327386262266
+        }
+      ],
+      "originalAttempt": {
+        "file": "c-obstinado.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-03cec01a-d401-43f4-b357-26bf37a8f7cf.png",
+        "sha256": "cbf7296392b9dea68b603a1d9dccdb7f91695f6b4367e38a320d929315ee7405",
+        "reason": "Broad clothing interiors remained mostly opaque"
+      },
+      "correctionPrompt": "correcao-alfa-prompt.json",
+      "opacityEditAttempt": {
+        "file": "c-obstinado-alfa.png",
+        "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-f1af0247-4fe7-455a-b3e7-744293fd8dfb.png",
+        "sha256": "6186ce41fda5b84fdc5b88792111f090cc131ced7f156fb2475051f102fcff08",
+        "reason": "Edit did not produce broad interior partial alpha; original V2 retained for sharper painting."
+      },
+      "previewOpacity": 0.7
+    }
+  ],
+  "visualInspection": {
+    "completed": true,
+    "notes": "Whole figures, expressions, empty hands, feet, reductions112/56/21 and dark/light composite reviewed. Uniform opacity .7 is a preview rendering policy; source interior alpha limitation retained."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "inspected": "All marked source-pose sheets, enlarged uncertain-pose crops, ten-class overview and actual armed walking/attack boards",
+  "sources": 7,
+  "points": 53,
+  "bodyArt": "Whole generated poses, no articulated limbs",
+  "registrationSha256": "9baa405ccf19763a1083d4a16bf375709b0112720e77d8999b7ca8f73f6a5be1",
+  "occlusion": "Rear grips partly concealed by capes/clothing are registered along the anatomical right arm; alpha alone is not anatomy",
+  "nativeBrowser": false
+}

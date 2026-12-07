@@ -1,0 +1,140 @@
+[
+  {
+    "job": "scholar",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/scholar-0.png",
+        "bounds": {
+          "left": 65,
+          "top": 23,
+          "width": 523,
+          "height": 552
+        },
+        "scale": 0.427536231884058,
+        "left": 50,
+        "top": 28,
+        "width": 224,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/scholar-1.png",
+        "bounds": {
+          "left": 130,
+          "top": 27,
+          "width": 316,
+          "height": 549
+        },
+        "scale": 0.4225865209471767,
+        "left": 78,
+        "top": 32,
+        "width": 134,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/scholar-2.png",
+        "bounds": {
+          "left": 138,
+          "top": 18,
+          "width": 319,
+          "height": 561
+        },
+        "scale": 0.41711229946524064,
+        "left": 80,
+        "top": 30,
+        "width": 133,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/scholar-3.png",
+        "bounds": {
+          "left": 47,
+          "top": 23,
+          "width": 551,
+          "height": 542
+        },
+        "scale": 0.43911439114391143,
+        "left": 37,
+        "top": 26,
+        "width": 242,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/scholar-4.png",
+        "bounds": {
+          "left": 74,
+          "top": 34,
+          "width": 503,
+          "height": 524
+        },
+        "scale": 0.45038167938931295,
+        "left": 33,
+        "top": 28,
+        "width": 227,
+        "height": 236,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/scholar-5.png",
+        "bounds": {
+          "left": 108,
+          "top": 39,
+          "width": 341,
+          "height": 521
+        },
+        "scale": 0.44529750479846447,
+        "left": 61,
+        "top": 32,
+        "width": 152,
+        "height": 232,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/scholar-6.png",
+        "bounds": {
+          "left": 128,
+          "top": 27,
+          "width": 349,
+          "height": 563
+        },
+        "scale": 0.41563055062166965,
+        "left": 65,
+        "top": 30,
+        "width": 145,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/scholar-7.png",
+        "bounds": {
+          "left": 50,
+          "top": 23,
+          "width": 563,
+          "height": 524
+        },
+        "scale": 0.4541984732824427,
+        "left": 23,
+        "top": 26,
+        "width": 256,
+        "height": 238,
+        "baseline": 264
+      }
+    ]
+  }
+]

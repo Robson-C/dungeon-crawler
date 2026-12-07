@@ -1,0 +1,14 @@
+{
+  "job": "guardian",
+  "key": "lateral-opposite",
+  "localSource": "sources/lateral-opposite.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-guardian/master.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/goblin-alchemist/sources/lateral-opposite.png"
+  ],
+  "prompt": "Production complete game sprite sheet SKELETON/guardian. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. Opposite half of8-phase run: near RIGHT arm BACK, near RIGHT leg FORWARD at contact, then compression/passing/flight. ALL FOUR near right fists remain BEHIND hip or swinging from back toward neutral, NOT arm held forward throughout. All4distinct and different support leg from first half. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Disciplined stern bony brow; ONE asymmetrical riveted dull steel protective plate over anatomical RIGHT temple/side of skull, leather retaining strap round rear skull. Forehead/eyes/jaw otherwise exposed; NOT a full helmet. Plate must be clearly visible, matching body armor. CLOTHES EXACT: Approved STEEL HEAVY armor B: silver steel breastplate/overlapping pauldrons/arm plates/gauntlets/tassets/greaves/boots, dark quilted underlayer, short dark red cape, brown belt. Skull mostly exposed with only the small protective plate specified below; no full helmet/shield. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background glow/aura/halo, ONLY isolated figure over zero-alpha gutters.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-88b6de33-1d13-4a63-ae0b-d7c767af1562.png",
+  "originalIntendedOutput": "sources/lateral-opposite.png",
+  "accepted": true,
+  "promptRecordedAfterCall": true
+}

@@ -1,0 +1,13 @@
+{
+  "job": "blacksmith",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "previews/races/snowman-20261205/a-classico.png",
+    "previews/races/goblin-classes-20261204/references/human-blacksmith.png"
+  ],
+  "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Brass protective forge goggles perched on the round snow forehead, TWO tiny charcoal soot flecks at one snowy temple; no melted face, still coal eyes/dotted mouth. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare snow forearms.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-022b6b29-2478-4a19-bdca-2e29ed3ae919.png",
+  "retry": "Earlier request failed authentication without image",
+  "sha256": "8bf0dd38b18db7817a81308f83c291734804288d1823ef4624fa32fbadc973f5"
+}

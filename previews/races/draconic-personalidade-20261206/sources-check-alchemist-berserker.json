@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "race": "draconic-personalizado",
+  "classes": [
+    "alchemist",
+    "berserker"
+  ],
+  "sources": 14,
+  "cells": 106,
+  "hands": 106,
+  "warnings": [
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        132,
+        6,
+        128,
+        11
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        108,
+        5,
+        134,
+        10
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 2,
+      "margins": [
+        118,
+        6,
+        131,
+        10
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        105,
+        7,
+        117,
+        11
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "r": 2,
+      "c": 2,
+      "margins": [
+        109,
+        7,
+        117,
+        30
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        125,
+        7,
+        121,
+        17
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        93,
+        7,
+        115,
+        12
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 2,
+      "margins": [
+        102,
+        7,
+        130,
+        11
+      ]
+    }
+  ],
+  "sourceOnly": true,
+  "nativeBrowser": false
+}

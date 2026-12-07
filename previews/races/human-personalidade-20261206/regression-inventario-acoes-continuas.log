@@ -1,0 +1,40 @@
+{
+  "result": "passed",
+  "attackCases": [
+    {
+      "close": "I",
+      "starts": [
+        50,
+        750
+      ],
+      "defeated": true
+    },
+    {
+      "close": "Escape",
+      "starts": [
+        50,
+        750
+      ],
+      "defeated": true
+    },
+    {
+      "close": "outside",
+      "starts": [
+        50,
+        750
+      ],
+      "defeated": true
+    },
+    {
+      "close": "button",
+      "starts": [
+        50,
+        750
+      ],
+      "defeated": true
+    }
+  ],
+  "cases": "Live walking/arrival, panel clicks/rearrangement/sale, ongoing and repeated attacks, I/Esc/outside/button closing, cooldown, target death/XP, idle retaliation, pickup, aim cancellation, committed double cut and full level-choice pause/resume",
+  "limitation": "Local DOM/events and actual combat loop; native browser interaction unverified"
+}
+

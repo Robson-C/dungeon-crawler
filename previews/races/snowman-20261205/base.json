@@ -1,0 +1,32 @@
+{
+  "task": "F2-NEVE-PREVIA3-20261205",
+  "sync": {
+    "schemaVersion": 2,
+    "syncId": "P-SINCRONIZACAO-20261205",
+    "baseCommit": "76fee4473b5abc149f717949411ddacdc630b4d8",
+    "head": "76fee4473b5abc149f717949411ddacdc630b4d8",
+    "sourceHead": "76fee4473b5abc149f717949411ddacdc630b4d8",
+    "primary": "C:/Users/Robson/Documents/ChatGPT/Hack Slash",
+    "source": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash",
+    "manifest": "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\.git\\codex-evidence\\sincronizacao-20261205\\synchronized-working-tree-hashes.json",
+    "method": "Comparar cada cópia com seus hashes desta sincronização efetiva, inclusive arquivos locais. Históricos STATUS/revisão individuais; mesma base funcional. Sem commit ou push.",
+    "updated": "2026-12-05"
+  },
+  "hashes": {
+    "index.html": "d48c304670496fb7d29f5901cb3227181b55847c3d35fb0cdabfdadbbd161ffe",
+    "gameplay-art.js": "658dd42323de627e52e7d091ef08c09a99c784c0fc388b8c8c234e07233396a6",
+    "game.js": "f84a17a4d7c90d677def143e65c5b42c1e6d15f313f9e6bcf8bfba19c1dcec05",
+    "character-rules.js": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa",
+    "items.js": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+    "abilities.js": "fa2798a0c74a90533a76895f648970d3d1bcc0c1d89f020f1c95e0824af3fc17",
+    "inventory.js": "092749d531783cb4223188f615ca3edc83db1b7932e47cea13f0e63ac9f8daf2",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "style.css": "3b5d12db10579a91c1441dee6ed5688ee4eb47c505e3d383f20338b481e8af57"
+  },
+  "reference": {
+    "path": "previews/races/snowman-20261205/references/human-adventurer.png",
+    "role": "approved Adventurer outfit, three-quarter pose and painted finish; not human anatomy",
+    "sha256": "417b3a30cdb0a3bd0339e3e0a845e57df004e8bc2b51779820657be122d72fa0"
+  },
+  "authorization": "Three variants authorized by user via Principal; wait choice, then all10classes authorized"
+}

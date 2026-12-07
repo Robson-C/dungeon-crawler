@@ -1,0 +1,32 @@
+[
+  {
+    "test": "hud-retrato-camadas",
+    "exitCode": 0,
+    "passed": true
+  },
+  {
+    "test": "origens-dez",
+    "exitCode": 0,
+    "passed": true
+  },
+  {
+    "test": "render-recuperacao",
+    "exitCode": 0,
+    "passed": true
+  },
+  {
+    "test": "isca-controlavel",
+    "exitCode": 0,
+    "passed": true
+  },
+  {
+    "test": "criacao-atributos",
+    "exitCode": 0,
+    "passed": true
+  },
+  {
+    "test": "inventario-acoes-continuas",
+    "exitCode": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "method": "Alpha of unchanged original source, excluding8px silhouette border; clothing region25–94percent visible height includes arms; background comparisons do not change source alpha",
+  "records": [
+    {
+      "id": "a-desafiador",
+      "interiorPixels": 444418,
+      "partialInteriorFraction": 0.1451426359868412,
+      "meanInteriorAlpha": 0.863097186635546,
+      "clothingInteriorPixels": 352290,
+      "partialClothingInteriorFraction": 0.12038377473104545
+    },
+    {
+      "id": "b-marcado",
+      "interiorPixels": 485235,
+      "partialInteriorFraction": 0.1460632477047204,
+      "meanInteriorAlpha": 0.8652089052464371,
+      "clothingInteriorPixels": 379303,
+      "partialClothingInteriorFraction": 0.11742063732688642
+    },
+    {
+      "id": "c-obstinado",
+      "interiorPixels": 453743,
+      "partialInteriorFraction": 0.14053329748337715,
+      "meanInteriorAlpha": 0.868702586369506,
+      "clothingInteriorPixels": 355676,
+      "partialClothingInteriorFraction": 0.12034267142005646
+    }
+  ]
+}

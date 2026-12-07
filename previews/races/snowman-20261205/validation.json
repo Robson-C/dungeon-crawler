@@ -1,0 +1,63 @@
+{
+  "result": "passed",
+  "variants": 3,
+  "metadata": [
+    {
+      "id": "a-classico",
+      "alpha": true,
+      "margins": true,
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "9edbb222a5d9815675cf5f2506de5d74e2f2db6cad36506afd788ece96722537"
+    },
+    {
+      "id": "b-glacial",
+      "alpha": true,
+      "margins": true,
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "25e75684205f8125f9a251c6bd136883365bb6019ee6726506afbce83a55ddeb"
+    },
+    {
+      "id": "c-robusto",
+      "alpha": true,
+      "margins": true,
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "f02ac26914146e3cc6a4d6fd9efd34f69b4e2d14f4693025bdd332aa75f3f328"
+    }
+  ],
+  "preservedActiveFiles": [
+    "index.html",
+    "gameplay-art.js",
+    "game.js",
+    "character-rules.js",
+    "items.js",
+    "abilities.js",
+    "inventory.js",
+    "catalog.js",
+    "style.css"
+  ],
+  "productionApplied": false,
+  "selection": null,
+  "limitations": "Preview only. Local PNG inspection and alpha/preservation checks, no animation, gameplay, native browser or weapon-contact claim. User choice pending.",
+  "visualInspection": {
+    "passed": true,
+    "checks": [
+      "full figure and both boots",
+      "shared Adventurer outfit and palette",
+      "snow face and exposed snow fingers, no human skin/hair",
+      "empty hands, no baked weapon",
+      "three-quarter right neutral stance",
+      "transparent background and no haze",
+      "112/56/21px comparison inspected"
+    ],
+    "note": "B unrequested haze removed by image edit before presenting; not applied to runtime"
+  }
+}

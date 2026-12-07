@@ -1,0 +1,291 @@
+{
+  "task": "P-DRAGAO-PERSONALIDADE-20261206",
+  "incomplete": false,
+  "status": "completed locally",
+  "mastersFrozen": 9,
+  "sourcesReceived": 63,
+  "pending": 0,
+  "applied": [
+    "guardian",
+    "elementalist",
+    "alchemist",
+    "berserker",
+    "healer",
+    "blacksmith",
+    "scholar",
+    "monk",
+    "accumulator"
+  ],
+  "validated": [
+    "guardian",
+    "elementalist",
+    "alchemist",
+    "berserker",
+    "healer",
+    "blacksmith",
+    "scholar",
+    "monk",
+    "accumulator"
+  ],
+  "draws": 23616,
+  "hands": 477,
+  "warnings": [
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        132,
+        6,
+        128,
+        11
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        108,
+        5,
+        134,
+        10
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "r": 0,
+      "c": 2,
+      "margins": [
+        118,
+        6,
+        131,
+        10
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        105,
+        7,
+        117,
+        11
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "r": 2,
+      "c": 2,
+      "margins": [
+        109,
+        7,
+        117,
+        30
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        125,
+        7,
+        121,
+        17
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        93,
+        7,
+        115,
+        12
+      ]
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "r": 0,
+      "c": 2,
+      "margins": [
+        102,
+        7,
+        130,
+        11
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        116,
+        7,
+        138,
+        14
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        109,
+        10,
+        114,
+        5
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 1,
+      "c": 0,
+      "margins": [
+        99,
+        6,
+        142,
+        6
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 1,
+      "c": 1,
+      "margins": [
+        114,
+        5,
+        133,
+        11
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 1,
+      "c": 2,
+      "margins": [
+        100,
+        5,
+        78,
+        12
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 2,
+      "c": 0,
+      "margins": [
+        72,
+        7,
+        79,
+        19
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "north",
+      "r": 2,
+      "c": 1,
+      "margins": [
+        79,
+        7,
+        97,
+        19
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 0,
+      "c": 0,
+      "margins": [
+        123,
+        11,
+        105,
+        7
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 0,
+      "c": 1,
+      "margins": [
+        89,
+        12,
+        110,
+        7
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 1,
+      "c": 0,
+      "margins": [
+        77,
+        8,
+        87,
+        6
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 2,
+      "c": 0,
+      "margins": [
+        58,
+        5,
+        70,
+        23
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 2,
+      "c": 1,
+      "margins": [
+        70,
+        6,
+        102,
+        24
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "key": "southeast",
+      "r": 2,
+      "c": 2,
+      "margins": [
+        140,
+        5,
+        90,
+        24
+      ]
+    }
+  ],
+  "regressionsPassed": 6,
+  "nativeBrowser": false,
+  "published": false,
+  "goblinImported": false,
+  "lastUpdated": "2026-12-06T20:21:44.558Z"
+}

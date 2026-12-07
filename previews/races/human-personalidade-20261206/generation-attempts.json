@@ -1,0 +1,48 @@
+{
+  "task": "P-HUMANO-PERSONALIDADE-20261206",
+  "stoppedAfter429": true,
+  "results": [
+    {
+      "job": "guardian",
+      "key": "south",
+      "ok": true
+    },
+    {
+      "job": "guardian",
+      "key": "east",
+      "ok": true
+    },
+    {
+      "job": "guardian",
+      "key": "southeast",
+      "ok": true
+    },
+    {
+      "job": "guardian",
+      "key": "north",
+      "ok": true
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-opposite",
+      "ok": false,
+      "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1796600588,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":1440,\\\"resets_in_seconds\\\":46374}}\")"
+    },
+    {
+      "job": "guardian",
+      "key": "lateral-first",
+      "ok": true
+    },
+    {
+      "job": "guardian",
+      "key": "northeast",
+      "ok": true
+    },
+    {
+      "job": "elementalist",
+      "key": "east",
+      "ok": false,
+      "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1796600588,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":1440,\\\"resets_in_seconds\\\":46323}}\")"
+    }
+  ]
+}

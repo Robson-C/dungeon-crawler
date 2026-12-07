@@ -1,0 +1,512 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "classes": [
+    {
+      "job": "adventurer",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          12,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-adventurer/identity.png": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+        "assets/characters/robot-adventurer/identity.json": "a8cf247ac1410e46b1e72b010bef76a3ab04151e893e170c1bed190fec9fa346",
+        "assets/characters/robot-adventurer/prompts.json": "28b5ef60698734b6fe9763afb6f99079bc77943fbca1ce8f74346594608e84ef",
+        "assets/characters/robot-adventurer/registration.js": "e9317e257b1c81111b55f1577a24472ff7db8d786460aca4a4a49ec0fe8b0f3e",
+        "assets/characters/robot-adventurer/renderer.js": "5c51945c55f192ceb3bdfed5d4358265d4a0fb34e7496c4a861e829b9371e1f5",
+        "assets/characters/robot-adventurer/hand-inspection.json": "e8662b8beef3774a865e086af9ef8ffa6e8d2e7bfd294bbd16ad8cde895e4ebe",
+        "assets/characters/robot-adventurer/robot-adventurer.webp": "9d3da21534dfee514af104aa638547080414a793ab6502f10c1a2b4c01f6d299",
+        "assets/characters/robot-adventurer/adventurer.webp": "7577626b6d3fefe9e4a8e9c665b82b627b23d3aed7a45ec340a5df91fdb64efa",
+        "assets/characters/robot-adventurer/sources/east.png": "f91ca8f6ce866ee4fe19b0aeebefe7eb15eac996eb104911d6f92b5aaea1c2e7",
+        "assets/characters/robot-adventurer/sources/east.json": "d2e2795da8e88f5764f2a173c272bf0cfe80da6bcd812a4e2dd5031679e2fb42",
+        "assets/characters/robot-adventurer/sources/south.png": "997623242544f5e2821b97bdf0f0d25d1d6fc6d211281b26264d366835c1b920",
+        "assets/characters/robot-adventurer/sources/south.json": "a159e24bb4f4b1f6108f0b7624be30ad13d568616ea37a47ca4e84fbb4fbd7b1",
+        "assets/characters/robot-adventurer/sources/north.png": "3bf369d7b742c121615838e0c9cc66cc24e44a59c1f42c7c9dcca819fe4fae8e",
+        "assets/characters/robot-adventurer/sources/north.json": "64f71671af46faec1c981568249e2162132bca9ff406ce544f6cc08c4b95fb37",
+        "assets/characters/robot-adventurer/sources/southeast.png": "3e1270975bae0651473f38730dc57c349f581f7406ebe8aceb36162bc7c2b187",
+        "assets/characters/robot-adventurer/sources/southeast.json": "5722867152293161cc48845a75a236755378e8e69011ac07d5e183b4fb7f7aee",
+        "assets/characters/robot-adventurer/sources/northeast.png": "de021b5b52e38181743e40c1e7aadf03b03e9da30d68a772d9a5a4ee165007b1",
+        "assets/characters/robot-adventurer/sources/northeast.json": "1d71689ae75eb893a7a75ef6722e2cac9de29d73a712e160160683dd76c10aab",
+        "assets/characters/robot-adventurer/sources/lateral-first.png": "fbeefb10b5446c07bdd825f3c1d7a09de7fa33e3e68387ea4966619d1f2b8779",
+        "assets/characters/robot-adventurer/sources/lateral-first.json": "5d86ef7b2c5910902afaeb0ca1756bd5ef860e40e286426180d2166dc884d7b0",
+        "assets/characters/robot-adventurer/sources/lateral-opposite.png": "d8750042c840b5b1d00ac1bbc3e4b493279b5ef23c833d7ff804e1c1d6465e5d",
+        "assets/characters/robot-adventurer/sources/lateral-opposite.json": "d6cd8f4bf75a3e10418e38f572c72ff725fee7e9d68f9ff3b7a94cf996875741",
+        "assets/characters/robot-adventurer/master.png": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa"
+      }
+    },
+    {
+      "job": "guardian",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "guardian",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          13
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-guardian/identity.png": "a528816c4aa81fe46bc8ccf018fb9d4fbde34e0b783257318d75a4413f951352",
+        "assets/characters/robot-guardian/identity.json": "0fad5d77d45481c0767e2f8362b4c0ca66de9e31e63e8fcdd48b5e3305054f26",
+        "assets/characters/robot-guardian/prompts.json": "dd39690e1c9a7d9de945dd0aed9414aadb4340e80bb54b9013bcdbc343c2c5cc",
+        "assets/characters/robot-guardian/registration.js": "c021b5f55e23a705c790d8b7c7fed43ffecd71497f800791ed69e15333518e80",
+        "assets/characters/robot-guardian/renderer.js": "310d975e7adc13664b501ea71ea564cfe4e4a97c53ebb9d4a87f0131d702b0ce",
+        "assets/characters/robot-guardian/hand-inspection.json": "14a1490c51bb52079a78ae211b81682fc9be6c7ac5d7513ea38f9c4496b4bb05",
+        "assets/characters/robot-guardian/robot-guardian.webp": "057ca8d5d620d23e151814c4188e4dba06d82dc291dc52d10fc0709f1d36abca",
+        "assets/characters/robot-guardian/guardian.webp": "17de26b47346632edd7e76de2c519cfd027eeea2adab19d43f8104ee980e8654",
+        "assets/characters/robot-guardian/sources/east.png": "ff3dc79ab0d8c445fe7192825586634a31000245f268ff27bb9f2c8cad6a062c",
+        "assets/characters/robot-guardian/sources/east.json": "a238d4055ca126156138bb3d345265313aaf3d4c6e6ec51052a084abd2dbe175",
+        "assets/characters/robot-guardian/sources/south.png": "d57e52066587f3209408ee7744a56012623f43771de9714d5c242c47c86aeffc",
+        "assets/characters/robot-guardian/sources/south.json": "9c1786a4099d70c4bbced21f8f9a69000ffcd04abebdaf9bf96e7d31e012caa5",
+        "assets/characters/robot-guardian/sources/north.png": "9483f0c0891fd394389037008b2f77e245eb7135fb3becd1ed7e5afe98796d58",
+        "assets/characters/robot-guardian/sources/north.json": "66eb6c26bf4a2adfddfcbce341a9a45ae8d8a07ea279e11555a79e8a2eb3cfd1",
+        "assets/characters/robot-guardian/sources/southeast.png": "502dd7f516955ba8a6a95589533d14c61e2bd122115c1aee1760de0a467538aa",
+        "assets/characters/robot-guardian/sources/southeast.json": "7b7cf7f27b5707069e42564e356f12a7c52467266a95884f6d91d1845637b19b",
+        "assets/characters/robot-guardian/sources/northeast.png": "05a38ff6ad147415a2db29b6c817dbc5acf331a5a69892e0c099d652be5af6f2",
+        "assets/characters/robot-guardian/sources/northeast.json": "4c492bc70a57511f41e8908cd27118a86cc71e59e5161097a37e9a45705a8975",
+        "assets/characters/robot-guardian/sources/lateral-first.png": "a0a431c7c2d9f3126e19d42f82202d8346517be558326abb361b09855320ec06",
+        "assets/characters/robot-guardian/sources/lateral-first.json": "81d75fe27e1b18c9d7aa1a27c77225a9cfe69a6c26f09f8b13d56cb6978195f0",
+        "assets/characters/robot-guardian/sources/lateral-opposite.png": "9513610f4487edcab9783152213698448f98dbe85f87eafd1ebe3a6dc5b70e3a",
+        "assets/characters/robot-guardian/sources/lateral-opposite.json": "c66a8174ff430df79793e98de0b7b93c4a587ba64f7f459065c40f1f54f32372",
+        "assets/characters/robot-guardian/master.png": "a528816c4aa81fe46bc8ccf018fb9d4fbde34e0b783257318d75a4413f951352"
+      }
+    },
+    {
+      "job": "elementalist",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-elementalist/identity.png": "2e08f776d59054eb5e1fb0d2d38a479d029ffc6463e44b37ac81b2eb5123832d",
+        "assets/characters/robot-elementalist/identity.json": "463f2d7fcd0f98e26995a318d6f4c1dde81c2c12c0b3d8d18e8fb4fd905652b7",
+        "assets/characters/robot-elementalist/prompts.json": "424daa2cc0fbc5f5f5a905b404970b5a1e06017d97701890a36d4e102ff3723b",
+        "assets/characters/robot-elementalist/registration.js": "e709fb57ac79bfb108d3ec9b5ea791880afb7c929281ad50456feeec70f4f465",
+        "assets/characters/robot-elementalist/renderer.js": "418162341789b9bdb65f35ec372d40602ba9d2fc22281edd4d998a39191265a1",
+        "assets/characters/robot-elementalist/hand-inspection.json": "5343382cbc0b29079d39ba700ab710ff5aec801a3327d3c7e07b861ad0ba54a8",
+        "assets/characters/robot-elementalist/robot-elementalist.webp": "4e21b3ae79404ac64d3862f843b3b509b50407ed2874ad4dbe18907cd3d1f7b6",
+        "assets/characters/robot-elementalist/elementalist.webp": "2727e40bcb9b8beb3d551196c071dd8d76d58616aff79496c2a353b8a5be14cc",
+        "assets/characters/robot-elementalist/sources/east.png": "7b3efcc732d7b33edbd077b779766176a555114f3f45af5266c6f45c0c043ab8",
+        "assets/characters/robot-elementalist/sources/east.json": "dbfc4350b984509bfb8ff3df4cfb84bca81be973f8eca5c5f19105d4562cd388",
+        "assets/characters/robot-elementalist/sources/south.png": "3d5f4d4f2674b1124be8b4fe79d8ac788fde5a3c5c46ab505be25a0cab8f00e2",
+        "assets/characters/robot-elementalist/sources/south.json": "a6a2d812904757124169638cea4d1e85bbc39c61b053354dcac83ca7118900db",
+        "assets/characters/robot-elementalist/sources/north.png": "813c0b4203de4e398f1948c368b075bdadbb2aa9d06b0c33d31e6725761070ed",
+        "assets/characters/robot-elementalist/sources/north.json": "fbab2ea978fa0919adedcaaf112c17704fdcf7440cf351f4e91fe0cd32d03f67",
+        "assets/characters/robot-elementalist/sources/southeast.png": "3f1906a6edc543ee3d85023737c81f113d7fc1e5e65310661adf47198865161c",
+        "assets/characters/robot-elementalist/sources/southeast.json": "083775ea938a14a2cf09148b054590a0dcd9c622f209058238778f848b173c41",
+        "assets/characters/robot-elementalist/sources/northeast.png": "94e8d48d91687b30051708a84107350c0760a53c78b1f4b4bb3641ce204ddf2c",
+        "assets/characters/robot-elementalist/sources/northeast.json": "e29fc4554baa2a50ab08abd3c83bfe275c58de0c3c8b2eb7494ea98e4daa444a",
+        "assets/characters/robot-elementalist/sources/lateral-first.png": "067501112856ec02d67beeadcfcddbc2dc52dcae17afef7cbb090e7eb2a8cce0",
+        "assets/characters/robot-elementalist/sources/lateral-first.json": "011ff53913e8935bf25a64b0a6b6fe4ea6a2f9fc43841fbc21fd85e9b9054782",
+        "assets/characters/robot-elementalist/sources/lateral-opposite.png": "b4c90295a4b4cf2771c3c464c59d447315e2338fbcc66fffa2febc8341166d19",
+        "assets/characters/robot-elementalist/sources/lateral-opposite.json": "f7200165928426fefd0a725940ca5f5265012422c636076770e3373830c1b902",
+        "assets/characters/robot-elementalist/master.png": "2e08f776d59054eb5e1fb0d2d38a479d029ffc6463e44b37ac81b2eb5123832d"
+      }
+    },
+    {
+      "job": "alchemist",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "alchemist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-alchemist/identity.png": "2089ed1e35c59c67904cc57d6370831141825797273e1117133e17bf20b13994",
+        "assets/characters/robot-alchemist/identity.json": "f794a5c795aab03a852e490d28405ef6e6366ab8d4b614c70151037c1a4d6db0",
+        "assets/characters/robot-alchemist/prompts.json": "5bb2f19714a784ae24c2a1668afec991dbdcf298f85c0e6face4b1610d3094b8",
+        "assets/characters/robot-alchemist/registration.js": "8d0bc81a79477997286bafa8555ff2c0fe50347e6c444e5a12a6b8268b9a778c",
+        "assets/characters/robot-alchemist/renderer.js": "cd12213534afc286831de68837f22c10e41fb20747a806b317f8fe45228e554f",
+        "assets/characters/robot-alchemist/hand-inspection.json": "a3a90c04a7ebce83392288828b57bf112166cc0463688e488b6dfc7cac60f363",
+        "assets/characters/robot-alchemist/robot-alchemist.webp": "09b7647a54182910cddcfb0f426e7bc98eff877afd1db6486712f0dab01d769c",
+        "assets/characters/robot-alchemist/alchemist.webp": "92ce8a8c55a638f6f487591d01341d9c38f91c7521983bc3c327c07a0cb19188",
+        "assets/characters/robot-alchemist/sources/east.png": "e86040008723287d33ed032f101d27f1ba9e38b9beec8c808c1c30beae95229d",
+        "assets/characters/robot-alchemist/sources/east.json": "1e4c35fea154b6a900cdf7188c512820937ac03ebb4983d4547e6946d329c549",
+        "assets/characters/robot-alchemist/sources/south.png": "c6a47b60fbc45b9e027b9288a2a3f71aa233f6b3038b9b65e60da9f3a9aea4e8",
+        "assets/characters/robot-alchemist/sources/south.json": "3e8ac7f76f47ba8bb506ff524aab0b6ea5789f97d52c1127e095b353b9e254b8",
+        "assets/characters/robot-alchemist/sources/north.png": "2f596c79bf53e5d68c6c34797f8a622d53d2940f006952976bc25a32da31d20f",
+        "assets/characters/robot-alchemist/sources/north.json": "892f78d1f280b83f34d9cba96a25e22188c4cbdf2c8a13b413ce96903cfd22a0",
+        "assets/characters/robot-alchemist/sources/southeast.png": "5dc18ec1de5914f3a87fdc472383ec71b4fae83300faa18f685fc85c664e2b57",
+        "assets/characters/robot-alchemist/sources/southeast.json": "4086c73ed696dfceb625b5771ffcbefda24852deaa46c56f6f19676969f449ad",
+        "assets/characters/robot-alchemist/sources/northeast.png": "0a55e21b96ad6f51e2922d283cce3fb3631011ab6c610b39a88b6d3b548e018f",
+        "assets/characters/robot-alchemist/sources/northeast.json": "bfa92c6e979bcb9a2ac77861b6be6e90f28826cc06de9883b4463b549f83d5b0",
+        "assets/characters/robot-alchemist/sources/lateral-first.png": "78b5930767d31ca57e2c17f4b3ae0937fbdf175f7e074ca63effe57e4b07c286",
+        "assets/characters/robot-alchemist/sources/lateral-first.json": "3f2e0764db825f2455626a3e41c3e1cf1d64b4be363f50ef16a731ef1255a5da",
+        "assets/characters/robot-alchemist/sources/lateral-opposite.png": "a55fee95b15e3eb3216245d073bbd5b10cecc154c94c8191b84d2a80d31c69e2",
+        "assets/characters/robot-alchemist/sources/lateral-opposite.json": "ea98d3703ec03907a0bd37294b45f0199c712f24f4326f22a4e91aed3bd78c59",
+        "assets/characters/robot-alchemist/master.png": "2089ed1e35c59c67904cc57d6370831141825797273e1117133e17bf20b13994"
+      }
+    },
+    {
+      "job": "berserker",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "berserker",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          13,
+          8
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-berserker/identity.png": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5",
+        "assets/characters/robot-berserker/identity.json": "44d9affbd86ad89645ccd10dde79f4ed0a848447a6a286cf9602422d075e988a",
+        "assets/characters/robot-berserker/prompts.json": "7b67c7cba3687656a0d711f8450dab326196282cfa61e8b56671998ec2bf22e7",
+        "assets/characters/robot-berserker/registration.js": "c859528c2e0b43e636b6f23bad9721d01ae823368b1d55ff844e1b3d6f90e26a",
+        "assets/characters/robot-berserker/renderer.js": "d97e98874dfa9b1b824d9e63af0dbbd97ebea1ae3332fb588e43979e4e9a53df",
+        "assets/characters/robot-berserker/hand-inspection.json": "70afb555b6a696c2d3249b958be7099e004343922e47d0ab82f91b8cc9b95a73",
+        "assets/characters/robot-berserker/robot-berserker.webp": "dfddb4b0b86db0ca834deb23ad32be31f22afc7fcdca045794e91407482b289c",
+        "assets/characters/robot-berserker/berserker.webp": "32fc8cbe5d748f012b23813d8cad0e141a1df5646ca8eac8f5d88afcbf3dd152",
+        "assets/characters/robot-berserker/sources/east.png": "cf0bd65e1b4103b070821b9e678e78b89ab22598f1a43127ba5299adad8d5773",
+        "assets/characters/robot-berserker/sources/east.json": "f1179761652584d30e07f231a769d5e4ffac76462e73533244424663b6677fa4",
+        "assets/characters/robot-berserker/sources/south.png": "31dcf30ad578524061eb457b181a0a79ef19a8300ad6f0bcfbb429343c3abc23",
+        "assets/characters/robot-berserker/sources/south.json": "2b7fc04c8c46fcb6cc29b43422406b5236e25a65614fe62f0cea8ca6a9bd0540",
+        "assets/characters/robot-berserker/sources/north.png": "a80a99b2cf49b508e0bad941c59fc0034694fb2e0ef62f005ec62d88912abfd1",
+        "assets/characters/robot-berserker/sources/north.json": "7341ce73e67e5498e38231b45bafe3b8e565f3c5c11ef91a0b960c55437684fa",
+        "assets/characters/robot-berserker/sources/southeast.png": "e6a26e5e6b93b32bb34a4a323a58b08ece8e46f1b26d6efb324fef6a83393987",
+        "assets/characters/robot-berserker/sources/southeast.json": "1ba194fae0cbbb9e64a50cd9e329a25ad34bd7958b092f158cc6bbb031204ef4",
+        "assets/characters/robot-berserker/sources/northeast.png": "c4b8407a72723ceab7f2675a4814272dc120bef090de4ceda0a5e5ca51ed705e",
+        "assets/characters/robot-berserker/sources/northeast.json": "6f716fcb694f54879aa458da5c2737693f72a1a00e2d601c43995b4df94487aa",
+        "assets/characters/robot-berserker/sources/lateral-first.png": "c0a398fc9d7eb4b2b7556b64a39f750a1db143b0ebc1a19db9a541cd4af918f3",
+        "assets/characters/robot-berserker/sources/lateral-first.json": "572a9d9dea8db0c1808e5a271f3471225d4caa21dab078c871963e5fb47d57f3",
+        "assets/characters/robot-berserker/sources/lateral-opposite.png": "47cd1924251d2a62b62aeb1bc80663944e032f000a72e4cc1eff5c23ae28113b",
+        "assets/characters/robot-berserker/sources/lateral-opposite.json": "ae3141a0cc49b45a9c3dcc1048ffbd50d241ae22161b7cf318df358be9960a8e",
+        "assets/characters/robot-berserker/master-corrected.png": "4d17c9ec86e73a301e2324104453caa5b4a61acf2535d185238fc5811a8c13e5"
+      }
+    },
+    {
+      "job": "healer",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "healer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-healer/identity.png": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741",
+        "assets/characters/robot-healer/identity.json": "b09cbd7556f5e1721aa85f7044eebe7cb65a53f90b0ccc424f75332993f1c155",
+        "assets/characters/robot-healer/prompts.json": "d1c0888ff6f91c5bf6ccf1a6efed64c93fb10fb47c2fcb9a73411ff0850de996",
+        "assets/characters/robot-healer/registration.js": "e3331f6a52032a79694b49228fea05b29276ac844f3400c61f070b6e8c35f130",
+        "assets/characters/robot-healer/renderer.js": "ef97585bb9f6ed4f7cbb03d0ac522573010ea0adc31c747159ab86b8e8373944",
+        "assets/characters/robot-healer/hand-inspection.json": "62e941f431515f8fcde08d981189e5177762aaeae9145cc100d2aa73536f786d",
+        "assets/characters/robot-healer/robot-healer.webp": "34ecf4506d8d6bd5f095a054c3d2478e5d444321b65e3aba0e2892bc09ae1da8",
+        "assets/characters/robot-healer/healer.webp": "5a231753321c1075ff0c6f09ccb1b46b2dc8281c099f36bbdf01e1be342a746c",
+        "assets/characters/robot-healer/sources/east.png": "98fcc920a1a0f07d3862c0db29a0ddd744aaab4c88e35b98d454dbbb7120d2a9",
+        "assets/characters/robot-healer/sources/east.json": "15122559f05a23929d2d38daed4ed169a06f6945b227dc1060b0f8d2048089ca",
+        "assets/characters/robot-healer/sources/south.png": "fa7b4051fa098c3b442d3ef37aae31845b6cdd43885cc6d035a934aa02b5766c",
+        "assets/characters/robot-healer/sources/south.json": "2b38bd4f650a8429d0cb680d172c6cc7eac8375f58720f74bed03eba1307b5db",
+        "assets/characters/robot-healer/sources/north.png": "2fe998cd05aaa51826efc9ca6a25ce5ac83a0d37f26999b89825449321bbd882",
+        "assets/characters/robot-healer/sources/north.json": "916ff64b1d926ee000a4a8d20cf4b1c84edc7a1a10769c5d68e19c1b17f31b65",
+        "assets/characters/robot-healer/sources/southeast.png": "c0190625584c37e61ff113e06765529ac81c7b7e16ea0a1265720c8bddd5cba0",
+        "assets/characters/robot-healer/sources/southeast.json": "5afbff66a7b21945065639487505db3faacea3d6080a7dd4a23bcfb837284cde",
+        "assets/characters/robot-healer/sources/northeast.png": "b421e20e272170e4c5a73ff055c08ff802f6712cf50f0ec9fe25bc6abf3fad13",
+        "assets/characters/robot-healer/sources/northeast.json": "3abdfc7539259e78ddcc83f2ee6adb97f38ab6960fc3ce2a609a9d8861230cbe",
+        "assets/characters/robot-healer/sources/lateral-first.png": "8375e965aaa7b71c6b839e7783b39ae632c23f2419756346ca761eb8154cae58",
+        "assets/characters/robot-healer/sources/lateral-first.json": "343cb17a76c4509ba989082828775089b2b5cd22a3abbafc17947fd247acca80",
+        "assets/characters/robot-healer/sources/lateral-opposite.png": "7cacb591d2fd617df1cffb1b1fd14ce4516c2228c58fed489908bc81122f5528",
+        "assets/characters/robot-healer/sources/lateral-opposite.json": "f9752c74946148dc168f4b13a4de19eb6e55c3964382337035d86aeff7269935",
+        "assets/characters/robot-healer/master.png": "248b999bc4639366436fa0721ea3431142c134dbe713ff4d94d03ee8e1874741"
+      }
+    },
+    {
+      "job": "blacksmith",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "blacksmith",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          11,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-blacksmith/identity.png": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0",
+        "assets/characters/robot-blacksmith/identity.json": "d737bb70c14c281c4762bbfb8476a0af3f1d6d46f33a78dba4c47d25da71e2dd",
+        "assets/characters/robot-blacksmith/prompts.json": "7f72c803e60bba43e442de80112f384c72a441284575a2cce520cdf9532d1bc0",
+        "assets/characters/robot-blacksmith/registration.js": "3e8f1bd4bcba2061cac3a3ba51e55e4d4a893e198d7db5deafa2fe9e3371deb3",
+        "assets/characters/robot-blacksmith/renderer.js": "6ca928fc6943d1694cca1405e731b7edb8f66ddd0917f5bee7202b82e6948577",
+        "assets/characters/robot-blacksmith/hand-inspection.json": "7323a6a04ca17c92fca85b405e4024e250c469013c023c288eb1b57e3b862241",
+        "assets/characters/robot-blacksmith/robot-blacksmith.webp": "b7a61c867adab88201935956237d2d3015e4c94e593b27c5fc773a1d89214c2b",
+        "assets/characters/robot-blacksmith/blacksmith.webp": "a05ac22f77321d2f09395205135920a34ff4f5b753135a5de6feff72c4a2966f",
+        "assets/characters/robot-blacksmith/sources/east.png": "26531005ecbbf8f2974f2306454017a23317dfdaee0c8b9d4769456f2ada8ce9",
+        "assets/characters/robot-blacksmith/sources/east.json": "1bcc3ea64c8ef5f17e0c8009d80555a8e27aadeb6b9405cfa70a7b44fe771dd3",
+        "assets/characters/robot-blacksmith/sources/south.png": "097d76e76403d6e03216ea33a524baf80fcf8e19c402864eb175c61b6abf8cc9",
+        "assets/characters/robot-blacksmith/sources/south.json": "c6f13f8529d02d89974612f163998bc8879cdb20ca9f89361e6773c7f335144d",
+        "assets/characters/robot-blacksmith/sources/north.png": "da149e1c1d909a9230111745973e3b27bda75f13128ba7f847396f7a6c37c885",
+        "assets/characters/robot-blacksmith/sources/north.json": "66a94f3cd9a7e3f2b3965fe5eb64c3b67dd39b7f6dd9e650dfde572fe02bb1dc",
+        "assets/characters/robot-blacksmith/sources/southeast.png": "84accdc621cd41cbf2b7821d75d27770e84bef7f87719d78e1447b32c16838dc",
+        "assets/characters/robot-blacksmith/sources/southeast.json": "0eb0ed72fb6702e8522837b99dec60925b868cbd8c18d95354b152af621ae84b",
+        "assets/characters/robot-blacksmith/sources/northeast.png": "bb57a4fcd4b33c6eaf3ee7a29540af4158316122f246dd8e0b5021847bb4cc7f",
+        "assets/characters/robot-blacksmith/sources/northeast.json": "d5d00d12823f87f504281d18c239697916518ea209bac01ef4b55be656eff8fd",
+        "assets/characters/robot-blacksmith/sources/lateral-first.png": "8590f17e46bd10936470c0ac73748ce987ea7a9af176923346533c4f1d01967b",
+        "assets/characters/robot-blacksmith/sources/lateral-first.json": "d7b45d9fb0f4b7c78992fbe709d32522dbcba13a86433da15b968beb3340ea7a",
+        "assets/characters/robot-blacksmith/sources/lateral-opposite.png": "6318ffd8ad0bc2737b03b521860f37621ad23bac595ff87babdf3bd016619a4b",
+        "assets/characters/robot-blacksmith/sources/lateral-opposite.json": "2218ce6419fcf4d251ccc541821eaed42dbc7b4debdac7648cade4a54da66f43",
+        "assets/characters/robot-blacksmith/master.png": "1ecb8657e684b71ccee6277af4a2bacd6b35b0aeb59966dea1e9eeecdb420ff0"
+      }
+    },
+    {
+      "job": "scholar",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "scholar",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-scholar/identity.png": "b83fd49d9a2e10615b73a4297f94ea63c191a2c6795a9b4666951c24567b6895",
+        "assets/characters/robot-scholar/identity.json": "fc44f3932450087a6d36b30c90401640d535ad8397a8de146ef8f3205e6fc67c",
+        "assets/characters/robot-scholar/prompts.json": "e110ca651047822a6e66031c29c64579e7343dea18098051042518b0252c4784",
+        "assets/characters/robot-scholar/registration.js": "033c86aaa80bda0fd18644a446ea086591ae9e55207d7490b2775031f16a134b",
+        "assets/characters/robot-scholar/renderer.js": "5eeabef68bd54cef921003c1dce1b486f2f26d84337c8e7bcae91b0c8cbd86b0",
+        "assets/characters/robot-scholar/hand-inspection.json": "1418a9778c8425a38c5843e71a07b8d718620175a4a04e3b89e0f4cde9cd3531",
+        "assets/characters/robot-scholar/robot-scholar.webp": "6bd2837e4594a1d704eb366254f64e39730f3a63fbb1fcadecc87bbbccd78cf7",
+        "assets/characters/robot-scholar/scholar.webp": "4c1d62d0246d10d327cd151455c8957d2811e9625b48c781b44c8c702e88ef50",
+        "assets/characters/robot-scholar/sources/east.png": "897bd0949c1498a3638c32b3f0b19f0eec2f5168e7eee70881a3b5d374a50e76",
+        "assets/characters/robot-scholar/sources/east.json": "d6b990224b10940b3a51f7305248b14a386017a78b7c650290a5c14c40136e94",
+        "assets/characters/robot-scholar/sources/south.png": "78715d7a15d4cfff7d1cb458af2f7dc373e57741d59071dd656386e3488e93aa",
+        "assets/characters/robot-scholar/sources/south.json": "998250643f482681780d9b7f5aece7c729eae45a85779c1ec2aa32510cba99a5",
+        "assets/characters/robot-scholar/sources/north.png": "37f4076dd3e18bb2b5f68c6cee96f154bc02a1e64781711427679682cd774c9c",
+        "assets/characters/robot-scholar/sources/north.json": "25743d8dd686d0dbed68d5c16f80a73a3ec05197bafe2523410441c85c325d11",
+        "assets/characters/robot-scholar/sources/southeast.png": "f5321d179da38e147c8463b79cc02ee4a99510fdb265e56b5a33307999ebdbe1",
+        "assets/characters/robot-scholar/sources/southeast.json": "99c7b49444dadf4f6449243508f32c1d1082ce8425710921ed75e017fc94ad93",
+        "assets/characters/robot-scholar/sources/northeast.png": "10b50f6f420c3d801e66a265eb51213f3780e4ee8336cd5c95765aed2d9be1a4",
+        "assets/characters/robot-scholar/sources/northeast.json": "a82490b400bcfe8577703a159c38b65135be7937c7565c4723e9a7887c11f48e",
+        "assets/characters/robot-scholar/sources/lateral-first.png": "8f7343737bce68c5f4ab09af6cf6cea034d8de231d3572b83f4844e5a6966315",
+        "assets/characters/robot-scholar/sources/lateral-first.json": "398763ab896412fafe326e20c30d7294c3ee6f58f09dba70bbafa4153890b95a",
+        "assets/characters/robot-scholar/sources/lateral-opposite.png": "4d1eb09e33b30ca551de11999b7dd17a21623c18e26c94052e41305ff446d9da",
+        "assets/characters/robot-scholar/sources/lateral-opposite.json": "70862002a26821679d452d37faa1c3f3c6b7e7680b8df5e8701664aaec98b0cc",
+        "assets/characters/robot-scholar/sources/east-corrected.png": "dcf529c21b445cfc848073c1874bd9460baa8c9f7a2c9c0375ea6a838c6f9d5b",
+        "assets/characters/robot-scholar/sources/east-corrected.json": "416bc24e4d4d4dc772c9deadb4f5a6cccc3ca287a54587d48a7547ed8dc82e2d",
+        "assets/characters/robot-scholar/master.png": "b83fd49d9a2e10615b73a4297f94ea63c191a2c6795a9b4666951c24567b6895"
+      }
+    },
+    {
+      "job": "monk",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-monk/identity.png": "5667eaf1a51fc9973e365c27e20c4a90d155598c7e738aba1f992c4c4173b72b",
+        "assets/characters/robot-monk/identity.json": "4054d3279a6a2bf2af9e67307b5c2916b36046d4998f17c95a586068ee7983fd",
+        "assets/characters/robot-monk/prompts.json": "9d3bac380e749012fd0aeef7ec705aa7541a83315a3f8b98ade51a4de54c9cdb",
+        "assets/characters/robot-monk/registration.js": "c6b3f86161bd251998bb1faa6f1fc5f5f9982770f31be8e4e54458ae0d69c01e",
+        "assets/characters/robot-monk/renderer.js": "8c9ded6efdf3861f415cae8cabcba0c78c25e6e0e59154e14d5591a86a9e1472",
+        "assets/characters/robot-monk/hand-inspection.json": "f953ff40708e9f766678af673de4cce612526c6f7066386e527027b64c955e76",
+        "assets/characters/robot-monk/robot-monk.webp": "9723431116f926547e088f053136942e2a927be261c647387bcca8c8bdf023fd",
+        "assets/characters/robot-monk/monk.webp": "6b92cbf4e2a6aa72fa7ee183a85b836ab1efee01204aef21de533ddbf746430b",
+        "assets/characters/robot-monk/sources/east.png": "8d0440fc9ef505599a68a6f23aa4dba63fad25425f78839056fc837953b619ea",
+        "assets/characters/robot-monk/sources/east.json": "a3b66e87af123ec9a98997d2c7687bd8c1eb9bf9b21b1104e939ed6574aafe72",
+        "assets/characters/robot-monk/sources/south.png": "7618dc014dc4e3060e31c863678b1014783a2b2142efd5dc4732ce37fc6ac986",
+        "assets/characters/robot-monk/sources/south.json": "b2bec25de055364817e21511777cbd9564268d559d849899f210c8ebeea139b3",
+        "assets/characters/robot-monk/sources/north.png": "cc9932d806cadb65a95a3e531f622c35d8bfe40b7e69c4490290f336cc1345bd",
+        "assets/characters/robot-monk/sources/north.json": "a50c1d09df62e6ac30db8c47eab9a1cd0b0a2b2f988faabebf008326514a5a47",
+        "assets/characters/robot-monk/sources/southeast.png": "7e669c253ee4bf2efc99a41874162b400e3f758e0f6552c717974b63f50e315b",
+        "assets/characters/robot-monk/sources/southeast.json": "e6170f2ee1c90e9b0b9f7d3073843ae529b216ca21d2d9d7ca7d4fcbf11b6c19",
+        "assets/characters/robot-monk/sources/northeast.png": "a68b8b356fd4fbd098469c6d5d4fbc160e1caf2f32e20a20ca02333a9da900a0",
+        "assets/characters/robot-monk/sources/northeast.json": "c433fc604b51a04c93be8e3dd0af294eced267c418789b06b5f3033f6754ec25",
+        "assets/characters/robot-monk/sources/lateral-first.png": "85e73400935e2daa19fa8657db42ca4fb34874b71dab636af63c87c26bed9907",
+        "assets/characters/robot-monk/sources/lateral-first.json": "24a3adaeaea2dd23c9002e467be8f87dce4e2056be5cbe69cfdde30b0cf81840",
+        "assets/characters/robot-monk/sources/lateral-opposite.png": "012e42cbb03fbc4e3c0ab171ea3f61b5af312b7b4f85790a10a584d3136060a6",
+        "assets/characters/robot-monk/sources/lateral-opposite.json": "a1fcbf4945eb0c36869fd0d7ab81e1ffb966d3a66281851c95503a351c041db1",
+        "assets/characters/robot-monk/master.png": "5667eaf1a51fc9973e365c27e20c4a90d155598c7e738aba1f992c4c4173b72b"
+      }
+    },
+    {
+      "job": "accumulator",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "accumulator",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          9,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-accumulator/identity.png": "61ffe05fce2a17684bbdeae1972a5cf1d14e0b1f3217b7fafe6ca7f263a320b6",
+        "assets/characters/robot-accumulator/identity.json": "e9604f1459ab96d895921be7db57b9a0dcb07ba94f3a06ce730196405c6dc0d1",
+        "assets/characters/robot-accumulator/prompts.json": "7f82f33d2fef4cd275b8bfe043c0b272dc3be8c6ee596cf73f7815e0a65513e5",
+        "assets/characters/robot-accumulator/registration.js": "f7b9f4268e03bc3b00b42f7ecbb5e08f0a495ed0e331ee4270a8e3b9ff12b940",
+        "assets/characters/robot-accumulator/renderer.js": "b453306f513b258ff0a492de5d21f624cd0275d509f69861493ef6968a3ecebe",
+        "assets/characters/robot-accumulator/hand-inspection.json": "75410549d69089d50b01fddebc1196f3ef4aaacc198fb0ec032cb5d4bd08676c",
+        "assets/characters/robot-accumulator/robot-accumulator.webp": "3e39ea759010f004e76fc94cd3c8401e7ac4fa2d67b5386f687a13d04df2b315",
+        "assets/characters/robot-accumulator/accumulator.webp": "af3878c3b566c9b7d66bbf49d2a33b01700823b114c30b0a2d8cf6ee755d423e",
+        "assets/characters/robot-accumulator/sources/east.png": "72d620068f7dff8267c5343cde1ea7056f9a55fbbf3e27ad839e69bff796a9d9",
+        "assets/characters/robot-accumulator/sources/east.json": "92177e7e50c4f9a5fb4bcec2ef8196dc044e6615c448513c9b03f85bde6a2eb7",
+        "assets/characters/robot-accumulator/sources/south.png": "b07f4d547b121c6cdaaf0cad7c3476521519dc613265bc69f643d7519cf837f6",
+        "assets/characters/robot-accumulator/sources/south.json": "6937f775859d2415707dc7f55297dc4ba1822371b7bc098685c5ba4b2e62cb29",
+        "assets/characters/robot-accumulator/sources/north.png": "027e5879053c182d11f4435b02082ba330d28d3d146b3bbeb698e78e20e3d67b",
+        "assets/characters/robot-accumulator/sources/north.json": "b3adef5aa211104674b6dc4400c29357705ac3762c86737454125b0d6010baa3",
+        "assets/characters/robot-accumulator/sources/southeast.png": "d4913cd5e58930e268a45f8abadbaa2896b5c4c8f476086e1c37040c6545ef92",
+        "assets/characters/robot-accumulator/sources/southeast.json": "ef15ecee0b3dfc60a11bd8ae6793429f7dadde71be8ef5bf6c860134900a31cb",
+        "assets/characters/robot-accumulator/sources/northeast.png": "3ab9e3c7cc24aa176b7c2724d8f316afcad1e84842bfc8af1ca00fe423be2aec",
+        "assets/characters/robot-accumulator/sources/northeast.json": "23aafd5fbfa0ccbf7b936b6595fbd0e7ff1d336319ad2122355cad9c863eedfe",
+        "assets/characters/robot-accumulator/sources/lateral-first.png": "276b355578b6a1c3066fe480d04d190be07705c9761aaeca857ef0edf80b1a94",
+        "assets/characters/robot-accumulator/sources/lateral-first.json": "86ea1e764537e1dc60dfaad05f05b4c5acd4f992bb7c1fd39dbb9ca5e44dab42",
+        "assets/characters/robot-accumulator/sources/lateral-opposite.png": "e77d387c1ada1ecf55d3c0f4bca63fd2e86213f07b60d237408398443cc6ce00",
+        "assets/characters/robot-accumulator/sources/lateral-opposite.json": "c3b2d9120eb0d440bc7190a414f783d077c12bc0c577c807c276932aec7e63be",
+        "assets/characters/robot-accumulator/master.png": "61ffe05fce2a17684bbdeae1972a5cf1d14e0b1f3217b7fafe6ca7f263a320b6"
+      }
+    }
+  ],
+  "anatomicalPoints": 530,
+  "totalDraws": 26240,
+  "animationSources": 70,
+  "nativeBrowser": false,
+  "integratedInPrincipal": false
+}

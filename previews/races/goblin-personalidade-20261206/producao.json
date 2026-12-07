@@ -1,0 +1,105 @@
+{
+  "task": "F2-GOBLIN-PERSONALIDADE-20261206",
+  "authorization": "User explicitly confirmed full scope via Principal delegation06/12; nine non-Adventurer classes, no new gate per class/preview/lot",
+  "state": "complete-ready-to-import",
+  "jobs": [
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "dir": "assets/characters/goblin-personalizado-guardian",
+      "reference": "previews/races/goblin-classes-20261204/goblin-guardian.png",
+      "personality": "Very short close-cropped dark hair, one small healed diagonal cheek scar, protective stern but proud expression. No helmet hiding ears or face.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / guardian class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Very short close-cropped dark hair, one small healed diagonal cheek scar, protective stern but proud expression. No helmet hiding ears or face. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "dir": "assets/characters/goblin-personalizado-elementalist",
+      "reference": "previews/races/goblin-classes-20261204/goblin-elementalist.png",
+      "personality": "Distinct asymmetric swept dark crest with one pale ash-gray streak, tiny blue bead securing one lock, intent curious eyebrow expression. No aura or new magical effects.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / elementalist class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Distinct asymmetric swept dark crest with one pale ash-gray streak, tiny blue bead securing one lock, intent curious eyebrow expression. No aura or new magical effects. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "dir": "assets/characters/goblin-personalizado-alchemist",
+      "reference": "previews/races/goblin-classes-20261204/goblin-alchemist.png",
+      "personality": "Short untidy dark hair and distinctive small round brass alchemy goggles with amber/green lenses perched on forehead above the original eyes. Clever lopsided grin.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / alchemist class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Short untidy dark hair and distinctive small round brass alchemy goggles with amber/green lenses perched on forehead above the original eyes. Clever lopsided grin. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "dir": "assets/characters/goblin-personalizado-berserker",
+      "reference": "previews/races/goblin-classes-20261204/goblin-berserker.png",
+      "personality": "Longer wild jagged dark mane, thick expressive brow and broader ferocious toothy grin with same small lower fangs; small healed nick at one ear edge. Goblin, not orc or beast.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / berserker class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Longer wild jagged dark mane, thick expressive brow and broader ferocious toothy grin with same small lower fangs; small healed nick at one ear edge. Goblin, not orc or beast. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "dir": "assets/characters/goblin-personalizado-healer",
+      "reference": "previews/races/goblin-classes-20261204/goblin-healer.png",
+      "personality": "Neatly side-parted dark hair with a narrow silver forelock, raised sympathetic but self-assured brows, small sun clasp consistent with existing mantle. Keep shrewd goblin identity.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / healer class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Neatly side-parted dark hair with a narrow silver forelock, raised sympathetic but self-assured brows, small sun clasp consistent with existing mantle. Keep shrewd goblin identity. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "dir": "assets/characters/goblin-personalizado-blacksmith",
+      "reference": "previews/races/goblin-classes-20261204/goblin-blacksmith.png",
+      "personality": "Short rough bristly dark hair, square bronze forge goggles above eyes, subtle soot marks near temple and cheek, confident industrious grin. Two arms/hands unchanged.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / blacksmith class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Short rough bristly dark hair, square bronze forge goggles above eyes, subtle soot marks near temple and cheek, confident industrious grin. Two arms/hands unchanged. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "dir": "assets/characters/goblin-personalizado-scholar",
+      "reference": "previews/races/goblin-classes-20261204/goblin-scholar.png",
+      "personality": "Precisely combed dark side-part, small brass monocle over one eye, thoughtful slightly skeptical raised eyebrow and restrained smug smile. No beard or human face.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / scholar class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Precisely combed dark side-part, small brass monocle over one eye, thoughtful slightly skeptical raised eyebrow and restrained smug smile. No beard or human face. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "dir": "assets/characters/goblin-personalizado-monk",
+      "reference": "previews/races/goblin-classes-20261204/goblin-monk.png",
+      "personality": "Dark central crest tied back in a compact knot, visibly cropped/shaved sides, focused narrowed amber eyes and composed proud expression. Keep long goblin ears, no human topknot anatomy.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / monk class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Dark central crest tied back in a compact knot, visibly cropped/shaved sides, focused narrowed amber eyes and composed proud expression. Keep long goblin ears, no human topknot anatomy. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "dir": "assets/characters/goblin-personalizado-accumulator",
+      "reference": "previews/races/goblin-classes-20261204/goblin-accumulator.png",
+      "personality": "Slicked-back dark hair with a small tied lock held by one gold ring, a small gem ear stud and extra raised proud eyebrow. Rich ostentatious but still slender goblin, preserve existing runestones and jewelry.",
+      "state": "active-validated",
+      "masterPrompt": "Use case precise-object-edit. Chaos Crawl GOBLIN B ESGUIO / accumulator class personality. Image1 is the approved EXISTING GOBLIN of this exact class. Preserve EXACT approved outfit, clothes silhouette, palette/materials, class props secured to belt, jewelry and racial ornaments whenever compatible. Preserve olive green slender adult goblin anatomy, long swept ears, hooked narrow nose, amber eyes, small lower fangs, roughly four heads tall, ostentatious proud identity and matching balanced hand-painted2D fantasy finish. Change the HEAD personality/hair/facial expression and add only the small class-specific personal detail below. This must be a recognizable class individual, not the identical face merely wearing another costume. Do not change race, green skin tone or overall build. Class detail: Slicked-back dark hair with a small tied lock held by one gold ring, a small gem ear stud and extra raised proud eyebrow. Rich ostentatious but still slender goblin, preserve existing runestones and jewelry. Full-body neutral3quarter RIGHT-facing pose comparable to reference, BOTH hands EMPTY for independently drawn25weapons; near right hand closed into grip. Exactly2arms/2legs. Complete head/ears/hair/boots inside generous10percent clear margins. True transparent alpha background0, crisp clean physical silhouette; no haze/glow/aura/floor/shadow/checkerboard/grid/text/weapon/heldprop/extrafigure. No photo/3D/pixel/vector style. Do not redesign the approved clothes or add Adventurer cloak where absent."
+    }
+  ],
+  "receivedAnimationSources": 63,
+  "missingAnimationSources": 0,
+  "runtimeApplied": true,
+  "animationSourcesReceived": 63,
+  "animationSourcesMissing": 0,
+  "previousBlockerResolved": true,
+  "previousBlocker": {
+    "active": true,
+    "code": "HTTP429 usage_limit_reached",
+    "resetEpoch": 1796600588,
+    "resetBrasilia": "06/12/2026, 20:43:08",
+    "note": "No further image calls or CLI/API fallback; resume only missing files after availability"
+  },
+  "integratedInPrincipal": false,
+  "published": false,
+  "validatedIn": "Frente2",
+  "date": "2026-12-06"
+}

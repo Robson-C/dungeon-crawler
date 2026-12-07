@@ -1,0 +1,147 @@
+{
+  "task": "F2-ROBO-PREVIA3-20261205",
+  "tool": "imagegen integrated",
+  "state": "preview-complete-awaiting-explicit-selection",
+  "authorization": "User confirmo after scope; three previews then all ten classes directly after identity selection",
+  "variants": [
+    {
+      "id": "a-automato",
+      "label": "A — Autômato",
+      "caption": "Formas arredondadas · olhar curioso",
+      "detail": "Medium rounded steel head with softly squared lower face, two small circular turquoise glass eyes under a subtle raised brass brow ridge, small articulated jaw plate with one restrained mouth seam. Compact human-reference proportions with approachable attentive personality, not a grinning toy. Small cylindrical neck and simple round wrist joints. Head uncovered; no fake hair.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: Medium rounded steel head with softly squared lower face, two small circular turquoise glass eyes under a subtle raised brass brow ridge, small articulated jaw plate with one restrained mouth seam. Compact human-reference proportions with approachable attentive personality, not a grinning toy. Small cylindrical neck and simple round wrist joints. Head uncovered; no fake hair.",
+      "reference": "previews/races/robot-20261205/references/human-adventurer.png",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-260dd9a3-5f65-4e2f-bdd4-b1029818d482.png",
+      "file": "a-automato.png",
+      "sha256": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 291,
+        "top": 79,
+        "width": 594,
+        "height": 1097
+      },
+      "transparentFraction": 0.7493577171869793,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 61,
+          "path": "reducoes/a-automato-112.png",
+          "scale": 0.10209662716499544
+        },
+        {
+          "height": 56,
+          "width": 30,
+          "path": "reducoes/a-automato-56.png",
+          "scale": 0.05104831358249772
+        },
+        {
+          "height": 21,
+          "width": 11,
+          "path": "reducoes/a-automato-21.png",
+          "scale": 0.019143117593436645
+        }
+      ]
+    },
+    {
+      "id": "b-runico",
+      "label": "B — Rúnico",
+      "caption": "Placas angulares · olhar atento",
+      "detail": "Slightly leaner but sturdy body at the same height. Refined angular steel face assembled from a few broad fitted planes, two narrow turquoise lens eyes, a small short vertical brass forehead inlay with ONE simple shallow non-letter rune etched on it, tapered cheek plates and a quiet determined expression. Still a distinct mechanical being, not a medieval helmet visor. Keep face readable and uncluttered; no horn, crown or fin.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: Slightly leaner but sturdy body at the same height. Refined angular steel face assembled from a few broad fitted planes, two narrow turquoise lens eyes, a small short vertical brass forehead inlay with ONE simple shallow non-letter rune etched on it, tapered cheek plates and a quiet determined expression. Still a distinct mechanical being, not a medieval helmet visor. Keep face readable and uncluttered; no horn, crown or fin.",
+      "reference": "previews/races/robot-20261205/references/human-adventurer.png",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-8ce45705-05a1-41c1-a39a-5d1e80c5095b.png",
+      "file": "b-runico.png",
+      "sha256": "04f71b1e2690a8d9b20c8e580dfda5fe1692d01f956bf032fcfca0a120879cf4",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 310,
+        "top": 79,
+        "width": 552,
+        "height": 1084
+      },
+      "transparentFraction": 0.7786260998298269,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 57,
+          "path": "reducoes/b-runico-112.png",
+          "scale": 0.1033210332103321
+        },
+        {
+          "height": 56,
+          "width": 29,
+          "path": "reducoes/b-runico-56.png",
+          "scale": 0.05166051660516605
+        },
+        {
+          "height": 21,
+          "width": 11,
+          "path": "reducoes/b-runico-21.png",
+          "scale": 0.01937269372693727
+        }
+      ]
+    },
+    {
+      "id": "c-rebitado",
+      "label": "C — Rebitado",
+      "caption": "Construção compacta · presença firme",
+      "detail": "A little broader and sturdier than reference but not huge. Short cylindrical steel head with softly rounded top, two small turquoise circular eyes beneath a low solid brass brow band, restrained square jaw plate, tiny side hinge and two little ventilation slots at cheek edge. Confident stubborn personality with a subtle asymmetry in brow, not angry monster. Chunkier joint rings at neck and wrists, not armored clothing or a squat toy.",
+      "prompt": "Use case: stylized-concept. Asset: Chaos Crawl fantasy RPG race identity preview. Input image1 is ONLY the approved HUMAN ADVENTURER costume, pose, proportions and hand-painted finish reference, NOT human face/hair/skin. Create ONE full-body ROBOT ADVENTURER, neutral three-quarter front facing RIGHT, both hands EMPTY and relaxed with a closed right fist ready for a separately drawn weapon. Same clothing as reference: moss-olive rolled sleeves, brown laced leather vest, brass belt buckle and small pouches, brown trousers and travel boots, rust-orange cloak with round brass clasp. Do not replace these garments with armor. Visible neck/face/forearms/fingers are entirely mechanical, no flesh, human hair, beard, rubber skin or human ears. Exposed mechanisms warm aged steel with muted brass details, a few small rivets, subtle turquoise light confined to the eyes. Medieval fantasy automaton, not modern sci-fi, not a human wearing a helmet. Balanced hand-painted 2D fantasy style matching reference, between cartoon and realism, legible at21px game height; NOT pixel art, vector, 3D render or photographic. Complete figure including crown of head, hands, cloak and both boot soles within square canvas with at least8%clear TRANSPARENT margin. True alpha, no scenery, floor, shadow, aura, mist, sparks, electricity outside body, lettering, logo, grid or other figures. Keep attire/palette/pose/camera the same as the other variants; vary the mechanical face/build/proportions and personality only. No weapon, shield, held tool, enormous gear backpack, top hat, spiky silhouette or oversized chibi head. VARIANT IDENTITY: A little broader and sturdier than reference but not huge. Short cylindrical steel head with softly rounded top, two small turquoise circular eyes beneath a low solid brass brow band, restrained square jaw plate, tiny side hinge and two little ventilation slots at cheek edge. Confident stubborn personality with a subtle asymmetry in brow, not angry monster. Chunkier joint rings at neck and wrists, not armored clothing or a squat toy.",
+      "reference": "previews/races/robot-20261205/references/human-adventurer.png",
+      "generatedSource": "C:/Users/Robson/.codex/generated_images/01a21f4b-11da-74e1-8d81-5d5c7d3fed38/exec-5140839b-465f-444b-bb61-8ca56d445a47.png",
+      "file": "c-rebitado.png",
+      "sha256": "911255e9bc57aaf06a856f3dab16047a4377c2c7244c1b371e8c41231db7eb1f",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "visibleBounds": {
+        "left": 256,
+        "top": 66,
+        "width": 656,
+        "height": 1122
+      },
+      "transparentFraction": 0.708574666330899,
+      "reductions": [
+        {
+          "height": 112,
+          "width": 65,
+          "path": "reducoes/c-rebitado-112.png",
+          "scale": 0.09982174688057041
+        },
+        {
+          "height": 56,
+          "width": 33,
+          "path": "reducoes/c-rebitado-56.png",
+          "scale": 0.049910873440285206
+        },
+        {
+          "height": 21,
+          "width": 12,
+          "path": "reducoes/c-rebitado-21.png",
+          "scale": 0.01871657754010695
+        }
+      ]
+    }
+  ],
+  "inspection": {
+    "wholeFigure": true,
+    "matchingCostumePosePalette": true,
+    "mechanicalFaceAndHands": true,
+    "alphaMargins": true,
+    "reductions": [
+      112,
+      56,
+      21
+    ],
+    "activeRuntimeChanged": false,
+    "nativeBrowser": false
+  }
+}

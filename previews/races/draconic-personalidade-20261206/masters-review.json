@@ -1,0 +1,200 @@
+[
+  {
+    "job": "guardian",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "6170a930d7391579f8f82883f2f1b424d4bbcfc07781627fa698fcee5cb0ba19",
+    "detail": "Chifres um pouco mais compactos e voltados para cima,uma braçadeira de ferro num chifre,testa e expressão vigilantes;focinho curto robusto original preservado",
+    "bounds": [
+      154,
+      64,
+      862,
+      1324
+    ],
+    "margins": [
+      154,
+      64,
+      244,
+      96
+    ],
+    "transparentFraction": 0.6441021787651608,
+    "reviewed": true
+  },
+  {
+    "job": "elementalist",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "b54fffa14af77cb2dbdf747ff018c7001e2170f14fde9a7166115eaaf9cbe17c",
+    "detail": "Chifres ligeiramente mais finos e curvados para trás,pequena gema azul na testa,crista mais alinhada e olhar concentrado",
+    "bounds": [
+      248,
+      60,
+      888,
+      1352
+    ],
+    "margins": [
+      248,
+      60,
+      244,
+      35
+    ],
+    "transparentFraction": 0.6617260289303601,
+    "reviewed": true
+  },
+  {
+    "job": "alchemist",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "c11b550942c79fe74d1d2df69bfb7189edd7b26e61d0de6312abe321454f5b97",
+    "detail": "Óculos elevados entre os chifres,pequena argola em um deles e crista curta irregular,expressão astuta e curiosa",
+    "bounds": [
+      350,
+      44,
+      888,
+      1266
+    ],
+    "margins": [
+      350,
+      44,
+      300,
+      56
+    ],
+    "transparentFraction": 0.7038124099279932,
+    "reviewed": true
+  },
+  {
+    "job": "berserker",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "cbfa811623ff4036c55c0b80d062c8b925ecde2a7176552293cb5537e6fb229b",
+    "detail": "Crista nucal mais selvagem,ponta de um chifre lascada,pequena cicatriz na face e olhar tenso;sem aumentar brutalmente anatomia",
+    "bounds": [
+      222,
+      74,
+      831,
+      1386
+    ],
+    "margins": [
+      222,
+      74,
+      232,
+      91
+    ],
+    "transparentFraction": 0.6646307497430993,
+    "reviewed": true
+  },
+  {
+    "job": "healer",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "680c7a70f76c4b1db6c3ddf5e8bec9b39677aab9701b651cf68cae5bf43ceac2",
+    "detail": "Chifres de curvas mais suaves e simétricas,crista mais baixa e pequeno broche claro no fecho;expressão atenta",
+    "bounds": [
+      202,
+      75,
+      855,
+      1390
+    ],
+    "margins": [
+      202,
+      75,
+      227,
+      61
+    ],
+    "transparentFraction": 0.6259472081683112,
+    "reviewed": true
+  },
+  {
+    "job": "blacksmith",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "9a8e26b6b7b64987b697a3e3af02c8c212c625645bdc293c712008ff4cfaed30",
+    "detail": "Chifres um pouco mais grossos e gastos,aro de bronze em um deles,óculos elevados e fuligem na mandíbula",
+    "bounds": [
+      349,
+      44,
+      883,
+      1262
+    ],
+    "margins": [
+      349,
+      44,
+      315,
+      49
+    ],
+    "transparentFraction": 0.7093652739071177,
+    "reviewed": true
+  },
+  {
+    "job": "scholar",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "a6ae69894de5319654a7ce694ade721515a631866fa56aec51fb68336bd03fa3",
+    "detail": "Monóculo com corrente,chifres mais estreitos e um pequeno anel gravado,crista organizada e olhar analítico",
+    "bounds": [
+      333,
+      87,
+      866,
+      1232
+    ],
+    "margins": [
+      333,
+      87,
+      332,
+      79
+    ],
+    "transparentFraction": 0.7412630444069245,
+    "reviewed": true
+  },
+  {
+    "job": "monk",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "d47e67519e7d80dfaf0f6f8279beb97596680e04abe399a08147f3ad06c283a9",
+    "detail": "Chifres varridos mais rente à cabeça,uma faixa simples em um chifre,crista reduzida e contas no pulso;expressão firme serena",
+    "bounds": [
+      368,
+      92,
+      884,
+      1250
+    ],
+    "margins": [
+      368,
+      92,
+      314,
+      61
+    ],
+    "transparentFraction": 0.7358997080900751,
+    "reviewed": true
+  },
+  {
+    "job": "accumulator",
+    "status": "Frozen after visual class/race/costume review",
+    "source": "master.png",
+    "localSource": "identity.png",
+    "sha256": "3fee44728a835f1aed9300b84b15a474096df63195a22a1e43ef6ab86b58f757",
+    "detail": "Pequena assimetria nas curvas dos chifres,uma argola de ouro e moeda antiga,crista desalinhada e expressão calculista",
+    "bounds": [
+      332,
+      31,
+      876,
+      1318
+    ],
+    "margins": [
+      332,
+      31,
+      283,
+      37
+    ],
+    "transparentFraction": 0.6930773827687926,
+    "reviewed": true
+  }
+]

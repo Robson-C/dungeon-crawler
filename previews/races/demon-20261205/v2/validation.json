@@ -1,0 +1,107 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-devastador",
+      "label": "A — Devastador",
+      "file": "a-devastador.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 155,
+        "top": 102,
+        "width": 700,
+        "height": 1277
+      },
+      "margins": [
+        155,
+        102,
+        231,
+        69
+      ],
+      "transparentPixels": 989197,
+      "opaquePixels": 546136,
+      "sha256": "b0752f93fd0166e7d342daad47c222b9d95a2e9dc73dcdb7a2505d68fde1d233",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "b-predador",
+      "label": "B — Predador",
+      "file": "b-predador.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 186,
+        "top": 65,
+        "width": 636,
+        "height": 1270
+      },
+      "margins": [
+        186,
+        65,
+        264,
+        113
+      ],
+      "transparentPixels": 1088661,
+      "opaquePixels": 446872,
+      "sha256": "9a4a1e22b902e794b9b93f673fb0495f44cf9c19703b445cad12530c70c0abe2",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "c-ruptura",
+      "label": "C — Ruptura",
+      "file": "c-ruptura.png",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 152,
+        "top": 79,
+        "width": 696,
+        "height": 1276
+      },
+      "margins": [
+        152,
+        79,
+        238,
+        93
+      ],
+      "transparentPixels": 1020595,
+      "opaquePixels": 518356,
+      "sha256": "23eef0a713becd7691928c74ca3673dab54366ba0ac44171aaac40b235fcd2e7",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Approved Human adventurer costume/style/pose; previous Demon crimson humanoid skin, amber eyes, dark horns and hair only.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation.",
+  "preservedActiveFiles": [
+    "index.html",
+    "gameplay-art.js",
+    "game.js",
+    "character-rules.js",
+    "abilities.js",
+    "items.js",
+    "inventory.js",
+    "catalog.js",
+    "catalog.css"
+  ],
+  "selection": "A — Devastador approved by user",
+  "selectionSha256": "b0752f93fd0166e7d342daad47c222b9d95a2e9dc73dcdb7a2505d68fde1d233"
+}

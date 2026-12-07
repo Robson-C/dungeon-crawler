@@ -1,0 +1,146 @@
+{
+  "result": "passed",
+  "mode": "preview only; no active game changes",
+  "sources": [
+    {
+      "key": "a-fenda-viva",
+      "label": "A — Fenda viva",
+      "file": "a-fenda-viva.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 266,
+        "top": 39,
+        "width": 613,
+        "height": 1173
+      },
+      "margins": [
+        266,
+        39,
+        339,
+        79
+      ],
+      "transparentPixels": 1141368,
+      "opaquePixels": 398622,
+      "sha256": "6eff68ab672da537e20fdf7be20a1090566e61bdb53ce4dd5676a7bcecaeaedb",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "b-mutacao",
+      "label": "B — Mutação",
+      "file": "b-mutacao.png",
+      "width": 1218,
+      "height": 1291,
+      "bounds": {
+        "left": 264,
+        "top": 35,
+        "width": 608,
+        "height": 1186
+      },
+      "margins": [
+        264,
+        35,
+        346,
+        70
+      ],
+      "transparentPixels": 1132725,
+      "opaquePixels": 407722,
+      "sha256": "993797f69cd6d7c987f03d111792a4961170b713a793454cfe65cece7af73b05",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    },
+    {
+      "key": "c-nucleo-caotico",
+      "label": "C — Núcleo caótico",
+      "file": "c-nucleo-caotico.png",
+      "width": 1217,
+      "height": 1293,
+      "bounds": {
+        "left": 243,
+        "top": 42,
+        "width": 629,
+        "height": 1173
+      },
+      "margins": [
+        243,
+        42,
+        345,
+        78
+      ],
+      "transparentPixels": 1129607,
+      "opaquePixels": 416625,
+      "sha256": "0e7b4c94c166982c401585e62675a1edb3fea580cabb6974b2c2d422c92dbbaa",
+      "derivedHeights": [
+        112,
+        56,
+        21
+      ]
+    }
+  ],
+  "board": [
+    1536,
+    1060
+  ],
+  "normalisedFigureHeight": 670,
+  "references": "Approved Human adventurer costume/style/pose only; three distinct Anomaly racial constructions.",
+  "limitations": "Manual art review required. Small images simulate legibility, not screenshots or native gameplay validation.",
+  "preservedActiveFiles": [
+    "gameplay-art.js",
+    "index.html",
+    "game.js",
+    "abilities.js",
+    "character-rules.js",
+    "items.js",
+    "inventory.js",
+    "catalog.js",
+    "catalog.css",
+    "assets/characters/vampire-adventurer/registration.js",
+    "assets/characters/vampire-adventurer/renderer.js",
+    "assets/characters/vampire-adventurer/vampire-adventurer.webp",
+    "assets/characters/vampire-adventurer/adventurer.webp",
+    "assets/characters/vampire-guardian/registration.js",
+    "assets/characters/vampire-guardian/renderer.js",
+    "assets/characters/vampire-guardian/vampire-guardian.webp",
+    "assets/characters/vampire-guardian/guardian.webp",
+    "assets/characters/vampire-elementalist/registration.js",
+    "assets/characters/vampire-elementalist/renderer.js",
+    "assets/characters/vampire-elementalist/vampire-elementalist.webp",
+    "assets/characters/vampire-elementalist/elementalist.webp",
+    "assets/characters/vampire-alchemist/registration.js",
+    "assets/characters/vampire-alchemist/renderer.js",
+    "assets/characters/vampire-alchemist/vampire-alchemist.webp",
+    "assets/characters/vampire-alchemist/alchemist.webp",
+    "assets/characters/vampire-berserker/registration.js",
+    "assets/characters/vampire-berserker/renderer.js",
+    "assets/characters/vampire-berserker/vampire-berserker.webp",
+    "assets/characters/vampire-berserker/berserker.webp",
+    "assets/characters/vampire-healer/registration.js",
+    "assets/characters/vampire-healer/renderer.js",
+    "assets/characters/vampire-healer/vampire-healer.webp",
+    "assets/characters/vampire-healer/healer.webp",
+    "assets/characters/vampire-blacksmith/registration.js",
+    "assets/characters/vampire-blacksmith/renderer.js",
+    "assets/characters/vampire-blacksmith/vampire-blacksmith.webp",
+    "assets/characters/vampire-blacksmith/blacksmith.webp",
+    "assets/characters/vampire-scholar/registration.js",
+    "assets/characters/vampire-scholar/renderer.js",
+    "assets/characters/vampire-scholar/vampire-scholar.webp",
+    "assets/characters/vampire-scholar/scholar.webp",
+    "assets/characters/vampire-monk/registration.js",
+    "assets/characters/vampire-monk/renderer.js",
+    "assets/characters/vampire-monk/vampire-monk.webp",
+    "assets/characters/vampire-monk/monk.webp",
+    "assets/characters/vampire-accumulator/registration.js",
+    "assets/characters/vampire-accumulator/renderer.js",
+    "assets/characters/vampire-accumulator/vampire-accumulator.webp",
+    "assets/characters/vampire-accumulator/accumulator.webp"
+  ],
+  "selection": "pending user choice"
+}

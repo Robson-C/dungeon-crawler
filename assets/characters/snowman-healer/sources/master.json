@@ -1,0 +1,13 @@
+{
+  "job": "healer",
+  "key": "master",
+  "localSource": "master.png",
+  "refs": [
+    "previews/races/snowman-20261205/a-classico.png",
+    "previews/races/goblin-classes-20261204/references/human-healer.png"
+  ],
+  "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-2b1a51a5-4bdd-41d9-855a-f6e0ae979466.png",
+  "retry": "Earlier request failed authentication without image",
+  "sha256": "9b7804fab38e016ca82663c3d6fc87c7d08a80b757d1d939f29c777e688b83c7"
+}

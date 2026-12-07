@@ -1,0 +1,25 @@
+{
+  "result": "passed",
+  "classes": 10,
+  "sources": 70,
+  "cells": 530,
+  "anatomicallyInspectedPoints": 530,
+  "chosenBIntact": true,
+  "warnings": [
+    {
+      "job": "berserker",
+      "f": "ghost-berserker.webp",
+      "cell": [
+        7,
+        4
+      ],
+      "bounds": [
+        51,
+        7,
+        263,
+        263
+      ]
+    }
+  ],
+  "nativeBrowser": false
+}

@@ -1,0 +1,131 @@
+{
+  "task": "F2-NEVE-DEZ-20261205",
+  "tool": "imagegen integrated",
+  "approvedRace": "approved-race.png",
+  "costume": "Berserker",
+  "identity": {
+    "source": "master.png",
+    "sha256": "695f612790c55b12e6a5b49bc987adfd78772930840319159fb4ca53ad84d15d",
+    "inspected": true,
+    "reason": "Round A Classic, coal face, fissure/brows and fur costume inspected",
+    "localSource": "identity.png",
+    "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles.",
+    "reference": "previews/races/goblin-classes-20261204/references/human-berserker.png",
+    "immutable": true
+  },
+  "requests": [
+    {
+      "job": "berserker",
+      "key": "east",
+      "localSource": "sources/east.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/east.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT RIGHT-FACING SIDE VIEW, face3o'clock, same side camera all cells. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-2d604dac-f1f0-451f-85ca-39c89bb0fe7b.png",
+      "sha256": "e31d13b1a01ead5dfba5730d65d3fd7ef4584e78668844cbde940e510b44f632",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-first",
+      "localSource": "sources/lateral-first.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-first.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. FIRST FOUR phases of an8-phase run: near RIGHT arm FORWARD and near RIGHT leg BACK at contact, then compression/passing/flight, all4distinct. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-71adc649-a3d0-43fc-bffb-5e5607adb87c.png",
+      "sha256": "39a37b097a908d54928d83af94365bbf79158ef75f5738165a9e318765a0b721",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "lateral-opposite",
+      "localSource": "sources/lateral-opposite.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/lateral-opposite.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. FOUR complete full-body figures in EXACT TWO EQUAL COLUMNS by TWO EQUAL ROWS. STRICT RIGHT-FACING SIDE VIEW. OPPOSITE FOUR phases of same8-phase run: near RIGHT arm BACK and near RIGHT leg FORWARD at contact then compression/passing/flight. Near right fist stays BEHIND hip or swings toward neutral; opposite support leg to first half. All4distinct. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7b3e46c7-fd8d-4f08-8a22-3bd522a10a52.png",
+      "sha256": "36a8f0e6fe43fb904fea2aad227823f08a495e8d58a9a6084bfad29b610b49c4",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "master",
+      "localSource": "master.png",
+      "refs": [
+        "previews/races/snowman-20261205/a-classico.png",
+        "previews/races/goblin-classes-20261204/references/human-berserker.png"
+      ],
+      "prompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c9851384-0fd1-4a73-a9d7-c92505fe24a1.png",
+      "retry": "Earlier request failed authentication without image",
+      "sha256": "695f612790c55b12e6a5b49bc987adfd78772930840319159fb4ca53ad84d15d",
+      "accepted": true,
+      "acceptedReason": "Frozen chosen identity"
+    },
+    {
+      "job": "berserker",
+      "key": "north",
+      "localSource": "sources/north.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/north.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT BACK VIEW facing directly away /12o'clock, back of snow head and garment only. NO eyes/nose/mouth/front ornaments visible through the back. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-88c85033-974b-4e51-841e-f16253bb24fe.png",
+      "sha256": "7fc2d63113e1f5a2f4286cf5bf58d69981da8b1241235a2948457624d4c498d7",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "northeast",
+      "localSource": "sources/northeast.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/northeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. BACK-RIGHT THREE-QUARTER VIEW facing up-right /1:30, back and right side, no front face on the back of head. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5be67d19-a072-4f23-bddc-1364bcbfe933.png",
+      "sha256": "0ca003a86ecb3f3b986a0814f5433ffd1c4957eb1d5b7a9f3403a5459a91a2dc",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "south",
+      "localSource": "sources/south.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/south.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. STRICT FRONT VIEW facing the viewer /6o'clock, both shoulders symmetric. Not a three-quarter pose. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-9381faf3-04bb-4207-87d5-0766d4e2bcd6.png",
+      "sha256": "f1459eac47384d709703e58eb3a66c99c59ebb73b90af05abb31427ffee5a7a9",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    },
+    {
+      "job": "berserker",
+      "key": "southeast",
+      "localSource": "sources/southeast.png",
+      "refs": [
+        "assets/characters/snowman-berserker/identity.png",
+        "assets/characters/skeleton-adventurer/sources/southeast.png"
+      ],
+      "prompt": "Production complete game sprite sheet SNOWMAN A CLASSIC /berserker. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. Row-major0idle,1runcontact,2passing,3OPPOSITE contact with other leg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite support legs1–4. FRONT-RIGHT THREE-QUARTER VIEW facing down-right /4:30, front and near right side visible consistently. Image1 is EXACT CLASS SNOWMAN identity/costume/personality; use its proportions and details but IGNORE its camera/pose. Image2 ONLY movement/camera/pose/grid guide; IGNORE Skeleton anatomy/face/clothing/ornaments. SAME A CLASSIC SNOWMAN throughout: round white packed-snow head, TWO small dark coal eyes, short orange carrot nose, dotted small coal smile, compact sturdy bipedal torso, rounded snow arms/fingers. NO human skin/flesh/muscles/hair/beard/ears or bones exposed, no icicle crown, no floating snow effects. Clothing fits snowy body. Preserve moderately stylized hand-painted2D fantasy finish of Image1, not pixel/3D/photo. CLASS PERSONALITY in every relevant frame: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles. CLOSED EMPTY RIGHT fist for separately rendered25weapons, no painted weapon/shield/held tool/spell; secured belt tools allowed only if in reference. Same SCALE/head/body proportions in ALL cells. TWO distinct legs alternating. EACH whole figure including head/boots/fists/cape completely INSIDE its own cell with generous blank transparent gutters (at least10%cell height top/bottom), NEVER touching neighbor or edge. Equal sized cells even if pose wider. One whole-body drawing per cell, not limb collage. TRUE TRANSPARENT ALPHA, no white/checker/background haze/halo/shadow/floor/text/grid/dividers/labels/particles. NO front-face or front chest ornament visible on rear view. Dynamic legs/arms/cloak, not near-identical idle duplicates.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-1e09f2f0-5b9f-4258-b8bc-d625c6cdd616.png",
+      "sha256": "364b3e78e168d40dfdfb3604830b39b83405333cbdb7d7ee6a1f59056a3e6696",
+      "accepted": true,
+      "acceptedReason": "Animation source used by whole-figure packers"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "job": "monk",
+  "key": "south",
+  "localSource": "sources/south.png",
+  "refs": [
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/skeleton-monk/identity.png",
+    "C:/Users/Robson/Documents/ChatGPT/Hack Slash/assets/characters/draconic-monk/sources/south.png"
+  ],
+  "prompt": "Production complete game sprite sheet SKELETON/monk. NINE complete full-body figures in EXACT THREE EQUAL COLUMNS by THREE EQUAL ROWS. STRICT STRAIGHT FRONT toward viewer6o'clock, BOTH sockets equal size, centered nose cavity, symmetric shoulders. NOT side/threequarter. Image1 identity NOT camera. All nine heads/fronts face viewer. Row-major0idle,1runcontact,2passing,3OPPOSITE contact otherleg forward,4OPPOSITE passing,5RIGHT-fist windup,6impact swing,7followthrough,8relaxed recovery. True opposite legs1–4. Image1 is EXACT same class SKELETON identity/costume/unique accessory, IGNORE its camera/pose. Image2 ONLY movement/camera/layout guide, IGNORE dragon/goblin/anatomy/clothes/ornaments. SAME SKELETON B ESGUIO throughout: slender long ivory skull/angular cheekbones/tapered jaw, tiny turquoise lights inside dark sockets, exposed bone vertebrae/paired forearm bones/segmented bony hands, around3.6heads tall. BONES ANIMATED BY WILL, absolutely NO flesh/muscles/skin/hair/ears/dragon horns; NO human biceps or fleshy fingers. Loose cloth over thin skeleton, NO bulky human volume. Painted2D halfway cartoon/realistic, clean readable shading matching image1, not pixel/3D. CLASS PERSONALITY, maintain in EVERY relevant frame: Calm symmetrical socket rims; ONE loop of large dark WOODEN PRAYER BEADS around anatomical LEFT forearm over wrist wrap, fingers exposed bone. No hair, necklace or halo. CLOTHES EXACT: Approved ASCETIC A: ORANGE diagonal wrap tunic, beige elbow-rolled sleeves, ivory wrist/forearm bandages leaving fingers bare, wide brown fabric sash tied at side/hanging ends, brown trousers/travel boots. Bare BARE IVORY BONY fingers/forearms. No hair on head. CLOSED EMPTY RIGHT skeletal fist for separately rendered weapons, no painted weapon/shield/spell. All complete bodies same SCALE and skull/head proportions, TWO distinct legs, skull/boots/fists inside generous transparent cell gutters. One whole-body drawing per cell, no collage/limb pieces. True TRANSPARENT ALPHA, no floor/shadows/text/grid/border/scenery. Front ornaments never appear on back. Weapons never held, belt tools allowed only secured to clothing. No background aura/glow/halo from reference, ONLY figure over empty alpha gutters.",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a2149b-d863-7b70-abf2-17fb0a103e66\\exec-fe032668-ba4b-491a-909f-55a16f347e6a.png",
+  "originalIntendedOutput": "sources/south.png",
+  "accepted": true,
+  "promptRecordedAfterCall": true
+}

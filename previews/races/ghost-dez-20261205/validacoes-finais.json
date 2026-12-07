@@ -1,0 +1,52 @@
+{
+  "task": "F2-FANTASMA-DEZ-20261205",
+  "result": "passed",
+  "classes": 10,
+  "draws": 26240,
+  "blacksmithRetestDraws": 2624,
+  "weapons": 25,
+  "preservedOrigins": 90,
+  "preservedPoses": 6480,
+  "originCombinations": 100,
+  "originPoses": 4000,
+  "acceptedAnimationSources": 70,
+  "animationAttempts": 73,
+  "atlasCells": 530,
+  "handPoints": 530,
+  "opacitySamples": 40,
+  "hudPortraits": 84,
+  "syntaxScripts": 49,
+  "integrity": {
+    "result": "passed",
+    "preservedActiveFiles": 101,
+    "originalPreviewSources": 3,
+    "classes": 10,
+    "artifactHashes": 236,
+    "protectedRules": "pre-production hashes unchanged",
+    "sharedChanges": [
+      "gameplay-art.js: ten ghost profiles/factories",
+      "index.html: twenty ghost imports",
+      "style.css: ghost selection opacity only"
+    ],
+    "principalEdited": false
+  },
+  "warnings": [
+    {
+      "job": "berserker",
+      "f": "ghost-berserker.webp",
+      "cell": [
+        7,
+        4
+      ],
+      "bounds": [
+        51,
+        7,
+        263,
+        263
+      ]
+    }
+  ],
+  "nativeBrowser": false,
+  "integratedInPrincipal": false,
+  "published": false
+}

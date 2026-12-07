@@ -1,0 +1,14 @@
+# Fantasma B — dez classes concluídas
+
+## F2-FANTASMA-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS / PRONTA PARA IMPORTAR
+
+Fantasma B Marcado pela luta escolhido pelo usuário e executado nas dez classes: Aventureiro/Guardião/Elementalista/Alquimista/Berserker/Curandeiro/Ferreiro/Estudioso/Monge/Acumulador.70fontes aceitas/73tentativas,20atlas,45poses+8laterais porclasse/oito direções/530pontos de mão revistos. Corpo/roupa com0,7 de opacidade, Isca0,35 herdando alfa do chamador; armas separadas. Seleção/mundo/inventário/HUD/Isca ativos só nesta cópia, regrasEnergia/atributos/slots preservados.
+
+Passaram26.240desenhos/25armas e90origens externas/6.480poses preservadas com arma histórica isolada e atual; retesteFerreiro2.624desenhos após correção da fonte/renderer; fontes70/530células/530mãos, opacidade40amostras, origens100/4.000poses, HUD84retratos, recuperaçãoCanvas e Isca. Integridade101ativos+3fontesV1/236hashes, reversão virtual de perfis/imports/CSS recupera bytes anteriores; sintaxe49scripts e diff-check no fechamento. Uma advertência sem corte: Berserker/northeast7 com7px de margem superior. Posições ocultasnorth1–4 são projeções de empunhadura, declaradas nos registros; alfa não foi usado como prova anatômica.
+
+Três limpezas de névoa externa pelo imagegen (north Aventureiro/Guardião, east Ferreiro); originais/recibos preservados e source-selection escolhe aceitas. Preparador corrigido para reaplicar0,7 após rebuild; testeHUD atualizado para bloquear todas as instâncias privadas da imagem, não só o cache antigo. Alfa do Canvas quantizado recebe tolerância2/255 no teste, sem alterar a política de0,7. Fixtures históricas intactas.
+
+Trechos para integração: dez perfis/factories ghost em gameplay-art.js, vinteimports em index.html, seletorghost de opacidade da seleção em style.css e ajuste do testeHUD. Não aplicar opacidade duas vezes ou substituir arquivos inteiros. Base sincronizada05/12mais Robot/Snowman locais, não apenasHEAD76fee44. Principal concluiu Demônio/Vampiro/Anomalia independente, não importados aqui. Fontes/prompts/hashes/limites em docs/arte/FANTASMA_DEZ_20261205.md e previews/races/ghost-dez-20261205; produção/fila vazia/entrega fechadas. Reserva de produção ghost encerrada; nenhuma próxima raça assumida. Sem playtest nativo/navegador interno disponível, sem subagente/CLI/API de imagem/ediçãoPrincipal/integração/sync/commit/push/stash/reset/backup integral. Reversão seletiva somenteGhost, preservar outras frentes.
+
+
+Fontes/prompts/recibos/hash porimagem nos diretórios assets/characters/ghost-CLASSE. Planos em producao.json/animacao-planos.json; escolha exata na pastaV2/selection.json; manifestos em entrega.json e integridade.json. Comparação final dez-classes.png usa0,7 de opacidade na figura inteira. Pranchas/ciclos armados porclasse em previews/races/ghost-CLASSE. Não reexecutar inicializadores/medidas históricas para substituir fontes concluídas. Ferramentaestado preserva relatórios finais.

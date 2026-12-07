@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "game.js": "f84a17a4d7c90d677def143e65c5b42c1e6d15f313f9e6bcf8bfba19c1dcec05",
+    "abilities.js": "fa2798a0c74a90533a76895f648970d3d1bcc0c1d89f020f1c95e0824af3fc17",
+    "character-rules.js": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa",
+    "items.js": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+    "inventory.js": "092749d531783cb4223188f615ca3edc83db1b7932e47cea13f0e63ac9f8daf2",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "catalog.css": "9a81106595ba29c108c0f01f7339f9a25bdd86eb2b9edc4a53c4270c43a6e5d6"
+  },
+  "adventurerFiles": {
+    "assets/characters/explorer/human-adventurer.webp": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca",
+    "assets/characters/goblin-explorer/adventurer.webp": "d8a644be6a0e7fbd053a2cbfa78395e1c73c0bc28f4bc6265ca02870e3159ecc",
+    "assets/characters/goblin-explorer/goblin-adventurer.webp": "df65f59a9244bf7de226510b0efb93c38f85a7ffba1eb1a910db15c3997dd091",
+    "assets/characters/goblin-explorer/registration.js": "13fd65d8484f32c023aaba5266cce0f20dda98fd7cda8866acbc92f46b9e6d6b",
+    "assets/characters/goblin-explorer/renderer.js": "e5427411042f430964fef815002045724f44224aaa5595b45d39d6aa740fa7ed",
+    "assets/characters/draconic-adventurer/adventurer.webp": "e31ba556d64f7bf1b217fbd8fa3bbdc3655ba29d14133417b552ee3426847bc5",
+    "assets/characters/draconic-adventurer/draconic-adventurer.webp": "e5278afd52e02efa0a4c81243a0dd587796f60e349577fd7e634692f971de751",
+    "assets/characters/draconic-adventurer/registration.js": "0c9becad4ed01039fdc59178b78da49c16ebbf3064ce29b607b084b33bf13fe0",
+    "assets/characters/draconic-adventurer/renderer.js": "2772dd23d7093a80919072b33eaa00139036d94494ff19416a301b9716d0c887"
+  },
+  "humanAdventurerFunction": {
+    "start": "  function adventurer(",
+    "end": "next function at same indentation",
+    "sha256": "a1060d86cd2d8c7af840d6503d2c60374e0762ef7ef902d2fe7dfa59f376b3da"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "task": "F2-ROBO-DEZ-20261205",
+  "state": "incomplete-generator-quota",
+  "validatedClasses": [
+    {
+      "job": "adventurer",
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          12,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-adventurer/identity.png": "46e191ed87834e05b51dae059397fb6fb672a157d457ebaa32987a4dc442f9aa",
+        "assets/characters/robot-adventurer/identity.json": "a8cf247ac1410e46b1e72b010bef76a3ab04151e893e170c1bed190fec9fa346",
+        "assets/characters/robot-adventurer/prompts.json": "0336fa77507723b3b2bb11d120628d8406519945dd8975df1eb8fda7057989ea",
+        "assets/characters/robot-adventurer/registration.js": "e9317e257b1c81111b55f1577a24472ff7db8d786460aca4a4a49ec0fe8b0f3e",
+        "assets/characters/robot-adventurer/renderer.js": "5c51945c55f192ceb3bdfed5d4358265d4a0fb34e7496c4a861e829b9371e1f5",
+        "assets/characters/robot-adventurer/hand-inspection.json": "e8662b8beef3774a865e086af9ef8ffa6e8d2e7bfd294bbd16ad8cde895e4ebe",
+        "assets/characters/robot-adventurer/robot-adventurer.webp": "9d3da21534dfee514af104aa638547080414a793ab6502f10c1a2b4c01f6d299",
+        "assets/characters/robot-adventurer/adventurer.webp": "7577626b6d3fefe9e4a8e9c665b82b627b23d3aed7a45ec340a5df91fdb64efa"
+      }
+    },
+    {
+      "job": "elementalist",
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-elementalist/identity.png": "2e08f776d59054eb5e1fb0d2d38a479d029ffc6463e44b37ac81b2eb5123832d",
+        "assets/characters/robot-elementalist/identity.json": "463f2d7fcd0f98e26995a318d6f4c1dde81c2c12c0b3d8d18e8fb4fd905652b7",
+        "assets/characters/robot-elementalist/prompts.json": "c257eee9f390bda9c93add198c626c4baf5d9c77c1d5fcfdb388b79186c58d42",
+        "assets/characters/robot-elementalist/registration.js": "e709fb57ac79bfb108d3ec9b5ea791880afb7c929281ad50456feeec70f4f465",
+        "assets/characters/robot-elementalist/renderer.js": "418162341789b9bdb65f35ec372d40602ba9d2fc22281edd4d998a39191265a1",
+        "assets/characters/robot-elementalist/hand-inspection.json": "5343382cbc0b29079d39ba700ab710ff5aec801a3327d3c7e07b861ad0ba54a8",
+        "assets/characters/robot-elementalist/robot-elementalist.webp": "4e21b3ae79404ac64d3862f843b3b509b50407ed2874ad4dbe18907cd3d1f7b6",
+        "assets/characters/robot-elementalist/elementalist.webp": "2727e40bcb9b8beb3d551196c071dd8d76d58616aff79496c2a353b8a5be14cc"
+      }
+    },
+    {
+      "job": "monk",
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/robot-monk/identity.png": "5667eaf1a51fc9973e365c27e20c4a90d155598c7e738aba1f992c4c4173b72b",
+        "assets/characters/robot-monk/identity.json": "4054d3279a6a2bf2af9e67307b5c2916b36046d4998f17c95a586068ee7983fd",
+        "assets/characters/robot-monk/prompts.json": "35dfec0773afd7f3613bc3ca1406e356d55b2ec83fb8512a9f8bd0a6c995363f",
+        "assets/characters/robot-monk/registration.js": "c6b3f86161bd251998bb1faa6f1fc5f5f9982770f31be8e4e54458ae0d69c01e",
+        "assets/characters/robot-monk/renderer.js": "8c9ded6efdf3861f415cae8cabcba0c78c25e6e0e59154e14d5591a86a9e1472",
+        "assets/characters/robot-monk/hand-inspection.json": "f953ff40708e9f766678af673de4cce612526c6f7066386e527027b64c955e76",
+        "assets/characters/robot-monk/robot-monk.webp": "9723431116f926547e088f053136942e2a927be261c647387bcca8c8bdf023fd",
+        "assets/characters/robot-monk/monk.webp": "6b92cbf4e2a6aa72fa7ee183a85b836ab1efee01204aef21de533ddbf746430b"
+      }
+    }
+  ],
+  "draws": 7872,
+  "missingClasses": [
+    "guardian",
+    "alchemist",
+    "berserker",
+    "healer",
+    "blacksmith",
+    "scholar",
+    "accumulator"
+  ],
+  "nativeBrowser": false,
+  "integratedInPrincipal": false
+}

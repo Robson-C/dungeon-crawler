@@ -1,0 +1,11 @@
+{
+  "result": "passed",
+  "items": 75,
+  "itemPages": 5,
+  "skills": 15,
+  "enemyProfiles": 24,
+  "activeEnemyTypes": 24,
+  "cases": "read-only browsing, all filters/pages, live skill values and enemy levels, keyboard tabs, Escape/back/focus, unchanged game state, menu-to-run regression",
+  "evidence": "C:/Users/Robson/Documents/ChatGPT/Hack Slash/.git/worktrees/Hack-Slash1/codex-evidence/catalogo-menu-20261129",
+  "limitation": "Canvas artwork/text composition and simulated DOM events; native browser/CSS layout unavailable"
+}

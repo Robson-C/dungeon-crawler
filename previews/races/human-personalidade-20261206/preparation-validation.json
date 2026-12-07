@@ -1,0 +1,161 @@
+{
+  "result": "copy/alpha/preservation passed; two short master-margin warnings",
+  "masters": [
+    {
+      "job": "guardian",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        233,
+        42,
+        290,
+        68
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "elementalist",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        297,
+        37,
+        330,
+        63
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "alchemist",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        347,
+        6,
+        344,
+        21
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "berserker",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        326,
+        4,
+        317,
+        49
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "healer",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        294,
+        43,
+        328,
+        15
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "blacksmith",
+      "size": [
+        1083,
+        1452
+      ],
+      "margins": [
+        274,
+        54,
+        236,
+        21
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "scholar",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        353,
+        51,
+        337,
+        41
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "monk",
+      "size": [
+        1199,
+        1312
+      ],
+      "margins": [
+        351,
+        26,
+        343,
+        74
+      ],
+      "hashMatches": true
+    },
+    {
+      "job": "accumulator",
+      "size": [
+        1198,
+        1313
+      ],
+      "margins": [
+        329,
+        11,
+        314,
+        31
+      ],
+      "hashMatches": true
+    }
+  ],
+  "warnings": [
+    {
+      "job": "alchemist",
+      "margins": [
+        347,
+        6,
+        344,
+        21
+      ],
+      "note": "Short margin below requested8px; no image-edge pixels or visible anatomical cut. Retain original,not an active runtime frame."
+    },
+    {
+      "job": "berserker",
+      "margins": [
+        326,
+        4,
+        317,
+        49
+      ],
+      "note": "Short margin below requested8px; no image-edge pixels or visible anatomical cut. Retain original,not an active runtime frame."
+    }
+  ],
+  "strict8pxPaddingCheck": "failed for alchemist6px and berserker4px; explicit warnings, not silently considered generous padding",
+  "sourceReceived": 6,
+  "sourcePending": 57,
+  "runtimeChanged": false,
+  "protectedRules": 7,
+  "protectedAdventurerFiles": 9,
+  "adventurerFunctionPreserved": true,
+  "limits": "Only master/source-copy/alpha/padding/preservation checks; no complete new animation class, hand review or gameplay validation."
+}

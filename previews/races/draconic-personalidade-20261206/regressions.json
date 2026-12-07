@@ -1,0 +1,50 @@
+[
+  {
+    "test": "origens-dez",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:06:13.690Z",
+    "finished": "2026-12-06T20:06:48.082Z",
+    "log": "origens-dez-1796587608081.log"
+  },
+  {
+    "test": "render-recuperacao",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:06:48.085Z",
+    "finished": "2026-12-06T20:08:34.225Z",
+    "log": "render-recuperacao-1796587714224.log"
+  },
+  {
+    "test": "isca-controlavel",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:08:34.226Z",
+    "finished": "2026-12-06T20:09:50.523Z",
+    "log": "isca-controlavel-1796587790522.log"
+  },
+  {
+    "test": "criacao-atributos",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:09:50.524Z",
+    "finished": "2026-12-06T20:10:27.743Z",
+    "log": "criacao-atributos-1796587827742.log"
+  },
+  {
+    "test": "inventario-acoes-continuas",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:10:27.743Z",
+    "finished": "2026-12-06T20:10:54.129Z",
+    "log": "inventario-acoes-continuas-1796587854128.log"
+  },
+  {
+    "test": "hud-retrato-camadas",
+    "exitCode": 0,
+    "passed": true,
+    "started": "2026-12-06T20:19:51.987Z",
+    "finished": "2026-12-06T20:20:44.418Z",
+    "log": "hud-retrato-camadas-1796588444418.log"
+  }
+]

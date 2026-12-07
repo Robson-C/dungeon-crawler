@@ -1,0 +1,25 @@
+{
+  "result": "passed",
+  "preservedOrigins": 43,
+  "preservedPoses": 3096,
+  "poses": 1824,
+  "weapons": 25,
+  "atlas": [
+    2880,
+    1440
+  ],
+  "cell": [
+    320,
+    288
+  ],
+  "lateralFrames": 8,
+  "grips": true,
+  "consumers": [
+    "selection",
+    "world renderer",
+    "inventory",
+    "HUD",
+    "decoy shared renderer"
+  ],
+  "limitations": "Canvas and simulated DOM. Manual hand/pose review is required. No native browser playback or full-run balance validation."
+}

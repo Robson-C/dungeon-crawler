@@ -1,0 +1,500 @@
+{
+  "task": "F2-NEVE-DEZ-20261205",
+  "classes": [
+    {
+      "job": "adventurer",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          9,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-adventurer/identity.png": "9edbb222a5d9815675cf5f2506de5d74e2f2db6cad36506afd788ece96722537",
+        "assets/characters/snowman-adventurer/identity.json": "9d18d1a8bf77516e1d3e3f831f0cfe2f22be8c1edf858afbf97e1b5165e429a9",
+        "assets/characters/snowman-adventurer/prompts.json": "ce74b280dda09f5ee01b4ec207feb7b26be16efaa904e92a9be2753b2c1d984b",
+        "assets/characters/snowman-adventurer/registration.js": "9b709209555a4649bdff89dd8f9c5336e03a1858be8db93069cefd82320d8feb",
+        "assets/characters/snowman-adventurer/renderer.js": "6bfa97a8e1cc72d37e93befcceb9308899683a29763a09486f540e58f7c21f44",
+        "assets/characters/snowman-adventurer/hand-inspection.json": "daac79d90f3bf54fdbeaea32c40f2cec064a94694749d3a0bb976b2c45623bf7",
+        "assets/characters/snowman-adventurer/snowman-adventurer.webp": "b48c3643459cf5ce57df998533172429fedca141de44f1c1314ccee63a645e16",
+        "assets/characters/snowman-adventurer/adventurer.webp": "1ad03d7875566e799a5b853098c968390f9efa0ed258cb0d1d9c9eaee9a37335",
+        "assets/characters/snowman-adventurer/sources/east.png": "ddf43283020f14866794be01a7105957405284e2928aa36f002e08787d3bfa45",
+        "assets/characters/snowman-adventurer/sources/east.json": "d21cd794577c86457d7a57ff0d452acb897e0cac71652f0c5581b4d3f253ef0e",
+        "assets/characters/snowman-adventurer/sources/south.png": "d9c2db8da17c3717efa679b3b8904bbf9892e996964f82001124a81c5d0e3ca1",
+        "assets/characters/snowman-adventurer/sources/south.json": "54dfdc708902f2da1c448190ccc4aab0de56d4b1bd8f38b9a8d3b8aa9b579f5f",
+        "assets/characters/snowman-adventurer/sources/north.png": "fb4c3a0fceab4809a6129565b6d360ad971e3d3fe2f2a0e5b8cc6e1c8803bbbd",
+        "assets/characters/snowman-adventurer/sources/north.json": "b74c1e74aa484965bfbba7416bf872fc91cc2cb606ba079b358cb62edf28f9b3",
+        "assets/characters/snowman-adventurer/sources/southeast.png": "0d9996db712c58809cbff310db2ba74723df1e5a6c7c5a86f48d85d5d223ec61",
+        "assets/characters/snowman-adventurer/sources/southeast.json": "5f9b29d02eaa0cbafb8266a17a1f05cbb1b72e553b9d7d5e2e46be509c0e38b5",
+        "assets/characters/snowman-adventurer/sources/northeast.png": "da8afaf496bc205edd954c9555ad77f593c5bc89dad4155751409abef03fdb3c",
+        "assets/characters/snowman-adventurer/sources/northeast.json": "00f1b03287fcb5893118d64d846dbe4adfefa52ad75a4657ff2b28c5e6ce90e5",
+        "assets/characters/snowman-adventurer/sources/lateral-first.png": "7d6465a8e587b71e6803481dd5f68e73584e0ba3a65b0f14f13bb433322294e6",
+        "assets/characters/snowman-adventurer/sources/lateral-first.json": "e4f710de547f55f505765288da788d57e4271e0c0d522fa839a570d97a87cd84",
+        "assets/characters/snowman-adventurer/sources/lateral-opposite.png": "a5a1ce00adf17e56f770604db246480a2dd57a3eb9d376527fcf6b36ef114db9",
+        "assets/characters/snowman-adventurer/sources/lateral-opposite.json": "2307563997a171b3581c8267b72b3e6dd25ae2297f490cdd350a64e312912cd0"
+      }
+    },
+    {
+      "job": "guardian",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "guardian",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          14
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-guardian/identity.png": "1a624c90a03df53317744b366503df50ddec151a657b536b51aa7de65228638e",
+        "assets/characters/snowman-guardian/identity.json": "e9403624990a8ffe9388cadbd5246308882d0101a95dd3fc63e4aed7806e3ce6",
+        "assets/characters/snowman-guardian/prompts.json": "53f85e951b93370b7fad99040ef72ab4e807f7c1c837abaeab0580041fe4662d",
+        "assets/characters/snowman-guardian/registration.js": "7c70327c44d19273b82aabdb9b140156cce6384c6f0accb22acfaab0e37d7e25",
+        "assets/characters/snowman-guardian/renderer.js": "c48ba712af3bae7988bcd1c9b938429aff6f8adfc275e44b0a81502780f5a1a2",
+        "assets/characters/snowman-guardian/hand-inspection.json": "a45ac3103c24b79bab73505ce55807ca49a2a30026168e1eb12ba92647b17db9",
+        "assets/characters/snowman-guardian/snowman-guardian.webp": "c1625705d8bceb781469c380c1c00801ed2b64a52fefeeb7297d30cb3ed5802b",
+        "assets/characters/snowman-guardian/guardian.webp": "f420420c0e4dda18295748761a9f0bad759eb43d78be8580f3051d3ebed355c6",
+        "assets/characters/snowman-guardian/sources/east.png": "90a07117fca719ea9ab8f85072c4b58def978b05e69e12b32da154cf9497ad66",
+        "assets/characters/snowman-guardian/sources/east.json": "55fe1c1636b4cc91efc97245f17511d07501a756281325bf02f44aa7ac741279",
+        "assets/characters/snowman-guardian/sources/south.png": "6d6b3470066ce8ccae5577c72e080aff832218f1d6f0ac57a0b7ecd6a8fd28c2",
+        "assets/characters/snowman-guardian/sources/south.json": "8159b3b7798ddbcbc276cc11e9f6f510d0da6fb8fe5bd40de018d762eac0405b",
+        "assets/characters/snowman-guardian/sources/north.png": "14bc41611c42cd0a4899e296a3b88b65c62c824338efc53aa83a8a70ff119941",
+        "assets/characters/snowman-guardian/sources/north.json": "04163e6e1108460dae2f81c3b7162f5831a1eb1c0c515f1b6d1649853b1eb060",
+        "assets/characters/snowman-guardian/sources/southeast.png": "f74c7468278762c84c51c612007bc71f2b591104e2d5a55a3fe7732df998602e",
+        "assets/characters/snowman-guardian/sources/southeast.json": "a01f4351ab27bad98f21912443142f881967e207cacfbee9f39c4671c31f25f5",
+        "assets/characters/snowman-guardian/sources/northeast.png": "60fb009af404199acd814d6594e4d2424706abb37ecfdbe816a94f952c69fe9f",
+        "assets/characters/snowman-guardian/sources/northeast.json": "c36582e36f6185d33d588e50a5715f8a7283ea09243d70a7d02570841f1ff41c",
+        "assets/characters/snowman-guardian/sources/lateral-first.png": "d40d388151b42020e28ff803fba29e1b56a549aff4b5051de41928331ea1e7a7",
+        "assets/characters/snowman-guardian/sources/lateral-first.json": "71fa6cf738cbb786cba9f0fcd4b9b07529f4ed389bf082ab4f98ce8f5edc726f",
+        "assets/characters/snowman-guardian/sources/lateral-opposite.png": "1fb161e97db00e6ba5df8670a2134c58bc4f19cc5216dab394ab94377d39c11d",
+        "assets/characters/snowman-guardian/sources/lateral-opposite.json": "8fe3232d2327866229b576dbab09843c7b393853e535653015a3e05c71119396"
+      }
+    },
+    {
+      "job": "elementalist",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-elementalist/identity.png": "163c5cf681649c1b135af7b1750a71467e32e2eab6e20579056d54d7d05182a8",
+        "assets/characters/snowman-elementalist/identity.json": "c9237add6228c08231088cef88b183df91b5b6b1e8cc991d1eb99fcadfa26170",
+        "assets/characters/snowman-elementalist/prompts.json": "dfd25d0924fa293f915bf025009b7493c52849272f5bfbe8934195e5db555d84",
+        "assets/characters/snowman-elementalist/registration.js": "6f07ca6b82cd0b78d02a95b0c4e47f37c957d26ce74f7de01240872c85a5a15c",
+        "assets/characters/snowman-elementalist/renderer.js": "f441910018e71f47a08b299fa0022a60fe765d34b5ebd131572ce195e1dc5364",
+        "assets/characters/snowman-elementalist/hand-inspection.json": "dbe63de6b81dea47c2799281f11c2a2ac61b76710cd5cddbc4236b9aec0d857d",
+        "assets/characters/snowman-elementalist/snowman-elementalist.webp": "4999fd65378f679221617312d89405d89322def24e5a2858c2acab24aec966cd",
+        "assets/characters/snowman-elementalist/elementalist.webp": "96f7017e3a5c1139f93fe5906a401f6191cf625a6ff50a53b088f6dc7d109638",
+        "assets/characters/snowman-elementalist/sources/east.png": "da8f757e4e87d40fd398af577cc385e60198ef1e29b98ad9ea446177fbbeb4f2",
+        "assets/characters/snowman-elementalist/sources/east.json": "5a03566be525e96513fde0b6ebaed30339ab5c8979bef531a2e1de086230da74",
+        "assets/characters/snowman-elementalist/sources/south.png": "c1abf3c0b40ba42eb5a5705290ea8c8a30a1d945564318f7b3fa5467319d3747",
+        "assets/characters/snowman-elementalist/sources/south.json": "7bada95c168b5011dcf28f1f29badabe5bcd8b5d49a4cde9cc32c599e059a978",
+        "assets/characters/snowman-elementalist/sources/north.png": "f7062e60fb05e2d547fe3aacc462bb86a137ff62cbfec482910dd9b8a14edb75",
+        "assets/characters/snowman-elementalist/sources/north.json": "a11c61916544f4de0029d8e3dc9c1f78db4a9a5abd0772e953fbfae32b4cd4d8",
+        "assets/characters/snowman-elementalist/sources/southeast.png": "0dad4de38bf0951e6dd66f4f43b3a8b6b1ead01ae5ba1f202a24df9f97e20621",
+        "assets/characters/snowman-elementalist/sources/southeast.json": "089b3e57940c1a0ff067a042f8ec10aabc4d6413621351cd6579734c953c4acb",
+        "assets/characters/snowman-elementalist/sources/northeast.png": "7b042800898e5c2bacf6417b52ea31517a07354b26b7fc7d00080bcaf2e977bf",
+        "assets/characters/snowman-elementalist/sources/northeast.json": "4a731c8a9256eafef1e62bd37b82365f3c4d88fc9d801e0309d297aefa5ee857",
+        "assets/characters/snowman-elementalist/sources/lateral-first.png": "5e4fbc5da50551fd0b95e70b8126041034f245ae042eb1d76c4de319e5959b8a",
+        "assets/characters/snowman-elementalist/sources/lateral-first.json": "638afeb0596a5db2136c9710c1623492ff88c68c0cc06107fc21dc04eb43ae9f",
+        "assets/characters/snowman-elementalist/sources/lateral-opposite.png": "1cdd6ebef60842dbd5c2b1f3bd4b53792a034362c1ac0d566dd160d76e23041f",
+        "assets/characters/snowman-elementalist/sources/lateral-opposite.json": "0984359a05131366142c753b173dc2701335cc4fb63303ca2fae2e41d86b1958"
+      }
+    },
+    {
+      "job": "alchemist",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "alchemist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          4,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-alchemist/identity.png": "27dd98e63f9a80ce459c1a454cfd40614b94b6103bb68ba4855ece39db75af2c",
+        "assets/characters/snowman-alchemist/identity.json": "661563da5eadbd7770e97f48e052ec1aa0bcb42c07ff09d19e2d9f24e343a619",
+        "assets/characters/snowman-alchemist/prompts.json": "66659826c904ef4a1780e0e64d47e3dce131a1ffcd1fc8efc6550084dcc52ebd",
+        "assets/characters/snowman-alchemist/registration.js": "db4b1ed213b442eda40d3d248b83c4ee9d81f0f30640910b059ba3e38988ada9",
+        "assets/characters/snowman-alchemist/renderer.js": "32ca039632653fed4da93121d923cee92738187eaa9dee7bfcf42fddbf7ec3a3",
+        "assets/characters/snowman-alchemist/hand-inspection.json": "037ec4774cb9e962835a55fd2deb62794ccff3eb9fd2ef88d07789428bd9d75e",
+        "assets/characters/snowman-alchemist/snowman-alchemist.webp": "8fc3660e3737762d99ae9d37f871c2b1ce9e372fd0140951302be3c8ec72f690",
+        "assets/characters/snowman-alchemist/alchemist.webp": "a1f1e868791c4f602eff10bc5eccf45a0cc001cab09a4d9ee598bf986375a8dd",
+        "assets/characters/snowman-alchemist/sources/east.png": "e0e2eddc8562c0a43e9ec802014b1738759ffdcf42f58bdf5dd022ffbcde589b",
+        "assets/characters/snowman-alchemist/sources/east.json": "8f784251c1a8cfef350ce4026d6b009be77c9c24dcda9aee87ef11bc98d5846b",
+        "assets/characters/snowman-alchemist/sources/south.png": "c8d0fa5ff1e77152ea44cf5365761b673d10351a7cf3556b9f680fe03acaf21b",
+        "assets/characters/snowman-alchemist/sources/south.json": "ead708f5df75a8c2bf34c1d9bb11e51fe473fc7099111ab17e165e8c19b0703c",
+        "assets/characters/snowman-alchemist/sources/north.png": "10acc7330af6d3e66882227d70f7f33da2243d8f4bd330f62e266e4ef8a8d396",
+        "assets/characters/snowman-alchemist/sources/north.json": "9b76c06e31a35f8e6b66849cfe2d86eb9ce102791e63020e47bda4ad979ead33",
+        "assets/characters/snowman-alchemist/sources/southeast.png": "2fe1ca8c9397a01787f2edf872b69f19ded55fb87bf8262b1da353015d9309cc",
+        "assets/characters/snowman-alchemist/sources/southeast.json": "362cc178a212cd3329dcd776f93f8629a6fff29fe3e04e3258387c44000bd13e",
+        "assets/characters/snowman-alchemist/sources/northeast.png": "2234922e30bad0c4ec01860dcefaa92aabe36a4943b0d6a53b90228c67e22ebe",
+        "assets/characters/snowman-alchemist/sources/northeast.json": "282f7ca0e2ef5e7563bd08bfac57e6cbf30bb5fa598db2fc857e51789faba8f5",
+        "assets/characters/snowman-alchemist/sources/lateral-first.png": "fc5825f4df9036434bf579f9269ddf2e5f7f9af841fbca6ab274cab9cbcb610d",
+        "assets/characters/snowman-alchemist/sources/lateral-first.json": "53139d7cbe6b2ffb0a63e6cc8f87fe67d405ade1855c184e28473e5013101063",
+        "assets/characters/snowman-alchemist/sources/lateral-opposite.png": "13e684e9b6522ee95c78bb8d8c9be791bf1d156e8bd3959911aa57908e300611",
+        "assets/characters/snowman-alchemist/sources/lateral-opposite.json": "0384d1326fabd41d3301a388d53258bd1fffdc7828ea9fe36c66118da4e4ac7e"
+      }
+    },
+    {
+      "job": "berserker",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "berserker",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-berserker/identity.png": "695f612790c55b12e6a5b49bc987adfd78772930840319159fb4ca53ad84d15d",
+        "assets/characters/snowman-berserker/identity.json": "1805bac6f64751fa05673b155cdebdef937ad58d952ea8f30ed1971dff2b6493",
+        "assets/characters/snowman-berserker/prompts.json": "af9f6abafaac754ca6af7967cfa5790d264196ecc3d56cb0cd372a3065bd197a",
+        "assets/characters/snowman-berserker/registration.js": "1312d2d2982d9c785ef01ab0a8128126222554ac3780a251f489edbdce445cbb",
+        "assets/characters/snowman-berserker/renderer.js": "231e4b4c674483f0a734b7d10f26bf7f54dd866bf18002e7170f650cd64d1efa",
+        "assets/characters/snowman-berserker/hand-inspection.json": "e5221434783a739c2a8c0702f169a47f9f3c5a8f192340134ea42590db2eb66c",
+        "assets/characters/snowman-berserker/snowman-berserker.webp": "5c94d99e3b189aa20357d43378c6812935de01ff6bc171726619477633f73fd2",
+        "assets/characters/snowman-berserker/berserker.webp": "0f76a88e9e9ae07a11d3b0e83b0c7cdb98e534a9eb9c41ae9be5f4e298929f27",
+        "assets/characters/snowman-berserker/sources/east.png": "e31d13b1a01ead5dfba5730d65d3fd7ef4584e78668844cbde940e510b44f632",
+        "assets/characters/snowman-berserker/sources/east.json": "99577f58da8144ed70b7cd1fa1ab54315a889e20747571956de1443ecf648888",
+        "assets/characters/snowman-berserker/sources/south.png": "f1459eac47384d709703e58eb3a66c99c59ebb73b90af05abb31427ffee5a7a9",
+        "assets/characters/snowman-berserker/sources/south.json": "38fbaa62fd571d9a381b874e22c5f56bb2e1d29f32b833a1ba22ae436b029571",
+        "assets/characters/snowman-berserker/sources/north.png": "7fc2d63113e1f5a2f4286cf5bf58d69981da8b1241235a2948457624d4c498d7",
+        "assets/characters/snowman-berserker/sources/north.json": "e35beb1ab0937df7f4996680f79ea343d42c9f1a76e21cb2f825645d4c52d5a8",
+        "assets/characters/snowman-berserker/sources/southeast.png": "364b3e78e168d40dfdfb3604830b39b83405333cbdb7d7ee6a1f59056a3e6696",
+        "assets/characters/snowman-berserker/sources/southeast.json": "13f2bdd765456a20a3eea145ea72628b42b2c1433c0e9c94b3bd23eb0fa8d138",
+        "assets/characters/snowman-berserker/sources/northeast.png": "0ca003a86ecb3f3b986a0814f5433ffd1c4957eb1d5b7a9f3403a5459a91a2dc",
+        "assets/characters/snowman-berserker/sources/northeast.json": "cb96fa2885443f3f5de91707c2b3bd19188145deed5ab2821ea0e36aa2666afb",
+        "assets/characters/snowman-berserker/sources/lateral-first.png": "39a37b097a908d54928d83af94365bbf79158ef75f5738165a9e318765a0b721",
+        "assets/characters/snowman-berserker/sources/lateral-first.json": "c43fefbfda41037b915ac62c1697e69d1846ca212cb9cb63cba99fb05535ce8a",
+        "assets/characters/snowman-berserker/sources/lateral-opposite.png": "36a8f0e6fe43fb904fea2aad227823f08a495e8d58a9a6084bfad29b610b49c4",
+        "assets/characters/snowman-berserker/sources/lateral-opposite.json": "ea483683de25a1011f54645c92bf1f2342d43e0ad8577b0c1b7e982025471d28"
+      }
+    },
+    {
+      "job": "healer",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "healer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-healer/identity.png": "9b7804fab38e016ca82663c3d6fc87c7d08a80b757d1d939f29c777e688b83c7",
+        "assets/characters/snowman-healer/identity.json": "809fe82e9c8aa06b07c8fa9e2ee46bc37653b8fd130f9cb17689abd60bc007d4",
+        "assets/characters/snowman-healer/prompts.json": "0a982d843c86b5a552cf40a4f578809ef55a5767813a59e648311afccfd1cf46",
+        "assets/characters/snowman-healer/registration.js": "8f010ba27ba38ae9636bc30c5d9de372bd23c50e66910fafc26b68c99e7a3ecc",
+        "assets/characters/snowman-healer/renderer.js": "40491833ac1c40be9237611d75b8ce248d2ac21471a3b549b66339f73d25627a",
+        "assets/characters/snowman-healer/hand-inspection.json": "cbab3334deb424dd3eeb8cf8983f10c7bf167f47d31e700f9a19408ba3009057",
+        "assets/characters/snowman-healer/snowman-healer.webp": "56bb948d3117802756fad73071623ed1cde42343f22448d59e21f5e8d3332f1a",
+        "assets/characters/snowman-healer/healer.webp": "4ead24b448b0bf2a88bcc1a3042860d1e14ff830364890acfc8248e7229594dd",
+        "assets/characters/snowman-healer/sources/east.png": "2bf7b054ce8136c955651045da4411550399efb0d987cebb8e2b3610718bd205",
+        "assets/characters/snowman-healer/sources/east.json": "660ae171af49664efac34e993c077f15372e85b1005d91d52ff7ac0e6b8dff94",
+        "assets/characters/snowman-healer/sources/south.png": "0b24615061fd5ca74f259f6ef17542dcd6c963b4ff2a18657fd1ca986c1f1041",
+        "assets/characters/snowman-healer/sources/south.json": "b8775b3715eb350024ec30ac4bce82976726164f943c64fce7150899506d680b",
+        "assets/characters/snowman-healer/sources/north.png": "70c4790f5a1b6eaa671cd6e69b3e46346dc5ff3968051b5d1d01dffa1f94b1a6",
+        "assets/characters/snowman-healer/sources/north.json": "32e6f638b351bf9867162503e15c51885d718ceeea6b12ec9b9f073d46aec018",
+        "assets/characters/snowman-healer/sources/southeast.png": "5ad9640f8debd5b4ba3f1f9fe2f862ff0e06a492aad83073016c2efb1ae54d38",
+        "assets/characters/snowman-healer/sources/southeast.json": "5476327f30e5cf50151fde6eabe2ceaec957a9f4cbb027d01aa86f62083b53f2",
+        "assets/characters/snowman-healer/sources/northeast.png": "55061313e6c243b42d12b8f85876aefc11071462ab86a500a8c4f4ed1b117e92",
+        "assets/characters/snowman-healer/sources/northeast.json": "ac118be6a0ed86c53911cde993a035a27203c30d0faf487158651d906bff9090",
+        "assets/characters/snowman-healer/sources/lateral-first.png": "96f92be308a0546275dc5eb6f2a3af7cc73de7b59a4655dcfe6a7a7a7ae1165c",
+        "assets/characters/snowman-healer/sources/lateral-first.json": "4bf9ce18deab04387d212b748574e0f661b5aea4d93cf71744069a39e59d9c81",
+        "assets/characters/snowman-healer/sources/lateral-opposite.png": "f6c8661e617cf4082962b6856592c5aff83cc93476eacdfa89696fc4354ea975",
+        "assets/characters/snowman-healer/sources/lateral-opposite.json": "ab88018b9be3101116386b10f631efc43d739d33a649d150ce1efdcbcbc071c4"
+      }
+    },
+    {
+      "job": "blacksmith",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "blacksmith",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-blacksmith/identity.png": "62c2ee0470982e7ce37636e224f087639ef74b319ae55ac2143eba76f3057895",
+        "assets/characters/snowman-blacksmith/identity.json": "e68ccd1ff5c33a4f7b650386669615d717d1823d254b7973197cb1b9e5644392",
+        "assets/characters/snowman-blacksmith/prompts.json": "8d8b0591b3024bbcf3a257b547faefa37824128653547972f48fc45fcfc366bb",
+        "assets/characters/snowman-blacksmith/registration.js": "c3380dcc261d46633f1bdb2b5ce9785153fe9b8e9f847fb2133503de18fa7322",
+        "assets/characters/snowman-blacksmith/renderer.js": "8a0d1f354a5fba4e953d89c21f7934d7bf76a242d73a558f26595edbe00c021d",
+        "assets/characters/snowman-blacksmith/hand-inspection.json": "33e414f2825f93444a8d5d016c3fda1c389bf6d691dcd3bf1bf1f6c5bf72c6c8",
+        "assets/characters/snowman-blacksmith/snowman-blacksmith.webp": "0c2fca11f2cc683e278bedb25633ca0d22e3e5399f1fc6d5cf71f73c71493bd7",
+        "assets/characters/snowman-blacksmith/blacksmith.webp": "c1207fa4b35b7abe70b40d2e896fb614238c8b9e1f9df3c780b25eaa52167f28",
+        "assets/characters/snowman-blacksmith/sources/east.png": "6fe301f4f4996709f06fea20e276ae47cc640115778c3a4b2431bf3b754278d0",
+        "assets/characters/snowman-blacksmith/sources/east.json": "f358031e3aed7a4e977847566ce4a70b3ef78b0f1806c75c8578af225882884c",
+        "assets/characters/snowman-blacksmith/sources/south.png": "5a04cc3fbfd40b82a48774ca321f0eec6fd304bd31febbeed371ba08cd15eefb",
+        "assets/characters/snowman-blacksmith/sources/south.json": "759e112c881b86771015268e6b907b68dba09524b791bbe5198844e182f51e21",
+        "assets/characters/snowman-blacksmith/sources/north.png": "646366d139e20389b86bfbe20a5779a93f3263dedf0a8a8330340dda320bb54f",
+        "assets/characters/snowman-blacksmith/sources/north.json": "389787484e149d079f5235be8488cf007007fdaaf7c88f5227a14890c97c3df0",
+        "assets/characters/snowman-blacksmith/sources/southeast.png": "625b5f1ac249f3024f9a5e2876a81d240d4656a0285f551fb4e1f31005685304",
+        "assets/characters/snowman-blacksmith/sources/southeast.json": "3efcb436ca2efa2c7d1f506fc25207244726c7095bcb11386e396ab715f91020",
+        "assets/characters/snowman-blacksmith/sources/northeast.png": "423189b85a59dc5c733f06925efecff8c1bf7a01fbe9dd74effc4b2fb5904408",
+        "assets/characters/snowman-blacksmith/sources/northeast.json": "929e2a12873b7d4ca5dbc754761c7de5bc9d05e3e947fb31b293f07091789708",
+        "assets/characters/snowman-blacksmith/sources/lateral-first.png": "dc51919c933481b4e7df1749eacc0c51ddcd3c6a8533e1febc308598a0e39814",
+        "assets/characters/snowman-blacksmith/sources/lateral-first.json": "0970fe22ad37887e8aadd43305c53ff9188056fa9bd21983a99c49508ff9e393",
+        "assets/characters/snowman-blacksmith/sources/lateral-opposite.png": "a7f41a24ac5012ac6472c7aa50b4a7693703d903805c3156ee958f2557f4dc27",
+        "assets/characters/snowman-blacksmith/sources/lateral-opposite.json": "a1c4c474abed4e28e8dbe5517fdf6fe2680fbef202db0182063ce47de985af74"
+      }
+    },
+    {
+      "job": "scholar",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "scholar",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-scholar/identity.png": "2214d1b57b0e19a9afff02b99eb7786ecedc8b374e8989053e4eb8e8300cbdd8",
+        "assets/characters/snowman-scholar/identity.json": "2ea73c335b5893b88c1e1e225a54c74cdde663927a39b45f1ee45d94c531418d",
+        "assets/characters/snowman-scholar/prompts.json": "d9b604495ee47d1bc065a5ec560a4e239f1e9575d173b24d8bc2fa9fbb88ff73",
+        "assets/characters/snowman-scholar/registration.js": "7e16c72381c70c3f50e11e6b93d563010ca2ac8213864bd06130fff1e3a561de",
+        "assets/characters/snowman-scholar/renderer.js": "f648b74c8610893c1a0a1b722338d409761ae1f31bb3c9ec41dc730df71212ea",
+        "assets/characters/snowman-scholar/hand-inspection.json": "e1710f700cf605844e44d0f168ccd034b507c6dbf680d1e30786cb8a949b2304",
+        "assets/characters/snowman-scholar/snowman-scholar.webp": "aad5bf52f1bafd51c41009608f4b42e0e23b3417f931e37186bcf5f6ae82f35e",
+        "assets/characters/snowman-scholar/scholar.webp": "4b1705f01300fb168428632521f2b146b7bfcc8ed698cca94e8fc5a0a4fc79bf",
+        "assets/characters/snowman-scholar/sources/east.png": "c00d88adc3d599122a9e2be5dac2fd1b04687110ad56ba3b720f06fd7aa409b3",
+        "assets/characters/snowman-scholar/sources/east.json": "3ea91140ea04c378966b066e5a642ec322f99c9f9e8cf464103c2074ffe466c3",
+        "assets/characters/snowman-scholar/sources/south.png": "c6e11f6154dfbfb0fad87b544a70334001458fa73bac03538c7d40a68a8e49f0",
+        "assets/characters/snowman-scholar/sources/south.json": "f0109badd63fc68ce8029c51e1a166a28ae5d52fa898865f65e8e2a8f42bf340",
+        "assets/characters/snowman-scholar/sources/north.png": "b4742bfe858103fdddb720ae282c2898622ec8066db99ab063ac3a7093b1c310",
+        "assets/characters/snowman-scholar/sources/north.json": "826144077e37f83c0714244002a3d9927de3d390a6553394b676da16cf47882e",
+        "assets/characters/snowman-scholar/sources/southeast.png": "885ebb108f983b47a03f0cc90fc578d101f7d00c30620ac94e19ec37b0e0b572",
+        "assets/characters/snowman-scholar/sources/southeast.json": "fb31d9095869e3337488c83e5cc4a0e667c6a9c8635c89cc748ab9eca5cd44e8",
+        "assets/characters/snowman-scholar/sources/northeast.png": "a0231feb87b5e02898f3d7aff709449b541348fb57b218e68fea27f1fbb5096f",
+        "assets/characters/snowman-scholar/sources/northeast.json": "cd79223e9fcdbba8302479d9290332b0829cd716b307c409e69d6b663cfabd53",
+        "assets/characters/snowman-scholar/sources/lateral-first.png": "53562b937558b4c027192047338cfbd2f9ada3a103a9891d22a0588cf9982667",
+        "assets/characters/snowman-scholar/sources/lateral-first.json": "9b60ad4a10746f5242e9d831af593370f7026a24281c0c1add760035bea2dcfc",
+        "assets/characters/snowman-scholar/sources/lateral-opposite.png": "1bcb79413609cc103b97ae9d9530275d01899c04828d7cbf68bb82944dd5576c",
+        "assets/characters/snowman-scholar/sources/lateral-opposite.json": "fcfe9b036ecb02c1698b8ad5119c4b5740e7107850d31d06f797e02d14fe2d12"
+      }
+    },
+    {
+      "job": "monk",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          13
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-monk/identity.png": "e4e987244849d44c4e9fdf6799662741f83c94fc66a931c1a875f07d4ad3dc66",
+        "assets/characters/snowman-monk/identity.json": "2b8797c1a6f634e95f105b65d1f1919745b6039a9d47903be13079be1a519e81",
+        "assets/characters/snowman-monk/prompts.json": "b317156cae5b7e79f08a73dd975a43cb78a39e30b87689d6976781fa71f4fd56",
+        "assets/characters/snowman-monk/registration.js": "0ece334e3ebdf5a6b216a998aeb5eb97796ba03aa7c6df280a3f3ba2a1c4fa5f",
+        "assets/characters/snowman-monk/renderer.js": "affd62d5e89096d56debdef488a6c00f67f4bd79bfa5caf253a22dbfa719bce6",
+        "assets/characters/snowman-monk/hand-inspection.json": "157b767e30959c2573c56f105601f184cd07bc5fa0f24972c11e6698922c5645",
+        "assets/characters/snowman-monk/snowman-monk.webp": "f345aea4213c5be8a247c2f37165a4a62a9952cd7f129780a9160795b3376b47",
+        "assets/characters/snowman-monk/monk.webp": "e86e46009ea3af1d180f3656914f663c705b6efb3ee93db0185598bcac0c9d1b",
+        "assets/characters/snowman-monk/sources/east.png": "5e355f6d8aa0a2e6c600cd017cd7c38b4d49340d166d02b715ef48ec39f7adb2",
+        "assets/characters/snowman-monk/sources/east.json": "019260c23dc882b093a62d9b123d15ad6275940c687c1c220b68c0570ad4ff7b",
+        "assets/characters/snowman-monk/sources/south.png": "d7422d43a5950137ca0b034eff1ce1936acc9c148f60184d455fb29971b91d0c",
+        "assets/characters/snowman-monk/sources/south.json": "62763854c69d5e50fcfed84b0a369ca12b352a0b398ed3c51b5f1df23eebcfc8",
+        "assets/characters/snowman-monk/sources/north.png": "7a4ab9f44e4bc02ebea17499dd4a95f9cce760ccec5dd6cb05d588078a6a2e6e",
+        "assets/characters/snowman-monk/sources/north.json": "7b04c9becf679bb81112fe6b909646cc94d2ebc6d97cba4790f61a51e26a2ff9",
+        "assets/characters/snowman-monk/sources/southeast.png": "0122c90860433d4f4ef9ab6f5ec00eedc9574d8851307a163900aa45942e8e09",
+        "assets/characters/snowman-monk/sources/southeast.json": "cc93a085bbec2137593f25d678a6ec40a989af79cce5422d55e600fb4fddaee6",
+        "assets/characters/snowman-monk/sources/northeast.png": "f94a9387a2f14f27834f772194a63ba11671e24b077dd473e363835318ed8591",
+        "assets/characters/snowman-monk/sources/northeast.json": "3697892ed774244f08db6effda6ec5dd6706ed830a8a7e9f72e230d366eabf94",
+        "assets/characters/snowman-monk/sources/lateral-first.png": "4247e699c68669fc1bd09440e9a37ad98ccc3c6f394c3ad21829b61d29522790",
+        "assets/characters/snowman-monk/sources/lateral-first.json": "6c3f90b97af2b8e7f6aeeb0936e52b49bd14c80b5c03e66afad92dc69ea039cf",
+        "assets/characters/snowman-monk/sources/lateral-opposite.png": "553976ac2f12e93ea232dd6d93a09ea6e3fd470f881939791569f5a0d5e0aa62",
+        "assets/characters/snowman-monk/sources/lateral-opposite.json": "cf1d02056f590ecf345a16e5f3d3b1ddfbcae01e3984918b9af0243bbb58c332"
+      }
+    },
+    {
+      "job": "accumulator",
+      "points": 53,
+      "poses": 53,
+      "validation": {
+        "job": "accumulator",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          6,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "files": {
+        "assets/characters/snowman-accumulator/identity.png": "446aed56b1aae7572bf5308605d9a52e445c498f5ffedbbd310c0fea91869ddd",
+        "assets/characters/snowman-accumulator/identity.json": "930c13ca64201d0ba99a7e797873543a1a6b796e4d7f51d0ce9fd3fd76437766",
+        "assets/characters/snowman-accumulator/prompts.json": "296a49a3f77caad34674add13a90d43b970e0cd81a2982cdf7f310d378fd0422",
+        "assets/characters/snowman-accumulator/registration.js": "3811e41283295ee93548b530d5466e5de8fe9037eab47bce83d822cf2db1608f",
+        "assets/characters/snowman-accumulator/renderer.js": "94907f36b19e601e0859455ddc31570896d82f0f89bb25e54f447d9c475ac7ff",
+        "assets/characters/snowman-accumulator/hand-inspection.json": "080d0739b13536616d6cc405dca8eb8105d19740f4985c2d3a0b9ce6f2a3dae6",
+        "assets/characters/snowman-accumulator/snowman-accumulator.webp": "2bdb8ebf9ea721543e93e77418502a00c8941b814b9a62928045b0101984f84d",
+        "assets/characters/snowman-accumulator/accumulator.webp": "630adce4dbc4eee83819f46db5b2b8810bf9cd58510d0c1137ede19af331322c",
+        "assets/characters/snowman-accumulator/sources/east.png": "08ca813efde7a16711cd13b05c39d3240db9f29cb7b464c675e9ec51f5f93f9a",
+        "assets/characters/snowman-accumulator/sources/east.json": "7671393fc1dabc322c56278c5a16a871c0bab98fc3dc6a2b91b80c6c9acfa907",
+        "assets/characters/snowman-accumulator/sources/south.png": "52a15348c6eda19316ff4aec82239dabff8fafd976597641f43a0367ffad9450",
+        "assets/characters/snowman-accumulator/sources/south.json": "33c3bc4a45f8c0c45b83cfc517e38e7a983bbf0b74a8a78d4d56fbb1cf543707",
+        "assets/characters/snowman-accumulator/sources/north.png": "2baae57c8300e887dd9b0d0bacdbcbbed516136515694b75c9c4b86564ec02bf",
+        "assets/characters/snowman-accumulator/sources/north.json": "683a996d8149b0e5b7e60c7c2ad7ae6338eb00b6abbcc6530e48e0711d886dde",
+        "assets/characters/snowman-accumulator/sources/southeast.png": "8bf5140f5b28d537a618f5ae6de3ff5ffe8d2349d044ea9e6c871a6c897c1d98",
+        "assets/characters/snowman-accumulator/sources/southeast.json": "2f33b9e41837103b2925aad3e94c7c28c7095d6e091938be825f88587257e0a8",
+        "assets/characters/snowman-accumulator/sources/northeast.png": "43a567009562ec3d112b8cac4d1baf491b321f6f95bba126dc283f48cc7f7657",
+        "assets/characters/snowman-accumulator/sources/northeast.json": "01d8629f92fa5a2e10a37523d168b2499b895ed71bf42b469f625069d44afdbf",
+        "assets/characters/snowman-accumulator/sources/lateral-first.png": "808cc55add731dc15eb397e90e527c8e9ada4001167a70531e2ecfb20a06c23f",
+        "assets/characters/snowman-accumulator/sources/lateral-first.json": "81e491826667bfdee440e45ab80477cd94745569bff5269d179a6bdf4826f935",
+        "assets/characters/snowman-accumulator/sources/lateral-opposite.png": "16cfc1d5ab98ea2b21331ef31ee3f013863e43b960918e6ce56939a10497fb9c",
+        "assets/characters/snowman-accumulator/sources/lateral-opposite.json": "4ec5d24b0e278727ecd94317ea66218cc5f46e87bce2f32c5d7cde98e686cb5b"
+      }
+    }
+  ],
+  "anatomicalPoints": 530,
+  "totalDraws": 26240,
+  "animationSources": 70,
+  "nativeBrowser": false,
+  "integratedInPrincipal": false
+}

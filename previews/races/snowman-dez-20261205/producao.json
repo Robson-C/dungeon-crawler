@@ -1,0 +1,462 @@
+{
+  "task": "F2-NEVE-DEZ-20261205",
+  "date": "2026-12-05",
+  "race": "snowman",
+  "identity": "previews/races/snowman-20261205/a-classico.png",
+  "selection": "previews/races/snowman-20261205/selection.json",
+  "authorization": "User chose a; all10completeclasses already authorized, no interim approval",
+  "base": "P-SINCRONIZACAO-20261205 effective state",
+  "jobs": [
+    {
+      "id": "adventurer",
+      "name": "Aventureiro",
+      "personality": "Curious small coal eyes and rounded snow brows, traditional dotted coal smile; approved A Classic EXACT unchanged.",
+      "costume": "Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Curious small coal eyes and rounded snow brows, traditional dotted coal smile; approved A Classic EXACT unchanged. COSTUME EXACT: Moss-olive rolled sleeves, brown laced leather vest/belt/pouches/trousers/travel boots/fingerless gloves, rust-orange cloak with brass clasp.",
+      "reference": "previews/races/snowman-20261205/references/human-adventurer.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "adventurer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          9,
+          12
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "9edbb222a5d9815675cf5f2506de5d74e2f2db6cad36506afd788ece96722537",
+        "inspected": true,
+        "reason": "A Classic round snowman; class costume and individual detail inspected; freeze identity before animation"
+      }
+    },
+    {
+      "id": "guardian",
+      "name": "Guardião",
+      "personality": "Firm dark coal eyes under slightly thicker snow brows; a narrow worn metal brow band with frosty edges ABOVE the eyes, leaving the round snow head fully visible.",
+      "costume": "Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Firm dark coal eyes under slightly thicker snow brows; a narrow worn metal brow band with frosty edges ABOVE the eyes, leaving the round snow head fully visible. COSTUME EXACT: Steel plate cuirass/rounded pauldrons/gauntlets/hipplates/knee-shin guards, brown belt and muted red short cape exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-guardian.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "guardian",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          14
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "1a624c90a03df53317744b366503df50ddec151a657b536b51aa7de65228638e",
+        "inspected": true,
+        "reason": "A Classic round snowman; class costume and individual detail inspected; freeze identity before animation"
+      }
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista",
+      "personality": "One small pale-blue six-point ice/snowflake mark naturally pressed into forehead, no glow/halo, attentive small COAL eyes; keep round snow head and dotted smile.",
+      "costume": "Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: One small pale-blue six-point ice/snowflake mark naturally pressed into forehead, no glow/halo, attentive small COAL eyes; keep round snow head and dotted smile. COSTUME EXACT: Deep indigo high-collared long coat with beige-gold trim, gold horizontal closures, cream waist sash, dark trousers/brown boots. No adventurer cloak.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-elementalist.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "elementalist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "163c5cf681649c1b135af7b1750a71467e32e2eab6e20579056d54d7d05182a8",
+        "inspected": true,
+        "reason": "A Classic round snowman; class costume and individual detail inspected; freeze identity before animation"
+      }
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "personality": "Small brass goggles with TWO mismatched green/amber lenses resting high on snowy forehead, inquisitive coal eyes below, short carrot and dotted mouth.",
+      "costume": "Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Small brass goggles with TWO mismatched green/amber lenses resting high on snowy forehead, inquisitive coal eyes below, short carrot and dotted mouth. COSTUME EXACT: Black charcoal leather high-collar coat, burgundy diagonal drape and long front sash, brown belt/pouch/two poison vials and gloves exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-alchemist.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "alchemist",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          4,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "27dd98e63f9a80ce459c1a454cfd40614b94b6103bb68ba4855ece39db75af2c",
+        "inspected": true,
+        "reason": "Round A coal-face snowman with mismatched goggles and approved charcoal/burgundy poison coat"
+      }
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "personality": "Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon.",
+      "costume": "Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Tough angled snow eyebrows over small coal eyes and one thin pale-blue crack in the packed-snow brow; still rounded A Classic, not an ice demon. COSTUME EXACT: Sleeveless rough brown leather tunic, broad grey fur shoulder mantle, red ragged hip wrap, cloth wrist wraps, brown trousers/belt/pouch/travel boots. Exposed upper arms are snow, NOT flesh or human muscles.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-berserker.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "berserker",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          10,
+          9
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "695f612790c55b12e6a5b49bc987adfd78772930840319159fb4ca53ad84d15d",
+        "inspected": true,
+        "reason": "Round A Classic, coal face, fissure/brows and fur costume inspected"
+      }
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro",
+      "personality": "Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic.",
+      "costume": "Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Gentle small coal eyes and soft snow brows, warm dotted smile; a single small six-petal pale-blue ice-flower brooch on upper cream mantle, not magic. COSTUME EXACT: Burgundy long robe with broad ivory/cream gold-edged shoulder mantle, long cream front tabards, brown belt and boots exactly reference.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-healer.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "healer",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          11
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "9b7804fab38e016ca82663c3d6fc87c7d08a80b757d1d939f29c777e688b83c7",
+        "inspected": true,
+        "reason": "Classic round snowman, ivory/burgundy robe and blue flower brooch inspected"
+      }
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro",
+      "personality": "Brass protective forge goggles perched on the round snow forehead, TWO tiny charcoal soot flecks at one snowy temple; no melted face, still coal eyes/dotted mouth.",
+      "costume": "Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare snow forearms.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Brass protective forge goggles perched on the round snow forehead, TWO tiny charcoal soot flecks at one snowy temple; no melted face, still coal eyes/dotted mouth. COSTUME EXACT: Charcoal rolled-sleeve shirt, long split brown leather apron, belt with secured hammer and tongs, dark trousers and brown boots, bare snow forearms.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-blacksmith.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "blacksmith",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          8,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master-retry.png",
+        "sha256": "62c2ee0470982e7ce37636e224f087639ef74b319ae55ac2143eba76f3057895",
+        "inspected": true,
+        "reason": "Selected inspected retry while original request delayed; immutable identity, goggles/soot/apron and snow anatomy intact"
+      }
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso",
+      "personality": "One small brass monocle over the NEAR coal eye, thin short chain attached to collar, scholarly raised snow brow, round A Classic head/nose/dotted mouth.",
+      "costume": "Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: One small brass monocle over the NEAR coal eye, thin short chain attached to collar, scholarly raised snow brow, round A Classic head/nose/dotted mouth. COSTUME EXACT: Tan buttoned vest over burgundy shirt, shoulder strap and book pouch with green/red books, brown trousers, fingerless gloves and travel boots.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-scholar.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "scholar",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "2214d1b57b0e19a9afff02b99eb7786ecedc8b374e8989053e4eb8e8300cbdd8",
+        "inspected": true,
+        "reason": "Classic snow identity, costume and individual monocle/prayer beads inspected"
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monge",
+      "personality": "Calm narrow small coal eyes, smooth snowy brow and restrained dotted smile, one loop of five pale-blue ice prayer beads around left wrist.",
+      "costume": "Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers/neck snowy.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Calm narrow small coal eyes, smooth snowy brow and restrained dotted smile, one loop of five pale-blue ice prayer beads around left wrist. COSTUME EXACT: Warm ochre/orange crossed fabric tunic, dark brown waist sash, pale hand/forearm wraps, dark trousers and plain soft brown boots. Exposed fingers/neck snowy.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-monk.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "monk",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          7,
+          13
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "e4e987244849d44c4e9fdf6799662741f83c94fc66a931c1a875f07d4ad3dc66",
+        "inspected": true,
+        "reason": "Classic snow identity, costume and individual monocle/prayer beads inspected"
+      }
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador",
+      "personality": "Round curious coal-eyed snowman wearing TWO little mismatched blue/gold amulets at the neck above the outfit, greedily delighted dotted smile but not a new head shape.",
+      "costume": "Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "state": "active-local-validated",
+      "masterPrompt": "Production identity for Chaos Crawl SNOWMAN CLASS. Image1 is the USER-APPROVED A CLASSIC Snowman identity, body proportions and painted style: round white packed-snow head, two SMALL dark COAL eyes, short orange carrot nose, smile made of small black coal pebbles, compact sturdy body, snow fingers. Preserve this RACE identity, NOT a human in white makeup. NO human flesh/hair/beard, no icicle hair, no angry glacial B face or huge muscular snow monster. Image2 is ONLY approved HUMAN CLASS COSTUME/color/materials, not human face/body/hair/pose. Adapt Image2's outfit to Image1's snow anatomy, preserving class clothing silhouette, not the Adventurer cloak unless reference uses it. One full-body neutral three-quarter front figure facing RIGHT, both arms lowered, closed EMPTY right fist ready for separate weapon, both hands visible. Head uncovered unless a small specified accessory, snow face recognizable. Same balanced detailed hand-painted2D cartoon/real fantasy game style as image1, not pixel art/3D/photo/vector. Complete head and both boot soles with8%clear TRANSPARENT margin, squarecanvas, TRUE ALPHA no background haze, floor, shadows, scenery, aura, particles, text, grid or extra figures. No weapon/shield/held tool/spell; belt-attached tools in reference allowed. CLASS PERSONALITY: Round curious coal-eyed snowman wearing TWO little mismatched blue/gold amulets at the neck above the outfit, greedily delighted dotted smile but not a new head shape. COSTUME EXACT: Exact runestone-collector reference outfit and belt-mounted carved stones, pouches and layered fabrics. Preserve its palette and garment shapes; no adventurer cloak unless reference uses one.",
+      "reference": "previews/races/goblin-classes-20261204/references/human-accumulator.png",
+      "masterState": "frozen-inspected",
+      "completedSources": [
+        "east.png",
+        "south.png",
+        "north.png",
+        "southeast.png",
+        "northeast.png",
+        "lateral-first.png",
+        "lateral-opposite.png"
+      ],
+      "validation": {
+        "job": "accumulator",
+        "passed": true,
+        "draws": 2624,
+        "weapons": 25,
+        "directions": 8,
+        "runFrames": 8,
+        "consumers": [
+          "selection",
+          "world",
+          "inventory",
+          "HUD",
+          "decoy shared renderer"
+        ],
+        "stats": [
+          6,
+          10
+        ],
+        "limits": "Canvas/DOM simulated; manual review required, no native browser playback."
+      },
+      "identity": {
+        "source": "master.png",
+        "sha256": "446aed56b1aae7572bf5308605d9a52e445c498f5ffedbbd310c0fea91869ddd",
+        "inspected": true,
+        "reason": "A Classic snowman and runestone collector outfit, two amulets preserved"
+      }
+    }
+  ],
+  "state": "all-ten-active-local-validated"
+}

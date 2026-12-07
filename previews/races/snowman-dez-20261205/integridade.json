@@ -1,0 +1,18 @@
+{
+  "result": "passed",
+  "base": "P-SINCRONIZACAO-20261205",
+  "preservedBaseline": 3426,
+  "authorizedChanged": [
+    "DOCUMENTACAO.md",
+    "REVISAO_OPERACIONAL.md",
+    "STATUS_FRENTE.md",
+    "docs/referencia/13-arte-e-animacao.md",
+    "gameplay-art.js",
+    "index.html",
+    "validation/README.md",
+    "validation/hud-retrato-camadas.cjs"
+  ],
+  "deliveryFiles": 220,
+  "gameplayRulesUnchanged": true,
+  "otherArtUnchanged": true
+}

@@ -1,0 +1,32 @@
+{
+  "task": "F2-FANTASMA-PREVIA3-V2-20261205",
+  "reason": "Broad interiors remain opaque; original V2 painting sharper. Final preview uses whole-figure render opacity .7.",
+  "tool": "imagegen integrated",
+  "prompt": "Edit the supplied full-body ghost game character. Preserve EXACT face identity, determined expression, pose, outfit, colors, proportions, detailed painted2D art, full figure and transparent background. Change ONLY opacity of the entire character: actual semi-transparent alpha across the BROAD INTERIOR of head, torso, cloak, vest, trousers, boots, arms and hands, approximately60percent opacity. Background must remain alpha0. Current image falsely looks translucent due to pale painted highlights, but its clothing centers have alpha255; FIX actual opacity so a background visibly shows THROUGH chest and trouser and cloak interiors, not just silhouette edges. Do not merely make it pale/white/blue; preserve colors, reduce actual alpha. Do not draw background/grid/checkerboard. No added fog, particles or aura; no cropped head/feet/hands. Keep single whole character at same position and resolution.",
+  "variants": [
+    "a-desafiador",
+    "b-marcado",
+    "c-obstinado"
+  ],
+  "state": "reviewed-not-selected",
+  "receipts": [
+    {
+      "id": "a-desafiador",
+      "file": "a-desafiador-alfa.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b0e309fd-a175-4efe-9707-c706548c233f.png",
+      "sha256": "05c9e81c481e8e86965f368c4eb9eafd5791e5c56508f55acc41fbd9708341e1"
+    },
+    {
+      "id": "b-marcado",
+      "file": "b-marcado-alfa.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-782a4495-ce21-47af-b8f1-ea0da0214c69.png",
+      "sha256": "e279f1788bed9b5515599b2f19fcc2156b03ff07b0c35471a440728d12540b04"
+    },
+    {
+      "id": "c-obstinado",
+      "file": "c-obstinado-alfa.png",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-f1af0247-4fe7-455a-b3e7-744293fd8dfb.png",
+      "sha256": "6186ce41fda5b84fdc5b88792111f090cc131ced7f156fb2475051f102fcff08"
+    }
+  ]
+}

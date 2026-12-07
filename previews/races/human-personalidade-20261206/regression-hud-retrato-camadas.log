@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "portraits": 100,
+  "cases": "Inventory CSS layers above both corner HUDs; all actual character portraits; cached draws; late-image retry and switching; no RNG; I/Esc/outside click; non-modal simulation",
+  "evidence": ".git/codex-evidence/hud-retrato-camadas-20261128",
+  "limitation": "Canvas contact sheets and simulated DOM/events; native browser layout and hit testing remain unverified"
+}
+
