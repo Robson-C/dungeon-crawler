@@ -1,0 +1,39 @@
+{
+  "task": "P-PUBLICACAO-SYNC-20261206",
+  "side": "frente2",
+  "executedIn": "C:\\Users\\Robson\\.codex\\worktrees\\65a2\\Hack Slash",
+  "tests": [
+    {
+      "test": "integracao-goblin-monitor",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 32.1,
+      "log": "logs-frente2/integracao-goblin-monitor.log"
+    },
+    {
+      "test": "performance-monitor",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 0.2,
+      "log": "logs-frente2/performance-monitor.log"
+    },
+    {
+      "test": "performance-monitor-integracao",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 2.5,
+      "log": "logs-frente2/performance-monitor-integracao.log"
+    },
+    {
+      "test": "curva-inimigos",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 55.9,
+      "log": "logs-frente2/curva-inimigos.log"
+    }
+  ],
+  "complete": true,
+  "nativeBrowser": false,
+  "benchmark": false,
+  "passed": true
+}

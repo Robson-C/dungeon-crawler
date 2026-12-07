@@ -1,13 +1,10 @@
 # Chaos Crawl — status da Principal
 
-## P-PUBLICACAO-SYNC-20261206 — LOTES AUTORIZADOS / PUBLICANDO
+## P-PUBLICACAO-SYNC-20261206 — CÓDIGO PUBLICADO / FRENTE2 VALIDADA
 
-Usuário escolheu envio emlotes, preservando todo material necessário para continuar no serviço: fontes, animações, prévias, ferramentas/testes e documentação. Exceção confirmada para transportar artes inativas em commits intermediários de até1GiB, mantendo código/caminhos anteriores; commit final reúne a versão validada. SemLFS, redução/exclusão de imagens, forcepush ou reescrita. Após confirmar o conjunto completo no remoto, atualizar/testarFrente2 e renovar base comum. Aviso anterior de decisão pendente abaixo é histórico.
+Código consolidado publicado em origin/master no commit 359183c605eb00c64f9827bc3f0d7157084880ee. Três lotes de artes inativas e commit final enviados por avanço normal, com cada retorno conferido no remoto. Todas as fontes, mestras, animações, prévias, fixtures, ferramentas, testes, documentação e planejamento preservados no Git comum; semLFS, redução/exclusão de imagens ou reescrita. Frente2 recebeu a versão publicada, preservou branch/STATUS/REVISAO próprios e passou quatro verificações nesta cópia. Quatro verificações finais passaram naPrincipal; as11da integração e nove do balanceamento permanecem evidências anteriores da mesma versão funcional. Sem playtest nativo ou benchmark real.
 
-Quatro verificações finais aprovadas (origens100, fim/títulos, foco, progressão). Compactação local ultrapassou3,25GiB, acima dos2GiB permitidos porpush. Usuário consultado: LFS só para fontes/revisões/prévias (~2,3GB), ou autorizar envios intermediários de artes inativas antes do commit final. Nenhuma opção aplicada, nenhum commit/push realizado; Frente2 permanece intacta aguardando publicação completa. Índice preparado e alterações locais preservados. Relatório:docs/publicacoes/20261206/README.md.
-
-Usuário autorizou publicar noGitHub e depois atualizar aFrente2. Origem comparada integralmente ao último recibo:sem novas entregas; remoto na base76fee44. Revisão, testes finais e commit/pushnormal da versão completa; após confirmar no remoto, copiar conjunto paraFrente2 mantendo branch/status próprios e validar nela. Sem novo conteúdo, forcepush, exclusão de histórico ou cópia antiga/backup. Relatório:docs/publicacoes/20261206/README.md.
-
+Igualdade compartilhada e recibo da base comum serão fechados no registro final; branches próprias mantidas. Próxima retomada: Fetch/Pull de master no serviço e consulta de CONTINUAR_EM_OUTRO_PC.md. Nenhuma tarefa nova atribuída. [Publicação, testes e materiais preservados](docs/publicacoes/20261206/README.md).
 
 ## P-INTEGRACAO-GOBLIN-MONITOR-20261206 — CONCLUÍDA LOCALMENTE
 

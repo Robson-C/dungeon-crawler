@@ -1,0 +1,35 @@
+{
+  "task": "P-PUBLICACAO-SYNC-20261206",
+  "gameCommit": "359183c605eb00c64f9827bc3f0d7157084880ee",
+  "master": "https://github.com/Robson-C/dungeon-crawler/tree/master",
+  "transport": [
+    {
+      "commit": "93ab6cbb8bd6c0b3698c4703c87e231cb5cc6f07",
+      "files": 1799,
+      "bytes": 1073713248
+    },
+    {
+      "commit": "86c9f8d1e3eb845cfda3ee031ca581bd341f8dc4",
+      "files": 2129,
+      "bytes": 1073719419
+    },
+    {
+      "commit": "b7749cddbe975095bff617c11986b38ded61e2b2",
+      "files": 2330,
+      "bytes": 896371174
+    }
+  ],
+  "noLFS": true,
+  "developmentSourcesPreserved": true,
+  "principalChecks": 4,
+  "front2Checks": 4,
+  "sharedFiles": 8549,
+  "ownIdentityFiles": [
+    "STATUS_FRENTE.md",
+    "REVISAO_OPERACIONAL.md"
+  ],
+  "sharedHashEquality": true,
+  "nativeBrowser": false,
+  "benchmark": false,
+  "finalDocumentationCommit": "Recorded by Git history and private synchronized base; no self-referential hash in this file."
+}

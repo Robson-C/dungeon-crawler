@@ -3554,3 +3554,10 @@ Fluxo local pack-objects ultrapassou3,25GiB, incompatível com o limite oficial2
 ## P-PUBLICACAO-SYNC-20261206 — lotes confirmados
 
 Usuário escolheu explicitamente subir em lotes e preservar toda documentação/materiais para continuar o desenvolvimento no serviço. Isso autoriza a exceção de transporte: commits intermediários só de arquivos novos de artes ainda inativas, cada lote limitado a1GiB antes de compactar; código/caminhos existentes preservados até o último commit com o conjunto validado. SemLFS, remoção/otimização de imagens, reescrita ou forcepush. Após confirmar cada avanço e a versão completa em origin/master, atualizar e validarFrente2. As fontes/master/prévias/fixtures/testes/ferramentas/plano permanecem no pacote final.
+
+
+## P-PUBLICACAO-SYNC-20261206 — código publicado e cópias validadas
+
+Código consolidado publicado em origin/master no commit 359183c605eb00c64f9827bc3f0d7157084880ee. Três lotes de artes inativas e commit final enviados por avanço normal, com cada retorno conferido no remoto. Todas as fontes, mestras, animações, prévias, fixtures, ferramentas, testes, documentação e planejamento preservados no Git comum; semLFS, redução/exclusão de imagens ou reescrita. Frente2 recebeu a versão publicada, preservou branch/STATUS/REVISAO próprios e passou quatro verificações nesta cópia. Quatro verificações finais passaram naPrincipal; as11da integração e nove do balanceamento permanecem evidências anteriores da mesma versão funcional. Sem playtest nativo ou benchmark real.
+
+Usuário optou por lotes e preservação de todo material para continuar no serviço. Código final 359183c605eb00c64f9827bc3f0d7157084880ee confirmado no remoto; lotes apenas de arquivos novos de artes, sem alterar código/caminhos antigos. Regras, identidade de cada frente e históricoGit preservados. Igualdade compartilhada conferida no fechamento privado e recibo versionado; metadados de base serão apontados ao commit documental final. Sem cópia antiga de código ou stash. Relatório/retomada/testes em docs/publicacoes/20261206/README.md. Snapshot histórico documental daFrente2 versionado para consulta em outroPC; não representa reserva viva.

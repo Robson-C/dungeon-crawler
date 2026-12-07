@@ -1,3 +1,5 @@
+> **Publicação06/12/2026:** snapshots históricos atuais daFrente2: [status](20261206-publicacao/frente2-status.md) e [revisão](20261206-publicacao/frente2-revisao-operacional.md). Código consolidado na master; frentes ausentes em outroPC não devem ser recriadas automaticamente.
+
 # Snapshots das frentes — corte de 04/12/2026
 
 Cópias históricas somente para continuidade em outro computador. Não são reservas vivas, não sincronizam código e não substituem o status das worktrees quando disponíveis.
