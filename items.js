@@ -10,7 +10,8 @@ const gameItems = {
     name: "Espada de guarda reta",
     damage: { min: 1, max: 5 },
     icon: "assets/short-sword.png",
-    weaponSprite: "assets/short-sword.png"
+    weaponSprite: "assets/short-sword.png",
+    weaponGrip: [41.2, 80.275]
   },
   curvedSabre: {
     id: "curved-sabre",
@@ -228,8 +229,8 @@ const gameItems = {
     "icon": "assets/items/ancora-partida.png",
     "weaponSprite": "assets/items/ancora-partida.png",
     "weaponGrip": [
-      88.297,
-      83.398
+      88.733,
+      82.859
     ]
   },
   "espada-montante": {
@@ -243,8 +244,8 @@ const gameItems = {
     "icon": "assets/items/espada-montante.png",
     "weaponSprite": "assets/items/espada-montante.png",
     "weaponGrip": [
-      47.4,
-      80.916
+      42.233,
+      79.371
     ]
   },
   "machado-de-batalha": {
@@ -258,8 +259,8 @@ const gameItems = {
     "icon": "assets/items/machado-de-batalha.png",
     "weaponSprite": "assets/items/machado-de-batalha.png",
     "weaponGrip": [
-      46.953,
-      83.085
+      47.4,
+      81.032
     ]
   },
   "martelo-de-guerra": {
@@ -273,8 +274,8 @@ const gameItems = {
     "icon": "assets/items/martelo-de-guerra.png",
     "weaponSprite": "assets/items/martelo-de-guerra.png",
     "weaponGrip": [
-      42.816,
-      73.012
+      41.2,
+      73.19
     ]
   },
   "alabarda": {
@@ -288,8 +289,8 @@ const gameItems = {
     "icon": "assets/items/alabarda.png",
     "weaponSprite": "assets/items/alabarda.png",
     "weaponGrip": [
-      31.656,
-      88.19
+      29.317,
+      76.906
     ]
   },
   "florete": {
@@ -303,8 +304,8 @@ const gameItems = {
     "icon": "assets/items/florete.png",
     "weaponSprite": "assets/items/florete.png",
     "weaponGrip": [
-      45.252,
-      81.564
+      41.2,
+      80.257
     ]
   }
 };

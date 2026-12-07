@@ -1,3 +1,7 @@
+> **Distribuição vigente dos sprites —05/12/2026:** Principal coordena e assume Demônio (três prévias Aventureiro); Frente2 assume Boneco de Neve (três prévias e, após escolha do usuário, dez classes completas). Registrar início/andamento/conclusão e trechos reservados no próprio STATUS. Plano e dependências: docs/arte/COORDENACAO_SPRITES_20261205.md. Base comum sincronizada preservada; as cópias poderão divergir durante a produção.
+
+> **P-SINCRONIZACAO-20261205 — CONCLUÍDA / DUAS CÓPIAS ALINHADAS:** entregas concluídas da Frente2 integradas e conjunto devolvido para Chaos Crawl2, preservando os sprites da Principal.31verificações atuais passaram na Principal e4foram executadas na Frente2; limites e evidências no relatório comum. Base Git76fee44mais estado local sincronizado de05/12/2026, apontado por .git/codex-integration-base.json. Ambas trabalharão em sprites com reserva de raça/classes e escopo confirmado; nenhuma nova raça/classe atribuída ainda. Registro vigente: docs/integracoes/sincronizacao-20261205/README.md. Sem commit/push.
+
 # Coordenação de trabalhos e manutenção da documentação
 
 > **Esclarecimento do usuário —04/12/2026:** em integração já pedida, consultar divergência real de intenção/funcionamento entre mudanças concorrentes sem decisão vigente. Sobreposição textual da mesclagem ou código defasado deve ser conciliado pela documentação/código e atribuições atuais; não pedir ao usuário que escolha entre versões que apenas se complementam. Se persistir dúvida sobre a regra ou houver alternativas incompatíveis, consultar antes de decidir. Isso não autoriza tarefa nova, edição de outra worktree ou publicação.
@@ -68,3 +72,10 @@ Complemento pedido e confirmado pelo usuário à Principal. Preserva as regras d
 A Principal assumiu as **mecânicas das evoluções**; o acompanhamento vigente fica no [STATUS da Principal](../../STATUS_FRENTE.md#responsabilidade--evoluções-das-habilidades). A Frente2 mantém os **textos informativos do catálogo**, em sua reserva própria. São responsabilidades distintas; qualquer sobreposição nova de comportamento/arquivo/trecho deve ser tratada antes de editar. Este protocolo não espelha contagens ou progresso das três frentes: consultar seus registros vivos na tabela acima.
 
 A fotografia inicial desta página foi arquivada na [revisão da Principal](../../REVISAO_OPERACIONAL.md#arquivo-do-status-anterior-a-p-doc-evol-20261204). Não usar fotografias históricas como reservas atuais.
+
+
+## Operação neste PC de casa — 04/12/2026
+
+O mapa vigente das duas worktrees está na seção inicial de COORDENACAO.md e AGENTS.md. A documentação central pertence à Principal de casa, com a Frente2 sincronizada na mesma versão76fee44. Aplicar a comparação de três vias contra a base comum: alterações apenas na Frente2 entram diretamente e são testadas; alterações independentes compatíveis são combinadas; decisões de intenção/funcionamento incompatíveis são apresentadas ao usuário. Uma diferença entre origem atualizada e destino ainda original não exige nova confirmação da mesma integração autorizada.
+
+Cada frente atualiza o próprio status/revisão e o capítulo correspondente em sua cópia por tarefa, incluindo base, arquivos/trechos, testes e conclusão. A Principal consolida esses registros na integração. As referências às três frentes do serviço abaixo/acima são históricas para este host. A sincronização contínua de arquivos entre conversas não foi criada.

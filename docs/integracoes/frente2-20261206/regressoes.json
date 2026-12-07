@@ -1,0 +1,135 @@
+[
+  {
+    "check": "ghost-opacidade",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 28519
+  },
+  {
+    "check": "hud-retrato-camadas",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 37167
+  },
+  {
+    "check": "render-recuperacao",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 64257
+  },
+  {
+    "check": "isca-controlavel",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 100933
+  },
+  {
+    "check": "origens-dez",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 32809
+  },
+  {
+    "check": "criacao-atributos",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 24573
+  },
+  {
+    "check": "inventario-acoes-continuas",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 22912
+  },
+  {
+    "check": "segundo-plano",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 23108
+  },
+  {
+    "check": "controles-mouse",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 22924
+  },
+  {
+    "check": "pausa-nivel",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 22178
+  },
+  {
+    "check": "habilidades",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 33894
+  },
+  {
+    "check": "recarga-habilidades",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 22324
+  },
+  {
+    "check": "regras-combate",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 23045
+  },
+  {
+    "check": "bonus-equipamentos",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 22061
+  },
+  {
+    "check": "titulos-integracao",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 24984
+  },
+  {
+    "check": "instrucoes-tela",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 29139
+  },
+  {
+    "check": "catalogo-menu",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 59400
+  },
+  {
+    "check": "robot-fontes",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 5216
+  },
+  {
+    "check": "ghost-fontes",
+    "exitCode": 0,
+    "signal": null,
+    "passed": true,
+    "durationMs": 5511
+  }
+]

@@ -16,7 +16,7 @@
 | Dívida de simulação / simulationDebtMs | tempo acumulado ainda não processado pelo loop | [Tempo](12-tempo-e-estados.md) |
 | Dano cru / mitigado | antes/depois de Armadura ou resistência; título entra após defesa | [Combate](03-combate-e-efeitos.md) |
 | Dano periódico / tick | aplicação repetida por intervalo; não é um novo ataque básico | [Habilidades](05-habilidades.md) |
-| PC | período de combate 500 ms=0,5 s no código atual | [Tempo](12-tempo-e-estados.md) |
+| Pulso | intervalo padrão de efeitos periódicos: 500 ms = 0,5 s; dano por pulso não é dano por segundo | [Tempo](12-tempo-e-estados.md) |
 | Resistência / ponto percentual | valor 20 representa 20% de redução; negativo amplifica; não multiplicar duas vezes por 100 | [Combate](03-combate-e-efeitos.md) |
 | Armadura | defesa física na fórmula K=30; não é percentual direto | [Combate](03-combate-e-efeitos.md) |
 | Potência / Utilidade | categorias para modificador de repetição; não definem a mira nem físico/elemental | [Habilidades](05-habilidades.md) |
@@ -27,7 +27,7 @@
 | Slot | posição de mochila/equipamento/habilidade: capacidades e regras diferentes | [Inventário](07-inventario-e-reforja.md) |
 | Família / tipo | agrupamento de natureza; criatura individual. Funções/títulos legados podem ainda usar “família” para type | [Inimigos](08-inimigos-e-chefes.md) |
 | Seed | semente da geração; não garante todos os sorteios de combate/loot | [Mundo](09-mundo-e-andares.md) |
-| Tile / unidade | célula 16×16; coordenada interna. Alcance básico não foi convertido em unidade universal 1 | [Mundo](09-mundo-e-andares.md) |
+| Unidade de distância / tile | uma célula do mapa56×56; equivale a16coordenadas internas. Distância/raio=valorInterno÷16, velocidade=valorInterno÷16porsegundo. Ex.:80→5unidades;120→7,5. Frações preservadas; zoom não altera a escala | [Mundo](09-mundo-e-andares.md) |
 | Frame / ms / s | quadro de desenho; milissegundo; segundo. FPS não deve definir cadência lógica | [Tempo](12-tempo-e-estados.md) |
 | Sprite / atlas | figura de um estado; imagem que reúne recortes/quadros | [Arte](13-arte-e-animacao.md) |
 | Fallback / prévia / ativo | substituto visual; candidato para avaliar; arquivo efetivamente consumido pelo jogo | [Arte](13-arte-e-animacao.md) |

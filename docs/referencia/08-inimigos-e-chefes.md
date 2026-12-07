@@ -1,3 +1,5 @@
+> **P-BALANCEAMENTO-INIMIGOS-20261206 — aplicado e validado na Principal:** 24 perfis completos, cinco bases antigas preservadas e19 provisórios substituídos. Curva linear sobre a base12% Força/Poder,6% Vigor/Vontade,2% Armadura por andar adicional; recursos10×atributo e resistências próprias. Nove verificações,96trajetórias numéricas e integridade passaram; sem playtest nativo, integração/publicação. Pool1–50 e legado51+ preservados; continuidade/endgame pendentes. Regras/tabela/resultados: docs/inimigos/balanceamento-20261206/README.md. Notas anteriores sobre19perfis1 e Vigor nos pares são históricas.
+
 # Inimigos, famílias e chefes
 
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.
@@ -20,7 +22,7 @@ enemyTypes registra 24 tipos em seis famílias: undead/slimes/monsters/ghosts/co
 | beetle |24|5|1|1|6|0/25/0/25|
 | armor |30|7|2|3|7|25/25/0/50|
 
-Nível=andar. enemyStatsAtLevel adiciona nível−1 a Força/Vontade/Poder/Armadura; Vigor recebe floor(nível/2). Resistências constantes. Recursos 10×Vigor/Vontade, cheios no spawn. Perfis inimigos próprios, não tabelas raciais: não somam automaticamente Vigor/5 de Armadura.
+Nível=andar. enemyStatsAtLevel aplica piso(base × (100 + taxa × (andar−1)) /100):12% para Força/Poder,6% para Vigor/Vontade e2% para Armadura por andar adicional, sempre sobre a base, sem crescimento composto. Resistências e fraquezas constantes. Recursos10×Vigor/Vontade, cheios no spawn. Bônus opcionais de encontro entram depois do escalonamento. Perfis inimigos próprios, sem Armadura adicional automática de Vigor.
 
 ## Pool e população
 
@@ -28,9 +30,9 @@ enemy-pool.js define 50 linhas com dois a quatro candidatos por andar; todos est
 
 ## IA e combate
 
-Percepção 46 com linha livre, perda de interesse 96; dano dobra percepção por 2 s para 92. Lembra posição vista, não segue automaticamente atrás de parede. Patrulha 1–3 tiles, chance 50% nas verificações 10 s, RNG próprio. Gelo bloqueia atualização da IA.
+Percepção2,875unidades com linha livre, perda de interesse a6unidades; dano dobra percepção por2s para5,75unidades (internamente46/96/92). Lembra posição vista, não segue automaticamente atrás de parede. Patrulha 1–3 tiles, chance 50% nas verificações 10 s, RNG próprio. Gelo bloqueia atualização da IA.
 
-Velocidade49unidades/s; inicia ataque até17, acerto com reach19 e geometria. Ciclo1,2s, preparação≈0,3667s e resto recuperação. Ataques atuais físicos contra Armadura, inclusive Slime Venenoso: nome não aplica veneno. Isca pode ser vítima; vivos regeneram pelos atributos. Com Controle Mental, a mesma criatura pode atacar hostis ou ser atacada por eles: escolhe adversário visível, conserva atributos/Vida e segue o herói quando aliada sem alvo. Fraqueza reduz seu dano causado; fica suspensa enquanto aliada, com duração correndo. Regras de equipes, mortes/recompensa e imunidade de chefe em [05](05-habilidades.md#cinco-novas-habilidades--implementação-local-04122026).
+Velocidade3,0625unidades/s; inicia ataque até1,0625unidade, acerto com alcance1,1875unidade e geometria (internamente:49/s,17e19). Ciclo1,2s, preparação≈0,3667s e resto recuperação. Ataques atuais físicos contra Armadura, inclusive Slime Venenoso: nome não aplica veneno. Isca pode ser vítima; vivos regeneram pelos atributos. Com Controle Mental, a mesma criatura pode atacar hostis ou ser atacada por eles: escolhe adversário visível, conserva atributos/Vida e segue o herói quando aliada sem alvo. Fraqueza reduz seu dano causado; fica suspensa enquanto aliada, com duração correndo. Regras de equipes, mortes/recompensa e imunidade de chefe em [05](05-habilidades.md#cinco-novas-habilidades--implementação-local-04122026).
 
 ## Chefe
 
@@ -38,7 +40,7 @@ Geração acrescenta tipo predominante dos comuns; dominantEnemyFamily tem nome 
 
 ## Plano e integração
 
-[Pool 1–50](../inimigos/FAMILIAS_E_TIPOS.md) e [regras funcionais](../inimigos/POOL_FUNCIONAL.md) estão implementados e integrados localmente. Os 19 perfis novos têm Força/Vigor/Vontade/Poder/Armadura e as quatro resistências base iguais a 1; Vida/Energia e crescimento são derivados. Os cinco perfis acima foram preservados. Elementos/habilidades, números definitivos e curva acima do 50 continuam pendentes.
+[Pool 1–50](../inimigos/FAMILIAS_E_TIPOS.md) e [regras funcionais](../inimigos/POOL_FUNCIONAL.md) estão implementados e integrados localmente. Os19perfis antes provisórios agora têm atributos/resistências próprios; tabela completa em [balanceamento06/12](../inimigos/balanceamento-20261206/README.md). Os cinco perfis acima foram preservados na base. Elementos/habilidades, números definitivos e curva acima do 50 continuam pendentes.
 
 ## O que já está ligado em cada cópia
 

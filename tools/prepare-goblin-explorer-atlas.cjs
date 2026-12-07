@@ -3,8 +3,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const sharp = require(require.resolve('sharp',{paths:[path.dirname(process.execPath)]}));
-const {createCanvas,loadImage} = require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
-const root=path.resolve(__dirname,'..'), dir=path.join(root,'assets/characters/goblin-explorer');
+const {createCanvas,ImageData} = require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
+const root=path.resolve(__dirname,'..'), dir=path.join(root,'assets/characters',process.argv[2]||'goblin-explorer');
 const views=['east','south','north','southeast','northeast'];
 function principalFigure(data,width,height){
   const seen=new Uint8Array(width*height),queue=new Int32Array(width*height);let largest=[];
@@ -77,7 +77,7 @@ async function main(){
       const cell=await sharp({create:{width:320,height:288,channels:4,background:'#00000000'}}).composite([{input,left,top}]).png().toBuffer();
       cells.push({input:cell,left:pose*320,top:row*288});
       placements.push({view,row,pose,sourceCell:p.sourceCell,bounds:p.bounds,scale,left,top,width,height,baseline});
-      const x=(pose%3)*320,y=Math.floor(pose/3)*288;ink.drawImage(await loadImage(cell),x,y);
+      const x=(pose%3)*320,y=Math.floor(pose/3)*288;ink.putImageData(new ImageData(Uint8ClampedArray.from(await sharp(cell).ensureAlpha().raw().toBuffer()),320,288),x,y);
       ink.strokeStyle='#9ab0b133';ink.lineWidth=1;
       for(let step=0;step<=320;step+=40){ink.beginPath();ink.moveTo(x+step,y);ink.lineTo(x+step,y+288);ink.stroke();}
       for(let step=0;step<=288;step+=40){ink.beginPath();ink.moveTo(x,y+step);ink.lineTo(x+320,y+step);ink.stroke();}
@@ -89,8 +89,8 @@ async function main(){
   }
   const raw=await sharp({create:{width:2880,height:1440,channels:4,background:'#00000000'}}).composite(cells).raw().toBuffer();
   for(let p=0;p<raw.length;p+=4)if(raw[p+3]===0)raw.fill(0,p,p+3);
-  await sharp(raw,{raw:{width:2880,height:1440,channels:4}}).webp({lossless:true}).toFile(path.join(dir,'goblin-adventurer.webp'));
+  await sharp(raw,{raw:{width:2880,height:1440,channels:4}}).webp({lossless:true}).toFile(path.join(dir,(process.argv[3]||'goblin-adventurer')+'.webp'));
   fs.writeFileSync(path.join(dir,'placements.json'),JSON.stringify({cellWidth:320,cellHeight:288,views,placements},null,2)+'\n');
-  console.log(JSON.stringify({result:'prepared',views:5,poses:45,atlas:'assets/characters/goblin-explorer/goblin-adventurer.webp',size:[2880,1440]}));
+  console.log(JSON.stringify({result:'prepared',views:5,poses:45,atlas:path.relative(root,path.join(dir,(process.argv[3]||'goblin-adventurer')+'.webp')),size:[2880,1440]}));
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

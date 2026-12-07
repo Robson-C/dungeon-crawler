@@ -1,7 +1,7 @@
 "use strict";
 
 // Family describes the creature's nature; type identifies an individual enemy.
-// All approved types now participate in the 1–50 pool. New stats are provisional.
+// All approved types participate in the 1–50 pool and have their own combat profile.
 const enemyFamilies = Object.freeze(Object.fromEntries([
   ["undead", "Mortos-vivos"], ["slimes", "Slimes"], ["monsters", "Monstros"],
   ["ghosts", "Fantasmas"], ["constructs", "Constructos"], ["naturals", "Naturais"]

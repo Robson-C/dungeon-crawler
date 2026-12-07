@@ -1,0 +1,82 @@
+[
+  {
+    "check": "integracao-sprites-20261206",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 71846,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "hud-retrato-camadas",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 43110,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "origens-dez",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 26237,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "ghost-opacidade",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 21691,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "criacao-atributos",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 23894,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "inventario-acoes-continuas",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 23287,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "isca-controlavel",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 52580,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "render-recuperacao",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 63949,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "catalogo-menu",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 64575,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  },
+  {
+    "check": "instrucoes-tela",
+    "passed": true,
+    "exitCode": 0,
+    "signal": null,
+    "durationMs": 31949,
+    "executedAt": "C:/Users/Robson/.codex/worktrees/65a2/Hack Slash"
+  }
+]

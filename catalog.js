@@ -1,5 +1,16 @@
 "use strict";
 
+// Catalog-facing target semantics, separate from technical casting modes.
+// Stable keys let future translations replace labels without changing skills.
+const catalogSkillTargetLabels = Object.freeze({
+  self:"Próprio",enemy:"Inimigo",direction:"Direção",ground:"Local",around:"Ao redor"
+});
+const catalogSkillTargets = Object.freeze({
+  double:"direction",hook:"direction",circle:"around",iron:"self",fire:"direction",
+  poison:"ground",ice:"enemy",chain:"enemy",snowball:"direction",aura:"self",
+  weakness:"enemy",rage:"self",mind:"enemy",decoy:"ground",heal:"self"
+});
+
 // Catalog-only copy. Fill the body for a skill to show its evolution block;
 // an empty string hides it. No gameplay rules are defined here.
 const catalogSkillEvolutions = {
@@ -12,7 +23,7 @@ const catalogSkillEvolutions = {
   ice:"Os golpes causam dano normalmente e reduzem a prisão em 1 segundo, sem quebrá-la imediatamente.",
   chain:"Dano por salto: 250%, 200%, 150% e 100% do Poder.",
   snowball:"Acumula mais dano ao crescer: até 400% do Poder.",
-  aura:"Chamas mais amplas e intensas: raio30,25% do Poder por pulso.",
+  aura:`Chamas mais amplas e intensas: raio de ${formatMapDistance(30)} unidade e 25% do Poder por pulso.`,
   weakness:"Reduz ainda mais o dano do inimigo:40%.",
   rage:"Concede mais Força:50% do Poder.",
   mind:"Controle mais duradouro:6s.",
@@ -29,7 +40,6 @@ function createGameCatalog(api) {
   const categories = {head:"Elmos",armor:"Armaduras",boots:"Botas",weapon:"Armas",necklace:"Colares",ring:"Anéis"};
   const singular = {head:"Elmo",armor:"Armadura",boots:"Botas",weapon:"Arma",necklace:"Colar",ring:"Anel"};
   const skillTypes = {fireResistance:"Fogo",iceResistance:"Gelo",poisonResistance:"Veneno",lightningResistance:"Raio"};
-  const modes = {direction:"Direção",target:"Alvo",ground:"Local",instant:"Imediato"};
   const state = {view:"items",itemFilter:"all",itemPage:0,item:"crystal-sword",skillFilter:"all",skillPage:0,skill:"fire",enemy:"skeleton",level:1};
   let itemButtons = [], skillButtons = [], enemyButtons = [];
   const filters = {items:[],skills:[]};
@@ -138,53 +148,55 @@ function createGameCatalog(api) {
   function selectSkill(skill) {
     state.skill=skill.id;
     for(const [button,id]of skillButtons)choose(button,id===state.skill);
-    el("catalog-skill-name").textContent=skill.name;nameSize(el("catalog-skill-name"),skill.name,44);
+    el("catalog-skill-name").textContent=skill.name;
     el("catalog-skill-art").src=skillArt(skill);
     el("catalog-skill-art").alt=skill.name;
     el("catalog-skill-element").textContent=skill.healing?"Cura":skillTypes[skill.element]||(skill.physical?"Físico":skill.stat?"Mágico":"Suporte");
     el("catalog-skill-element").dataset.element=skill.element||"";
     let damage=skill.factor?`${Math.floor(skill.factor*100)}% do Poder`:"";
     if(skill.id==="double")damage="2 × "+damage;
-    if(skill.durationPC)damage+="/PC";
     if(skill.id==="iron")damage="25% do Poder";
     if(skill.id==="decoy")damage="2 golpes";
     const newer=typeof newSkillVariants!=="undefined"&&newSkillVariants[skill.id];
     const base=newer?newSkillValues(skill.id,{power:0}):null;
-    const evolved=newer?newSkillValues(skill.id,{power:50}):null;
     let powerLabel=skill.healing?"Cura":skill.id==="iron"?"Redução física":skill.id==="decoy"?"Resiste":"Dano";
     if(skill.id==="snowball")damage=`100–${base.maxFactor*100}% do Poder`;
-    if(skill.id==="aura")damage=`${base.factor*100}% do Poder/PC`;
+    if(skill.id==="aura")damage=`${base.factor*100}% do Poder`;
+    if(skill.durationPC||skill.id==="aura")powerLabel="Dano por pulso";
     if(skill.id==="rage"){powerLabel="Força extra";damage=`${base.factor*100}% do Poder`;}
     if(skill.id==="mind"){powerLabel="Controle";damage=`${base.duration/1000} s`;}
     rows(el("catalog-skill-stats"),[
       ["Custo",`${Math.floor(skill.cost)} de Energia`],["Recarga",`${Math.floor(skill.cooldown)} s`],
       [powerLabel,damage],
-      ["Alvo",skill.healing?"Próprio":modes[skill.mode]]
+      ["Alvo",catalogSkillTargetLabels[catalogSkillTargets[skill.id]]||"—"]
     ]);
-    const summaries={
-      fire:"Um cone de fogo atinge os inimigos à frente.",
-      ice:"Congela por até 3 s. O próximo golpe quebra o gelo e acrescenta o dano indicado.",
-      chain:"Descarga elétrica que salta entre até 4 inimigos.",
-      poison:`Poça por ${skill.durationPC||8} PC (${(skill.durationPC||8)*api.pcMs/1000} s). Dano a cada PC (${api.pcMs/1000} s), somente dentro da área.`,
-      double:"Dois cortes à frente, cada um causando o dano indicado.",
-      circle:"Um golpe circular atinge todos os inimigos ao redor.",
-      hook:"Atinge o primeiro inimigo e o puxa para perto.",
-      iron:"Proteção física após Armadura por 4s. Aos 50 Poder: 40% do Poder por 6s. Não acumula.",
-      orbs:"Invoca 3 orbes por até 10 s. Cada orbe causa o dano indicado ao tocar um inimigo.",
-      decoy:"Cópia com 50% de transparência por até 6 s. Botão direito move a isca.",
-      heal:"Cura instantânea em si mesmo, limitada à Vida máxima. Curandeiro recebe o dobro."
+    // Catalog copy explains the normal skill first. Upgrades stay in their own
+    // subdued footer; this table never changes a combat definition.
+    const copy={
+      fire:["Um cone de fogo atinge os inimigos à frente.","Causa o dano indicado em cada inimigo dentro do sopro."],
+      ice:["Prende um inimigo no gelo.","Dura até 3 s. Estilhaça ao terminar, ao quebrar por dano ou ao reaplicar."],
+      chain:["Uma descarga salta entre os inimigos.","Até 4 alvos. Dano por salto: 200%, 150%, 100% e 50% do Poder."],
+      poison:["Deixa uma poça de veneno no chão.",`Dura ${skill.durationPC||8} pulsos (${(skill.durationPC||8)*api.pcMs/1000} s). Dano a cada pulso (0,5 s), somente dentro da área.`],
+      double:["Dois cortes atingem os inimigos à frente.","Cada corte causa o dano físico indicado."],
+      circle:["Um golpe atinge todos os inimigos ao redor.","Causa o dano físico indicado em cada alvo na área."],
+      hook:["Atinge um inimigo e o puxa para perto.","O projétil para no primeiro alvo. O puxão respeita obstáculos."],
+      iron:["Protege contra golpes físicos.","Por 4 s, reduz cada dano em 25% do Poder após a Armadura. Não acumula."],
+      decoy:["Cria uma cópia do herói que atrai os inimigos.","A isca suporta 2 golpes e dura até 6 s, com 50% de transparência. Use o botão direito para movê-la."],
+      heal:["Recupera Vida imediatamente.","Limitada à Vida máxima. Curandeiro recebe o dobro da cura de habilidades."]
     };
-    const desc=el("catalog-skill-description");desc.textContent=summaries[skill.id]||skill.description;
     if(newer){
       const descriptions={
-        snowball:`Gelo cresce até ${base.maxFactor*100}% do Poder. Aos 50 Poder: até ${evolved.maxFactor*100}%.`,
-        aura:`8 pulsos em 4s, raio ${base.radius}. Aos 50 Poder: ${evolved.factor*100}% por pulso e raio ${evolved.radius}.`,
-        weakness:`Impacto único de veneno; reduz dano em ${base.reduction*100}% por 4s. Aos 50 Poder: ${evolved.reduction*100}%.`,
-        rage:`4s de Força extra; autoveneno letal de 2% do máximo por PC. Aos 50 Poder: +${evolved.factor*100}% do Poder.`,
-        mind:`Um aliado por ${base.duration/1000}s, sem fogo amigo; chefes imunes. Aos 50 Poder: ${evolved.duration/1000}s.`
+        snowball:["Um projétil de gelo cresce enquanto avança.",`O dano aumenta até ${base.maxFactor*100}% do Poder nas primeiras ${formatMapDistance(80)} unidades. Para no primeiro inimigo ou obstáculo.`],
+        aura:["Chamas acompanham o herói e queimam ao redor.",`Dura 4 s: 8 pulsos de fogo em raio de ${formatMapDistance(base.radius)} unidade, um a cada 0,5 s.`],
+        weakness:["Envenena e enfraquece um inimigo.",`Causa o dano indicado uma vez. Reduz o dano causado pelo alvo em ${base.reduction*100}% por 4 s.`],
+        rage:["Concede Força extra, mas envenena o herói.","Dura 4 s. O autoveneno causa 2% do máximo vital a cada 0,5 s e pode matar."],
+        mind:["Transforma um inimigo em aliado.",`Um aliado por ${base.duration/1000} s, sem fogo amigo. Chefes são imunes. Só um controlado por vez.`]
       };
-      desc.textContent=descriptions[skill.id];
+      Object.assign(copy,descriptions);
     }
+    const [summary,description]=copy[skill.id]||[skill.name,skill.description];
+    el("catalog-skill-summary").textContent=summary;
+    const desc=el("catalog-skill-description");desc.textContent=description;
     const evolutionBody=(catalogSkillEvolutions[skill.id]||"").trim();
     const hasEvolution=Boolean(evolutionBody);
     desc.title=skill.description;

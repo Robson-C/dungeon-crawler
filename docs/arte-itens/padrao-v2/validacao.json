@@ -1,0 +1,57 @@
+{
+  "result": "passed",
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "redesign": 7,
+  "preserved": 18,
+  "activeFilesUnchanged": 308,
+  "samples": [
+    {
+      "id": "short-sword",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "edgeClipping": false,
+      "upscaled": false,
+      "derivatives": "verified"
+    },
+    {
+      "id": "machado-de-batalha",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "edgeClipping": false,
+      "upscaled": false,
+      "derivatives": "verified"
+    },
+    {
+      "id": "florete",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "edgeClipping": false,
+      "upscaled": false,
+      "derivatives": "verified"
+    }
+  ],
+  "visualApproval": "pending-user-review",
+  "gameplayTests": "not run: no active code/art changed",
+  "scope": "sample and documentation only"
+}

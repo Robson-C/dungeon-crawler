@@ -1,0 +1,21 @@
+{
+  "result": "passed",
+  "items": 75,
+  "counts": {
+    "approved": 7,
+    "recovered": 19,
+    "reconstructed": 49,
+    "limited": 0
+  },
+  "runtimeSprites": "256x160 weapons /128x128 equipment",
+  "tiles": [
+    138,
+    140
+  ],
+  "detailMax": [
+    600,
+    420
+  ],
+  "mastersLoadedInRuntime": false,
+  "limitation": "15 previously recovered equipment drawings retain native atlas resolution; 49 new faithful paintings use high-resolution sources, not artificial sprite enlargement"
+}

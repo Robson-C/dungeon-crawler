@@ -77,8 +77,13 @@ async function main() {
     if(index===11)ctx.drawImage(edge,0,0);
     fs.writeFileSync(path.join(dest,"tile-"+item.id+".png"),canvas.toBuffer("image/png"));
   }
-  for(const item of catalog)await sharp(path.join(root,item.icon)).trim({background:"#00000000"})
-    .webp({quality:96}).toFile(path.join(dest,"detail-"+item.id+".webp"));
+  const detailPreparation=require("./prepare-catalog-details.cjs"),detailSources=detailPreparation.readManifest();
+  for(const item of catalog){
+    const entry=detailSources.items.find(i=>i.id===item.id);
+    if(entry?.master)await detailPreparation.prepareDetail(entry);
+    else await sharp(path.join(root,item.icon)).trim({background:"#00000000"}).webp({quality:96}).toFile(path.join(dest,"detail-"+item.id+".webp"));
+  }
+  fs.writeFileSync(path.join(root,"catalog-item-sources.json"),JSON.stringify(detailSources,null,2)+"\n");
   // Skill pictures come from clean originals, never from a UI mockup with labels.
   await require("./prepare-catalog-skill-illustrations.cjs")();
   const names={skeleton:"esqueleto-sem-cabeca",slime:"gosma",rat:"rato",beetle:"carapaca",armor:"armadura-possuida"};

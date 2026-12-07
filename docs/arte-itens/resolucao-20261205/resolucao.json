@@ -1,0 +1,20 @@
+{
+  "result": "passed",
+  "items": 75,
+  "counts": {
+    "approved": 7,
+    "recovered": 19,
+    "limited": 49
+  },
+  "runtimeSprites": "256x160 weapons /128x128 equipment",
+  "tiles": [
+    138,
+    140
+  ],
+  "detailMax": [
+    600,
+    420
+  ],
+  "mastersLoadedInRuntime": false,
+  "limitation": "49 items still need a verified larger original; no artificial upscaling or redesign"
+}

@@ -1,18 +1,116 @@
 "use strict";
 
 function characterAppearance(race, characterClass) {
-  const visualRace = ["robot","anomaly","snowman"].includes(race) ? "human" : race;
+  const anomalyReady = race === "anomaly" && additionalCharacterProfiles[`anomaly-${characterClass}`] && typeof globalThis["createAnomaly" + characterClass[0].toUpperCase() + characterClass.slice(1) + "Art"] === "function";
+  const snowmanReady = race === "snowman" && !!additionalCharacterProfiles[`snowman-${characterClass}`];
+  const robotReady = race === "robot" && !!additionalCharacterProfiles[`robot-${characterClass}`];
+  const visualRace = ((race === "robot" && !robotReady) || (race === "snowman" && !snowmanReady) || (race === "anomaly" && !anomalyReady)) ? "human" : race;
   return {race: visualRace,
-    characterClass: visualRace !== "human" && ["scholar","monk","accumulator"].includes(characterClass) ? "adventurer" : characterClass};
+    characterClass: visualRace !== "human" && ["scholar","monk","accumulator"].includes(characterClass) && !additionalCharacterProfiles[`${visualRace}-${characterClass}`] ? "adventurer" : characterClass};
 }
 
 
 // Imported complete art modules. Rules continue to use the real race/class IDs.
 // Crops are measured in the same 160x144 portrait coordinates as legacy art.
 const additionalCharacterProfiles = {
-  "human-scholar": {sheet:"assets/characters/scholar-librarian/human-scholar.webp",crop:[66,12,41]},
-  "human-monk": {sheet:"assets/characters/monk-ascetic/human-monk.webp",crop:[66,12,41]},
-  "human-accumulator": {sheet:"assets/characters/accumulator-runestones/human-accumulator.webp",crop:[66,12,41]},
+  "snowman-adventurer": {sheet:"assets/characters/snowman-adventurer/snowman-adventurer.webp",crop:[51,10,67]},
+  "snowman-elementalist": {sheet:"assets/characters/snowman-elementalist/snowman-elementalist.webp",crop:[51,10,67]},
+  "snowman-alchemist": {sheet:"assets/characters/snowman-alchemist/snowman-alchemist.webp",crop:[51,10,67]},
+  "snowman-berserker": {sheet:"assets/characters/snowman-berserker/snowman-berserker.webp",crop:[51,10,67]},
+  "snowman-scholar": {sheet:"assets/characters/snowman-scholar/snowman-scholar.webp",crop:[51,10,67]},
+  "snowman-guardian": {sheet:"assets/characters/snowman-guardian/snowman-guardian.webp",crop:[51,10,67]},
+  "snowman-healer": {sheet:"assets/characters/snowman-healer/snowman-healer.webp",crop:[51,10,67]},
+  "snowman-blacksmith": {sheet:"assets/characters/snowman-blacksmith/snowman-blacksmith.webp",crop:[51,10,67]},
+  "snowman-monk": {sheet:"assets/characters/snowman-monk/snowman-monk.webp",crop:[51,10,67]},
+  "snowman-accumulator": {sheet:"assets/characters/snowman-accumulator/snowman-accumulator.webp",crop:[51,10,67]},
+  "robot-elementalist": {sheet:"assets/characters/robot-elementalist/robot-elementalist.webp",crop:[51,10,67]},
+  "robot-adventurer": {sheet:"assets/characters/robot-adventurer/robot-adventurer.webp",crop:[51,10,67]},
+  "robot-monk": {sheet:"assets/characters/robot-monk/robot-monk.webp",crop:[51,10,67]},
+  "robot-alchemist": {sheet:"assets/characters/robot-alchemist/robot-alchemist.webp",crop:[51,10,67]},
+  "robot-blacksmith": {sheet:"assets/characters/robot-blacksmith/robot-blacksmith.webp",crop:[51,10,67]},
+  "robot-guardian": {sheet:"assets/characters/robot-guardian/robot-guardian.webp",crop:[51,10,67]},
+  "robot-berserker": {sheet:"assets/characters/robot-berserker/robot-berserker.webp",crop:[51,10,67]},
+  "robot-healer": {sheet:"assets/characters/robot-healer/robot-healer.webp",crop:[51,10,67]},
+  "robot-scholar": {sheet:"assets/characters/robot-scholar/robot-scholar.webp",crop:[51,10,67]},
+  "robot-accumulator": {sheet:"assets/characters/robot-accumulator/robot-accumulator.webp",crop:[51,10,67]},
+  "ghost-adventurer": {sheet:"assets/characters/ghost-adventurer/ghost-adventurer.webp",crop:[51,10,67]},
+  "ghost-guardian": {sheet:"assets/characters/ghost-guardian/ghost-guardian.webp",crop:[51,10,67]},
+  "ghost-elementalist": {sheet:"assets/characters/ghost-elementalist/ghost-elementalist.webp",crop:[51,10,67]},
+  "ghost-alchemist": {sheet:"assets/characters/ghost-alchemist/ghost-alchemist.webp",crop:[51,10,67]},
+  "ghost-berserker": {sheet:"assets/characters/ghost-berserker/ghost-berserker.webp",crop:[51,10,67]},
+  "ghost-healer": {sheet:"assets/characters/ghost-healer/ghost-healer.webp",crop:[51,10,67]},
+  "ghost-blacksmith": {sheet:"assets/characters/ghost-blacksmith/ghost-blacksmith.webp",crop:[51,10,67]},
+  "ghost-scholar": {sheet:"assets/characters/ghost-scholar/ghost-scholar.webp",crop:[51,10,67]},
+  "ghost-monk": {sheet:"assets/characters/ghost-monk/ghost-monk.webp",crop:[51,10,67]},
+  "ghost-accumulator": {sheet:"assets/characters/ghost-accumulator/ghost-accumulator.webp",crop:[51,10,67]},
+  "human-scholar": typeof createHumanScholarArt === "function" ? {sheet:"assets/characters/human-scholar/human-scholar.webp",crop:[51,10,67]} : {sheet:"assets/characters/scholar-librarian/human-scholar.webp",crop:[66,12,41]},
+  "human-monk": typeof createHumanMonkArt === "function" ? {sheet:"assets/characters/human-monk/human-monk.webp",crop:[51,10,67]} : {sheet:"assets/characters/monk-ascetic/human-monk.webp",crop:[66,12,41]},
+  "human-accumulator": typeof createHumanAccumulatorArt === "function" ? {sheet:"assets/characters/human-accumulator/human-accumulator.webp",crop:[51,10,67]} : {sheet:"assets/characters/accumulator-runestones/human-accumulator.webp",crop:[66,12,41]},
+  "draconic-adventurer": {sheet:"assets/characters/draconic-adventurer/draconic-adventurer.webp",crop:[51,10,67]},
+  "draconic-guardian": typeof createDraconicPersonalizedGuardianArt === "function" ? {sheet:"assets/characters/draconic-personalizado-guardian/draconic-personalizado-guardian.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-guardian/draconic-guardian.webp",crop:[51,10,67]},
+  "draconic-elementalist": typeof createDraconicPersonalizedElementalistArt === "function" ? {sheet:"assets/characters/draconic-personalizado-elementalist/draconic-personalizado-elementalist.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-elementalist/draconic-elementalist.webp",crop:[51,10,67]},
+  "draconic-alchemist": typeof createDraconicPersonalizedAlchemistArt === "function" ? {sheet:"assets/characters/draconic-personalizado-alchemist/draconic-personalizado-alchemist.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-alchemist/draconic-alchemist.webp",crop:[51,10,67]},
+  "draconic-healer": typeof createDraconicPersonalizedHealerArt === "function" ? {sheet:"assets/characters/draconic-personalizado-healer/draconic-personalizado-healer.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-healer/draconic-healer.webp",crop:[51,10,67]},
+  "draconic-berserker": typeof createDraconicPersonalizedBerserkerArt === "function" ? {sheet:"assets/characters/draconic-personalizado-berserker/draconic-personalizado-berserker.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-berserker/draconic-berserker.webp",crop:[51,10,67]},
+  "draconic-scholar": typeof createDraconicPersonalizedScholarArt === "function" ? {sheet:"assets/characters/draconic-personalizado-scholar/draconic-personalizado-scholar.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-scholar/draconic-scholar.webp",crop:[51,10,67]},
+  "draconic-accumulator": typeof createDraconicPersonalizedAccumulatorArt === "function" ? {sheet:"assets/characters/draconic-personalizado-accumulator/draconic-personalizado-accumulator.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-accumulator/draconic-accumulator.webp",crop:[51,10,67]},
+  "draconic-blacksmith": typeof createDraconicPersonalizedBlacksmithArt === "function" ? {sheet:"assets/characters/draconic-personalizado-blacksmith/draconic-personalizado-blacksmith.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-blacksmith/draconic-blacksmith.webp",crop:[51,10,67]},
+  "draconic-monk": typeof createDraconicPersonalizedMonkArt === "function" ? {sheet:"assets/characters/draconic-personalizado-monk/draconic-personalizado-monk.webp",crop:[51,10,67]} : {sheet:"assets/characters/draconic-monk/draconic-monk.webp",crop:[51,10,67]},
+  "skeleton-berserker": {sheet:"assets/characters/skeleton-berserker/skeleton-berserker.webp",crop:[51,10,67]},
+  "skeleton-guardian": {sheet:"assets/characters/skeleton-guardian/skeleton-guardian.webp",crop:[51,10,67]},
+  "skeleton-adventurer": {sheet:"assets/characters/skeleton-adventurer/skeleton-adventurer.webp",crop:[51,10,67]},
+  "skeleton-alchemist": {sheet:"assets/characters/skeleton-alchemist/skeleton-alchemist.webp",crop:[51,10,67]},
+  "skeleton-scholar": {sheet:"assets/characters/skeleton-scholar/skeleton-scholar.webp",crop:[51,10,67]},
+  "skeleton-healer": {sheet:"assets/characters/skeleton-healer/skeleton-healer.webp",crop:[51,10,67]},
+  "skeleton-elementalist": {sheet:"assets/characters/skeleton-elementalist/skeleton-elementalist.webp",crop:[51,10,67]},
+  "skeleton-blacksmith": {sheet:"assets/characters/skeleton-blacksmith/skeleton-blacksmith.webp",crop:[51,10,67]},
+  "skeleton-monk": {sheet:"assets/characters/skeleton-monk/skeleton-monk.webp",crop:[51,10,67]},
+  "skeleton-accumulator": {sheet:"assets/characters/skeleton-accumulator/skeleton-accumulator.webp",crop:[51,10,67]},
+  "demon-adventurer": {sheet:"assets/characters/demon-adventurer/demon-adventurer.webp",crop:[51,10,67]},
+  "demon-guardian": {sheet:"assets/characters/demon-guardian/demon-guardian.webp",crop:[51,10,67]},
+  "demon-elementalist": {sheet:"assets/characters/demon-elementalist/demon-elementalist.webp",crop:[51,10,67]},
+  "demon-alchemist": {sheet:"assets/characters/demon-alchemist/demon-alchemist.webp",crop:[51,10,67]},
+  "demon-berserker": {sheet:"assets/characters/demon-berserker/demon-berserker.webp",crop:[51,10,67]},
+  "demon-healer": {sheet:"assets/characters/demon-healer/demon-healer.webp",crop:[51,10,67]},
+  "demon-blacksmith": {sheet:"assets/characters/demon-blacksmith/demon-blacksmith.webp",crop:[51,10,67]},
+  "demon-scholar": {sheet:"assets/characters/demon-scholar/demon-scholar.webp",crop:[51,10,67]},
+  "demon-monk": {sheet:"assets/characters/demon-monk/demon-monk.webp",crop:[51,10,67]},
+  "demon-accumulator": {sheet:"assets/characters/demon-accumulator/demon-accumulator.webp",crop:[51,10,67]},
+  "vampire-adventurer": {sheet:"assets/characters/vampire-adventurer/vampire-adventurer.webp",crop:[51,10,67]},
+  "vampire-guardian": {sheet:"assets/characters/vampire-guardian/vampire-guardian.webp",crop:[51,10,67]},
+  "vampire-elementalist": {sheet:"assets/characters/vampire-elementalist/vampire-elementalist.webp",crop:[51,10,67]},
+  "vampire-alchemist": {sheet:"assets/characters/vampire-alchemist/vampire-alchemist.webp",crop:[51,10,67]},
+  "vampire-berserker": {sheet:"assets/characters/vampire-berserker/vampire-berserker.webp",crop:[51,10,67]},
+  "vampire-healer": {sheet:"assets/characters/vampire-healer/vampire-healer.webp",crop:[51,10,67]},
+  "vampire-blacksmith": {sheet:"assets/characters/vampire-blacksmith/vampire-blacksmith.webp",crop:[51,10,67]},
+  "vampire-scholar": {sheet:"assets/characters/vampire-scholar/vampire-scholar.webp",crop:[51,10,67]},
+  "vampire-monk": {sheet:"assets/characters/vampire-monk/vampire-monk.webp",crop:[51,10,67]},
+  "vampire-accumulator": {sheet:"assets/characters/vampire-accumulator/vampire-accumulator.webp",crop:[51,10,67]},
+  "anomaly-adventurer": {sheet:"assets/characters/anomaly-adventurer/anomaly-adventurer.webp",crop:[51,10,67]},
+  "anomaly-guardian": {sheet:"assets/characters/anomaly-guardian/anomaly-guardian.webp",crop:[51,10,67]},
+  "anomaly-elementalist": {sheet:"assets/characters/anomaly-elementalist/anomaly-elementalist.webp",crop:[51,10,67]},
+  "anomaly-alchemist": {sheet:"assets/characters/anomaly-alchemist/anomaly-alchemist.webp",crop:[51,10,67]},
+  "anomaly-berserker": {sheet:"assets/characters/anomaly-berserker/anomaly-berserker.webp",crop:[51,10,67]},
+  "anomaly-healer": {sheet:"assets/characters/anomaly-healer/anomaly-healer.webp",crop:[51,10,67]},
+  "anomaly-blacksmith": {sheet:"assets/characters/anomaly-blacksmith/anomaly-blacksmith.webp",crop:[51,10,67]},
+  "anomaly-scholar": {sheet:"assets/characters/anomaly-scholar/anomaly-scholar.webp",crop:[51,10,67]},
+  "anomaly-monk": {sheet:"assets/characters/anomaly-monk/anomaly-monk.webp",crop:[51,10,67]},
+  "anomaly-accumulator": {sheet:"assets/characters/anomaly-accumulator/anomaly-accumulator.webp",crop:[51,10,67]},
+  "human-guardian": typeof createHumanGuardianArt === "function" ? {sheet:"assets/characters/human-guardian/human-guardian.webp",crop:[51,10,67]} : null,
+  "human-elementalist": typeof createHumanElementalistArt === "function" ? {sheet:"assets/characters/human-elementalist/human-elementalist.webp",crop:[51,10,67]} : null,
+  "human-alchemist": typeof createHumanAlchemistArt === "function" ? {sheet:"assets/characters/human-alchemist/human-alchemist.webp",crop:[51,10,67]} : null,
+  "human-berserker": typeof createHumanBerserkerArt === "function" ? {sheet:"assets/characters/human-berserker/human-berserker.webp",crop:[51,10,67]} : null,
+  "human-healer": typeof createHumanHealerArt === "function" ? {sheet:"assets/characters/human-healer/human-healer.webp",crop:[51,10,67]} : null,
+  "human-blacksmith": typeof createHumanBlacksmithArt === "function" ? {sheet:"assets/characters/human-blacksmith/human-blacksmith.webp",crop:[51,10,67]} : null,
+  "goblin-accumulator": {sheet:"assets/characters/goblin-personalizado-accumulator/goblin-personalizado-accumulator.webp",crop:[51,10,67]},
+  "goblin-monk": {sheet:"assets/characters/goblin-personalizado-monk/goblin-personalizado-monk.webp",crop:[51,10,67]},
+  "goblin-scholar": {sheet:"assets/characters/goblin-personalizado-scholar/goblin-personalizado-scholar.webp",crop:[51,10,67]},
+  "goblin-blacksmith": {sheet:"assets/characters/goblin-personalizado-blacksmith/goblin-personalizado-blacksmith.webp",crop:[51,10,67]},
+  "goblin-healer": {sheet:"assets/characters/goblin-personalizado-healer/goblin-personalizado-healer.webp",crop:[51,10,67]},
+  "goblin-berserker": {sheet:"assets/characters/goblin-personalizado-berserker/goblin-personalizado-berserker.webp",crop:[51,10,67]},
+  "goblin-alchemist": {sheet:"assets/characters/goblin-personalizado-alchemist/goblin-personalizado-alchemist.webp",crop:[51,10,67]},
+  "goblin-elementalist": {sheet:"assets/characters/goblin-personalizado-elementalist/goblin-personalizado-elementalist.webp",crop:[51,10,67]},
+  "goblin-guardian": {sheet:"assets/characters/goblin-personalizado-guardian/goblin-personalizado-guardian.webp",crop:[51,10,67]},
   "goblin-adventurer": {sheet:"assets/characters/goblin-explorer/goblin-adventurer.webp",crop:[51,10,67]}
 };
 
@@ -84,10 +182,105 @@ function createGameplayArt() {
   // Pass only the shared weapon/view API: do not invoke the modules' default
   // createGameplayArt() argument recursively. Offline previews may load one only.
   const sharedArt = {characterView,equippedWeapon};
-  const additionalArt = {
-    "human-scholar": typeof createScholarLibrarianArt === "function" ? createScholarLibrarianArt(sharedArt) : null,
-    "human-monk": typeof createMonkAsceticArt === "function" ? createMonkAsceticArt(sharedArt) : null,
-    "human-accumulator": typeof createAccumulatorRunestonesArt === "function" ? createAccumulatorRunestonesArt(sharedArt) : null,
+  const additionalArt = {    "snowman-adventurer": typeof createSnowmanAdventurerArt === "function" ? createSnowmanAdventurerArt(sharedArt) : null,
+    "snowman-elementalist": typeof createSnowmanElementalistArt === "function" ? createSnowmanElementalistArt(sharedArt) : null,
+    "snowman-alchemist": typeof createSnowmanAlchemistArt === "function" ? createSnowmanAlchemistArt(sharedArt) : null,
+    "snowman-berserker": typeof createSnowmanBerserkerArt === "function" ? createSnowmanBerserkerArt(sharedArt) : null,
+    "snowman-scholar": typeof createSnowmanScholarArt === "function" ? createSnowmanScholarArt(sharedArt) : null,
+    "snowman-guardian": typeof createSnowmanGuardianArt === "function" ? createSnowmanGuardianArt(sharedArt) : null,
+    "snowman-healer": typeof createSnowmanHealerArt === "function" ? createSnowmanHealerArt(sharedArt) : null,
+    "snowman-blacksmith": typeof createSnowmanBlacksmithArt === "function" ? createSnowmanBlacksmithArt(sharedArt) : null,
+    "snowman-monk": typeof createSnowmanMonkArt === "function" ? createSnowmanMonkArt(sharedArt) : null,
+    "snowman-accumulator": typeof createSnowmanAccumulatorArt === "function" ? createSnowmanAccumulatorArt(sharedArt) : null,
+    "robot-elementalist": typeof createRobotElementalistArt === "function" ? createRobotElementalistArt(sharedArt) : null,
+    "robot-adventurer": typeof createRobotAdventurerArt === "function" ? createRobotAdventurerArt(sharedArt) : null,
+    "robot-monk": typeof createRobotMonkArt === "function" ? createRobotMonkArt(sharedArt) : null,
+    "robot-alchemist": typeof createRobotAlchemistArt === "function" ? createRobotAlchemistArt(sharedArt) : null,
+    "robot-blacksmith": typeof createRobotBlacksmithArt === "function" ? createRobotBlacksmithArt(sharedArt) : null,
+    "robot-guardian": typeof createRobotGuardianArt === "function" ? createRobotGuardianArt(sharedArt) : null,
+    "robot-berserker": typeof createRobotBerserkerArt === "function" ? createRobotBerserkerArt(sharedArt) : null,
+    "robot-healer": typeof createRobotHealerArt === "function" ? createRobotHealerArt(sharedArt) : null,
+    "robot-scholar": typeof createRobotScholarArt === "function" ? createRobotScholarArt(sharedArt) : null,
+    "robot-accumulator": typeof createRobotAccumulatorArt === "function" ? createRobotAccumulatorArt(sharedArt) : null,
+    "ghost-adventurer": typeof createGhostAdventurerArt === "function" ? createGhostAdventurerArt(sharedArt) : null,
+    "ghost-guardian": typeof createGhostGuardianArt === "function" ? createGhostGuardianArt(sharedArt) : null,
+    "ghost-elementalist": typeof createGhostElementalistArt === "function" ? createGhostElementalistArt(sharedArt) : null,
+    "ghost-alchemist": typeof createGhostAlchemistArt === "function" ? createGhostAlchemistArt(sharedArt) : null,
+    "ghost-berserker": typeof createGhostBerserkerArt === "function" ? createGhostBerserkerArt(sharedArt) : null,
+    "ghost-healer": typeof createGhostHealerArt === "function" ? createGhostHealerArt(sharedArt) : null,
+    "ghost-blacksmith": typeof createGhostBlacksmithArt === "function" ? createGhostBlacksmithArt(sharedArt) : null,
+    "ghost-scholar": typeof createGhostScholarArt === "function" ? createGhostScholarArt(sharedArt) : null,
+    "ghost-monk": typeof createGhostMonkArt === "function" ? createGhostMonkArt(sharedArt) : null,
+    "ghost-accumulator": typeof createGhostAccumulatorArt === "function" ? createGhostAccumulatorArt(sharedArt) : null,
+
+    "human-scholar": typeof createHumanScholarArt === "function" ? createHumanScholarArt(sharedArt) : typeof createScholarLibrarianArt === "function" ? createScholarLibrarianArt(sharedArt) : null,
+    "human-monk": typeof createHumanMonkArt === "function" ? createHumanMonkArt(sharedArt) : typeof createMonkAsceticArt === "function" ? createMonkAsceticArt(sharedArt) : null,
+    "human-accumulator": typeof createHumanAccumulatorArt === "function" ? createHumanAccumulatorArt(sharedArt) : typeof createAccumulatorRunestonesArt === "function" ? createAccumulatorRunestonesArt(sharedArt) : null,
+    "draconic-adventurer": typeof createDraconicAdventurerArt === "function" ? createDraconicAdventurerArt(sharedArt) : null,
+    "draconic-guardian": typeof createDraconicPersonalizedGuardianArt === "function" ? createDraconicPersonalizedGuardianArt(sharedArt) : typeof createDraconicGuardianArt === "function" ? createDraconicGuardianArt(sharedArt) : null,
+    "draconic-elementalist": typeof createDraconicPersonalizedElementalistArt === "function" ? createDraconicPersonalizedElementalistArt(sharedArt) : typeof createDraconicElementalistArt === "function" ? createDraconicElementalistArt(sharedArt) : null,
+    "draconic-alchemist": typeof createDraconicPersonalizedAlchemistArt === "function" ? createDraconicPersonalizedAlchemistArt(sharedArt) : typeof createDraconicAlchemistArt === "function" ? createDraconicAlchemistArt(sharedArt) : null,
+    "draconic-healer": typeof createDraconicPersonalizedHealerArt === "function" ? createDraconicPersonalizedHealerArt(sharedArt) : typeof createDraconicHealerArt === "function" ? createDraconicHealerArt(sharedArt) : null,
+    "draconic-berserker": typeof createDraconicPersonalizedBerserkerArt === "function" ? createDraconicPersonalizedBerserkerArt(sharedArt) : typeof createDraconicBerserkerArt === "function" ? createDraconicBerserkerArt(sharedArt) : null,
+    "draconic-scholar": typeof createDraconicPersonalizedScholarArt === "function" ? createDraconicPersonalizedScholarArt(sharedArt) : typeof createDraconicScholarArt === "function" ? createDraconicScholarArt(sharedArt) : null,
+    "draconic-accumulator": typeof createDraconicPersonalizedAccumulatorArt === "function" ? createDraconicPersonalizedAccumulatorArt(sharedArt) : typeof createDraconicAccumulatorArt === "function" ? createDraconicAccumulatorArt(sharedArt) : null,
+    "draconic-blacksmith": typeof createDraconicPersonalizedBlacksmithArt === "function" ? createDraconicPersonalizedBlacksmithArt(sharedArt) : typeof createDraconicBlacksmithArt === "function" ? createDraconicBlacksmithArt(sharedArt) : null,
+    "draconic-monk": typeof createDraconicPersonalizedMonkArt === "function" ? createDraconicPersonalizedMonkArt(sharedArt) : typeof createDraconicMonkArt === "function" ? createDraconicMonkArt(sharedArt) : null,
+    "skeleton-berserker": typeof createSkeletonBerserkerArt === "function" ? createSkeletonBerserkerArt(sharedArt) : null,
+    "skeleton-guardian": typeof createSkeletonGuardianArt === "function" ? createSkeletonGuardianArt(sharedArt) : null,
+    "skeleton-adventurer": typeof createSkeletonAdventurerArt === "function" ? createSkeletonAdventurerArt(sharedArt) : null,
+    "skeleton-alchemist": typeof createSkeletonAlchemistArt === "function" ? createSkeletonAlchemistArt(sharedArt) : null,
+    "skeleton-scholar": typeof createSkeletonScholarArt === "function" ? createSkeletonScholarArt(sharedArt) : null,
+    "skeleton-healer": typeof createSkeletonHealerArt === "function" ? createSkeletonHealerArt(sharedArt) : null,
+    "skeleton-elementalist": typeof createSkeletonElementalistArt === "function" ? createSkeletonElementalistArt(sharedArt) : null,
+    "skeleton-blacksmith": typeof createSkeletonBlacksmithArt === "function" ? createSkeletonBlacksmithArt(sharedArt) : null,
+    "skeleton-monk": typeof createSkeletonMonkArt === "function" ? createSkeletonMonkArt(sharedArt) : null,
+    "skeleton-accumulator": typeof createSkeletonAccumulatorArt === "function" ? createSkeletonAccumulatorArt(sharedArt) : null,
+    "demon-adventurer": typeof createDemonAdventurerArt === "function" ? createDemonAdventurerArt(sharedArt) : null,
+    "demon-guardian": typeof createDemonGuardianArt === "function" ? createDemonGuardianArt(sharedArt) : null,
+    "demon-elementalist": typeof createDemonElementalistArt === "function" ? createDemonElementalistArt(sharedArt) : null,
+    "demon-alchemist": typeof createDemonAlchemistArt === "function" ? createDemonAlchemistArt(sharedArt) : null,
+    "demon-berserker": typeof createDemonBerserkerArt === "function" ? createDemonBerserkerArt(sharedArt) : null,
+    "demon-healer": typeof createDemonHealerArt === "function" ? createDemonHealerArt(sharedArt) : null,
+    "demon-blacksmith": typeof createDemonBlacksmithArt === "function" ? createDemonBlacksmithArt(sharedArt) : null,
+    "demon-scholar": typeof createDemonScholarArt === "function" ? createDemonScholarArt(sharedArt) : null,
+    "demon-monk": typeof createDemonMonkArt === "function" ? createDemonMonkArt(sharedArt) : null,
+    "demon-accumulator": typeof createDemonAccumulatorArt === "function" ? createDemonAccumulatorArt(sharedArt) : null,
+    "vampire-adventurer": typeof createVampireAdventurerArt === "function" ? createVampireAdventurerArt(sharedArt) : null,
+    "vampire-guardian": typeof createVampireGuardianArt === "function" ? createVampireGuardianArt(sharedArt) : null,
+    "vampire-elementalist": typeof createVampireElementalistArt === "function" ? createVampireElementalistArt(sharedArt) : null,
+    "vampire-alchemist": typeof createVampireAlchemistArt === "function" ? createVampireAlchemistArt(sharedArt) : null,
+    "vampire-berserker": typeof createVampireBerserkerArt === "function" ? createVampireBerserkerArt(sharedArt) : null,
+    "vampire-healer": typeof createVampireHealerArt === "function" ? createVampireHealerArt(sharedArt) : null,
+    "vampire-blacksmith": typeof createVampireBlacksmithArt === "function" ? createVampireBlacksmithArt(sharedArt) : null,
+    "vampire-scholar": typeof createVampireScholarArt === "function" ? createVampireScholarArt(sharedArt) : null,
+    "vampire-monk": typeof createVampireMonkArt === "function" ? createVampireMonkArt(sharedArt) : null,
+    "vampire-accumulator": typeof createVampireAccumulatorArt === "function" ? createVampireAccumulatorArt(sharedArt) : null,
+    "anomaly-adventurer": typeof createAnomalyAdventurerArt === "function" ? createAnomalyAdventurerArt(sharedArt) : null,
+    "anomaly-guardian": typeof createAnomalyGuardianArt === "function" ? createAnomalyGuardianArt(sharedArt) : null,
+    "anomaly-elementalist": typeof createAnomalyElementalistArt === "function" ? createAnomalyElementalistArt(sharedArt) : null,
+    "anomaly-alchemist": typeof createAnomalyAlchemistArt === "function" ? createAnomalyAlchemistArt(sharedArt) : null,
+    "anomaly-berserker": typeof createAnomalyBerserkerArt === "function" ? createAnomalyBerserkerArt(sharedArt) : null,
+    "anomaly-healer": typeof createAnomalyHealerArt === "function" ? createAnomalyHealerArt(sharedArt) : null,
+    "anomaly-blacksmith": typeof createAnomalyBlacksmithArt === "function" ? createAnomalyBlacksmithArt(sharedArt) : null,
+    "anomaly-scholar": typeof createAnomalyScholarArt === "function" ? createAnomalyScholarArt(sharedArt) : null,
+    "anomaly-monk": typeof createAnomalyMonkArt === "function" ? createAnomalyMonkArt(sharedArt) : null,
+    "anomaly-accumulator": typeof createAnomalyAccumulatorArt === "function" ? createAnomalyAccumulatorArt(sharedArt) : null,
+    "human-guardian": typeof createHumanGuardianArt === "function" ? createHumanGuardianArt(sharedArt) : null,
+    "human-elementalist": typeof createHumanElementalistArt === "function" ? createHumanElementalistArt(sharedArt) : null,
+    "human-alchemist": typeof createHumanAlchemistArt === "function" ? createHumanAlchemistArt(sharedArt) : null,
+    "human-berserker": typeof createHumanBerserkerArt === "function" ? createHumanBerserkerArt(sharedArt) : null,
+    "human-healer": typeof createHumanHealerArt === "function" ? createHumanHealerArt(sharedArt) : null,
+    "human-blacksmith": typeof createHumanBlacksmithArt === "function" ? createHumanBlacksmithArt(sharedArt) : null,
+    "goblin-accumulator": typeof createGoblinPersonalizadoAccumulatorArt === "function" ? createGoblinPersonalizadoAccumulatorArt(sharedArt) : null,
+    "goblin-monk": typeof createGoblinPersonalizadoMonkArt === "function" ? createGoblinPersonalizadoMonkArt(sharedArt) : null,
+    "goblin-scholar": typeof createGoblinPersonalizadoScholarArt === "function" ? createGoblinPersonalizadoScholarArt(sharedArt) : null,
+    "goblin-blacksmith": typeof createGoblinPersonalizadoBlacksmithArt === "function" ? createGoblinPersonalizadoBlacksmithArt(sharedArt) : null,
+    "goblin-healer": typeof createGoblinPersonalizadoHealerArt === "function" ? createGoblinPersonalizadoHealerArt(sharedArt) : null,
+    "goblin-berserker": typeof createGoblinPersonalizadoBerserkerArt === "function" ? createGoblinPersonalizadoBerserkerArt(sharedArt) : null,
+    "goblin-alchemist": typeof createGoblinPersonalizadoAlchemistArt === "function" ? createGoblinPersonalizadoAlchemistArt(sharedArt) : null,
+    "goblin-elementalist": typeof createGoblinPersonalizadoElementalistArt === "function" ? createGoblinPersonalizadoElementalistArt(sharedArt) : null,
+    "goblin-guardian": typeof createGoblinPersonalizadoGuardianArt === "function" ? createGoblinPersonalizadoGuardianArt(sharedArt) : null,
     "goblin-adventurer": typeof createGoblinExplorerArt === "function" ? createGoblinExplorerArt(sharedArt) : null
   };
   const terrainThemes = [
@@ -136,6 +329,9 @@ function createGameplayArt() {
   let cachedMaterialsReady = "";
   const defaultAppearance = { theme: 0, seed: 0 };
   const cacheScale = 4;
+  function invalidateTerrain() {
+    cachedTiles = null;
+  }
   const ready = image => image.complete && image.naturalWidth > 0;
   wallTorch.src = "assets/gameplay-wall-torch.png";
   actors.src = "assets/gameplay-actors.png";
@@ -663,7 +859,10 @@ function createGameplayArt() {
   }
 
   function buildTerrain(tiles, columns, rows, tileSize, theme, visualSeed, regions) {
-    terrainCache ??= document.createElement("canvas");
+    if (!terrainCache) {
+      terrainCache = document.createElement("canvas");
+      terrainCache.addEventListener("contextrestored", invalidateTerrain);
+    }
     terrainCache.width = columns * tileSize * cacheScale;
     terrainCache.height = rows * tileSize * cacheScale;
     const ink = terrainCache.getContext("2d");
@@ -1401,6 +1600,6 @@ function createGameplayArt() {
     if (bladeBehind) drawFigure(context, sheet, frame, scale, ground, x, y, sign, flashing);
   }
 
-  return { appearance, room, actor, weapon, run, directional, slash, guardian, adventurer,
+  return { appearance, room, invalidateTerrain, actor, weapon, run, directional, slash, guardian, adventurer,
     character, characterView, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
 }

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "unchangedFiles": [
+    "enemy-pool.js",
+    "floor-boss.js",
+    "abilities.js",
+    "character-rules.js",
+    "items.js",
+    "inventory.js",
+    "gameplay-art.js",
+    "catalog.js",
+    "catalog.css"
+  ],
+  "gameOutsideProfiles": true,
+  "htmlOnlyGrowthNote": true,
+  "definitionsOnlyComment": true,
+  "scripts": 245,
+  "scope": "Hero/items/abilities/AI/loot/XP/boss/pool/art code preserved; no source-front edit or publication"
+}

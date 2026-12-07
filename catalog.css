@@ -13,11 +13,14 @@ main:has(#game-catalog:not([hidden])) {
   width:min(1600px,96vw,calc((100dvh - 36px) * 1672 / 941));margin:18px 0;
 }
 #game-catalog {
+  --catalog-header-art:url("assets/catalog/skills/items-background.png");
   --cu:calc(100cqw / 1672);position:relative;width:100%;aspect-ratio:1672/941;
   container-type:inline-size;overflow:hidden;color:#ffe5b0;
   font-family:"Lora",Georgia,serif;text-shadow:0 calc(2 * var(--cu)) calc(3 * var(--cu)) #000;
 }
 #catalog-backdrop { position:absolute;inset:0;width:100%;height:100%;pointer-events:none; }
+#game-catalog[data-view="enemies"] { --catalog-header-art:url("assets/catalog/enemies/background.png"); }
+#game-catalog[data-view="skills"] { --catalog-header-art:url("assets/catalog/skills/background.png"); }
 .catalog-accessible { position:absolute;width:1px;height:1px;margin:-1px;clip-path:inset(50%);overflow:hidden; }
 #game-catalog :is(h3,h4,p,dl) { margin:0; }
 #game-catalog :is(button,input) { font-family:inherit;cursor:var(--cursor-point); }
@@ -27,10 +30,31 @@ main:has(#game-catalog:not([hidden])) {
 }
 #game-catalog .catalog-hit:hover { background:#ffda8b15; }
 #game-catalog .catalog-hit:disabled { background:#0006;cursor:var(--cursor-point); }
-#catalog-back { left:4.9%;top:2.1%;width:17%;height:6.2%; }
-#catalog-tab-items { left:17%;top:11.4%;width:21%;height:7.7%; }
-#catalog-tab-enemies { left:39%;top:11.4%;width:22.2%;height:7.7%; }
-#catalog-tab-skills { left:62.2%;top:11.4%;width:21%;height:7.7%; }
+#catalog-back { --catalog-control-x:82;--catalog-control-y:20;--catalog-control-width:284;--catalog-control-height:58;--catalog-control-outline:polygon(9.5% 0,90.5% 0,100% 50%,90.5% 100%,9.5% 100%,0 50%); }
+#catalog-tab-items { --catalog-control-x:283;--catalog-control-y:108;--catalog-control-width:352;--catalog-control-height:70; }
+#catalog-tab-enemies { --catalog-control-x:650;--catalog-control-y:108;--catalog-control-width:374;--catalog-control-height:70;--catalog-control-bevel:6.15%; }
+#catalog-tab-skills { --catalog-control-x:1039;--catalog-control-y:108;--catalog-control-width:351;--catalog-control-height:70; }
+/* Repaint the exact same source pixels, then brighten that artwork, including
+   its gold rim. No translucent color plate is drawn over the button face. */
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills) {
+  left:calc(var(--catalog-control-x) * var(--cu));top:calc(var(--catalog-control-y) * var(--cu));
+  width:calc(var(--catalog-control-width) * var(--cu));height:calc(var(--catalog-control-height) * var(--cu));
+  clip-path:var(--catalog-control-outline,polygon(var(--catalog-control-bevel,6.55%) 0,calc(100% - var(--catalog-control-bevel,6.55%)) 0,100% 33%,100% 67%,calc(100% - var(--catalog-control-bevel,6.55%)) 100%,var(--catalog-control-bevel,6.55%) 100%,0 67%,0 33%));
+  border-radius:0;isolation:isolate;background:transparent;box-shadow:none;
+}
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills)::before {
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+  background-image:var(--catalog-header-art);background-repeat:no-repeat;
+  background-size:calc(1672 * var(--cu)) calc(941 * var(--cu));
+  background-position:calc(-1 * var(--catalog-control-x) * var(--cu)) calc(-1 * var(--catalog-control-y) * var(--cu));
+}
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills):is(:hover,:focus-visible) {
+  outline:none;background:transparent;box-shadow:none;
+}
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills):hover::before { opacity:1;filter:brightness(1.18); }
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills):focus-visible::before {
+  opacity:1;filter:brightness(1.4);
+}
 #game-catalog .catalog-plaque {
   border:calc(10 * var(--cu)) solid transparent;
   border-image:url("assets/catalog/plaque.png") 13 23 fill stretch;
@@ -117,30 +141,36 @@ main:has(#game-catalog:not([hidden])) {
 /* Base and illustration share the exact same square bounds. */
 #catalog-skill-grid { position:absolute;left:6.2%;top:26.78%;width:60.5%;height:57.6%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(18 * var(--cu)); }
 /* Clip the painted layers, then let the transparent parent cast the contour glow. */
-#game-catalog .catalog-skill-button { --skill-outline:polygon(5.3% 0,94.7% 0,100% 5.3%,100% 94.7%,94.7% 100%,5.3% 100%,0 94.7%,0 5.3%);position:relative;isolation:isolate;align-self:center;min-width:0;min-height:0;width:100%;height:auto;aspect-ratio:1;border:0;border-image:none;border-radius:0;padding:0;overflow:visible;background:transparent; }
-.catalog-skill-button::before { content:"";position:absolute;z-index:0;inset:0;background:#101a19;pointer-events:none; }
-.catalog-skill-button::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline); }
+#game-catalog .catalog-skill-button,#catalog-skill-portrait { --skill-outline:polygon(5.3% 0,94.7% 0,100% 5.3%,100% 94.7%,94.7% 100%,5.3% 100%,0 94.7%,0 5.3%);isolation:isolate; }
+#game-catalog .catalog-skill-button { position:relative;align-self:center;min-width:0;min-height:0;width:100%;height:auto;aspect-ratio:1;border:0;border-image:none;border-radius:0;padding:0;overflow:visible;background:transparent; }
+.catalog-skill-button::before,#catalog-skill-portrait::before { content:"";position:absolute;z-index:0;inset:0;background:#101a19;pointer-events:none; }
+.catalog-skill-button::before,#catalog-skill-portrait::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline); }
 .catalog-skill-picture { position:absolute;z-index:1;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none; }
 .catalog-skill-cover { position:absolute;z-index:2;inset:0;display:block;width:100%;height:100%;pointer-events:none; }
 .catalog-skill-nameplate { position:absolute;z-index:3;left:50%;bottom:9.7859%;width:84%;height:auto;transform:translateX(-50%);display:none;pointer-events:none; }
 /* Editable text layer; same footprint as the plate, with room for its end caps. */
 .catalog-skill-label { position:absolute;z-index:4;left:50%;bottom:9.7859%;width:84%;height:auto;aspect-ratio:2172 / 342;box-sizing:border-box;transform:translateX(-50%);display:none;align-items:center;justify-content:center;padding:0 8%;color:#ffe5b0;font-family:inherit;font-size:calc(var(--skill-label-size,18) * var(--cu));font-weight:600;line-height:1;white-space:nowrap;text-align:center;text-shadow:0 calc(1 * var(--cu)) calc(2 * var(--cu)) #000;pointer-events:none; }
 #game-catalog .catalog-skill-button:hover { background:transparent; }
-#catalog-skill-portrait { position:absolute;left:74.3%;top:24.55%;width:14%;height:20.2%;background:url("assets/catalog/items/slot.png") center/100% 100% no-repeat; }
-#catalog-skill-art { position:absolute;inset:calc(16 * var(--cu));width:calc(100% - 32 * var(--cu));height:calc(100% - 32 * var(--cu));object-fit:contain;clip-path:polygon(calc(10 * var(--cu)) 0,calc(100% - 10 * var(--cu)) 0,100% calc(10 * var(--cu)),100% calc(100% - 10 * var(--cu)),calc(100% - 10 * var(--cu)) 100%,calc(10 * var(--cu)) 100%,0 calc(100% - 10 * var(--cu)),0 calc(10 * var(--cu))); }
-#game-catalog #catalog-skill-name { position:absolute;left:69.5%;top:46.4%;width:24.8%;height:5.1%;display:grid;place-items:center;font-size:calc(var(--name-size,42) * var(--cu));text-align:center;line-height:1.1; }
-#catalog-skill-element { position:absolute;left:76.2%;top:52.5%;width:13%;height:4.5%;display:grid;place-items:center;font-size:calc(28 * var(--cu));line-height:1; }
-#game-catalog #catalog-skill-element { border:0;border-image:none;background:url("assets/catalog/items/badge.png") center/100% 100% no-repeat; }
+/* Same base/picture/cover as the gallery, in the existing header bounds. */
+#catalog-skill-header { position:absolute;left:70.3%;top:25.7%;width:23%;display:grid;grid-template-columns:calc(112 * var(--cu)) minmax(0,1fr);gap:calc(8 * var(--cu)) calc(20 * var(--cu));align-items:center;padding:0; }
+#catalog-skill-portrait { position:relative;width:calc(112 * var(--cu));aspect-ratio:1;overflow:visible;background:transparent; }
+#catalog-skill-heading { min-width:0;display:flex;flex-direction:column;justify-content:center;gap:calc(8 * var(--cu)); }
+#game-catalog #catalog-skill-name { font-size:calc(29 * var(--cu));text-align:left;line-height:1.15; }
+#catalog-skill-element { font-size:calc(21 * var(--cu));line-height:1.2;color:#c1ae89; }
+#game-catalog #catalog-skill-element { border:0;border-image:none;background:none;padding:0;align-self:flex-start;text-align:left;width:auto;max-width:100%; }
+#catalog-skill-header-divider { grid-column:1 / -1;display:block;width:100%;height:auto;pointer-events:none; }
 #catalog-skill-element[data-element="fireResistance"] { color:#ffac8a;filter:drop-shadow(0 0 calc(3 * var(--cu)) #b53019); }
 #catalog-skill-element[data-element="iceResistance"] { color:#91def3; }
 #catalog-skill-element[data-element="poisonResistance"] { color:#afe365; }
 #catalog-skill-element[data-element="lightningResistance"] { color:#f3d573; }
-#game-catalog #catalog-skill-stats { position:absolute;left:70.5%;top:58.3%;width:23%;height:15%;font-size:calc(26 * var(--cu));display:grid;grid-template-rows:repeat(4,1fr);border:calc(2 * var(--cu)) solid #816643;padding:0 calc(12 * var(--cu));background:#080e10a0; }
-#catalog-skill-stats div:not(:last-child) { border-bottom:calc(1 * var(--cu)) solid #7e6a49; }
-#catalog-skill-stats dd { font-size:calc(24 * var(--cu)); }
-/* Both paragraphs share the safe space between the divider and inner frame.
-   Normal flow prevents overlap; text length never selects a different layout. */
-#catalog-skill-copy { position:absolute;left:70.6%;top:76%;width:22.6%;height:14%;display:flex;flex-direction:column;gap:calc(6 * var(--cu));text-align:center;font-size:calc(24 * var(--cu));line-height:1.25; }
-#catalog-skill-copy[data-has-evolution="true"] { font-size:calc(18 * var(--cu));line-height:1.15; }
-#catalog-skill-copy p { flex:none; }
-#game-catalog #catalog-skill-evolution { color:#ffad52;white-space:pre-line; }
+/* Normal explanation, metrics, then evolution. Text stays the same size when
+   evolution is present; all fifteen skills use this one layout. */
+#catalog-skill-copy { position:absolute;left:70.3%;top:42.6%;width:23%;height:47.4%;display:grid;grid-template-rows:minmax(0,1fr) calc(102 * var(--cu)) calc(126 * var(--cu));gap:calc(16 * var(--cu));text-align:left; }
+.catalog-skill-normal { min-height:0;display:flex;flex-direction:column;gap:calc(8 * var(--cu)); }
+#catalog-skill-summary { color:#f0e3ca;font-size:calc(25 * var(--cu));line-height:1.15; }
+#catalog-skill-description { color:#f0e3ca;font-size:calc(25 * var(--cu));line-height:1.15; }
+#game-catalog #catalog-skill-stats { position:relative;top:calc(-12 * var(--cu));display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:repeat(2,1fr);gap:calc(4 * var(--cu)) calc(16 * var(--cu));border:0;padding:0;background:none;box-shadow:0 calc(-1 * var(--cu)) 0 #b8945066; }
+#catalog-skill-stats div { display:block;min-width:0; }
+#catalog-skill-stats dt { color:#e2b96d;font-size:calc(18 * var(--cu));font-weight:700;line-height:1.2; }
+#catalog-skill-stats dd { margin:calc(3 * var(--cu)) 0 0;color:#f0e1c1;font-size:calc(20 * var(--cu));font-weight:600;line-height:1.2; }
+#game-catalog #catalog-skill-evolution { color:#ffad52;font-weight:700;white-space:pre-line;font-size:calc(20 * var(--cu));line-height:1.25;padding-top:calc(10 * var(--cu)); }

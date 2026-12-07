@@ -3,9 +3,9 @@
 // no limb rotation, shape deformation, recolouring or generated drawing here.
 const fs=require('node:fs'),path=require('node:path');
 const sharp=require(require.resolve('sharp',{paths:[path.dirname(process.execPath)]}));
-const {createCanvas,loadImage}=require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
-const root=path.resolve(__dirname,'..'),dir=path.join(root,'assets/characters/goblin-explorer');
-const jobs=['adventurer'],heights=[236,232,234,238,236,232,234,238];
+const {createCanvas,ImageData}=require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'assets/characters',process.argv[2]||'goblin-explorer');
+const jobs=[process.argv[3]||'adventurer'],heights=[236,232,234,238,236,232,234,238];
 function principal(data,width,height){
   const seen=new Uint8Array(width*height),queue=new Int32Array(width*height);let best=[];
   for(let start=0;start<seen.length;start++){
@@ -46,7 +46,7 @@ async function main(){
       const cell=await sharp({create:{width:320,height:288,channels:4,background:'#00000000'}}).composite([{input:image,left,top}]).png().toBuffer();
       cells.push({input:cell,left:frame*320,top:0});
       const x=(frame%4)*320,y=Math.floor(frame/4)*328;
-      ctx.drawImage(await loadImage(cell),x,y+25);ctx.fillStyle='#f2d49b';ctx.font='16px Georgia';ctx.fillText(`${job} · ${frame+1}`,x+8,y+18);
+      ctx.putImageData(new ImageData(Uint8ClampedArray.from(await sharp(cell).ensureAlpha().raw().toBuffer()),320,288),x,y+25);ctx.fillStyle='#f2d49b';ctx.font='16px Georgia';ctx.fillText(`${job} · ${frame+1}`,x+8,y+18);
       ctx.strokeStyle='#9bb6bc30';ctx.lineWidth=1;ctx.font='11px sans-serif';
       for(let tick=40;tick<320;tick+=40){ctx.beginPath();ctx.moveTo(x+tick,y+25);ctx.lineTo(x+tick,y+313);ctx.stroke();ctx.fillText(String(tick),x+tick+2,y+39);}
       for(let tick=40;tick<288;tick+=40){ctx.beginPath();ctx.moveTo(x,y+25+tick);ctx.lineTo(x+320,y+25+tick);ctx.stroke();ctx.fillText(String(tick),x+2,y+23+tick);}

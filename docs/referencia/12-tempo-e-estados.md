@@ -8,6 +8,8 @@ Fontes e símbolos desta página foram lidos; a execução de testes é discrimi
 
 ## Regra do relógio
 
+Unidade de efeitos periódicos: **1 pulso = 0,5 s (500 ms)**. Nas descrições, dano por pulso é o aplicado a cada intervalo, não dano por segundo. A padronização textual da Frente2 não muda o relógio da simulação nem seus passos internos; os identificadores pcMs/durationPC continuam internos.
+
 Na partida viva a única pausa deliberada é a distribuição de pontos ao subir de nível. Inventário, escolha de habilidade, mira, blur e aba oculta não interrompem mundo. Menu fora da partida e morte encerram/param relógio da run.
 
 gameTime é tempo simulado em ms. advanceGameClock usa timestamp monotônico, acumula atraso, processa passos≤50 ms e máximo 1200 passos/callback. Sobra fica em simulationDebtMs e é retomada; não concede apenas regeneração descartando dano acumulado.
@@ -64,3 +66,8 @@ Controle Mental guarda início/fim; venenos antigos consultam o instante de cada
 - [character-rules.js](../../character-rules.js): tickCharacterPassives e resourceDebt.
 
 Testes relacionados (execuções da integração atual discriminadas no parecer): [segundo-plano.cjs](../../validation/segundo-plano.cjs), [pausa-nivel.cjs](../../validation/pausa-nivel.cjs), [regeneracao.cjs](../../validation/regeneracao.cjs), [inteiros-golpe-duplo.cjs](../../validation/inteiros-golpe-duplo.cjs). Ver [bateria vigente](../../validation/README.md). Leitura estática não comprova layout, fluidez ou equilíbrio.
+
+
+## Desenho após restauração do Canvas — 04/12/2026
+
+A limpeza explícita de cada quadro e a invalidação do cenário/retrato por contextrestored pertencem à pintura, descritas no capítulo13. A simulação continua usando os estados e o relógio já existentes. Um evento de restauração pede redesenho das superfícies e não reinicia a run, os recursos, o andar ou o relógio. validation/render-recuperacao.cjs exercita os eventos simulados, movimento e gelo normal/evoluído.

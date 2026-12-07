@@ -1,0 +1,6 @@
+"use strict";
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'docs/inimigos/balanceamento-20261206');fs.mkdirSync(dir,{recursive:true});
+const tests=process.argv.slice(2).length?process.argv.slice(2):['progressao-inimigos','perfis-inimigos','pool-50','catalogo-menu','chefe-andar','status-elementais-inimigos','regras-combate','simular-balanceamento-inimigos'];
+const report=path.join(dir,'validacao.json'),results=fs.existsSync(report)?JSON.parse(fs.readFileSync(report)):[];
+for(const test of tests){if(!/^[a-z0-9-]+$/.test(test))throw Error('Invalid test');const at=new Date().toISOString(),result=cp.spawnSync(process.execPath,['validation/'+test+'.cjs'],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024}),log=test+'-'+Date.now()+'.log';fs.writeFileSync(path.join(dir,log),result.stdout+result.stderr);const row={test,started:at,finished:new Date().toISOString(),passed:result.status===0,exitCode:result.status,log};const old=results.findIndex(r=>r.test===test);if(old<0)results.push(row);else results[old]=row;fs.writeFileSync(report,JSON.stringify(results,null,2));console.log(JSON.stringify(row));if(result.status!==0){console.error((result.stdout+result.stderr).slice(-5000));process.exitCode=1;break;}}

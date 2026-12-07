@@ -1,0 +1,481 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "provider": "built-in image_gen",
+  "activeGameModified": true,
+  "sampleOnly": false,
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "redesign": [
+    "short-sword",
+    "ancora-partida",
+    "espada-montante",
+    "machado-de-batalha",
+    "martelo-de-guerra",
+    "alabarda",
+    "florete"
+  ],
+  "preserve": [
+    "curved-sabre",
+    "crystal-sword",
+    "spear",
+    "adaga-de-osso",
+    "machado-de-ferro",
+    "machado-draconico",
+    "maca-de-bronze",
+    "martelo-de-pedra",
+    "espada-serrilhada",
+    "lamina-de-obsidiana",
+    "foice-curta",
+    "tridente-de-cobre",
+    "lanca-de-osso",
+    "cutelo-do-alquimista",
+    "peixe-parrudo",
+    "cenoura-gigante",
+    "pa-de-coveiro",
+    "frigideira-de-ferro"
+  ],
+  "samples": [
+    {
+      "id": "short-sword",
+      "refs": [
+        "assets/sabre-curved.png",
+        "assets/items/machado-de-ferro.png",
+        "assets/items/machado-draconico.png",
+        "assets/short-sword.png"
+      ],
+      "prompt": "Use case: stylized-concept.\nAsset type: one isolated hand-painted 2D fantasy RPG weapon, style approval sample for Chaos Crawl.\nReference roles: Images 1, 2 and 3 are the APPROVED STYLE references: the curved sabre, iron axe and draconic axe from the game's first catalog page. Image 4 is ONLY the identity/orientation of the weapon to redesign. Do not copy its rendering style if it differs.\nMatch the approved references closely: a balanced painted-fantasy illustration with believable steel, leather and wood, moderately stylized shapes and a subtly emphasized readable silhouette. Slightly closer to cartoon than to realism, but restrained. Material variation, restrained painted wear, narrow edge highlights, convincing bevels and some small details ARE welcome, just as in the approved sabre/axes. Thin dark edge definition, not a heavy black sticker outline. Upper-left light. Colors should remain coherent with those references.\nThe rejected extreme is the game's FIRST short sword: do NOT reproduce its fat rounded toy proportions, large candy-gold guard/pommel, thick black outline, plastic/mobile-game shading or ultra-simple flat blade. Also avoid photorealistic/PBR product rendering, densely noisy rust/wood/metal grain, photographic scratches, dramatic studio lighting, pixel art, neon glow or excessive ornament.\nExactly one complete object on TRUE TRANSPARENT alpha. Landscape 8:5 intended for a 1024x640 master, side-on horizontal long axis: grip/handle at LEFT, blade/head pointing RIGHT. Preserve full tip, pommel and guard with transparent margin all around. Clean alpha silhouette, no floor shadow, no background, no painted checker pattern, no slot/frame, no hands or character, no text, no watermarks. High resolution paint that remains readable when reduced to the actual item slot.\nSubject: redesign the simple short sword shown in image 4 to the approved sabre/axe style. Preserve silver-grey steel, a brown leather wrapped grip, modest warm-gold guard and pommel, and a straight pointed double-edged blade. Correct the childish proportions: a moderately slender useful blade, smaller thinner crossguard and a properly proportioned grip/pommel. Keep a clear painted central ridge and a little restrained blade wear like the sabre. A practical fantasy SHORT SWORD, neither a skinny rapier nor a fat toy. The guard can have slightly angled tips, but keep it simple, not jeweled. Do not keep the old rounded yellow oversized components.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c1bc1348-b10e-4958-8f66-5a2534606a46.png",
+      "source": "fontes/short-sword.png",
+      "master": "mestras/short-sword.png",
+      "approval": "approved-and-applied-locally",
+      "referenceRoles": [
+        "approved-style",
+        "approved-style",
+        "approved-style",
+        "identity-only"
+      ],
+      "originalGameIcon": "assets/short-sword.png",
+      "originalGameIconSha256": "29bea7a3a2faaaa9c0b5f34a41bb8af6495dc89425b3282ddaacc1efe2a343c7",
+      "sourceSha256": "2807acc1ee14be7f1d7c6427f2f11308e59e19333755fd8a2950151a1f724915",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "masterSha256": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 50,
+          "top": 326,
+          "width": 1484,
+          "height": 365
+        },
+        "transparentFraction": 0.8222603018346012,
+        "scale": 0.6469002695417789,
+        "resized": [
+          960,
+          236
+        ],
+        "offset": {
+          "left": 32,
+          "top": 202
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 202,
+          "width": 960,
+          "height": 236
+        },
+        "transparentFraction": 0.8413421630859375
+      },
+      "outputs": {
+        "runtimeSample": {
+          "path": "amostras-256/short-sword.png",
+          "sha256": "0cbe81d2435998abafb26eaea05c834b093090070ca98b5e162b40d202c00ad9",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 202,
+              "width": 960,
+              "height": 236
+            },
+            "transparentFraction": 0.8413421630859375,
+            "scale": 0.25833333333333336,
+            "resized": [
+              248,
+              61
+            ],
+            "offset": {
+              "left": 4,
+              "top": 49
+            },
+            "output": [
+              256,
+              160
+            ]
+          },
+          "notRegisteredInGame": true
+        },
+        "detail": {
+          "path": "detalhes/short-sword.png",
+          "sha256": "06432d5deb31491a2ae5467c60dcdaeb891ddd231bb630b3e03d165b2144e8df",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 202,
+              "width": 960,
+              "height": 236
+            },
+            "transparentFraction": 0.8413421630859375,
+            "scale": 0.5916666666666667,
+            "resized": [
+              568,
+              140
+            ],
+            "offset": {
+              "left": 16,
+              "top": 140
+            },
+            "output": [
+              600,
+              420
+            ]
+          }
+        },
+        "card": {
+          "path": "cartoes/short-sword.png",
+          "size": [
+            138,
+            140
+          ],
+          "sha256": "fbc07872297a77782f4686589aeac1bb117289726b27c7978a1ce3b1384134ed"
+        },
+        "small": {
+          "path": "tamanho-90/short-sword.png",
+          "width": 90,
+          "sha256": "65bc177135f6b721b6e9dccc86e9edf427a72c87edf714dd2d649d91bd1419f8"
+        }
+      }
+    },
+    {
+      "id": "machado-de-batalha",
+      "refs": [
+        "assets/sabre-curved.png",
+        "assets/items/machado-de-ferro.png",
+        "assets/items/machado-draconico.png",
+        "assets/items/machado-de-batalha.png"
+      ],
+      "prompt": "Use case: stylized-concept.\nAsset type: one isolated hand-painted 2D fantasy RPG weapon, style approval sample for Chaos Crawl.\nReference roles: Images 1, 2 and 3 are the APPROVED STYLE references: the curved sabre, iron axe and draconic axe from the game's first catalog page. Image 4 is ONLY the identity/orientation of the weapon to redesign. Do not copy its rendering style if it differs.\nMatch the approved references closely: a balanced painted-fantasy illustration with believable steel, leather and wood, moderately stylized shapes and a subtly emphasized readable silhouette. Slightly closer to cartoon than to realism, but restrained. Material variation, restrained painted wear, narrow edge highlights, convincing bevels and some small details ARE welcome, just as in the approved sabre/axes. Thin dark edge definition, not a heavy black sticker outline. Upper-left light. Colors should remain coherent with those references.\nThe rejected extreme is the game's FIRST short sword: do NOT reproduce its fat rounded toy proportions, large candy-gold guard/pommel, thick black outline, plastic/mobile-game shading or ultra-simple flat blade. Also avoid photorealistic/PBR product rendering, densely noisy rust/wood/metal grain, photographic scratches, dramatic studio lighting, pixel art, neon glow or excessive ornament.\nExactly one complete object on TRUE TRANSPARENT alpha. Landscape 8:5 intended for a 1024x640 master, side-on horizontal long axis: grip/handle at LEFT, blade/head pointing RIGHT. Preserve full tip, pommel and guard with transparent margin all around. Clean alpha silhouette, no floor shadow, no background, no painted checker pattern, no slot/frame, no hands or character, no text, no watermarks. High resolution paint that remains readable when reduced to the actual item slot.\nSubject: the double-headed battle axe from image 4. Preserve the straight warm wooden shaft extending from LEFT to RIGHT, brown wrapped hand grip near the left end, simple iron end cap and collars, and opposing crescent steel cutting edges at the RIGHT end. Repaint it in the exact illustrated fantasy language of images1-3. Modestly exaggerate the working head and simplify tiny texture into intentional brushwork, with broad painted bevels and a few controlled nicks. Retain believable materials and shape, but remove the PBR/raw-metal photographic finish. Do not turn it into a chunky cute toy or copy the draconic axe's orange pattern.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-8b717c6c-6548-4218-abc1-74a91875bb5d.png",
+      "source": "fontes/machado-de-batalha.png",
+      "master": "mestras/machado-de-batalha.png",
+      "approval": "style-approved-identity-superseded-by-v3",
+      "referenceRoles": [
+        "approved-style",
+        "approved-style",
+        "approved-style",
+        "identity-only"
+      ],
+      "originalGameIcon": "assets/items/machado-de-batalha.png",
+      "originalGameIconSha256": "4f21aec4db1de405c1c4175033b3967f7325d5eb19dfb0478acebf9e6380bb77",
+      "sourceSha256": "bbc921b6d720fe8c8b115b0355d314597a0fa43ed217637e309ef4c98535b856",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "masterSha256": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 39,
+          "top": 99,
+          "width": 1504,
+          "height": 800
+        },
+        "transparentFraction": 0.7178614286295407,
+        "scale": 0.6382978723404256,
+        "resized": [
+          960,
+          511
+        ],
+        "offset": {
+          "left": 32,
+          "top": 64
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 64,
+          "width": 960,
+          "height": 511
+        },
+        "transparentFraction": 0.7238433837890625
+      },
+      "outputs": {
+        "runtimeSample": {
+          "path": "amostras-256/machado-de-batalha.png",
+          "sha256": "fc3f41ac4f5853a3fda656655976d2247107347e12635892c05091ba60e88d0f",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 64,
+              "width": 960,
+              "height": 511
+            },
+            "transparentFraction": 0.7238433837890625,
+            "scale": 0.25833333333333336,
+            "resized": [
+              248,
+              132
+            ],
+            "offset": {
+              "left": 4,
+              "top": 14
+            },
+            "output": [
+              256,
+              160
+            ]
+          },
+          "notRegisteredInGame": true
+        },
+        "detail": {
+          "path": "detalhes/machado-de-batalha.png",
+          "sha256": "5157cad9a45df3c6445bbc99c6fcf7d890793fac55cac1f319d0baf80a82658e",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 64,
+              "width": 960,
+              "height": 511
+            },
+            "transparentFraction": 0.7238433837890625,
+            "scale": 0.5916666666666667,
+            "resized": [
+              568,
+              302
+            ],
+            "offset": {
+              "left": 16,
+              "top": 59
+            },
+            "output": [
+              600,
+              420
+            ]
+          }
+        },
+        "card": {
+          "path": "cartoes/machado-de-batalha.png",
+          "size": [
+            138,
+            140
+          ],
+          "sha256": "66e059206d6790d2ca408187d11e26c6b95ad2e4ecb74aa7d251fc97a05bc925"
+        },
+        "small": {
+          "path": "tamanho-90/machado-de-batalha.png",
+          "width": 90,
+          "sha256": "490f26acb2625db7e08738f6013ef43ef6408eff310e0e47e4f00372182716c2"
+        }
+      }
+    },
+    {
+      "id": "florete",
+      "refs": [
+        "assets/sabre-curved.png",
+        "assets/items/machado-de-ferro.png",
+        "assets/items/machado-draconico.png",
+        "assets/items/florete.png"
+      ],
+      "prompt": "Use case: stylized-concept.\nAsset type: one isolated hand-painted 2D fantasy RPG weapon, style approval sample for Chaos Crawl.\nReference roles: Images 1, 2 and 3 are the APPROVED STYLE references: the curved sabre, iron axe and draconic axe from the game's first catalog page. Image 4 is ONLY the identity/orientation of the weapon to redesign. Do not copy its rendering style if it differs.\nMatch the approved references closely: a balanced painted-fantasy illustration with believable steel, leather and wood, moderately stylized shapes and a subtly emphasized readable silhouette. Slightly closer to cartoon than to realism, but restrained. Material variation, restrained painted wear, narrow edge highlights, convincing bevels and some small details ARE welcome, just as in the approved sabre/axes. Thin dark edge definition, not a heavy black sticker outline. Upper-left light. Colors should remain coherent with those references.\nThe rejected extreme is the game's FIRST short sword: do NOT reproduce its fat rounded toy proportions, large candy-gold guard/pommel, thick black outline, plastic/mobile-game shading or ultra-simple flat blade. Also avoid photorealistic/PBR product rendering, densely noisy rust/wood/metal grain, photographic scratches, dramatic studio lighting, pixel art, neon glow or excessive ornament.\nExactly one complete object on TRUE TRANSPARENT alpha. Landscape 8:5 intended for a 1024x640 master, side-on horizontal long axis: grip/handle at LEFT, blade/head pointing RIGHT. Preserve full tip, pommel and guard with transparent margin all around. Clean alpha silhouette, no floor shadow, no background, no painted checker pattern, no slot/frame, no hands or character, no text, no watermarks. High resolution paint that remains readable when reduced to the actual item slot.\nSubject: the elegant rapier from image4. Preserve the compact brown leather grip and modest rounded pommel at LEFT, a readable steel cup and single curved knuckle guard near the grip, then the long straight tapered pointed steel blade toward RIGHT. Match the illustrated sabre's paint and highlights, rather than realistic polished chrome. The blade should be slightly broadened for small-icon readability with a visible painted bevel, while remaining unmistakably a slim rapier. Steel grey, warm brown grip, a little muted warm metallic trim if present in reference. Subtle wear, no noisy engraved texture. No oversized toy guard, giant pommel, ornate jewels or curved sabre blade.",
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-f0b38a05-dc49-4dd1-92e7-c637de4e5f54.png",
+      "source": "fontes/florete.png",
+      "master": "mestras/florete.png",
+      "approval": "style-approved-identity-superseded-by-v3",
+      "referenceRoles": [
+        "approved-style",
+        "approved-style",
+        "approved-style",
+        "identity-only"
+      ],
+      "originalGameIcon": "assets/items/florete.png",
+      "originalGameIconSha256": "9e2edcc696a82c19cdc09a4772b5f287fa8d82ef07583dfc898d8099fbe212b5",
+      "sourceSha256": "fb7261b168ad6b1c7c437067dd0d97f3b70240da884997dc009f054df9b931a9",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "masterSha256": "c00086dc7ace3a191c3602221d60da202842e8178d0a715cf7578cb7fdd1ed7f",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 30,
+          "top": 323,
+          "width": 1526,
+          "height": 342
+        },
+        "transparentFraction": 0.8924523552861734,
+        "scale": 0.6290956749672346,
+        "resized": [
+          960,
+          215
+        ],
+        "offset": {
+          "left": 32,
+          "top": 212
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 212,
+          "width": 960,
+          "height": 215
+        },
+        "transparentFraction": 0.8991836547851563
+      },
+      "outputs": {
+        "runtimeSample": {
+          "path": "amostras-256/florete.png",
+          "sha256": "2d0dc13ea36ed69f0ad3a794e876c69d234f7c4c8336d6b1d2a9afa683f5e658",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 212,
+              "width": 960,
+              "height": 215
+            },
+            "transparentFraction": 0.8991836547851563,
+            "scale": 0.25833333333333336,
+            "resized": [
+              248,
+              56
+            ],
+            "offset": {
+              "left": 4,
+              "top": 52
+            },
+            "output": [
+              256,
+              160
+            ]
+          },
+          "notRegisteredInGame": true
+        },
+        "detail": {
+          "path": "detalhes/florete.png",
+          "sha256": "c242da8931d2fcf04ebfe21e61712c9d2983d23880972d3274544e9b6eb9de94",
+          "registration": {
+            "size": [
+              1024,
+              640
+            ],
+            "crop": {
+              "left": 32,
+              "top": 212,
+              "width": 960,
+              "height": 215
+            },
+            "transparentFraction": 0.8991836547851563,
+            "scale": 0.5916666666666667,
+            "resized": [
+              568,
+              127
+            ],
+            "offset": {
+              "left": 16,
+              "top": 146
+            },
+            "output": [
+              600,
+              420
+            ]
+          }
+        },
+        "card": {
+          "path": "cartoes/florete.png",
+          "size": [
+            138,
+            140
+          ],
+          "sha256": "e22c625ee203cfa539643af8dabf23288c146190529a33846ea8a0a4c9756d42"
+        },
+        "small": {
+          "path": "tamanho-90/florete.png",
+          "width": 90,
+          "sha256": "fd417d78f31bc419c9df529bfde06c1e28554183a39bd00b636ce9010c493a98"
+        }
+      }
+    }
+  ],
+  "deliveryAtGeneration": {
+    "sampleOnly": true,
+    "activeGameModified": false,
+    "visualApproval": "pending-user-review"
+  },
+  "application": {
+    "state": "approved-and-applied-locally",
+    "date": "2026-12-05",
+    "manifest": "item-art-standard.json",
+    "report": "docs/arte-itens/aplicacao-20261205/README.md"
+  },
+  "scopeAtGeneration": "isolated samples",
+  "scope": "Approved artwork production record; selected masters applied locally through item-art-standard.json"
+}

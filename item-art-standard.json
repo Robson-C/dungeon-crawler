@@ -1,0 +1,527 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "approval": "User approved seven artworks and explicitly confirmed application in catalog and game.",
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "styleDocument": "docs/arte/PADRAO_ITENS.md",
+  "masterSize": [
+    1024,
+    640
+  ],
+  "runtimeSize": [
+    256,
+    160
+  ],
+  "preservedWeapons": 18,
+  "unchangedEquipment": 50,
+  "weapons": [
+    {
+      "id": "short-sword",
+      "name": "Espada de guarda reta",
+      "icon": "assets/short-sword.png",
+      "source": "docs/arte-itens/padrao-v2/fontes/short-sword.png",
+      "sourceSha256": "2807acc1ee14be7f1d7c6427f2f11308e59e19333755fd8a2950151a1f724915",
+      "master": "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+      "masterSha256": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+      "gripMaster": [
+        176,
+        323
+      ],
+      "provenance": "docs/arte-itens/padrao-v2/producao.json",
+      "provenanceCollection": "samples",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        41.2,
+        80.275
+      ],
+      "runtimeSha256": "0cbe81d2435998abafb26eaea05c834b093090070ca98b5e162b40d202c00ad9",
+      "detail": "assets/catalog/detail-short-sword.webp",
+      "detailSha256": "fbeba4d61edafca69d63034b79ae087853bbdf49d4591575591a5fe8df6d35d7",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 202,
+          "width": 960,
+          "height": 236
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          61
+        ],
+        "offset": {
+          "left": 4,
+          "top": 49
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 136,
+          "width": 576,
+          "height": 148
+        },
+        "size": [
+          576,
+          148
+        ],
+        "resized": [
+          568,
+          140
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "florete",
+      "name": "Florete",
+      "icon": "assets/items/florete.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/florete.png",
+      "sourceSha256": "d2c192b5846d68253efe6cd0a763d7e6ce7b27d4d7317aa4c7f5dbf705c164e5",
+      "master": "docs/arte-itens/conceitos-v3/mestras/florete.png",
+      "masterSha256": "4b4aaaafadd920c93cdbdbe9c0355c846afb03710b9fe28d6cbf6ca34c6371e3",
+      "gripMaster": [
+        176,
+        321
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        41.2,
+        80.257
+      ],
+      "runtimeSha256": "70f321f841d11971d102a6fdf09efa125d5af45f7750a0de36f1e0605fe33acb",
+      "detail": "assets/catalog/detail-florete.webp",
+      "detailSha256": "bb077d31f36459da5e2ecda35b22cd2d7604e60a0451d78710cff56fe1e722af",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 211,
+          "width": 960,
+          "height": 218
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          56
+        ],
+        "offset": {
+          "left": 4,
+          "top": 52
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/florete.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 141,
+          "width": 576,
+          "height": 137
+        },
+        "size": [
+          576,
+          137
+        ],
+        "resized": [
+          568,
+          129
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "machado-de-batalha",
+      "name": "Machado de batalha",
+      "icon": "assets/items/machado-de-batalha.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/machado-de-batalha.png",
+      "sourceSha256": "83122c44926561a7566fb5f463d2587f0080fadf3a302a5c77b0828fa12b4598",
+      "master": "docs/arte-itens/conceitos-v3/mestras/machado-de-batalha.png",
+      "masterSha256": "213207d169bfb509cda8a610b404f2c0be57fd2e53c79522319395e28131d3b9",
+      "gripMaster": [
+        200,
+        324
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        47.4,
+        81.032
+      ],
+      "runtimeSha256": "d60abff3cdb95542754306afa5f63e5a63e79238f8dd890f7901e05ef92533ea",
+      "detail": "assets/catalog/detail-machado-de-batalha.webp",
+      "detailSha256": "dc5a9e6aab7d0ab598aa8a3aaa13cb25be9c28eab9d4bc45b5d2b40ae2a012cd",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 68,
+          "width": 960,
+          "height": 504
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          130
+        ],
+        "offset": {
+          "left": 4,
+          "top": 15
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/machado-de-batalha.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 57,
+          "width": 576,
+          "height": 306
+        },
+        "size": [
+          576,
+          306
+        ],
+        "resized": [
+          568,
+          298
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "ancora-partida",
+      "name": "Âncora partida",
+      "icon": "assets/items/ancora-partida.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/ancora-partida.png",
+      "sourceSha256": "9f9f1ed4c7a9286d0694cd47e64e17690a562c22905d6853981076c1a17fd129",
+      "master": "docs/arte-itens/conceitos-v3/mestras/ancora-partida.png",
+      "masterSha256": "c1905222e282a6d7d6d1fecd61ed126f57be1e55f5e7ee75e9d2d6f10d07bd33",
+      "gripMaster": [
+        360,
+        333
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        88.733,
+        82.859
+      ],
+      "runtimeSha256": "665b146fcafbc93208bc217cb876ac3b05904b4721a42223ab0d99ab14b61cc1",
+      "detail": "assets/catalog/detail-ancora-partida.webp",
+      "detailSha256": "543514074740df75e79cd033d306a6875225804377b48fa39e43323ba52ea3ec",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 82,
+          "width": 960,
+          "height": 476
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          123
+        ],
+        "offset": {
+          "left": 4,
+          "top": 18
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/ancora-partida.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 65,
+          "width": 576,
+          "height": 290
+        },
+        "size": [
+          576,
+          290
+        ],
+        "resized": [
+          568,
+          282
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "espada-montante",
+      "name": "Espada montante",
+      "icon": "assets/items/espada-montante.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/espada-montante.png",
+      "sourceSha256": "8bf76beb36e2338bd0df8e7cf3c71c514753f1833bf62420e3ec8ca50b8b7bb7",
+      "master": "docs/arte-itens/conceitos-v3/mestras/espada-montante.png",
+      "masterSha256": "cb6f1e6b50ad3d9116e13715572067991cd97e0ff03b96e92d0c3f4c622deb9d",
+      "gripMaster": [
+        180,
+        319
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        42.233,
+        79.371
+      ],
+      "runtimeSha256": "9b5aa50424e9c737faa75a92487c26676d990764a33989aad1bfb2400eb780e8",
+      "detail": "assets/catalog/detail-espada-montante.webp",
+      "detailSha256": "6cfe549192448cf7e6587c6633e1820f6e990fe3be5d9d947aa0efb729bc0fdf",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 205,
+          "width": 960,
+          "height": 229
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          59
+        ],
+        "offset": {
+          "left": 4,
+          "top": 50
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/espada-montante.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 138,
+          "width": 576,
+          "height": 143
+        },
+        "size": [
+          576,
+          143
+        ],
+        "resized": [
+          568,
+          135
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "martelo-de-guerra",
+      "name": "Martelo de guerra",
+      "icon": "assets/items/martelo-de-guerra.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/martelo-de-guerra.png",
+      "sourceSha256": "b15a91334775518f68d7100ec6c7fd2ab027a915264fe4a4fe9fe6ca00ea34bc",
+      "master": "docs/arte-itens/conceitos-v3/mestras/martelo-de-guerra.png",
+      "masterSha256": "c079987ee344d8b14bc893f460f9ee0b30040856a898b2e3d8c3ab65f94f74a0",
+      "gripMaster": [
+        176,
+        295
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        41.2,
+        73.19
+      ],
+      "runtimeSha256": "6babac43da1d5a83830ce0e3ee7b193ea8e3e377c7e53f7c43c5ac36f06fb71f",
+      "detail": "assets/catalog/detail-martelo-de-guerra.webp",
+      "detailSha256": "8c3fb9045306353bab7667c6cc365ec0e0edf69d899be15b2dfdb294707cd27c",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 104,
+          "width": 960,
+          "height": 431
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          111
+        ],
+        "offset": {
+          "left": 4,
+          "top": 24
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/martelo-de-guerra.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 78,
+          "width": 576,
+          "height": 263
+        },
+        "size": [
+          576,
+          263
+        ],
+        "resized": [
+          568,
+          255
+        ],
+        "fromRuntimeSprite": false
+      }
+    },
+    {
+      "id": "alabarda",
+      "name": "Alabarda",
+      "icon": "assets/items/alabarda.png",
+      "source": "docs/arte-itens/conceitos-v3/fontes/alabarda.png",
+      "sourceSha256": "ba07f5d3e2f80e94565830e58672f0a3e5074120ef1c55a16e6596b2dd75a0f2",
+      "master": "docs/arte-itens/conceitos-v3/mestras/alabarda.png",
+      "masterSha256": "185569df6e5e50c2d0cfb9c04ee1017202ad2149c948a37b034393cf4fa3be69",
+      "gripMaster": [
+        130,
+        308
+      ],
+      "provenance": "docs/arte-itens/conceitos-v3/producao.json",
+      "provenanceCollection": "concepts",
+      "approved": true,
+      "approvalDate": "2026-12-05",
+      "appearanceOnly": true,
+      "weaponGrip": [
+        29.317,
+        76.906
+      ],
+      "runtimeSha256": "51c530bc1a85e9e7728b4941ebcbc8aebb37e09e84e12a51a26329103368c9aa",
+      "detail": "assets/catalog/detail-alabarda.webp",
+      "detailSha256": "925e892d319ecf387841d0cdf284bba82dbab21d8d48eb006351d74d93fac15a",
+      "runtimeRegistration": {
+        "masterSize": [
+          1024,
+          640
+        ],
+        "cropMaster": {
+          "left": 32,
+          "top": 192,
+          "width": 960,
+          "height": 256
+        },
+        "scale": 0.25833333333333336,
+        "resized": [
+          248,
+          66
+        ],
+        "offset": {
+          "left": 4,
+          "top": 47
+        },
+        "output": [
+          256,
+          160
+        ]
+      },
+      "detailRegistration": {
+        "source": "docs/arte-itens/conceitos-v3/mestras/alabarda.png",
+        "preparationCanvas": [
+          600,
+          420
+        ],
+        "crop": {
+          "left": 12,
+          "top": 130,
+          "width": 576,
+          "height": 159
+        },
+        "size": [
+          576,
+          159
+        ],
+        "resized": [
+          568,
+          151
+        ],
+        "fromRuntimeSprite": false
+      }
+    }
+  ],
+  "detailMaxSize": [
+    600,
+    420
+  ]
+}

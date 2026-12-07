@@ -1,0 +1,2090 @@
+{
+  "progressions": 96,
+  "seeds": [
+    42,
+    701,
+    19061,
+    90001,
+    13017,
+    27182,
+    50021,
+    31337
+  ],
+  "profiles": 24,
+  "assumptions": "Numeric progressions only: prior floor common kills and real drops/chests, no bosses/titles/reforge/consumable strategy. Greedy gear choice. Full clear vs 25% kills/chests. Snapshot duels at full resources, stationary reachable target, all poison pulses land, one-target lightning, five supported offense skills only when granted/fixed, no utility/control/healing damage benefit, no incoming damage or navigation in TTK, full-health Berserker no fury. No mortality/survival rates. Other racial basic passives and attribute/resource/defense rules actual. 8 seeds x6 builds x2 routes. Candidate new19 bases then linear multipliers by base: strength/power +12% of base per additional floor; vigor/will +6% of base; armor +2% of base. Each resulting attribute floored, health/energy still x10; all hypothetical.",
+  "floors": [
+    {
+      "d": 1,
+      "current": 0.71,
+      "bases": 2.25,
+      "candidate": 2.25
+    },
+    {
+      "d": 10,
+      "current": 2.1,
+      "bases": 3.26,
+      "candidate": 1.8
+    },
+    {
+      "d": 20,
+      "current": 2.24,
+      "bases": 3.41,
+      "candidate": 1.8
+    },
+    {
+      "d": 30,
+      "current": 1.92,
+      "bases": 3.75,
+      "candidate": 2.2
+    },
+    {
+      "d": 50,
+      "current": 2.26,
+      "bases": 4.16,
+      "candidate": 2.62
+    }
+  ],
+  "summary": [
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        0.78,
+        0,
+        6.76,
+        18.99
+      ],
+      "level": 1,
+      "HP": 110,
+      "armor": 11,
+      "regen": 3.54,
+      "F": 11,
+      "P": 11,
+      "V": 11,
+      "bases": [
+        2.47,
+        0,
+        12.35,
+        46.52
+      ],
+      "candidate": [
+        2.47,
+        0,
+        12.35,
+        46.52
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        1.58,
+        0,
+        8.71,
+        81.5
+      ],
+      "level": 10,
+      "HP": 223.13,
+      "armor": 19.38,
+      "regen": 8.23,
+      "F": 23.75,
+      "P": 12.88,
+      "V": 21.63,
+      "bases": [
+        2.44,
+        0,
+        15.78,
+        110.84
+      ],
+      "candidate": [
+        1.28,
+        0,
+        23.08,
+        88.1
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        1.99,
+        0,
+        12.46,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 341.25,
+      "armor": 26.78,
+      "regen": 13.68,
+      "F": 45.63,
+      "P": 14,
+      "V": 33,
+      "bases": [
+        3.07,
+        0,
+        19.4,
+        169.85
+      ],
+      "candidate": [
+        1.55,
+        0,
+        35.73,
+        142.58
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        2.14,
+        0,
+        11.92,
+        160
+      ],
+      "level": 30.25,
+      "HP": 466.88,
+      "armor": 32.98,
+      "regen": 19.88,
+      "F": 68.38,
+      "P": 15.75,
+      "V": 44.63,
+      "bases": [
+        3.52,
+        0,
+        22.64,
+        225.45
+      ],
+      "candidate": [
+        1.98,
+        0,
+        49.55,
+        201.25
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        2.69,
+        0,
+        15.69,
+        260
+      ],
+      "level": 50.5,
+      "HP": 675.63,
+      "armor": 50.2,
+      "regen": 31.21,
+      "F": 109.38,
+      "P": 18.88,
+      "V": 67,
+      "bases": [
+        4.13,
+        0,
+        25.37,
+        338.1
+      ],
+      "candidate": [
+        2.42,
+        0,
+        68.55,
+        342.39
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        0.78,
+        0,
+        6.76,
+        18.99
+      ],
+      "level": 1,
+      "HP": 110,
+      "armor": 11,
+      "regen": 3.54,
+      "F": 11,
+      "P": 11,
+      "V": 11,
+      "bases": [
+        2.47,
+        0,
+        12.35,
+        46.52
+      ],
+      "candidate": [
+        2.47,
+        0,
+        12.35,
+        46.52
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        2.69,
+        0,
+        9.17,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 176.25,
+      "armor": 17,
+      "regen": 6.21,
+      "F": 17.5,
+      "P": 12.75,
+      "V": 17.25,
+      "bases": [
+        4.1,
+        0,
+        16.55,
+        110.84
+      ],
+      "candidate": [
+        2.45,
+        0,
+        24.19,
+        88.1
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        2.85,
+        0,
+        12.99,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 279.38,
+      "armor": 24.35,
+      "regen": 10.78,
+      "F": 30.5,
+      "P": 13.25,
+      "V": 27.13,
+      "bases": [
+        4.17,
+        0,
+        20.22,
+        169.85
+      ],
+      "candidate": [
+        2.32,
+        0,
+        37.24,
+        142.58
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        2.46,
+        0,
+        12.44,
+        160
+      ],
+      "level": 22.88,
+      "HP": 380.63,
+      "armor": 30.45,
+      "regen": 15.56,
+      "F": 43.63,
+      "P": 17.63,
+      "V": 36.38,
+      "bases": [
+        4.33,
+        0,
+        23.63,
+        225.45
+      ],
+      "candidate": [
+        2.41,
+        0,
+        51.71,
+        201.25
+      ]
+    },
+    {
+      "build": "Humano/Aventureiro",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        2.86,
+        0,
+        17.67,
+        260
+      ],
+      "level": 42,
+      "HP": 545,
+      "armor": 40.88,
+      "regen": 24.06,
+      "F": 82.38,
+      "P": 26.75,
+      "V": 53.5,
+      "bases": [
+        4.77,
+        0,
+        28.57,
+        338.1
+      ],
+      "candidate": [
+        2.9,
+        0,
+        77.19,
+        342.39
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        0.6,
+        0,
+        7.26,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 8,
+      "regen": 2.41,
+      "F": 13,
+      "P": 10,
+      "V": 8,
+      "bases": [
+        1.76,
+        0,
+        13.32,
+        46.52
+      ],
+      "candidate": [
+        1.76,
+        0,
+        13.32,
+        46.52
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        1.15,
+        0,
+        9.45,
+        81.5
+      ],
+      "level": 10,
+      "HP": 151.88,
+      "armor": 15.55,
+      "regen": 5.19,
+      "F": 25.75,
+      "P": 16,
+      "V": 14.5,
+      "bases": [
+        1.89,
+        0,
+        17.12,
+        110.84
+      ],
+      "candidate": [
+        1.04,
+        0,
+        25.03,
+        88.1
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        1.46,
+        0,
+        13.63,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 218.75,
+      "armor": 21.92,
+      "regen": 8.01,
+      "F": 47.63,
+      "P": 22.25,
+      "V": 20.75,
+      "bases": [
+        2.1,
+        0,
+        21.22,
+        169.85
+      ],
+      "candidate": [
+        1.25,
+        0,
+        39.1,
+        142.58
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        1.56,
+        0,
+        13.14,
+        160
+      ],
+      "level": 30.25,
+      "HP": 294.38,
+      "armor": 27.13,
+      "regen": 11.37,
+      "F": 70.38,
+      "P": 29,
+      "V": 27.38,
+      "bases": [
+        2.59,
+        0,
+        24.97,
+        225.45
+      ],
+      "candidate": [
+        1.58,
+        0,
+        54.63,
+        201.25
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        1.83,
+        0,
+        17.43,
+        260
+      ],
+      "level": 50.5,
+      "HP": 400.63,
+      "armor": 42.3,
+      "regen": 16.68,
+      "F": 111.38,
+      "P": 42.38,
+      "V": 39.5,
+      "bases": [
+        2.89,
+        0,
+        28.19,
+        338.1
+      ],
+      "candidate": [
+        1.88,
+        0,
+        76.16,
+        342.39
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        0.6,
+        0,
+        7.26,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 8,
+      "regen": 2.41,
+      "F": 13,
+      "P": 10,
+      "V": 8,
+      "bases": [
+        1.76,
+        0,
+        13.32,
+        46.52
+      ],
+      "candidate": [
+        1.76,
+        0,
+        13.32,
+        46.52
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        2.33,
+        0,
+        9.89,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 126.25,
+      "armor": 13.6,
+      "regen": 4.16,
+      "F": 19.5,
+      "P": 13.75,
+      "V": 12.25,
+      "bases": [
+        3.29,
+        0,
+        17.84,
+        110.84
+      ],
+      "candidate": [
+        1.89,
+        0,
+        26.08,
+        88.1
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        2.12,
+        0,
+        14.09,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 189.38,
+      "armor": 20.15,
+      "regen": 6.76,
+      "F": 32.5,
+      "P": 18.25,
+      "V": 18.13,
+      "bases": [
+        3.05,
+        0,
+        21.92,
+        169.85
+      ],
+      "candidate": [
+        1.72,
+        0,
+        40.37,
+        142.58
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        1.49,
+        0,
+        13.61,
+        160
+      ],
+      "level": 22.88,
+      "HP": 241.88,
+      "armor": 25.27,
+      "regen": 8.99,
+      "F": 45.63,
+      "P": 27.5,
+      "V": 22.5,
+      "bases": [
+        3.07,
+        0,
+        25.86,
+        225.45
+      ],
+      "candidate": [
+        1.92,
+        0,
+        56.59,
+        201.25
+      ]
+    },
+    {
+      "build": "Robô/Berserker",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        1.84,
+        0,
+        19.63,
+        260
+      ],
+      "level": 42,
+      "HP": 312.5,
+      "armor": 33.82,
+      "regen": 12.31,
+      "F": 84.38,
+      "P": 46,
+      "V": 30.25,
+      "bases": [
+        3.17,
+        0,
+        31.74,
+        338.1
+      ],
+      "candidate": [
+        2.01,
+        0,
+        85.75,
+        342.39
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        0.09,
+        0,
+        8.53,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 2,
+      "regen": 2.41,
+      "F": 10,
+      "P": 15,
+      "V": 8,
+      "bases": [
+        1.26,
+        0,
+        15.82,
+        46.52
+      ],
+      "candidate": [
+        1.26,
+        0,
+        15.82,
+        46.52
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        1.06,
+        0,
+        10.94,
+        81.5
+      ],
+      "level": 10,
+      "HP": 158.13,
+      "armor": 9.47,
+      "regen": 5.46,
+      "F": 11.5,
+      "P": 28.25,
+      "V": 15.38,
+      "bases": [
+        1.56,
+        0,
+        19.79,
+        110.84
+      ],
+      "candidate": [
+        0.58,
+        0,
+        28.95,
+        88.1
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        1.37,
+        0,
+        14.85,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 216.88,
+      "armor": 17.63,
+      "regen": 7.91,
+      "F": 11.5,
+      "P": 43.38,
+      "V": 20.5,
+      "bases": [
+        2.34,
+        0,
+        23.08,
+        169.85
+      ],
+      "candidate": [
+        1.08,
+        0,
+        42.5,
+        142.58
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        0.41,
+        0,
+        14.5,
+        160
+      ],
+      "level": 30.25,
+      "HP": 305.63,
+      "armor": 21.8,
+      "regen": 12.03,
+      "F": 17.25,
+      "P": 68.38,
+      "V": 29.5,
+      "bases": [
+        1.57,
+        0,
+        27.54,
+        225.45
+      ],
+      "candidate": [
+        1.08,
+        0,
+        60.26,
+        201.25
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        0.43,
+        0,
+        19.19,
+        260
+      ],
+      "level": 50.5,
+      "HP": 406.25,
+      "armor": 35.63,
+      "regen": 16.97,
+      "F": 21.13,
+      "P": 104,
+      "V": 39.88,
+      "bases": [
+        1.43,
+        0,
+        31.04,
+        338.1
+      ],
+      "candidate": [
+        0.97,
+        0,
+        83.92,
+        342.39
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        0.09,
+        0,
+        8.53,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 2,
+      "regen": 2.41,
+      "F": 10,
+      "P": 15,
+      "V": 8,
+      "bases": [
+        1.26,
+        0,
+        15.82,
+        46.52
+      ],
+      "candidate": [
+        1.26,
+        0,
+        15.82,
+        46.52
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        1.84,
+        0,
+        11.53,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 120.63,
+      "armor": 7.4,
+      "regen": 3.95,
+      "F": 10.75,
+      "P": 22.5,
+      "V": 11.88,
+      "bases": [
+        3.27,
+        0,
+        20.8,
+        110.84
+      ],
+      "candidate": [
+        1.66,
+        0,
+        30.41,
+        88.1
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        1.44,
+        0,
+        15.87,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 172.5,
+      "armor": 14.5,
+      "regen": 6.05,
+      "F": 13.38,
+      "P": 33.63,
+      "V": 16.75,
+      "bases": [
+        2.69,
+        0,
+        24.73,
+        169.85
+      ],
+      "candidate": [
+        0.95,
+        0,
+        45.59,
+        142.58
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        0.65,
+        0,
+        15.66,
+        160
+      ],
+      "level": 22.88,
+      "HP": 235.63,
+      "armor": 18.07,
+      "regen": 8.78,
+      "F": 14.88,
+      "P": 52.88,
+      "V": 22.75,
+      "bases": [
+        1.97,
+        0,
+        29.75,
+        225.45
+      ],
+      "candidate": [
+        1.26,
+        0,
+        65.11,
+        201.25
+      ]
+    },
+    {
+      "build": "Dragão/Elementalista",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        0.93,
+        0,
+        21.28,
+        260
+      ],
+      "level": 42,
+      "HP": 318.75,
+      "armor": 29.05,
+      "regen": 12.62,
+      "F": 18.75,
+      "P": 87,
+      "V": 30.75,
+      "bases": [
+        2.65,
+        0,
+        34.4,
+        338.1
+      ],
+      "candidate": [
+        1.98,
+        0,
+        92.92,
+        342.39
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        0.73,
+        0,
+        7.84,
+        18.99
+      ],
+      "level": 1,
+      "HP": 90,
+      "armor": 5,
+      "regen": 2.78,
+      "F": 6,
+      "P": 12,
+      "V": 9,
+      "bases": [
+        2.04,
+        0,
+        14.46,
+        46.52
+      ],
+      "candidate": [
+        2.04,
+        0,
+        14.46,
+        46.52
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        1.12,
+        0,
+        10.16,
+        81.5
+      ],
+      "level": 10,
+      "HP": 168.13,
+      "armor": 12.48,
+      "regen": 5.88,
+      "F": 7.5,
+      "P": 25.25,
+      "V": 16.38,
+      "bases": [
+        1.91,
+        0,
+        18.38,
+        110.84
+      ],
+      "candidate": [
+        0.84,
+        0,
+        26.89,
+        88.1
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        1.43,
+        0,
+        13.96,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 226.88,
+      "armor": 20.63,
+      "regen": 8.36,
+      "F": 7.5,
+      "P": 40.38,
+      "V": 21.5,
+      "bases": [
+        2.32,
+        0,
+        21.71,
+        169.85
+      ],
+      "candidate": [
+        1.16,
+        0,
+        39.98,
+        142.58
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        1.2,
+        0,
+        13.7,
+        160
+      ],
+      "level": 30.25,
+      "HP": 315.63,
+      "armor": 24.8,
+      "regen": 12.5,
+      "F": 13.25,
+      "P": 65.38,
+      "V": 30.5,
+      "bases": [
+        2.33,
+        0,
+        26.03,
+        225.45
+      ],
+      "candidate": [
+        1.65,
+        0,
+        56.96,
+        201.25
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        1.1,
+        0,
+        18.34,
+        260
+      ],
+      "level": 50.5,
+      "HP": 416.25,
+      "armor": 38.63,
+      "regen": 17.47,
+      "F": 17.13,
+      "P": 101,
+      "V": 40.88,
+      "bases": [
+        2.07,
+        0,
+        29.67,
+        338.1
+      ],
+      "candidate": [
+        1.63,
+        0,
+        80.2,
+        342.39
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        0.73,
+        0,
+        7.84,
+        18.99
+      ],
+      "level": 1,
+      "HP": 90,
+      "armor": 5,
+      "regen": 2.78,
+      "F": 6,
+      "P": 12,
+      "V": 9,
+      "bases": [
+        2.04,
+        0,
+        14.46,
+        46.52
+      ],
+      "candidate": [
+        2.04,
+        0,
+        14.46,
+        46.52
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        2.49,
+        0,
+        10.67,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 130.63,
+      "armor": 10.4,
+      "regen": 4.35,
+      "F": 6.75,
+      "P": 19.5,
+      "V": 12.88,
+      "bases": [
+        3.63,
+        0,
+        19.26,
+        110.84
+      ],
+      "candidate": [
+        2.39,
+        0,
+        28.15,
+        88.1
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        1.93,
+        0,
+        14.87,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 182.5,
+      "armor": 17.5,
+      "regen": 6.48,
+      "F": 9.38,
+      "P": 30.63,
+      "V": 17.75,
+      "bases": [
+        2.91,
+        0,
+        23.16,
+        169.85
+      ],
+      "candidate": [
+        1.6,
+        0,
+        42.69,
+        142.58
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        0.99,
+        0,
+        14.73,
+        160
+      ],
+      "level": 22.88,
+      "HP": 245.63,
+      "armor": 21.07,
+      "regen": 9.23,
+      "F": 10.88,
+      "P": 49.88,
+      "V": 23.75,
+      "bases": [
+        2.38,
+        0,
+        27.99,
+        225.45
+      ],
+      "candidate": [
+        1.41,
+        0,
+        61.26,
+        201.25
+      ]
+    },
+    {
+      "build": "Demônio/Alquimista",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        1.29,
+        0,
+        20.24,
+        260
+      ],
+      "level": 42,
+      "HP": 328.75,
+      "armor": 32.05,
+      "regen": 13.1,
+      "F": 14.75,
+      "P": 84,
+      "V": 31.75,
+      "bases": [
+        2.71,
+        0,
+        32.72,
+        338.1
+      ],
+      "candidate": [
+        2.14,
+        0,
+        88.39,
+        342.39
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        0.89,
+        0,
+        6.76,
+        18.99
+      ],
+      "level": 1,
+      "HP": 130,
+      "armor": 11,
+      "regen": 6.48,
+      "F": 9,
+      "P": 9,
+      "V": 13,
+      "bases": [
+        2.85,
+        0,
+        12.35,
+        46.52
+      ],
+      "candidate": [
+        2.85,
+        0,
+        12.35,
+        46.52
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        2.41,
+        0,
+        8.35,
+        81.5
+      ],
+      "level": 10,
+      "HP": 321.88,
+      "armor": 21.5,
+      "regen": 19.23,
+      "F": 14.13,
+      "P": 11,
+      "V": 31.75,
+      "bases": [
+        3.91,
+        0,
+        15.13,
+        110.84
+      ],
+      "candidate": [
+        2.14,
+        0,
+        22.13,
+        88.1
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        3.41,
+        0,
+        11.57,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 572.5,
+      "armor": 31.07,
+      "regen": 38.33,
+      "F": 20.13,
+      "P": 11.75,
+      "V": 56.5,
+      "bases": [
+        5.21,
+        0,
+        17.99,
+        169.85
+      ],
+      "candidate": [
+        2.87,
+        0,
+        33.13,
+        142.58
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        3.98,
+        0,
+        10.2,
+        160
+      ],
+      "level": 30.25,
+      "HP": 889.38,
+      "armor": 43.62,
+      "regen": 65.05,
+      "F": 26.13,
+      "P": 15.25,
+      "V": 88,
+      "bases": [
+        7.3,
+        0,
+        19.37,
+        225.45
+      ],
+      "candidate": [
+        4.16,
+        0,
+        42.39,
+        201.25
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        4.6,
+        0,
+        13.02,
+        260
+      ],
+      "level": 50.5,
+      "HP": 1370,
+      "armor": 66.67,
+      "regen": 102.75,
+      "F": 47.38,
+      "P": 14.88,
+      "V": 137,
+      "bases": [
+        8.09,
+        0,
+        21.05,
+        338.1
+      ],
+      "candidate": [
+        4.69,
+        0,
+        56.88,
+        342.39
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        0.89,
+        0,
+        6.76,
+        18.99
+      ],
+      "level": 1,
+      "HP": 130,
+      "armor": 11,
+      "regen": 6.48,
+      "F": 9,
+      "P": 9,
+      "V": 13,
+      "bases": [
+        2.85,
+        0,
+        12.35,
+        46.52
+      ],
+      "candidate": [
+        2.85,
+        0,
+        12.35,
+        46.52
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        3.74,
+        0,
+        8.97,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 225.63,
+      "armor": 17.98,
+      "regen": 12.54,
+      "F": 12.13,
+      "P": 11.5,
+      "V": 22.25,
+      "bases": [
+        5.64,
+        0,
+        16.21,
+        110.84
+      ],
+      "candidate": [
+        3.4,
+        0,
+        23.7,
+        88.1
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        4.43,
+        0,
+        12.25,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 396.25,
+      "armor": 27.63,
+      "regen": 24.6,
+      "F": 18,
+      "P": 12.13,
+      "V": 38.63,
+      "bases": [
+        6.33,
+        0,
+        19.07,
+        169.85
+      ],
+      "candidate": [
+        3.51,
+        0,
+        35.15,
+        142.58
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        4.08,
+        0,
+        11.07,
+        160
+      ],
+      "level": 22.88,
+      "HP": 591.88,
+      "armor": 37.88,
+      "regen": 39.9,
+      "F": 21.63,
+      "P": 13.63,
+      "V": 58,
+      "bases": [
+        7.83,
+        0,
+        21.03,
+        225.45
+      ],
+      "candidate": [
+        4.49,
+        0,
+        46.02,
+        201.25
+      ]
+    },
+    {
+      "build": "Vampiro/Guardião",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        5.09,
+        0,
+        15.1,
+        260
+      ],
+      "level": 42,
+      "HP": 1009.38,
+      "armor": 53.15,
+      "regen": 75.1,
+      "F": 34.38,
+      "P": 22.63,
+      "V": 100,
+      "bases": [
+        9.8,
+        0,
+        24.41,
+        338.1
+      ],
+      "candidate": [
+        5.83,
+        0,
+        65.96,
+        342.39
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "full",
+      "d": 1,
+      "current": [
+        1.15,
+        0,
+        8.06,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 4,
+      "regen": 2.41,
+      "F": 8,
+      "P": 10,
+      "V": 8,
+      "bases": [
+        3.1,
+        0,
+        14.89,
+        46.52
+      ],
+      "candidate": [
+        3.1,
+        0,
+        14.89,
+        46.52
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "full",
+      "d": 10,
+      "current": [
+        1.32,
+        0,
+        10.64,
+        81.5
+      ],
+      "level": 10,
+      "HP": 144.38,
+      "armor": 10.4,
+      "regen": 4.88,
+      "F": 17.25,
+      "P": 20.38,
+      "V": 13.75,
+      "bases": [
+        2.37,
+        0,
+        19.32,
+        110.84
+      ],
+      "candidate": [
+        0.88,
+        0,
+        28.25,
+        88.1
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "full",
+      "d": 20,
+      "current": [
+        1.72,
+        0,
+        14.42,
+        134.54
+      ],
+      "level": 20.25,
+      "HP": 211.25,
+      "armor": 19,
+      "regen": 7.67,
+      "F": 31.13,
+      "P": 29.63,
+      "V": 19.88,
+      "bases": [
+        2.67,
+        0,
+        22.46,
+        169.85
+      ],
+      "candidate": [
+        1.35,
+        0,
+        41.39,
+        142.58
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "full",
+      "d": 30,
+      "current": [
+        2.01,
+        0,
+        13.76,
+        160
+      ],
+      "level": 30.25,
+      "HP": 285.63,
+      "armor": 24.58,
+      "regen": 11.04,
+      "F": 44.88,
+      "P": 49,
+      "V": 27.13,
+      "bases": [
+        3.9,
+        0,
+        26.13,
+        225.45
+      ],
+      "candidate": [
+        2.19,
+        0,
+        57.18,
+        201.25
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "full",
+      "d": 50,
+      "current": [
+        2.08,
+        0,
+        17.96,
+        260
+      ],
+      "level": 50.5,
+      "HP": 425.63,
+      "armor": 40.02,
+      "regen": 17.99,
+      "F": 76.75,
+      "P": 70.13,
+      "V": 41.88,
+      "bases": [
+        3.79,
+        0,
+        29.04,
+        338.1
+      ],
+      "candidate": [
+        2.25,
+        0,
+        78.43,
+        342.39
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "rush",
+      "d": 1,
+      "current": [
+        1.15,
+        0,
+        8.06,
+        18.99
+      ],
+      "level": 1,
+      "HP": 80,
+      "armor": 4,
+      "regen": 2.41,
+      "F": 8,
+      "P": 10,
+      "V": 8,
+      "bases": [
+        3.1,
+        0,
+        14.89,
+        46.52
+      ],
+      "candidate": [
+        3.1,
+        0,
+        14.89,
+        46.52
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "rush",
+      "d": 10,
+      "current": [
+        3.41,
+        0,
+        10.94,
+        81.5
+      ],
+      "level": 5.38,
+      "HP": 125,
+      "armor": 9.45,
+      "regen": 4.11,
+      "F": 12.5,
+      "P": 15.5,
+      "V": 12.13,
+      "bases": [
+        5.13,
+        0,
+        19.72,
+        110.84
+      ],
+      "candidate": [
+        3.1,
+        0,
+        28.82,
+        88.1
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "rush",
+      "d": 20,
+      "current": [
+        2.79,
+        0,
+        15.35,
+        134.54
+      ],
+      "level": 13.25,
+      "HP": 181.88,
+      "armor": 15.93,
+      "regen": 6.45,
+      "F": 22.75,
+      "P": 23.25,
+      "V": 17.63,
+      "bases": [
+        4.11,
+        0,
+        23.94,
+        169.85
+      ],
+      "candidate": [
+        2.22,
+        0,
+        44.13,
+        142.58
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "rush",
+      "d": 30,
+      "current": [
+        2.07,
+        0,
+        15.09,
+        160
+      ],
+      "level": 22.88,
+      "HP": 229.38,
+      "armor": 19.85,
+      "regen": 8.46,
+      "F": 31.38,
+      "P": 37,
+      "V": 21.63,
+      "bases": [
+        4.21,
+        0,
+        28.68,
+        225.45
+      ],
+      "candidate": [
+        2.31,
+        0,
+        62.76,
+        201.25
+      ]
+    },
+    {
+      "build": "Goblin/Acumulador",
+      "mode": "rush",
+      "d": 50,
+      "current": [
+        2.42,
+        0,
+        20.63,
+        260
+      ],
+      "level": 42,
+      "HP": 306.25,
+      "armor": 31.08,
+      "regen": 12.04,
+      "F": 56.63,
+      "P": 63,
+      "V": 29.63,
+      "bases": [
+        4.44,
+        0,
+        33.35,
+        338.1
+      ],
+      "candidate": [
+        2.8,
+        0,
+        90.06,
+        342.39
+      ]
+    }
+  ],
+  "newProfiles": {
+    "slime-blue": [
+      18,
+      6,
+      1,
+      2,
+      1,
+      0,
+      0,
+      25,
+      -15
+    ],
+    "mushroom": [
+      17,
+      4,
+      2,
+      3,
+      1,
+      -25,
+      0,
+      30,
+      0
+    ],
+    "skeleton-skull": [
+      29,
+      5,
+      3,
+      4,
+      6,
+      0,
+      25,
+      50,
+      0
+    ],
+    "skeleton-worn-armor": [
+      31,
+      6,
+      3,
+      4,
+      10,
+      0,
+      25,
+      50,
+      0
+    ],
+    "skeleton-full-armor": [
+      34,
+      7,
+      4,
+      5,
+      15,
+      0,
+      25,
+      50,
+      0
+    ],
+    "scorpion": [
+      28,
+      4,
+      2,
+      4,
+      5,
+      0,
+      0,
+      50,
+      0
+    ],
+    "ghost": [
+      22,
+      4,
+      5,
+      5,
+      1,
+      -15,
+      25,
+      50,
+      0
+    ],
+    "ghost-sword": [
+      29,
+      5,
+      5,
+      5,
+      4,
+      -15,
+      25,
+      50,
+      0
+    ],
+    "ghost-knight": [
+      35,
+      8,
+      5,
+      8,
+      10,
+      25,
+      -15,
+      50,
+      25
+    ],
+    "golem-clay": [
+      24,
+      8,
+      1,
+      2,
+      8,
+      0,
+      0,
+      50,
+      -15
+    ],
+    "golem-rock": [
+      29,
+      11,
+      1,
+      3,
+      13,
+      25,
+      0,
+      50,
+      0
+    ],
+    "golem-magma": [
+      32,
+      10,
+      2,
+      7,
+      11,
+      60,
+      -25,
+      50,
+      0
+    ],
+    "golem-iron": [
+      34,
+      10,
+      2,
+      5,
+      18,
+      25,
+      0,
+      50,
+      -20
+    ],
+    "gargoyle": [
+      31,
+      6,
+      3,
+      5,
+      10,
+      0,
+      0,
+      50,
+      0
+    ],
+    "ent": [
+      26,
+      10,
+      3,
+      5,
+      6,
+      -25,
+      15,
+      25,
+      0
+    ],
+    "carnivorous-plant": [
+      23,
+      6,
+      2,
+      4,
+      2,
+      -25,
+      0,
+      50,
+      0
+    ],
+    "slime-fire": [
+      23,
+      7,
+      2,
+      5,
+      2,
+      60,
+      -20,
+      25,
+      0
+    ],
+    "slime-ice": [
+      22,
+      8,
+      2,
+      5,
+      3,
+      -20,
+      60,
+      25,
+      0
+    ],
+    "slime-lightning": [
+      25,
+      6,
+      3,
+      6,
+      2,
+      0,
+      0,
+      25,
+      60
+    ]
+  },
+  "stress": [
+    {
+      "d": 50,
+      "HP": 290,
+      "armor": 54,
+      "regen": 11.32,
+      "basicDPS": 41.84
+    },
+    {
+      "d": 100,
+      "HP": 540,
+      "armor": 104,
+      "regen": 23.87,
+      "basicDPS": 54.29
+    },
+    {
+      "d": 200,
+      "HP": 1040,
+      "armor": 204,
+      "regen": 52,
+      "basicDPS": 104.29
+    },
+    {
+      "d": 500,
+      "HP": 2540,
+      "armor": 504,
+      "regen": 127,
+      "basicDPS": 254.29
+    }
+  ]
+}

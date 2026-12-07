@@ -1,0 +1,15 @@
+"use strict";
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict');
+const root=path.resolve(__dirname,'..'),record=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
+assert(/^(guardian|elementalist|alchemist|berserker|healer|blacksmith|scholar|monk|accumulator)$/.test(record.job));
+assert(/^(east|south|north|southeast|northeast|lateral-first|lateral-opposite)$/.test(record.key));
+const dir=path.join(root,'assets/characters/human-'+record.job),target=path.join(dir,'sources',record.key+'.png'),receipt=target.replace(/\.png$/,'.json');
+if(fs.existsSync(target))throw Error('Never overwrite received source '+target);
+fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(record.generatedSource,target);
+const sha=crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex');
+fs.writeFileSync(receipt,JSON.stringify({...record,localSource:'sources/'+record.key+'.png',tool:'imagegen integrated',sha256:sha},null,2)+'\n');
+const pub=path.join(root,'previews/races/human-personalidade-20261206'),plan=JSON.parse(fs.readFileSync(path.join(pub,'fontes-plan.json')));
+const pending=plan.filter(j=>!fs.existsSync(path.join(root,'assets/characters/human-'+j.job,j.localSource)));
+fs.writeFileSync(path.join(pub,'retomar-geracao.json'),JSON.stringify(pending,null,2));
+const state=JSON.parse(fs.readFileSync(path.join(pub,'generation-status.json')));Object.assign(state,{status:'production resumed; check per-class validation before claiming completion',animationSourcesReceived:plan.length-pending.length,animationSourcesPending:pending.length,generationCallsPending:0,generationBlocked:false,lastSuccessfulSource:record.job+'/'+record.key});fs.writeFileSync(path.join(pub,'generation-status.json'),JSON.stringify(state,null,2));
+console.log(JSON.stringify({saved:target,sha256:sha,received:plan.length-pending.length,pending:pending.length}));

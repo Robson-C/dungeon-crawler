@@ -1,0 +1,251 @@
+{
+  "passed": true,
+  "origins": 100,
+  "primaryPreserved": 70,
+  "sourceImported": 30,
+  "referencePoseChecks": 21600,
+  "draws": 78720,
+  "classes": [
+    {
+      "race": "snowman",
+      "job": "adventurer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "guardian",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "elementalist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "alchemist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "berserker",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "healer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "blacksmith",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "scholar",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "monk",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "snowman",
+      "job": "accumulator",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "adventurer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "guardian",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "elementalist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "alchemist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "berserker",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "healer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "blacksmith",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "scholar",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "monk",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "robot",
+      "job": "accumulator",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "adventurer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "guardian",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "elementalist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "alchemist",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "berserker",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "healer",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "blacksmith",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "scholar",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "monk",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    },
+    {
+      "race": "ghost",
+      "job": "accumulator",
+      "draws": 2624,
+      "weaponCount": 25,
+      "directions": 8,
+      "lateralFrames": 8
+    }
+  ],
+  "nativeBrowser": false
+}

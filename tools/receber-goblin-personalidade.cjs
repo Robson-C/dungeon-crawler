@@ -1,0 +1,3 @@
+"use strict";
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),root=path.resolve(__dirname,'..'),[job,key,source]=process.argv.slice(2),dir=path.join(root,'assets/characters/goblin-personalizado-'+job),file=path.join(dir,'sources',key+'.json'),receipt=JSON.parse(fs.readFileSync(file)),target=path.join(dir,receipt.localSource);
+if(fs.existsSync(target))throw Error('Preserve original source, use explicit retry');fs.copyFileSync(source,target);receipt.generatedSource=source;receipt.sha256=crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex');fs.writeFileSync(file,JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({received:job+'/'+key}));

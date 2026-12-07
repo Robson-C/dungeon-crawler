@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "copy": "Principal",
+  "checks": 31,
+  "results": [
+    {
+      "name": "catalogo-resolucao",
+      "exit": 0,
+      "seconds": 26.932,
+      "args": []
+    },
+    {
+      "name": "catalogo-cabecalho",
+      "exit": 0,
+      "seconds": 68.611,
+      "args": []
+    },
+    {
+      "name": "catalogo-retrato-camadas",
+      "exit": 0,
+      "seconds": 68.803,
+      "args": []
+    },
+    {
+      "name": "tooltip-habilidades",
+      "exit": 0,
+      "seconds": 62.584,
+      "args": []
+    },
+    {
+      "name": "origens-dez",
+      "exit": 0,
+      "seconds": 65.585,
+      "args": []
+    },
+    {
+      "name": "novas-armas",
+      "exit": 0,
+      "seconds": 178.687,
+      "args": []
+    },
+    {
+      "name": "hud-retrato-camadas",
+      "exit": 0,
+      "seconds": 83.68,
+      "args": []
+    },
+    {
+      "name": "render-recuperacao",
+      "exit": 0,
+      "seconds": 95.579,
+      "args": []
+    },
+    {
+      "name": "isca-controlavel",
+      "exit": 0,
+      "seconds": 96.994,
+      "args": []
+    },
+    {
+      "name": "skeleton-dez",
+      "exit": 0,
+      "seconds": 88.849,
+      "args": []
+    },
+    {
+      "name": "draconic-dez",
+      "exit": 0,
+      "seconds": 96.969,
+      "args": []
+    },
+    {
+      "name": "goblin-guardiao",
+      "exit": 0,
+      "seconds": 60.026,
+      "args": []
+    },
+    {
+      "name": "goblin-elementalista",
+      "exit": 0,
+      "seconds": 59.423,
+      "args": []
+    },
+    {
+      "name": "goblin-alquimista",
+      "exit": 0,
+      "seconds": 25.915,
+      "args": []
+    },
+    {
+      "name": "goblin-berserker",
+      "exit": 0,
+      "seconds": 25.93,
+      "args": []
+    },
+    {
+      "name": "goblin-curandeiro",
+      "exit": 0,
+      "seconds": 23.753,
+      "args": []
+    },
+    {
+      "name": "goblin-ferreiro",
+      "exit": 0,
+      "seconds": 23.741,
+      "args": []
+    },
+    {
+      "name": "goblin-estudioso",
+      "exit": 0,
+      "seconds": 19.898,
+      "args": []
+    },
+    {
+      "name": "goblin-monge",
+      "exit": 0,
+      "seconds": 20.002,
+      "args": []
+    },
+    {
+      "name": "inventario-acoes-continuas",
+      "exit": 0,
+      "seconds": 11.634,
+      "args": []
+    },
+    {
+      "name": "goblin-acumulador",
+      "exit": 0,
+      "seconds": 20.141,
+      "args": []
+    },
+    {
+      "name": "foco-jogo",
+      "exit": 0,
+      "seconds": 12.167,
+      "args": []
+    },
+    {
+      "name": "bonus-equipamentos",
+      "exit": 0,
+      "seconds": 11.257,
+      "args": []
+    },
+    {
+      "name": "pausa-nivel",
+      "exit": 0,
+      "seconds": 11.396,
+      "args": []
+    },
+    {
+      "name": "recarga-habilidades",
+      "exit": 0,
+      "seconds": 11.562,
+      "args": []
+    },
+    {
+      "name": "fim-partida-titulos",
+      "exit": 0,
+      "seconds": 23.375,
+      "args": []
+    },
+    {
+      "name": "catalogo-49-integridade",
+      "exit": 0,
+      "seconds": 0.097,
+      "args": [
+        "--integration=docs/integracoes/sincronizacao-20261205/merges.json"
+      ]
+    },
+    {
+      "name": "regras-combate",
+      "exit": 0,
+      "seconds": 11.96,
+      "args": []
+    },
+    {
+      "name": "instrucoes-tela",
+      "exit": 0
+    },
+    {
+      "name": "catalogo-menu",
+      "exit": 0
+    },
+    {
+      "name": "sincronizacao-20261205",
+      "exit": 0
+    }
+  ],
+  "syntax": {
+    "passed": true,
+    "scriptsChecked": 360,
+    "htmlResources": 103,
+    "scriptReferences": 89
+  },
+  "assetsPreserved": 2403,
+  "notes": [
+    "Historical catalog integrity without integration receipt fails on intentionally merged runtime files; explicit receipt validates 158 unchanged files and three authorized integrated files. Original baseline unchanged.",
+    "Two previously documented historical visual fixture failures (Human/Adventurer and Ice100) were not reclassified as fixed."
+  ],
+  "nativeBrowser": false
+}

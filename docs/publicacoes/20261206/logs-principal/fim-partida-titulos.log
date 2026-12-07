@@ -1,0 +1,16 @@
+{
+  "result": "passed",
+  "completedScores": [
+    0,
+    500,
+    501,
+    1000,
+    1001,
+    3000,
+    3001,
+    282
+  ],
+  "awards": 8,
+  "cases": "Actual enemy deaths, live weapon kills/sales/advancement, exact score tiers, one draw/save per result, revealed reward, next creation/selection/hero, direct restart, fresh run reset, abandoned run and fresh-process profile reload",
+  "limitation": "Real game code with local DOM/events/Canvas and simulated storage; native browser storage remains unverified"
+}

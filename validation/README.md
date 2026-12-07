@@ -1,4 +1,40 @@
+# Integração Goblin + monitor — Principal,06/12/2026
+
+Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e monitor opcional F8. Auditoria encontrou somente essas duas entregas; demais arquivos são documentação, ferramentas, testes e evidências correspondentes. Humano/Dragão, demais origens,25armas e balanceamento dos24inimigos preservados. Passaram 11 verificações:23.616desenhos com25armas,21.600poses de referência composta (91origens desta Principal+9da origem),63fontes/477células,1.406arquivos protegidos/326imports exatos/246scripts, monitor determinístico/on-off e seis regressões de HUD/inventário/Isca/Canvas/catálogo/curva. Canvas/DOM e pranchas; sem playtest nativo nem benchmark real. Origem intacta; integração unilateral, sem sincronização reversa, commit ou publicação.
+
+`node validation/goblin-personalidade.cjs` usa agora a fixture composta capturada antes desta integração, sem regravar fixtures históricas. `node validation/goblin-personalidade-integridade.cjs` consulta o recibo da integração quando presente, preservando o modo histórico da origem. `node validation/performance-monitor.cjs` mantém os testes de funcionamento e usa os dez hashes revistos do recibo quando presente; base-medidores.json original intocada. `node validation/performance-monitor-integracao.cjs` confere estado idêntico e restauração em nove quadros de código real com DOM simulado. `node validation/integracao-goblin-monitor.cjs` verifica1.406arquivos,326imports e246scripts. Bateria realmente executada em [validacao.json](../docs/integracoes/goblin-monitor-20261206/validacao.json); relatos abaixo de outras tarefas são históricos e não novas execuções.
+
+# Perfis e crescimento dos inimigos — 06/12/2026
+
+node validation/curva-inimigos.cjs verifica24perfis até501, atributos/recursos/limites inteiros, resistências/fraquezas, bônus únicos e spawns reais. progressao-inimigos, perfis-inimigos e pool-50 conservam seus cenários de recursos/combate/mapas com expectativas12/6/2 atualizadas. node validation/simular-balanceamento-inimigos.cjs reproduz a comparação numérica96trajetórias; não é playtest de sobrevivência. Comandos/resultados/limites em docs/inimigos/balanceamento-20261206/README.md.
+
+Os testes crescimento-vida.cjs e balanceamento-curvas.cjs descrevem os ajustes históricos de30/11 (Vigor nos pares/K30/regen anterior de Energia); não representam a curva atual. Suas fontes, comparações e fixtures anteriores são preservadas. A suíte atual deste escopo é tools/check-enemy-balance.cjs mais curva-inimigos.cjs.
+
+# Personalidade de Humano e Dragão — 06/12/2026
+
+`node validation/human-personalidade.cjs` e `node validation/draconic-personalidade.cjs` verificam as nove classes não-Aventureiro de cada raça: 23.616 desenhos, 25 armas, oito direções, oito fases laterais e consumidores do jogo. Cada produção usa sua própria referência de 91 origens capturada antes de mudar o runtime. As substituições intencionais das nove classes não devem ser ocultadas regravando fixtures anteriores. Um ID de classe permite verificar apenas aquela classe; isso não conclui o lote inteiro.
+
+Fontes e mãos: `node tools/check-personality-sources.cjs human` ou `draconic-personalizado`. Regras, três Aventureiros, fontes sincronizadas fora das nove substituições Human autorizadas e sintaxe dos imports: `node tools/check-personality-protected.cjs`. O teste do HUD usa a folha registrada de cada origem; não presume que um arquivo novo tenha o nome legado. Mantém 100 retratos distintos, cache, ausência de armas e RNG, além dos controles do inventário.
+
+Resultados efetivamente executados, limites e fila restante em `STATUS_FRENTE.md` e [relatório de personalidade](../docs/arte/PERSONALIDADE_RACAS_20261206.md). Testes da integração abaixo descrevem a fotografia anterior às substituições Human/Dragão; referências históricas ficam preservadas. Canvas/DOM e pranchas não substituem playtest nativo.
+
+# Integração dos sprites da Frente 2 — 06/12/2026
+
+`node validation/integracao-sprites-20261206.cjs` verifica a composição de 70 origens anteriores da Principal e 30 da Frente 2, com referências capturadas antes da mesclagem (21.600 poses), e exercita as 30 classes importadas com 25 armas, oito direções e oito fases laterais. A fixture nova não substitui fixtures históricas; suítes antigas por raça descrevem bases anteriores e podem rejeitar substituições posteriores intencionais. `ghost-opacidade.cjs` verifica a política de transparência e `hud-retrato-camadas.cjs` exige 100 retratos independentes. Resultados realmente executados e limites no [relatório](../docs/integracoes/frente2-20261206/README.md).
+
 # Validação local
+
+## Anomalia C Núcleo caótico — dez classes, Principal, 05/12/2026
+
+node validation/anomaly-dez.cjs cobre26.240desenhos/25armas/oito direções/oito laterais e seleção/mundo/inventário/HUD/Isca. Fixture capturada antes da mudança preserva as outras90origens.17regressões atuais passaram (HUD77),fontes/530mãos/atlas/pranchas revistos. O teste pode receber IDs de classes. [Fontes,comandos,limites e tentativas](../docs/arte/ANOMALIA_DEZ_20261205.md). Canvas/DOM e pranchas não substituem playtest nativo. O lote paralelo com dois encerramentos vazios foi preservado e repetido isoladamente;nenhuma mudança de regra feita para contorná-lo.
+
+## Vampiro B Predador — dez classes, Principal, 05/12/2026
+
+node validation/vampire-dez.cjs cobre as dez classes atuais (26.240 desenhos, 25 armas, oito direções, oito laterais, seleção/mundo/inventário/HUD/Isca) e preserva as outras 90 origens pela fixture anterior à mudança. Pode receber IDs de classes para verificação parcial. Fontes/mãos/atlas foram revistos; dezesseis regressões passaram, HUD67. Limites e comandos de reprodução em [VAMPIRO_DEZ_20261205](../docs/arte/VAMPIRO_DEZ_20261205.md). Canvas/DOM e pranchas não substituem playtest em navegador.
+
+## Tela de instruções — Frente 2, 05/12/2026
+
+`node validation/instrucoes-tela.cjs` percorre sete temas/17 páginas usando os scripts reais do HTML: abertura/retorno, limites da paginação, troca e reinício de tema, setas, Esc/foco, recusa abrir sobre catálogo/run e fluxo até iniciar uma partida. Bloqueia RNG durante a consulta e compara run/perfil antes e depois. Confere textos numéricos ligados às regras, IDs/referências e arte; compõe as 17 páginas com fontes e dimensões do CSS para verificar espaço sem scroll. A leitura e seus efeitos são independentes do teste de composição; Canvas/DOM simulado não comprova layout nativo ou playback. Passou também o catálogo completo após a mudança. [Resultados, arquivos e limites](../docs/instrucoes/README.md).
 
 ## Bateria vigente para dez raças/classes — 02/12/2026
 
@@ -95,7 +131,7 @@ Testes de poses geram pranchas/animações locais. Esses arquivos não comprovam
 
 ## Frasco Venenoso — evolução aos 50 Poder, 03/12/2026
 
-`node validation/frasco-venenoso-evolucao.cjs` cobre normal4s/8PC, evoluída6s/12PC, fator30%/residual15%, seis fronteiras, entrada/saída/reentrada, sobreposição defasada sem soma/aceleração, mistura de versões e prazos por alvo sem extensão por poça distante. Confere passos16/50/125/1000ms, resistência/teto/mínimo/Armadura ignorada, Poder/Fúria/Acumulador/título dinâmicos, passiva do Alquimista independente, rota Gelo, pausa de nível sem repetição, recursos/equipamento/tooltip/limpeza. Seis fases da animação normal preservadas por hashes em `validation/fixtures/frasco-normal-render.json`. Disponíveis63suítes incluindo cinco evoluções; não afirma execução de todas. Evidências no Git privado em codex-evidence/frasco-venenoso-evolucao-20261203. Canvas/DOM local não é playback nativo nem prova de equilíbrio de runs.
+`node validation/frasco-venenoso-evolucao.cjs` cobre normal4s/8 pulsos, evoluída6s/12 pulsos, fator30%/residual15%, seis fronteiras, entrada/saída/reentrada, sobreposição defasada sem soma/aceleração, mistura de versões e prazos por alvo sem extensão por poça distante. Confere passos16/50/125/1000ms, resistência/teto/mínimo/Armadura ignorada, Poder/Fúria/Acumulador/título dinâmicos, passiva do Alquimista independente, rota Gelo, pausa de nível sem repetição, recursos/equipamento/tooltip/limpeza. Seis fases da animação normal preservadas por hashes em `validation/fixtures/frasco-normal-render.json`. Disponíveis63suítes incluindo cinco evoluções; não afirma execução de todas. Evidências no Git privado em codex-evidence/frasco-venenoso-evolucao-20261203. Canvas/DOM local não é playback nativo nem prova de equilíbrio de runs.
 
 ## Prisão de Gelo — evolução aos 50 Poder, 04/12/2026
 
@@ -121,7 +157,15 @@ Executar da raiz do repositório com o Node do host Codex, que já oferece @napi
 
 `resistencias-negativas.cjs` cobre fraquezas nos quatro elementos, dano fracionário, teto de resistência e mínimo ofensivo, parcelas dos equipamentos no ataque básico, Sopro de Fogo, Corrente Elétrica, quebra única do gelo e oito pulsos de veneno. Confere também a exibição com sinal na criação/ficha, arredondamento para baixo e troca de equipamento sobre uma resistência negativa, sem alterar o catálogo ou as origens de produção. A regra vale para qualquer alvo consultado pelo cálculo compartilhado; este teste não adiciona ataques elementais novos aos inimigos.
 
-`catalogo-menu.cjs` percorre os 75 itens, as onze habilidades e os cinco tipos de inimigos disponíveis nas quatro famílias com arte do catálogo do menu. Confere filtros, paginação, seleção, nível consultado, valores das regras atuais, teclado/foco, Esc/retorno, ausência de RNG/mutação e início de nova partida após a consulta. As composições de arte/legibilidade ficam em `.git/codex-evidence/catalogo-menu-20261129`; usam Canvas e DOM simulado, não são capturas do navegador nem validam layout CSS nativo. Detalhes e fontes das artes: `docs/CATALOGO.md`.
+`catalogo-menu.cjs` percorre75itens,15habilidades e24tipos de inimigos nas seis famílias do catálogo. Confere filtros, paginação, seleção, nível consultado, valores das regras atuais, teclado/foco, Esc/retorno, ausência de RNG/mutação e início de nova partida após a consulta. O painel de habilidades usa medidas/fontes do CSS aplicado para conferir nome/ícone quadrado, resumo/descrição antes das quatro métricas e evolução após o divisor original, sem reduzir a explicação quando há evolução. Testa texto de evolução preenchido/vazio para todas as habilidades e identifica Cura como planejada. As composições de arte/legibilidade ficam em `.git/codex-evidence/catalogo-menu-20261129` e `catalogo-habilidades-paginacao-20261129`; usam Canvas e DOM simulado, não são capturas do navegador nem validam layout CSS nativo. Detalhes e fontes das artes: `docs/CATALOGO.md`.
+
+`catalogo-retrato-camadas.cjs` é a verificação dirigida do retrato: navega pelas15habilidades nas duas páginas, compara imagem/cobertura com a galeria e confere as classes/camadas compartilhadas no HTML/CSS, sem inset alternativo. Na composição RGBA, os quatro cantos devem continuar transparentes e os pixels opacos da cobertura prevalecer sobre o ícone. Mantém o ícone112no cabeçalho vigente. Gera `quinze-retratos.png` em `codex-evidence/catalogo-retrato-camadas-20261204`. Não valida o render CSS nativo.
+
+Alvos em catalogo-menu.cjs: verifica cobertura dos15IDs no mapa semântico e a tabela aprovada de rótulos visíveis, incluindo Aura/Pele/Cura/Raiva=Próprio e Circular=Ao redor, sem derivar o destino do modo técnico de ativação. Testes de imutabilidade de habilidades permanecem cobrindo a consulta; isso não testa um sistema de idiomas, que ainda não foi implementado.
+
+Unidade pulso: catalogo-menu.cjs confere Dano por pulso/valor separado no Frasco e Aura, duração8pulsos(4s)e ausência da antiga abreviação na ficha. tooltip-habilidades.cjs cobre os15tooltips sem a abreviação, e frasco-venenoso-evolucao.cjs verifica8/12pulsos(4/6s)e1pulso=0,5s. Identificadores pcMs/durationPC e intervalo500ms são internos e preservados. No host de casa, a comparação com a fixture antiga de seis imagens do Frasco diverge também com o código/teste originais76fee44; não atualizar a fixture para esconder a diferença. O fechamento F2-UNIDADE-PULSO-20261204 distingue as suítes aprovadas, o diagnóstico funcional e essa limitação visual preexistente.
+
+`catalogo-cabecalho.cjs` confere15habilidades em925/1160/1672pixels: nome/tipo cabem ao lado do ícone112e o separador fica abaixo do cabeçalho e acima do corpo. Confere respiro no topo, regra que impede centralização herdada do tipo, ausência de padding global, fonte real, aspecto proporcional, origem/SHAdo separador e transparência suficiente para não sobrepor faixa de textura. Mede também as duas descrições padronizadas em25unidades/cor/entrelinha idênticas, margem de8antes das informações e pelo menos12antes do divisor pintado, mantendo a posição da evolução. Confere rótulos dourados/linha superior e evolução laranja em negrito. Gera cabecalhos.png/layout.json em codex-evidence/catalogo-cabecalho-20261204. O render de catalogo-menu.cjs verifica as colunas1,1:1/rótulos18/valores20e a evolução com peso700para garantir que os quinze textos cabem. São composições Canvas e medidas de CSS, sem afirmar validação nativa.
 
 ```powershell
 node validation/criacao-atributos.cjs
@@ -357,9 +401,9 @@ Os cenários genéricos do harness começam como Humano/Aventureiro, com cinco s
 
 O teste completo de conteúdo com 65 itens e 15.360 desenhos foi executado antes do commit da base. Os scripts originais e backups permanecem em C:/Users/robson.colaco/Downloads/CODEX/Hack Slash. Não usar esses scripts antigos para validar outra worktree sem ajustar os caminhos, pois eles apontam para o checkout original.
 
-`regras-combate.cjs` cobre a fórmula física K=10 nos dois lados, mínimo de 1 por componente ofensivo, componentes ausentes, soma de fontes do mesmo elemento da arma e acessórios, cinco cores/linhas distintas, excesso de dano, XP/morte única e as habilidades físicas/mágicas. Confere PC compartilhado com regeneração, quinze combinações de família/cadência de quadros para oito pulsos, resistência, mínimo por PC, saída/reentrada, atraso na expiração e ausência de repetição. As regressões de pausa, recarga, bônus e integração foram atualizadas para a nova regra; erros e paredes continuam sem dano.
+`regras-combate.cjs` cobre a fórmula física K=10 nos dois lados, mínimo de 1 por componente ofensivo, componentes ausentes, soma de fontes do mesmo elemento da arma e acessórios, cinco cores/linhas distintas, excesso de dano, XP/morte única e as habilidades físicas/mágicas. Confere pulso compartilhado com regeneração, quinze combinações de família/cadência de quadros para oito pulsos, resistência, mínimo por pulso, saída/reentrada, atraso na expiração e ausência de repetição. As regressões de pausa, recarga, bônus e integração foram atualizadas para a nova regra; erros e paredes continuam sem dano.
 
-`progressao-inimigos.cjs` confere as cinco bases inteiras, nível igual ao andar, +1 nos quatro atributos e Armadura, recursos dez vezes Vigor/Vontade e resistências constantes até nível 500. Confere bônus aditivos de evolução sem mutar a família, 200 mapas/2.271 spawns determinísticos, recursos iniciais de origem, equipamento/troca/remoção/venda sem cura gratuita, níveis, PC compartilhado de regeneração de herói/monstros, frações, máximos, morte, pausa, inventário e foco. Nove duelos de nível 1 com regeneração real verificam Esqueleto 4–5 golpes, Gosma 6–7 e Carapaça 5–7. A base continua 70/50 para as duas últimas, sem subir para 80/60. O teste de cadência combate-inicial desativa a regeneração apenas na sua fixture para isolar contagem/tempo; esta suíte cobre o combate com regeneração.
+`progressao-inimigos.cjs` confere as cinco bases inteiras, nível igual ao andar, +1 nos quatro atributos e Armadura, recursos dez vezes Vigor/Vontade e resistências constantes até nível 500. Confere bônus aditivos de evolução sem mutar a família, 200 mapas/2.271 spawns determinísticos, recursos iniciais de origem, equipamento/troca/remoção/venda sem cura gratuita, níveis, pulso compartilhado de regeneração de herói/monstros, frações, máximos, morte, pausa, inventário e foco. Nove duelos de nível 1 com regeneração real verificam Esqueleto 4–5 golpes, Gosma 6–7 e Carapaça 5–7. A base continua 70/50 para as duas últimas, sem subir para 80/60. O teste de cadência combate-inicial desativa a regeneração apenas na sua fixture para isolar contagem/tempo; esta suíte cobre o combate com regeneração.
 
 Alerta e patrulha (29/11/2026): validation/alerta-patrulha.cjs usa os caminhos reais de dano de espada, fogo, corrente, veneno e quebra de gelo. Confere raio 92 por 2s, expiração exata, renovação por dano contínuo, dano fracionário, resistência total, mortos, paredes e alerta individual. Exercita os limites do sorteio de 50%, dez segundos entre verificações, fases independentes e reproduzíveis pela seed, ausência de sorteios acumulados e preservação do RNG de combate/drops. Verifica percursos de 1–3 blocos, retorno em até 2 unidades, bloqueio por outro inimigo, desvio ao voltar e cancelamento seguro de rota selada. Cobre percepção durante patrulha, prioridade do combate/isca, congelamento, pausa por nível e descarte do estado ao mudar de andar. São simulações locais com callbacks reais do loop; não substituem observação nativa no navegador. Configuração centralizada em enemyBehaviorRules, no início de game.js.
 
@@ -376,7 +420,7 @@ Títulos têm agora cinco entradas em 0–500 e cinco em 501–1.000, sem passag
 
 Escolha de nível (29/11/2026): niveis.cjs cobre valores próprios sem equipamentos para os quatro atributos, mantendo título/origens e pontos investidos. Usa fontes equipadas reais com bônus repetidos, verifica totais integrais no inventário/herói e a estabilidade após item inferior, venda, remoção e novos níveis. Somente os números da escolha de nível mudam; textos, visual e atributos efetivos permanecem iguais.
 
-`balanceamento-curvas.cjs` confere K=30 em 56 pares de dano/Armadura, curva de Vida em 12 valores de Vigor (incluindo zero e acima de 100), máximos extras, frações, PC, limite de 12s para curar 60%, herói/cinco famílias e Energia preservada. Compara 18 duelos numéricos estacionários antes/depois em níveis 1/9/20 e distribuições de pontos em Força/Vigor/Intelecto. Esse modelo usa as funções reais de dano/regeneração e as cadências, mas não simula movimento, IA, habilidades, equipamentos aleatórios ou partidas completas; complementa os duelos reais por quadro de combate-inicial/gosma/perfis/progressao-inimigos.
+`balanceamento-curvas.cjs` confere K=30 em 56 pares de dano/Armadura, curva de Vida em 12 valores de Vigor (incluindo zero e acima de 100), máximos extras, frações, pulsos, limite de 12s para curar 60%, herói/cinco famílias e Energia preservada. Compara 18 duelos numéricos estacionários antes/depois em níveis 1/9/20 e distribuições de pontos em Força/Vigor/Intelecto. Esse modelo usa as funções reais de dano/regeneração e as cadências, mas não simula movimento, IA, habilidades, equipamentos aleatórios ou partidas completas; complementa os duelos reais por quadro de combate-inicial/gosma/perfis/progressao-inimigos.
 
 Além do modelo numérico, balanceamento-curvas executa ordens reais de clique e o frame de produção em dois duelos do andar 9, conferindo 6 golpes no Esqueleto e 7 na Carapaça com Força 28, arma média do nível e regeneração dos dois lados. Resultado desta etapa: 64 suítes aprovadas; histórico de ajustes/repetições em .git/codex-evidence/armadura-regen-20261129/final-results.json.
 
@@ -443,3 +487,132 @@ O roteiro histórico `efeitos-ferro-circular.cjs` conserva expectativas do antig
 ## Isca Ilusória — evolução de04/12/2026
 
 `node validation/isca-ilusoria-evolucao.cjs`: seis limiares de Poder, impactos conectados/errados dos24tipos, simultâneos, duração/reaplicação, Poder/equipamento ao confirmar e após lançar, atração/movimento, Utilidade/recarga/recursos/Fantasma-Monge, troca de fonte/limpeza, pausa/segundo plano e tooltip laranja. Compara quatro poses normais/evoluídas pelo mesmo renderer sem mudar sprite/opacidade. `isca-controlavel.cjs` continua cobrindo caminhos/controles e100combinações atuais. Canvas/DOM simulado não comprova playback/layout nativo nem equilíbrio de run completa. Resultados reais no fechamento da revisão operacional.
+
+
+## Goblin / Guardião — Principal de casa, 04/12/2026
+
+`node validation/goblin-guardiao.cjs` verifica99origens/7.128poses preservadas, atlas320×288, oito quadros laterais,25armas/mãos e consumidores. Fixture anterior em validation/fixtures/goblin-guardian-preservacao.json. Produz PNG/animação e recibo em previews/races/goblin-guardian. A regressão integracao-frentes-20261204 conserva sua fixture histórica de80entradas e passa a comparar79, excluindo somente Goblin/Guardião deliberadamente substituído, agora coberto pelo teste específico. Testes/Canvas/DOM não comprovam navegador nativo ou preferência estética. Execuções reais no fechamento da revisão.
+
+Nesta execução do Guardião, o teste específico e quatro regressões passaram. O teste histórico de integração falhou no hash de human/adventurer, também reproduzido com suas fontes originais76fee44 em memória. Fixture antiga preservada e causa não confirmada; não tratar esse teste como aprovado. A captura anterior à mudança deste host em goblin-guardian-preservacao.json confirma as99origens. Detalhes no fechamento operacional e PENDENCIAS.
+
+
+## Recuperação da renderização — 04/12/2026
+
+`node validation/render-recuperacao.cjs` simula terreno sem repintura, estado alterado do contexto e buffers descartados/restaurados. Verifica remoção de pixels anteriores, recomposição do terreno e dos dois canvases do retrato, restauração principal, movimento e34quadros de gelo49/50Poder. A primeira asserção falha no código anterior à correção. Usa Canvas real e eventos DOM simulados; o gatilho intermitente relatado no navegador continua sem confirmação. Execuções reais e limites na revisão operacional.
+
+Fechamento desta etapa: render-recuperacao, hud-retrato-camadas, segundo-plano e goblin-guardiao aprovados. prisao-gelo-evolucao chegou à comparação de imagem e falhou em Ice renderer at100; falha idêntica reproduzida com index/game/gameplay-art originais76fee44 em memória. Imagens de referência preservadas. Não se declara aprovação dessa suíte nem reprodução do gatilho nativo.
+
+
+## Goblin / Elementalista — 04/12/2026
+
+`node validation/goblin-elementalista.cjs` verifica99origens/7.128poses preservadas,1.824desenhos com25armas,45poses/oito fases laterais e consumidores. Fixture pré-mudança em validation/fixtures/goblin-elementalist-preservacao.json. No teste do Guardião, a exclusão nova é exclusivamente Goblin/Elementalista, deliberadamente substituído; o novo teste preserva Guardião. A fixture antiga continua99entradas e o teste do Guardião compara98origens. Integração histórica exclui Guardião/Elementalista da preservação legada, sem regravar hashes. HUD de carregamento atrasado usa agora Alquimista, ainda com atlas legado. Evidências e execuções reais no fechamento; DOM/Canvas não equivalem a navegador nativo.
+
+
+## Goblin / Alquimista — 04/12/2026
+
+node validation/goblin-alquimista.cjs compara 99 origens/7.128 poses com captura anterior à troca, incluindo Guardião e Elementalista novos. Verifica 1.824 desenhos, 25 armas, 45 poses/oito fases laterais, mãos/espelhos, seleção/inventário/HUD/renderer da Isca e atributos. Gera prévia PNG, WebP animado de 16 quadros e validation.json em previews/races/goblin-alchemist. Fixture nova em validation/fixtures/goblin-alchemist-preservacao.json.
+
+Fixtures históricas permanecem intactas. Guardião agora compara 97 origens (exclui Elementalista/Alquimista substituídos depois); Elementalista compara 98 (exclui Alquimista). Integração histórica compara 77 de suas 80 origens, excluindo somente os três Goblins substituídos deliberadamente. As falhas visuais históricas previamente documentadas não foram reexecutadas nem declaradas resolvidas. HUD com carregamento atrasado usa agora Fantasma/Guardião legado, preservando as asserções de atraso/retrato/troca.
+
+Nesta etapa passaram Alquimista, origens-dez, hud-retrato-camadas e render-recuperacao. Uma tentativa específica encontrou 106 contatos transparentes repetidos nas mãos de dois quadros laterais; coordenadas medidas novamente e os quatro punhos da metade oposta centralizados antes da execução aprovada. Nove scripts passaram sintaxe, 35 scripts referenciados pelo index existem e diff-check passou. Sete arquivos protegidos de combate/itens/inventário/catálogo preservados por SHA256. Evidências privadas em codex-evidence/goblin-alquimista-20261204/final.json e logs. Canvas/DOM simulado e conferência das pranchas não comprovam playback nativo ou balanceamento de uma run completa.
+
+
+## Goblin / Berserker —04/12/2026
+
+node validation/goblin-berserker.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo Guardian/Elementalist/Alchemist atuais. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca e atributos Goblin/Berserker Força12/Vigor7. Fixture em validation/fixtures/goblin-berserker-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-berserker.
+
+Fixtures históricas preservadas. Guardião agora compara96origens, Elementalista97, Alquimista98; excluem exclusivamente aparências substituídas depois e cobertas por testes novos. Integração histórica compara76de80, excluindo os quatro Goblins substituídos deliberadamente. As falhas históricas documentadas não foram reexecutadas nem declaradas resolvidas. Testes antigos de arte não foram repetidos nesta etapa; a fixture nova verifica a preservação atual.
+
+Passaram específico, origens-dez, hud-retrato-camadas e render-recuperacao. Uma expectativa de teste para Vigor leu a posição de Poder da tabela; corrigida para7 após conferir originStats, sem mudar atributos do jogo. Checagem offline inicial encontrou punho traseiro de preparação em região transparente, medido novamente antes da integração;53pontos finais e todas as armas passaram. Nove scripts/37referências de scripts/diff-check aprovados. SHA256 de sete arquivos protegidos preservados, sete cópias das fontes imagegen idênticas e referência aprovada exata. Resultados em .git/codex-evidence/goblin-berserker-20261204/final.json. Canvas/DOM simulado e inspeção das pranchas não comprovam playback nativo ou run completa.
+
+
+## Goblin / Curandeiro —04/12/2026
+
+node validation/goblin-curandeiro.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo as cinco classes Goblin novas anteriores. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca e atributos Força9/Vigor9. Fixture em validation/fixtures/goblin-healer-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-healer.
+
+Fixtures históricas intactas. Guardião agora compara95origens, Elementalista96, Alquimista97 e Berserker98, excluindo só aparências substituídas depois e cobertas pelos testes novos. Integração histórica compara75de80, excluindo os cinco Goblins deliberadamente substituídos. Essas suítes de imagem antigas não foram repetidas nesta etapa; falhas históricas documentadas permanecem sem declaração de correção. O teste novo preserva as outras99aparências atuais.
+
+Passaram específico, origens-dez, hud-retrato-camadas e render-recuperacao na primeira execução de cada um nesta tarefa. Dez scripts/39referências de scripts/diff-check aprovados. Sete arquivos protegidos mantidos por SHA256, sete cópias de fontes imagegen idênticas e referência aprovada exata. Resultados em .git/codex-evidence/goblin-curandeiro-20261204/final.json. Canvas/DOM simulado e pranchas não comprovam playback nativo ou equilíbrio de run completa.
+
+
+## Goblin / Ferreiro —05/12/2026
+
+node validation/goblin-ferreiro.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo as seis classes Goblin novas anteriores. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca e atributos Força10/Vigor8. Fixture em validation/fixtures/goblin-blacksmith-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-blacksmith.
+
+Fixtures históricas intactas. Guardião agora compara94origens, Elementalista95, Alquimista96, Berserker97 e Curandeiro98, excluindo só aparências substituídas depois e cobertas por testes novos. Integração histórica compara74de80, excluindo os seis Goblins deliberadamente substituídos. Essas suítes antigas não foram repetidas nesta etapa; falhas históricas documentadas permanecem sem declaração de correção. O novo específico preserva as outras99aparências atuais.
+
+Norte/diagonal traseira iniciais foram rejeitados por direção incorreta, refeitos antes da integração e mantidos somente como proveniência accepted=false; atlas usa as fontes corrigidas. Nove pedidos imagegen/sete fontes ativas, cópias exatas e referência aprovada verificados. Comandos/resultados efetivamente executados e limites no fechamento operacional e .git/codex-evidence/goblin-ferreiro-20261205/final.json. Canvas/DOM/pranchas não comprovam playback nativo ou equilíbrio de run completa.
+
+Fechamento Ferreiro: específico, origens-dez, HUD e recuperação aprovados na primeira execução após aceitação das fontes. Sintaxe11scripts,41scripts referenciados no index e diff-check aprovados; sete arquivos protegidos preservados. Sem navegador nativo/playtest.
+
+
+## Goblin / Estudioso —05/12/2026
+
+node validation/goblin-estudioso.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo as sete classes Goblin novas anteriores. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca, perfil próprio, sexta habilidade e atributos Força9/Vigor8. Fixture em validation/fixtures/goblin-scholar-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-scholar.
+
+Fixtures históricas intactas. Guardião agora compara93origens, Elementalista94, Alquimista95, Berserker96, Curandeiro97 e Ferreiro98. Excluem só aparências deliberadamente trocadas depois e cobertas por testes novos. Integração histórica compara73de80, excluindo os sete Goblins substituídos. Essas suítes antigas não foram repetidas nesta etapa; falhas históricas de hash não foram regravadas ou declaradas corrigidas. A fixture nova preserva as outras99aparências atuais, inclusive os demais substitutos.
+
+Passaram específico, origens-dez, hud-retrato-camadas e render-recuperacao. HUD inicialmente esperava52aparências únicas; agora são53 porque Goblin/Estudioso possui arte própria. Expectativa exata atualizada, casos/as­serções preservados e repetição aprovada. Treze scripts/43scripts referenciados no index, diff-check, sete arquivos protegidos e sete cópias de fontes imagegen conferidos. Evidências/tentativas em .git/codex-evidence/goblin-estudioso-20261205/final.json. Canvas/DOM e pranchas não comprovam playback nativo ou equilíbrio de run.
+
+
+## Goblin / Monge —05/12/2026
+
+node validation/goblin-monge.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo as oito classes Goblin novas anteriores. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca, perfil próprio, cinco habilidades e atributos Força9/Vigor11. Fixture em validation/fixtures/goblin-monk-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-monk.
+
+Fixtures históricas intactas. Guardião agora compara92origens, Elementalista93, Alquimista94, Berserker95, Curandeiro96, Ferreiro97 e Estudioso98, excluindo só aparências deliberadamente trocadas depois e cobertas por testes novos. Integração histórica compara72de80, excluindo os oito Goblins substituídos. Essas suítes antigas não foram repetidas nesta etapa; falhas históricas de hash não foram regravadas ou declaradas corrigidas. O novo específico preserva as outras99aparências atuais.
+
+HUD passa a esperar54aparências únicas: dez humanas, nove Goblin e cinco outras raças com sete visuais. Expectativa exata atualizada antes da execução; todos os casos de desenho/cache/atraso/RNG/controles preservados. Resultados efetivos/tentativas/limites no fechamento operacional e .git/codex-evidence/goblin-monge-20261205/final.json. Canvas/DOM/pranchas não comprovam playback nativo ou equilíbrio de run.
+
+Fechamento Monge: específico, origens-dez, HUD e recuperação aprovados na primeira execução. Sintaxe14scripts/45scripts referenciados no index, diff-check, sete arquivos protegidos e sete cópias de fontes aprovados. Sem navegador nativo/playtest.
+
+
+## Goblin / Acumulador e lote completo —05/12/2026
+
+node validation/goblin-acumulador.cjs compara99origens/7.128poses com captura anterior à ligação, incluindo as nove classes Goblin novas anteriores. Verifica1.824desenhos/25armas,53pontos de punho,45poses/oito fases laterais, espelhamento, seleção/inventário/HUD/renderer da Isca, perfil próprio, cinco habilidades e atributos Força8/Vigor8. Fixture em validation/fixtures/goblin-accumulator-preservacao.json. Prévia PNG/WebP16quadros/recibo e página offline com25armas em previews/races/goblin-accumulator. Os dez perfis Goblin estão registrados na Principal.
+
+Fixtures históricas intactas. Guardião agora compara91origens, Elementalista92, Alquimista93, Berserker94, Curandeiro95, Ferreiro96, Estudioso97 e Monge98. Excluem só aparências deliberadamente trocadas depois e cobertas por testes novos. Integração histórica compara71de80, excluindo os nove Goblins substituídos. Essas suítes antigas não foram repetidas nesta etapa; falhas históricas de hash não foram regravadas ou declaradas corrigidas. O novo específico preserva as outras99aparências atuais.
+
+HUD passa a esperar55aparências únicas: dez humanas, dez Goblin e cinco outras raças com sete visuais; expectativa exata atualizada antes de executar, preservando todos os casos. Oito pedidos imagegen/sete fontes ativas, com uma correção removendo pedras inexistentes na alça das costas da diagonal traseira. Input original preservado como northeast-initial.png/accepted=false para proveniência. Resultados efetivos/tentativas/limites no fechamento operacional e .git/codex-evidence/goblin-acumulador-20261205/final.json. Canvas/DOM/pranchas não comprovam playback nativo ou equilíbrio de run.
+
+Fechamento Acumulador: específico, origens-dez, HUD e recuperação aprovados na primeira execução após aceitar a arte. Sintaxe15scripts/47scripts referenciados no index, dez perfis Goblin, diff-check, sete arquivos protegidos e oito cópias de fontes (sete ativas) aprovados. Sem navegador nativo/playtest; lote completo somente na Principal.
+
+
+## Dragão C Robusto — dez classes /05/12/2026
+
+node validation/draconic-dez.cjs verifica as dez classes; argumentos opcionais limitam ao lote/classe. Fixture própria anterior de90origens/6.480poses não Draconic. Verifica26.240desenhos (2.624porclasse),25armas/oito direções/repouso/corrida/golpe/golpe em movimento/sem arma,45poses/oito laterais distintos, contato dos53punhos, restauração de Canvas, seleção/inventário/HUD/renderer Isca, atributos e cinco slots (seisEstudioso). Gera pranchas/WebP16quadros/recibos porclasse. Resultado conjunto público em previews/races/draconic-dez-20261205/validation.json.
+
+Passaram o conjunto, origens-dez, hud-retrato-camadas (58aparências), render-recuperacao, isca-controlavel e nove suítes Goblin. Goblins agora excluem os dez Draconic intencionalmente trocados/cobertos pela nova fixture, sem alterar seus hashes: Guardião81, Elementalista82, Alquimista83, Berserker84, Curandeiro85, Ferreiro86, Estudioso87, Monge88, Acumulador89origens. As falhas históricas Human/Adventurer na integração e Ice100 permanecem documentadas, sem regravação de fixtures ou declaração de correção.
+
+Pranchas e consumidores conferidos,45scripts/67referênciasHTML/integridade/fontes/alpha/diff-check aprovados. Navegador interno indisponível; não houve playtest nativo. Conjunto de prompts e referências em cada assets/characters/draconic-CLASSE/prompts.json, produção com imagegen integrado sem CLI. Detalhes/resultados/tentativas em docs/arte/DRAGAO_DEZ_20261205.md e revisão operacional.
+
+
+## Esqueleto B Esguio — dez classes / 05/12/2026
+
+node validation/skeleton-dez.cjs verifica as dez classes; argumentos opcionais limitam ao lote/classe. Fixture própria anterior em validation/fixtures/skeleton-dez-preservacao.json preserva 90 origens/6.480 poses externas, inclusive os dez Dragões/Goblins atuais. Verifica 26.240 desenhos (2.624 por classe), 25 armas, oito direções/repouso/corrida/golpe/golpe em movimento/sem arma, contato dos 53 punhos, poses/ciclos distintos, restauração do Canvas, seleção/inventário/HUD/renderer Isca, atributos/IDs e cinco slots (seis no Estudioso). Gera PNG/WebP16quadros/recibo porclasse. Resultado conjunto público em previews/races/skeleton-dez-20261205/validation.json.
+
+Passaram conjunto e 14 regressões: origens-dez, hud-retrato-camadas61, render-recuperacao, isca-controlavel, draconic-dez e nove suítes Goblin. Suítes anteriores excluem Skeleton intencionalmente trocado, sem alterar fixtures; Dragão preserva80origens, Goblin71–79, novo Skeleton preserva90. Falhas históricas Human/Adventurer e Ice100 não declaradas corrigidas.
+
+Integridade/sintaxe50scripts/87referênciasHTML/fontes/alpha/recortes/diff-check e sete arquivos protegidos passaram. Pranchas das dez, ciclos, golpes e retratos inspecionados. Navegador interno indisponível, sem playtest nativo. Reprodução dos atlas: tools/prepare-skeleton-classes.cjs; detecção de espaços entre linhas e conservação de ossos desconectados nos preparadores próprios, sem alterar preparadores Goblin/Dragão. Fonte escolhida em source-selection.json quando repetida; identidade congelada em identity.json. Conjunto de prompts em cada classe, geração integrada imagegen. Detalhes e tentativas em docs/arte/ESQUELETO_DEZ_20261205.md.
+Unidades de distância (F2-UNIDADE-MAPA-20261204): catalogo-menu.cjs verifica crescimento5/alcance7,5/velocidade5da Bola, saltos3,125da Corrente, atração5,625da Isca e raios1,375/1,875da Aura. tooltip-habilidades.cjs confere equivalência do conversor com tileSize, grade56×56, frações exatas e tooltip normal/evoluído; catalogo-cabecalho.cjs mede15fichas em três larguras. Regras internas não são convertidas. Resultados efetivamente executados ficam no status/revisão da tarefa.
+
+## Aplicação das sete artes —05/12/2026
+
+novas-armas.cjs agora inclui as dez armas com registro próprio do lote anterior e a espada inicial revisada:11casos,70.400poses/100combinações,88registros diretos,99casos de loot e11transferências. Continua conferindo75itens/25armas e as14empunhaduras legadas restantes. Todos os sete registros são cruzados com item-art-standard.json/weapon-art-production.json e a arte ativa. Passaram também catalogo-menu, origens-dez e drop-animacao. [Resultados e limites](../docs/arte-itens/aplicacao-20261205/README.md). Preparadores padrão/legado tiveram reprodução idêntica dos28arquivos; fontes/hash/PNGalpha/bordas e detalhes recortados de até600×420/sprites256×160conferidos. Os testes Canvas/DOM não substituem playtest nativo.
+
+## Fontes do catálogo e runtime leve —05/12/2026
+
+`node validation/catalogo-resolucao.cjs` percorre 75 itens: formatos de runtime/cartões, fontes/mestras e hashes, reprodução do WebP direto da fonte sem ampliar, cópias de detalhe iguais, recortes de 15 itens do atlas sem repintar e ausência de referência às mestras novas nos scripts runtime. Após a produção autorizada dos 49, espera 7 mestras anteriores, 19 recuperadas e 49 reconstruídas, sem fonte ausente. Reproduz em memória as 49 mestras a partir dos originais locais e confere origem, inspeção, estado aplicado e escala sem ampliação. Os 15 recortes continuam nativos, não mestras 1024.
+
+`node validation/catalogo-49-integridade.cjs` compara a base de hashes capturada antes da produção: 161 arquivos preservados, incluindo 75 sprites e os 26 conjuntos anteriores; 147 derivados dos 49 itens atualizados; 75 definições/nomes/atributos/empunhaduras iguais. Confere sete lotes aplicados e grava pesos atuais. A base portátil contém hashes e bytes, sem duplicar arquivos antigos. `tools/prepare-catalog-details.cjs --rebuild-masters` cobre as 19 recuperadas e as 49 reconstruídas; as sete armas anteriores usam o preparador próprio. `--only=...` seleciona itens.
+
+Catálogo completo passou após terminar as escritas, com 75 itens, 15 habilidades e 24 perfis. Composições locais de comparação e grade final também foram inspecionadas. Canvas/DOM simulado, sem playtest ou navegador nativo. [Resultados, bytes e limites atuais](../docs/arte-itens/reconstrucao-49-20261205/README.md); [resultado histórico das 19 fontes](../docs/arte-itens/resolucao-20261205/README.md).
+
+
+## Sincronização das duas frentes —05/12/2026
+
+validation/sincronizacao-20261205.cjs verifica100corpos/7200poses sem arma anteriores à integração e60000desenhos com25armas/100origens/8direções/3estados; consumidores seleção/mundo/HUD/inventário. historicalShortSword no harness lê a espada publicada em76fee44em memória somente para as fixtures antigas; novos testes e contatos de mãos usam artes atuais. Fixtures antigas intactas. O harness não decodifica fontes/mestras/provas offline dos personagens; continua carregando todos os atlas ativos. Para o recibo histórico dos49itens na versão integrada: node validation/catalogo-49-integridade.cjs --integration=docs/integracoes/sincronizacao-20261205/merges.json (158iguais e3arquivos integrados autorizados). Sem recibo compara a entrega original, anterior a instruções/sprites. Resultados/limites efetivos: docs/integracoes/sincronizacao-20261205/README.md e validacao-principal.json.
+
+
+## Demônio A Devastador —dez classes,05/12/2026
+
+node validation/demon-dez.cjs:dezclasses/26.240desenhos/25armas/oito direções e estados/53mãos/45poses/8laterais/consumidores/atributos/slots;fixture90anterior preserva6.480poses externas. Aceita nomes declasses para lote. Fixtures antigas intactas;testes Goblin/Dragão/Esqueleto excluem apenas demon substituído e coberto pelanova90. HUD atual64. Passaram15regressões atuais,incluindo raças anteriores,origens,Hud,recuperação/Isca. Teste legado demonio.cjs continuaexigindo7raças/7classes e falha perante10atuais desdeHEAD76fee44;não tratado como sucesso. Não confundir com demon-dez.cjs. Relatório/resultados/limites:docs/arte/DEMONIO_DEZ_20261205.md.

@@ -6,7 +6,7 @@ Escopo confirmado pelo usuário em 30/11/2026 e implementado localmente na Frent
 - A família é a mais numerosa entre os inimigos comuns daquele andar. Empates são sorteados por uma sequência própria derivada da seed e do andar.
 - Na geração, o centro do chefe fica a **2–6 células do centro da escada**, por distância em linha reta. Cada célula mede 16 unidades internas: faixa de 32–96.
 - O chefe usa os atributos da família no nível do andar, com **Vida atual/máxima em dobro** e **tamanho visual 50% maior**. Vigor, Energia, Força, Armadura, resistências, velocidade, alcance e cadência continuam normais. O pedido atual substitui a antiga ideia de +50% no ataque.
-- A escala acompanha sprites, animações, sombra e barra de Vida. A colisão passa de raio 6 para 9; a área de clique e a posição dos números de dano acompanham o tamanho.
+- A escala acompanha sprites, animações, sombra e barra de Vida. A colisão passa de raio0,375para0,5625unidade do mapa (6→9coordenadas internas); a área de clique e a posição dos números de dano acompanham o tamanho.
 - A regeneração mantém a fórmula compartilhada. Como a Vida máxima dobra, a recuperação absoluta de Vida também dobra; o coeficiente percentual não muda.
 - Não aparece dentro de paredes, baús, outros inimigos ou da área da escada. A geração verifica uma rota do início até a escada com o corpo do chefe vivo como obstáculo, incluindo os segmentos entre células. Inimigos comuns podem exigir combate ao longo do caminho.
 - A distância é a posição **inicial**, não uma coleira. O chefe herda percepção, patrulha e perseguição da família, podendo se afastar depois.

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "provider": "built-in image_gen",
+  "prompt": "Create a production-ready EMPTY game UI background for Chaos Crawl's How to Play screen, using the supplied catalog screen as the EXACT painted art direction: hand-painted dark teal dungeon stone, aged bronze/gold chipped bevelled frames, distant teal cavern, warm torches on both far edges, solid coherent illustration. This is a new whole composition, not patchwork or pasted cropped textures. Wide landscape 16:9 canvas, ideally1672x941. NO TEXT, no letters/numbers, no symbols pretending text anywhere. NO icons, no character, no altar, no invented buttons. Layout: large blank stone title plaque centered at top, spanning x32%-82%, y3%-15%. Clear top-left space x5%-25%,y3%-14% for a live back button later. One large beautifully painted outer stone-gold frame spanning x5%-95%,y19%-93%. Inside split vertically: narrow LEFT navigation empty panel x7%-28%,y23%-89%, and broad RIGHT reading empty panel x31%-92%,y23%-89%. Exactly one vertical stone-gold divider at29%. Both panels have continuous dark teal matte stone subtly textured without distracting cracks, uniform enough for cream text. Keep their interior fully BLANK: no drawn internal boxes, rules, diagrams, lines, ornaments or inset frames. No rows of buttons. No light in the reading area. Top plaque also BLANK but same beautiful carved stone and bronze trim as reference. Torches stay at outer edges, cavern visible behind frame and top title. Entire cohesive artwork, full canvas, no transparency. This background will receive real DOM text, controls and navigation and must never contain baked labels or fake content.",
+  "reference": "assets/catalog/skills/items-background.png",
+  "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-dfaf1fd2-0153-437a-bdcf-321236acad66.png",
+  "source": "docs/instrucoes/background-source.png",
+  "runtime": "assets/instructions/background.webp",
+  "notes": "Whole coherent blank composition. All titles, navigation, text and flows are live DOM, no labels painted into background.",
+  "sourceSize": [
+    1672,
+    941
+  ],
+  "sourceSha256": "06d6f53c2f8c0ba3e1b29be28c210151be516c0827c40397936d5e660e5c24a9",
+  "runtimeSha256": "7b9c852b0db9ebadd5e1307f98a63f8c2a637fbc79a18b350b5526092e1019eb"
+}

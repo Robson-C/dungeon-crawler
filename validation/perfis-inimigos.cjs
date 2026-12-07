@@ -29,8 +29,8 @@ async function main() {
     const current=run("floor.enemies[0]");
     const depthBonus=profile.duelLevel-1;
     const heroArmor=run("player.armor"),heroStrength=run("player.strength");
-    assert.equal(current.level,profile.duelLevel);assert.equal(current.health,profile.health+10*Math.floor(profile.duelLevel/2));
-    assert.equal(current.maxHealth,current.health);assert.equal(current.armor,profile.armor+depthBonus);assert.equal(current.strength,profile.strength+depthBonus);
+    assert.equal(current.level,profile.duelLevel);assert.equal(current.health,10*Math.floor(profile.health/10*(100+6*depthBonus)/100));
+    assert.equal(current.maxHealth,current.health);assert.equal(current.armor,Math.floor(profile.armor*(100+2*depthBonus)/100));assert.equal(current.strength,Math.floor(profile.strength*(100+12*depthBonus)/100));
     clickWorld(176,150);
     let health=current.health,playerHealth=1000,hits=0,received=0,lastTime=0;
     for(let time=0;time<=60000&&health>0;time+=25) {

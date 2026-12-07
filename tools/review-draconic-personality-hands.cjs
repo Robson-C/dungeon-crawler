@@ -1,0 +1,10 @@
+"use strict";
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict');
+const review=JSON.parse(fs.readFileSync(process.argv[2],'utf8')),job=review.job;
+assert(/^(guardian|elementalist|alchemist|berserker|healer|blacksmith|scholar|monk|accumulator)$/.test(job));
+assert.equal(review.frames.length,5);assert(review.frames.every(row=>row.length===9));assert.equal(review.lateralHands.length,8);assert(review.inspection?.anatomical);
+const p=path.join(__dirname,'../assets/characters/draconic-personalizado-'+job),name='draconicPersonalized'+job[0].toUpperCase()+job.slice(1)+'Registration',b={};
+vm.runInNewContext(fs.readFileSync(path.join(p,'registration.js'),'utf8')+';this.r='+name,b);
+for(let r=0;r<5;r++)for(let c=0;c<9;c++)b.r.frames[r][c]=[...review.frames[r][c],b.r.frames[r][c][2]];
+b.r.lateralHands=review.lateralHands;fs.writeFileSync(path.join(p,'registration.js'),'"use strict";\nconst '+name+' = '+JSON.stringify(b.r,null,2)+';\n');
+fs.writeFileSync(path.join(p,'hand-inspection.json'),JSON.stringify({...review,frames:b.r.frames,points:53,requiresFinalOverlayReview:true},null,2));

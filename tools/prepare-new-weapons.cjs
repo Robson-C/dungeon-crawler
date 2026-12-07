@@ -3,11 +3,22 @@
 const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,".."),file=path.join(root,"weapon-art-production.json");
+const standard=require("./prepare-standard-weapons.cjs");
 async function main(){
   const production=JSON.parse(fs.readFileSync(file,"utf8"));
+  const approved=standard.readManifest();
+  const only=process.argv.find(a=>a.startsWith("--only="))?.slice(7).split(",");
+  const selected=production.weapons.filter(w=>!only||only.includes(w.id));
+  if(only&&selected.length!==new Set(only).size)throw Error("Unknown legacy weapon in --only");
   const sourceDir=path.join(root,"docs/armas-75/originais");
   fs.mkdirSync(sourceDir,{recursive:true});
-  for(const weapon of production.weapons){
+  for(const weapon of selected){
+    const revised=approved.weapons.find(w=>w.id===weapon.id);
+    if(revised){
+      await standard.prepareOne(revised);
+      standard.updateLegacyEntry(weapon,revised);
+      continue;
+    }
     const localSource=`docs/armas-75/originais/${weapon.id}.png`;
     if(weapon.source!==localSource){
       fs.copyFileSync(weapon.source,path.join(root,localSource));
@@ -34,10 +45,12 @@ async function main(){
     weapon.sourceSha256=crypto.createHash("sha256").update(original).digest("hex");
     weapon.spriteSha256=crypto.createHash("sha256").update(output).digest("hex");
     fs.writeFileSync(path.join(root,weapon.icon),output);
-    await sharp(output).trim({background:"#00000000"}).resize({width:600,height:420,fit:"inside"})
-      .webp({quality:96}).toFile(path.join(root,"assets/catalog",`detail-${weapon.id}.webp`));
+    const detailSource=require("./prepare-catalog-details.cjs").readManifest().items.find(i=>i.id===weapon.id);
+    if(detailSource?.master)await require("./prepare-catalog-details.cjs").prepareDetail(detailSource);
+    else await sharp(output).trim({background:"#00000000"}).webp({quality:92}).toFile(path.join(root,"assets/catalog",`detail-${weapon.id}.webp`));
   }
   fs.writeFileSync(file,JSON.stringify(production,null,2)+"\n");
+  standard.saveManifest(approved);
   console.log(JSON.stringify(production.weapons.map(({id,icon,weaponGrip})=>({id,icon,weaponGrip})),null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

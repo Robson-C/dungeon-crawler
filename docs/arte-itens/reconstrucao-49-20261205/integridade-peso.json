@@ -1,0 +1,19 @@
+{
+  "result": "passed",
+  "lots": 7,
+  "reconstructed": 49,
+  "changedCatalogAssets": 147,
+  "preservedBaselineFiles": 161,
+  "runtimeSpritesUnchanged": 75,
+  "previousItemsUnchanged": 26,
+  "itemDefinitionsUnchanged": 75,
+  "weight": {
+    "runtimeSprites": 1136236,
+    "all75Details": 3023294,
+    "previous49Details": 425398,
+    "new49Details": 2200002,
+    "all75Cards": 2855618,
+    "offline49SourcesAndMasters": 104895200
+  },
+  "limitation": "File sizes, not a benchmark or decoded GPU memory measurement; masters are offline only"
+}

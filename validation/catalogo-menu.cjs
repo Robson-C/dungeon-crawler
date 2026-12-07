@@ -45,7 +45,7 @@ async function main(){
     assert(markup.includes(`id="catalog-${kind}-pagination" class="catalog-pagination"`));
     assert(markup.includes(`id="catalog-${kind}-page" class="catalog-page-count"`));
   }
-  assert(markup.includes('<div id="catalog-skill-portrait"><img id="catalog-skill-art"'));
+  assert(/id="catalog-skill-portrait">\s*<img id="catalog-skill-art" class="catalog-skill-picture"/.test(markup));
   inventory.close();run("showMenu()");
   run("inventoryView.addItem(createItemInstance(createDroppedItem(1,()=>.3),()=>.3))");
   const snapshot=()=>run("JSON.stringify({player,enemies:floor.enemies,items:itemCatalog,skills:abilityCatalog,enemyBaseAttributes,enemyTypes,availableEnemyTypes,enemyPoolRows,equipped:Object.fromEntries(itemDropCategories.map(key=>[key,inventoryView.getEquipped(key)]))})")
@@ -120,6 +120,8 @@ async function main(){
   view("skills");assert.equal(get("catalog-skill-name").textContent,"Sopro de Fogo");
   assert(get("catalog-skills-previous").disabled);click("catalog-skills-previous");assert.equal(state().skillPage,0);
   const seenSkills=new Set();
+  const expectedTargets={double:"Direção",hook:"Direção",circle:"Ao redor",iron:"Próprio",fire:"Direção",poison:"Local",ice:"Inimigo",chain:"Inimigo",snowball:"Direção",aura:"Próprio",weakness:"Inimigo",rage:"Próprio",mind:"Inimigo",decoy:"Local",heal:"Próprio"};
+  assert.equal(run("JSON.stringify(Object.keys(catalogSkillTargets).sort())"),run("JSON.stringify(abilityCatalog.map(x=>x.id).sort())"),"Every skill must have catalog target metadata independent of cast mode");
   assert.equal(run("JSON.stringify(Object.keys(catalogSkillEvolutions).sort())"),run("JSON.stringify(abilityCatalog.map(x=>x.id).sort())"),"Every skill has a copy field");
   const skillPages=Math.ceil(run("abilityCatalog.length")/8);
   for(let i=0;i<skillPages;i++){
@@ -127,6 +129,7 @@ async function main(){
       button.dispatch("click");const id=state().skill;seenSkills.add(id);
       const expected=run(`abilityCatalog.find(x=>x.id===${JSON.stringify(id)})`),values=data("catalog-skill-stats");
       assert.equal(values.Custo,expected.cost+" de Energia");assert.equal(values.Recarga,expected.cooldown+" s");
+      assert.equal(values.Alvo,expectedTargets[id],"Approved target label: "+id);
       assert.equal(get("catalog-skill-name").textContent,expected.name);
       const body=run(`catalogSkillEvolutions[${JSON.stringify(id)}]`).trim();
       const hasEvolution=true,evolution=get("catalog-skill-evolution");
@@ -162,7 +165,19 @@ async function main(){
       assert.equal(button.children[0].className,"catalog-skill-picture");
       assert.equal(button.attrs["aria-label"],expected.name);
       assert.equal(get("catalog-skill-art").src,original);
-      if(id==="poison"){assert.equal(values.Dano,"30% do Poder/PC");assert(get("catalog-skill-description").textContent.includes("8 PC (4 s)"));}
+      if(id==="poison"){assert.equal(values["Dano por pulso"],"30% do Poder");assert(get("catalog-skill-description").textContent.includes("8 pulsos (4 s)"));}
+      if(id==="snowball"){
+        assert(get("catalog-skill-description").textContent.includes("primeiras 5 unidades"));
+        assert(button.title.includes("Velocidade 5 unidades/s, alcance 7,5 unidades"));
+      }
+      if(id==="chain")assert(button.title.includes("saltos de até 3,125 unidades"));
+      if(id==="decoy")assert(button.title.includes("até 5,625 unidades"));
+      if(id==="aura"){
+        assert.equal(values["Dano por pulso"],"20% do Poder");
+        assert(get("catalog-skill-description").textContent.includes("raio de 1,375 unidade"));
+        assert(get("catalog-skill-evolution").textContent.includes("raio de 1,875 unidade"));
+      }
+      assert(!/\bPC\b|\/PC/.test([get("catalog-skill-description").textContent,get("catalog-skill-summary").textContent,...Object.keys(values),...Object.values(values)].join(" ")),"Periodic damage uses pulso in visible catalog text");
     }
     click("catalog-skills-next");
   }
@@ -206,8 +221,8 @@ async function main(){
     const img=loaded.get(src),scale=Math.max(w/img.width,h/img.height);
     ctx.save();chamfer(x,y,w,h,c,bottom);ctx.clip();ctx.drawImage(img,x+w/2-img.width*scale/2,y+h/2-img.height*scale/2,img.width*scale,img.height*scale);ctx.restore();
   }
-  function fitText(value,x,y,w,h,size,lineHeight=1,align="center",context="",center=true,color="#ffe5b0"){
-    ctx.font=`600 ${size}px "Catalog Lora"`;ctx.textAlign=align;ctx.textBaseline="alphabetic";ctx.fillStyle=color;
+  function fitText(value,x,y,w,h,size,lineHeight=1,align="center",context="",center=true,color="#ffe5b0",weight=600){
+    ctx.font=`${weight} ${size}px "Catalog Lora"`;ctx.textAlign=align;ctx.textBaseline="alphabetic";ctx.fillStyle=color;
     const lines=[];for(const source of String(value).split("\n")){let line="";for(const word of source.split(" ")){
       if(line&&ctx.measureText(line+" "+word).width>w){lines.push(line);line=word;}else line+=(line?" ":"")+word;
     }lines.push(line);}
@@ -360,29 +375,49 @@ async function main(){
       }
       ctx.restore();
     });
-    const px=1672*.743,py=941*.2455,pw=1672*.14,ph=941*.202;
-    draw("assets/catalog/items/slot.png",px,py,pw,ph);
-    ctx.save();chamfer(px+16,py+16,pw-32,ph-32,10);ctx.clip();
-    contain(get("catalog-skill-art").src,px+16,py+16,pw-32,ph-32);ctx.restore();
-    fitText(get("catalog-skill-name").textContent,1672*.695,941*.464,1672*.248,941*.051,Number(get("catalog-skill-name").style["--name-size"]||42),1.1,"center","name");
-    draw("assets/catalog/items/badge.png",1672*.762,941*.525,1672*.13,941*.045);
-    fitText(get("catalog-skill-element").textContent,1672*.762+12,941*.525,1672*.13-24,941*.045,28,1,"center","element");
-    const sx=1672*.705,sy=941*.583,sw=1672*.23,sh=941*.15,rh=(sh-4)/4;
-    ctx.fillStyle="#080e10a0";ctx.fillRect(sx,sy,sw,sh);ctx.strokeStyle="#816643";ctx.lineWidth=2;ctx.strokeRect(sx+1,sy+1,sw-2,sh-2);
+    // Derive the panel's geometry and typography from the applied CSS.
+    const css=fs.readFileSync(path.join(root,"catalog.css"),"utf8");
+    const rule=s=>{const at=css.indexOf("\n"+s+" {");assert(at>=0,s);return css.slice(at+1,css.indexOf("}",at));};
+    const pct=(s,k,base)=>Number(rule(s).match(new RegExp(k+":([\\d.]+)%"))[1])*base/100;
+    const cu=(s,k)=>Number(rule(s).match(new RegExp(k+":calc\\(([\\d.]+) \\* var\\(--cu\\)\\)"))[1]);
+    const font=s=>cu(s,"font-size"),lh=s=>Number(rule(s).match(/line-height:([\d.]+)/)[1]);
+    const px=pct("#catalog-skill-header","left",1672),py=pct("#catalog-skill-header","top",941),pw=cu("#catalog-skill-portrait","width"),headerWidth=pct("#catalog-skill-header","width",1672);
+    ctx.save();chamfer(px,py,pw,pw,pw*.053);ctx.clip();
+    ctx.fillStyle="#101a19";ctx.fillRect(px,py,pw,pw);
+    contain(get("catalog-skill-art").src,px,py,pw,pw);
+    draw("assets/catalog/skills/reinforced-stone-frame.png",px,py,pw,pw);ctx.restore();
+    const nameSelector="#game-catalog #catalog-skill-name";
+    const headingWidth=headerWidth-pw-20;
+    ctx.font=`600 ${font(nameSelector)}px "Catalog Lora"`;let headingLines=1,headingLine="";
+    for(const word of get("catalog-skill-name").textContent.split(" ")){const next=headingLine?headingLine+" "+word:word;if(headingLine&&ctx.measureText(next).width>headingWidth){headingLines++;headingLine=word;}else headingLine=next;}
+    const nameHeight=headingLines*font(nameSelector)*lh(nameSelector);
+    const typeSelector="#catalog-skill-element";
+    const typeHeight=font(typeSelector)*lh(typeSelector),headingTop=py+(pw-nameHeight-8-typeHeight)/2;
+    fitText(get("catalog-skill-name").textContent,px+pw+20,headingTop,headingWidth,nameHeight,font(nameSelector),lh(nameSelector),"left","name",false);
+    fitText(get("catalog-skill-element").textContent,px+pw+20,headingTop+nameHeight+8,headingWidth,typeHeight,font(typeSelector),lh(typeSelector),"left","element",false);
+    const divider=loaded.get("assets/catalog/skills/divider.png"),dividerHeight=headerWidth*divider.height/divider.width;
+    draw("assets/catalog/skills/divider.png",px,py+pw+8,headerWidth,dividerHeight);
+    assert(py+pw+8+dividerHeight+4<pct("#catalog-skill-copy","top",941),"Header separator must clear the body");
+    const sx=pct("#catalog-skill-copy","left",1672),copyTop=pct("#catalog-skill-copy","top",941),sw=pct("#catalog-skill-copy","width",1672),copyHeight=pct("#catalog-skill-copy","height",941);
+    const trackSizes=[...rule("#catalog-skill-copy").matchAll(/calc\(([\d.]+) \* var\(--cu\)\)/g)].map(x=>Number(x[1]));
+    const [statsHeight,evolutionHeight,gap]=trackSizes,normalHeight=copyHeight-statsHeight-evolutionHeight-2*gap;
+    const summaryHeight=fitText(get("catalog-skill-summary").textContent,sx,copyTop,sw,normalHeight,font("#catalog-skill-summary"),lh("#catalog-skill-summary"),"left","summary",false,"#f0e3ca");
+    const descriptionTop=copyTop+summaryHeight+cu(".catalog-skill-normal","gap");
+    fitText(get("catalog-skill-description").textContent,sx,descriptionTop,sw,copyTop+normalHeight-descriptionTop,font("#catalog-skill-description"),lh("#catalog-skill-description"),"left","description",false,"#f0e3ca");
+    const statsSlotTop=copyTop+normalHeight+gap,statsOffset=Number(rule("#game-catalog #catalog-skill-stats").match(/top:calc\(([-\d.]+) \* var\(--cu\)\)/)[1]);
+    const statsTop=statsSlotTop+statsOffset,statsWidths=[(sw-16)*1.1/2.1,(sw-16)/2.1],statsRowHeight=(statsHeight-4)/2;
+    assert(descriptionTop+skillLayouts.at(-1).height+8<=statsTop,"Descriptions must leave room above the information group");
+    assert(statsTop+statsHeight+12<=706,"Information group must clear the painted divider");
+    ctx.strokeStyle="#b8945066";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(sx,statsTop-1);ctx.lineTo(sx+sw,statsTop-1);ctx.stroke();
     Object.entries(data("catalog-skill-stats")).forEach(([k,v],i)=>{
-      ctx.font='600 26px "Catalog Lora"';const termWidth=ctx.measureText(k).width;
-      fitText(k,sx+14,sy+2+i*rh,termWidth,rh,26,1,"left","stat-term");
-      fitText(v,sx+20+termWidth,sy+2+i*rh,sw-34-termWidth,rh,24,1,"right","stat-value");
-      if(i<3){ctx.strokeStyle="#7e6a49";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(sx+14,sy+2+(i+1)*rh);ctx.lineTo(sx+sw-14,sy+2+(i+1)*rh);ctx.stroke();}
+      const x=sx+(i%2)*(statsWidths[0]+16),y=statsTop+Math.floor(i/2)*(statsRowHeight+4),termHeight=font("#catalog-skill-stats dt")*lh("#catalog-skill-stats dt");
+      fitText(k,x,y,statsWidths[i%2],termHeight,font("#catalog-skill-stats dt"),lh("#catalog-skill-stats dt"),"left","stat-term",false,"#e2b96d",700);
+      fitText(v,x,y+termHeight+3,statsWidths[i%2],statsRowHeight-termHeight-3,font("#catalog-skill-stats dd"),lh("#catalog-skill-stats dd"),"left","stat-value",false,"#f0e1c1");
     });
-    const evolution=get("catalog-skill-evolution"),hasEvolution=!evolution.hidden;
-    const copyTop=941*.76,copyHeight=941*.14,copyWidth=1672*.226,font=hasEvolution?18:24,lineHeight=hasEvolution?1.15:1.25;
-    const descriptionHeight=fitText(get("catalog-skill-description").textContent,1672*.706,copyTop,copyWidth,copyHeight,font,lineHeight,"center","description",false);
-    if(hasEvolution){
-      const evolutionTop=copyTop+descriptionHeight+6,available=copyHeight-descriptionHeight-6;
-      const height=fitText(evolution.textContent,1672*.706,evolutionTop,copyWidth,available,font,lineHeight,"center","evolution",false,"#ffad52");
-      assert(evolutionTop+height<=941*.90+1,"Every evolution must stay above the inner bottom frame");
-    }
+    const evolution=get("catalog-skill-evolution"),evolutionTop=statsSlotTop+statsHeight+gap;
+    assert(evolutionTop>=706,"Evolution must start after the original painted divider");
+    if(!evolution.hidden)fitText(evolution.textContent,sx,evolutionTop+10,sw,evolutionHeight-10,font("#game-catalog #catalog-skill-evolution"),lh("#game-catalog #catalog-skill-evolution"),"left","evolution",false,"#ffad52",700);
+    assert(evolutionTop+evolutionHeight<855,"Footer must clear the original bottom frame");
     paintPager("skills");
   }
   view("skills");get("catalog-skill-filters").children[0].dispatch("click");
@@ -402,15 +437,21 @@ async function main(){
   assert(!/#game-catalog\[data-view="skills"\] #catalog-(?:back|tab-)/.test(css),"All tabs must share header geometry");
   assert(css.includes(".catalog-page-count { display:grid;place-items:center"));
   assert(css.includes(".catalog-page-arrow:disabled")&&css.includes("cursor:var(--cursor-point)"));
-  assert(/id="catalog-skill-copy">\s*<p id="catalog-skill-description"><\/p>\s*<p id="catalog-skill-evolution" hidden><\/p>\s*<\/div>/.test(html),"Descriptions must share normal flow in one block");
+  const copyMarkup=html.slice(html.indexOf('id="catalog-skill-copy"'),html.indexOf('id="catalog-skills-pagination"'));
+  assert(copyMarkup.indexOf('id="catalog-skill-summary"')<copyMarkup.indexOf('id="catalog-skill-description"'));
+  assert(copyMarkup.indexOf('id="catalog-skill-description"')<copyMarkup.indexOf('id="catalog-skill-stats"'));
+  assert(copyMarkup.indexOf('id="catalog-skill-stats"')<copyMarkup.indexOf('id="catalog-skill-evolution"'),"Read normal skill, metrics, then upgrade");
+  assert(!css.includes('#catalog-skill-copy[data-has-evolution="true"]'),"An upgrade must never shrink the normal description");
+  assert(!css.includes('background:url("assets/catalog/items/slot.png")'),"No stretched rectangular frame behind the square skill art");
   assert(!css.includes('#catalog-skill-description { position:absolute'),"Paragraphs must not overlap by absolute positioning");
-  for(const selector of ["#catalog-skill-art"]){
-    const rule=css.slice(css.indexOf(selector),css.indexOf("}",css.indexOf(selector)));
+  for(const selector of [".catalog-skill-picture"]){
+    const at=css.indexOf("\n"+selector+" {");assert(at>=0);
+    const rule=css.slice(at,css.indexOf("}",at));
     assert(rule.includes("object-fit:contain"),"Full illustration must remain visible: "+selector);
   }
   assert(/\.catalog-skill-cover \{[^}]*z-index:2;inset:0;[^}]*width:100%;height:100%;/.test(css),"Cover must match base bounds above picture");
   assert(/\.catalog-skill-picture \{[^}]*inset:0;[^}]*width:100%;height:100%;/.test(css),"Picture must match the base bounds");
-  assert(css.includes(".catalog-skill-button::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline)"),"All painted layers must share the corner cutout");
+  assert(css.includes(".catalog-skill-button::before,#catalog-skill-portrait::before,.catalog-skill-picture,.catalog-skill-cover { clip-path:var(--skill-outline)"),"Gallery and portrait painted layers must share the corner cutout");
   const slotRule=css.slice(css.indexOf("#game-catalog .catalog-skill-button {"),css.indexOf("}",css.indexOf("#game-catalog .catalog-skill-button {")));
   assert(slotRule.includes("background:transparent")&&slotRule.includes("overflow:visible"),"Parent must cast an unclipped glow from child alpha, not an opaque square");
   assert(/\.catalog-skill-nameplate \{[^}]*z-index:3;left:50%;bottom:9.7859%;width:84%;height:auto;transform:translateX\(-50%\)/.test(css),"Card must be centered near bottom as independent layer, without stretching");

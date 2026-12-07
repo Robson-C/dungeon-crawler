@@ -1,0 +1,9 @@
+{
+  "result": "passed",
+  "originChecks": 3000,
+  "actualHeroTitles": 30,
+  "skillChecks": 54,
+  "cases": "Completed-only profile writes, one reward per actual death, locked/live selection guards, all origins × 30 titles, hero snapshots, equipment/levels/regeneration/floors, every damaging skill and weapon component, incoming damage preserved, title replacement and reload",
+  "limitation": "Backend simulation; the title grid and tooltip are covered separately by titulos-visuais.cjs"
+}
+

@@ -4,6 +4,8 @@ const {setup,itemName}=require("./harness.cjs");
 const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath)]}));
 const root=path.resolve(__dirname,"..");
 const production=JSON.parse(fs.readFileSync(path.join(root,"weapon-art-production.json"),"utf8"));
+const standard=JSON.parse(fs.readFileSync(path.join(root,"item-art-standard.json"),"utf8"));
+const definitions=[...production.weapons,...standard.weapons.filter(w=>!production.weapons.some(p=>p.id===w.id)).map(w=>({...w,spriteSha256:w.runtimeSha256}))];
 const near=(a,b)=>assert(Math.abs(a-b)<1e-8,`${a} != ${b}`);
 async function main(){
   const {run,elements,inventory,bag,weaponSlot,equipment,drag,calls,raster,loaded,races,classes}=await setup();
@@ -16,15 +18,15 @@ async function main(){
   let poses=0,grips=0,lootCases=0,transfers=0;
   const evidence=cp.execFileSync('git',['rev-parse','--git-path','codex-evidence/dez-armas-20261130'],{encoding:'utf8'}).trim();
   fs.mkdirSync(evidence,{recursive:true});
-  const overview=raster.createCanvas(1500,560),board=overview.getContext('2d');
-  board.fillStyle='#172326';board.fillRect(0,0,1500,560);board.fillStyle='#f3d79e';board.font='bold 28px Georgia';
-  board.textAlign='center';board.fillText('CHAOS CRAWL — 10 NOVAS ARMAS NO RENDERER DO JOGO',750,37);
-  const atlas=raster.createCanvas(1440,1600),atlasInk=atlas.getContext('2d');
-  atlasInk.fillStyle='#1b292c';atlasInk.fillRect(0,0,1440,1600);
+  const overview=raster.createCanvas(1500,60+Math.ceil(definitions.length/5)*250),board=overview.getContext('2d');
+  board.fillStyle='#172326';board.fillRect(0,0,overview.width,overview.height);board.fillStyle='#f3d79e';board.font='bold 28px Georgia';
+  board.textAlign='center';board.fillText('CHAOS CRAWL — ARMAS REGISTRADAS NO RENDERER DO JOGO',750,37);
+  const atlas=raster.createCanvas(1440,definitions.length*160),atlasInk=atlas.getContext('2d');
+  atlasInk.fillStyle='#1b292c';atlasInk.fillRect(0,0,atlas.width,atlas.height);
   const states=[{moving:false,stride:0,blade:null},...[0,3.5,7,10.5].map(stride=>({moving:true,stride,blade:null})),
     ...[.1,.5,.9].map(sweep=>({moving:false,stride:0,blade:{phase:.5,sweep}}))];
   const angleFor=direction=>Math.atan2(Math.sin(direction*Math.PI/4),Math.cos(direction*Math.PI/4));
-  for(const [index,definition]of production.weapons.entries()){
+  for(const [index,definition]of definitions.entries()){
     const item=weapons.find(item=>item.id===definition.id);assert(item);assert.equal(item.name,definition.name);
     assert.equal(item.icon,item.weaponSprite);assert.deepEqual(Array.from(item.weaponGrip),definition.weaponGrip);
     assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,item.icon))).digest('hex'),definition.spriteSha256);
@@ -49,7 +51,8 @@ async function main(){
       assert.equal(result.extras.length,rarity===0?1:rarity===.6?2:3);lootCases++;
     }
     // Actual drag/equip and category rejection retain this generated instance and its stats.
-    run(`inventoryView.reset();globalThis.newWeapon=createItemInstance({...gameItems['${item.id}'],
+    const itemKey=Object.keys(run('gameItems')).find(key=>run('gameItems')[key].id===item.id);
+    run(`inventoryView.reset();globalThis.newWeapon=createItemInstance({...gameItems[${JSON.stringify(itemKey)}],
       level:15,rarity:'rare',damage:{min:3,max:11},extras:[{stat:'strength',value:2}]},()=>.99);
       inventoryView.addItem(newWeapon);floor.chests=[];floor.enemies=[];floor.drops=[];`);
     inventory.show();drag(bag[0],equipment.find(slot=>slot.dataset.equipment==='head'));
@@ -98,7 +101,7 @@ async function main(){
   for(const item of catalog){assert(fs.existsSync(path.join(root,'assets/catalog/items/tile-'+item.id+'.png')));assert(fs.existsSync(path.join(root,'assets/catalog/items/detail-'+item.id+'.webp')));}
   fs.writeFileSync(path.join(evidence,'armas-no-jogo.png'),overview.toBuffer('image/png'));
   fs.writeFileSync(path.join(evidence,'golpes-oito-direcoes.png'),atlas.toBuffer('image/png'));
-  const result={result:'passed',items:catalog.length,weapons:weapons.length,newWeapons:10,poses,grips,lootCases,transfers,
+  const result={result:'passed',items:catalog.length,weapons:weapons.length,newWeapons:10,registeredArtCases:definitions.length,approvedRevisions:standard.weapons.length,poses,grips,lootCases,transfers,
     legacyWeaponRegistrations:old.length,preview:path.resolve(evidence,'armas-no-jogo.png'),
     limitation:'Real Canvas renderer, simulated DOM/events; native browser not verified.'};
   fs.writeFileSync(path.join(evidence,'resultado.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));

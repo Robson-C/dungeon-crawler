@@ -1138,3 +1138,9 @@ html.holding-item, html.holding-item * { cursor: var(--cursor-closed) !important
   right: 0;
   background-position: 0% 100%;
 }
+
+/* Ghost B: selection uses the atlas directly; world/HUD/inventory/decoy use
+   the ghost renderer opacity. Do not attenuate the atlas itself a second time. */
+#preview[data-appearance^="ghost-"] {
+  opacity: .7;
+}

@@ -1,0 +1,150 @@
+{
+  "result": "passed",
+  "items": 75,
+  "appliedWeapons": 7,
+  "unchangedWeaponModels": 18,
+  "unchangedEquipmentModels": 50,
+  "changedActiveArtFiles": 28,
+  "unchangedStatsNamesIds": true,
+  "rendererAndCombatUnchanged": true,
+  "weaponGrips": [
+    {
+      "id": "short-sword",
+      "gripMaster": [
+        176,
+        323
+      ],
+      "weaponGrip": [
+        41.2,
+        80.275
+      ]
+    },
+    {
+      "id": "florete",
+      "gripMaster": [
+        176,
+        321
+      ],
+      "weaponGrip": [
+        41.2,
+        80.257
+      ]
+    },
+    {
+      "id": "machado-de-batalha",
+      "gripMaster": [
+        200,
+        324
+      ],
+      "weaponGrip": [
+        47.4,
+        81.032
+      ]
+    },
+    {
+      "id": "ancora-partida",
+      "gripMaster": [
+        360,
+        333
+      ],
+      "weaponGrip": [
+        88.733,
+        82.859
+      ]
+    },
+    {
+      "id": "espada-montante",
+      "gripMaster": [
+        180,
+        319
+      ],
+      "weaponGrip": [
+        42.233,
+        79.371
+      ]
+    },
+    {
+      "id": "martelo-de-guerra",
+      "gripMaster": [
+        176,
+        295
+      ],
+      "weaponGrip": [
+        41.2,
+        73.19
+      ]
+    },
+    {
+      "id": "alabarda",
+      "gripMaster": [
+        130,
+        308
+      ],
+      "weaponGrip": [
+        29.317,
+        76.906
+      ]
+    }
+  ],
+  "runtimeCanvas": [
+    256,
+    160
+  ],
+  "nativeBrowser": false,
+  "detailMaxSize": [
+    600,
+    420
+  ],
+  "actualDetailSizes": [
+    {
+      "id": "short-sword",
+      "size": [
+        576,
+        148
+      ]
+    },
+    {
+      "id": "florete",
+      "size": [
+        576,
+        137
+      ]
+    },
+    {
+      "id": "machado-de-batalha",
+      "size": [
+        576,
+        306
+      ]
+    },
+    {
+      "id": "ancora-partida",
+      "size": [
+        576,
+        290
+      ]
+    },
+    {
+      "id": "espada-montante",
+      "size": [
+        576,
+        143
+      ]
+    },
+    {
+      "id": "martelo-de-guerra",
+      "size": [
+        576,
+        263
+      ]
+    },
+    {
+      "id": "alabarda",
+      "size": [
+        576,
+        159
+      ]
+    }
+  ],
+  "tightAlphaCrop": true
+}

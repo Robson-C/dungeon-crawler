@@ -92,27 +92,65 @@ const enemyBaseAttributes = {
   beetle: { strength: 24, stamina: 5, willpower: 1, power: 1, armor: 6, fireResistance: 0, iceResistance: 25,
     poisonResistance: 0, lightningResistance: 25 },
   armor: { strength: 30, stamina: 7, willpower: 2, power: 3, armor: 7, fireResistance: 25, iceResistance: 25,
-    poisonResistance: 0, lightningResistance: 50 }
+    poisonResistance: 0, lightningResistance: 50 },
+  "skeleton-skull": { strength: 29, stamina: 5, willpower: 3, power: 4, armor: 6, fireResistance: 0, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "skeleton-worn-armor": { strength: 31, stamina: 6, willpower: 3, power: 4, armor: 10, fireResistance: 0, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "skeleton-full-armor": { strength: 34, stamina: 7, willpower: 4, power: 5, armor: 15, fireResistance: 0, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "slime-blue": { strength: 18, stamina: 6, willpower: 1, power: 2, armor: 1, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 25, lightningResistance: -15 },
+  "slime-fire": { strength: 23, stamina: 7, willpower: 2, power: 5, armor: 2, fireResistance: 60, iceResistance: -20,
+    poisonResistance: 25, lightningResistance: 0 },
+  "slime-ice": { strength: 22, stamina: 8, willpower: 2, power: 5, armor: 3, fireResistance: -20, iceResistance: 60,
+    poisonResistance: 25, lightningResistance: 0 },
+  "slime-lightning": { strength: 25, stamina: 6, willpower: 3, power: 6, armor: 2, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 25, lightningResistance: 60 },
+  "scorpion": { strength: 28, stamina: 4, willpower: 2, power: 4, armor: 5, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: 0 },
+  "ghost": { strength: 22, stamina: 4, willpower: 5, power: 5, armor: 1, fireResistance: -15, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "ghost-sword": { strength: 29, stamina: 5, willpower: 5, power: 5, armor: 4, fireResistance: -15, iceResistance: 25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "ghost-knight": { strength: 35, stamina: 8, willpower: 5, power: 8, armor: 10, fireResistance: 25, iceResistance: -15,
+    poisonResistance: 50, lightningResistance: 25 },
+  "golem-clay": { strength: 24, stamina: 8, willpower: 1, power: 2, armor: 8, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: -15 },
+  "golem-rock": { strength: 29, stamina: 11, willpower: 1, power: 3, armor: 13, fireResistance: 25, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: 0 },
+  "golem-magma": { strength: 32, stamina: 10, willpower: 2, power: 7, armor: 11, fireResistance: 60, iceResistance: -25,
+    poisonResistance: 50, lightningResistance: 0 },
+  "golem-iron": { strength: 34, stamina: 10, willpower: 2, power: 5, armor: 18, fireResistance: 25, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: -20 },
+  "gargoyle": { strength: 31, stamina: 6, willpower: 3, power: 5, armor: 10, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: 0 },
+  "mushroom": { strength: 17, stamina: 4, willpower: 2, power: 3, armor: 1, fireResistance: -25, iceResistance: 0,
+    poisonResistance: 30, lightningResistance: 0 },
+  "carnivorous-plant": { strength: 23, stamina: 6, willpower: 2, power: 4, armor: 2, fireResistance: -25, iceResistance: 0,
+    poisonResistance: 50, lightningResistance: 0 },
+  "ent": { strength: 26, stamina: 10, willpower: 3, power: 5, armor: 6, fireResistance: -25, iceResistance: 15,
+    poisonResistance: 25, lightningResistance: 0 }
 };
 const enemyGrowthStats = ["strength", "stamina", "willpower", "power", "armor"];
+// Percent of the type's level-one base per additional floor, never compounded.
+const enemyGrowthPercent = Object.freeze({ strength: 12, stamina: 6, willpower: 6, power: 12, armor: 2 });
 
-// Missing profiles are explicitly provisional. Keep all five existing profiles exact.
+// A new available type must have a reviewed profile; never silently spawn at 1.
 const provisionalEnemyTypes = Object.freeze(availableEnemyTypes.filter(type=>!enemyBaseAttributes[type]));
-for (const type of provisionalEnemyTypes) {
-  enemyBaseAttributes[type] = { strength:1, stamina:1, willpower:1, power:1, armor:1,
-    fireResistance:1, iceResistance:1, poisonResistance:1, lightningResistance:1 };
-}
+if (provisionalEnemyTypes.length) throw new Error(`Tipos de inimigos sem perfil: ${provisionalEnemyTypes.join(", ")}`);
 
-// Type attributes are the only base numbers. Future variants supply additive
-// attribute bonuses here, then inherit the same level growth and resource rules.
+// Derive each level directly from its base. Apply optional encounter bonuses
+// afterward, without mutating the profile or scaling a bonus a second time.
 function enemyStatsAtLevel(type, level = 1, attributeBonuses = {}) {
   const base = enemyBaseAttributes[type];
   if (!base) throw new Error(`Tipo de inimigo sem atributos disponíveis: ${type}`);
-  const enemyLevel = Math.max(1, Math.floor(level));
+  const enemyLevel = Number.isFinite(level) ? Math.max(1, Math.floor(level)) : 1;
   const attributes = { ...base, level: enemyLevel };
   for (const stat of enemyGrowthStats) {
-    const growth = stat === "stamina" ? Math.floor(enemyLevel / 2) : enemyLevel - 1;
-    attributes[stat] = base[stat] + growth + (attributeBonuses[stat] || 0);
+    // Integer percentage arithmetic avoids floating-point loss at whole points.
+    const scaled = Math.floor(base[stat] * (100 + enemyGrowthPercent[stat] * (enemyLevel - 1)) / 100);
+    attributes[stat] = scaled + (attributeBonuses[stat] || 0);
   }
   return withFullResources(attributes);
 }
@@ -564,7 +602,6 @@ function move(player, dx, dy, seconds) {
 const menu = document.getElementById("menu");
 const characterCreate = document.getElementById("character-create");
 const game = document.getElementById("game");
-const instructions = document.getElementById("instructions");
 const levelUpDialog = document.getElementById("level-up");
 const levelUpPrompt = document.getElementById("level-up-prompt");
 const levelUpStats = ["strength", "stamina", "willpower", "power"];
@@ -681,6 +718,13 @@ const hudPortraitCrops = {
   "ghost-blacksmith": [46, 10, 82]
 };
 let hudPortraitAppearance = null;
+canvas.addEventListener("contextrestored", () => {
+  gameplayArt.invalidateTerrain();
+  hudPortraitAppearance = null;
+});
+for (const surface of [hudPortraitCanvas, hudPortraitSource]) {
+  surface.addEventListener("contextrestored", () => { hudPortraitAppearance = null; });
+}
 const minimapCanvas = document.getElementById("minimap-canvas");
 const minimapCtx = minimapCanvas.getContext("2d");
 const gameFeedback = document.getElementById("game-feedback");
@@ -2534,6 +2578,17 @@ function frame(timestamp) {
   updateCamera();
   drawMinimap();
   const { left, top } = camera;
+  // Erase the previous frame even if an offscreen terrain buffer is unavailable.
+  ctx.resetTransform();
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = "source-over";
+  ctx.filter = "none";
+  ctx.shadowBlur = 0;
+  ctx.shadowOffsetX = 0;
+  ctx.shadowOffsetY = 0;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = "#131b1d";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
   ctx.setTransform(pixelsPerUnit, 0, 0, pixelsPerUnit, -left * pixelsPerUnit, -top * pixelsPerUnit);
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = "high";
@@ -2913,5 +2968,5 @@ document.getElementById("back-character").addEventListener("click", showMenu);
 document.getElementById("start").addEventListener("click", startRun);
 reset.addEventListener("click", startRun);
 document.getElementById("back-menu").addEventListener("click", showMenu);
-document.getElementById("help").addEventListener("click", () => instructions.showModal());
+document.getElementById("help").addEventListener("click", () => instructionsView.open());
 updateCharacter();

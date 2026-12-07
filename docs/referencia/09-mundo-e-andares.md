@@ -8,7 +8,7 @@ Fontes e símbolos desta página foram lidos; a execução de testes é discrimi
 
 ## Escala e representação
 
-Mundo 896×896 coordenadas internas, célula 16, grade 56×56. Jogador usa posição em unidades, raio 5 e velocidade 72 unidades/s. Câmera/escala visual não alteram esses valores. Posição do ator representa apoio/pés; efeitos podem usar origem de corpo deslocada. Distância 18 da aproximação de ataque não é tile 16 nem toda a varredura da espada.
+O mapa mede56×56unidades. Uma unidade corresponde a uma célula, ou16coordenadas internas; o mundo mantém896×896coordenadas internas. Textos de distância, raio e velocidade usam unidades do mapa; conversão=valorInterno/16, com vírgula decimal e frações preservadas. Exemplos:80→5unidades,120→7,5unidades e80/s→5unidades/s. Jogador: raio0,3125unidade (5internas), velocidade4,5unidades/s (72internas/s). Aproximação do ataque:1,125unidade (18internas), sem representar toda a varredura da espada. Câmera/zoom não mudam essa escala. A posição do ator representa apoio/pés; efeitos podem usar origem de corpo deslocada. A mudança de apresentação não altera coordenadas, colisões ou distâncias reais.
 
 ## Geração e seed
 

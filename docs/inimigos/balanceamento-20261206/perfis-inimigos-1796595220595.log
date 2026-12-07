@@ -1,0 +1,142 @@
+{
+  "result": "passed",
+  "profiles": {
+    "rat": {
+      "health": 30,
+      "armor": 1,
+      "strength": 23,
+      "fireResistance": 0,
+      "iceResistance": 0,
+      "poisonResistance": 25,
+      "lightningResistance": 0,
+      "firstFloor": 1,
+      "duelLevel": 3
+    },
+    "beetle": {
+      "health": 50,
+      "armor": 6,
+      "strength": 24,
+      "fireResistance": 0,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 25,
+      "firstFloor": 4,
+      "duelLevel": 5
+    },
+    "armor": {
+      "health": 70,
+      "armor": 7,
+      "strength": 30,
+      "fireResistance": 25,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 50,
+      "firstFloor": 24,
+      "duelLevel": 7
+    }
+  },
+  "duels": [
+    {
+      "type": "rat",
+      "weaponDamage": 1,
+      "hits": 3,
+      "damagePerEnemyHit": 20.48780487804878,
+      "level": 3,
+      "maxHealth": 30,
+      "received": 1,
+      "playerHealth": 979.5121951219512,
+      "seconds": 1.525
+    },
+    {
+      "type": "rat",
+      "weaponDamage": 3,
+      "hits": 3,
+      "damagePerEnemyHit": 20.48780487804878,
+      "level": 3,
+      "maxHealth": 30,
+      "received": 1,
+      "playerHealth": 979.5121951219512,
+      "seconds": 1.525
+    },
+    {
+      "type": "rat",
+      "weaponDamage": 5,
+      "hits": 2,
+      "damagePerEnemyHit": 20.48780487804878,
+      "level": 3,
+      "maxHealth": 30,
+      "received": 1,
+      "playerHealth": 979.5121951219512,
+      "seconds": 0.825
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 1,
+      "hits": 7,
+      "damagePerEnemyHit": 25.609756097560975,
+      "level": 5,
+      "maxHealth": 60,
+      "received": 4,
+      "playerHealth": 897.560975609756,
+      "seconds": 4.325
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 3,
+      "hits": 6,
+      "damagePerEnemyHit": 25.609756097560975,
+      "level": 5,
+      "maxHealth": 60,
+      "received": 3,
+      "playerHealth": 923.170731707317,
+      "seconds": 3.625
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 5,
+      "hits": 5,
+      "damagePerEnemyHit": 25.609756097560975,
+      "level": 5,
+      "maxHealth": 60,
+      "received": 3,
+      "playerHealth": 923.170731707317,
+      "seconds": 2.925
+    },
+    {
+      "type": "armor",
+      "weaponDamage": 1,
+      "hits": 12,
+      "damagePerEnemyHit": 37.31707317073171,
+      "level": 7,
+      "maxHealth": 90,
+      "received": 7,
+      "playerHealth": 738.7804878048777,
+      "seconds": 7.825
+    },
+    {
+      "type": "armor",
+      "weaponDamage": 3,
+      "hits": 10,
+      "damagePerEnemyHit": 37.31707317073171,
+      "level": 7,
+      "maxHealth": 90,
+      "received": 6,
+      "playerHealth": 776.0975609756094,
+      "seconds": 6.425
+    },
+    {
+      "type": "armor",
+      "weaponDamage": 5,
+      "hits": 9,
+      "damagePerEnemyHit": 37.31707317073171,
+      "level": 7,
+      "maxHealth": 90,
+      "received": 5,
+      "playerHealth": 813.4146341463412,
+      "seconds": 5.725
+    }
+  ],
+  "originChecks": 48,
+  "cases": "Level-scaled rat/beetle/armor at first eligible floors, nine actual sword duels with isolated player survival and live monster regeneration, hit counts, fractional received damage, all starting origins, XP, proportional bars and preserved resistances/ranges/cadence",
+  "limitation": "Local DOM/events and actual combat loop; no native browser interaction verification"
+}

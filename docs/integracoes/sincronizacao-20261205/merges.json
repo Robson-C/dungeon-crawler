@@ -1,0 +1,20 @@
+{
+  "task": "P-SINCRONIZACAO-20261205",
+  "files": {
+    "game.js": {
+      "before": "37616f31d1b465203be663d88cea69628e7be01f59259d9ea91a9f11fbdeed37",
+      "after": "f84a17a4d7c90d677def143e65c5b42c1e6d15f313f9e6bcf8bfba19c1dcec05",
+      "reason": "Instruções ligadas e recuperação Canvas preservada"
+    },
+    "index.html": {
+      "before": "e32126b1abc79dd6def139ab70e2cf06fde5fb5ce66cb77ecd6c648bb6f5be9c",
+      "after": "d48c304670496fb7d29f5901cb3227181b55847c3d35fb0cdabfdadbbd161ffe",
+      "reason": "Instruções, catálogo e 29 perfis de personagem combinados"
+    },
+    "gameplay-art.js": {
+      "before": "7d53bc0f96f9ca443bdf439e85c3a68c0446774ad3af6ce612e61f1c46b7f621",
+      "after": "658dd42323de627e52e7d091ef08c09a99c784c0fc388b8c8c234e07233396a6",
+      "reason": "29 perfis próprios já concluídos na Principal, preservados por hash pré-integração e 7200 poses de 100 corpos"
+    }
+  }
+}

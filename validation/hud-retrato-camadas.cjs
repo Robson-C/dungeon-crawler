@@ -65,16 +65,21 @@ async function main() {
 
   // A delayed character image must recover, even after switching back to a
   // previously cached character while the new image is still unavailable.
-  const delayed = run("gameplayArt.prepareCharacter('goblin','elementalist')");
-  const image = delayed.surface;delayed.surface=null;
+  // Block all instances of this asset, including private class-module images.
+  // prepareCharacter's cached Image no longer owns every renderer's Image.
+  run(`const hudDelayedAsset=additionalCharacterProfiles['ghost-guardian']?.sheet || 'assets/characters/ghost-guardian.webp';
+    const hudOriginalComplete=Object.getOwnPropertyDescriptor(Image.prototype,'complete');
+    let hudAssetPending=true;
+    Object.defineProperty(Image.prototype,'complete',{configurable:true,get(){return this.assetPath===hudDelayedAsset&&hudAssetPending?false:hudOriginalComplete.get.call(this);}});`);
   const original = snapshot();
-  choose("goblin","elementalist");
+  choose("ghost","guardian");
   assert.equal(run("hudPortraitAppearance"),null);
   choose("human","adventurer");
   assert.deepEqual(snapshot(),original,"Returning to the cached character restores its face after a failed load");
-  choose("goblin","elementalist");delayed.surface=image;
+  choose("ghost","guardian");run("hudAssetPending=false");
   run("drawHudPortrait()");
-  assert.equal(run("hudPortraitAppearance"),"goblin-elementalist");
+  assert.equal(run("hudPortraitAppearance"),"ghost-guardian");
+  run("Object.defineProperty(Image.prototype,'complete',hudOriginalComplete)");
 
   const art=loaded.get("assets/hud-approved.png");
   const board=raster.createCanvas(classes.length*220,races.length*214),ink=board.getContext("2d");
@@ -91,7 +96,9 @@ async function main() {
     assert.equal(run("hudPortraitAppearance"),`${visual.race}-${visual.characterClass}`);
     assert(elements.get("hud-player-portrait").getAttribute("aria-label").includes("Raça"));
     const painted = calls.slice(before).filter(call => call.src.includes("characters/") || call.src.includes("human-"));
-    assert(painted.some(call=>call.src.includes(`${visual.race}-${visual.characterClass}.webp`)));
+    const appearance=`${visual.race}-${visual.characterClass}`;
+    const registeredSheet=run(`additionalCharacterProfiles[${JSON.stringify(appearance)}]?.sheet`);
+    assert(painted.some(call=>registeredSheet ? call.src===registeredSheet : call.src.includes(`${appearance}.webp`)),`${appearance} draws its registered or legacy portrait sheet`);
     assert(!painted.some(call=>call.src.includes("assets/items/")),"A face portrait has no drawn weapon");
     const pixels=snapshot();hashes.add(require("node:crypto").createHash("sha256").update(pixels).digest("hex"));
     const drawCount=calls.length;run("drawHudPortrait();drawHudPortrait()");
@@ -112,7 +119,8 @@ async function main() {
     index++;
   }
   run("Math.random=hudOriginalRandom");
-  assert.equal(hashes.size,52,"52 visual origins: ten human classes plus six legacy races with seven looks");
+  // Integration gives every one of the 100 race/class origins its own portrait.
+  assert.equal(hashes.size,100,"Ten races x ten classes have independent portraits");
 
   // The layer correction must preserve a non-modal inventory and its controls.
   inventory.showModal = () => { throw Error("The inventory must stay non-modal"); };

@@ -1,0 +1,27 @@
+{
+  "task": "P-INTEGRACAO-FRENTE2-20261206",
+  "direction": "Frente2 -> Principal only",
+  "sourceFiles": 5340,
+  "importedSharedHashes": {
+    "gameplay-art.js": {
+      "principal": "cf57b25337c3d3558f0e168f56222b30e6b7aabbe6300f653ff1ed1c5e656487",
+      "source": "a3d8b10af8971566be7bdb63da9b0aa1c044a8eb880c60c06171a34b6e9955f4"
+    },
+    "index.html": {
+      "principal": "05b49a2532544f4c19e21d1c71e6c50c64e921cd8090f47d1d99d092cc2d35de",
+      "source": "e9a2b72b5944e53307b943d7a9fce0d83ac380bd9ad0422214016ce221041e0f"
+    },
+    "style.css": {
+      "principal": "3011a446e7ffaecc498fdd52a61c82f9611468ecbb9d3ed603d22c2cfa6717e5",
+      "source": "3011a446e7ffaecc498fdd52a61c82f9611468ecbb9d3ed603d22c2cfa6717e5"
+    },
+    "validation/hud-retrato-camadas.cjs": {
+      "principal": "842dddbb2818823d16c34a6ce97025a46207ceae3075c9a9fad18afa69b12fcd",
+      "source": "089c65ae9e8f3b3a7d1efe9c8f61b3d0e5e68d1e34e19b2c050445a32aef9f5b"
+    }
+  },
+  "commonSyncBaseUnchanged": true,
+  "partialGoblinRuntimeActive": false,
+  "published": false,
+  "reverseSync": false
+}

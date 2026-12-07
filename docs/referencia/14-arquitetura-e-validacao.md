@@ -1,3 +1,5 @@
+> **P-INTEGRACAO-GOBLIN-MONITOR-20261206 — CONCLUÍDA LOCALMENTE:** Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e monitor opcional F8. Auditoria encontrou somente essas duas entregas; demais arquivos são documentação, ferramentas, testes e evidências correspondentes. Humano/Dragão, demais origens,25armas e balanceamento dos24inimigos preservados. Passaram 11 verificações:23.616desenhos com25armas,21.600poses de referência composta (91origens desta Principal+9da origem),63fontes/477células,1.406arquivos protegidos/326imports exatos/246scripts, monitor determinístico/on-off e seis regressões de HUD/inventário/Isca/Canvas/catálogo/curva. Canvas/DOM e pranchas; sem playtest nativo nem benchmark real. Origem intacta; integração unilateral, sem sincronização reversa, commit ou publicação. [Relatório](../integracoes/goblin-monitor-20261206/README.md).
+
 # Arquitetura, execução e validação
 
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.
@@ -67,3 +69,7 @@ Os dois testes novos e41suítes de regressão rodaram localmente na versão exat
 - [AGENTS.md](../../AGENTS.md): escopo/Git.
 
 Testes relacionados (execuções da integração atual discriminadas no parecer): [origens-dez.cjs](../../validation/origens-dez.cjs), [integracao-frentes.cjs](../../validation/integracao-frentes.cjs), [segundo-plano.cjs](../../validation/segundo-plano.cjs). Ver [bateria vigente](../../validation/README.md). Leitura estática não comprova layout, fluidez ou equilíbrio.
+
+## Medidores opcionais — Frente2,06/12/2026
+
+performance-monitor.js/css instalados após os scripts do jogo; F8, coleta local eJSON manual. Sem alteração dos módulos de regras, relógio, arte, gameplay ou perfil. Tempos por função são inclusivos; FPS é cadência de chamadas, não apresentaçãoGPU; heapJS opcional não é RAMtotal. Roteiro, APIs, testes reais executados e limites em [docs/desempenho](../desempenho/README.md). Três verificações aprovadas (sintaxe, correção determinística e integração com estado idêntico em9quadros reais de código/DOMsimulado). Navegador interno indisponível; não chamar debenchmark ou medição de economia. Entrega pronta paraimportar seletivamente naPrincipal, sem publicação.

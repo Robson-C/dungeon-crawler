@@ -1,0 +1,6 @@
+{
+  "result": "passed",
+  "cases": "Scaled pointer/camera, exact arrival, wall detour, unreachable goal, live obstacles/replan, target approach, repeated hits/cancel/death, item landing/collection/full bag, inventory button and I shortcut, key repeat/modifier/level-up/death guards, legacy controls, floor/restart, accessible resource bars",
+  "limitation": "Real browser layout and pointer behavior remain unverified"
+}
+

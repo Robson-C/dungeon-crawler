@@ -1,5 +1,19 @@
 # Itens, equipamentos e geração de recompensas
 
+> **Frente 2 — 49 fontes concluídas, 05/12/2026:** [relatório](../arte-itens/reconstrucao-49-20261205/README.md). Pinturas maiores preservando identidade e estilo; 147 detalhes/cartões ativos atualizados, mantendo 75 sprites/definições e 26 itens anteriores. Catálogo/integridade/resolução passaram. As pendências históricas de 49 fontes abaixo estão encerradas somente nesta Frente 2; os 15 recortes anteriores do atlas conservam resolução nativa. Sem integração ou publicação.
+
+> **Frente2 — detalhes leves,05/12/2026:** [fontes e resultados](../arte-itens/resolucao-20261205/README.md):19detalhes/cartões recuperados sem redesenho(4armas+15equipamentos),26fontes melhores registradas no total,49itens comoriginalmaior ainda não localizado.75sprites/definições/7artesanteriores preservados. Novas mestras offline e detalhes WebPdeaté600px; nenhum carregamento delas na partida. Integração/publicação pendentes.
+
+
+> **Frente2,05/12/2026 — sete artes ativas:** espada curtav2e seis identidadesv3aprovadas/aplicadas em catálogo/inventário/chão/mão. Empunhaduras em items.js; fontes/saídas em item-art-standard.json e preparadores.18armas/50equipamentos e nomes/IDs/atributos/drop/renderer preservados. [Relatório](../arte-itens/aplicacao-20261205/README.md) e [auditoria dos demais ícones](../arte/AUDITORIA_ICONES_CATALOGO_20261205.md). Avisos anteriores de prévia pendente descrevem a fase antes desta aplicação. Integração/publicação pendentes.
+
+
+> **Frente2,05/12/2026 — identidade das armas:** estilo de pintura v2aprovado; [seis conceitosv3](../arte-itens/conceitos-v3/README.md) aguardam aprovação de identidade, sem alterar ativos/nomes/regras. Cristal, gumes em brasa, runas e minerais são aparência e não bônus fixos. Mantidos18desenhos, incluindo frigideira.
+
+
+> **Frente2,05/12/2026 — somente amostra de arte:** [padrão visual v2](../arte/PADRAO_ITENS.md) define referência equilibrada da primeira página, exceto espada curta, sete redesenhos seletivos e18armas preservadas. Amostras de espada curta/machado de batalha/florete em avaliação visual; nenhuma arte ou regra ativa alterada. Fontes, resolução, exportação e limitações documentadas; aplicação e integração dependem de aprovação futura.
+
+
 Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.
 
 Fontes e símbolos desta página foram lidos; a execução de testes é discriminada em [evidências e limites](REVISAO_FINAL.md). O preenchimento de 02/12 e a revisão/correção de baús de 03/12 são etapas anteriores; não tratar seus resultados como nova bateria executada nesta consolidação. A consolidação anterior está identificada em `codex-evidence/consolidacao-documentacao-20261203`; a integração atual das Frentes 2 e 3 e seus testes ficam em `codex-evidence/integracao-frentes-20261203`, no Git privado. O parecer separa as execuções de cada etapa.

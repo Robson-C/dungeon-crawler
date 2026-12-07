@@ -1,5 +1,8 @@
 # Dez novas armas — catálogo com 75 itens
 
+> **Revisão ativa na Frente2,05/12/2026:** seis armas deste lote e a espada inicial foram substituídas por artes aprovadas, registradas em item-art-standard.json. [Aplicação e testes](../arte-itens/aplicacao-20261205/README.md). Os dez modelos/origens/fontes anteriores continuam documentados abaixo como histórico; o preparador legado delega as seis revisadas ao padrão e seus detalhes saem da mestra1024×640, não do sprite256. Peixe/cenoura/pá/frigideira permanecem iguais. Sem integração/publicação nesta etapa.
+
+
 Prévia aprovada pelo usuário e escopo de aplicação confirmado em 30/11/2026. A entrega acrescenta dez armas às quinze existentes: **25 armas e 50 equipamentos**, total de **75 itens**. Os outros 25 itens até a meta de 100 e o conjunto de mergulhador ficam fora desta etapa.
 
 | ID | Nome |

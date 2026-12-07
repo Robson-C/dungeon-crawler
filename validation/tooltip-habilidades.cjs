@@ -7,11 +7,15 @@ async function main(){
   inventory.close();
   const popup=elements.get("ability-tooltip"),slot=elements.get("ability-slots").children[0];
   const text=name=>elements.get("ability-tooltip-"+name).textContent;
+  assert.equal(run("mapDistanceUnitSize"),run("tileSize"),"Display conversion must match the actual map cell");
+  assert.equal(run("columns"),56);assert.equal(run("rows"),56);
+  for(const [distance,expected]of [[0,"0"],[16,"1"],[80,"5"],[120,"7,5"],[50,"3,125"],[90,"5,625"],[22,"1,375"],[30,"1,875"],[84.5,"5,28125"]])
+    assert.equal(run(`formatMapDistance(${distance})`),expected,"Exact map distance, never attribute rounding");
   popup.bounds={width:308,height:315};
   slot.bounds={left:480,right:538,top:640,bottom:698,width:58,height:58};
   const snapshot=()=>run("JSON.stringify({player,state:abilities.inspect()})");
   const expected={double:["17 × 2","Dano · 2 cortes"],hook:["17","Dano"],circle:["26","Dano"],
-    iron:["4","Redução física"],fire:["26","Dano"],poison:["5","Dano por PC"],
+    iron:["4","Redução física"],fire:["26","Dano"],poison:["5","Dano por pulso"],
     ice:["17","Dano ao quebrar gelo"],chain:["35 → 26 → 17 → 8","Dano por salto"],snowball:["17 → 53","Dano de gelo"],aura:["3","Dano por pulso"],weakness:["17","Dano único"],rage:["+4","Força extra"],mind:["4 s","Duração"],
     decoy:["2 golpes","Resistência da isca"],heal:["17","Cura"]};
   const cards=[];
@@ -23,6 +27,13 @@ async function main(){
     assert.equal(text("name"),skill.name);assert.equal(text("cost"),String(skill.cost));
     assert.equal(text("cooldown"),Math.floor(run(`abilityCooldown(player,abilityCatalog.find(s=>s.id==='${skill.id}'))`))+" s");assert.equal(text("key"),"1");
     assert.equal(text("power"),expected[skill.id][0]);assert.equal(text("power-label"),expected[skill.id][1]);
+    if(skill.id==="snowball")assert.equal(text("note"),"Cresce até 5 unidades. Alcance 7,5 unidades; atinge o primeiro inimigo.");
+    if(skill.id==="aura"){
+      assert(text("note").includes("Raio 1,375 unidade"));
+      run("player.power=50;abilities.refresh()");assert(text("note").includes("Raio 1,875 unidade"));
+      run("player.power=17.8;abilities.refresh()");
+    }
+    assert(!/\bPC\b|\/PC/.test([text("description"),text("power-label"),text("note")].join(" ")),"Tooltip uses pulso, not the old combat-period abbreviation");
     assert.equal(elements.get("ability-tooltip-icon").src,`assets/abilities/${skill.id}.webp`);
     assert(!text("description").includes("%")&&!text("description").includes("Clique"),"Descriptions stay short and describe the effect");
     assert.equal(snapshot(),before,"Inspecting a skill cannot mutate game state or resources");

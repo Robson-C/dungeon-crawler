@@ -1,0 +1,704 @@
+{
+  "version": 3,
+  "date": "2026-12-05",
+  "provider": "built-in image_gen",
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "scope": "Approved artwork production record; selected masters applied locally through item-art-standard.json",
+  "style": "v2-approved",
+  "identities": "approved",
+  "cosmeticOnly": true,
+  "activeGameModified": true,
+  "preservedModels": 18,
+  "unchangedSample": "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+  "concepts": [
+    {
+      "id": "florete",
+      "conceptName": "Florete de cristal",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: An elegant slim rapier with a PALE BLUE CRYSTAL BLADE. Keep the compact brown wrapped grip, sober steel cup and single curved knuckle guard from image4. Replace the steel blade with one continuous slender tapered pale icy-blue crystal blade, clearly faceted with a few blue/silver planes and narrow highlights. Crystal tip at RIGHT, grip LEFT. Restrained natural crystal color, not a glowing energy sword. No clusters growing off the blade, no giant gems on the guard. The readable contrast is cool blue crystal against a practical muted metal guard and warm leather grip.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "docs/arte-itens/padrao-v2/mestras/florete.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-1300c51a-82bb-4976-851c-9ce31281c1df.png",
+      "source": "fontes/florete.png",
+      "master": "mestras/florete.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "d2c192b5846d68253efe6cd0a763d7e6ce7b27d4d7317aa4c7f5dbf705c164e5",
+      "masterSha256": "4b4aaaafadd920c93cdbdbe9c0355c846afb03710b9fe28d6cbf6ca34c6371e3",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 48,
+          "top": 327,
+          "width": 1489,
+          "height": 338
+        },
+        "transparentFraction": 0.8917474728470894,
+        "cornerAlpha": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "scale": 0.6447280053727333,
+        "resized": [
+          960,
+          218
+        ],
+        "offset": {
+          "left": 32,
+          "top": 211
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 211,
+          "width": 960,
+          "height": 218
+        },
+        "transparentFraction": 0.8987899780273437,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/florete.png",
+          "sha256": "f174f73c59d69e18604e8096a814195a0fcbb1f45e5172df76e4355a168db4a7",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/florete.png",
+          "sha256": "e99ec45821a7061b994d5dbad54c158e71639e21105914fe3e2af69cfa843a41",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/florete.png",
+          "sha256": "0989d36e891c7b17ba2420fc9c1ff2c755ba829532618f2a7a6bd7b66f360f03",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Florete",
+      "activeIcon": "assets/items/florete.png",
+      "activeIconSha256": "9e2edcc696a82c19cdc09a4772b5f287fa8d82ef07583dfc898d8099fbe212b5",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+        "docs/arte-itens/padrao-v2/mestras/florete.png": "c00086dc7ace3a191c3602221d60da202842e8178d0a715cf7578cb7fdd1ed7f"
+      }
+    },
+    {
+      "id": "machado-de-batalha",
+      "conceptName": "Machado de gumes em brasa",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: The double-headed two-handed battle axe has DARK STEEL with EMBER-HOT CUTTING EDGES. Keep the straight wooden shaft/brown wrapped grip, practical collars, and two opposed crescent edges at RIGHT. Most of the head remains solid dark grey steel, not lava rock. Only the outer cutting bevels are deep ember orange with a little yellow-orange at their thin hottest rim; add just a few tiny orange fissures immediately beside those bevels. No orange cracks covering the whole head, no flames, no smoke, no heat particles. Keep wooden shaft unburned and fittings sober. One restrained incandescent accent, readable in the same painted game style.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-9250f2b6-8d7c-4b65-a00f-5a6a91327ea6.png",
+      "source": "fontes/machado-de-batalha.png",
+      "master": "mestras/machado-de-batalha.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "83122c44926561a7566fb5f463d2587f0080fadf3a302a5c77b0828fa12b4598",
+      "masterSha256": "213207d169bfb509cda8a610b404f2c0be57fd2e53c79522319395e28131d3b9",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 49,
+          "top": 100,
+          "width": 1487,
+          "height": 780
+        },
+        "transparentFraction": 0.7223792864988,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.6455951580363147,
+        "resized": [
+          960,
+          504
+        ],
+        "offset": {
+          "left": 32,
+          "top": 68
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 68,
+          "width": 960,
+          "height": 504
+        },
+        "transparentFraction": 0.7216598510742187,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/machado-de-batalha.png",
+          "sha256": "e8724f8d37f68ab28a9be7e267d29abad08257159b1fb005e49bba50c7c0835d",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/machado-de-batalha.png",
+          "sha256": "0c687aebcda62de9118506ae90660d5ade1ca85099352cb62c4b5c43945eef76",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/machado-de-batalha.png",
+          "sha256": "8a652c99cd8b4bf1279358e710f9707bc5f74e6071bf22854b81303d9fb10da0",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Machado de batalha",
+      "activeIcon": "assets/items/machado-de-batalha.png",
+      "activeIconSha256": "4f21aec4db1de405c1c4175033b3967f7325d5eb19dfb0478acebf9e6380bb77",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005"
+      }
+    },
+    {
+      "id": "ancora-partida",
+      "conceptName": "Âncora de minerais marinhos",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: An old broken iron anchor used as a fantasy melee weapon. Keep ring at far LEFT, short wrapped grip/shaft and two forked curved flukes at RIGHT, one fluke visibly chipped. The base is weathered dark blue-grey iron with normal steel edge highlights. Add SMALL SEA-GREEN MINERAL INCRUSTATIONS in a few recesses near the flukes, as natural short teal stone facets, not a complete crystal weapon. Keep ring/handle fully usable. No aquatic spirits, water effects, tentacles, large coral branches or neon glow. It should still instantly read as a broken heavy iron anchor, with one moderate maritime mineral accent.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "assets/items/ancora-partida.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-712bb3d3-1ae9-4f7c-b32f-370d0e372c3d.png",
+      "source": "fontes/ancora-partida.png",
+      "master": "mestras/ancora-partida.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "9f9f1ed4c7a9286d0694cd47e64e17690a562c22905d6853981076c1a17fd129",
+      "masterSha256": "c1905222e282a6d7d6d1fecd61ed126f57be1e55f5e7ee75e9d2d6f10d07bd33",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 38,
+          "top": 121,
+          "width": 1507,
+          "height": 747
+        },
+        "transparentFraction": 0.7484116310051662,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.6370272063702721,
+        "resized": [
+          960,
+          476
+        ],
+        "offset": {
+          "left": 32,
+          "top": 82
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 82,
+          "width": 960,
+          "height": 476
+        },
+        "transparentFraction": 0.75458984375,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/ancora-partida.png",
+          "sha256": "f7707b19267e34bc4739dbf75820d84cf8e9ba81b7208a290b5fa055566e6d50",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/ancora-partida.png",
+          "sha256": "ea4894bdbdec6c2f5b94ccdef30afda8414777bd9656481d72c257a908222d14",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/ancora-partida.png",
+          "sha256": "30192553a94cb834549a9ff40d4224da27ea36e1d4cf2d38d3ee58a1de5a1e03",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Âncora partida",
+      "activeIcon": "assets/items/ancora-partida.png",
+      "activeIconSha256": "587b002aa05d60d23286e3e27a18051e8fb3b9bdcd5f0746860fc6149dd4749e",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+        "assets/items/ancora-partida.png": "587b002aa05d60d23286e3e27a18051e8fb3b9bdcd5f0746860fc6149dd4749e"
+      }
+    },
+    {
+      "id": "espada-montante",
+      "conceptName": "Montante de runas douradas",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: A long two-handed greatsword of DARK STEEL with a NARROW INLAID GOLD RUNE STRIP. Preserve a straight broad double-edged pointed blade at RIGHT, simple crossguard, long warm brown leather grip and pommel at LEFT. Dark grey metal with painted edge bevels, not a black silhouette. Near the center/base of the blade place one slender row of four or five small abstract angular rune engravings filled with muted gold. The gold is decorative aged inlay, not a glowing laser or electric energy line. No readable words, no enormous guard, no wings or extra gems. A restrained runic fantasy greatsword that fits beside the reference sabre.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "assets/items/espada-montante.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-1aedb51d-e22b-4155-b430-5fe346f34003.png",
+      "source": "fontes/espada-montante.png",
+      "master": "mestras/espada-montante.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "8bf76beb36e2338bd0df8e7cf3c71c514753f1833bf62420e3ec8ca50b8b7bb7",
+      "masterSha256": "cb6f1e6b50ad3d9116e13715572067991cd97e0ff03b96e92d0c3f4c622deb9d",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 31,
+          "top": 316,
+          "width": 1525,
+          "height": 363
+        },
+        "transparentFraction": 0.8618710084204532,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.6295081967213115,
+        "resized": [
+          960,
+          229
+        ],
+        "offset": {
+          "left": 32,
+          "top": 205
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 205,
+          "width": 960,
+          "height": 229
+        },
+        "transparentFraction": 0.8711044311523437,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/espada-montante.png",
+          "sha256": "601cacc747b59577ff76a33bcec3abfc96cb698b1c78cd10d81ceb07c6cb1485",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/espada-montante.png",
+          "sha256": "f779134f8371befc467ccae829232417c45d71a8776ce68573b86006b0430ecf",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/espada-montante.png",
+          "sha256": "91588841e1c4a58fe158175a707e0782557042a51d6636347e3ef56b2c6b434a",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Espada montante",
+      "activeIcon": "assets/items/espada-montante.png",
+      "activeIconSha256": "e35dfd5aa0e49bf1ea9276992b68c11843d4b77af4657374460591c5ecf416ce",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+        "assets/items/espada-montante.png": "e35dfd5aa0e49bf1ea9276992b68c11843d4b77af4657374460591c5ecf416ce"
+      }
+    },
+    {
+      "id": "martelo-de-guerra",
+      "conceptName": "Martelo de basalto e ametista",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: A practical fantasy war hammer with a head of DARK BASALT STONE held by simple iron reinforcement bands. Keep brown wrapped grip/shaft at LEFT and compact heavy working head at RIGHT, preserving the hammer silhouette and a modest rear pick if appropriate to image4. The main striking face is solid faceted dark stone, not a pile of crystals. Show only a few narrow VIOLET AMETHYST VEINS embedded in the stone. Purple veins are mineral material, not lightning, and do not spread along the handle. Sober iron straps make the head look held together and usable. No huge protruding crystal clusters, floating fragments or aura. Hand-painted stylized material, one modest violet identity accent.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "assets/items/martelo-de-guerra.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-bd91e8e2-4446-40a8-84fe-b38e08ad7c5d.png",
+      "source": "fontes/martelo-de-guerra.png",
+      "master": "mestras/martelo-de-guerra.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "b15a91334775518f68d7100ec6c7fd2ab027a915264fe4a4fe9fe6ca00ea34bc",
+      "masterSha256": "c079987ee344d8b14bc893f460f9ee0b30040856a898b2e3d8c3ab65f94f74a0",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 44,
+          "top": 163,
+          "width": 1488,
+          "height": 668
+        },
+        "transparentFraction": 0.7672629459382501,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.6451612903225806,
+        "resized": [
+          960,
+          431
+        ],
+        "offset": {
+          "left": 32,
+          "top": 104
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 104,
+          "width": 960,
+          "height": 431
+        },
+        "transparentFraction": 0.768023681640625,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/martelo-de-guerra.png",
+          "sha256": "ab9c8b178083a7c1be80465f1c8df5af352dbca1f8df48217fb0d38a0e15bbe8",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/martelo-de-guerra.png",
+          "sha256": "22fb7b0381d683e9c2038bb932b906c325cdaad8960ec95f47d0e230b2a3c9d9",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/martelo-de-guerra.png",
+          "sha256": "e00b24195f5746e3a408357606e2c98b8cbc71d8b16b23af35ac209a6b2dd2d6",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Martelo de guerra",
+      "activeIcon": "assets/items/martelo-de-guerra.png",
+      "activeIconSha256": "0b67e2219f15262dcabb4e9d517eee2565cf03c8e0e3d9008c0798bbe9fdf1c1",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+        "assets/items/martelo-de-guerra.png": "0b67e2219f15262dcabb4e9d517eee2565cf03c8e0e3d9008c0798bbe9fdf1c1"
+      }
+    },
+    {
+      "id": "alabarda",
+      "conceptName": "Alabarda de osso e aço",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE transparent horizontal 2D fantasy RPG weapon concept for Chaos Crawl, not a scene or UI card.\nReference roles: Images1-3 define the APPROVED PAINTING STYLE: existing sabre plus the approved balanced sword/axe samples. Image4 defines the weapon's structural identity and horizontal orientation. Repaint/redesign its material identity as specified below, while keeping the same style.\nMatch the references' hand-painted fantasy item language: believable materials, moderately stylized readable proportions, narrow painted contour, clear bevels, controlled brushwork and restrained wear. Slightly closer to cartoon than to realistic, neither toy/candy mobile-game art nor photographic/PBR product rendering. No thick black sticker outline. Upper-left lighting. Same world and rendering density as references.\nDesign rule: one distinctive fantasy material/accent per weapon, grounded construction around it. Keep the weapon recognizable. No floating pieces, huge spikes, wings, skull trophies, blinding glow, external aura, spell VFX or particles.\nLayout: wide 8:5 canvas for a 1024x640 transparent master. Weapon horizontal, handle/grip at LEFT, blade/head toward RIGHT; whole item fully visible with transparent margins. Detailed enough for a larger catalog view, silhouette readable in a small slot. TRUE TRANSPARENT alpha, no ground shadow or background/checker painting. No frame, hands, hero, labels, numbers, logos or watermark. Only explicitly requested small decorative rune marks are allowed, never written captions.\nSubject: A long halberd with a blade of POLISHED WARM IVORY BONE reinforced by DARK STEEL. Keep a long straight wood shaft with modest brown wraps at LEFT and the recognizable polearm head at RIGHT: forward spear point, curved axe cutting blade and small opposing hook/pick. Bone forms the central blade/working parts; dark steel clamps and narrow edging visibly reinforce them. The ivory is smooth painted bone with a few natural lines, not a white plastic toy. Balance ivory, dark metal and brown wood, with the same painting style as references. No skulls, faces, antler forest, magic aura or excessive spikes. Fantasy material but a believable clear halberd silhouette.",
+      "refs": [
+        "assets/sabre-curved.png",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png",
+        "assets/items/alabarda.png"
+      ],
+      "referenceRoles": [
+        "approved-style",
+        "approved-style-v2",
+        "approved-style-v2",
+        "structural-identity"
+      ],
+      "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6efcd6b5-1640-4b8b-bf1e-0595f855cb39.png",
+      "source": "fontes/alabarda.png",
+      "master": "mestras/alabarda.png",
+      "approval": "approved-and-applied-locally",
+      "sourceSize": [
+        1586,
+        992
+      ],
+      "sourceSha256": "ba07f5d3e2f80e94565830e58672f0a3e5074120ef1c55a16e6596b2dd75a0f2",
+      "masterSha256": "185569df6e5e50c2d0cfb9c04ee1017202ad2149c948a37b034393cf4fa3be69",
+      "masterRegistration": {
+        "size": [
+          1586,
+          992
+        ],
+        "crop": {
+          "left": 33,
+          "top": 300,
+          "width": 1520,
+          "height": 405
+        },
+        "transparentFraction": 0.8862234572672172,
+        "cornerAlpha": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.631578947368421,
+        "resized": [
+          960,
+          256
+        ],
+        "offset": {
+          "left": 32,
+          "top": 192
+        },
+        "output": [
+          1024,
+          640
+        ]
+      },
+      "masterAlpha": {
+        "size": [
+          1024,
+          640
+        ],
+        "crop": {
+          "left": 32,
+          "top": 192,
+          "width": 960,
+          "height": 256
+        },
+        "transparentFraction": 0.8911697387695312,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputs": {
+        "detail": {
+          "path": "detalhes/alabarda.png",
+          "sha256": "0ab6ec5428efba5372c35bc85e3c123312ef69ea697cb3e1777589f87860ea30",
+          "size": [
+            600,
+            420
+          ]
+        },
+        "card": {
+          "path": "cartoes/alabarda.png",
+          "sha256": "9211e8aed79524890d6026660e8f7dd7264c153f186a3c7ebf19da11e256ab2e",
+          "size": [
+            138,
+            140
+          ]
+        },
+        "small": {
+          "path": "tamanho-90/alabarda.png",
+          "sha256": "52d4c2a0309acb922ab4582c47d9b1731d1d33cc8947b5616d03f34de5b1c15f",
+          "size": [
+            90,
+            91
+          ]
+        }
+      },
+      "activeName": "Alabarda",
+      "activeIcon": "assets/items/alabarda.png",
+      "activeIconSha256": "cd8067e733db65d6ffb865b8af8e2d4b3116907e1f3c7f7d73c6320096ee2a4e",
+      "referenceHashes": {
+        "assets/sabre-curved.png": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+        "docs/arte-itens/padrao-v2/mestras/short-sword.png": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+        "docs/arte-itens/padrao-v2/mestras/machado-de-batalha.png": "40264b19734daf837404e730cc3a88028c2e6100390bb6b96861b15a57d96005",
+        "assets/items/alabarda.png": "cd8067e733db65d6ffb865b8af8e2d4b3116907e1f3c7f7d73c6320096ee2a4e"
+      }
+    }
+  ],
+  "deliveryAtGeneration": {
+    "sampleOnly": true,
+    "activeGameModified": false,
+    "visualApproval": "pending-user-review"
+  },
+  "application": {
+    "state": "approved-and-applied-locally",
+    "date": "2026-12-05",
+    "manifest": "item-art-standard.json",
+    "report": "docs/arte-itens/aplicacao-20261205/README.md"
+  },
+  "scopeAtGeneration": "six identity concept studies; no active game edits"
+}

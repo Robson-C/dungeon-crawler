@@ -1,0 +1,2 @@
+{"result":"passed","maxCatchupSteps":1200,"backgroundElapsedMs":180000,"cases":"Focus/tab regen, movement, attacks, lethal damage, retaliation, poison/cooldowns, live menus/aiming, only level pause, partial PC, no double clock, stale callbacks, bounded debt, restart/menu lifecycle","limitation":"Controlled clock and DOM/Canvas; browser scheduling is not controlled by the game"}
+

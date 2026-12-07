@@ -120,11 +120,13 @@ async function main(){
   fresh();assert(cast(600));at(350);assert.equal(pools()[0].x,600,"No distance cap on valid ground targeting");
   // A real +1 Power item updates the same tooltip; short orange text and accurate pulse count.
   fresh(49);const slot=elements.get("ability-slots").children[4],evolution=elements.get("ability-tooltip-evolution");
-  slot.dispatch("pointerenter");assert(evolution.hidden);assert.match(elements.get("ability-tooltip-description").textContent,/8 PC \(4 s\)/);
+  slot.dispatch("pointerenter");assert(evolution.hidden);assert.match(elements.get("ability-tooltip-description").textContent,/8 pulsos \(4 s\)/);
+  assert.equal(elements.get("ability-tooltip-power-label").textContent,"Dano por pulso");
+  assert.match(elements.get("ability-tooltip-note").textContent,/1 pulso = 0,5 s/);
   inventory.show();run("inventoryView.addItem({...itemCatalog.find(i=>i.category==='boots'),baseStat:null,extras:[{stat:'power',value:1}]})");
   const boots=equipment.find(b=>b.dataset.equipment==="boots");drag(bag[0],boots);inventory.close();slot.dispatch("pointerenter");
   near(run("player.power"),50);assert(!evolution.hidden);assert.equal(evolution.textContent,"Poça duradoura e veneno persistente.");
-  assert.equal(elements.get("ability-tooltip-power").textContent,"15");assert.match(elements.get("ability-tooltip-description").textContent,/12 PC \(6 s\)/);
+  assert.equal(elements.get("ability-tooltip-power").textContent,"15");assert.match(elements.get("ability-tooltip-description").textContent,/12 pulsos \(6 s\)/);
   assert.match(elements.get("ability-tooltip-note").textContent,/12 pulsos/);assert.equal(elements.get("ability-tooltip-name").textContent,"Frasco Venenoso");
   assert.equal(elements.get("ability-tooltip-icon").src,"assets/abilities/poison.webp");
   const caption=evolution.textContent;inventory.show();drag(boots,bag[0]);inventory.close();slot.dispatch("pointerenter");assert(evolution.hidden);assert.match(elements.get("ability-tooltip-note").textContent,/8 pulsos/);

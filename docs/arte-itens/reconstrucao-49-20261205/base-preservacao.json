@@ -1,0 +1,1291 @@
+{
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8 + previous local deliveries",
+  "itemsSha256": "f8c48d965d2964801404c066adaea3eeaa97da481fc4b206d37799364236d6dd",
+  "ids": [
+    "curved-sabre",
+    "crystal-sword",
+    "spear",
+    "adaga-de-osso",
+    "machado-de-ferro",
+    "machado-draconico",
+    "maca-de-bronze",
+    "martelo-de-pedra",
+    "espada-serrilhada",
+    "lamina-de-obsidiana",
+    "foice-curta",
+    "tridente-de-cobre",
+    "lanca-de-osso",
+    "cutelo-do-alquimista",
+    "diadema-de-ambar",
+    "mascara-de-ossos",
+    "elmo-draconico",
+    "capuz-do-explorador",
+    "capuz-elemental",
+    "touca-do-alquimista",
+    "mascara-solar",
+    "cota-de-malha",
+    "peitoral-de-escamas",
+    "brigantina-negra",
+    "colete-carmesim",
+    "armadura-de-ossos",
+    "manto-elemental",
+    "avental-do-alquimista",
+    "botas-de-malha",
+    "botas-draconicas",
+    "sandalias-do-andarilho",
+    "botas-do-vigia",
+    "grevas-de-ossos",
+    "botas-de-pele",
+    "botas-do-alquimista",
+    "colar-de-vertebras",
+    "dente-draconico",
+    "medalhao-lunar",
+    "frasco-de-esmeralda",
+    "coracao-de-brasa",
+    "amuleto-dos-quatro-ventos",
+    "bussola-antiga",
+    "garra-de-ambar",
+    "anel-de-ossos",
+    "aro-lunar",
+    "serpente-de-cobre",
+    "selo-da-brasa",
+    "anel-prismatico",
+    "selo-do-alquimista"
+  ],
+  "preserved": {
+    "items.js": {
+      "sha256": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+      "bytes": 26896
+    },
+    "game.js": {
+      "sha256": "37616f31d1b465203be663d88cea69628e7be01f59259d9ea91a9f11fbdeed37",
+      "bytes": 135680
+    },
+    "gameplay-art.js": {
+      "sha256": "7d53bc0f96f9ca443bdf439e85c3a68c0446774ad3af6ce612e61f1c46b7f621",
+      "bytes": 77688
+    },
+    "catalog.js": {
+      "sha256": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+      "bytes": 22859
+    },
+    "catalog.css": {
+      "sha256": "9a81106595ba29c108c0f01f7339f9a25bdd86eb2b9edc4a53c4270c43a6e5d6",
+      "bytes": 20144
+    },
+    "index.html": {
+      "sha256": "e32126b1abc79dd6def139ab70e2cf06fde5fb5ce66cb77ecd6c648bb6f5be9c",
+      "bytes": 30609
+    },
+    "inventory.js": {
+      "sha256": "092749d531783cb4223188f615ca3edc83db1b7932e47cea13f0e63ac9f8daf2",
+      "bytes": 24169
+    },
+    "item-art-standard.json": {
+      "sha256": "71d8253587e3cea2bd3c7cc9707175ae78724411075fc7acd526b1250535beea",
+      "bytes": 13902
+    },
+    "assets/short-sword.png": {
+      "sha256": "0cbe81d2435998abafb26eaea05c834b093090070ca98b5e162b40d202c00ad9",
+      "bytes": 21336
+    },
+    "assets/catalog/detail-short-sword.webp": {
+      "sha256": "fbeba4d61edafca69d63034b79ae087853bbdf49d4591575591a5fe8df6d35d7",
+      "bytes": 27448
+    },
+    "assets/catalog/items/detail-short-sword.webp": {
+      "sha256": "fbeba4d61edafca69d63034b79ae087853bbdf49d4591575591a5fe8df6d35d7",
+      "bytes": 27448
+    },
+    "assets/catalog/items/tile-short-sword.png": {
+      "sha256": "e7ab956edf52dee71fa9f64d8c7758c12ca278e1bce104664c30f46c85e2db09",
+      "bytes": 32413
+    },
+    "assets/sabre-curved.png": {
+      "sha256": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
+      "bytes": 32206
+    },
+    "assets/crystal-sword.png": {
+      "sha256": "f1f17bf16d43ed216ff795307b7a4dcbf95772f9c45006fedcfd84516524fceb",
+      "bytes": 28213
+    },
+    "assets/spear-cartoon.png": {
+      "sha256": "1086cc7c2da378f762ef095a0a8be58da60b3d7b732cca9e206b8f6fbc9211eb",
+      "bytes": 17657
+    },
+    "assets/items/adaga-de-osso.png": {
+      "sha256": "fb6ec79b98ca70d76cbbdc68aeb8aa9832dcf0ec3b5a860a3f75dc3395d3764c",
+      "bytes": 18683
+    },
+    "assets/items/machado-de-ferro.png": {
+      "sha256": "ff801e4209fa9fc1bceeb33896f07d2b72f865d1886c1905f9e7590c9758fcc7",
+      "bytes": 24003
+    },
+    "assets/items/machado-draconico.png": {
+      "sha256": "311301ba7ec84f2ceee70655345e8ac7ffeb5dbc855bf89023b047fb3bebc4e2",
+      "bytes": 29090
+    },
+    "assets/items/maca-de-bronze.png": {
+      "sha256": "1e95390fc68593887e76d2dff4862c9e9685197aaeb598dfd14e872c61963e4b",
+      "bytes": 23298
+    },
+    "assets/items/martelo-de-pedra.png": {
+      "sha256": "4571a870d692c243ee5cb787097a3324f60113ed4634c5ffa3900b1f0312761b",
+      "bytes": 24323
+    },
+    "assets/items/espada-serrilhada.png": {
+      "sha256": "542e99f777b929ba48621ea9a140401b2b5b4a0eadcce49c2fe04f6a27850c93",
+      "bytes": 21705
+    },
+    "assets/items/lamina-de-obsidiana.png": {
+      "sha256": "e2bd078ec4c0a8ae3caf5e67dc5a83cd3cafc1afed9d9318ef251c135108a2e3",
+      "bytes": 22716
+    },
+    "assets/items/foice-curta.png": {
+      "sha256": "602546b941b7347798eacc7543a31d61b1946371202cdf18fe6dc809770208f4",
+      "bytes": 18117
+    },
+    "assets/items/tridente-de-cobre.png": {
+      "sha256": "bff4a7e4cdcbde03693632ac6298df028fd64682be298f118e2d8aedfe5d71bc",
+      "bytes": 25245
+    },
+    "assets/items/lanca-de-osso.png": {
+      "sha256": "d757e13f144ea68a2d82af2351270815114a06331c42284d0a64e52afa4e47db",
+      "bytes": 19622
+    },
+    "assets/items/cutelo-do-alquimista.png": {
+      "sha256": "8a471372698d8a6bc333520e7b332698cca62328f0c423c5d667175e8cd360f7",
+      "bytes": 28635
+    },
+    "assets/items/peixe-parrudo.png": {
+      "sha256": "337a1ccbf5ad5982de679e42c56a9e59eae502102c0447155bd5072c811be3b4",
+      "bytes": 51519
+    },
+    "assets/catalog/detail-peixe-parrudo.webp": {
+      "sha256": "ef3849d7ae8bb90fc6edad579e147024193e17b80045dbe99f954557a70a68ba",
+      "bytes": 56228
+    },
+    "assets/catalog/items/detail-peixe-parrudo.webp": {
+      "sha256": "ef3849d7ae8bb90fc6edad579e147024193e17b80045dbe99f954557a70a68ba",
+      "bytes": 56228
+    },
+    "assets/catalog/items/tile-peixe-parrudo.png": {
+      "sha256": "31d6e08ebe770c48fcbaa40a9dc9e718a04c693acd27ddf9d5cd951ab8d0abd6",
+      "bytes": 37557
+    },
+    "assets/items/cenoura-gigante.png": {
+      "sha256": "4655b9ee8beabc7ca83e0f7d323b3526c7a6d0662ba0bc67f51500ab3ecd9048",
+      "bytes": 32363
+    },
+    "assets/catalog/detail-cenoura-gigante.webp": {
+      "sha256": "9ff92965b5f1c57bb5e5998211bb13dff4a6bb451cde705b5cafa72af03cbc3c",
+      "bytes": 34534
+    },
+    "assets/catalog/items/detail-cenoura-gigante.webp": {
+      "sha256": "9ff92965b5f1c57bb5e5998211bb13dff4a6bb451cde705b5cafa72af03cbc3c",
+      "bytes": 34534
+    },
+    "assets/catalog/items/tile-cenoura-gigante.png": {
+      "sha256": "7ea9ef634a464118cec9205b58a7038f4d6cfc293438e7484a088706cdc19fc4",
+      "bytes": 33818
+    },
+    "assets/items/pa-de-coveiro.png": {
+      "sha256": "d30a24528adb826d774ae8ca2cc039ba8e754c53397c04725f399421cbc1c1e6",
+      "bytes": 33133
+    },
+    "assets/catalog/detail-pa-de-coveiro.webp": {
+      "sha256": "af4c398b1c484d4040cc515afb29e4e66d4b60b8b166ef9445ab77dee77f239a",
+      "bytes": 33992
+    },
+    "assets/catalog/items/detail-pa-de-coveiro.webp": {
+      "sha256": "af4c398b1c484d4040cc515afb29e4e66d4b60b8b166ef9445ab77dee77f239a",
+      "bytes": 33992
+    },
+    "assets/catalog/items/tile-pa-de-coveiro.png": {
+      "sha256": "56fdb269e33e4475af43700e53f8b6f3532b723af74cdeae5612c2adb352c7f4",
+      "bytes": 34595
+    },
+    "assets/items/frigideira-de-ferro.png": {
+      "sha256": "621f2ef2a09b59afb0fbd3f1d1b483d4b64f564331f7e623a4aed0c215a775da",
+      "bytes": 54880
+    },
+    "assets/catalog/detail-frigideira-de-ferro.webp": {
+      "sha256": "b4176504cbe5faca2cadff930cca7baa22bec79d82ff7b85a3f6221988c9e14b",
+      "bytes": 54488
+    },
+    "assets/catalog/items/detail-frigideira-de-ferro.webp": {
+      "sha256": "b4176504cbe5faca2cadff930cca7baa22bec79d82ff7b85a3f6221988c9e14b",
+      "bytes": 54488
+    },
+    "assets/catalog/items/tile-frigideira-de-ferro.png": {
+      "sha256": "c58e6b7426de05c958b0ab5e7449d96e740ecac73b9dd54dd285f5f9c674bbb7",
+      "bytes": 36722
+    },
+    "assets/items/ancora-partida.png": {
+      "sha256": "665b146fcafbc93208bc217cb876ac3b05904b4721a42223ab0d99ab14b61cc1",
+      "bytes": 39066
+    },
+    "assets/catalog/detail-ancora-partida.webp": {
+      "sha256": "543514074740df75e79cd033d306a6875225804377b48fa39e43323ba52ea3ec",
+      "bytes": 53268
+    },
+    "assets/catalog/items/detail-ancora-partida.webp": {
+      "sha256": "543514074740df75e79cd033d306a6875225804377b48fa39e43323ba52ea3ec",
+      "bytes": 53268
+    },
+    "assets/catalog/items/tile-ancora-partida.png": {
+      "sha256": "b90f2c4d26d20585567da8fb1854cb143bb273a5de62664163c759e7d72937cb",
+      "bytes": 34663
+    },
+    "assets/items/espada-montante.png": {
+      "sha256": "9b5aa50424e9c737faa75a92487c26676d990764a33989aad1bfb2400eb780e8",
+      "bytes": 19398
+    },
+    "assets/catalog/detail-espada-montante.webp": {
+      "sha256": "6cfe549192448cf7e6587c6633e1820f6e990fe3be5d9d947aa0efb729bc0fdf",
+      "bytes": 24960
+    },
+    "assets/catalog/items/detail-espada-montante.webp": {
+      "sha256": "6cfe549192448cf7e6587c6633e1820f6e990fe3be5d9d947aa0efb729bc0fdf",
+      "bytes": 24960
+    },
+    "assets/catalog/items/tile-espada-montante.png": {
+      "sha256": "1349e826a27682c154960ab3313e6a0cad3434249b976e8c8c2cebdca2416bc7",
+      "bytes": 32426
+    },
+    "assets/items/machado-de-batalha.png": {
+      "sha256": "d60abff3cdb95542754306afa5f63e5a63e79238f8dd890f7901e05ef92533ea",
+      "bytes": 40518
+    },
+    "assets/catalog/detail-machado-de-batalha.webp": {
+      "sha256": "dc5a9e6aab7d0ab598aa8a3aaa13cb25be9c28eab9d4bc45b5d2b40ae2a012cd",
+      "bytes": 48076
+    },
+    "assets/catalog/items/detail-machado-de-batalha.webp": {
+      "sha256": "dc5a9e6aab7d0ab598aa8a3aaa13cb25be9c28eab9d4bc45b5d2b40ae2a012cd",
+      "bytes": 48076
+    },
+    "assets/catalog/items/tile-machado-de-batalha.png": {
+      "sha256": "c4a3f8f83f757e3021e2634fc5346a935a05e5d2af5435e0412aea8bf76658e6",
+      "bytes": 34305
+    },
+    "assets/items/martelo-de-guerra.png": {
+      "sha256": "6babac43da1d5a83830ce0e3ee7b193ea8e3e377c7e53f7c43c5ac36f06fb71f",
+      "bytes": 33816
+    },
+    "assets/catalog/detail-martelo-de-guerra.webp": {
+      "sha256": "8c3fb9045306353bab7667c6cc365ec0e0edf69d899be15b2dfdb294707cd27c",
+      "bytes": 40896
+    },
+    "assets/catalog/items/detail-martelo-de-guerra.webp": {
+      "sha256": "8c3fb9045306353bab7667c6cc365ec0e0edf69d899be15b2dfdb294707cd27c",
+      "bytes": 40896
+    },
+    "assets/catalog/items/tile-martelo-de-guerra.png": {
+      "sha256": "a297c7b64a3b896d81f17a2904f7d8524f85c2bbbf6357201bb8fb33698895ca",
+      "bytes": 33665
+    },
+    "assets/items/alabarda.png": {
+      "sha256": "51c530bc1a85e9e7728b4941ebcbc8aebb37e09e84e12a51a26329103368c9aa",
+      "bytes": 17527
+    },
+    "assets/catalog/detail-alabarda.webp": {
+      "sha256": "925e892d319ecf387841d0cdf284bba82dbab21d8d48eb006351d74d93fac15a",
+      "bytes": 25238
+    },
+    "assets/catalog/items/detail-alabarda.webp": {
+      "sha256": "925e892d319ecf387841d0cdf284bba82dbab21d8d48eb006351d74d93fac15a",
+      "bytes": 25238
+    },
+    "assets/catalog/items/tile-alabarda.png": {
+      "sha256": "4b1d0998c0bfa3593409fd900b9e8cc3e381dde91a7d5e290610d646c47e0bce",
+      "bytes": 31962
+    },
+    "assets/items/florete.png": {
+      "sha256": "70f321f841d11971d102a6fdf09efa125d5af45f7750a0de36f1e0605fe33acb",
+      "bytes": 18119
+    },
+    "assets/catalog/detail-florete.webp": {
+      "sha256": "bb077d31f36459da5e2ecda35b22cd2d7604e60a0451d78710cff56fe1e722af",
+      "bytes": 25304
+    },
+    "assets/catalog/items/detail-florete.webp": {
+      "sha256": "bb077d31f36459da5e2ecda35b22cd2d7604e60a0451d78710cff56fe1e722af",
+      "bytes": 25304
+    },
+    "assets/catalog/items/tile-florete.png": {
+      "sha256": "3079b3c74d86f2d9f7fd79e572344433d7a9f77d14846ccbb5bcbb5150f35156",
+      "bytes": 32092
+    },
+    "assets/items/elmo-com-viseira.webp": {
+      "sha256": "1df4ad3a115e1c6ad77c685ac6f9cb9144c82e0f0127649b31c39c7a13467386",
+      "bytes": 7006
+    },
+    "assets/catalog/detail-elmo-com-viseira.webp": {
+      "sha256": "72473016235162fc3abf87f2a4ec380cff1d56c374a7d1fdd2e0ada17a038662",
+      "bytes": 23660
+    },
+    "assets/catalog/items/detail-elmo-com-viseira.webp": {
+      "sha256": "72473016235162fc3abf87f2a4ec380cff1d56c374a7d1fdd2e0ada17a038662",
+      "bytes": 23660
+    },
+    "assets/catalog/items/tile-elmo-com-viseira.png": {
+      "sha256": "25c6ced7699d70b864cfcf9ca3536705ecb2ce8133907be0ca46400b5d9f9542",
+      "bytes": 40856
+    },
+    "assets/items/elmo-de-chifres.webp": {
+      "sha256": "51a17400f641828f719a69bbacc8b59741880dc6d1b6d8830adb3a95f0733ae2",
+      "bytes": 7142
+    },
+    "assets/catalog/detail-elmo-de-chifres.webp": {
+      "sha256": "2f64a65f21944e5b4da1d1fb2c012019c2ff4bee0c0583152e13d0f71da4275a",
+      "bytes": 22710
+    },
+    "assets/catalog/items/detail-elmo-de-chifres.webp": {
+      "sha256": "2f64a65f21944e5b4da1d1fb2c012019c2ff4bee0c0583152e13d0f71da4275a",
+      "bytes": 22710
+    },
+    "assets/catalog/items/tile-elmo-de-chifres.png": {
+      "sha256": "cc8cc06ee1f4c38a5b3e93879e7949ee9e1fb612edd28d1573e57e34d488c554",
+      "bytes": 36784
+    },
+    "assets/items/capuz-em-runas.webp": {
+      "sha256": "68639a13ff23804c86205b56c2a356eb1b0cd5c80d3aaefbe1bdfe60667e910a",
+      "bytes": 6920
+    },
+    "assets/catalog/detail-capuz-em-runas.webp": {
+      "sha256": "7fcbda2426703c49a3650009f901a71a28eb5ee2c35ec6b2b3ad2f5d4cc4ba7b",
+      "bytes": 22474
+    },
+    "assets/catalog/items/detail-capuz-em-runas.webp": {
+      "sha256": "7fcbda2426703c49a3650009f901a71a28eb5ee2c35ec6b2b3ad2f5d4cc4ba7b",
+      "bytes": 22474
+    },
+    "assets/catalog/items/tile-capuz-em-runas.png": {
+      "sha256": "55f0f790e1ad12c65a0be79ef85de42d3904bf6fd6c0c88932831d0b3a84f769",
+      "bytes": 38329
+    },
+    "assets/items/diadema-de-ambar.webp": {
+      "sha256": "80e2fefdf43dc390e0fe6080a0f180c163c6eabb9ef9abf1ab160672a615e6cc",
+      "bytes": 6886
+    },
+    "assets/items/mascara-de-ossos.webp": {
+      "sha256": "1d861ab9e0dabe0889b47a0358cd93742387c397663c2aa7fe19bb898464590f",
+      "bytes": 8586
+    },
+    "assets/items/elmo-draconico.webp": {
+      "sha256": "a14424e0e00b6ea49a1885596d968d3bb64f41e3ebb72377ef0e34438dfa6558",
+      "bytes": 10082
+    },
+    "assets/items/capuz-do-explorador.webp": {
+      "sha256": "9e2feb07d36990eb0dc8a8486dab28e5c97d48d114c0ba0f1e57e45e6175a29a",
+      "bytes": 7646
+    },
+    "assets/items/capuz-elemental.webp": {
+      "sha256": "d0f60aee03f95e8aec70f8ea5e70607fe70c5bb906cac10fea4608672bd0b5ee",
+      "bytes": 7830
+    },
+    "assets/items/touca-do-alquimista.webp": {
+      "sha256": "5a026cb0380985a3fc05c0fe7d1286541907343b75e0042d52d6383dd62d8e69",
+      "bytes": 8052
+    },
+    "assets/items/mascara-solar.webp": {
+      "sha256": "c5710f224063bfa6c349469f5faede70ff9d915fd021b3755dd746a2cd4cd927",
+      "bytes": 10434
+    },
+    "assets/items/peitoral-de-placas.webp": {
+      "sha256": "8e77a7472457ba16220aa2da556f78c9e5879188eb0bd30283ad357ccaf023c3",
+      "bytes": 7830
+    },
+    "assets/catalog/detail-peitoral-de-placas.webp": {
+      "sha256": "9e7c6bb0f20dc1ffdd79db83c9f1bf806048a477a0b441f46f83bae8c2dc92c6",
+      "bytes": 26044
+    },
+    "assets/catalog/items/detail-peitoral-de-placas.webp": {
+      "sha256": "9e7c6bb0f20dc1ffdd79db83c9f1bf806048a477a0b441f46f83bae8c2dc92c6",
+      "bytes": 26044
+    },
+    "assets/catalog/items/tile-peitoral-de-placas.png": {
+      "sha256": "6a326872ac29bcbca4180a516d806c48b5f2ef3e589b6d60d4e1526f7fe3c78d",
+      "bytes": 40204
+    },
+    "assets/items/gibao-de-couro.webp": {
+      "sha256": "8d03bab69326e3b2c12ec70e2e14aadf5c8a1d754188ba5b9e6c438340345297",
+      "bytes": 8542
+    },
+    "assets/catalog/detail-gibao-de-couro.webp": {
+      "sha256": "f982fc5688ef4442e93a2a5d09a2e97ca114240b382e3c19f5b15039750ffd17",
+      "bytes": 27920
+    },
+    "assets/catalog/items/detail-gibao-de-couro.webp": {
+      "sha256": "f982fc5688ef4442e93a2a5d09a2e97ca114240b382e3c19f5b15039750ffd17",
+      "bytes": 27920
+    },
+    "assets/catalog/items/tile-gibao-de-couro.png": {
+      "sha256": "b587cf8fcc1e1747b818bfe1cfe157d31631338c18cb0f26523b2fa817885575",
+      "bytes": 40777
+    },
+    "assets/items/couraca-laminada.webp": {
+      "sha256": "56057322210c7e109e3e8b3420b88f5f08ad73ae58626290d3736028eef3dccd",
+      "bytes": 9156
+    },
+    "assets/catalog/detail-couraca-laminada.webp": {
+      "sha256": "0070fcfb35c7d7e612fe6fa26b8947a242595fc865d2230de962097e47df50cb",
+      "bytes": 27948
+    },
+    "assets/catalog/items/detail-couraca-laminada.webp": {
+      "sha256": "0070fcfb35c7d7e612fe6fa26b8947a242595fc865d2230de962097e47df50cb",
+      "bytes": 27948
+    },
+    "assets/catalog/items/tile-couraca-laminada.png": {
+      "sha256": "19e12fe12e7457b356d22d106e6d3dfd6ba3829bf8be72f2a95a9417ce5dc966",
+      "bytes": 41436
+    },
+    "assets/items/cota-de-malha.webp": {
+      "sha256": "9c8d93995a2d10875eae6fe94fae80822c8b5566728eec013fa599bb8391a61d",
+      "bytes": 10474
+    },
+    "assets/items/peitoral-de-escamas.webp": {
+      "sha256": "5da03c70940349c7624205dc7aad4b07f8a5af716d8cc79e315dd9c55cb456c1",
+      "bytes": 10842
+    },
+    "assets/items/brigantina-negra.webp": {
+      "sha256": "55e1139eb694e4902de8d19e8ec2ab1c3ecd605b3349fe996e1dc600e48febb2",
+      "bytes": 8986
+    },
+    "assets/items/colete-carmesim.webp": {
+      "sha256": "1cc83128dcf6bc12862d3ad4dc16d9fac1c6864298b6ec5b3ee2dbc5523cf723",
+      "bytes": 8292
+    },
+    "assets/items/armadura-de-ossos.webp": {
+      "sha256": "dd84fd32454281ea8f1ac03729911e8e24ef2cc4f27d4e35cb395c1e205a07fb",
+      "bytes": 9656
+    },
+    "assets/items/manto-elemental.webp": {
+      "sha256": "373a004c5dda440cfa1e2e35c1c4e6d9a07507f32f65108c150303563f52f447",
+      "bytes": 10258
+    },
+    "assets/items/avental-do-alquimista.webp": {
+      "sha256": "ce698eceb5a0cf3fb29e8fa6b416d792ebb77545c2fea5088f1f69778131105a",
+      "bytes": 10028
+    },
+    "assets/items/botas-de-montaria.webp": {
+      "sha256": "4cf233c7d1864e1b491ab6e95b18a61b2e32c633019f3efcf659b0c09be4158f",
+      "bytes": 9030
+    },
+    "assets/catalog/detail-botas-de-montaria.webp": {
+      "sha256": "7c9514f4a68bb9a7a9136e22de1db045122c89250fd5d661094712b6d58958b2",
+      "bytes": 28182
+    },
+    "assets/catalog/items/detail-botas-de-montaria.webp": {
+      "sha256": "7c9514f4a68bb9a7a9136e22de1db045122c89250fd5d661094712b6d58958b2",
+      "bytes": 28182
+    },
+    "assets/catalog/items/tile-botas-de-montaria.png": {
+      "sha256": "c6fd073a407ec030f9000893c04b9a003404f63d000fc7b9e15775c562b5df59",
+      "bytes": 38759
+    },
+    "assets/items/botas-de-placas.webp": {
+      "sha256": "afd4e79c4e7844c9d80bc472cd64219b3c0e5458321fd51ee73c54c98d596b0e",
+      "bytes": 8500
+    },
+    "assets/catalog/detail-botas-de-placas.webp": {
+      "sha256": "8023453b7a987b840db589ad87f1b797f65d7052ae0043a4e7645435b3bdf882",
+      "bytes": 28160
+    },
+    "assets/catalog/items/detail-botas-de-placas.webp": {
+      "sha256": "8023453b7a987b840db589ad87f1b797f65d7052ae0043a4e7645435b3bdf882",
+      "bytes": 28160
+    },
+    "assets/catalog/items/tile-botas-de-placas.png": {
+      "sha256": "5b1ce7d405874bfc4614b35813013e7da96c3059b198d3159349a8507f753603",
+      "bytes": 40100
+    },
+    "assets/items/botas-de-tecido.webp": {
+      "sha256": "95386274fced24925097f3d2fe58b3109fca745488cc807bf2607a5951627f87",
+      "bytes": 9042
+    },
+    "assets/catalog/detail-botas-de-tecido.webp": {
+      "sha256": "029ed59bae5f5d0835b2c983119a18143c51d16c469fd3c29b31bf337f4f52c7",
+      "bytes": 28818
+    },
+    "assets/catalog/items/detail-botas-de-tecido.webp": {
+      "sha256": "029ed59bae5f5d0835b2c983119a18143c51d16c469fd3c29b31bf337f4f52c7",
+      "bytes": 28818
+    },
+    "assets/catalog/items/tile-botas-de-tecido.png": {
+      "sha256": "f0880f144811f36172774717a56560de1663a7fe7220a332bb07343360227ccf",
+      "bytes": 40733
+    },
+    "assets/items/botas-de-malha.webp": {
+      "sha256": "c2c28a5cdc2d29e5390dbce15e6c7a87b00b16f9cf6f681b88dda3fff18c181a",
+      "bytes": 9698
+    },
+    "assets/items/botas-draconicas.webp": {
+      "sha256": "92f5eb9c2e826060b42fc2e8c37ef04a6e8bb57010c1c4714bd38bfb5b7ec06c",
+      "bytes": 10204
+    },
+    "assets/items/sandalias-do-andarilho.webp": {
+      "sha256": "9d8fb45ca8992ad6518df99199486494585d0a7f5eb60b51990ce6caf76b8181",
+      "bytes": 8744
+    },
+    "assets/items/botas-do-vigia.webp": {
+      "sha256": "75c0f99f10f6ca94b1a4af925d376c3f842a55b813a143536d006e6e63265cee",
+      "bytes": 8362
+    },
+    "assets/items/grevas-de-ossos.webp": {
+      "sha256": "2b437456fe2044d1e37028399c0c1435a191bd58e50d3c85a89d3e243efc7c1d",
+      "bytes": 9774
+    },
+    "assets/items/botas-de-pele.webp": {
+      "sha256": "d4702b8d0948d9f27ddf64279691b0ce20acd01ea158c3fbfea23ad19bf84430",
+      "bytes": 10062
+    },
+    "assets/items/botas-do-alquimista.webp": {
+      "sha256": "4c50a6d50faa34e4f15cd3b8f99edb9eb300a0848209b41c74c42ac2305e7b86",
+      "bytes": 9280
+    },
+    "assets/items/presa-em-cordao.webp": {
+      "sha256": "07c586e0902d03d334881bed7371baf998782e199f770d8771da62e8c491da77",
+      "bytes": 7358
+    },
+    "assets/catalog/detail-presa-em-cordao.webp": {
+      "sha256": "154901d31d3075ba4f26b982032d6ae459bd17f4674347c39c37bd99b469b82e",
+      "bytes": 23564
+    },
+    "assets/catalog/items/detail-presa-em-cordao.webp": {
+      "sha256": "154901d31d3075ba4f26b982032d6ae459bd17f4674347c39c37bd99b469b82e",
+      "bytes": 23564
+    },
+    "assets/catalog/items/tile-presa-em-cordao.png": {
+      "sha256": "10d72c1862611129cb52bc28e59790ed4d002c282ac612c10f4c17fbf7ee05c3",
+      "bytes": 34787
+    },
+    "assets/items/medalhao-solar.webp": {
+      "sha256": "8777c412e181c64fb120fc64ed5d427af96f7e7b7aea8cf10aceabb95d80a9fd",
+      "bytes": 9228
+    },
+    "assets/catalog/detail-medalhao-solar.webp": {
+      "sha256": "663d27b9bbddb92b3df65c610ddc65214c249ab16de6f55255a096f2a4a18a87",
+      "bytes": 31162
+    },
+    "assets/catalog/items/detail-medalhao-solar.webp": {
+      "sha256": "663d27b9bbddb92b3df65c610ddc65214c249ab16de6f55255a096f2a4a18a87",
+      "bytes": 31162
+    },
+    "assets/catalog/items/tile-medalhao-solar.png": {
+      "sha256": "049c9f4f2b947fe3abdf7017d2906584dde12361c82427b38c9a5167cb0bfac0",
+      "bytes": 37807
+    },
+    "assets/items/pingente-de-jade.webp": {
+      "sha256": "173949be4806b609516a58b1b11e02327415c34225160fd00fd2fa7b3cbdd26f",
+      "bytes": 8676
+    },
+    "assets/catalog/detail-pingente-de-jade.webp": {
+      "sha256": "cf4c51db3b3be77623d90f1d0648911122cb4e6d9085d2f7a129186b844b99d1",
+      "bytes": 29558
+    },
+    "assets/catalog/items/detail-pingente-de-jade.webp": {
+      "sha256": "cf4c51db3b3be77623d90f1d0648911122cb4e6d9085d2f7a129186b844b99d1",
+      "bytes": 29558
+    },
+    "assets/catalog/items/tile-pingente-de-jade.png": {
+      "sha256": "cc084cbb6eda47b4a0077013592c14376f6db3b76b4109a72a67ee18f531dcab",
+      "bytes": 37937
+    },
+    "assets/items/colar-de-vertebras.webp": {
+      "sha256": "6f0ab7c4ded0782757354006518f0a481714f03c0a0a0c568cfc73d4f38a6202",
+      "bytes": 8040
+    },
+    "assets/items/dente-draconico.webp": {
+      "sha256": "19567e5857d58df1f6d9551b2d1b740c34951cb756f999ae27046bd50e23cf23",
+      "bytes": 9334
+    },
+    "assets/items/medalhao-lunar.webp": {
+      "sha256": "d270c56405dbf67ca84ea1df4659e32ae4ee1d69ebaeef6cb3000a34fa357a04",
+      "bytes": 9736
+    },
+    "assets/items/frasco-de-esmeralda.webp": {
+      "sha256": "497e768ac5e0c1b3a3ca697831ede24c0d2ed8282d5da4f735035b5f81e68ec2",
+      "bytes": 8206
+    },
+    "assets/items/coracao-de-brasa.webp": {
+      "sha256": "00f94de726c8022819c394a88a61a00c2eafa058edcf10e2c6fd90c9efb6848d",
+      "bytes": 7774
+    },
+    "assets/items/amuleto-dos-quatro-ventos.webp": {
+      "sha256": "d9159a9056b232dda1eefdce69b4fcb6148370a28e8b7b5fa297d89580437c76",
+      "bytes": 9146
+    },
+    "assets/items/bussola-antiga.webp": {
+      "sha256": "8940923af9e06fd86db525246e6a853c18e51c808099ddff233e44b7eabdeae3",
+      "bytes": 8514
+    },
+    "assets/items/sinete-de-bronze.webp": {
+      "sha256": "65607b290120f92437527bc4e87049b63a3f1edba66a213d95dcc4cb26464f9e",
+      "bytes": 8100
+    },
+    "assets/catalog/detail-sinete-de-bronze.webp": {
+      "sha256": "ee4199c1b97fffa3fa94438c7e4c04b78576b25a8049c32d501e846dbfd00663",
+      "bytes": 26268
+    },
+    "assets/catalog/items/detail-sinete-de-bronze.webp": {
+      "sha256": "ee4199c1b97fffa3fa94438c7e4c04b78576b25a8049c32d501e846dbfd00663",
+      "bytes": 26268
+    },
+    "assets/catalog/items/tile-sinete-de-bronze.png": {
+      "sha256": "381fa3edc14be102dad48fdc0abbad06543905e90d0d3b8f39616055003957dd",
+      "bytes": 39784
+    },
+    "assets/items/aro-de-espinhos.webp": {
+      "sha256": "e69d8b932c0ef19895a5ce90af63f4ca1644d60334fad82bcf5045f65711b3a1",
+      "bytes": 7958
+    },
+    "assets/catalog/detail-aro-de-espinhos.webp": {
+      "sha256": "e3f593e52fca10deee8085c75e6b4e2d15d0485dc20160ee8489b27b2315d2f7",
+      "bytes": 25896
+    },
+    "assets/catalog/items/detail-aro-de-espinhos.webp": {
+      "sha256": "e3f593e52fca10deee8085c75e6b4e2d15d0485dc20160ee8489b27b2315d2f7",
+      "bytes": 25896
+    },
+    "assets/catalog/items/tile-aro-de-espinhos.png": {
+      "sha256": "325894eeb7abd763d11c39fbfc07b2cc5e01f3c51d675c11de05a9e7ca73b7ac",
+      "bytes": 39223
+    },
+    "assets/items/anel-de-jade.webp": {
+      "sha256": "3517c3f295a6720c1fdb567c09aca42a251b71f5b0755de6a66efc464b45eb84",
+      "bytes": 8126
+    },
+    "assets/catalog/detail-anel-de-jade.webp": {
+      "sha256": "d7ade1b0a2a300902431a6df2df290a2c745b90371f9d4f23a9c08a4ad01054b",
+      "bytes": 26496
+    },
+    "assets/catalog/items/detail-anel-de-jade.webp": {
+      "sha256": "d7ade1b0a2a300902431a6df2df290a2c745b90371f9d4f23a9c08a4ad01054b",
+      "bytes": 26496
+    },
+    "assets/catalog/items/tile-anel-de-jade.png": {
+      "sha256": "0ab3ae4f43267118af745be9247e242dbb18de676fb916133c9dbaa6ef4cfbc0",
+      "bytes": 40483
+    },
+    "assets/items/garra-de-ambar.webp": {
+      "sha256": "fc0ca70ad057ba3ae0c8bdbd476c98c3e0f43c93e564e441f58deabae782b825",
+      "bytes": 9082
+    },
+    "assets/items/anel-de-ossos.webp": {
+      "sha256": "943e326a30a601e72582b1cf9a77ba0fa6e91498fd67dc50302789f7d9d84400",
+      "bytes": 9074
+    },
+    "assets/items/aro-lunar.webp": {
+      "sha256": "2ee69a3c30276e0e3daae9c1913714b7cee463322979683504f541ebfcd2037c",
+      "bytes": 9046
+    },
+    "assets/items/serpente-de-cobre.webp": {
+      "sha256": "2a37ecab8bc92445235d1993726b356a5e90555c528ae4e45542ec9fa4145076",
+      "bytes": 9624
+    },
+    "assets/items/selo-da-brasa.webp": {
+      "sha256": "f2c94b4c9481fdd2cacc70a821cc9397087b1912750932553fdf30c6f11668db",
+      "bytes": 8642
+    },
+    "assets/items/anel-prismatico.webp": {
+      "sha256": "e290aed995247db315b9f569d18e849600ad977aa882d0be5bb10f782735d6e9",
+      "bytes": 9374
+    },
+    "assets/items/selo-do-alquimista.webp": {
+      "sha256": "49b48a34f4ae1a1f026b17e0b1f73207c96d4ca1007ef18a192d41fea6a20434",
+      "bytes": 8666
+    }
+  },
+  "changedArtworkBaseline": {
+    "assets/catalog/detail-curved-sabre.webp": {
+      "sha256": "f710959e58283338f6d4dbc5439569682031bfc3e4009ea32c988d922a3d3ee1",
+      "bytes": 10718
+    },
+    "assets/catalog/items/detail-curved-sabre.webp": {
+      "sha256": "f710959e58283338f6d4dbc5439569682031bfc3e4009ea32c988d922a3d3ee1",
+      "bytes": 10718
+    },
+    "assets/catalog/items/tile-curved-sabre.png": {
+      "sha256": "db8bebad9c76eacae755c8fc6263e7eb0527de1997f9b8f6ae539981e62ae5e2",
+      "bytes": 32621
+    },
+    "assets/catalog/detail-crystal-sword.webp": {
+      "sha256": "001eb3330822dbf4d02e199543e7db6edc045406b79219f4be4e3a02e84555d8",
+      "bytes": 9246
+    },
+    "assets/catalog/items/detail-crystal-sword.webp": {
+      "sha256": "001eb3330822dbf4d02e199543e7db6edc045406b79219f4be4e3a02e84555d8",
+      "bytes": 9246
+    },
+    "assets/catalog/items/tile-crystal-sword.png": {
+      "sha256": "38da40fe747c309f7c735f8ff88edd5d9e2a866c46ee2e014e819681ecf68217",
+      "bytes": 33680
+    },
+    "assets/catalog/detail-spear.webp": {
+      "sha256": "5ed8aa9fea84411268db1860fcb904fe8a813e755856d570521521c94eda791e",
+      "bytes": 4864
+    },
+    "assets/catalog/items/detail-spear.webp": {
+      "sha256": "5ed8aa9fea84411268db1860fcb904fe8a813e755856d570521521c94eda791e",
+      "bytes": 4864
+    },
+    "assets/catalog/items/tile-spear.png": {
+      "sha256": "6e22c8bc0114c2b10316a732415999d2ba63756302e740d2f2a5dc0604e689f8",
+      "bytes": 31147
+    },
+    "assets/catalog/detail-adaga-de-osso.webp": {
+      "sha256": "f13acc49995cba1f5ed912d866cce2c205e31193915c21d49f1b7a95a13281dc",
+      "bytes": 7136
+    },
+    "assets/catalog/items/detail-adaga-de-osso.webp": {
+      "sha256": "f13acc49995cba1f5ed912d866cce2c205e31193915c21d49f1b7a95a13281dc",
+      "bytes": 7136
+    },
+    "assets/catalog/items/tile-adaga-de-osso.png": {
+      "sha256": "b2743c2d1ab1f65a2ec319f3326c510fd3e8f0fd97704269a0a0132e0510ab63",
+      "bytes": 33281
+    },
+    "assets/catalog/detail-machado-de-ferro.webp": {
+      "sha256": "c4a26d6d09371393aec47b054cb802a7784d748aff48f525552b57ecadd64d39",
+      "bytes": 7526
+    },
+    "assets/catalog/items/detail-machado-de-ferro.webp": {
+      "sha256": "c4a26d6d09371393aec47b054cb802a7784d748aff48f525552b57ecadd64d39",
+      "bytes": 7526
+    },
+    "assets/catalog/items/tile-machado-de-ferro.png": {
+      "sha256": "7d792b8a2fa879f521b77859ed6ef940954827a05e67d3b44a38334c1198c6ad",
+      "bytes": 33667
+    },
+    "assets/catalog/detail-machado-draconico.webp": {
+      "sha256": "ddd6058a7717fe7b2c245145100819595efc3f5262c633698837b85db24353bb",
+      "bytes": 10342
+    },
+    "assets/catalog/items/detail-machado-draconico.webp": {
+      "sha256": "ddd6058a7717fe7b2c245145100819595efc3f5262c633698837b85db24353bb",
+      "bytes": 10342
+    },
+    "assets/catalog/items/tile-machado-draconico.png": {
+      "sha256": "afe486f8428d83c077b4fca85717ae592c74597aa11129348e8b2845c077eb87",
+      "bytes": 33928
+    },
+    "assets/catalog/detail-maca-de-bronze.webp": {
+      "sha256": "698e69bb6b607b5fc60b3f488b946f9df60fc532bb210e6c12d360a319c33220",
+      "bytes": 7636
+    },
+    "assets/catalog/items/detail-maca-de-bronze.webp": {
+      "sha256": "698e69bb6b607b5fc60b3f488b946f9df60fc532bb210e6c12d360a319c33220",
+      "bytes": 7636
+    },
+    "assets/catalog/items/tile-maca-de-bronze.png": {
+      "sha256": "8df3b8e74e7a89829fd6d5e8e3ae8ebf9fdcd33b32065182cddfcd0e5d360b6b",
+      "bytes": 33204
+    },
+    "assets/catalog/detail-martelo-de-pedra.webp": {
+      "sha256": "95875d636607052514a70a03d2e174df7527ffd2960346cd3f7f0002e7e10043",
+      "bytes": 7350
+    },
+    "assets/catalog/items/detail-martelo-de-pedra.webp": {
+      "sha256": "95875d636607052514a70a03d2e174df7527ffd2960346cd3f7f0002e7e10043",
+      "bytes": 7350
+    },
+    "assets/catalog/items/tile-martelo-de-pedra.png": {
+      "sha256": "155ee083c5da5b4412e496d9a18553b95eb2d3d9ca51bef4bb89191ccfa8a373",
+      "bytes": 33616
+    },
+    "assets/catalog/detail-espada-serrilhada.webp": {
+      "sha256": "b8e74ee1524b2cf7a766ae011b5fa6a40cc6b1baee70e4ce332fff5b77956955",
+      "bytes": 7604
+    },
+    "assets/catalog/items/detail-espada-serrilhada.webp": {
+      "sha256": "b8e74ee1524b2cf7a766ae011b5fa6a40cc6b1baee70e4ce332fff5b77956955",
+      "bytes": 7604
+    },
+    "assets/catalog/items/tile-espada-serrilhada.png": {
+      "sha256": "44f099591b4782e3dd1e304e96e978cc5447fa4258e21ac710270dcebe03a8f0",
+      "bytes": 32680
+    },
+    "assets/catalog/detail-lamina-de-obsidiana.webp": {
+      "sha256": "015f69c50d832efb94823e095843b740d9fdbb8c1f735725b229567775380838",
+      "bytes": 7238
+    },
+    "assets/catalog/items/detail-lamina-de-obsidiana.webp": {
+      "sha256": "015f69c50d832efb94823e095843b740d9fdbb8c1f735725b229567775380838",
+      "bytes": 7238
+    },
+    "assets/catalog/items/tile-lamina-de-obsidiana.png": {
+      "sha256": "e97fbea4deeff34830bd7ac40639eb907e749687636fbfbb333b663b1947e709",
+      "bytes": 33138
+    },
+    "assets/catalog/detail-foice-curta.webp": {
+      "sha256": "158853ff08cc2e43d26b34423d759537c26523b8443ede65e60fac5ef7738235",
+      "bytes": 6560
+    },
+    "assets/catalog/items/detail-foice-curta.webp": {
+      "sha256": "158853ff08cc2e43d26b34423d759537c26523b8443ede65e60fac5ef7738235",
+      "bytes": 6560
+    },
+    "assets/catalog/items/tile-foice-curta.png": {
+      "sha256": "aaa632fdc5bb879a0948a76ea63d4490a37faa8e137039abaab47bb31f7f80a8",
+      "bytes": 32025
+    },
+    "assets/catalog/detail-tridente-de-cobre.webp": {
+      "sha256": "385770b4ed5e1f88954e93fd3d16c389c8ec9fa7bcfa8e4b42399dea96ac6c8f",
+      "bytes": 9080
+    },
+    "assets/catalog/items/detail-tridente-de-cobre.webp": {
+      "sha256": "385770b4ed5e1f88954e93fd3d16c389c8ec9fa7bcfa8e4b42399dea96ac6c8f",
+      "bytes": 9080
+    },
+    "assets/catalog/items/tile-tridente-de-cobre.png": {
+      "sha256": "3aa3792a7e66ea0eff1e94ed0d1e753a67101a8e21d30404216688621014c528",
+      "bytes": 33433
+    },
+    "assets/catalog/detail-lanca-de-osso.webp": {
+      "sha256": "3ebbc9f485cfc2451ae6b340bb75cf6e6e68c31e050693315b19ffa4d501100b",
+      "bytes": 7070
+    },
+    "assets/catalog/items/detail-lanca-de-osso.webp": {
+      "sha256": "3ebbc9f485cfc2451ae6b340bb75cf6e6e68c31e050693315b19ffa4d501100b",
+      "bytes": 7070
+    },
+    "assets/catalog/items/tile-lanca-de-osso.png": {
+      "sha256": "ab9442f914b752d84a576e188270aa714c56d8e0b204012afdd1f386a7f8181c",
+      "bytes": 32357
+    },
+    "assets/catalog/detail-cutelo-do-alquimista.webp": {
+      "sha256": "5e6d21cb06767bb7c5dbea4a542ffe8d483782a324e57435b1a24005e2567a78",
+      "bytes": 7836
+    },
+    "assets/catalog/items/detail-cutelo-do-alquimista.webp": {
+      "sha256": "5e6d21cb06767bb7c5dbea4a542ffe8d483782a324e57435b1a24005e2567a78",
+      "bytes": 7836
+    },
+    "assets/catalog/items/tile-cutelo-do-alquimista.png": {
+      "sha256": "f23ed53e6cbe270a6819c063fa32875cdbe1c820cdfc91fc1eea911982316164",
+      "bytes": 34269
+    },
+    "assets/catalog/detail-diadema-de-ambar.webp": {
+      "sha256": "2af2440bab52c379b361feb862ad51724e1e8173da3d26c4f0ad897bd116d8f8",
+      "bytes": 6892
+    },
+    "assets/catalog/items/detail-diadema-de-ambar.webp": {
+      "sha256": "2af2440bab52c379b361feb862ad51724e1e8173da3d26c4f0ad897bd116d8f8",
+      "bytes": 6892
+    },
+    "assets/catalog/items/tile-diadema-de-ambar.png": {
+      "sha256": "abb93da51df6d1e6bedc8ba10e12400754b9b738ce76b482abfe60af5b36c8e4",
+      "bytes": 35675
+    },
+    "assets/catalog/detail-mascara-de-ossos.webp": {
+      "sha256": "6157a3332dd8e2db85466f3651575952c7415d4abfe5b960fcbdb888908d4406",
+      "bytes": 8972
+    },
+    "assets/catalog/items/detail-mascara-de-ossos.webp": {
+      "sha256": "6157a3332dd8e2db85466f3651575952c7415d4abfe5b960fcbdb888908d4406",
+      "bytes": 8972
+    },
+    "assets/catalog/items/tile-mascara-de-ossos.png": {
+      "sha256": "d558613ffa5e61ed8b6ebb777aab357e5755e8bdd98bc84478eadc10d3bdbcca",
+      "bytes": 40725
+    },
+    "assets/catalog/detail-elmo-draconico.webp": {
+      "sha256": "a3e0f74b323f5eba3c3be395b3f3ad588397f697ac97439ff70ef8fbc33266e9",
+      "bytes": 10144
+    },
+    "assets/catalog/items/detail-elmo-draconico.webp": {
+      "sha256": "a3e0f74b323f5eba3c3be395b3f3ad588397f697ac97439ff70ef8fbc33266e9",
+      "bytes": 10144
+    },
+    "assets/catalog/items/tile-elmo-draconico.png": {
+      "sha256": "53f0baca874dbb528a61bba7d9377278d84bf66db75bac8e1769e0359e5b32b1",
+      "bytes": 39619
+    },
+    "assets/catalog/detail-capuz-do-explorador.webp": {
+      "sha256": "c7a7ccf661ef7513a0278f15d0d570351307b8336f5e6c79e999c9ba397e94f7",
+      "bytes": 8100
+    },
+    "assets/catalog/items/detail-capuz-do-explorador.webp": {
+      "sha256": "c7a7ccf661ef7513a0278f15d0d570351307b8336f5e6c79e999c9ba397e94f7",
+      "bytes": 8100
+    },
+    "assets/catalog/items/tile-capuz-do-explorador.png": {
+      "sha256": "29b215663ffd5a8e6b236a2930369d0b9427cdf3f78b2eba86b2f938521503f5",
+      "bytes": 36535
+    },
+    "assets/catalog/detail-capuz-elemental.webp": {
+      "sha256": "197c038c5a7606d6882aec3d9cb536bb54bd8ae1d34fb7051c0311532c00b580",
+      "bytes": 7804
+    },
+    "assets/catalog/items/detail-capuz-elemental.webp": {
+      "sha256": "197c038c5a7606d6882aec3d9cb536bb54bd8ae1d34fb7051c0311532c00b580",
+      "bytes": 7804
+    },
+    "assets/catalog/items/tile-capuz-elemental.png": {
+      "sha256": "bee67d57335c7aff3f6d17c5f5eb313be4c0a3aba11dcfeebc27299b99c6704e",
+      "bytes": 37358
+    },
+    "assets/catalog/detail-touca-do-alquimista.webp": {
+      "sha256": "b0d2508cef69223bc0276c74549d9186310ec4b65aa715e488fb881ba0c816f1",
+      "bytes": 7946
+    },
+    "assets/catalog/items/detail-touca-do-alquimista.webp": {
+      "sha256": "b0d2508cef69223bc0276c74549d9186310ec4b65aa715e488fb881ba0c816f1",
+      "bytes": 7946
+    },
+    "assets/catalog/items/tile-touca-do-alquimista.png": {
+      "sha256": "128afb78632f8a5aca681a117803c7b37d9dcc3dc950b8d3231b362b9fb59e0c",
+      "bytes": 37367
+    },
+    "assets/catalog/detail-mascara-solar.webp": {
+      "sha256": "7917fa6830b39d957cbd430f85e2f7a2efa576a80a1c38dbe93ba0edb4361aaa",
+      "bytes": 11102
+    },
+    "assets/catalog/items/detail-mascara-solar.webp": {
+      "sha256": "7917fa6830b39d957cbd430f85e2f7a2efa576a80a1c38dbe93ba0edb4361aaa",
+      "bytes": 11102
+    },
+    "assets/catalog/items/tile-mascara-solar.png": {
+      "sha256": "cc9176421224f975c30812053da6f84704f27f829c5e022bf6b0764789062bc5",
+      "bytes": 39099
+    },
+    "assets/catalog/detail-cota-de-malha.webp": {
+      "sha256": "4cf8ec04fc3fb64ea2b94e321efd175bbb8ba1da6b37cc59b22ef7b6078189ef",
+      "bytes": 10092
+    },
+    "assets/catalog/items/detail-cota-de-malha.webp": {
+      "sha256": "4cf8ec04fc3fb64ea2b94e321efd175bbb8ba1da6b37cc59b22ef7b6078189ef",
+      "bytes": 10092
+    },
+    "assets/catalog/items/tile-cota-de-malha.png": {
+      "sha256": "395feedaa9b73ca0a59b5335121f4b9fb31ba1c9beed05cb10b6f75f970bd066",
+      "bytes": 42294
+    },
+    "assets/catalog/detail-peitoral-de-escamas.webp": {
+      "sha256": "501d202f61347c227ea01994aa450ac0e37246df5d049f0775592e4093d7aa9d",
+      "bytes": 10282
+    },
+    "assets/catalog/items/detail-peitoral-de-escamas.webp": {
+      "sha256": "501d202f61347c227ea01994aa450ac0e37246df5d049f0775592e4093d7aa9d",
+      "bytes": 10282
+    },
+    "assets/catalog/items/tile-peitoral-de-escamas.png": {
+      "sha256": "96e07d612f92b2eb5e65be247babc4337378fcd09a373e32c77b0db39d9f89eb",
+      "bytes": 42130
+    },
+    "assets/catalog/detail-brigantina-negra.webp": {
+      "sha256": "aff5fe6f7acbac8687e0e68513426ddca060a99040c307a6b843e90b820c4cfb",
+      "bytes": 8480
+    },
+    "assets/catalog/items/detail-brigantina-negra.webp": {
+      "sha256": "aff5fe6f7acbac8687e0e68513426ddca060a99040c307a6b843e90b820c4cfb",
+      "bytes": 8480
+    },
+    "assets/catalog/items/tile-brigantina-negra.png": {
+      "sha256": "cbbec24d9bece28adcedc5bc39da734f0c12631bbd69b60359b622718212ef32",
+      "bytes": 37122
+    },
+    "assets/catalog/detail-colete-carmesim.webp": {
+      "sha256": "20ec89d5d04f7ddf70caee55e6acd1b3cd1e2dec2a8d67c40e7b1faf50e4c551",
+      "bytes": 7388
+    },
+    "assets/catalog/items/detail-colete-carmesim.webp": {
+      "sha256": "20ec89d5d04f7ddf70caee55e6acd1b3cd1e2dec2a8d67c40e7b1faf50e4c551",
+      "bytes": 7388
+    },
+    "assets/catalog/items/tile-colete-carmesim.png": {
+      "sha256": "e5d81eaa73efa68676e231da7fbe6dcfff1452dc38d261da508e8ac8bfe08388",
+      "bytes": 35146
+    },
+    "assets/catalog/detail-armadura-de-ossos.webp": {
+      "sha256": "49e8241becde09c4e9dc8287727b2514cd224395b415bbcfaf91b5be35ea56d6",
+      "bytes": 9466
+    },
+    "assets/catalog/items/detail-armadura-de-ossos.webp": {
+      "sha256": "49e8241becde09c4e9dc8287727b2514cd224395b415bbcfaf91b5be35ea56d6",
+      "bytes": 9466
+    },
+    "assets/catalog/items/tile-armadura-de-ossos.png": {
+      "sha256": "b6ad561757567b621dce8aa23f1f29ed59030c30d4ceba45baf6fbc5b38ac431",
+      "bytes": 41461
+    },
+    "assets/catalog/detail-manto-elemental.webp": {
+      "sha256": "760293adf3659f93fee6355c90bec57e5f854496acec34d2f0add9dd82e3b44b",
+      "bytes": 9268
+    },
+    "assets/catalog/items/detail-manto-elemental.webp": {
+      "sha256": "760293adf3659f93fee6355c90bec57e5f854496acec34d2f0add9dd82e3b44b",
+      "bytes": 9268
+    },
+    "assets/catalog/items/tile-manto-elemental.png": {
+      "sha256": "0b13129249b619101f72684215ca164b288350f78f3ed51c3ba117f16cb9b9c1",
+      "bytes": 38700
+    },
+    "assets/catalog/detail-avental-do-alquimista.webp": {
+      "sha256": "029d2cb6ea85b7c0f6be8e72b4c3dd92723a7e23e208eedbdc7016fef3e260f2",
+      "bytes": 8872
+    },
+    "assets/catalog/items/detail-avental-do-alquimista.webp": {
+      "sha256": "029d2cb6ea85b7c0f6be8e72b4c3dd92723a7e23e208eedbdc7016fef3e260f2",
+      "bytes": 8872
+    },
+    "assets/catalog/items/tile-avental-do-alquimista.png": {
+      "sha256": "d91004f222f497b15cb92970d75085420a82723cf550dd0c5d3f3002cd3fd3b0",
+      "bytes": 37043
+    },
+    "assets/catalog/detail-botas-de-malha.webp": {
+      "sha256": "61265eaa923563ef62c89ddf843e592d89ba3ad5b6090a5d07bacfb9b1096a61",
+      "bytes": 9738
+    },
+    "assets/catalog/items/detail-botas-de-malha.webp": {
+      "sha256": "61265eaa923563ef62c89ddf843e592d89ba3ad5b6090a5d07bacfb9b1096a61",
+      "bytes": 9738
+    },
+    "assets/catalog/items/tile-botas-de-malha.png": {
+      "sha256": "8dc00d014bce8bcfef45cacbad109caa167ae95bb6488cab631a5666562d6eeb",
+      "bytes": 40817
+    },
+    "assets/catalog/detail-botas-draconicas.webp": {
+      "sha256": "7e2bf77a3d9056d4aa35d37c4ceb09cc340072a0ad33a0e324b4c8403c726505",
+      "bytes": 10112
+    },
+    "assets/catalog/items/detail-botas-draconicas.webp": {
+      "sha256": "7e2bf77a3d9056d4aa35d37c4ceb09cc340072a0ad33a0e324b4c8403c726505",
+      "bytes": 10112
+    },
+    "assets/catalog/items/tile-botas-draconicas.png": {
+      "sha256": "cadc685d3a64b977764ec17e77eca952600a02ce5a86643730bdfba3fe431bc7",
+      "bytes": 41781
+    },
+    "assets/catalog/detail-sandalias-do-andarilho.webp": {
+      "sha256": "1a28a267b40e44d0b91927b3858c29dfd20ca8143d48972e9fc4fd500a603585",
+      "bytes": 8758
+    },
+    "assets/catalog/items/detail-sandalias-do-andarilho.webp": {
+      "sha256": "1a28a267b40e44d0b91927b3858c29dfd20ca8143d48972e9fc4fd500a603585",
+      "bytes": 8758
+    },
+    "assets/catalog/items/tile-sandalias-do-andarilho.png": {
+      "sha256": "3ff8619b49731e602fff0be061e9d58e1497516c1a34c2455388f51734dc4886",
+      "bytes": 38586
+    },
+    "assets/catalog/detail-botas-do-vigia.webp": {
+      "sha256": "4b520a5c5c2908feda7cd7adb08841e375b2cfed7f3cbd8cd3dcce157efacf37",
+      "bytes": 8286
+    },
+    "assets/catalog/items/detail-botas-do-vigia.webp": {
+      "sha256": "4b520a5c5c2908feda7cd7adb08841e375b2cfed7f3cbd8cd3dcce157efacf37",
+      "bytes": 8286
+    },
+    "assets/catalog/items/tile-botas-do-vigia.png": {
+      "sha256": "379ab315925284815b3e4392aaa2cff5521f40c5b6f4f8be42ee5929a57d6e9e",
+      "bytes": 37966
+    },
+    "assets/catalog/detail-grevas-de-ossos.webp": {
+      "sha256": "93c03e9fccc211a1de99dced6da6a287f5efc58c2c47293a7b186ae49df935f0",
+      "bytes": 9798
+    },
+    "assets/catalog/items/detail-grevas-de-ossos.webp": {
+      "sha256": "93c03e9fccc211a1de99dced6da6a287f5efc58c2c47293a7b186ae49df935f0",
+      "bytes": 9798
+    },
+    "assets/catalog/items/tile-grevas-de-ossos.png": {
+      "sha256": "9fc9e2a9f7102565ea92680f11d73c3b225a23cf6556ff513fdb55760dcbe75c",
+      "bytes": 41679
+    },
+    "assets/catalog/detail-botas-de-pele.webp": {
+      "sha256": "cfaa6c7722ea8408bc4a48da7d6c53f557e0a43736079e299c7f2e6b6691a750",
+      "bytes": 9820
+    },
+    "assets/catalog/items/detail-botas-de-pele.webp": {
+      "sha256": "cfaa6c7722ea8408bc4a48da7d6c53f557e0a43736079e299c7f2e6b6691a750",
+      "bytes": 9820
+    },
+    "assets/catalog/items/tile-botas-de-pele.png": {
+      "sha256": "a1bfe42ab86426d8bf88472d08d6838718064121c6ee845017340a0b66bf6ff1",
+      "bytes": 41829
+    },
+    "assets/catalog/detail-botas-do-alquimista.webp": {
+      "sha256": "948a8af8aa6b961c775c8760ef23ab1e1f490850ae744079d8f65f705b53f19c",
+      "bytes": 9288
+    },
+    "assets/catalog/items/detail-botas-do-alquimista.webp": {
+      "sha256": "948a8af8aa6b961c775c8760ef23ab1e1f490850ae744079d8f65f705b53f19c",
+      "bytes": 9288
+    },
+    "assets/catalog/items/tile-botas-do-alquimista.png": {
+      "sha256": "5889dad3f2ca6faac7e72672877049370b7756180262f0476eb1d101590435f4",
+      "bytes": 39972
+    },
+    "assets/catalog/detail-colar-de-vertebras.webp": {
+      "sha256": "ea2a15d799ecb3884a3eff9d3c2beb163a0abe9fe0a3c75b91941c8e2d391680",
+      "bytes": 7864
+    },
+    "assets/catalog/items/detail-colar-de-vertebras.webp": {
+      "sha256": "ea2a15d799ecb3884a3eff9d3c2beb163a0abe9fe0a3c75b91941c8e2d391680",
+      "bytes": 7864
+    },
+    "assets/catalog/items/tile-colar-de-vertebras.png": {
+      "sha256": "8db052ab0a29b4221399e911e4e6d476daac41e80fd3fc2adf78d68c06a26095",
+      "bytes": 35845
+    },
+    "assets/catalog/detail-dente-draconico.webp": {
+      "sha256": "5a27d4553fc30a4112be32b288f6e4d404741292c3a603920be2dd35cfa10796",
+      "bytes": 9066
+    },
+    "assets/catalog/items/detail-dente-draconico.webp": {
+      "sha256": "5a27d4553fc30a4112be32b288f6e4d404741292c3a603920be2dd35cfa10796",
+      "bytes": 9066
+    },
+    "assets/catalog/items/tile-dente-draconico.png": {
+      "sha256": "38aa1cfb73d98fbe9d62bbefe82050700b7693557c7869e952634dee65a4011c",
+      "bytes": 37359
+    },
+    "assets/catalog/detail-medalhao-lunar.webp": {
+      "sha256": "bcf365e5e44a39b0152d540967487a50fe5d1be1df3b00a7e64e79c319818ea7",
+      "bytes": 9836
+    },
+    "assets/catalog/items/detail-medalhao-lunar.webp": {
+      "sha256": "bcf365e5e44a39b0152d540967487a50fe5d1be1df3b00a7e64e79c319818ea7",
+      "bytes": 9836
+    },
+    "assets/catalog/items/tile-medalhao-lunar.png": {
+      "sha256": "db1738ce25bbfb3a10d665ebf129ea1175ccdbfee75f1ba60b9fca8d982f00bf",
+      "bytes": 38842
+    },
+    "assets/catalog/detail-frasco-de-esmeralda.webp": {
+      "sha256": "efd0f451189aace6bb1a02a8617549adb1ca3786ab66bd4ea52b46325e80aa4e",
+      "bytes": 7904
+    },
+    "assets/catalog/items/detail-frasco-de-esmeralda.webp": {
+      "sha256": "efd0f451189aace6bb1a02a8617549adb1ca3786ab66bd4ea52b46325e80aa4e",
+      "bytes": 7904
+    },
+    "assets/catalog/items/tile-frasco-de-esmeralda.png": {
+      "sha256": "8ec0dbec385e972d79db7294ae115fe6552d5d9653aa0c8a7f87abf5c04baeb3",
+      "bytes": 36010
+    },
+    "assets/catalog/detail-coracao-de-brasa.webp": {
+      "sha256": "155c634e438792514eec40220ccfc8643a815504fa80ec56444802a2f138e0f9",
+      "bytes": 7864
+    },
+    "assets/catalog/items/detail-coracao-de-brasa.webp": {
+      "sha256": "155c634e438792514eec40220ccfc8643a815504fa80ec56444802a2f138e0f9",
+      "bytes": 7864
+    },
+    "assets/catalog/items/tile-coracao-de-brasa.png": {
+      "sha256": "63a76bb365eae01b4d2e4c47de35925b8b1beae5b79dc3d4c675dce24cd0c59b",
+      "bytes": 36826
+    },
+    "assets/catalog/detail-amuleto-dos-quatro-ventos.webp": {
+      "sha256": "8b92872ef34f5995d915c97d5901d67be8f6778863bb353a6d72cfe0febfdd4c",
+      "bytes": 8994
+    },
+    "assets/catalog/items/detail-amuleto-dos-quatro-ventos.webp": {
+      "sha256": "8b92872ef34f5995d915c97d5901d67be8f6778863bb353a6d72cfe0febfdd4c",
+      "bytes": 8994
+    },
+    "assets/catalog/items/tile-amuleto-dos-quatro-ventos.png": {
+      "sha256": "461b9ec485b48a1d33f2bd6450b3140d920983b09efbc1795149a91c719aa769",
+      "bytes": 37973
+    },
+    "assets/catalog/detail-bussola-antiga.webp": {
+      "sha256": "017451ca853fccfe972cdaae7d7bf0c47f14ad6c667fc18adf2ea7a7c77c57d6",
+      "bytes": 8598
+    },
+    "assets/catalog/items/detail-bussola-antiga.webp": {
+      "sha256": "017451ca853fccfe972cdaae7d7bf0c47f14ad6c667fc18adf2ea7a7c77c57d6",
+      "bytes": 8598
+    },
+    "assets/catalog/items/tile-bussola-antiga.png": {
+      "sha256": "86845950ef62043e92b286aa8a88c71dd39a2d63d84fffa21d888690bf80d22c",
+      "bytes": 39627
+    },
+    "assets/catalog/detail-garra-de-ambar.webp": {
+      "sha256": "295eaf2e00982291b41096d42b512a59110be79a73cceee54c49acbb87eb93b0",
+      "bytes": 9258
+    },
+    "assets/catalog/items/detail-garra-de-ambar.webp": {
+      "sha256": "295eaf2e00982291b41096d42b512a59110be79a73cceee54c49acbb87eb93b0",
+      "bytes": 9258
+    },
+    "assets/catalog/items/tile-garra-de-ambar.png": {
+      "sha256": "dbed23aebd518143f006646e0bb6a06e3e7949822846a77f24db55d95702e5f0",
+      "bytes": 40043
+    },
+    "assets/catalog/detail-anel-de-ossos.webp": {
+      "sha256": "10d57c6fac406edaad0c463be85957ebb08dde299b805a63061ff8a9b3a727f5",
+      "bytes": 9290
+    },
+    "assets/catalog/items/detail-anel-de-ossos.webp": {
+      "sha256": "10d57c6fac406edaad0c463be85957ebb08dde299b805a63061ff8a9b3a727f5",
+      "bytes": 9290
+    },
+    "assets/catalog/items/tile-anel-de-ossos.png": {
+      "sha256": "fc86de19f62f33080093529ee7481b5474706f0680e5d9bedaab56500bda1da5",
+      "bytes": 39895
+    },
+    "assets/catalog/detail-aro-lunar.webp": {
+      "sha256": "449372d107bad3e2bdd63f2e748b67b0aaedfd12bb906662cd09c7ec64aaf2c9",
+      "bytes": 9068
+    },
+    "assets/catalog/items/detail-aro-lunar.webp": {
+      "sha256": "449372d107bad3e2bdd63f2e748b67b0aaedfd12bb906662cd09c7ec64aaf2c9",
+      "bytes": 9068
+    },
+    "assets/catalog/items/tile-aro-lunar.png": {
+      "sha256": "9681de1910259ba215a7a598ea003295b955abb30f2716c467004652cbb24a65",
+      "bytes": 40485
+    },
+    "assets/catalog/detail-serpente-de-cobre.webp": {
+      "sha256": "549a29335dde75238095983cecd70136b9f36da1e5b76c763b26bf194591cabc",
+      "bytes": 9968
+    },
+    "assets/catalog/items/detail-serpente-de-cobre.webp": {
+      "sha256": "549a29335dde75238095983cecd70136b9f36da1e5b76c763b26bf194591cabc",
+      "bytes": 9968
+    },
+    "assets/catalog/items/tile-serpente-de-cobre.png": {
+      "sha256": "efab40936ce0bff06fe97ffa07bbf92262fb68399dbc892f3750fc184d2125df",
+      "bytes": 40350
+    },
+    "assets/catalog/detail-selo-da-brasa.webp": {
+      "sha256": "1d9edf94a17edfd0c0fcdefa4a0c0c096c92bbba5e8af746d48aca1ddce3075e",
+      "bytes": 8698
+    },
+    "assets/catalog/items/detail-selo-da-brasa.webp": {
+      "sha256": "1d9edf94a17edfd0c0fcdefa4a0c0c096c92bbba5e8af746d48aca1ddce3075e",
+      "bytes": 8698
+    },
+    "assets/catalog/items/tile-selo-da-brasa.png": {
+      "sha256": "df282f565e7e2d1e569cca16d737791c1463eba6f3ae6ce8f79fabcbcc512e6b",
+      "bytes": 38996
+    },
+    "assets/catalog/detail-anel-prismatico.webp": {
+      "sha256": "679bc5794ccc92a8a1a49fd7438a31a67b6c8dd7023ee78f6c2d3b2c20cb94de",
+      "bytes": 9392
+    },
+    "assets/catalog/items/detail-anel-prismatico.webp": {
+      "sha256": "679bc5794ccc92a8a1a49fd7438a31a67b6c8dd7023ee78f6c2d3b2c20cb94de",
+      "bytes": 9392
+    },
+    "assets/catalog/items/tile-anel-prismatico.png": {
+      "sha256": "d268141f9ba43f863e8b487ae910f97f7f844bda9b320212ed9ef0902a19a093",
+      "bytes": 41864
+    },
+    "assets/catalog/detail-selo-do-alquimista.webp": {
+      "sha256": "db2fe0238bbbf1fa681dec10d327884deda404426b244dd78ea917dbb53b3e8d",
+      "bytes": 8784
+    },
+    "assets/catalog/items/detail-selo-do-alquimista.webp": {
+      "sha256": "db2fe0238bbbf1fa681dec10d327884deda404426b244dd78ea917dbb53b3e8d",
+      "bytes": 8784
+    },
+    "assets/catalog/items/tile-selo-do-alquimista.png": {
+      "sha256": "06a5060c18f9f60e5fa1703e676dee8b0d62983d94e581cb1e85dcbf30885acf",
+      "bytes": 39228
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "result": "passed",
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "concepts": [
+    {
+      "id": "florete",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    },
+    {
+      "id": "machado-de-batalha",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    },
+    {
+      "id": "ancora-partida",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    },
+    {
+      "id": "espada-montante",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    },
+    {
+      "id": "martelo-de-guerra",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    },
+    {
+      "id": "alabarda",
+      "source": [
+        1586,
+        992
+      ],
+      "master": [
+        1024,
+        640
+      ],
+      "trueAlpha": true,
+      "cleanMasterCorners": true,
+      "notClipped": true,
+      "upscaled": false
+    }
+  ],
+  "activeFilesUnchanged": 308,
+  "v2ArtFilesUnchanged": 18,
+  "cosmeticOnly": true,
+  "visualApproval": "pending-user-review",
+  "gameplayTests": "not run: preview-only; no active files changed",
+  "sourceAlphaNote": "Florete and alabarda sources contain alpha1 corner quantization dust. Visible-alpha crop threshold8; all final master corners are exactly alpha0."
+}

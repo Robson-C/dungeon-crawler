@@ -1,0 +1,14 @@
+{
+  "source": "assets/catalog/skills/background.png",
+  "sourceSha256": "82c5b21d51f80d895de024fc3332baa47980268fc25f00a1f94a7883edeaaab9",
+  "crop": {
+    "x": 1174,
+    "y": 691,
+    "width": 378,
+    "height": 30
+  },
+  "target": "assets/catalog/skills/divider.png",
+  "sha256": "99984c678bee626b9a5b5f68e693b3b1ae0e2e8b49ed61ef3635d37e54b8ca7c",
+  "method": "Keep source RGB; alpha from warm gold chroma and brightness, discard dark cool stone. No scene resampling or new ornament.",
+  "tool": "tools/prepare-catalog-divider.cjs"
+}

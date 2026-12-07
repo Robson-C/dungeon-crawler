@@ -195,7 +195,10 @@ const run = code => vm.runInContext(code, sandbox);
 async function setup({ profile = null } = {}) {
   if (profile !== null) profileStorage.setItem("chaos-crawl.profile", JSON.stringify(profile));
   for (const file of fs.readdirSync(path.join(root,"assets"),{recursive:true})) {
-    if (/\.(png|webp)$/.test(file) && !file.startsWith("backups")) {
+    // Production sources/masters are offline evidence, never game images. Keep
+    // them out of Canvas memory; hash/crop tests still read them explicitly.
+    const offlineCharacterSource=file.startsWith('characters') && /(^|[\\/])sources[\\/]|(^|[\\/])(approved-race|identity|master|master-retry|placements|registration-proof)\.png$/.test(file);
+    if (/\.(png|webp)$/.test(file) && !file.startsWith("backups") && !offlineCharacterSource) {
       loaded.set("assets/"+file.replaceAll("\\","/"), await raster.loadImage(path.join(root,"assets",file)));
     }
   }
@@ -251,4 +254,17 @@ async function setup({ profile = null } = {}) {
 
 function itemName(slot) { return slot.attrs["aria-label"]?.split(": ").slice(1).join(": "); }
 
-module.exports = { setup, itemName };
+// Historic character fixtures used the published short sword. Read that reference
+// from Git in memory; current weapon tests always keep using production art.
+let referenceSword;
+async function historicalShortSword() {
+  if (!referenceSword) {
+    const cp = require('node:child_process');
+    const data = cp.execFileSync('git', ['show', '76fee4473b5abc149f717949411ddacdc630b4d8:assets/short-sword.png'], {cwd:root,maxBuffer:8e6});
+    const asset = 'validation-reference://76fee44/short-sword.png';
+    loaded.set(asset, await raster.loadImage(data));
+    referenceSword = {id:'short-sword',category:'weapon',name:'Espada de guarda reta',damage:{min:1,max:5},icon:asset,weaponSprite:asset};
+  }
+  return referenceSword;
+}
+module.exports = { setup, itemName, historicalShortSword };

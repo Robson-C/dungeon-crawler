@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "pointsPerLevel": 2,
+  "pooledPoints": 6,
+  "cases": "Full world/clock/timer pause, partial choice, repeated points, cancel guard, no catch-up, lethal enemy frame, poison, scheduled second cut, resources and live inventory",
+  "limitation": "Local DOM/events and actual simulation; native browser layout/interaction unverified"
+}
+

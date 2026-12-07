@@ -2,176 +2,251 @@
   {
     "id": "short-sword",
     "icon": "assets/short-sword.png",
-    "sha256": "29bea7a3a2faaaa9c0b5f34a41bb8af6495dc89425b3282ddaacc1efe2a343c7",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "0cbe81d2435998abafb26eaea05c834b093090070ca98b5e162b40d202c00ad9",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+    "masterSha256": "30b8f1f582313e315902c8b036922d45e1c845a073c412e1724cbe6c8be01716",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-short-sword.webp"
   },
   {
     "id": "curved-sabre",
     "icon": "assets/sabre-curved.png",
     "sha256": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/curved-sabre.png",
+    "masterSha256": "1daba4051bb18f21ac65375b81727bd4305fdfc90e97f8536a946353c450bab8",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-curved-sabre.webp"
   },
   {
     "id": "crystal-sword",
     "icon": "assets/crystal-sword.png",
     "sha256": "f1f17bf16d43ed216ff795307b7a4dcbf95772f9c45006fedcfd84516524fceb",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/crystal-sword.png",
+    "masterSha256": "1c483fac7859709e9dafd467eeacc3834ff26b208ffa4ae7005abe96d1031869",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-crystal-sword.webp"
   },
   {
     "id": "spear",
     "icon": "assets/spear-cartoon.png",
     "sha256": "1086cc7c2da378f762ef095a0a8be58da60b3d7b732cca9e206b8f6fbc9211eb",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/spear.png",
+    "masterSha256": "65efbbff47c4e765aeba26d7da0e4133060e67ba8e6beb9243704cd04ae768af",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-spear.webp"
   },
   {
     "id": "adaga-de-osso",
     "icon": "assets/items/adaga-de-osso.png",
     "sha256": "fb6ec79b98ca70d76cbbdc68aeb8aa9832dcf0ec3b5a860a3f75dc3395d3764c",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/adaga-de-osso.png",
+    "masterSha256": "a1d00bb4710c2efdf10c190e9fe4f2e12b16c3e381ab4f364e374d779bb2e15b",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-adaga-de-osso.webp"
   },
   {
     "id": "machado-de-ferro",
     "icon": "assets/items/machado-de-ferro.png",
     "sha256": "ff801e4209fa9fc1bceeb33896f07d2b72f865d1886c1905f9e7590c9758fcc7",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-de-ferro.png",
+    "masterSha256": "3dd9da7442ee70cb0b916867483543dba1102983448db8a462aef370b465ddc9",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-machado-de-ferro.webp"
   },
   {
     "id": "machado-draconico",
     "icon": "assets/items/machado-draconico.png",
     "sha256": "311301ba7ec84f2ceee70655345e8ac7ffeb5dbc855bf89023b047fb3bebc4e2",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-draconico.png",
+    "masterSha256": "70e24b4e215383483b9327c77d6fbc4cf9a77105ca1bdaed0b32e0e68ee9b556",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-machado-draconico.webp"
   },
   {
     "id": "maca-de-bronze",
     "icon": "assets/items/maca-de-bronze.png",
     "sha256": "1e95390fc68593887e76d2dff4862c9e9685197aaeb598dfd14e872c61963e4b",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/maca-de-bronze.png",
+    "masterSha256": "2da4983b3a5d6da9ab93e972ed33787498ed5c9d441718d55ceaedf32c3eab76",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-maca-de-bronze.webp"
   },
   {
     "id": "martelo-de-pedra",
     "icon": "assets/items/martelo-de-pedra.png",
     "sha256": "4571a870d692c243ee5cb787097a3324f60113ed4634c5ffa3900b1f0312761b",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/martelo-de-pedra.png",
+    "masterSha256": "7b482442f18f368a068a214cb512db64b5a53e0791a9b3a91196eae8295544c0",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-martelo-de-pedra.webp"
   },
   {
     "id": "espada-serrilhada",
     "icon": "assets/items/espada-serrilhada.png",
     "sha256": "542e99f777b929ba48621ea9a140401b2b5b4a0eadcce49c2fe04f6a27850c93",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/espada-serrilhada.png",
+    "masterSha256": "9802cfc4ae0c7df10182bea62199648db00bed50a6ca57481891de8832a32cb9",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-espada-serrilhada.webp"
   },
   {
     "id": "lamina-de-obsidiana",
     "icon": "assets/items/lamina-de-obsidiana.png",
     "sha256": "e2bd078ec4c0a8ae3caf5e67dc5a83cd3cafc1afed9d9318ef251c135108a2e3",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/lamina-de-obsidiana.png",
+    "masterSha256": "216e967e68455a4319ac442b08ccd21bc095b96773dbe03e729ff65a69bbde35",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-lamina-de-obsidiana.webp"
   },
   {
     "id": "foice-curta",
     "icon": "assets/items/foice-curta.png",
     "sha256": "602546b941b7347798eacc7543a31d61b1946371202cdf18fe6dc809770208f4",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/foice-curta.png",
+    "masterSha256": "fec0cbd3087a7d76435aa9a10582fa901e4761b18d3458278f0146ea281d2244",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-foice-curta.webp"
   },
   {
     "id": "tridente-de-cobre",
     "icon": "assets/items/tridente-de-cobre.png",
     "sha256": "bff4a7e4cdcbde03693632ac6298df028fd64682be298f118e2d8aedfe5d71bc",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/tridente-de-cobre.png",
+    "masterSha256": "e4d8a3b85e748ecbaced46e4853c6763851bceb867d8b7d46184e30939e5eb27",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-tridente-de-cobre.webp"
   },
   {
     "id": "lanca-de-osso",
     "icon": "assets/items/lanca-de-osso.png",
     "sha256": "d757e13f144ea68a2d82af2351270815114a06331c42284d0a64e52afa4e47db",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/lanca-de-osso.png",
+    "masterSha256": "e1927d310751991a0dcd39420cacef6a21f324c79dc712133bb5ea600b3a3508",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-lanca-de-osso.webp"
   },
   {
     "id": "cutelo-do-alquimista",
     "icon": "assets/items/cutelo-do-alquimista.png",
     "sha256": "8a471372698d8a6bc333520e7b332698cca62328f0c423c5d667175e8cd360f7",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/cutelo-do-alquimista.png",
+    "masterSha256": "0b4143ed15ca98cde7c12730164244533bc51971ed0c3b807d43358d3de6a8d5",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-cutelo-do-alquimista.webp"
   },
   {
     "id": "peixe-parrudo",
     "icon": "assets/items/peixe-parrudo.png",
     "sha256": "337a1ccbf5ad5982de679e42c56a9e59eae502102c0447155bd5072c811be3b4",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/peixe-parrudo.png",
+    "masterSha256": "b5614b91c543ea38a9e997e7944abeb1b571c60bcb51dd80ace56b6fd96fcd91",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-peixe-parrudo.webp"
   },
   {
     "id": "cenoura-gigante",
     "icon": "assets/items/cenoura-gigante.png",
     "sha256": "4655b9ee8beabc7ca83e0f7d323b3526c7a6d0662ba0bc67f51500ab3ecd9048",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/cenoura-gigante.png",
+    "masterSha256": "6a3c12e5ecaaa4bddd18e91b8e6c538214e0955c1ccde435dc5ce16049756753",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-cenoura-gigante.webp"
   },
   {
     "id": "pa-de-coveiro",
     "icon": "assets/items/pa-de-coveiro.png",
     "sha256": "d30a24528adb826d774ae8ca2cc039ba8e754c53397c04725f399421cbc1c1e6",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/pa-de-coveiro.png",
+    "masterSha256": "baeb03fe6c7bd4109ba8254e4a2cdd4f5404ff52bea796bdb408dae329b069dc",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-pa-de-coveiro.webp"
   },
   {
     "id": "frigideira-de-ferro",
     "icon": "assets/items/frigideira-de-ferro.png",
     "sha256": "621f2ef2a09b59afb0fbd3f1d1b483d4b64f564331f7e623a4aed0c215a775da",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/frigideira-de-ferro.png",
+    "masterSha256": "191a72309084be812c3d85aa5fcc9a2e21393fcc4263bd9cd6825745fca828e2",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-frigideira-de-ferro.webp"
   },
   {
     "id": "ancora-partida",
     "icon": "assets/items/ancora-partida.png",
-    "sha256": "587b002aa05d60d23286e3e27a18051e8fb3b9bdcd5f0746860fc6149dd4749e",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "665b146fcafbc93208bc217cb876ac3b05904b4721a42223ab0d99ab14b61cc1",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/ancora-partida.png",
+    "masterSha256": "c1905222e282a6d7d6d1fecd61ed126f57be1e55f5e7ee75e9d2d6f10d07bd33",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-ancora-partida.webp"
   },
   {
     "id": "espada-montante",
     "icon": "assets/items/espada-montante.png",
-    "sha256": "e35dfd5aa0e49bf1ea9276992b68c11843d4b77af4657374460591c5ecf416ce",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "9b5aa50424e9c737faa75a92487c26676d990764a33989aad1bfb2400eb780e8",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/espada-montante.png",
+    "masterSha256": "cb6f1e6b50ad3d9116e13715572067991cd97e0ff03b96e92d0c3f4c622deb9d",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-espada-montante.webp"
   },
   {
     "id": "machado-de-batalha",
     "icon": "assets/items/machado-de-batalha.png",
-    "sha256": "4f21aec4db1de405c1c4175033b3967f7325d5eb19dfb0478acebf9e6380bb77",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "d60abff3cdb95542754306afa5f63e5a63e79238f8dd890f7901e05ef92533ea",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/machado-de-batalha.png",
+    "masterSha256": "213207d169bfb509cda8a610b404f2c0be57fd2e53c79522319395e28131d3b9",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-machado-de-batalha.webp"
   },
   {
     "id": "martelo-de-guerra",
     "icon": "assets/items/martelo-de-guerra.png",
-    "sha256": "0b67e2219f15262dcabb4e9d517eee2565cf03c8e0e3d9008c0798bbe9fdf1c1",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "6babac43da1d5a83830ce0e3ee7b193ea8e3e377c7e53f7c43c5ac36f06fb71f",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/martelo-de-guerra.png",
+    "masterSha256": "c079987ee344d8b14bc893f460f9ee0b30040856a898b2e3d8c3ab65f94f74a0",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-martelo-de-guerra.webp"
   },
   {
     "id": "alabarda",
     "icon": "assets/items/alabarda.png",
-    "sha256": "cd8067e733db65d6ffb865b8af8e2d4b3116907e1f3c7f7d73c6320096ee2a4e",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "51c530bc1a85e9e7728b4941ebcbc8aebb37e09e84e12a51a26329103368c9aa",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/alabarda.png",
+    "masterSha256": "185569df6e5e50c2d0cfb9c04ee1017202ad2149c948a37b034393cf4fa3be69",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-alabarda.webp"
   },
   {
     "id": "florete",
     "icon": "assets/items/florete.png",
-    "sha256": "9e2edcc696a82c19cdc09a4772b5f287fa8d82ef07583dfc898d8099fbe212b5",
-    "thumbnailPose": "original icon rotated -45 degrees",
+    "sha256": "70f321f841d11971d102a6fdf09efa125d5af45f7750a0de36f1e0605fe33acb",
+    "thumbnailPose": "approved master rotated -45 degrees",
+    "thumbnailSource": "docs/arte-itens/conceitos-v3/mestras/florete.png",
+    "masterSha256": "4b4aaaafadd920c93cdbdbe9c0355c846afb03710b9fe28d6cbf6ca34c6371e3",
+    "artStandard": "item-art-standard.json",
     "detailSource": "assets/catalog/detail-florete.webp"
   },
   {
@@ -179,6 +254,9 @@
     "icon": "assets/items/elmo-com-viseira.webp",
     "sha256": "1df4ad3a115e1c6ad77c685ac6f9cb9144c82e0f0127649b31c39c7a13467386",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/elmo-com-viseira.png",
+    "masterSha256": "1746ebc2d3696967ef4168852b047393a4af6491ada66418375ea44bef630657",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-elmo-com-viseira.webp"
   },
   {
@@ -186,6 +264,9 @@
     "icon": "assets/items/elmo-de-chifres.webp",
     "sha256": "51a17400f641828f719a69bbacc8b59741880dc6d1b6d8830adb3a95f0733ae2",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/elmo-de-chifres.png",
+    "masterSha256": "5ed31278e6b2b27d02e8136063cce3d869a7d38ec9e8e1992e476ace4c62f9c0",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-elmo-de-chifres.webp"
   },
   {
@@ -193,6 +274,9 @@
     "icon": "assets/items/capuz-em-runas.webp",
     "sha256": "68639a13ff23804c86205b56c2a356eb1b0cd5c80d3aaefbe1bdfe60667e910a",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/capuz-em-runas.png",
+    "masterSha256": "98dae6fd271c91431ac9f8a2a189e6748fd549e6610c7b994de782eb8d0b4beb",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-capuz-em-runas.webp"
   },
   {
@@ -200,6 +284,9 @@
     "icon": "assets/items/diadema-de-ambar.webp",
     "sha256": "80e2fefdf43dc390e0fe6080a0f180c163c6eabb9ef9abf1ab160672a615e6cc",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/diadema-de-ambar.png",
+    "masterSha256": "a2f56250560bab0cee31dbe1472e602c4162f23447a4400ade3495db00362e4e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-diadema-de-ambar.webp"
   },
   {
@@ -207,6 +294,9 @@
     "icon": "assets/items/mascara-de-ossos.webp",
     "sha256": "1d861ab9e0dabe0889b47a0358cd93742387c397663c2aa7fe19bb898464590f",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-de-ossos.png",
+    "masterSha256": "1d012d970f4f273f5eb20c9e825a59a1d5e38cf984a9b9dcd833cde1f36f960e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-mascara-de-ossos.webp"
   },
   {
@@ -214,6 +304,9 @@
     "icon": "assets/items/elmo-draconico.webp",
     "sha256": "a14424e0e00b6ea49a1885596d968d3bb64f41e3ebb72377ef0e34438dfa6558",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/elmo-draconico.png",
+    "masterSha256": "61f27b11ddc7ce95c50567d9e171053fc05c9f3ca8514623abaf5f215de76853",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-elmo-draconico.webp"
   },
   {
@@ -221,6 +314,9 @@
     "icon": "assets/items/capuz-do-explorador.webp",
     "sha256": "9e2feb07d36990eb0dc8a8486dab28e5c97d48d114c0ba0f1e57e45e6175a29a",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-do-explorador.png",
+    "masterSha256": "00dac945afe6c28ad50d5af493273de6922ab3e82afdc6773934588e22daa1c5",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-capuz-do-explorador.webp"
   },
   {
@@ -228,6 +324,9 @@
     "icon": "assets/items/capuz-elemental.webp",
     "sha256": "d0f60aee03f95e8aec70f8ea5e70607fe70c5bb906cac10fea4608672bd0b5ee",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-elemental.png",
+    "masterSha256": "817d53f0b34be7029b5bddd721e321b937b57aaf9f9f377f2eee2be3ac66533c",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-capuz-elemental.webp"
   },
   {
@@ -235,6 +334,9 @@
     "icon": "assets/items/touca-do-alquimista.webp",
     "sha256": "5a026cb0380985a3fc05c0fe7d1286541907343b75e0042d52d6383dd62d8e69",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/touca-do-alquimista.png",
+    "masterSha256": "c92c9c00d6bb54f218aafdd3be1840f1ec2cedb71e147f3002f62eecb4da068d",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-touca-do-alquimista.webp"
   },
   {
@@ -242,6 +344,9 @@
     "icon": "assets/items/mascara-solar.webp",
     "sha256": "c5710f224063bfa6c349469f5faede70ff9d915fd021b3755dd746a2cd4cd927",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-solar.png",
+    "masterSha256": "9f5c8f66451147386b8617386d8d78cfdfc99f5ffddb4507a03a8a046271dc08",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-mascara-solar.webp"
   },
   {
@@ -249,6 +354,9 @@
     "icon": "assets/items/peitoral-de-placas.webp",
     "sha256": "8e77a7472457ba16220aa2da556f78c9e5879188eb0bd30283ad357ccaf023c3",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/peitoral-de-placas.png",
+    "masterSha256": "415c56d2cadf61903050869e813bd1f682df198925ee0e801a45471244d9772e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-peitoral-de-placas.webp"
   },
   {
@@ -256,6 +364,9 @@
     "icon": "assets/items/gibao-de-couro.webp",
     "sha256": "8d03bab69326e3b2c12ec70e2e14aadf5c8a1d754188ba5b9e6c438340345297",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/gibao-de-couro.png",
+    "masterSha256": "e4aa48341cbd7ff8e03eee0523ede585f23f3f0f32dee5c0a08fe21bf9777c2f",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-gibao-de-couro.webp"
   },
   {
@@ -263,6 +374,9 @@
     "icon": "assets/items/couraca-laminada.webp",
     "sha256": "56057322210c7e109e3e8b3420b88f5f08ad73ae58626290d3736028eef3dccd",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/couraca-laminada.png",
+    "masterSha256": "214fe1b96dad9deae3b6ef39d1a30d17fc2abc71ed4671fab871adfe1dbd7fa6",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-couraca-laminada.webp"
   },
   {
@@ -270,6 +384,9 @@
     "icon": "assets/items/cota-de-malha.webp",
     "sha256": "9c8d93995a2d10875eae6fe94fae80822c8b5566728eec013fa599bb8391a61d",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/cota-de-malha.png",
+    "masterSha256": "15f79aeb33d44193a0836a833299874ef28018400115d19cd7fb1b66643ffc8b",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-cota-de-malha.webp"
   },
   {
@@ -277,6 +394,9 @@
     "icon": "assets/items/peitoral-de-escamas.webp",
     "sha256": "5da03c70940349c7624205dc7aad4b07f8a5af716d8cc79e315dd9c55cb456c1",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/peitoral-de-escamas.png",
+    "masterSha256": "1bd51aa60b20c144a8b4158f8f543c4860f3a1204dd4b7d2088b65d90d472848",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-peitoral-de-escamas.webp"
   },
   {
@@ -284,6 +404,9 @@
     "icon": "assets/items/brigantina-negra.webp",
     "sha256": "55e1139eb694e4902de8d19e8ec2ab1c3ecd605b3349fe996e1dc600e48febb2",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/brigantina-negra.png",
+    "masterSha256": "980bdd8e3f34c3734c19280bcdba9cd6d925a5e570c56243c09a79313036c20c",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-brigantina-negra.webp"
   },
   {
@@ -291,6 +414,9 @@
     "icon": "assets/items/colete-carmesim.webp",
     "sha256": "1cc83128dcf6bc12862d3ad4dc16d9fac1c6864298b6ec5b3ee2dbc5523cf723",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/colete-carmesim.png",
+    "masterSha256": "2b074958ce7d5afde493467e47019e197fa81b5393850475a3e51cd01db1899c",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-colete-carmesim.webp"
   },
   {
@@ -298,6 +424,9 @@
     "icon": "assets/items/armadura-de-ossos.webp",
     "sha256": "dd84fd32454281ea8f1ac03729911e8e24ef2cc4f27d4e35cb395c1e205a07fb",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/armadura-de-ossos.png",
+    "masterSha256": "fbd2233f7680b3dbf15cdfe60fc3b88422141dad77c2dcdaf12e47767aba4d69",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-armadura-de-ossos.webp"
   },
   {
@@ -305,6 +434,9 @@
     "icon": "assets/items/manto-elemental.webp",
     "sha256": "373a004c5dda440cfa1e2e35c1c4e6d9a07507f32f65108c150303563f52f447",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/manto-elemental.png",
+    "masterSha256": "c27be5c7eac14b113846c568bc8d79127641ca8a6e2115f7d92afcf768b6f696",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-manto-elemental.webp"
   },
   {
@@ -312,6 +444,9 @@
     "icon": "assets/items/avental-do-alquimista.webp",
     "sha256": "ce698eceb5a0cf3fb29e8fa6b416d792ebb77545c2fea5088f1f69778131105a",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/avental-do-alquimista.png",
+    "masterSha256": "2d1485b77b8f41d4f86733520bba1bce6efca263b88b5df78b27c9ae3c1b6c4c",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-avental-do-alquimista.webp"
   },
   {
@@ -319,6 +454,9 @@
     "icon": "assets/items/botas-de-montaria.webp",
     "sha256": "4cf233c7d1864e1b491ab6e95b18a61b2e32c633019f3efcf659b0c09be4158f",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-montaria.png",
+    "masterSha256": "6e6c5d93372b33edac1f90d4f2049f3ca30d08a03475aba87824aa3e15e8b74e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-de-montaria.webp"
   },
   {
@@ -326,6 +464,9 @@
     "icon": "assets/items/botas-de-placas.webp",
     "sha256": "afd4e79c4e7844c9d80bc472cd64219b3c0e5458321fd51ee73c54c98d596b0e",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-placas.png",
+    "masterSha256": "cf78f38022f291520abb767e98feb20b3cf5afb6acc9c05aed27dd3d3ffd43a4",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-de-placas.webp"
   },
   {
@@ -333,6 +474,9 @@
     "icon": "assets/items/botas-de-tecido.webp",
     "sha256": "95386274fced24925097f3d2fe58b3109fca745488cc807bf2607a5951627f87",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-tecido.png",
+    "masterSha256": "2e57d2d592872968565d0fb07291b7b49cc2e6baaf786f04575597f8c53c72b2",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-de-tecido.webp"
   },
   {
@@ -340,6 +484,9 @@
     "icon": "assets/items/botas-de-malha.webp",
     "sha256": "c2c28a5cdc2d29e5390dbce15e6c7a87b00b16f9cf6f681b88dda3fff18c181a",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-malha.png",
+    "masterSha256": "4d8b57165893890f3fd5a6003e13688b7f402cf67eef5f8fde4eba0fcb3ca666",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-de-malha.webp"
   },
   {
@@ -347,6 +494,9 @@
     "icon": "assets/items/botas-draconicas.webp",
     "sha256": "92f5eb9c2e826060b42fc2e8c37ef04a6e8bb57010c1c4714bd38bfb5b7ec06c",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-draconicas.png",
+    "masterSha256": "c7da64c943fb68aacc052b78bc5ebcc13555514f533c285cb6eac14411ba995c",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-draconicas.webp"
   },
   {
@@ -354,6 +504,9 @@
     "icon": "assets/items/sandalias-do-andarilho.webp",
     "sha256": "9d8fb45ca8992ad6518df99199486494585d0a7f5eb60b51990ce6caf76b8181",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/sandalias-do-andarilho.png",
+    "masterSha256": "08ffe6305e756234470fd7a5b5efba3552bfbb5f33aec1fc3d22fd513b9ca726",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-sandalias-do-andarilho.webp"
   },
   {
@@ -361,6 +514,9 @@
     "icon": "assets/items/botas-do-vigia.webp",
     "sha256": "75c0f99f10f6ca94b1a4af925d376c3f842a55b813a143536d006e6e63265cee",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-vigia.png",
+    "masterSha256": "3150ae329491662ea11ae9bea74e3604a29afa736b7d43f8744a332be7a99ba1",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-do-vigia.webp"
   },
   {
@@ -368,6 +524,9 @@
     "icon": "assets/items/grevas-de-ossos.webp",
     "sha256": "2b437456fe2044d1e37028399c0c1435a191bd58e50d3c85a89d3e243efc7c1d",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/grevas-de-ossos.png",
+    "masterSha256": "003aadeb5d156eab90dec9b400ee2655e4d91375da638b175ade3ed2b953a99a",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-grevas-de-ossos.webp"
   },
   {
@@ -375,6 +534,9 @@
     "icon": "assets/items/botas-de-pele.webp",
     "sha256": "d4702b8d0948d9f27ddf64279691b0ce20acd01ea158c3fbfea23ad19bf84430",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-pele.png",
+    "masterSha256": "eac5a99dcad1a97bbb50d524e7d6691eb492da8ebe450f4ff827e3dcba2ad1f5",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-de-pele.webp"
   },
   {
@@ -382,6 +544,9 @@
     "icon": "assets/items/botas-do-alquimista.webp",
     "sha256": "4c50a6d50faa34e4f15cd3b8f99edb9eb300a0848209b41c74c42ac2305e7b86",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-alquimista.png",
+    "masterSha256": "fa786350e18a8c3bb7a892d39d38f21e1bd9f2380b99e8262e62dcb3cf4a91a1",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-botas-do-alquimista.webp"
   },
   {
@@ -389,6 +554,9 @@
     "icon": "assets/items/presa-em-cordao.webp",
     "sha256": "07c586e0902d03d334881bed7371baf998782e199f770d8771da62e8c491da77",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/presa-em-cordao.png",
+    "masterSha256": "e1a7865b3bdc32f54e91fef6b26ae233b3d2da2f2cbd796198c3b1ae8881925e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-presa-em-cordao.webp"
   },
   {
@@ -396,6 +564,9 @@
     "icon": "assets/items/medalhao-solar.webp",
     "sha256": "8777c412e181c64fb120fc64ed5d427af96f7e7b7aea8cf10aceabb95d80a9fd",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/medalhao-solar.png",
+    "masterSha256": "93d4b76eaf1d1c5d9e8d0ed21980484122bdaede1388f371eb5c4789ce8aa315",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-medalhao-solar.webp"
   },
   {
@@ -403,6 +574,9 @@
     "icon": "assets/items/pingente-de-jade.webp",
     "sha256": "173949be4806b609516a58b1b11e02327415c34225160fd00fd2fa7b3cbdd26f",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/pingente-de-jade.png",
+    "masterSha256": "c389e2dbb33d8a4c8c622ad8923a90c826160ea3849e101a81a04bd8eacfa341",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-pingente-de-jade.webp"
   },
   {
@@ -410,6 +584,9 @@
     "icon": "assets/items/colar-de-vertebras.webp",
     "sha256": "6f0ab7c4ded0782757354006518f0a481714f03c0a0a0c568cfc73d4f38a6202",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/colar-de-vertebras.png",
+    "masterSha256": "dc3a87797607d1a74b390f8be5f31eb3d81f537eddd85fe55d6be6b37919e758",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-colar-de-vertebras.webp"
   },
   {
@@ -417,6 +594,9 @@
     "icon": "assets/items/dente-draconico.webp",
     "sha256": "19567e5857d58df1f6d9551b2d1b740c34951cb756f999ae27046bd50e23cf23",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/dente-draconico.png",
+    "masterSha256": "e1bd1c4a9e4024dfa8b7b64291e2cd53af23caccd5e95c6b47882c7ba5628400",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-dente-draconico.webp"
   },
   {
@@ -424,6 +604,9 @@
     "icon": "assets/items/medalhao-lunar.webp",
     "sha256": "d270c56405dbf67ca84ea1df4659e32ae4ee1d69ebaeef6cb3000a34fa357a04",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/medalhao-lunar.png",
+    "masterSha256": "adf2711259f216198152f9f5b940307585b9301d12bf30e4af696155a47ebf58",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-medalhao-lunar.webp"
   },
   {
@@ -431,6 +614,9 @@
     "icon": "assets/items/frasco-de-esmeralda.webp",
     "sha256": "497e768ac5e0c1b3a3ca697831ede24c0d2ed8282d5da4f735035b5f81e68ec2",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/frasco-de-esmeralda.png",
+    "masterSha256": "1a402f896d04051eb8d0ea3aa05b5a6465f6decee0397574fbf44779c6cccd59",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-frasco-de-esmeralda.webp"
   },
   {
@@ -438,6 +624,9 @@
     "icon": "assets/items/coracao-de-brasa.webp",
     "sha256": "00f94de726c8022819c394a88a61a00c2eafa058edcf10e2c6fd90c9efb6848d",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/coracao-de-brasa.png",
+    "masterSha256": "91ee2838ee205d170dabfbb621b5547b122f31d7d7cbadcc969cba308e17ef1f",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-coracao-de-brasa.webp"
   },
   {
@@ -445,6 +634,9 @@
     "icon": "assets/items/amuleto-dos-quatro-ventos.webp",
     "sha256": "d9159a9056b232dda1eefdce69b4fcb6148370a28e8b7b5fa297d89580437c76",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/amuleto-dos-quatro-ventos.png",
+    "masterSha256": "6effff8bb30a0ef71d17ecffe022f09e45a0687a35c0e9976b508ea5367bdaa7",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-amuleto-dos-quatro-ventos.webp"
   },
   {
@@ -452,6 +644,9 @@
     "icon": "assets/items/bussola-antiga.webp",
     "sha256": "8940923af9e06fd86db525246e6a853c18e51c808099ddff233e44b7eabdeae3",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/bussola-antiga.png",
+    "masterSha256": "bc18f5ab93db03e0c16eb5376d34ef5597d2f8aafbecdb05a7d9a47d6a5d74e7",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-bussola-antiga.webp"
   },
   {
@@ -459,6 +654,9 @@
     "icon": "assets/items/sinete-de-bronze.webp",
     "sha256": "65607b290120f92437527bc4e87049b63a3f1edba66a213d95dcc4cb26464f9e",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/sinete-de-bronze.png",
+    "masterSha256": "821228fcfa1794c447ce62e7988cf7a9aa667ead2216e9effb915c18fa4ab21e",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-sinete-de-bronze.webp"
   },
   {
@@ -466,6 +664,9 @@
     "icon": "assets/items/aro-de-espinhos.webp",
     "sha256": "e69d8b932c0ef19895a5ce90af63f4ca1644d60334fad82bcf5045f65711b3a1",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/aro-de-espinhos.png",
+    "masterSha256": "18b386479c03da5e76628f172feff67d9becf97874f9f60309b9962fa905f5eb",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-aro-de-espinhos.webp"
   },
   {
@@ -473,6 +674,9 @@
     "icon": "assets/items/anel-de-jade.webp",
     "sha256": "3517c3f295a6720c1fdb567c09aca42a251b71f5b0755de6a66efc464b45eb84",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/fontes-preservadas/mestras/anel-de-jade.png",
+    "masterSha256": "5ea3f9da678227f673d04e3f1835cd550c0c0018a5edac7617c619317bb55d29",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-anel-de-jade.webp"
   },
   {
@@ -480,6 +684,9 @@
     "icon": "assets/items/garra-de-ambar.webp",
     "sha256": "fc0ca70ad057ba3ae0c8bdbd476c98c3e0f43c93e564e441f58deabae782b825",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/garra-de-ambar.png",
+    "masterSha256": "6cc81b21d0c8a1e577efac529a62fd9a13ab451daae081ebbe59b0ca7f915e89",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-garra-de-ambar.webp"
   },
   {
@@ -487,6 +694,9 @@
     "icon": "assets/items/anel-de-ossos.webp",
     "sha256": "943e326a30a601e72582b1cf9a77ba0fa6e91498fd67dc50302789f7d9d84400",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-de-ossos.png",
+    "masterSha256": "d62bf41cad5656b3d2f972fc79c4e6dc780ab89ab3faa18d2cb8b22d012e629d",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-anel-de-ossos.webp"
   },
   {
@@ -494,6 +704,9 @@
     "icon": "assets/items/aro-lunar.webp",
     "sha256": "2ee69a3c30276e0e3daae9c1913714b7cee463322979683504f541ebfcd2037c",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/aro-lunar.png",
+    "masterSha256": "b8c84723b5f14bf7549cbd70e886fc8b70fcc9f85ea58ffa47e8858a00b4e923",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-aro-lunar.webp"
   },
   {
@@ -501,6 +714,9 @@
     "icon": "assets/items/serpente-de-cobre.webp",
     "sha256": "2a37ecab8bc92445235d1993726b356a5e90555c528ae4e45542ec9fa4145076",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/serpente-de-cobre.png",
+    "masterSha256": "a89055830a9e97d4e20c43d1559488b8eb3d9ab33f812bf1ff856be75547ce8f",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-serpente-de-cobre.webp"
   },
   {
@@ -508,6 +724,9 @@
     "icon": "assets/items/selo-da-brasa.webp",
     "sha256": "f2c94b4c9481fdd2cacc70a821cc9397087b1912750932553fdf30c6f11668db",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-da-brasa.png",
+    "masterSha256": "d2b483e53acf3c4c18cdbf05a02c90bfe130e0df6d1caaff17bc006e511af569",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-selo-da-brasa.webp"
   },
   {
@@ -515,6 +734,9 @@
     "icon": "assets/items/anel-prismatico.webp",
     "sha256": "e290aed995247db315b9f569d18e849600ad977aa882d0be5bb10f782735d6e9",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-prismatico.png",
+    "masterSha256": "210cffce5dd7bfda08cb3a29824939e73ded6ad8f6d8472d9ae85f811ea48687",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-anel-prismatico.webp"
   },
   {
@@ -522,6 +744,9 @@
     "icon": "assets/items/selo-do-alquimista.webp",
     "sha256": "49b48a34f4ae1a1f026b17e0b1f73207c96d4ca1007ef18a192d41fea6a20434",
     "thumbnailPose": "original icon",
+    "thumbnailSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-do-alquimista.png",
+    "masterSha256": "51b7181ce6b72ed2e87b6b7bad09846a7bb6931dc72c455d353dd32b75ae8695",
+    "artStandard": "catalog-item-sources.json",
     "detailSource": "assets/catalog/detail-selo-do-alquimista.webp"
   }
 ]

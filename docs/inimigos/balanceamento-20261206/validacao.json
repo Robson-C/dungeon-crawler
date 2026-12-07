@@ -1,0 +1,66 @@
+[
+  {
+    "test": "progressao-inimigos",
+    "started": "2026-12-06T22:12:17.431Z",
+    "finished": "2026-12-06T22:13:03.731Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "progressao-inimigos-1796595183730.log"
+  },
+  {
+    "test": "perfis-inimigos",
+    "started": "2026-12-06T22:13:03.734Z",
+    "finished": "2026-12-06T22:13:40.595Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "perfis-inimigos-1796595220595.log"
+  },
+  {
+    "test": "pool-50",
+    "started": "2026-12-06T22:13:40.596Z",
+    "finished": "2026-12-06T22:14:44.480Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "pool-50-1796595284478.log"
+  },
+  {
+    "test": "catalogo-menu",
+    "started": "2026-12-06T22:14:44.481Z",
+    "finished": "2026-12-06T22:16:05.412Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "catalogo-menu-1796595365411.log"
+  },
+  {
+    "test": "chefe-andar",
+    "started": "2026-12-06T22:16:05.412Z",
+    "finished": "2026-12-06T22:17:27.484Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "chefe-andar-1796595447483.log"
+  },
+  {
+    "test": "status-elementais-inimigos",
+    "started": "2026-12-06T22:17:27.484Z",
+    "finished": "2026-12-06T22:18:05.175Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "status-elementais-inimigos-1796595485173.log"
+  },
+  {
+    "test": "regras-combate",
+    "started": "2026-12-06T22:18:05.176Z",
+    "finished": "2026-12-06T22:18:43.213Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "regras-combate-1796595523212.log"
+  },
+  {
+    "test": "simular-balanceamento-inimigos",
+    "started": "2026-12-06T22:18:43.214Z",
+    "finished": "2026-12-06T22:19:28.362Z",
+    "passed": true,
+    "exitCode": 0,
+    "log": "simular-balanceamento-inimigos-1796595568361.log"
+  }
+]

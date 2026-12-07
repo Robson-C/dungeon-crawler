@@ -1,0 +1,21 @@
+{
+  "result": "passed",
+  "gameChangesLimitedToHelp": true,
+  "lineEndingsNormalizedForComparison": true,
+  "preservedFiles": [
+    "style.css",
+    "catalog.js",
+    "catalog.css",
+    "items.js",
+    "character-rules.js",
+    "titles.js",
+    "abilities.js",
+    "inventory.js",
+    "enemy-definitions.js",
+    "chests.js",
+    "floor-boss.js"
+  ],
+  "gameplayRulesUnchanged": true,
+  "mainHtmlOnlyNewGuide": true,
+  "method": "Reverse the instructions-only edit and compare SHA256 with pre-task file, allowing line-ending normalization"
+}

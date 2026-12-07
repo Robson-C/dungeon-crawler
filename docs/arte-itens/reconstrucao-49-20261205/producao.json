@@ -1,0 +1,2053 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "base": "76fee4473b5abc149f717949411ddacdc630b4d8",
+  "authorization": "confirmed complete49/7lots, no interim sample approvals",
+  "provider": "built-in image_gen",
+  "runtimeSpritesPreserved": true,
+  "lots": [
+    {
+      "id": "armas-a",
+      "category": "weapon",
+      "items": [
+        {
+          "id": "curved-sabre",
+          "name": "Sabre de lâmina curva",
+          "category": "weapon",
+          "reference": "assets/sabre-curved.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nSabre de lâmina curva. Keep exactly the same broad silver crescent blade, warm gold D-shaped knuckle guard, brown wrapped grip and restrained blade nicks.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-1ee247ae-117c-4393-8927-6ffeed9d4b9e.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/curved-sabre.png",
+          "sourceSha256": "8a4c258a00bbd53d2b1ec20dbb705cb4e391aab4a9ec3e4b2f516aee51523893",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/curved-sabre.png",
+          "masterSha256": "1daba4051bb18f21ac65375b81727bd4305fdfc90e97f8536a946353c450bab8",
+          "normalization": {
+            "crop": {
+              "left": 37,
+              "top": 102,
+              "width": 1509,
+              "height": 674
+            },
+            "scale": 0.6361829025844931,
+            "resized": [
+              960,
+              429
+            ],
+            "offset": {
+              "left": 32,
+              "top": 105
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "1d684408326b9314b4fe4a8f9d3aab006cf3d74bfdbbefbed0c35cdd63a9e320"
+        },
+        {
+          "id": "crystal-sword",
+          "name": "Espada de cristal",
+          "category": "weapon",
+          "reference": "assets/crystal-sword.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nEspada de cristal. Keep the same leaf-shaped faceted GREEN crystal blade, dark steel guard with green collar, PURPLE wrapped grip and purple pommel gem. Do not change it to blue ice.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-3e6414c7-1310-40c8-86a5-262e6e611d6c.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/crystal-sword.png",
+          "sourceSha256": "86be65e40ba703aa5c258983487ec796d7a6a37ed6729e4eca105de65cf48e01",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/crystal-sword.png",
+          "masterSha256": "1c483fac7859709e9dafd467eeacc3834ff26b208ffa4ae7005abe96d1031869",
+          "normalization": {
+            "crop": {
+              "left": 22,
+              "top": 280,
+              "width": 1527,
+              "height": 446
+            },
+            "scale": 0.6286836935166994,
+            "resized": [
+              960,
+              280
+            ],
+            "offset": {
+              "left": 32,
+              "top": 180
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "f1f17bf16d43ed216ff795307b7a4dcbf95772f9c45006fedcfd84516524fceb"
+        },
+        {
+          "id": "spear",
+          "name": "Lança",
+          "category": "weapon",
+          "reference": "assets/spear-cartoon.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nLança. Keep the same warm brown wooden shaft, modest gold collars and broad leaf-shaped SILVER spear tip. Do not add a crossguard or convert into a sword.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-3fd312e3-a22a-4964-ad76-60a58a0ba4b9.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/spear.png",
+          "sourceSha256": "94c0b200a25f1034bd494f0be2fcd223cf825f8f0e87f79054ac2a15f0c55854",
+          "sourceSize": [
+            1774,
+            887
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/spear.png",
+          "masterSha256": "65efbbff47c4e765aeba26d7da0e4133060e67ba8e6beb9243704cd04ae768af",
+          "normalization": {
+            "crop": {
+              "left": 71,
+              "top": 337,
+              "width": 1633,
+              "height": 213
+            },
+            "scale": 0.5878750765462339,
+            "resized": [
+              960,
+              125
+            ],
+            "offset": {
+              "left": 32,
+              "top": 257
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "1086cc7c2da378f762ef095a0a8be58da60b3d7b732cca9e206b8f6fbc9211eb"
+        },
+        {
+          "id": "adaga-de-osso",
+          "name": "Adaga de osso",
+          "category": "weapon",
+          "reference": "assets/items/adaga-de-osso.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nAdaga de osso. Preserve the ivory irregular bone blade, small ivory guard and pommel, short brown segmented grip. Maintain its simple asymmetrical bone silhouette.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b0fc96cb-611a-48b8-9e70-b468edbb9da0.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/adaga-de-osso.png",
+          "sourceSha256": "dd72bf0ff1f6a96d1fa05f3ba086089874e2e0e39dc3e032200ab520c02a1472",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/adaga-de-osso.png",
+          "masterSha256": "a1d00bb4710c2efdf10c190e9fe4f2e12b16c3e381ab4f364e374d779bb2e15b",
+          "normalization": {
+            "crop": {
+              "left": 90,
+              "top": 357,
+              "width": 1246,
+              "height": 296
+            },
+            "scale": 0.7704654895666132,
+            "resized": [
+              960,
+              228
+            ],
+            "offset": {
+              "left": 32,
+              "top": 206
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "fb6ec79b98ca70d76cbbdc68aeb8aa9832dcf0ec3b5a860a3f75dc3395d3764c"
+        },
+        {
+          "id": "machado-de-ferro",
+          "name": "Machado de ferro",
+          "category": "weapon",
+          "reference": "assets/items/machado-de-ferro.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nMachado de ferro. Preserve the compact single-headed grey iron axe at RIGHT, curved wooden shaft, small dark iron fittings and a little painted wear. One cutting edge, not double-headed.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c1b5651d-9151-40b3-917c-e327ae40ef1e.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/machado-de-ferro.png",
+          "sourceSha256": "7f5235c021245a1a0998cc2eb12584a6c9f80ab36df188f1a0f2d5007be5c72f",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-de-ferro.png",
+          "masterSha256": "3dd9da7442ee70cb0b916867483543dba1102983448db8a462aef370b465ddc9",
+          "normalization": {
+            "crop": {
+              "left": 38,
+              "top": 304,
+              "width": 1234,
+              "height": 394
+            },
+            "scale": 0.7779578606158833,
+            "resized": [
+              960,
+              307
+            ],
+            "offset": {
+              "left": 32,
+              "top": 166
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "ff801e4209fa9fc1bceeb33896f07d2b72f865d1886c1905f9e7590c9758fcc7"
+        },
+        {
+          "id": "machado-draconico",
+          "name": "Machado dracônico",
+          "category": "weapon",
+          "reference": "assets/items/machado-draconico.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nMachado dracônico. Preserve the double scalloped dark steel axehead at RIGHT, ORANGE scaled inlay inside it, restrained gold fittings and brown wrapped grip. Keep the existing orange dragon motif, no dragon sculpture or flames.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c399c8c9-6771-4bd6-98c3-38606b909c2c.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/machado-draconico.png",
+          "sourceSha256": "9b1c7fc77767349cd52b079ed9306d721d48dc4d8222be413e398548c682e40a",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-draconico.png",
+          "masterSha256": "70e24b4e215383483b9327c77d6fbc4cf9a77105ca1bdaed0b32e0e68ee9b556",
+          "normalization": {
+            "crop": {
+              "left": 50,
+              "top": 286,
+              "width": 1441,
+              "height": 427
+            },
+            "scale": 0.666204024982651,
+            "resized": [
+              960,
+              284
+            ],
+            "offset": {
+              "left": 32,
+              "top": 178
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "311301ba7ec84f2ceee70655345e8ac7ffeb5dbc855bf89023b047fb3bebc4e2"
+        },
+        {
+          "id": "maca-de-bronze",
+          "name": "Maça de bronze",
+          "category": "weapon",
+          "reference": "assets/items/maca-de-bronze.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Asset: faithful high-resolution reconstruction of the supplied existing 2D RPG item icon for Chaos Crawl. The reference image is the EXACT IDENTITY AND STYLE target, not loose inspiration.\nRepaint the SAME object cleanly at high resolution. Preserve its silhouette, length-to-width proportions, orientation, component count, distinctive fittings, colors and materials. Retain the approved balanced hand-painted fantasy style, a little closer to cartoon than realism, with believable painted bevels and moderate detail. No design upgrade, no new fantasy material, no added ornaments, no glow or particles. Thin painted edge definition, not a fat black sticker outline; no photorealism/PBR and no toy-like simplification. Light from upper left as in reference.\nMaça de bronze. Preserve the faceted GOLD/BRONZE angular mace head at RIGHT, straight bronze shaft, brown leather grip, small golden rounded pommel. Keep its flanged geometric head, not a spiked ball.\nExactly one fully visible weapon, horizontal grip LEFT and blade/head RIGHT, centered on a wide 8:5 canvas for a1024x640master. Keep at least4%transparent margin around the silhouette. TRUE TRANSPARENT alpha, no floor/cast shadow, no checker painted into alpha, no frame, hand, hero, label or watermark. The result must match the small game sprite's identity when reduced, while adding actual clean painted detail for the catalog.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-c8116608-3ecf-44bb-9efc-94c70ffc0a2f.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/maca-de-bronze.png",
+          "sourceSha256": "b8a65205e8ffd3bb991dbc71dfefd090cf03bd0722019056a6ed1c2b7905b668",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/maca-de-bronze.png",
+          "masterSha256": "2da4983b3a5d6da9ab93e972ed33787498ed5c9d441718d55ceaedf32c3eab76",
+          "normalization": {
+            "crop": {
+              "left": 57,
+              "top": 307,
+              "width": 1430,
+              "height": 377
+            },
+            "scale": 0.6713286713286714,
+            "resized": [
+              960,
+              253
+            ],
+            "offset": {
+              "left": 32,
+              "top": 193
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "1e95390fc68593887e76d2dff4862c9e9685197aaeb598dfd14e872c61963e4b"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local visual comparison original/master at equal visible size",
+        "checks": [
+          "silhouette and proportions",
+          "colors and material identity",
+          "distinctive fittings and component counts",
+          "transparent margins and no UI"
+        ],
+        "note": "Faithful repaint, not pixel-identical recovery. Cutelo retains three green studs and one blade hole; trident three prongs; elmo two horns; cap two vials."
+      }
+    },
+    {
+      "id": "armas-b",
+      "category": "weapon",
+      "items": [
+        {
+          "id": "martelo-de-pedra",
+          "name": "Martelo de pedra",
+          "category": "weapon",
+          "reference": "assets/items/martelo-de-pedra.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve rectangular GREY stone hammer head at RIGHT with the same carved geometric rune marks, brown wooden shaft, dark brown leather grip and sober metal bands/pommel. Do not replace stone with steel or add crystals.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-4ea26708-6950-4fa8-80ff-ed9881b2eeeb.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/martelo-de-pedra.png",
+          "sourceSha256": "82f3b7c9b36acbb8d9bc32ab16d7f004437280d20f05cc0a755b9dc045c95d23",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/martelo-de-pedra.png",
+          "masterSha256": "7b482442f18f368a068a214cb512db64b5a53e0791a9b3a91196eae8295544c0",
+          "normalization": {
+            "crop": {
+              "left": 38,
+              "top": 318,
+              "width": 1340,
+              "height": 372
+            },
+            "scale": 0.7164179104477612,
+            "resized": [
+              960,
+              267
+            ],
+            "offset": {
+              "left": 32,
+              "top": 186
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "4571a870d692c243ee5cb787097a3324f60113ed4634c5ffa3900b1f0312761b"
+        },
+        {
+          "id": "espada-serrilhada",
+          "name": "Espada serrilhada",
+          "category": "weapon",
+          "reference": "assets/items/espada-serrilhada.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve silver straight sword with the SAME sawtooth serrations along its upper edge, pointed tip RIGHT, simple gold crossguard/pommel and short brown grip. Keep sawtooth count/spacing as closely as possible.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7d4a1961-d19d-4b7d-bd46-06c8e75b7b0f.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/espada-serrilhada.png",
+          "sourceSha256": "220aee6d80fc53d4824a4252e4ad50bd2d56fda497907ef45a97faa580e4ed62",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/espada-serrilhada.png",
+          "masterSha256": "9802cfc4ae0c7df10182bea62199648db00bed50a6ca57481891de8832a32cb9",
+          "normalization": {
+            "crop": {
+              "left": 34,
+              "top": 363,
+              "width": 1468,
+              "height": 270
+            },
+            "scale": 0.6539509536784741,
+            "resized": [
+              960,
+              177
+            ],
+            "offset": {
+              "left": 32,
+              "top": 231
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "542e99f777b929ba48621ea9a140401b2b5b4a0eadcce49c2fe04f6a27850c93"
+        },
+        {
+          "id": "lamina-de-obsidiana",
+          "name": "Lâmina de obsidiana",
+          "category": "weapon",
+          "reference": "assets/items/lamina-de-obsidiana.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve the black faceted obsidian sword blade with thin ORANGE mineral seams, modest gold guard/pommel and brown leather grip. Dark volcanic glass, not a flaming energy blade.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-540d5394-ad5a-492d-bbff-9c353b6d93c0.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/lamina-de-obsidiana.png",
+          "sourceSha256": "fb036754b09697bc77aedde1140a46e5543caa0555917f56d55f417521fcd8a6",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/lamina-de-obsidiana.png",
+          "masterSha256": "216e967e68455a4319ac442b08ccd21bc095b96773dbe03e729ff65a69bbde35",
+          "normalization": {
+            "crop": {
+              "left": 59,
+              "top": 342,
+              "width": 1458,
+              "height": 328
+            },
+            "scale": 0.6584362139917695,
+            "resized": [
+              960,
+              216
+            ],
+            "offset": {
+              "left": 32,
+              "top": 212
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "e2bd078ec4c0a8ae3caf5e67dc5a83cd3cafc1afed9d9318ef251c135108a2e3"
+        },
+        {
+          "id": "foice-curta",
+          "name": "Foice curta",
+          "category": "weapon",
+          "reference": "assets/items/foice-curta.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve compact sickle: short black wrapped handle LEFT, grey iron pommel/fittings and ONE curved iron blade bending down at RIGHT. The reference's distinctive hooked silhouette must remain.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-84ed6d84-de5d-4c3c-baa5-1594d5743ecd.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/foice-curta.png",
+          "sourceSha256": "3c52c305f979a300404ef607d8abaa8af7a0298de573951882f16af69934a110",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/foice-curta.png",
+          "masterSha256": "fec0cbd3087a7d76435aa9a10582fa901e4761b18d3458278f0146ea281d2244",
+          "normalization": {
+            "crop": {
+              "left": 67,
+              "top": 330,
+              "width": 1200,
+              "height": 330
+            },
+            "scale": 0.8,
+            "resized": [
+              960,
+              264
+            ],
+            "offset": {
+              "left": 32,
+              "top": 188
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "602546b941b7347798eacc7543a31d61b1946371202cdf18fe6dc809770208f4"
+        },
+        {
+          "id": "tridente-de-cobre",
+          "name": "Tridente de cobre",
+          "category": "weapon",
+          "reference": "assets/items/tridente-de-cobre.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve the THREE copper prongs at RIGHT, small copper riveted collar, wood shaft and brown grip at LEFT, modest warm-gold rounded pommel. No extra fourth point or magical effect.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-e85e71f0-b87e-4d01-9a6f-52fc89fa8058.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/tridente-de-cobre.png",
+          "sourceSha256": "5522a838f519ff9fafb414a2ccaeaa029273138efd6331e3da7ce29122441c4c",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/tridente-de-cobre.png",
+          "masterSha256": "e4d8a3b85e748ecbaced46e4853c6763851bceb867d8b7d46184e30939e5eb27",
+          "normalization": {
+            "crop": {
+              "left": 40,
+              "top": 329,
+              "width": 1471,
+              "height": 323
+            },
+            "scale": 0.6526172671651937,
+            "resized": [
+              960,
+              211
+            ],
+            "offset": {
+              "left": 32,
+              "top": 214
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "bff4a7e4cdcbde03693632ac6298df028fd64682be298f118e2d8aedfe5d71bc"
+        },
+        {
+          "id": "lanca-de-osso",
+          "name": "Lança de osso",
+          "category": "weapon",
+          "reference": "assets/items/lanca-de-osso.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve ivory triangular bone spear tip at RIGHT lashed with tan cords to a short dark wood shaft; black/dark brown wrapped grip and grey pommel LEFT. Retain the wrapped cord construction, no invented metallic tip.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-adfe13d9-53df-4030-a2e4-176453c9c9d1.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/lanca-de-osso.png",
+          "sourceSha256": "f61ff06513cb1488f841eec2a00557c0f6d29ddd333670f8ff45bfbc28a50622",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/lanca-de-osso.png",
+          "masterSha256": "e1927d310751991a0dcd39420cacef6a21f324c79dc712133bb5ea600b3a3508",
+          "normalization": {
+            "crop": {
+              "left": 45,
+              "top": 369,
+              "width": 1476,
+              "height": 258
+            },
+            "scale": 0.6504065040650406,
+            "resized": [
+              960,
+              168
+            ],
+            "offset": {
+              "left": 32,
+              "top": 236
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "d757e13f144ea68a2d82af2351270815114a06331c42284d0a64e52afa4e47db"
+        },
+        {
+          "id": "cutelo-do-alquimista",
+          "name": "Cutelo do alquimista",
+          "category": "weapon",
+          "reference": "assets/items/cutelo-do-alquimista.png",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of the reference item for Chaos Crawl. The image is the exact identity and style target. Preserve silhouette, proportions, colors, materials, component counts and all identifying details. Keep the balanced hand-painted fantasy illustration of the reference, moderately stylized, believable painted material and bevels, restrained wear, upper-left light. No design upgrade, new material, extra decoration, photorealistic/PBR finish, glow, particle effects, fat black outline or toy simplification. Repaint cleanly with real painted detail that remains coherent with the small runtime icon.\nPreserve the EXACT existing cleaver: compact horizontal brown wooden handle with THREE GREEN round studs, modest grey rounded pommel LEFT, broad rectangular grey steel blade at RIGHT, slightly sloping upper edge and ONE round hole at its top-right corner. Keep all these distinctive features, short handle and blade proportions. No skulls, potions, serrations, changed stud count or new blade shape.\nONE full horizontal weapon on true transparent alpha. Grip LEFT, head/blade RIGHT, wide8:5layout for1024x640master. Clear4%transparent margin, no cropped tip or grip. No ground/castshadow, background/checkerboard, character, hands, frame, text or watermark.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-73904b57-a45b-4113-ba52-1b1524456221.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/cutelo-do-alquimista.png",
+          "sourceSha256": "c1b7094d5824f7735c604e8bcc9b81754aa4928ec6a703d4baa3f27393a7e2f2",
+          "sourceSize": [
+            1586,
+            992
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/cutelo-do-alquimista.png",
+          "masterSha256": "0b4143ed15ca98cde7c12730164244533bc51971ed0c3b807d43358d3de6a8d5",
+          "normalization": {
+            "crop": {
+              "left": 39,
+              "top": 347,
+              "width": 1443,
+              "height": 320
+            },
+            "scale": 0.6652806652806653,
+            "resized": [
+              960,
+              213
+            ],
+            "offset": {
+              "left": 32,
+              "top": 213
+            },
+            "output": [
+              1024,
+              640
+            ]
+          },
+          "referenceSha256": "8a471372698d8a6bc333520e7b332698cca62328f0c423c5d667175e8cd360f7"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local visual comparison original/master at equal visible size",
+        "checks": [
+          "silhouette and proportions",
+          "colors and material identity",
+          "distinctive fittings and component counts",
+          "transparent margins and no UI"
+        ],
+        "note": "Faithful repaint, not pixel-identical recovery. Cutelo retains three green studs and one blade hole; trident three prongs; elmo two horns; cap two vials."
+      }
+    },
+    {
+      "id": "head",
+      "category": "head",
+      "items": [
+        {
+          "id": "diadema-de-ambar",
+          "name": "Diadema de âmbar",
+          "category": "head",
+          "reference": "assets/items/diadema-de-ambar.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A low dark-grey iron circlet/open crown, central AMBER orange teardrop gemstone, small gold studs and restrained scrollwork. Preserve the low wide curved shape and open band; do not make it a tall crown.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-4c7aac13-6d6a-42f8-83d2-0cde20f2ea5f.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/diadema-de-ambar.png",
+          "sourceSha256": "ebd7004cc46b9e32a08f9a0d081cbf53bdce78a6e40fb0d03c004e1f5ef9fbdf",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/diadema-de-ambar.png",
+          "masterSha256": "a2f56250560bab0cee31dbe1472e602c4162f23447a4400ade3495db00362e4e",
+          "normalization": {
+            "crop": {
+              "left": 91,
+              "top": 354,
+              "width": 1072,
+              "height": 600
+            },
+            "scale": 0.835820895522388,
+            "resized": [
+              896,
+              501
+            ],
+            "offset": {
+              "left": 64,
+              "top": 261
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "80e2fefdf43dc390e0fe6080a0f180c163c6eabb9ef9abf1ab160672a615e6cc"
+        },
+        {
+          "id": "mascara-de-ossos",
+          "name": "Máscara de ossos",
+          "category": "head",
+          "reference": "assets/items/mascara-de-ossos.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A yellowed ivory SKULL MASK/helmet with hollow eye sockets, distinct nose/teeth and two lower fang-like points, attached to brown leather sides/back with bronze rivets. Preserve skull proportions, dark eye holes and leather construction; no living face or red eyes.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-d4a9b4b8-3649-45b7-85d8-06ceaff3402d.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/mascara-de-ossos.png",
+          "sourceSha256": "62140cf85edf23590544b8cb3341096d2e04f8ccf84e469b8919a26c8ac5eb8b",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-de-ossos.png",
+          "masterSha256": "1d012d970f4f273f5eb20c9e825a59a1d5e38cf984a9b9dcd833cde1f36f960e",
+          "normalization": {
+            "crop": {
+              "left": 154,
+              "top": 123,
+              "width": 950,
+              "height": 1044
+            },
+            "scale": 0.8582375478927203,
+            "resized": [
+              815,
+              896
+            ],
+            "offset": {
+              "left": 104,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "1d861ab9e0dabe0889b47a0358cd93742387c397663c2aa7fe19bb898464590f"
+        },
+        {
+          "id": "elmo-draconico",
+          "name": "Elmo dracônico",
+          "category": "head",
+          "reference": "assets/items/elmo-draconico.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A red scaled DRACONIC helmet with TWO curved tan horns, dark open face slit and muted gold rim. Preserve the existing red scale pattern and silhouette, no dragon head face, smoke or new wings.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-ea53aedf-129e-46ff-845e-bc5f037cfe24.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/elmo-draconico.png",
+          "sourceSha256": "528ca8e6611925f03d275258aa1d5b55fb52f132b564c419222e981bbd2c0dfb",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/elmo-draconico.png",
+          "masterSha256": "61f27b11ddc7ce95c50567d9e171053fc05c9f3ca8514623abaf5f215de76853",
+          "normalization": {
+            "crop": {
+              "left": 105,
+              "top": 68,
+              "width": 1044,
+              "height": 1122
+            },
+            "scale": 0.7985739750445633,
+            "resized": [
+              834,
+              896
+            ],
+            "offset": {
+              "left": 95,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "a14424e0e00b6ea49a1885596d968d3bb64f41e3ebb72377ef0e34438dfa6558"
+        },
+        {
+          "id": "capuz-do-explorador",
+          "name": "Capuz do explorador",
+          "category": "head",
+          "reference": "assets/items/capuz-do-explorador.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A DARK charcoal/navy soft hood with a broad brown leather forehead strap and TWO small round brass goggle lenses mounted on it, deep empty face opening, draped cloth around neck and one small round clasp. Same restrained colors and silhouette.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-2dd8157f-a2ce-44eb-bcd1-36592a23210f.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/capuz-do-explorador.png",
+          "sourceSha256": "d9e67c6458535557a479733cf5933ccf1858262673b14475a23707098b78d14b",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-do-explorador.png",
+          "masterSha256": "00dac945afe6c28ad50d5af493273de6922ab3e82afdc6773934588e22daa1c5",
+          "normalization": {
+            "crop": {
+              "left": 120,
+              "top": 47,
+              "width": 1023,
+              "height": 1168
+            },
+            "scale": 0.7671232876712328,
+            "resized": [
+              785,
+              896
+            ],
+            "offset": {
+              "left": 119,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "9e2feb07d36990eb0dc8a8486dab28e5c97d48d114c0ba0f1e57e45e6175a29a"
+        },
+        {
+          "id": "capuz-elemental",
+          "name": "Capuz elemental",
+          "category": "head",
+          "reference": "assets/items/capuz-elemental.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A tall pointed BLUE cloth hood with pale light-blue scroll/flame-like embroidery, deep navy empty face opening, blue folded scarf and small gold/blue central clasp. Preserve the side-leaning pointed silhouette and blue palette.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-8f461e12-6f11-451c-8d21-f1a6dd7d4a77.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/capuz-elemental.png",
+          "sourceSha256": "710a7ce91bda58d711f136fc8e59772bd515e4f36c514de33ff790c2c45f8e8f",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-elemental.png",
+          "masterSha256": "817d53f0b34be7029b5bddd721e321b937b57aaf9f9f377f2eee2be3ac66533c",
+          "normalization": {
+            "crop": {
+              "left": 159,
+              "top": 19,
+              "width": 948,
+              "height": 1213
+            },
+            "scale": 0.7386644682605111,
+            "resized": [
+              700,
+              896
+            ],
+            "offset": {
+              "left": 162,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "d0f60aee03f95e8aec70f8ea5e70607fe70c5bb906cac10fea4608672bd0b5ee"
+        },
+        {
+          "id": "touca-do-alquimista",
+          "name": "Touca do alquimista",
+          "category": "head",
+          "reference": "assets/items/touca-do-alquimista.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A rounded stitched BROWN leather cap with strap, buckle and TWO small corked glass vials of GREEN liquid fastened on its left side. Preserve the soft cap shape, stitching and vial count/position. No third vial, goggles or new symbols.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-78dc9315-7bdb-4c3e-8da2-74d6f50b98ed.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/touca-do-alquimista.png",
+          "sourceSha256": "2fa0d6fa611e254dbd83bc7d99eb9435a744ec192ea69b3540811203cb05ede2",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/touca-do-alquimista.png",
+          "masterSha256": "c92c9c00d6bb54f218aafdd3be1840f1ec2cedb71e147f3002f62eecb4da068d",
+          "normalization": {
+            "crop": {
+              "left": 101,
+              "top": 209,
+              "width": 1068,
+              "height": 852
+            },
+            "scale": 0.8389513108614233,
+            "resized": [
+              896,
+              715
+            ],
+            "offset": {
+              "left": 64,
+              "top": 154
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "5a026cb0380985a3fc05c0fe7d1286541907343b75e0042d52d6383dd62d8e69"
+        },
+        {
+          "id": "mascara-solar",
+          "name": "Máscara solar",
+          "category": "head",
+          "reference": "assets/items/mascara-solar.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this exact Chaos Crawl equipment icon as a high-resolution source, not a redesign. The attached original is the identity, composition, color and painting-style target. A GOLD/BRONZE sunburst FACE MASK, empty narrow dark eye slits and calm sculpted human-like mask features, surrounded by the SAME radial pointed sun rays. No living skin, neck, body or glowing eye effects.\nPreserve all main shapes, materials, proportions, feature counts and emblem positions. Match the moderately stylized HAND-PAINTED RPG look, believable illustrated materials, fine painted edge definition and upper-left light; more cartoon than photographic but not a plastic toy. Clean legible shading and modest brushwork, no photorealistic/PBR texture, extra jewels/ornaments, aura, particles or new fantasy design. Face openings stay empty/dark, no person or mannequin.\nExactly ONE fully visible equipment object in the SAME front/three-quarter view as reference. Square canvas for a1024x1024master. Large centered object, at least6%transparent margin, all tips/rays/horns visible. TRUE TRANSPARENT alpha, including openings where visible through material. No ground/castshadow, backdrop/checkerboard, UI/frame, text/watermark or duplicate objects.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-3074d316-e074-4959-bf2b-832025292be6.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/mascara-solar.png",
+          "sourceSha256": "e022460d7423d3966051301cee5b6aa4e19044ffa6524567352115e36e1fc8d7",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-solar.png",
+          "masterSha256": "9f5c8f66451147386b8617386d8d78cfdfc99f5ffddb4507a03a8a046271dc08",
+          "normalization": {
+            "crop": {
+              "left": 33,
+              "top": 26,
+              "width": 1187,
+              "height": 1195
+            },
+            "scale": 0.7497907949790795,
+            "resized": [
+              890,
+              896
+            ],
+            "offset": {
+              "left": 67,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "c5710f224063bfa6c349469f5faede70ff9d915fd021b3755dd746a2cd4cd927"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local visual comparison original/master at equal visible size",
+        "checks": [
+          "silhouette and proportions",
+          "colors and material identity",
+          "distinctive fittings and component counts",
+          "transparent margins and no UI"
+        ],
+        "note": "Faithful repaint, not pixel-identical recovery. Cutelo retains three green studs and one blade hole; trident three prongs; elmo two horns; cap two vials."
+      }
+    },
+    {
+      "id": "armor",
+      "category": "armor",
+      "items": [
+        {
+          "id": "cota-de-malha",
+          "name": "Cota de malha",
+          "category": "armor",
+          "reference": "assets/items/cota-de-malha.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Brown chain-mail torso: interlocking dark iron rings, brown leather shoulder straps and shoulder rims, brown belt and small square buckle. Sleeveless, empty garment. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-27cc7bd4-ffe3-4e5a-9afb-b58ca307a12a.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/cota-de-malha.png",
+          "sourceSha256": "f5c037f38b1e5e3e8f62043a44b96ff243d4a904df4ecca951a422884b702b93",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/cota-de-malha.png",
+          "masterSha256": "15f79aeb33d44193a0836a833299874ef28018400115d19cd7fb1b66643ffc8b",
+          "normalization": {
+            "crop": {
+              "left": 214,
+              "top": 106,
+              "width": 857,
+              "height": 1051
+            },
+            "scale": 0.8525214081826832,
+            "resized": [
+              731,
+              896
+            ],
+            "offset": {
+              "left": 146,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "9c8d93995a2d10875eae6fe94fae80822c8b5566728eec013fa599bb8391a61d"
+        },
+        {
+          "id": "peitoral-de-escamas",
+          "name": "Peitoral de escamas",
+          "category": "armor",
+          "reference": "assets/items/peitoral-de-escamas.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Blue overlapping scale breastplate, dark blue silver-edged shoulder plates, silver collar and lower trim. Same blue diamond scales; no gems. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a90630af-5850-4521-aa05-105a476c362a.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/peitoral-de-escamas.png",
+          "sourceSha256": "54f6cdc357c3ae28d45a536600378bc90d02c6c28b3c8d204bb77d27ed0a4b6e",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/peitoral-de-escamas.png",
+          "masterSha256": "1bd51aa60b20c144a8b4158f8f543c4860f3a1204dd4b7d2088b65d90d472848",
+          "normalization": {
+            "crop": {
+              "left": 118,
+              "top": 97,
+              "width": 1016,
+              "height": 1104
+            },
+            "scale": 0.8115942028985508,
+            "resized": [
+              825,
+              896
+            ],
+            "offset": {
+              "left": 99,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "5da03c70940349c7624205dc7aad4b07f8a5af716d8cc79e315dd9c55cb456c1"
+        },
+        {
+          "id": "brigantina-negra",
+          "name": "Brigantina negra",
+          "category": "armor",
+          "reference": "assets/items/brigantina-negra.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Black quilted sleeveless brigandine, three small brown leather horizontal closures with brass buckles, diagonally stitched panels and sparse rivets. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-5973fe61-3241-458a-b914-86ecea6bb551.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/brigantina-negra.png",
+          "sourceSha256": "0b77fb5f4ff5559ec8e058150c16683ad4155a3f0a50d58c762b5ca8045f80d7",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/brigantina-negra.png",
+          "masterSha256": "980bdd8e3f34c3734c19280bcdba9cd6d925a5e570c56243c09a79313036c20c",
+          "normalization": {
+            "crop": {
+              "left": 175,
+              "top": 76,
+              "width": 863,
+              "height": 1096
+            },
+            "scale": 0.8175182481751825,
+            "resized": [
+              706,
+              896
+            ],
+            "offset": {
+              "left": 159,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "55e1139eb694e4902de8d19e8ec2ab1c3ecd605b3349fe996e1dc600e48febb2"
+        },
+        {
+          "id": "colete-carmesim",
+          "name": "Colete carmesim",
+          "category": "armor",
+          "reference": "assets/items/colete-carmesim.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Long red sleeveless crimson vest, high collar, exactly three small front buckle closures, gold edging, split hanging lower flaps and brown belt. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.\nCorrection clarification: the reference has EXACTLY THREE buckles TOTAL: TWO small front fastening buckles ABOVE the waist, plus ONE waist belt buckle. Do NOT paint three small buckles above the waist (that would be four total). Keep the same red leather vest, gold trim, split hanging flaps and silhouette. Everything else faithful to reference.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-12b20c9b-abbc-4862-a824-1874295595e6.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/colete-carmesim.png",
+          "sourceSha256": "67b707fefe667eb624f4533f8de02db34982d3b2aaa024eb5cd9fd0bf81a3774",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/colete-carmesim.png",
+          "masterSha256": "2b074958ce7d5afde493467e47019e197fa81b5393850475a3e51cd01db1899c",
+          "normalization": {
+            "crop": {
+              "left": 282,
+              "top": 19,
+              "width": 687,
+              "height": 1217
+            },
+            "scale": 0.7362366474938373,
+            "resized": [
+              506,
+              896
+            ],
+            "offset": {
+              "left": 259,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "1cc83128dcf6bc12862d3ad4dc16d9fac1c6864298b6ec5b3ee2dbc5523cf723",
+          "previousAttempts": [
+            {
+              "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6441522b-6d2e-4c60-8e0f-8c0db91bc528.png",
+              "reason": "Extra front buckle: four total instead of reference three"
+            }
+          ]
+        },
+        {
+          "id": "armadura-de-ossos",
+          "name": "Armadura de ossos",
+          "category": "armor",
+          "reference": "assets/items/armadura-de-ossos.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Ivory bone breastplate with stacked broad rib-shaped front plates, ivory pointed pauldrons, dark leather undersuit, brown belt. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b7b2df24-4daa-485c-baed-2d94b4befe09.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/armadura-de-ossos.png",
+          "sourceSha256": "193fe38bcc983694c0a9ae58064bedefca13f53d7cb6518726841af68786d7dc",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/armadura-de-ossos.png",
+          "masterSha256": "fbd2233f7680b3dbf15cdfe60fc3b88422141dad77c2dcdaf12e47767aba4d69",
+          "normalization": {
+            "crop": {
+              "left": 135,
+              "top": 109,
+              "width": 1009,
+              "height": 1072
+            },
+            "scale": 0.835820895522388,
+            "resized": [
+              843,
+              896
+            ],
+            "offset": {
+              "left": 90,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "dd84fd32454281ea8f1ac03729911e8e24ef2cc4f27d4e35cb395c1e205a07fb"
+        },
+        {
+          "id": "manto-elemental",
+          "name": "Manto elemental",
+          "category": "armor",
+          "reference": "assets/items/manto-elemental.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Blue robe with orange-gold flame edging and trim, high dark open collar, short sleeves, brown waist tie, small central orange diamond clasp. Empty robe, no wearer. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-bedbee40-5e5e-419b-9273-62d88321f4d4.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/manto-elemental.png",
+          "sourceSha256": "2916282435f265b2c8ee57d6bda37104ac74d0553f4572da20d50dce866dd278",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/manto-elemental.png",
+          "masterSha256": "c27be5c7eac14b113846c568bc8d79127641ca8a6e2115f7d92afcf768b6f696",
+          "normalization": {
+            "crop": {
+              "left": 240,
+              "top": 64,
+              "width": 777,
+              "height": 1084
+            },
+            "scale": 0.8265682656826568,
+            "resized": [
+              642,
+              896
+            ],
+            "offset": {
+              "left": 191,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "373a004c5dda440cfa1e2e35c1c4e6d9a07507f32f65108c150303563f52f447"
+        },
+        {
+          "id": "avental-do-alquimista",
+          "name": "Avental do alquimista",
+          "category": "armor",
+          "reference": "assets/items/avental-do-alquimista.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this exact existing Chaos Crawl RPG icon, NOT a redesign. Preserve reference silhouette, garment proportions, component count, recognizable fittings, palette and camera view. Keep the same moderately stylized hand-painted fantasy style, closer to cartoon than realism but not cute/chibi or simplified toy. Clear painted forms and subtle bevels, thin painted edge definition, light upper left. Do not add new ornaments/materials/glows, no photorealism or PBR, no heavy sticker outline. Brown leather alchemist apron, two shoulder straps, patch pockets, brass buckles, green and amber small bottles tucked in pockets and belt. Keep reference bottles and pocket placement. Render one complete isolated empty torso garment, same front/three-quarter view as the reference, no body, arms, mannequin or person. Centered on square1024x1024 canvas, at least6%true transparent margin all sides. Transparent alpha, no floor, cast shadow, UI, text, frame or checkerboard. Repaint clean actual fine painted details rather than enlarging the small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-596272b7-4243-448a-a256-9497adb47b47.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/avental-do-alquimista.png",
+          "sourceSha256": "0bc324ed25a9d9129196fe29914d30dae39fa5c3f6668a34aafdab0523718ebd",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/avental-do-alquimista.png",
+          "masterSha256": "2d1485b77b8f41d4f86733520bba1bce6efca263b88b5df78b27c9ae3c1b6c4c",
+          "normalization": {
+            "crop": {
+              "left": 220,
+              "top": 52,
+              "width": 807,
+              "height": 1150
+            },
+            "scale": 0.7791304347826087,
+            "resized": [
+              629,
+              896
+            ],
+            "offset": {
+              "left": 197,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "ce698eceb5a0cf3fb29e8fa6b416d792ebb77545c2fea5088f1f69778131105a"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local visual comparison original/master at equal visible size",
+        "checks": [
+          "identity and color palette",
+          "proportions and garment construction",
+          "recognizable components and paired boots",
+          "alpha and margin"
+        ],
+        "note": "Coletе retry corrected extra buckle: two above waist plus belt, matching reference. Other six retain the original garment design."
+      }
+    },
+    {
+      "id": "boots",
+      "category": "boots",
+      "items": [
+        {
+          "id": "botas-de-malha",
+          "name": "Botas de malha",
+          "category": "boots",
+          "reference": "assets/items/botas-de-malha.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of chain-mail boots: dark iron interlocking rings, rounded riveted steel toes and rim, silver-grey color, identical height and view. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-9af94217-5531-4c3b-a35d-dbfc027d3c1f.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/botas-de-malha.png",
+          "sourceSha256": "e372fbcbac80b2324502308aa63ed4ef0eb08cb7d360e81dff27123543bb1869",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-malha.png",
+          "masterSha256": "4d8b57165893890f3fd5a6003e13688b7f402cf67eef5f8fde4eba0fcb3ca666",
+          "normalization": {
+            "crop": {
+              "left": 122,
+              "top": 154,
+              "width": 1010,
+              "height": 972
+            },
+            "scale": 0.8871287128712871,
+            "resized": [
+              896,
+              862
+            ],
+            "offset": {
+              "left": 64,
+              "top": 81
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "c2c28a5cdc2d29e5390dbce15e6c7a87b00b16f9cf6f681b88dda3fff18c181a"
+        },
+        {
+          "id": "botas-draconicas",
+          "name": "Botas dracônicas",
+          "category": "boots",
+          "reference": "assets/items/botas-draconicas.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of red dragon-scale boots, gold trim, pointed layered scales, exactly THREE ivory claws on each toe, no glow. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6255ac9a-2460-445c-bfe8-2db2d9ce06eb.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/botas-draconicas.png",
+          "sourceSha256": "43bfb08d425f3c6682255371ca77774893fb21a52384347ceaf52ce7dc9e6914",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-draconicas.png",
+          "masterSha256": "c7da64c943fb68aacc052b78bc5ebcc13555514f533c285cb6eac14411ba995c",
+          "normalization": {
+            "crop": {
+              "left": 125,
+              "top": 147,
+              "width": 1017,
+              "height": 1026
+            },
+            "scale": 0.8732943469785575,
+            "resized": [
+              888,
+              896
+            ],
+            "offset": {
+              "left": 68,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "92f5eb9c2e826060b42fc2e8c37ef04a6e8bb57010c1c4714bd38bfb5b7ec06c"
+        },
+        {
+          "id": "sandalias-do-andarilho",
+          "name": "Sandálias do andarilho",
+          "category": "boots",
+          "reference": "assets/items/sandalias-do-andarilho.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of open-toed blue cloth sandals with broad brown leather crossing straps and small brass buckles, rounded blue padded openings, same front three-quarter angle. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-7a30b51e-a565-47ae-a39c-ad8b9f613d1b.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/sandalias-do-andarilho.png",
+          "sourceSha256": "78319b4614081f22284cf7c007277a8705f7d8c28b76d45da94fafd5900653d2",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/sandalias-do-andarilho.png",
+          "masterSha256": "08ffe6305e756234470fd7a5b5efba3552bfbb5f33aec1fc3d22fd513b9ca726",
+          "normalization": {
+            "crop": {
+              "left": 78,
+              "top": 298,
+              "width": 1108,
+              "height": 848
+            },
+            "scale": 0.8086642599277978,
+            "resized": [
+              896,
+              686
+            ],
+            "offset": {
+              "left": 64,
+              "top": 169
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "9d8fb45ca8992ad6518df99199486494585d0a7f5eb60b51990ce6caf76b8181"
+        },
+        {
+          "id": "botas-do-vigia",
+          "name": "Botas do vigia",
+          "category": "boots",
+          "reference": "assets/items/botas-do-vigia.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of black leather knee boots, two brown straps with small square brass buckles on each boot, rounded dark toes, no extra decoration. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a8d48715-19c5-4698-8b91-f86288c7146b.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/botas-do-vigia.png",
+          "sourceSha256": "d71c7a20724d1dce80b42b3502de90c3a7b0b5595ae70cee63bd21592cdeb3c3",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-vigia.png",
+          "masterSha256": "3150ae329491662ea11ae9bea74e3604a29afa736b7d43f8744a332be7a99ba1",
+          "normalization": {
+            "crop": {
+              "left": 223,
+              "top": 98,
+              "width": 871,
+              "height": 1081
+            },
+            "scale": 0.8288621646623496,
+            "resized": [
+              722,
+              896
+            ],
+            "offset": {
+              "left": 151,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "75c0f99f10f6ca94b1a4af925d376c3f842a55b813a143536d006e6e63265cee"
+        },
+        {
+          "id": "grevas-de-ossos",
+          "name": "Grevas de ossos",
+          "category": "boots",
+          "reference": "assets/items/grevas-de-ossos.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of pale ivory bone greaves over black leather boots, overlapping spiny bone plates, hollow dark inset openings, steel-grey rounded toes. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-50238332-1c8c-473f-b756-1216e7570b00.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/grevas-de-ossos.png",
+          "sourceSha256": "ca51daed618858528f5323fd89444934fcb26cdb313b065d48006382df0592a5",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/grevas-de-ossos.png",
+          "masterSha256": "003aadeb5d156eab90dec9b400ee2655e4d91375da638b175ade3ed2b953a99a",
+          "normalization": {
+            "crop": {
+              "left": 229,
+              "top": 84,
+              "width": 923,
+              "height": 1063
+            },
+            "scale": 0.8428974600188147,
+            "resized": [
+              778,
+              896
+            ],
+            "offset": {
+              "left": 123,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "2b437456fe2044d1e37028399c0c1435a191bd58e50d3c85a89d3e243efc7c1d"
+        },
+        {
+          "id": "botas-de-pele",
+          "name": "Botas de pele",
+          "category": "boots",
+          "reference": "assets/items/botas-de-pele.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of cream pale fur boots, thick fluffy folded cuffs, stitched off-white leather feet, one brown diagonal strap with brass buckle each. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-20eda665-85e1-4f15-9026-d496695489d1.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/botas-de-pele.png",
+          "sourceSha256": "d0d91ee129166ab358fa49d80c9aae029d5f2b99ef6e344f2cfad43061820b20",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-pele.png",
+          "masterSha256": "eac5a99dcad1a97bbb50d524e7d6691eb492da8ebe450f4ff827e3dcba2ad1f5",
+          "normalization": {
+            "crop": {
+              "left": 132,
+              "top": 104,
+              "width": 1012,
+              "height": 1071
+            },
+            "scale": 0.8366013071895425,
+            "resized": [
+              847,
+              896
+            ],
+            "offset": {
+              "left": 88,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "d4702b8d0948d9f27ddf64279691b0ce20acd01ea158c3fbfea23ad19bf84430"
+        },
+        {
+          "id": "botas-do-alquimista",
+          "name": "Botas do alquimista",
+          "category": "boots",
+          "reference": "assets/items/botas-do-alquimista.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT existing Chaos Crawl game icon, not redesign. Preserve the reference silhouette, proportions, view, colors, materials and all distinctive component counts. Moderately stylized hand-painted fantasy RPG artwork, a little closer to cartoon than realism, same style as reference, readable broad shapes, clean fine painted texture, restrained edge highlights, upper-left light. NO photorealism/PBR, no fat black sticker outline, no new ornaments/glow or altered design. Pair of brown alchemist boots, three broad leather straps each with green square insets in brass settings, rounded bronze toe caps and bronze lower sole rims. Render exactly one matched PAIR of empty boots or sandals as in reference, no legs or person. Square1024x1024, centered complete silhouette with6%true transparent margin. Genuine transparent alpha, no floor or cast shadow, no UI/text/frame/checkerboard. Repaint with actual clean detail for the large catalog, not enlarged small pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-b0ba7f77-ff5e-4cb2-8e41-047af9650667.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/botas-do-alquimista.png",
+          "sourceSha256": "9ed9ff09283cd7de76da3d8fe289525321b13d63460a64959951e8eede53305c",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-alquimista.png",
+          "masterSha256": "fa786350e18a8c3bb7a892d39d38f21e1bd9f2380b99e8262e62dcb3cf4a91a1",
+          "normalization": {
+            "crop": {
+              "left": 167,
+              "top": 115,
+              "width": 976,
+              "height": 1025
+            },
+            "scale": 0.8741463414634146,
+            "resized": [
+              853,
+              896
+            ],
+            "offset": {
+              "left": 85,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "4c50a6d50faa34e4f15cd3b8f99edb9eb300a0848209b41c74c42ac2305e7b86"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local visual comparison original/master at equal visible size",
+        "checks": [
+          "identity and color palette",
+          "proportions and garment construction",
+          "recognizable components and paired boots",
+          "alpha and margin"
+        ],
+        "note": "Matched pairs retained, dragon boots three toe claws each, sandals crossed straps, alchemist boots two green insets each."
+      }
+    },
+    {
+      "id": "necklace",
+      "category": "necklace",
+      "items": [
+        {
+          "id": "colar-de-vertebras",
+          "name": "Colar de vértebras",
+          "category": "necklace",
+          "reference": "assets/items/colar-de-vertebras.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Dark braided rope necklace in an oval hanging loop, tan bindings, exactly three pale ivory vertebra bones stacked vertically as pendant, same small red inset gaps as reference. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-6d762492-87b2-4c4b-9156-e2dd3d66d6e4.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/colar-de-vertebras.png",
+          "sourceSha256": "925051668e87433992a575ac2e96ecd273695004e581d7ee0e2a003aa11583d7",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/colar-de-vertebras.png",
+          "masterSha256": "dc3a87797607d1a74b390f8be5f31eb3d81f537eddd85fe55d6be6b37919e758",
+          "normalization": {
+            "crop": {
+              "left": 181,
+              "top": 80,
+              "width": 893,
+              "height": 1098
+            },
+            "scale": 0.8160291438979964,
+            "resized": [
+              729,
+              896
+            ],
+            "offset": {
+              "left": 147,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "6f0ab7c4ded0782757354006518f0a481714f03c0a0a0c568cfc73d4f38a6202"
+        },
+        {
+          "id": "dente-draconico",
+          "name": "Dente dracônico",
+          "category": "necklace",
+          "reference": "assets/items/dente-draconico.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Thick gold chain oval loop, gold dragon-scaled claw cap and a single long curved ivory fang pendant, small red/orange setting. Same orientation. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-777cc4b4-3e51-4380-b261-1ea45fbabb18.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/dente-draconico.png",
+          "sourceSha256": "5c5db685279fc2ecff42608a930c9f4cec56dc459467e761d4d30f49c0fbe149",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/dente-draconico.png",
+          "masterSha256": "e1bd1c4a9e4024dfa8b7b64291e2cd53af23caccd5e95c6b47882c7ba5628400",
+          "normalization": {
+            "crop": {
+              "left": 164,
+              "top": 78,
+              "width": 945,
+              "height": 1107
+            },
+            "scale": 0.8093947606142728,
+            "resized": [
+              765,
+              896
+            ],
+            "offset": {
+              "left": 129,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "19567e5857d58df1f6d9551b2d1b740c34951cb756f999ae27046bd50e23cf23"
+        },
+        {
+          "id": "medalhao-lunar",
+          "name": "Medalhão lunar",
+          "category": "necklace",
+          "reference": "assets/items/medalhao-lunar.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Heavy silver chain, crescent moon pendant silver with engraved curls and a deep-blue inset crescent, small dark red central clasp. Preserve crescent opening right. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-506904eb-1a5b-4bd5-bfd7-106214e2e039.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/medalhao-lunar.png",
+          "sourceSha256": "9c5c891ae96319d61d32df7866892ddd74f6c084bac8606ac5eb183712c624f4",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/medalhao-lunar.png",
+          "masterSha256": "adf2711259f216198152f9f5b940307585b9301d12bf30e4af696155a47ebf58",
+          "normalization": {
+            "crop": {
+              "left": 138,
+              "top": 67,
+              "width": 981,
+              "height": 1127
+            },
+            "scale": 0.7950310559006211,
+            "resized": [
+              780,
+              896
+            ],
+            "offset": {
+              "left": 122,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "d270c56405dbf67ca84ea1df4659e32ae4ee1d69ebaeef6cb3000a34fa357a04"
+        },
+        {
+          "id": "frasco-de-esmeralda",
+          "name": "Frasco de esmeralda",
+          "category": "necklace",
+          "reference": "assets/items/frasco-de-esmeralda.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Brown leather cord loop with wrapped sections, tiny green glass flask pendant filled emerald green, beige cork, bronze bands, round RED wax seal in the front. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-2c6b3a58-aef8-40f6-a222-47b433fe95dd.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/frasco-de-esmeralda.png",
+          "sourceSha256": "7a97f875d73027410b2d4a85be3d1b9e2a63b7abab13ae47c9873a51387227b2",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/frasco-de-esmeralda.png",
+          "masterSha256": "1a402f896d04051eb8d0ea3aa05b5a6465f6decee0397574fbf44779c6cccd59",
+          "normalization": {
+            "crop": {
+              "left": 139,
+              "top": 79,
+              "width": 976,
+              "height": 1108
+            },
+            "scale": 0.8086642599277978,
+            "resized": [
+              789,
+              896
+            ],
+            "offset": {
+              "left": 117,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "497e768ac5e0c1b3a3ca697831ede24c0d2ed8282d5da4f735035b5f81e68ec2"
+        },
+        {
+          "id": "coracao-de-brasa",
+          "name": "Coração de brasa",
+          "category": "necklace",
+          "reference": "assets/items/coracao-de-brasa.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Copper chain loop, heart-shaped dark rock pendant with restrained ORANGE ember fissures and bronze harness. Same rock and warm cracks, no floating flames. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-9e0a4e18-2c60-4cbc-b754-49dafa75e273.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/coracao-de-brasa.png",
+          "sourceSha256": "eb02d67ec1ca8756f6f0d69cae018d0e825440207cb00efb4c6d178230b77fd0",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/coracao-de-brasa.png",
+          "masterSha256": "91ee2838ee205d170dabfbb621b5547b122f31d7d7cbadcc969cba308e17ef1f",
+          "normalization": {
+            "crop": {
+              "left": 150,
+              "top": 56,
+              "width": 954,
+              "height": 1148
+            },
+            "scale": 0.7804878048780488,
+            "resized": [
+              745,
+              896
+            ],
+            "offset": {
+              "left": 139,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "00f94de726c8022819c394a88a61a00c2eafa058edcf10e2c6fd90c9efb6848d"
+        },
+        {
+          "id": "amuleto-dos-quatro-ventos",
+          "name": "Amuleto dos quatro ventos",
+          "category": "necklace",
+          "reference": "assets/items/amuleto-dos-quatro-ventos.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Dark navy braided cord loop, gold connectors, exactly FOUR dangling crystal gems red, blue, green and purple left to right. Same positions/teardrops and pointed shapes. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-8c9a5d44-f3c6-4e9c-82df-565502a59e54.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/amuleto-dos-quatro-ventos.png",
+          "sourceSha256": "44db33ab1e48c69facac5b6a56e1d43b9c1023c8ec80c86bc6b54f144f6554f3",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/amuleto-dos-quatro-ventos.png",
+          "masterSha256": "6effff8bb30a0ef71d17ecffe022f09e45a0687a35c0e9976b508ea5367bdaa7",
+          "normalization": {
+            "crop": {
+              "left": 98,
+              "top": 72,
+              "width": 1060,
+              "height": 1074
+            },
+            "scale": 0.8342644320297952,
+            "resized": [
+              884,
+              896
+            ],
+            "offset": {
+              "left": 70,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "d9159a9056b232dda1eefdce69b4fcb6148370a28e8b7b5fa297d89580437c76"
+        },
+        {
+          "id": "bussola-antiga",
+          "name": "Bússola antiga",
+          "category": "necklace",
+          "reference": "assets/items/bussola-antiga.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Reconstruct this EXACT existing Chaos Crawl RPG item at high resolution, NOT a new design. Preserve silhouette, overall proportions, view, chain/cord, component count, materials, colors and recognizable details. Same moderately stylized hand-painted fantasy game style, a little closer to cartoon than realism. Clean painted bevels and controlled texture, light upper left, thin painted outlines, not toy-like, no photorealistic render or added ornaments, effects or particles. Short heavy grey silver chain loop, large circular antique bronze compass pendant with eight-point star, off-white worn face and small red arrow tip, same frame and winding. One isolated complete necklace, chain included in the same loop as reference, empty center truly transparent. Square1024x1024, centered,6%transparent margin. True alpha no floor/shadow/UI/frame/text/checkerboard, no person. Paint real fine detail rather than upscaling pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-8621f139-4630-4afb-a168-af2e3043826c.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/bussola-antiga.png",
+          "sourceSha256": "fdbd1acb6509f8ca1097e936f6b117e8c80a578135f453a5e6639cf9039516c9",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/bussola-antiga.png",
+          "masterSha256": "bc18f5ab93db03e0c16eb5376d34ef5597d2f8aafbecdb05a7d9a47d6a5d74e7",
+          "normalization": {
+            "crop": {
+              "left": 120,
+              "top": 64,
+              "width": 1014,
+              "height": 1125
+            },
+            "scale": 0.7964444444444444,
+            "resized": [
+              808,
+              896
+            ],
+            "offset": {
+              "left": 108,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "8940923af9e06fd86db525246e6a853c18e51c808099ddff233e44b7eabdeae3"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local original/master visual comparison at equal visible size",
+        "checks": [
+          "silhouette, colors and material identity",
+          "chain, cord or ring construction",
+          "distinctive component counts and settings",
+          "true transparent holes and margin"
+        ],
+        "note": "Three vertebrae, four colored pendant gems and green flask with red seal preserved."
+      }
+    },
+    {
+      "id": "ring",
+      "category": "ring",
+      "items": [
+        {
+          "id": "garra-de-ambar",
+          "name": "Garra de âmbar",
+          "category": "ring",
+          "reference": "assets/items/garra-de-ambar.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Dark gunmetal ring with a dragon-like scaled claw setting, exactly three ivory pointed claws grasping a round orange amber stone. Same perspective and metal band. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-ed25f205-55ba-48d4-9e7e-86d16792ddc2.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/garra-de-ambar.png",
+          "sourceSha256": "ddc2649194e9a7e69050d746778b361a4e73b05db79595bf0ffcd042040b9a96",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/garra-de-ambar.png",
+          "masterSha256": "6cc81b21d0c8a1e577efac529a62fd9a13ab451daae081ebbe59b0ca7f915e89",
+          "normalization": {
+            "crop": {
+              "left": 164,
+              "top": 102,
+              "width": 929,
+              "height": 1016
+            },
+            "scale": 0.8818897637795275,
+            "resized": [
+              819,
+              896
+            ],
+            "offset": {
+              "left": 102,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "fc0ca70ad057ba3ae0c8bdbd476c98c3e0f43c93e564e441f58deabae782b825"
+        },
+        {
+          "id": "anel-de-ossos",
+          "name": "Anel de ossos",
+          "category": "ring",
+          "reference": "assets/items/anel-de-ossos.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Pale ivory bone ring with a skull-like ornate setting, ONE black faceted central stone and small dark hollow side details, thick ivory circular band. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-56316272-1459-4996-ad62-f74eada4945d.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/anel-de-ossos.png",
+          "sourceSha256": "36e3e5c022c3e1816042623dee16865c9d9b0de2683806520c6f7c54965ebcdd",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-de-ossos.png",
+          "masterSha256": "d62bf41cad5656b3d2f972fc79c4e6dc780ab89ab3faa18d2cb8b22d012e629d",
+          "normalization": {
+            "crop": {
+              "left": 119,
+              "top": 172,
+              "width": 1008,
+              "height": 951
+            },
+            "scale": 0.8888888888888888,
+            "resized": [
+              896,
+              845
+            ],
+            "offset": {
+              "left": 64,
+              "top": 89
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "943e326a30a601e72582b1cf9a77ba0fa6e91498fd67dc50302789f7d9d84400"
+        },
+        {
+          "id": "aro-lunar",
+          "name": "Aro lunar",
+          "category": "ring",
+          "reference": "assets/items/aro-lunar.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Silver ring with raised blue crescent moon, crescent open on right, carved silver curls on each side, thick plain silver circular band. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-15a1283e-33f5-44dd-9bb2-0e1853906409.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/aro-lunar.png",
+          "sourceSha256": "983c7e82f5f263069d1ea6f3b4c7b95903fa573039caf765b2a42c9229de37cf",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/aro-lunar.png",
+          "masterSha256": "b8c84723b5f14bf7549cbd70e886fc8b70fcc9f85ea58ffa47e8858a00b4e923",
+          "normalization": {
+            "crop": {
+              "left": 103,
+              "top": 160,
+              "width": 1044,
+              "height": 973
+            },
+            "scale": 0.8582375478927203,
+            "resized": [
+              896,
+              835
+            ],
+            "offset": {
+              "left": 64,
+              "top": 94
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "2ee69a3c30276e0e3daae9c1913714b7cee463322979683504f541ebfcd2037c"
+        },
+        {
+          "id": "serpente-de-cobre",
+          "name": "Serpente de cobre",
+          "category": "ring",
+          "reference": "assets/items/serpente-de-cobre.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Copper serpent coiled into a circular ring, snake head pointing slightly left with one visible emerald-green eye, woven scales on same coils. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-d481bd11-18b5-4603-9d12-3630d3aa03a3.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/serpente-de-cobre.png",
+          "sourceSha256": "7155e20df084d801646a573cfdd36fb085225daf63462681f4fca53045e674a9",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/serpente-de-cobre.png",
+          "masterSha256": "a89055830a9e97d4e20c43d1559488b8eb3d9ab33f812bf1ff856be75547ce8f",
+          "normalization": {
+            "crop": {
+              "left": 108,
+              "top": 142,
+              "width": 1032,
+              "height": 1005
+            },
+            "scale": 0.8682170542635659,
+            "resized": [
+              896,
+              873
+            ],
+            "offset": {
+              "left": 64,
+              "top": 75
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "2a37ecab8bc92445235d1993726b356a5e90555c528ae4e45542ec9fa4145076"
+        },
+        {
+          "id": "selo-da-brasa",
+          "name": "Selo da brasa",
+          "category": "ring",
+          "reference": "assets/items/selo-da-brasa.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Dark grey steel ring, triangular red gemstone on high angular dark triangular mount, tiny round dark rivets on shoulders, wide dark band. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-db357a8b-334b-4642-b88d-6d6b9ced3502.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/selo-da-brasa.png",
+          "sourceSha256": "815d56d1473003155fa8a3dfae89967966d30905b9b4004dcb4677632175a122",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-da-brasa.png",
+          "masterSha256": "d2b483e53acf3c4c18cdbf05a02c90bfe130e0df6d1caaff17bc006e511af569",
+          "normalization": {
+            "crop": {
+              "left": 149,
+              "top": 126,
+              "width": 954,
+              "height": 996
+            },
+            "scale": 0.8995983935742972,
+            "resized": [
+              858,
+              896
+            ],
+            "offset": {
+              "left": 83,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "f2c94b4c9481fdd2cacc70a821cc9397087b1912750932553fdf30c6f11668db"
+        },
+        {
+          "id": "anel-prismatico",
+          "name": "Anel prismático",
+          "category": "ring",
+          "reference": "assets/items/anel-prismatico.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Gold ring with large tall diamond-shaped CLEAR faceted pale crystal, ornate gold shoulders and same golden band. No rainbow magic/glow. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-55ae432f-7811-4ec4-8939-38dd0dc03710.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/anel-prismatico.png",
+          "sourceSha256": "6f56e20285ac6f005669a15fcdbd8ce56762505dc4164cf4ad7fb0b7565d00ea",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-prismatico.png",
+          "masterSha256": "210cffce5dd7bfda08cb3a29824939e73ded6ad8f6d8472d9ae85f811ea48687",
+          "normalization": {
+            "crop": {
+              "left": 87,
+              "top": 127,
+              "width": 1075,
+              "height": 1004
+            },
+            "scale": 0.8334883720930233,
+            "resized": [
+              896,
+              837
+            ],
+            "offset": {
+              "left": 64,
+              "top": 93
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "e290aed995247db315b9f569d18e849600ad977aa882d0be5bb10f782735d6e9"
+        },
+        {
+          "id": "selo-do-alquimista",
+          "name": "Selo do alquimista",
+          "category": "ring",
+          "reference": "assets/items/selo-do-alquimista.webp",
+          "state": "applied",
+          "prompt": "Use case: precise-object-edit. Faithful high-resolution reconstruction of this EXACT Chaos Crawl game item, not redesign. Match existing silhouette, proportions, camera angle, recognizable setting, color, material and component counts. Same balanced hand-painted fantasy RPG style, moderately stylized, closer to cartoon than realism, believable clean painted bevels with moderate texture, upper-left light, no thick black outlines, no photorealism/PBR, no new ornaments or effects. Bronze alchemist ring with ONE miniature round green glass vial set upright in gold/bronze bands, brown cork, two small setting rivets. Same open bronze band. One fully visible isolated ring as reference, empty hole genuinely transparent, no hand. Centered square1024x1024,6%transparent margins all sides. True alpha, no cast shadow/floor/frame/UI/labels/checkerboard. Repaint actual details, not enlarged pixels.",
+          "generatedSource": "C:\\Users\\Robson\\.codex\\generated_images\\01a21f4b-11da-74e1-8d81-5d5c7d3fed38\\exec-a4b39394-6b9a-4ed2-94d5-988e1e21f23d.png",
+          "source": "docs/arte-itens/reconstrucao-49-20261205/fontes/selo-do-alquimista.png",
+          "sourceSha256": "f4b6322ffa88b51e1819b7e71fca068b7c633083058271abe9a545e18b6bb157",
+          "sourceSize": [
+            1254,
+            1254
+          ],
+          "master": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-do-alquimista.png",
+          "masterSha256": "51b7181ce6b72ed2e87b6b7bad09846a7bb6931dc72c455d353dd32b75ae8695",
+          "normalization": {
+            "crop": {
+              "left": 133,
+              "top": 110,
+              "width": 985,
+              "height": 1042
+            },
+            "scale": 0.8598848368522073,
+            "resized": [
+              847,
+              896
+            ],
+            "offset": {
+              "left": 88,
+              "top": 64
+            },
+            "output": [
+              1024,
+              1024
+            ]
+          },
+          "referenceSha256": "49b48a34f4ae1a1f026b17e0b1f73207c96d4ca1007ef18a192d41fea6a20434"
+        }
+      ],
+      "state": "applied",
+      "inspection": {
+        "passed": true,
+        "method": "local original/master visual comparison at equal visible size",
+        "checks": [
+          "silhouette, colors and material identity",
+          "chain, cord or ring construction",
+          "distinctive component counts and settings",
+          "true transparent holes and margin"
+        ],
+        "note": "Claw and amber, black bone-set stone, blue crescent, copper serpent, red triangle, clear prism and green vial all retained."
+      }
+    }
+  ]
+}

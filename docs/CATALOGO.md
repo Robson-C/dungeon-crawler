@@ -1,5 +1,47 @@
 # Catálogo do menu — 29/11/2026
 
+## Fontes dos itens — conclusão de 05/12/2026
+
+Frente 2 concluiu a reconstrução fiel dos 49 itens que ainda vinham de fontes pequenas: 14 armas e 35 equipamentos, em sete lotes. Cartões 138×140 e detalhes WebP até600×420 vêm diretamente das mestras verificadas. A moldura, layout e todos os 75 sprites de runtime foram preservados; os outros 26 itens também mantiveram seus arquivos. [Produção, comparações, bytes e testes](arte-itens/reconstrucao-49-20261205/README.md). Os 15 equipamentos recuperados antes do atlas mantêm resolução nativa, sem ampliação artificial. Integração e publicação pendentes; notas de 49 fontes ausentes abaixo são históricas.
+
+## Painel de habilidades — Frente2, 04/12/2026
+
+Aplicado localmente após aprovação da prévia contextual, tarefa F2-CATALOGO-LAYOUT-20261204; ainda não integrado à Principal nem publicado. O cenário completo assets/catalog/skills/background.png continua intacto, incluindo a textura, moldura e divisor já pintados. Nenhuma ficha/recorte de textura é sobreposta ao painel.
+
+Cabeçalho: ilustração quadrada de112unidades; nome29unidades à direita, tipo21abaixo. Após correção F2-CATALOGO-RETRATO-20261204, o retrato compartilha exatamente as três camadas da galeria: ::before/base z0, .catalog-skill-picture/ícone z1 e .catalog-skill-cover/cobertura z2. As três ocupam inset0/largura e altura100% e recebem o mesmo contorno de5,3%, com isolamento no pai. A cobertura é o mesmo reinforced-stone-frame.png acima da imagem, como elemento separado no HTML. Não há mais margem7ou moldura card-frame.png própria do retrato. A grade de seleção e sua arte/camadas/paginação não mudaram.
+
+F2-CATALOGO-CABECALHO-20261204 agrupou ícone e título/tipo num header próprio. Após F2-CATALOGO-AJUSTES-20261204, ele ocupa left70,3%/top25,7%/width23%, com16unidades adicionais de respiro acima em relação à primeira posição24%. Grade com coluna112, intervalo20e texto flexível; nome/tipo ficam centralizados verticalmente ao lado do ícone, com gap8e quebra natural para nomes longos. O tipo explicita align-self:flex-start/text-align:left/width:auto para não herdar centralização da classe catalog-plaque. Padding global de header é zerado. O separador ocupa a linha seguinte após8unidades, largura100%/altura proporcional. divider.png é apenas o ornamento dourado já existente, extraído offline do fundo original com alpha transparente; não contém faixa de pedra colada. Preparador/proveniência: tools/prepare-catalog-divider.cjs e assets/catalog/skills/divider.source.json. O capítulo11e status discriminam aplicação somente na Frente2 e integração ainda pendente.
+
+Fluxo de leitura atual, após F2-CATALOGO-RODAPE-20261204: resumo e explicação mantêm25unidades e cor#f0e3ca, separados por8unidades; entrelinha comum1,15acomoda a separação dos blocos. O corpo permanece em42,6%com altura47,4%. As informações usam rótulos18/peso700e valores20/peso600, cores dourada#e2b96de clara#f0e1c1, com linha superior sutil por box-shadow e sem painel/textura novos. As colunas têm proporção1,1:1para preservar em uma linha os danos longos. A trilha de informações passa de96para102unidades e seu conteúdo sobe12unidades dentro dela, deixando pelo menos12unidades antes da linha central do divisor pintado. O rodapé mantém a posição anterior e agora toda a evolução usa laranja#ffad52/peso700/fonte20, inclusive requisito e explicação. O bloco reserva linhas comuns para explicação, métricas e rodapé; a presença de evolução não reduz a fonte da descrição. Os quatro campos permanecem: Custo, Recarga, Dano/Cura/Redução física/Resiste/Força extra/Controle e Alvo. A explicação da Isca reúne atração, dois golpes, seis segundos, transparência e controle por botão direito antes de apresentar a melhoria para quatro golpes.
+
+Textos do catálogo explicam a versão normal primeiro. As melhorias das cinco novas e de Pele de Ferro foram retiradas da explicação normal redundante e continuam no bloco de evolução já existente. Cura evoluída permanece explicitamente Planejada. Fórmulas/coeficientes/custos/recargas do jogo, definições de habilidades e ícones provisórios das cinco novas foram preservados. Estrutura comum em index.html/catalog.css e texto de selectSkill em catalog.js; não existe layout condicional por habilidade ou quantidade de texto.
+
+### Alvos padronizados — F2-CATALOGO-ALVOS-20261204
+
+Campo Alvo descreve o destino/aplicação, não o tempo de lançamento. Tabela aprovada pelo usuário, com correção posterior Aura=Próprio:
+
+| Rótulo | Habilidades |
+| --- | --- |
+| Próprio | Cura, Pele de Ferro, Aura de Fogo, Raiva |
+| Ao redor | Ataque Circular |
+| Direção | Golpe Duplo, Gancho de Guerra, Sopro de Fogo, Bola de Neve |
+| Inimigo | Prisão de Gelo, Corrente Elétrica, Veneno de Fraqueza, Controle Mental |
+| Local | Frasco Venenoso, Isca Ilusória |
+
+catalogSkillTargets relaciona IDs estáveis de habilidades a chaves semânticas self/around/direction/enemy/ground. catalogSkillTargetLabels guarda separadamente os cinco textos em português, facilitando sua futura tradução sem alterar metadados ou mecânicas. Os modos técnicos instant/target/direction/ground de abilities.js e a forma de selecionar/lançar continuam intactos. A tabela cobre as15habilidades; o teste de catálogo verifica todos os rótulos, incluindo Aura=Próprio. Inimigo na Corrente representa o primeiro alvo, com os saltos explicados na descrição. Não usar novamente Alvo:Alvo ou Imediato como destino.
+
+### Unidade de efeitos periódicos — F2-UNIDADE-PULSO-20261204
+
+Terminologia vigente aprovada: **1 pulso = 0,5 s (500 ms)**, a unidade padrão de dano periódico. Frasco Venenoso e Aura de Fogo mostram **Dano por pulso** no rótulo e somente o valor, como20%doPoder, ao lado; não usar abreviação da unidade no valor. Duração usa8pulsos(4s)ou12pulsos(6s). Tooltip do Frasco informa1pulso=0,5s, sem mudar número de impactos, dano ou tempo. Raiva e veneno passivo mantêm a mesma unidade de0,5s. Nomes internos pcMs/durationPC são preservados por compatibilidade, sem aparecer ao jogador. Registros históricos/snapshots conservam a terminologia original e os usos de PC=computador continuam válidos. Esta atualização só está aplicada na Frente2, sem integração/publicação.
+
+### Tradução futura — diagnóstico, sem implementação
+
+Consulta de04/12/2026: não há carregador de idiomas/dicionários/função de tradução no runtime desta cópia. O único dataset.i18n no catálogo identifica nomes de habilidades, mas não traduz nada. Português está em index.html, catalog.js, definições de items/abilities/titles/character-rules e mensagens de game/inventory/title-view. IDs técnicos já separados dos nomes são um ponto útil para migração; o HTML atual declara pt-BR.
+
+As descrições/ficha são texto real editável, enquanto certas palavras do menu/abas estão pintadas nos fundos e seus botões HTML têm texto visual transparente. Traduzir apenas o HTML não muda essas palavras. Preparação futura proposta, ainda aguardando escopo/confirmacão: dicionário pt-BR por chaves estáveis, mensagens com parâmetros numéricos/pluralização e acesso comum; migração por sistema começando no catálogo. Textos pintados devem ser separados da arte em etapa visual própria. Não foram criados idiomas novos, seletor, regravação de arte ou migração global nesta entrega. Registrar português/inglês e textos mais longos nos testes futuros de encaixe; conservar valores do jogo fora das frases traduzidas.
+
+Validação e evidências realmente executadas ficam no fechamento F2-CATALOGO-LAYOUT-20261204 da revisão operacional. Composições locais usam arte/fonte/textos reais e medidas do CSS; não equivalem a captura nativa. Registros históricos abaixo descrevem as etapas nas datas indicadas.
+
 > **PUBLICADO NO GITHUB —04/12/2026:** versão integrada `b0c4e23` na master, com SHA remoto confirmado. [Recibo e limites](../docs/entregas/PUBLICACAO_20261204.md). Avisos de publicação pendente abaixo descrevem etapas anteriores.
 
 > **Entrega consolidada de 04/12/2026 — publicação autorizada:** a candidata da Principal reúne regras10×10,15habilidades,75itens/25armas,pool24tipos/1–50 e artes completas já integradas. Inclui o último corte concluído F2-ICONES-PAGINACAO (ícones sem nome/card e paginação centralizada) e Goblin/Aventureiro da Frente3 com retrato conciliado. [Retomada em outro PC](../CONTINUAR_EM_OUTRO_PC.md), [snapshots das frentes](../docs/frentes/README.md) e [status do envio](../STATUS_FRENTE.md). Avisos anteriores de “não integrado/não publicado” são históricos; não descrevem novas pendências desta candidata. Evolução de Cura, arte final das cinco novas habilidades e animações dos demais trajes Goblin continuam planejadas.
@@ -132,3 +174,39 @@ Reversão: backup seletivo em `.git/codex-backups/catalogo-menu-20261129/before`
 ## Cura — 30/11/2026
 
 A consulta agora inclui onze habilidades. Cura fica no filtro de suporte, com arte própria, nome Cura, linha Cura em vez de Dano, alvo Próprio, custo de 20 Energia e recarga de 6s. A potência base é 100% do Intelecto; a descrição informa o dobro recebido pelo Curandeiro. A consulta permanece somente leitura e não executa a habilidade, cura personagens ou sorteia itens. Arte integral em assets/catalog/skill-heal.png e ícone do HUD em assets/abilities/heal.webp.
+
+### Unidade de distância — F2-UNIDADE-MAPA-20261204
+
+Uma unidade equivale a uma célula do mapa56×56 (16coordenadas internas). Catálogo, textos de seleção, dicas nativas e tooltips usam formatMapDistance em abilities.js, compartilhado pelo catálogo, com divisão por mapDistanceUnitSize=16 e vírgula decimal sem truncar frações. Bola de Neve: crescimento5unidades, alcance7,5e velocidade5unidades/s. Corrente: saltos3,125; Isca: atração5,625; Aura: raio1,375normal e1,875evoluído. Números das regras, colisão e balanceamento permanecem iguais; este conversor nunca entra nos cálculos do combate. Medidas de layout/CSS neste documento são medidas da composição visual, não distâncias do mapa. Textos atuais de referência distinguem medidas do mapa e coordenadas internas; fórmulas técnicas identificadas e registros históricos preservam os números de origem. Aplicação local na Frente2, pendente de integração explícita.
+
+### Realce da arte do cabeçalho — F2-CATALOGO-HOVER-ARTE-20261204
+
+Substitui F2-CATALOGO-HOVER e F2-CATALOGO-HOVER-ENCAIXE, contestados pelo usuário com capturas: mesmo dentro da moldura, o preenchimento claro deixava uma placa/mancha recortada. O efeito vigente não usa preenchimento ou sombra interna. O ::before dos quatrocontroles lê exatamente a mesma imagem do fundo atual, com tamanho1672×941na escala--cu e posição negativa igual à posição da caixa. Aparece somente emhover/foco, com filter:brightness(1.18)oubrightness(1.4). Assim textura, texto e aro originais clareiam juntos, sem nova arte/cor sobre a face.
+
+--catalog-header-art usa items-background.pngpor padrão e troca para enemies/background.pngou skills/background.pngconforme o data-view já atualizado por catalog.js. Não há mudança emHTML/JS ou em arquivos de imagem. Caixas abrangem a placa completa: Voltar82/20/284/58, Itens283/108/352/70, Inimigos650/108/374/70 e Habilidades1039/108/351/70 (x/y/largura/altura na composição1672×941). Clip externo hexagonal/octogonal restringe o realce à placa; as posições da arte não mudam. Estas são medidas da composição visual, não do mundo. Fundo do controle permanece transparente inclusive emhover/foco, com seletor específico que vence o estilo antigo de .catalog-hit. Setas do livro permanecem fora desse efeito, com seus estilos originais. Ações/nomes acessíveis/foco/seleção/navegação preservados.
+
+Validação: catalogo-menu.cjs passou75itens/15habilidades/24inimigos e navegação/foco/retorno/Escape/imutabilidade. Composição dos nove estados (normal/hover/foco emtrêsfundos) inspecionada; comparação separada com a captura do usuário mostra a retirada da camada clara. Alinhamento da reprodução da arte sem brilho teve diferença máxima de1porcanal em311/316/300canais, compatível com antialias do recorte; não houve translação da imagem. Evidências catalogo-hover-arte-20261204. Trata-se de composição Canvas/pixels, não screenshot ou execução nativa deCSS/pseudo-elementos. Conferência nativa permanece pendente. Entrega somente na Frente2, integração/publicação pendentes.
+
+### Itens — amostra do padrão v2,05/12/2026
+
+Usuário definiu como referência as17armas da primeira página depois da espada, mais frigideira da segunda. Não redesenhar essas18artes. Futuro recorte seletivo de7: espada curta, âncora, montante, machado de batalha, martelo de guerra, alabarda e florete. A amostra autorizada contém somente espada curta/machado de batalha/florete em docs/arte-itens/padrao-v2; padrão e critérios em docs/arte/PADRAO_ITENS.md. As trêsfontes1586×992foram normalizadas para1024×640com alpha; detalhes saem da mestra, não ampliados do sprite256. Comparação usa os mesmos slots, rotação−45°e encaixe110×112, mais linha90px.
+
+A primeira proposta de seguir a espada cartunesca e refazer25foi rejeitada e substituída; seus prompts/origens são somente histórico e não referência. Direção atual equilibra pintura estilizada e materiais convincentes, mais cartunesca que real sem volumes inflados/contorno preto grosso. Auditoria de resolução das18preservadas não autoriza redesenho ou reexportação.308arquivos ativos conferidos por hash, sem alteração. Nenhum item entrou no jogo nesta etapa e não há testes de empunhadura/combate novos declarados; aprovação visual e aplicação futura das7permanecem pendentes.
+
+### Seis identidades de armas — conceitosv3,05/12/2026
+
+Estilov2aprovado pelo usuário. Prévia autorizada das seis identidades da segunda página, emdocs/arte-itens/conceitos-v3: cristalazul(florete), gumesembrasa(machado), ferro/mineralverde-mar(âncora), runasdouradas(montante), pedra/ametista(martelo), osso/aço(alabarda). Um elemento marcante por arma, sem aura/partículas ou excesso de adereços. Frigideira incluída entre18artes preservadas; estudo de espada curtav2mantido. Legendas são nomes dos conceitos, não troca de nomes ativos. Aparência não define bônus/elemento/habilidade; regras continuam independentes.
+
+Seis chamadas imagegen integradas, fontes1586×992/mestras1024×640PNGalpha sem ampliação, detalhes600×420/cartões138×140/leitura90×91. Prancha com referências, detalhe maior e simulação da página2 na ordem atual, todas inspecionadas. Prompts/referências/hashes/proveniência/preparador e validação junto aos estudos.308arquivos ativos e18artefatos de artev2preservados por hash. Nenhuma aplicação no jogo, teste de empunhadura ou screenshot nativo alegado; aprovação visual das seis propostas e aplicação seguem pendentes.
+
+### Sete artes ativas e auditoria — Frente2,05/12/2026
+
+Aplicação confirmada pelo usuário: espada curtav2e seis identidadesv3estão ativas no catálogo/inventário/chão/mão. items.jsalterado apenas nas seteempunhaduras, sem mudar nomes/IDs/atributos. item-art-standard.json registra fontes/mestras aprovadas e saídas. Preparador padrão gera sprite256×160, detalhes de até600×420da mestra com recortealpha4pxde margem e cartões138×140; preparo seletivo e legado delegam os sete/seisregistrados sem restaurar artes anteriores. Nenhuma mudança no renderer/CSS/layout/alcance ou nas18armas/50equipamentos preservados.
+
+Passaram catalogo-menu (repetido após ajuste do recorte da ficha), novas-armas ampliado (11casos/70.400poses/100combinações/88registros/99loots/11transferências), origens-dez e drop-animacao, integridade e reprodução. Renderer/oito direções/encaixe376×130e50equipamentos inspecionados; Canvas/DOM, sem playtestnativo. Relatório emdocs/arte-itens/aplicacao-20261205. A auditoria adicional, emdocs/arte/AUDITORIA_ICONES_CATALOGO_20261205.md, aponta5habilidades provisórias128com imagens repetidas,4fontes grandes de armas preservadas prontas para preparação futura e64modelos antigos sem mestra individual de alta registrada. Não redesenhar automaticamente os preservados. Inimigos24com retratos próprios/sem hashduplicado. Entrega local pronta para integração explícita, sem commit/push.
+
+### Detalhes com fontes verdadeiras e runtime leve —05/12/2026
+
+Tarefa autorizada após auditoria dos75. catalog-item-sources.jsonregistra todas as fontes/estado; novo tools/prepare-catalog-details.cjsproduz detalhes WebPdeaté600×420com recortealpha e semampliar. Recuperados19:4armas originais1586×992e15equipamentos extraídos sem repintura de assets/inventory-items-painted.png. Detalhes e cartões atualizados,75sprites/definições/CSS/runtime e7artesanteriores idênticos. Total26itens comfonte melhor,49restantes(14armas/35equipamentos)limitados aooriginalpequeno conhecido. Não declarar padronização completa dequalidade.
+
+O caminho de preparação legado agora respeita asfontes verificadas, impedindo voltar ao detalhe ampliado do256. Fontes/mestres ficam emdocs, apenas preparadores leem osmanifestos. Verificação de sintaxe/runtime/source/cópias/tamanhos/alpha/reprodução75 e catálogo completo passou. Acréscimo de19detalhes≈278KiB,75detalhes≈1,19MiB; sprites permanecem≈1,08MiB. Medidas de arquivo, não memória decodificada. Relatório emdocs/arte-itens/resolucao-20261205. Sem redesenho/regra/nome/empunhadura/importação/publicação.

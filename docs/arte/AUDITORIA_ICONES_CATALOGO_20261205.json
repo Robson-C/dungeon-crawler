@@ -1,0 +1,1791 @@
+{
+  "date": "2026-12-05",
+  "scope": "audit-only; no unapproved icons redrawn",
+  "items": [
+    {
+      "id": "short-sword",
+      "name": "Espada de guarda reta",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        148
+      ],
+      "registeredMaster": "docs/arte-itens/padrao-v2/mestras/short-sword.png",
+      "currentDetailSize": [
+        576,
+        148
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/padrao-v2/mestras/short-sword.png"
+    },
+    {
+      "id": "curved-sabre",
+      "name": "Sabre de lâmina curva",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        239,
+        105
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        262
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/curved-sabre.png"
+    },
+    {
+      "id": "crystal-sword",
+      "name": "Espada de cristal",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        247,
+        71
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        174
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/crystal-sword.png"
+    },
+    {
+      "id": "spear",
+      "name": "Lança",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        256,
+        35
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        82
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/spear.png"
+    },
+    {
+      "id": "adaga-de-osso",
+      "name": "Adaga de osso",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        206,
+        47
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        143
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/adaga-de-osso.png"
+    },
+    {
+      "id": "machado-de-ferro",
+      "name": "Machado de ferro",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        197,
+        64
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        190
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-de-ferro.png"
+    },
+    {
+      "id": "machado-draconico",
+      "name": "Machado dracônico",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        238,
+        66
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        176
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/machado-draconico.png"
+    },
+    {
+      "id": "maca-de-bronze",
+      "name": "Maça de bronze",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        229,
+        62
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        157
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/maca-de-bronze.png"
+    },
+    {
+      "id": "martelo-de-pedra",
+      "name": "Martelo de pedra",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        215,
+        59
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        166
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/martelo-de-pedra.png"
+    },
+    {
+      "id": "espada-serrilhada",
+      "name": "Espada serrilhada",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        242,
+        45
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        113
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/espada-serrilhada.png"
+    },
+    {
+      "id": "lamina-de-obsidiana",
+      "name": "Lâmina de obsidiana",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        233,
+        54
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        136
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/lamina-de-obsidiana.png"
+    },
+    {
+      "id": "foice-curta",
+      "name": "Foice curta",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        203,
+        56
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        164
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/foice-curta.png"
+    },
+    {
+      "id": "tridente-de-cobre",
+      "name": "Tridente de cobre",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        243,
+        53
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        133
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/tridente-de-cobre.png"
+    },
+    {
+      "id": "lanca-de-osso",
+      "name": "Lança de osso",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        235,
+        41
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        107
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/lanca-de-osso.png"
+    },
+    {
+      "id": "cutelo-do-alquimista",
+      "name": "Cutelo do alquimista",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        221,
+        50
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        134
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/cutelo-do-alquimista.png"
+    },
+    {
+      "id": "peixe-parrudo",
+      "name": "Peixe parrudo",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        600,
+        213
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        209
+      ],
+      "sourceStatus": "preserved-art-recovered-source",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/peixe-parrudo.png"
+    },
+    {
+      "id": "cenoura-gigante",
+      "name": "Cenoura gigante",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        600,
+        148
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        147
+      ],
+      "sourceStatus": "preserved-art-recovered-source",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/cenoura-gigante.png"
+    },
+    {
+      "id": "pa-de-coveiro",
+      "name": "Pá de coveiro",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        600,
+        174
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        174
+      ],
+      "sourceStatus": "preserved-art-recovered-source",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/pa-de-coveiro.png"
+    },
+    {
+      "id": "frigideira-de-ferro",
+      "name": "Frigideira de ferro",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        600,
+        327
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        317
+      ],
+      "sourceStatus": "preserved-art-recovered-source",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/frigideira-de-ferro.png"
+    },
+    {
+      "id": "ancora-partida",
+      "name": "Âncora partida",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        290
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/ancora-partida.png",
+      "currentDetailSize": [
+        576,
+        290
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/ancora-partida.png"
+    },
+    {
+      "id": "espada-montante",
+      "name": "Espada montante",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        143
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/espada-montante.png",
+      "currentDetailSize": [
+        576,
+        143
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/espada-montante.png"
+    },
+    {
+      "id": "machado-de-batalha",
+      "name": "Machado de batalha",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        306
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/machado-de-batalha.png",
+      "currentDetailSize": [
+        576,
+        306
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/machado-de-batalha.png"
+    },
+    {
+      "id": "martelo-de-guerra",
+      "name": "Martelo de guerra",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        263
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/martelo-de-guerra.png",
+      "currentDetailSize": [
+        576,
+        263
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/martelo-de-guerra.png"
+    },
+    {
+      "id": "alabarda",
+      "name": "Alabarda",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        159
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/alabarda.png",
+      "currentDetailSize": [
+        576,
+        159
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/alabarda.png"
+    },
+    {
+      "id": "florete",
+      "name": "Florete",
+      "category": "weapon",
+      "iconSize": [
+        256,
+        160
+      ],
+      "detailSize": [
+        576,
+        137
+      ],
+      "registeredMaster": "docs/arte-itens/conceitos-v3/mestras/florete.png",
+      "currentDetailSize": [
+        576,
+        137
+      ],
+      "sourceStatus": "approved-master",
+      "currentRegisteredSource": "docs/arte-itens/conceitos-v3/mestras/florete.png"
+    },
+    {
+      "id": "elmo-com-viseira",
+      "name": "Elmo com viseira",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        93,
+        98
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        224,
+        235
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/elmo-com-viseira.png"
+    },
+    {
+      "id": "elmo-de-chifres",
+      "name": "Elmo de chifres",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        111,
+        93
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        262,
+        222
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/elmo-de-chifres.png"
+    },
+    {
+      "id": "capuz-em-runas",
+      "name": "Capuz em runas",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        108,
+        106
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        256,
+        253
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/capuz-em-runas.png"
+    },
+    {
+      "id": "diadema-de-ambar",
+      "name": "Diadema de âmbar",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        109,
+        65
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        576,
+        326
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/diadema-de-ambar.png"
+    },
+    {
+      "id": "mascara-de-ossos",
+      "name": "Máscara de ossos",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        99,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        361,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-de-ossos.png"
+    },
+    {
+      "id": "elmo-draconico",
+      "name": "Elmo dracônico",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        113,
+        112
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        369,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/elmo-draconico.png"
+    },
+    {
+      "id": "capuz-do-explorador",
+      "name": "Capuz do explorador",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        108,
+        120
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        348,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-do-explorador.png"
+    },
+    {
+      "id": "capuz-elemental",
+      "name": "Capuz elemental",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        98,
+        121
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        311,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/capuz-elemental.png"
+    },
+    {
+      "id": "touca-do-alquimista",
+      "name": "Touca do alquimista",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        109,
+        85
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        494,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/touca-do-alquimista.png"
+    },
+    {
+      "id": "mascara-solar",
+      "name": "Máscara solar",
+      "category": "head",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        119,
+        115
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        393,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/mascara-solar.png"
+    },
+    {
+      "id": "peitoral-de-placas",
+      "name": "Peitoral de placas",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        110,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        262,
+        247
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/peitoral-de-placas.png"
+    },
+    {
+      "id": "gibao-de-couro",
+      "name": "Gibão de couro",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        107,
+        105
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        255,
+        250
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/gibao-de-couro.png"
+    },
+    {
+      "id": "couraca-laminada",
+      "name": "Couraça laminada",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        110,
+        105
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        265,
+        250
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/couraca-laminada.png"
+    },
+    {
+      "id": "cota-de-malha",
+      "name": "Cota de malha",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        91,
+        109
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        325,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/cota-de-malha.png"
+    },
+    {
+      "id": "peitoral-de-escamas",
+      "name": "Peitoral de escamas",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        107,
+        112
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        365,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/peitoral-de-escamas.png"
+    },
+    {
+      "id": "brigantina-negra",
+      "name": "Brigantina negra",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        93,
+        114
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        314,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/brigantina-negra.png"
+    },
+    {
+      "id": "colete-carmesim",
+      "name": "Colete carmesim",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        72,
+        125
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        227,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/colete-carmesim.png"
+    },
+    {
+      "id": "armadura-de-ossos",
+      "name": "Armadura de ossos",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        107,
+        108
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        373,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/armadura-de-ossos.png"
+    },
+    {
+      "id": "manto-elemental",
+      "name": "Manto elemental",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        89,
+        119
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        286,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/manto-elemental.png"
+    },
+    {
+      "id": "avental-do-alquimista",
+      "name": "Avental do alquimista",
+      "category": "armor",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        85,
+        118
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        281,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/avental-do-alquimista.png"
+    },
+    {
+      "id": "botas-de-montaria",
+      "name": "Botas de montaria",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        107,
+        97
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        257,
+        230
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-montaria.png"
+    },
+    {
+      "id": "botas-de-placas",
+      "name": "Botas de placas",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        104,
+        97
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        248,
+        231
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-placas.png"
+    },
+    {
+      "id": "botas-de-tecido",
+      "name": "Botas de tecido",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        105,
+        98
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        251,
+        233
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/botas-de-tecido.png"
+    },
+    {
+      "id": "botas-de-malha",
+      "name": "Botas de malha",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        112,
+        101
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        411,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-malha.png"
+    },
+    {
+      "id": "botas-draconicas",
+      "name": "Botas dracônicas",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        104,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        393,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-draconicas.png"
+    },
+    {
+      "id": "sandalias-do-andarilho",
+      "name": "Sandálias do andarilho",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        114,
+        86
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        515,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/sandalias-do-andarilho.png"
+    },
+    {
+      "id": "botas-do-vigia",
+      "name": "Botas do vigia",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        94,
+        112
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        321,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-vigia.png"
+    },
+    {
+      "id": "grevas-de-ossos",
+      "name": "Grevas de ossos",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        98,
+        106
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        345,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/grevas-de-ossos.png"
+    },
+    {
+      "id": "botas-de-pele",
+      "name": "Botas de pele",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        102,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        375,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-de-pele.png"
+    },
+    {
+      "id": "botas-do-alquimista",
+      "name": "Botas do alquimista",
+      "category": "boots",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        103,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        377,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/botas-do-alquimista.png"
+    },
+    {
+      "id": "presa-em-cordao",
+      "name": "Presa em cordão",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        106,
+        103
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        251,
+        244
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/presa-em-cordao.png"
+    },
+    {
+      "id": "medalhao-solar",
+      "name": "Medalhão solar",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        104,
+        103
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        249,
+        248
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/medalhao-solar.png"
+    },
+    {
+      "id": "pingente-de-jade",
+      "name": "Pingente de jade",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        110,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        260,
+        248
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/pingente-de-jade.png"
+    },
+    {
+      "id": "colar-de-vertebras",
+      "name": "Colar de vértebras",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        96,
+        114
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        324,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/colar-de-vertebras.png"
+    },
+    {
+      "id": "dente-draconico",
+      "name": "Dente dracônico",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        98,
+        115
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        339,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/dente-draconico.png"
+    },
+    {
+      "id": "medalhao-lunar",
+      "name": "Medalhão lunar",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        103,
+        116
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        346,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/medalhao-lunar.png"
+    },
+    {
+      "id": "frasco-de-esmeralda",
+      "name": "Frasco de esmeralda",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        103,
+        114
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        350,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/frasco-de-esmeralda.png"
+    },
+    {
+      "id": "coracao-de-brasa",
+      "name": "Coração de brasa",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        100,
+        115
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        331,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/coracao-de-brasa.png"
+    },
+    {
+      "id": "amuleto-dos-quatro-ventos",
+      "name": "Amuleto dos quatro ventos",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        108,
+        107
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        391,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/amuleto-dos-quatro-ventos.png"
+    },
+    {
+      "id": "bussola-antiga",
+      "name": "Bússola antiga",
+      "category": "necklace",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        105,
+        115
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        358,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/bussola-antiga.png"
+    },
+    {
+      "id": "sinete-de-bronze",
+      "name": "Sinete de bronze",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        101,
+        100
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        241,
+        242
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/sinete-de-bronze.png"
+    },
+    {
+      "id": "aro-de-espinhos",
+      "name": "Aro de espinhos",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        98,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        235,
+        248
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/aro-de-espinhos.png"
+    },
+    {
+      "id": "anel-de-jade",
+      "name": "Anel de jade",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        98,
+        106
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        235,
+        254
+      ],
+      "sourceStatus": "preserved-art-recovered-atlas",
+      "currentRegisteredSource": "docs/arte-itens/fontes-preservadas/mestras/anel-de-jade.png"
+    },
+    {
+      "id": "garra-de-ambar",
+      "name": "Garra de âmbar",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        103,
+        108
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        363,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/garra-de-ambar.png"
+    },
+    {
+      "id": "anel-de-ossos",
+      "name": "Anel de ossos",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        106,
+        97
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        419,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-de-ossos.png"
+    },
+    {
+      "id": "aro-lunar",
+      "name": "Aro lunar",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        109,
+        98
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        424,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/aro-lunar.png"
+    },
+    {
+      "id": "serpente-de-cobre",
+      "name": "Serpente de cobre",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        109,
+        100
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        406,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/serpente-de-cobre.png"
+    },
+    {
+      "id": "selo-da-brasa",
+      "name": "Selo da brasa",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        105,
+        102
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        380,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-da-brasa.png"
+    },
+    {
+      "id": "anel-prismatico",
+      "name": "Anel prismático",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        110,
+        100
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        423,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/anel-prismatico.png"
+    },
+    {
+      "id": "selo-do-alquimista",
+      "name": "Selo do alquimista",
+      "category": "ring",
+      "iconSize": [
+        128,
+        128
+      ],
+      "detailSize": [
+        102,
+        104
+      ],
+      "registeredMaster": null,
+      "currentDetailSize": [
+        375,
+        396
+      ],
+      "sourceStatus": "faithful-reconstructed-master",
+      "currentRegisteredSource": "docs/arte-itens/reconstrucao-49-20261205/mestras/selo-do-alquimista.png"
+    }
+  ],
+  "registeredMasters": 7,
+  "largeSourcesAvailableForPreserved": [
+    {
+      "id": "peixe-parrudo",
+      "size": [
+        1586,
+        992
+      ],
+      "registeredStandardMaster": false
+    },
+    {
+      "id": "cenoura-gigante",
+      "size": [
+        1586,
+        992
+      ],
+      "registeredStandardMaster": false
+    },
+    {
+      "id": "pa-de-coveiro",
+      "size": [
+        1586,
+        992
+      ],
+      "registeredStandardMaster": false
+    },
+    {
+      "id": "frigideira-de-ferro",
+      "size": [
+        1586,
+        992
+      ],
+      "registeredStandardMaster": false
+    }
+  ],
+  "withoutRegisteredHighResMasterOrKnownIndividualSource": {
+    "weapons": 14,
+    "equipment": 50
+  },
+  "skillDuplicateFiles": [
+    [
+      "aura.webp",
+      "fire.webp"
+    ],
+    [
+      "decoy.webp",
+      "mind.webp"
+    ],
+    [
+      "ice.webp",
+      "snowball.webp"
+    ],
+    [
+      "poison.webp",
+      "rage.webp",
+      "weakness.webp"
+    ]
+  ],
+  "skillsNeedingOwnArt": [
+    "snowball",
+    "aura",
+    "weakness",
+    "rage",
+    "mind"
+  ],
+  "existingSkillCatalogSize": [
+    512,
+    512
+  ],
+  "provisionalSkillSize": [
+    128,
+    128
+  ],
+  "enemyPortraits": [
+    {
+      "id": "skeleton",
+      "size": [
+        540,
+        640
+      ],
+      "sha256": "cb4411c242f38cb4e201ef82997b7d07d0f3876c2ac0cd042879b1d2cfde98d4"
+    },
+    {
+      "id": "skeleton-skull",
+      "size": [
+        917,
+        1217
+      ],
+      "sha256": "16b07d4c32624487ec72f8845dc2a2918d286fd208b5c32b9ced5e93e6b0db6b"
+    },
+    {
+      "id": "skeleton-worn-armor",
+      "size": [
+        876,
+        1246
+      ],
+      "sha256": "c5842288d928c6c09c157a5e85fe6815aee2847d01d0b9b3ba71b1735ecb7eb3"
+    },
+    {
+      "id": "skeleton-full-armor",
+      "size": [
+        754,
+        1120
+      ],
+      "sha256": "5615b8042e175431f048a91022bcea4782c561aaa054d5c0e0be2c41481b2801"
+    },
+    {
+      "id": "slime-blue",
+      "size": [
+        1200,
+        643
+      ],
+      "sha256": "769d19390acf1b889a58b588859e2c28cac5c12e2e4446defb5e9bd77ba6bebe"
+    },
+    {
+      "id": "slime",
+      "size": [
+        1200,
+        670
+      ],
+      "sha256": "057cba5813d1e5174dd280319d3568dfbca457a2033cc07543d7022f733a9361"
+    },
+    {
+      "id": "slime-fire",
+      "size": [
+        1184,
+        731
+      ],
+      "sha256": "b89da599ef96fd2d853ca1659c6165dbe149e31f0ee35e7b0526c21365c43bff"
+    },
+    {
+      "id": "slime-ice",
+      "size": [
+        1200,
+        773
+      ],
+      "sha256": "1cab522306fe5d057b2464b424f1dfef6ab5a219feff3e2877a4d67ec289a556"
+    },
+    {
+      "id": "slime-lightning",
+      "size": [
+        1200,
+        700
+      ],
+      "sha256": "53769584837b8046c92cd81560ea82abcb0780354681b8f37f862aa99d146f47"
+    },
+    {
+      "id": "rat",
+      "size": [
+        600,
+        292
+      ],
+      "sha256": "d08bd73bb1296edff919cf6c96742db1d9159920dac31166e2e7a9fbd8ebeaea"
+    },
+    {
+      "id": "beetle",
+      "size": [
+        600,
+        401
+      ],
+      "sha256": "65838403dabfb9f3805dde04d3fed9e632e0bf1aa378bd43438619b62f707525"
+    },
+    {
+      "id": "scorpion",
+      "size": [
+        1071,
+        880
+      ],
+      "sha256": "ce3422d5a23dddc31c8573eb15ad082a18e341475dd66cb9a9275b8e301aca62"
+    },
+    {
+      "id": "ghost",
+      "size": [
+        836,
+        1116
+      ],
+      "sha256": "cec8feb39ee010a3c16b053ef78448e8965416a1faf767d603c861a586549ff6"
+    },
+    {
+      "id": "ghost-sword",
+      "size": [
+        935,
+        1254
+      ],
+      "sha256": "785c7db1c59a4a37c851caab9ee9ca02411537e4664a3437b2a5034c8b1d1648"
+    },
+    {
+      "id": "armor",
+      "size": [
+        462,
+        640
+      ],
+      "sha256": "50f6578de8f8181187b62b590bb0949dabf535f05541399b1239a5930543beaa"
+    },
+    {
+      "id": "ghost-knight",
+      "size": [
+        1118,
+        1261
+      ],
+      "sha256": "904f7d0cee98ea19154b397c409387b7ca4c05c697d03ac1180a08fdb0660ed5"
+    },
+    {
+      "id": "golem-clay",
+      "size": [
+        1045,
+        949
+      ],
+      "sha256": "331ef88e1e5b28137f04e59bbac4406aa2b18f791c01eb6373c21b519265615f"
+    },
+    {
+      "id": "golem-rock",
+      "size": [
+        1035,
+        980
+      ],
+      "sha256": "5a6ed9f6209c17f6a41fb7ec08baee874f77e47cb921a0a6174b553169e3f52a"
+    },
+    {
+      "id": "golem-magma",
+      "size": [
+        1051,
+        980
+      ],
+      "sha256": "1aaa3b11a94fbc44ec4c7b31ad6b4574c40f7b62ee49abbd7d78a8af508b9984"
+    },
+    {
+      "id": "golem-iron",
+      "size": [
+        1090,
+        1004
+      ],
+      "sha256": "660dca16d39c643827774cb4d73c4d1a127b8c18b8c9a84513bbf54bc7311042"
+    },
+    {
+      "id": "gargoyle",
+      "size": [
+        1200,
+        1000
+      ],
+      "sha256": "2dcd23a761e25647c1eb661ad8e372151a8349f55b8f6ac5879b58f989f82205"
+    },
+    {
+      "id": "mushroom",
+      "size": [
+        933,
+        1011
+      ],
+      "sha256": "6027d8b1b19fdc256fccbf095053582caec14b860a9fa33b4e6dc6df213309dc"
+    },
+    {
+      "id": "carnivorous-plant",
+      "size": [
+        1067,
+        1110
+      ],
+      "sha256": "59691b8c75fecc5de77ee4e2c97b15700b1d7af43080450185d7a05cccf387d3"
+    },
+    {
+      "id": "ent",
+      "size": [
+        995,
+        1129
+      ],
+      "sha256": "b2caa28ff61ac9300a7944f6e89391738bb38a98e46caec5c06bad4000b48978"
+    }
+  ],
+  "enemyPortraitDuplicateGroups": [],
+  "followUp": {
+    "report": "docs/arte-itens/reconstrucao-49-20261205/README.md",
+    "reconstructed": 49,
+    "previouslyRecovered": 19,
+    "previousApproved": 7,
+    "missingLargerSources": 0,
+    "preservedRuntimeSprites": 75,
+    "note": "15 prior atlas sources remain at native216-257px; no claim that all75 artworks have equal native detail"
+  },
+  "followUpBeforeReconstruction": {
+    "report": "docs/arte-itens/resolucao-20261205/README.md",
+    "improvedDetails": 19,
+    "totalVerifiedBetterSources": 26,
+    "remainingLargerOriginals": 49,
+    "preservedRuntimeSprites": 75,
+    "redrawnItems": 0
+  }
+}

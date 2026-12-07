@@ -15,11 +15,11 @@ async function main(){
   assert.equal(rows.length,50);
   for(const row of rows){assert(row.types.every(Boolean));assert.deepEqual(Array.from(run(`enemyPoolFor(${row.floor}).entries.map(entry=>entry.id)`)),row.types);}
   assert.equal(run("availableEnemyTypes.length"),24);assert.equal(run("Object.keys(enemyArtData).length"),24);
-  assert.equal(run("Object.keys(enemyBaseAttributes).length"),24);assert.equal(run("provisionalEnemyTypes.length"),19);
-  for(const type of run("provisionalEnemyTypes")){
+  assert.equal(run("Object.keys(enemyBaseAttributes).length"),24);assert.equal(run("provisionalEnemyTypes.length"),0);
+  for(const type of run("availableEnemyTypes")){
     const stats=run(`enemyBaseAttributes['${type}']`);assert.equal(Object.keys(stats).length,9);
-    assert(Object.values(stats).every(value=>value===1));
-    assert.equal(run(`enemyStatsAtLevel('${type}',1).maxHealth`),10);assert.equal(run(`enemyStatsAtLevel('${type}',1).maxEnergy`),10);
+    assert(stats.strength>1&&stats.stamina>1,"Every available type has a complete combat profile");
+    assert.equal(run(`enemyStatsAtLevel('${type}',1).maxHealth`),stats.stamina*10);assert.equal(run(`enemyStatsAtLevel('${type}',1).maxEnergy`),stats.willpower*10);
   }
   // Batch pure encounter assertions inside the same realm, without geometry/rendering load.
   const compositions=run(`(()=>{let cases=0;const active=new Set(),variants=new Map(),dominants=new Map();
@@ -134,7 +134,7 @@ async function main(){
   }
   fs.mkdirSync(evidence,{recursive:true});fs.writeFileSync(path.join(evidence,'24-tipos-no-jogo.png'),board.toBuffer('image/png'));
   const result={result:'passed',plannedFloors:50,compositionCases:compositions.cases,geometryCases,maps,types:active.size,majorityTypes:majorityTypes.size,draws,duels,
-    provisionalTypes:19,legacyFloors:'51+ unchanged',limitation:'Local Canvas/DOM simulation; provisional stats are not balance; native browser pending.'};
+    provisionalTypes:0,legacyFloors:'51+ unchanged',limitation:'Local Canvas/DOM simulation; profiles and 12/6/2 growth active, native browser pending; does not certify balance.'};
   fs.writeFileSync(path.join(evidence,'pool-result.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));
 }
 function near(a,b){assert(Math.abs(a-b)<1e-8);}

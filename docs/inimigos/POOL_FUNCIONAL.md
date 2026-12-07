@@ -1,3 +1,5 @@
+> **P-BALANCEAMENTO-INIMIGOS-20261206 — aplicado e validado na Principal:** 24 perfis completos, cinco bases antigas preservadas e19 provisórios substituídos. Curva linear sobre a base12% Força/Poder,6% Vigor/Vontade,2% Armadura por andar adicional; recursos10×atributo e resistências próprias. Nove verificações,96trajetórias numéricas e integridade passaram; sem playtest nativo, integração/publicação. Pool1–50 e legado51+ preservados; continuidade/endgame pendentes. Regras/tabela/resultados: docs/inimigos/balanceamento-20261206/README.md. Notas anteriores sobre19perfis1 e Vigor nos pares são históricas.
+
 # Pool funcional — andares 1 a 50
 
 > **Principal — integração local de 03/12/2026:** esta entrega concluída da Frente 2 foi importada com confirmação dos conflitos, preservando Poder e as regras atuais de herói. A revisão e os testes da integração estão em REVISAO_OPERACIONAL.md; os registros abaixo preservam a origem e não comprovam publicação.
@@ -33,7 +35,7 @@ Mapas, contagem e posições comuns, escada, baús, geração de itens, XP e atr
 
 **Acima do andar 50:** conforme o escopo apresentado, conservar a pool anterior (`legacyEnemyPoolByDepth`) e seu sorteio de cinco tipos. Isso é preservação técnica provisória, não implementação do plano de equilíbrio infinito, repetição definitiva do 50 ou encerramento do jogo. Uma transição mais elaborada exige o planejamento/aprovação correspondente.
 
-## Perfis provisórios
+## Histórico: perfis provisórios de 02/12, substituídos na Principal em 06/12
 
 Os cinco perfis anteriores (`skeleton`, `slime`, `rat`, `beetle`, `armor`) não mudam. Para os outros 19, os nove atributos base ausentes são **1**: Força, Vigor, Vontade, Intelecto, Armadura e as quatro resistências elementais. Resistências não significam dano elemental. A lista `provisionalEnemyTypes` identifica explicitamente esses perfis, preenchidos em `enemyBaseAttributes` antes de calcular projeções.
 

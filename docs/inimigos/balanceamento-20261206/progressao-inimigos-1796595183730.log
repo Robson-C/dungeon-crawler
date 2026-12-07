@@ -1,0 +1,109 @@
+{
+  "result": "passed",
+  "spawns": 2467,
+  "bases": {
+    "skeleton": {
+      "strength": 27,
+      "stamina": 4,
+      "willpower": 2,
+      "power": 2,
+      "armor": 5,
+      "health": 40,
+      "energy": 20
+    },
+    "slime": {
+      "strength": 21,
+      "stamina": 7,
+      "willpower": 1,
+      "power": 2,
+      "armor": 2,
+      "health": 70,
+      "energy": 10
+    },
+    "rat": {
+      "strength": 23,
+      "stamina": 3,
+      "willpower": 1,
+      "power": 1,
+      "armor": 1,
+      "health": 30,
+      "energy": 10
+    },
+    "beetle": {
+      "strength": 24,
+      "stamina": 5,
+      "willpower": 1,
+      "power": 1,
+      "armor": 6,
+      "health": 50,
+      "energy": 10
+    },
+    "armor": {
+      "strength": 30,
+      "stamina": 7,
+      "willpower": 2,
+      "power": 3,
+      "armor": 7,
+      "health": 70,
+      "energy": 20
+    }
+  },
+  "duels": [
+    {
+      "type": "skeleton",
+      "weaponDamage": 1,
+      "hits": 4,
+      "seconds": 2.3
+    },
+    {
+      "type": "skeleton",
+      "weaponDamage": 3,
+      "hits": 4,
+      "seconds": 2.3
+    },
+    {
+      "type": "skeleton",
+      "weaponDamage": 5,
+      "hits": 3,
+      "seconds": 1.6
+    },
+    {
+      "type": "slime",
+      "weaponDamage": 1,
+      "hits": 7,
+      "seconds": 4.4
+    },
+    {
+      "type": "slime",
+      "weaponDamage": 3,
+      "hits": 6,
+      "seconds": 3.7
+    },
+    {
+      "type": "slime",
+      "weaponDamage": 5,
+      "hits": 5,
+      "seconds": 3
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 1,
+      "hits": 5,
+      "seconds": 3
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 3,
+      "hits": 5,
+      "seconds": 3
+    },
+    {
+      "type": "beetle",
+      "weaponDamage": 5,
+      "hits": 4,
+      "seconds": 2.3
+    }
+  ],
+  "cases": "Integer bases, linear percentage growth from each type base (12/6/2), derived resources at ten per point, additive encounter bonuses after scaling, deterministic generated spawns, origin resources, gear/no free healing/removal/sale, level points, shared hero/monster PC regeneration, fractions/maxima/death/pause/focus and real duels",
+  "limitation": "Local DOM/events and actual simulation/Canvas; no native browser playtest"
+}

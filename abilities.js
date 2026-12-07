@@ -1,5 +1,10 @@
 "use strict";
 
+// Presentation only: one unit is one cell of the 56×56 map (16 world coordinates).
+// Combat keeps its existing coordinates; do not round displayed distances.
+const mapDistanceUnitSize = 16;
+const formatMapDistance = distance => String(distance / mapDistanceUnitSize).replace(".", ",");
+
 const doubleCutDelayMs = 170;
 const doubleAttackCuts = actor => actor?.power >= 50 ? 3 : 2;
 const icePrisonEvolved = actor => actor?.power >= 50;
@@ -82,15 +87,15 @@ const abilityCatalog = [
   {id:"circle",name:"Ataque Circular",mode:"instant",cost:18,cooldown:4,range:30,stat:"power",physical:true,factor:1.5,color:"#ffdd89",description:"Atinge todos ao redor com 150% do Poder."},
   {id:"iron",name:"Pele de Ferro",mode:"instant",cost:15,cooldown:8,range:0,color:"#bdccd0",description:"Reduz cada dano físico em 25% do Poder por 4s, após a Armadura. Não acumula."},
   {id:"fire",name:"Sopro de Fogo",mode:"direction",cost:18,cooldown:4,range:65,stat:"power",factor:1.5,element:"fireResistance",color:"#ff8a32",description:"Cone de fogo causa 150% do Poder em cada inimigo."},
-  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"power",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 PC (4s), causando 30% do Poder por PC (0,5s) dentro dela. Mínimo de 1 por pulso após a resistência."},
+  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"power",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 pulsos (4 s), causando 30% do Poder por pulso (0,5 s) dentro dela. Mínimo de 1 por pulso após a resistência."},
   {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"power",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual ao Poder."},
-  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"power",factor:2,element:"lightningResistance",color:"#8dbeff",description:"200%, 150%, 100% e 50% do Poder em até 4 alvos, com saltos de até 50 unidades."},
-  {id:"snowball",name:"Bola de Neve",mode:"direction",cost:20,cooldown:6,range:120,stat:"power",factor:1,element:"iceResistance",color:"#b9e9fa",description:"Projétil de gelo cresce nas primeiras 80 unidades: de 100% até 300% do Poder. Velocidade 80, alcance 120."},
-  {id:"aura",name:"Aura de Fogo",mode:"instant",cost:25,cooldown:12,range:0,stat:"power",factor:.2,element:"fireResistance",color:"#ff9b43",description:"Aura móvel de raio 22 por 4s. Causa 20% do Poder de fogo a cada 0,5s, em oito pulsos."},
+  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"power",factor:2,element:"lightningResistance",color:"#8dbeff",description:`200%, 150%, 100% e 50% do Poder em até 4 alvos, com saltos de até ${formatMapDistance(50)} unidades.`},
+  {id:"snowball",name:"Bola de Neve",mode:"direction",cost:20,cooldown:6,range:120,stat:"power",factor:1,element:"iceResistance",color:"#b9e9fa",description:`Projétil de gelo cresce nas primeiras ${formatMapDistance(80)} unidades: de 100% até 300% do Poder. Velocidade ${formatMapDistance(80)} unidades/s, alcance ${formatMapDistance(120)} unidades.`},
+  {id:"aura",name:"Aura de Fogo",mode:"instant",cost:25,cooldown:12,range:0,stat:"power",factor:.2,element:"fireResistance",color:"#ff9b43",description:`Aura móvel de raio ${formatMapDistance(22)} unidade por 4s. Causa 20% do Poder de fogo a cada 0,5s, em oito pulsos.`},
   {id:"weakness",name:"Veneno de Fraqueza",mode:"target",cost:20,cooldown:10,range:100,stat:"power",factor:1,element:"poisonResistance",color:"#b2ce73",description:"Causa 100% do Poder de veneno uma vez. Reduz o dano causado pelo inimigo em 25% por 4s."},
   {id:"rage",name:"Raiva",mode:"instant",cost:15,cooldown:12,range:0,color:"#e68169",description:"Força adicional igual a 25% do Poder por 4s. Autoveneno causa 2% do recurso vital máximo a cada 0,5s; pode matar."},
   {id:"mind",name:"Controle Mental",mode:"target",cost:30,cooldown:16,range:100,color:"#80d8c0",description:"Transforma um inimigo em aliado por 4s. Um controlado por vez; chefes imunes. Aliados não são alvos nem recebem fogo amigo."},
-  {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:"Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até 90 unidades, sem causar dano."},
+  {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:`Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até ${formatMapDistance(90)} unidades, sem causar dano.`},
   {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"power",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Poder, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
 ];
 
@@ -104,7 +109,7 @@ function createAbilitySystem(api) {
     double:"Desfere dois cortes rápidos à frente.",hook:"Puxa o primeiro inimigo atingido.",
     heal:"Recupera sua Vida imediatamente.",
     circle:"Golpeia todos os inimigos ao redor.",iron:"Reduz o dano físico recebido por 4 s.",
-    fire:"Queima os inimigos em um cone à frente.",poison:"Cria uma poça venenosa por 8 PC (4 s).",
+    fire:"Queima os inimigos em um cone à frente.",poison:"Cria uma poça venenosa por 8 pulsos (4 s).",
     ice:"Congela um alvo por até 3 s. O próximo golpe quebra o gelo.",
     chain:"Descarga que salta entre até 4 inimigos.",
     orbs:"Invoca 3 orbes que atacam inimigos próximos por até 10 s.",
@@ -185,13 +190,13 @@ function createAbilitySystem(api) {
     tip.key.hidden=!tooltipSource.key;tip.key.textContent=tooltipSource.key||"";
     const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(p,now())));
     const damage=damageFor(circle?.factor??fire?.factor??skill.factor??0);
-    const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por PC",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
+    const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por pulso",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
     tip["power-label"].textContent=labels[skill.id]||"Dano";
     tip.power.textContent=chain?chain.factors.map(damageFor).join(" → "):skill.id==="double"?`${damage} × ${cuts}`:String(damage);
     tip.note.textContent="Dano base, antes da defesa do alvo.";
     if(poison){
-      tip.description.textContent=`Cria uma poça venenosa por ${poison.durationPC} PC (${poison.durationPC/2} s).`;
-      tip.note.textContent=`1 PC = 0,5 s. Até ${poison.durationPC} pulsos; mínimo de 1 após a resistência.`;
+      tip.description.textContent=`Cria uma poça venenosa por ${poison.durationPC} pulsos (${poison.durationPC/2} s).`;
+      tip.note.textContent=`1 pulso = 0,5 s. Até ${poison.durationPC} pulsos; mínimo de 1 após a resistência.`;
     }
     if(skill.id==="ice"){
       tip.description.textContent=ice?"Congela um alvo por até 3 s.":summaries.ice;
@@ -211,10 +216,10 @@ function createAbilitySystem(api) {
     }else if(variant){
       if(skill.id==="snowball"){
         tip["power-label"].textContent="Dano de gelo";tip.power.textContent=`${damageFor(1)} → ${damageFor(variant.maxFactor)}`;
-        tip.note.textContent="Cresce até 80 unidades. Alcance 120; atinge o primeiro inimigo.";
+        tip.note.textContent=`Cresce até ${formatMapDistance(80)} unidades. Alcance ${formatMapDistance(skill.range)} unidades; atinge o primeiro inimigo.`;
       }else if(skill.id==="aura"){
         tip["power-label"].textContent="Dano por pulso";tip.power.textContent=String(damageFor(variant.factor));
-        tip.note.textContent=`8 pulsos em 4 s. Raio ${variant.radius}. Não acumula.`;
+        tip.note.textContent=`8 pulsos em 4 s. Raio ${formatMapDistance(variant.radius)} unidade. Não acumula.`;
       }else if(skill.id==="weakness"){
         tip["power-label"].textContent="Dano único";tip.note.textContent=`Reduz o dano do inimigo em ${Math.round(variant.reduction*100)}% por 4 s.`;
       }else if(skill.id==="rage"){

@@ -1,0 +1,39 @@
+{
+  "task": "P-PUBLICACAO-SYNC-20261206",
+  "side": "principal",
+  "executedIn": "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash",
+  "tests": [
+    {
+      "test": "origens-dez",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 52.6,
+      "log": "logs-principal/origens-dez.log"
+    },
+    {
+      "test": "fim-partida-titulos",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 95,
+      "log": "logs-principal/fim-partida-titulos.log"
+    },
+    {
+      "test": "segundo-plano",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 36,
+      "log": "logs-principal/segundo-plano.log"
+    },
+    {
+      "test": "progressao-inimigos",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 35.8,
+      "log": "logs-principal/progressao-inimigos.log"
+    }
+  ],
+  "complete": true,
+  "nativeBrowser": false,
+  "benchmark": false,
+  "passed": true
+}

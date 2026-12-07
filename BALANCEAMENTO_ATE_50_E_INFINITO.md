@@ -1,8 +1,10 @@
+> **P-BALANCEAMENTO-INIMIGOS-20261206 — aplicado e validado na Principal:** 24 perfis completos, cinco bases antigas preservadas e19 provisórios substituídos. Curva linear sobre a base12% Força/Poder,6% Vigor/Vontade,2% Armadura por andar adicional; recursos10×atributo e resistências próprias. Nove verificações,96trajetórias numéricas e integridade passaram; sem playtest nativo, integração/publicação. Pool1–50 e legado51+ preservados; continuidade/endgame pendentes. Regras/tabela/resultados: docs/inimigos/balanceamento-20261206/README.md. Notas anteriores sobre19perfis1 e Vigor nos pares são históricas.
+
 # Chaos Crawl — base até 50 e continuação sem fim
 
 Registrado em 30/11/2026. Direção explícita do usuário: planejar o conteúdo/equilíbrio até o andar 50 e usar essa base para continuar sem limite de andares, sem precisar criar uma família de inimigo nova a cada faixa de atributos. Este documento distingue o ajuste aplicado da proposta futura, que ainda exige escopo e confirmação de suas regras.
 
-## Aplicado nesta etapa
+## Histórico — ajuste de Vigor aplicado em 30/11, substituído pela curva de 06/12
 
 Vigor do inimigo = Vigor base da família + floor(andar/2). Vida continua Vigor × 10. Bônus de variante entram depois, sem alterar a família. Força, Intelecto, Vontade e Armadura mantêm +1 por nível adicional. Resistências, cadências, XP, quantidade de inimigos e equipamentos não mudaram. A fórmula de regeneração também permanece; sua recuperação absoluta fica menor como consequência do Vigor/Vida menores. O catálogo consulta o mesmo cálculo dos inimigos gerados.
 
@@ -25,7 +27,7 @@ A recomendação abaixo é uma inferência para este projeto, baseada nessas ref
 
 validation/crescimento-vida.cjs verifica 2.505 perfis (cinco famílias, níveis 1–501), pares/ímpares, bases preservadas, atributos não alterados, Energia, resistências e bônus de variantes. Compara a curva antiga e a aplicada em 150 duelos ofensivos isolados: três seeds, dois estilos, cinco andares e cinco famílias. Também executa dez duelos com clique e habilidades reais no loop do jogo, nos andares 1/5/15/30/50.
 
-Para gerar os cenários comparativos, as duas curvas recebem exatamente o mesmo herói/equipamento. Os heróis acumulam XP relativo ao limpar os andares anteriores. Equipamentos vêm de inimigos com chance normal de drop e dos baús da seed, mantendo nível/raridade/extras do jogo. Um seletor simples retém itens com maior utilidade ofensiva, sem garantir uma build ideal. Por nível, distribui um ponto no atributo ofensivo e um em Vigor. O perfil físico usa ataque básico; o mágico é Dracônico/Alquimista, com ataque básico, Sopro e Frasco e consumo/recarga de Energia. Os pulsos de Vida/Energia usam o PC real de 500ms e os danos de arma usam sua média. Alvos ficam parados, sempre ao alcance e dentro das áreas; o herói é invulnerável. Não há títulos, decisões de esquiva, ataque dos inimigos, navegação, custo de explorar ou teste de sobreviver à partida.
+Para gerar os cenários comparativos, as duas curvas recebem exatamente o mesmo herói/equipamento. Os heróis acumulam XP relativo ao limpar os andares anteriores. Equipamentos vêm de inimigos com chance normal de drop e dos baús da seed, mantendo nível/raridade/extras do jogo. Um seletor simples retém itens com maior utilidade ofensiva, sem garantir uma build ideal. Por nível, distribui um ponto no atributo ofensivo e um em Vigor. O perfil físico usa ataque básico; o mágico é Dracônico/Alquimista, com ataque básico, Sopro e Frasco e consumo/recarga de Energia. Os pulsos de Vida/Energia usam o pulso real de 500ms e os danos de arma usam sua média. Alvos ficam parados, sempre ao alcance e dentro das áreas; o herói é invulnerável. Não há títulos, decisões de esquiva, ataque dos inimigos, navegação, custo de explorar ou teste de sobreviver à partida.
 
 | Andar | Média anterior por alvo | Média com Vigor nos pares |
 | --- | ---: | ---: |

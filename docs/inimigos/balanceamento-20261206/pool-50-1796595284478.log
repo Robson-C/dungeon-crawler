@@ -1,0 +1,14 @@
+{
+  "result": "passed",
+  "plannedFloors": 50,
+  "compositionCases": 80000,
+  "geometryCases": 250,
+  "maps": 1000,
+  "types": 24,
+  "majorityTypes": 24,
+  "draws": 1152,
+  "duels": 24,
+  "provisionalTypes": 0,
+  "legacyFloors": "51+ unchanged",
+  "limitation": "Local Canvas/DOM simulation; profiles and 12/6/2 growth active, native browser pending; does not certify balance."
+}

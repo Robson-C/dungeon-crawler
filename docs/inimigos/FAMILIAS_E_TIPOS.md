@@ -1,3 +1,5 @@
+> **P-BALANCEAMENTO-INIMIGOS-20261206 — aplicado e validado na Principal:** 24 perfis completos, cinco bases antigas preservadas e19 provisórios substituídos. Curva linear sobre a base12% Força/Poder,6% Vigor/Vontade,2% Armadura por andar adicional; recursos10×atributo e resistências próprias. Nove verificações,96trajetórias numéricas e integridade passaram; sem playtest nativo, integração/publicação. Pool1–50 e legado51+ preservados; continuidade/endgame pendentes. Regras/tabela/resultados: docs/inimigos/balanceamento-20261206/README.md. Notas anteriores sobre19perfis1 e Vigor nos pares são históricas.
+
 # Famílias e tipos de inimigos — Chaos Crawl
 
 > **Integração local na Principal — 03/12/2026:** pool de 24 tipos/andares 1–50, perfis novos provisórios e catálogo importados da Frente 2 por pedido confirmado. Os estados “nesta Frente 2” e “sem integração” abaixo registram a entrega de origem. A integração não publica no GitHub e não implementa o equilíbrio definitivo.

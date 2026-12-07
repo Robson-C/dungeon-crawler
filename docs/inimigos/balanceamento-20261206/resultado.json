@@ -1,0 +1,22 @@
+{
+  "task": "P-BALANCEAMENTO-INIMIGOS-20261206",
+  "status": "completed locally",
+  "profiles": 24,
+  "replacedProvisional": 19,
+  "legacyBasesPreserved": 5,
+  "growthPercent": {
+    "strength": 12,
+    "power": 12,
+    "stamina": 6,
+    "willpower": 6,
+    "armor": 2
+  },
+  "tests": 9,
+  "checksPassed": true,
+  "simulationProgressions": 96,
+  "poolBeyond50": "legacy unchanged; future task",
+  "nativePlaytest": false,
+  "integrated": false,
+  "published": false,
+  "finished": "2026-12-06T22:21:10.021Z"
+}

@@ -35,6 +35,8 @@ Fixtures, fontes, testes e documentação do jogo acompanham o repositório. Bac
 
 ## Situação para a retomada
 
-Dez raças, dez classes, quinze habilidades ativas, 75 modelos de itens/25 armas e pool de 24 tipos de inimigos até o andar 50. Há 14 evoluções aos 50 de Poder; a evolução de Cura permanece planejada. As cinco novas habilidades usam ícones provisórios. Goblin/Aventureiro está animado; os outros nove trajes Goblin são conceitos aprovados, ainda sem animações. Consulte a matriz e o status para o corte efetivamente publicado e as pendências.
+Versão consolidada preparada em 06/12/2026: dez raças e dez classes, com as100combinações animadas. As27classes não-Aventureiro de Humano/Goblin/Dragão receberam detalhes próprios de personalidade; Aventureiros preservados. Quinze habilidades ativas,75modelos de itens/25armas e24tipos de inimigos no pool até o andar50. Os24perfis têm atributos completos e crescimento linear sobre a base:12%por nível em Força/Poder,6%em Vigor/Vontade e2%em Armadura. Recursos são10vezes Vigor/Vontade; o pool51+ ainda usa cinco tipos legados, apesar do cálculo de atributos continuar. Há14evoluções aos50dePoder; a evolução de Cura permanece planejada e cinco ícones novos seguem provisórios.
+
+O monitor opcional é aberto/iniciado peloF8, permite ocultar sem parar e exportarJSON manualmente. [Uso e limites](docs/desempenho/README.md). Não mede RAMtotal/CPU%/GPU; heapJS é parcial. Consultar [publicação/sincronização vigente](docs/publicacoes/20261206/README.md), matriz eSTATUS para saber o que foi realmente enviado e conferido em cada cópia. Relatos anteriores de produção incompleta ou não publicada são históricos.
 
 Publicar no GitHub não comprova implantação em site hospedado. O histórico anterior de “não publicado” descreve cada entrega naquela data; o recibo de publicação mais recente prevalece para a versão integrada.

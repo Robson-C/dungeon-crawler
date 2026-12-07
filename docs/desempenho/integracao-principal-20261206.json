@@ -1,0 +1,10 @@
+{
+  "task": "P-INTEGRACAO-GOBLIN-MONITOR-20261206",
+  "activeIn": "Principal",
+  "validated": true,
+  "sourceReceipt": "entrega.json",
+  "integrationReceipt": "../integracoes/goblin-monitor-20261206/receipt.json",
+  "benchmark": false,
+  "published": false,
+  "reverseSync": false
+}

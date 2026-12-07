@@ -1,0 +1,135 @@
+{
+  "result": "passed",
+  "improvedDetails": 19,
+  "newRuntimeArt": 0,
+  "unchangedRuntimeSprites": 75,
+  "unchangedItemDefinitions": true,
+  "unchangedStandardSeven": true,
+  "unchangedRemainingModels": 56,
+  "reproducedCatalogFiles": 57,
+  "reproducedMasters": 19,
+  "bytes": {
+    "detailsBefore": 293004,
+    "detailsAfter": 578102,
+    "delta": 285098,
+    "all75RuntimeSprites": 1136236,
+    "all75CatalogDetails": 1248690
+  },
+  "items": [
+    {
+      "id": "peixe-parrudo",
+      "beforeBytes": 55284,
+      "afterBytes": 56228,
+      "source": "docs/armas-75/originais/peixe-parrudo.png"
+    },
+    {
+      "id": "cenoura-gigante",
+      "beforeBytes": 35364,
+      "afterBytes": 34534,
+      "source": "docs/armas-75/originais/cenoura-gigante.png"
+    },
+    {
+      "id": "pa-de-coveiro",
+      "beforeBytes": 29892,
+      "afterBytes": 33992,
+      "source": "docs/armas-75/originais/pa-de-coveiro.png"
+    },
+    {
+      "id": "frigideira-de-ferro",
+      "beforeBytes": 49264,
+      "afterBytes": 54488,
+      "source": "docs/armas-75/originais/frigideira-de-ferro.png"
+    },
+    {
+      "id": "elmo-com-viseira",
+      "beforeBytes": 7266,
+      "afterBytes": 23660,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "elmo-de-chifres",
+      "beforeBytes": 6980,
+      "afterBytes": 22710,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "capuz-em-runas",
+      "beforeBytes": 7416,
+      "afterBytes": 22474,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "peitoral-de-placas",
+      "beforeBytes": 7884,
+      "afterBytes": 26044,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "gibao-de-couro",
+      "beforeBytes": 8540,
+      "afterBytes": 27920,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "couraca-laminada",
+      "beforeBytes": 9394,
+      "afterBytes": 27948,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "botas-de-montaria",
+      "beforeBytes": 8920,
+      "afterBytes": 28182,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "botas-de-placas",
+      "beforeBytes": 8626,
+      "afterBytes": 28160,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "botas-de-tecido",
+      "beforeBytes": 8904,
+      "afterBytes": 28818,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "presa-em-cordao",
+      "beforeBytes": 7210,
+      "afterBytes": 23564,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "medalhao-solar",
+      "beforeBytes": 8934,
+      "afterBytes": 31162,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "pingente-de-jade",
+      "beforeBytes": 8726,
+      "afterBytes": 29558,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "sinete-de-bronze",
+      "beforeBytes": 8076,
+      "afterBytes": 26268,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "aro-de-espinhos",
+      "beforeBytes": 8102,
+      "afterBytes": 25896,
+      "source": "assets/inventory-items-painted.png"
+    },
+    {
+      "id": "anel-de-jade",
+      "beforeBytes": 8222,
+      "afterBytes": 26496,
+      "source": "assets/inventory-items-painted.png"
+    }
+  ],
+  "pendingLargerOriginals": 49
+}

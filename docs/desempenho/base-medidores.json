@@ -1,0 +1,17 @@
+{
+  "task": "F2-MEDIDORES-DESEMPENHO-20261206",
+  "base": "P-SINCRONIZACAO-20261206 + F2-GOBLIN-PERSONALIDADE-20261206",
+  "date": "2026-12-06",
+  "hashes": {
+    "game.js": "f84a17a4d7c90d677def143e65c5b42c1e6d15f313f9e6bcf8bfba19c1dcec05",
+    "gameplay-art.js": "9b99756361dcf7fe15cf6b509efff23da05e2e91994c436ef7bd9b26a2181225",
+    "abilities.js": "fa2798a0c74a90533a76895f648970d3d1bcc0c1d89f020f1c95e0824af3fc17",
+    "character-rules.js": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa",
+    "inventory.js": "092749d531783cb4223188f615ca3edc83db1b7932e47cea13f0e63ac9f8daf2",
+    "items.js": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+    "titles.js": "7116d7a91093c5dceb31d60f9ae3acf3bfd951ec03e95885c08fc3b7301f175c",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "instructions.js": "ef5b46d577685c908c4ab0a8ed039fd585747b51041a28436960a6e23b0173b8",
+    "index.html": "4fcf7d3c0303334bb8e4e8e16633c9b18bea40da4b5ec35fdca9db4323250df4"
+  }
+}

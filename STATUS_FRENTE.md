@@ -1,6 +1,235 @@
 # Chaos Crawl — status da Principal
 
-Atualizado em **04/12/2026**. Estado vivo de responsabilidade e entregas; [regras/estados](DOCUMENTACAO.md), [protocolo](docs/referencia/COORDENACAO_DE_TRABALHOS.md) e [revisão operacional](REVISAO_OPERACIONAL.md).
+## P-PUBLICACAO-SYNC-20261206 — LOTES AUTORIZADOS / PUBLICANDO
+
+Usuário escolheu envio emlotes, preservando todo material necessário para continuar no serviço: fontes, animações, prévias, ferramentas/testes e documentação. Exceção confirmada para transportar artes inativas em commits intermediários de até1GiB, mantendo código/caminhos anteriores; commit final reúne a versão validada. SemLFS, redução/exclusão de imagens, forcepush ou reescrita. Após confirmar o conjunto completo no remoto, atualizar/testarFrente2 e renovar base comum. Aviso anterior de decisão pendente abaixo é histórico.
+
+Quatro verificações finais aprovadas (origens100, fim/títulos, foco, progressão). Compactação local ultrapassou3,25GiB, acima dos2GiB permitidos porpush. Usuário consultado: LFS só para fontes/revisões/prévias (~2,3GB), ou autorizar envios intermediários de artes inativas antes do commit final. Nenhuma opção aplicada, nenhum commit/push realizado; Frente2 permanece intacta aguardando publicação completa. Índice preparado e alterações locais preservados. Relatório:docs/publicacoes/20261206/README.md.
+
+Usuário autorizou publicar noGitHub e depois atualizar aFrente2. Origem comparada integralmente ao último recibo:sem novas entregas; remoto na base76fee44. Revisão, testes finais e commit/pushnormal da versão completa; após confirmar no remoto, copiar conjunto paraFrente2 mantendo branch/status próprios e validar nela. Sem novo conteúdo, forcepush, exclusão de histórico ou cópia antiga/backup. Relatório:docs/publicacoes/20261206/README.md.
+
+
+## P-INTEGRACAO-GOBLIN-MONITOR-20261206 — CONCLUÍDA LOCALMENTE
+
+Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e monitor opcional F8. Auditoria encontrou somente essas duas entregas; demais arquivos são documentação, ferramentas, testes e evidências correspondentes. Humano/Dragão, demais origens,25armas e balanceamento dos24inimigos preservados. Passaram 11 verificações:23.616desenhos com25armas,21.600poses de referência composta (91origens desta Principal+9da origem),63fontes/477células,1.406arquivos protegidos/326imports exatos/246scripts, monitor determinístico/on-off e seis regressões de HUD/inventário/Isca/Canvas/catálogo/curva. Canvas/DOM e pranchas; sem playtest nativo nem benchmark real. Origem intacta; integração unilateral, sem sincronização reversa, commit ou publicação.
+
+Documentação do monitor importada e atualizada para abrir esta Principal: docs/desempenho/README.md. F8 inicia/mostra; F8/Ocultar mantém coleta; Parar encerra; ExportarJSON é manual. MemóriaJS parcial; RAMtotal/CPU%/GPU indisponíveis. Sem envio automático.
+
+Base comum efetiva preservada; recibo privado de entrada atualizado para detectar futuras entregas sobre este estado da origem. Reserva encerrada; nenhuma tarefa nova atribuída. [Relatório, arquivos, comandos e limites](docs/integracoes/goblin-monitor-20261206/README.md).
+
+## P-BALANCEAMENTO-INIMIGOS-20261206 — CONCLUÍDA LOCALMENTE
+
+24 perfis completos aplicados e validados somente na Principal. Cinco bases antigas preservadas;19 perfis provisórios substituídos por atributos/resistências/fraquezas próprios. Crescimento linear sobre o nível1:12% da base por andar adicional em Força/Poder,6% em Vigor/Vontade,2% em Armadura, com piso inteiro antes de bônus opcionais. Recursos10×atributo; regeneração/PC e fórmulas de dano existentes preservados. Catálogo consulta a mesma função e descreve a curva. Sem novas habilidades/IA/artes, alteração de XP/loot/chefe/pool, integração da Frente2, commit ou publicação.
+
+Passaram nove verificações: curva-inimigos (12.024 perfis/níveis1–501,394spawns e fronteiras/recursos/bônus/defesas), progressao-inimigos, perfis-inimigos, pool-50 (80mil composições,1.000mapas,250comparações de geometria,24duelos), catalogo-menu, chefe-andar, status-elementais-inimigos, regras-combate e simular-balanceamento-inimigos (96trajetórias numéricas reproduzidas após aplicação). Integridade seletiva passou: game.js alterado apenas em perfis/crescimento, index.html apenas na nota do catálogo, enemy-definitions apenas no comentário; nove arquivos restantes do baseline preservados,245scripts de runtime e testes/ferramentas novos válidos. Nenhuma fixture histórica regravada. Canvas/DOM e modelos numéricos, sem playtest nativo ou prova de equilíbrio infinito.
+
+Próximo: testar a sensação em partidas/grupos/chefes e depois planejar a composição51+. O cálculo de atributos continua acima50, mas o pool51+ ainda sorteia cinco tipos legados. Suporte a habilidades elementais dos monstros e conteúdo de endgame continuam pendentes. Goblin/medidores daFrente2 permanecem prontos só na origem, sem integração nesta tarefa.
+
+Relatório/tabela/logs: docs/inimigos/balanceamento-20261206/README.md. Reserva deste escopo encerrada. Base de integração efetiva06/12 preservada; cópias continuam divergentes.
+
+## P-PERSONALIDADE-RACAS-20261206 — HUMANO/DRAGÃO CONCLUÍDOS LOCALMENTE
+
+Humano e Dragão concluídos localmente nas nove classes não-Aventureiro de cada raça, com personalidade própria em todas as animações. Por raça: 63 fontes aceitas, 18 atlas, 477 poses/mãos revistas e 23.616 desenhos com 25 armas. Preservação das 91 outras origens e seis regressões finais aprovadas para cada produção. Três Aventureiros e regras intactos. Goblin concluído na Frente 2, ainda não importado após essa produção. Sem playtest nativo, sincronização, commit ou publicação.
+
+Dragão: Guardião com chifres compactos/aro de ferro; Elementalista com gema/crista alinhada; Alquimista com óculos/anel de chifre; Berserker com crista selvagem/chifre lascado/cicatriz; Curandeiro com chifres suaves/broche; Ferreiro com chifres gastos/óculos/aro de bronze; Estudioso com monóculo/corrente; Monge com faixa no chifre/contas; Acumulador com chifres assimétricos/anel dourado. Trajes e identidade C Robusto preservados. 45 poses principais e oito laterais por classe, oito direções, seleção/mundo/inventário/HUD/renderizador da Isca. Nenhum membro montado por código. A folha north inicial do Guardião foi rejeitada e refeita inteira por imagegen: original e recibo mantidos, fonte escolhida em source-selection.json. 21 avisos de margem estreita preservados no relatório das fontes; todas as figuras inteiras e sem contato com borda. Mãos escondidas nas costas usam projeção do fim do antebraço, declarada na inspeção.
+
+Evidências: previews/races/draconic-personalidade-20261206/README.md, sources-check-all.json, regressions.json e pranchas; validação completa em .git/codex-evidence/draconic-personalidade-20261206. Reserva de produção encerrada. Próxima integração Goblin exige pedido do usuário; nenhuma nova raça assumida. Notas de produção/cota/sincronização abaixo são históricas.
+
+## P-SINCRONIZACAO-20261206 — CONCLUÍDA / DUAS CÓPIAS ALINHADAS
+
+Sincronização concluída em 06/12/2026: código, artes, testes e documentação compartilhada iguais nas duas cópias, mantendo branches e históricos próprios. Conjunto ativo: 100 combinações, incluindo Demônio/Vampiro/Anomalia da Principal e Robô/Boneco de Neve/Fantasma da Frente 2. Dez verificações foram executadas e passaram na própria Frente 2, incluindo 78.720 desenhos/25 armas, 100 retratos e 100 origens. Produção parcial Goblin, fontes/recibos/filas/fixtures mantidos. Human6/63 e Goblin9/63 fontes; Dragão planejado. Nenhuma classe personalizada incompleta ativada. Sem publicação, commit, geração de imagens, troca de branch ou conteúdo novo.
+
+Resultados: docs/integracoes/sincronizacao-20261206/README.md. Nova base efetiva em .git/codex-integration-base.json nas duas worktrees; HEAD76fee44 mais estado local sincronizado. Human/Draconic permanecem atribuídos à Principal e Goblin à Frente2, sem retomada de geração por esta tarefa. Reserva específica da sincronização encerrada.
+
+## P-INTEGRACAO-FRENTE2-20261206 — CONCLUÍDA / SOMENTE NA PRINCIPAL
+
+Integração local concluída e validada nesta Principal: Robô A, Boneco de Neve A e Fantasma B, dez classes cada. Passaram 78.720 desenhos com 25 armas nas 30 classes importadas, 21.600 poses de referência (70 origens preservadas da Principal + 30 da Frente 2), 19 regressões, 100 retratos únicos, transparência Ghost, integridade de fontes/arquivos e sintaxe dos 209 scripts carregados. Sete arquivos de regras e nove arquivos dos três Aventureiros Human/Goblin/Dragão preservados por SHA256. Origem preservada. Nenhum conflito de intenção encontrado. Sem playtest nativo, commit, push, publicação ou sincronização reversa.
+
+Relatório e resultados: docs/integracoes/frente2-20261206/README.md. Material parcial Goblin também copiado, mas inativo; produção continua atribuída à Frente 2 (9/63 fontes). Human permanece com 6/63 fontes, Dragão planejado: tarefa P-PERSONALIDADE-RACAS-20261206 ainda incompleta por cota de imagem. Dependência de integração para Human resolvida; capturar sua fixture sobre a base atual antes de mudar runtime. Recibo incremental em .git/codex-integration-last-import.json, sem alterar a base comum de sincronização. Reserva da integração encerrada.
+
+## P-HUMANO-PERSONALIDADE-20261206 — CONCLUÍDO LOCALMENTE
+
+Humano concluído localmente nas nove classes não-Aventureiro: 63 fontes, 18 atlas, 477 poses/mãos revistas e 23.616 desenhos com 25 armas. Preservação das 91 outras origens, seis regressões finais e integridade das fontes aprovadas. Aventureiro, trajes e regras preservados. Dragão continua em produção na Principal; Goblin concluído na Frente 2 e ainda não importado. Sem playtest nativo, sincronização, commit ou publicação.
+
+Evidências: previews/races/human-personalidade-20261206/regressions.json, sources-check-all.json, pranchas e validação completa em .git/codex-evidence/human-personalidade-20261206. Fontes, recibos, mãos, registro e atlas em assets/characters/human-CLASSE. Fixtures históricas não regravadas. Reserva Humano encerrada; produção Dragão permanece autorizada.
+
+## P-PERSONALIDADE-RACAS-20261206 — INCOMPLETA / COTA CONFIRMADA NA RETOMADA
+
+Retomada pedida pelo usuário em 06/12: implementar Humano, Goblin e Dragão com detalhes. Uma tentativa da fonte faltante Guardião/lateral-opposite confirmou novamente HTTP429 usage_limit_reached. Liberação informada: 06/12/2026 às 20h43min09s, Brasília. Nenhuma imagem nova recebida ou classe nova aplicada. Humano: nove mestras e 6/63 fontes, faltam57; Goblin na Frente2: nove mestras e 9/63 fontes, faltam54; Dragão: plano de nove classes, sem novas mestras/fontes. Três Aventureiros e trajes aprovados preservados.
+
+Integração Robot/Snowman/Ghost concluída e validada na Principal, sem alias Human nessas raças. Capturada agora a fixture Human de91origens/13.104poses com armas histórica e atual antes de qualquer troca; sete regras, nove arquivos dos Aventureiros e os registros/imports/CSS integrados permanecem porhash. Isso é preparação de preservação, não validação de animações novas. Nenhuma classe personalizada completa, mãos/25armas/consumidores pós-troca ainda não executados. Guardião: atlas principal parcial45poses, falta uma folha lateral. Mestras Alquimista/Berserker têm margem superior6/4px sem corte, avisos mantidos.
+
+Principal mantém Human e depois Draconic; Goblin permanece com a Frente2. Retomar somente as fontes faltantes quando a ferramenta liberar, sem refazer mestras/recapturar fixtures/alterar regras ou ativar parciais. Registro: docs/arte/PERSONALIDADE_RACAS_20261206.md; fila: previews/races/human-personalidade-20261206/retomar-geracao.json. Sem geração em voo, API alternativa, publicação/commit ou sincronização reversa.
+
+Autorização/início,registro histórico:
+
+Usuário confirmou: isso,acho q com ele q eu tinha reparado sobre a repetição,confirmo. Escopo: preservar os três Aventureiros e trajes aprovados;personalizar outras nove classes de Humano,Goblin e Dragão C Robusto,levando cabelo/crista/chifres/acessórios/expressão a todas as animações e25armas. Sem nova aprovação por classe/lote. Principal assume HUMAN agora e DRACONIC depois;Frente2 GOBLIN,nove classes não-Aventureiro,tarefa enviada por chat autorizado. Cada frente mantém código/docs próprios;sem publicação/sync/commit e sem escrever a cópia alheia.
+
+Antes de aplicar Human,pendente decisão de integração local dos pacotes Robot/Snowman/Ghost concluídos naFrente2: Robot/Snowman ainda usamHuman provisório nestaPrincipal e seriam afetados pelo novo visual humano. Pergunta assíncrona enviada;nenhuma integração autorizada implicitamente. Preparação de artesHuman prossegue independente,sem runtime enquanto isso. Base efetiva05/12maisDemônio/Vampiro/Anomalia concluídos,HEAD76fee44 não basta. Reservados assets/characters/human-{noveclasses},previews/races/human-personalidade-20261206,preparadores/testes próprios,docs/arte/PERSONALIDADE_RACAS_20261206.md;depois draconic não-Aventureiro. Compartilhados só perfis/factories/imports das classes modificadas,sem regras/balanceamento. Preservar Aventurers porhash/poses,demais origens conforme base após decisão;medir mãos e rever cortes/alpha/identidade,45poses+8laterais/oito direções,25armas e consumidores. Riscos: roupa/estilo/anatomia variando,mãos/cabelo cortados,alterar aliasesRobot/Snowman;registrar limites e não ocultar divergências com fixtures regravadas. TestesCanvas pesados sequenciais/coordenados por memória.
+
+## P-ANOMALIA-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS LOCALMENTE
+
+Dez classes da Anomalia C Núcleo caótico concluídas e ativas nesta Principal.70fontes aceitas (72tentativas,duasSE refeitas por margem),20atlas/530mãos revistas/45poses+8laterais/oito direções. Passaram26.240desenhos/25armas e90origens externas/6.480poses preservadas;17regressões atuais (HUD77),integridade/sintaxe/149imports/SHA de sete arquivos de regras/diff-check. Pranchas das dez/caminhada/golpes inspecionadas;160quadros WebP decodificados. Lote paralelo teve dois encerramentos sem diagnóstico;ambos passaram isoladamente,sem mudança do jogo,tentativas preservadas. Nenhuma geração pendente. Compartilhados somente perfis/factories/imports anomaly e anomalyReady em characterAppearance;conciliar com robotReady/snowmanReady/ghost da origem na futura integração. Sem playtest nativo,subagentes/backup integral/stash/commit/push/sync/importação/edição ou interrupção de processos da Frente2. Relatório:docs/arte/ANOMALIA_DEZ_20261205.md. Reserva encerrada;nenhuma nova raça atribuída.
+
+Autorização inicial,agora executada:
+
+Usuário escolheu c, é oq melhor descreve, caotico; dez classes completas já confirmadas no fluxo anterior, sem novo gate por classe/lote. C exato/hash/escolha congelados em previews/races/anomaly-20261205/selection.json. Principal assume anomaly; Frente2 ghost B em produção, Robô/Snowman concluídos na origem. Base efetiva sincronizada05/12mais Demônio/Vampiro locais;HEAD76fee44 não representa sozinho o trabalho. Reservados assets/characters/anomaly-*, previews/races/anomaly-*, tools/prepare-anomaly-*.cjs, anomaly-grid/register-anomaly-hands, teste/fixture próprios e docs/arte/ANOMALIA_DEZ_20261205.md; compartilhados somente perfis/factories anomaly em gameplay-art.js e imports anomaly em index.html. Capturar fixture das90origens externas antes do runtime. Criar mestras com personalidade por classe preservando matéria violeta densa/correntes azulcobre/olhos e núcleo brancoouro,roupas aprovadas; gerar70fontes,45poses+8laterais/oito direções,medir530mãos,testar25armas/consumidores/preservação. Riscos: partes difusas/elementos fora da silhueta,confundir com fantasma ou humano,grips ou cortes; revisão de mestras/fontes/pranchas por lote e dez classes ao final. Sem regras/balanceamento/integração/publicação/edição da Frente2/subagentes/fallbackCLI. Registrar limites reais.
+
+## P-ANOMALIA-PREVIA3-20261205 — HISTÓRICO / C ESCOLHIDO
+
+Usuário confirmou explicitamente o fluxo: três prévias Anomalia/Aventureiro (A Fenda viva, B Mutação, C Núcleo caótico); após escolha explícita, dez classes completas já autorizadas, sem novo gate por lote/classe. Principal assume anomaly; Frente2 mantém ghost em prévias V2, Robô/Snowman concluídos na origem. Base efetiva05/12 mais Demônio/Vampiro locais, HEAD76fee44 não representa sozinho o estado atual. Etapa atual: previews/races/anomaly-20261205, docs/arte/ANOMALIA_DEZ_20261205.md, STATUS/revisão e planejamento próprios/centrais. Depois da escolha: assets/characters/anomaly-*, preparadores/testes próprios e somente perfis/factories/imports anomaly em gameplay-art.js/index.html. Preservar raça distinta de humano recolorido/demônio/fantasma, mesma roupa/pose/acabamento, mãos aptas para armas; validar corpo inteiro, transparência, margens e leitura112/56/21px. Risco de excesso de brilho/assimetria prejudicar leitura/encaixe: revisar três fontes antes de animar, depois movimentos e25armas.49arquivos ativos protegidos porhash antes das imagens. Nenhuma regra/balanceamento/integração/publicação/edição da Frente2/subagente. Nenhum runtime será alterado nas prévias.
+
+### Fechamento das prévias
+
+Três prévias Anomalia/Aventureiro concluídas e inspecionadas: A Fenda viva, B Mutação, C Núcleo caótico. Fontes transparentes copiadas exatamente, três recibos/prompts/hashes preservados. Comparação1536×1060 e nove reduções112/56/21px conferidas; corpo inteiro, mãos vazias, mesmo traje/pose/acabamento, identidades distintas. Passaram make-preview.cjs (alfa/margens/ausência de upscale/hashes/49arquivos ativos preservados), sintaxe e diff-check. Imagens geradas por imagegen integrado, sem fallback/alteração de conta/permissões. Nenhum sprite ativo/regra alterado, sem teste de animação/gameplay nesta etapa, sem integração/publicação/edição da Frente2. Escolha explícita A/B/C pendente; somente depois começar dez classes completas já autorizadas, sem novo gate por lote/classe. Reserva anomaly da Principal permanece. Fontes/prompts/resultados em previews/races/anomaly-20261205; relatório docs/arte/ANOMALIA_DEZ_20261205.md.
+
+## P-VAMPIRO-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS LOCALMENTE
+
+Entrega concluída nesta cópia: dez classes ativas, 70 fontes, 26.240 desenhos/25 armas, 90 origens externas preservadas e 16 regressões aprovadas. Nenhuma geração pendente. Relatório completo em docs/arte/VAMPIRO_DEZ_20261205.md; sem publicação ou sincronização da Frente2.
+
+Autorização inicial, agora executada:
+
+Usuário escolheu b; fluxo das dez classes já confirmado antes das prévias. Fixada identidade B Predador com fonte/hash em previews/races/vampire-20261205/selection.json. Principal assume vampire; Frente2 robot, snowman concluído na origem. Reservados assets/characters/vampire-*, previews/races/vampire-*, tools/prepare-vampire-*.cjs, teste/fixture próprios, docs/arte/VAMPIRO_DEZ_20261205.md; compartilhados só registros/factories vampire em gameplay-art.js e scripts vampire em index.html. Preservar identidade racial/roupas aprovadas, detalhes por classe, 45poses/8direções/8laterais, medir53mãos, testar25armas atuais e consumidores/preservação das90origens. Riscos: rosto simpático, corte de cabeça/capa, mudança de anatomia, mão deslocada; revisão de mestras e fontes/pranchas/testes porlote e completa ao final. Sem regras/balanceamento/publicação/sync/edição da Frente2/subagentes. Base efetiva05/12maisDemônio local; HEAD76fee44não basta como fotografia.
+
+
+### Histórico de continuidade — lote 1 (superado pelo fechamento abaixo)
+
+Dez identidades B Predador geradas, congeladas e inspecionadas. Fontes completas de Aventureiro, Guardião e Elementalista (21/70 folhas) montadas; 159 registros de mão revistos, inclusive correção de sugestões na cintura/botas e projeção de punhos parcialmente ocultos nas vistas traseiras. Essas três classes estão aplicadas localmente, com 7.872 desenhos/25 armas/oito direções e 90 origens externas/6.480 poses preservadas no teste vampire-dez. Ainda faltam 49 fontes das outras sete classes: não estão concluídas nem substituídas no runtime. A geração retornou HTTP429 usage_limit_reached, com reset informado para 05/12/2026 às 19:53:41 de Brasília. Sem fallback API/CLI ou mudança de conta/configuração. Planos/identidades/recibos e lista exata pendente em .git/codex-evidence/vampire-dez-20261205. As divisórias transparentes por linha/coluna foram detectadas para impedir que capas de quadros vizinhos entrem nos atlas. Teste essencial aprovado; regressões e revisão armada em andamento. Sem publicação/sincronização ou edição da Frente2; navegador nativo continua indisponível. A tarefa das dez permanece aberta.
+
+
+### Fechamento — P-VAMPIRO-DEZ-20261205
+
+Dez classes B Predador concluídas e ativas nesta Principal, 70 fontes e 20 atlas, 530 mãos revistas, 26.240 desenhos/25 armas e 90 origens externas/6.480 poses preservadas. Dezesseis regressões atuais passaram, HUD67, integridade/sintaxe/imports/recibos/SHA de sete arquivos de regras aprovados. Fontes e pranchas inspecionadas; WebP160 quadros decodificados. Limites429 e401 superados, nenhuma geração pendente. Modificados apenas assets/preparadores/prévias/testes Vampire, os perfis/factories/imports Vampire e documentação própria/central; expectativas dos testes antigos conciliadas sem regravar fixtures históricas. Sem playtest nativo, backup integral/stash/commit/push/sync/importação/edição da Frente2. Robô e Snowman prontos na origem, Fantasma em prévias conforme STATUS consultado. Relatório: docs/arte/VAMPIRO_DEZ_20261205.md. Reserva encerrada, próxima raça ainda não atribuída à Principal.
+
+## P-VAMPIRO-PREVIA3-20261205 — HISTÓRICO — PRÉVIAS CONCLUÍDAS / B ESCOLHIDO E DEZ CLASSES CONCLUÍDAS
+
+Usuário confirmou o fluxo completo: três prévias Vampiro/Aventureiro (aristocrático ameaçador, predador sombrio e cadavérico); após escolha explícita, executar diretamente as dez classes completas, sem novo gate por classe/lote. Principal assume vampire, Frente2 continua robot e conserva snowman concluído na origem. Base efetiva sincronizada de05/12 mais Demônio local concluído; HEAD76fee44 sozinho não representa a versão atual. Etapa atual só prévias: mesmos traje, câmera, pose e acabamento do Aventureiro; variar anatomia/expressão/cabelo/porte para identidade racial. Reservados previews/races/vampire-20261205, docs/arte/VAMPIRO_DEZ_20261205.md e registros próprios/centrais; runtime intacto nesta etapa. Próxima etapa condicionada à escolha: assets/characters/vampire-*, preparadores/testes/fixture/prévias próprios, apenas entradas vampire em gameplay-art.js e scripts vampire em index.html. Regras/balanceamento/publicação/edição da Frente2 fora do escopo. Conferir rosto vampírico em vez de humano apenas pálido, figura inteira/alfa/margens/roupa e leitura reduzida; depois movimentos/cortes/25armas/consumidores/preservação das90origens.
+
+A geração das três prévias foi interrompida por limite da conta: diagnóstico retornou HTTP429 usage_limit_reached. Nenhuma imagem ou classe foi produzida. Referências/prompts completos/reserva salvos em previews/races/vampire-20261205; erro literal e continuidade em generation-status.json/README.md. Nove arquivos ativos preservados por hash. Sem troca de modelo, alteração de permissões, CLI/API, geração alternativa, edição da Frente2 ou publicação. Retomar sem repetir o gate já confirmado; aguardar escolha antes das dez classes.
+
+Três prévias do Vampiro concluídas após o usuário trocar de conta: A Aristocrático, B Predador e C Cadavérico. Três chamadas integradas geraram fontes transparentes copiadas exatamente; prompts/referências/recibos/hashes em previews/races/vampire-20261205. Comparação1536×1060 e reduções112/56/21px inspecionadas; corpo inteiro/mesma roupa/câmera/identidade vampírica. Passaram alfa/margens/hash/escala e nove arquivos ativos preservados. Nenhum runtime/classe alterado, sem integração/publicação. Limite429 anterior permanece no histórico, disponibilidade efetivamente confirmada por geração. Aguarda escolha explícita A/B/C; após ela, dez classes já autorizadas sem novo gate por classe/lote. Reserva vampire da Principal permanece.
+
+## P-DEMONIO-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS LOCALMENTE
+
+Dez classes do Demônio A Devastador completas e ativas na Principal: Aventureiro,Guardião,Elementalista,Alquimista,Berserker,Curandeiro,Ferreiro,Estudioso,Monge e Acumulador. Identidade destrutiva mantida e detalhes próprios por classe. Seleção/mundo/inventário/HUD/Isca usam novos perfis; oito direções,45poses e oito laterais,25armas atuais. Teste conjunto aprovado duas vezes,último após corrigir o recorte do Estudioso:26.240desenhos e90origens externas/6.480poses preservadas. Passaram15regressões atuais,integridade70fontes/20atlas/450recortes/109scriptsHTML/27scripts/7arquivos protegidos,dezmestras exatas e dezWebP de16quadros. Pranchas/fontes/golpes/caminhada/retratos64inspecionados. Sem navegador/playtest nativo. Teste histórico demonio.cjs exige7raças/7classes,enquantoHEAD76fee44játem10;falha documentada,não contada como aprovação. Sem integração/edição da Frente2,commit/push,stash ou backup integral. Relatório:docs/arte/DEMONIO_DEZ_20261205.md;prévia conjunta:previews/races/demon-dez-20261205. Etapa encerrada;nenhuma próxima raça assumida.
+
+Autorização inicial,agora executada:
+
+Usuário confirmou com “pode” o escopo das dez classes completas após escolher A DevastadorV2. Principal assume demon; Frente2 exclusivamente snowman. Base efetiva sincronizada05/12mais prévias locais; HEAD76fee44. Reservados assets/characters/demon-*, previews/races/demon-*, tools/prepare-demon-*.cjs, validação/fixture próprias, somente perfis/factories demon em gameplay-art.js e scripts demon em index.html, documentação própria/central. Preservar identidade destrutiva e dar ao menos um detalhe próprio por classe; oito direções/45poses/8laterais,25armas atuais, seleção/mundo/inventário/HUD/Isca. Capturar90origens anteriores e hashes de regras; conferir alfa/cortes/registro anatômico/consistência por lote e revisão das dez ao final. Riscos: fontes com poses repetidas/cortadas, personalidade suavizada, armas deslocadas; revisar fontes inteiras, pranchas e testes. Sem novas regras,balanceamento,edição da Frente2,integração/publicação ou subagentes.
+
+## P-DEMONIO-PREVIA3-V2-20261205 — CONCLUÍDA / A DEVASTADOR APROVADO
+
+Usuário rejeitou as três identidades simpáticas e autorizou expressamente “refaça todos”; continuidade pedida após limite. Produzir três novas identidades destrutivas de Demônio/Aventureiro, mesma roupa/acabamento/câmera de seleção, mudando anatomia facial, chifres e atitude, sem humano simpático/atraente/confiável. Reservados previews/races/demon-20261205/v2 e documentação/status da Principal; sem runtime, regras, integração ou publicação. Frente2 continua exclusivamente snowman e já produz dez após escolha A; consulta de status feita. Riscos: cair em monstro ilegível, mudar roupa/classe ou virar Dragão; conferir rosto humanoide demoníaco sem focinho/escamas, silhueta/chifres/expressão nas reduções, figura inteira/alfa e arquivos ativos porhash. Primeira etapa rejeitada fica como histórico, nova v2 sem escolher nenhuma.
+
+Três novas prévias concluídas: A Devastador, B Predador e C Ruptura, com rostos demoníacos hostis, olhos fundos, mandíbulas/testas acentuadas e chifres angulares; roupa de Aventureiro preservada. Geração integrada imagegen:três chamadas concluídas, fontes originais copiadas e hashes conferidos, prompts/referências/recibos completos em previews/races/demon-20261205/v2/prompts.json. Comparação1536×1060e reduções112/56/21salvas; fontes e prancha inspecionadas. Passaram alfa/margens/figura inteira/cópias exatas/escala sem upscale e nove arquivos ativos preservados por hash. Sem runtime/regras/armas ou aplicação de classe, sem edição/importação da Frente2, commit/push, backup integral ou stash. Nenhuma identidade escolhida ainda; aguarda seleção explícita do usuário. Demônio continua reservado à Principal, Frente2 snowman em produção após escolha A.
+
+Usuário escolheu explicitamente A Devastador: “agora sim, vamos com a”. Fonte/hash fixados em previews/races/demon-20261205/v2/selection.json; manter rosto destrutivo,porte forte e chifres angulares como identidade racial,com detalhes próprios por classe. Nenhum runtime/animação alterado nesta seleção. Próxima etapa proposta:dez classes completas, aguardando confirmação do escopo conforme AGENTS. Reserva demon permanece Principal; snowman exclusivamente Frente2.
+
+## P-DEMONIO-PREVIA3-20261205 — TRÊS PRÉVIAS ENTREGUES / DIREÇÃO EM REVISÃO
+
+Usuário confirmou a divisão: Principal coordena/produz Demônio, Frente2 Boneco de Neve. Nesta etapa Principal gera três prévias transparentes de Demônio/Aventureiro para escolha, na pose/escala/acabamento dos personagens atuais. Reservados previews/races/demon-20261205, documentação própria de arte e registros centrais. Sem alteração de runtime/regras/equipamentos/publicação. Base efetiva sincronizada de05/12/2026 apontada por codex-integration-base.json, HEAD76fee44não representa sozinho as artes atuais. Riscos: identidade confundir com Dragão e detalhes sumirem no mapa; validar silhueta/anatomia/paleta/alfa/figura completa e reduções. Boneco de Neve atribuído à Frente2: três prévias e, após a escolha do usuário, dez classes completas com personalidade além da roupa. Plano detalhado e trechos: docs/arte/COORDENACAO_SPRITES_20261205.md. Nenhuma implementação/teste dessa raça é atribuída à Principal até integração explícita.
+
+Três fontes geradas/copiadas exatamente, prompts/refs/recibos, comparação e reduções112/56/21salvos em previews/races/demon-20261205. Passaram alfa/margens/hashes e preservação de nove arquivos ativos; prancha inspecionada. Usuário considerou C Robusto seguro demais e deseja identidade de destruição; nenhuma opção aprovada. Etapa inicial de prévias entregue, base racial ainda em revisão e reserva Demônio continua da Principal. Não iniciar dez classes nem nova geração antes da decisão/confirmação da revisão.
+
+## P-SINCRONIZACAO-20261205 — CONCLUÍDA / DUAS CÓPIAS ALINHADAS
+
+Pedido explícito do usuário: importar todas as entregas concluídas da Frente2, validar e devolver o conjunto sincronizado. Entregas de menu/instruções/catálogo/itens e nove Goblins/dez Dragões/dez Esqueletos/recuperação Canvas reunidas nas duas cópias. Sem divergência de intenção/funcionamento; game/index/documentação/testes conciliados por base e preservação.31verificações atuais na Principal;4na Frente2 (instruções,catálogo,100origens/60000desenhos e integridade com recibo).2403assets preservados, sintaxe360scripts/89scriptsHTML/103recursos e diff-check aprovados. Fixtures históricas intactas; espada original usada somente como referência em memória nos testes antigos. Sem navegador/playtest nativo; falhas visuais históricas não declaradas corrigidas. Código/artes/testes/docs compartilhados iguais; STATUS/revisão mantêm papel e histórico próprios. Base efetiva nos metadados privados codex-integration-base.json de cada worktree, commit76fee44inalterado. Ambas as frentes destinadas a sprites; nova raça/classe depende de reserva e escopo confirmado. Nenhuma nova tarefa atribuída nesta integração. Relatório comum: docs/integracoes/sincronizacao-20261205/README.md. Sem commit/push/stash/reset/troca de branch/backup integral; reversão seletiva por arquivos e hashes, sem apagar trabalho de outra frente.
+
+## P-ESQUELETO-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS LOCALMENTE
+
+Usuário escolheu B Esguio e autorizou diretamente as dez classes completas. Aventureiro/Guardião/Elementalista/Alquimista/Berserker/Curandeiro/Ferreiro/Estudioso/Monge/Acumulador ligados à seleção, mundo, inventário, HUD e Isca. Anatomia só de ossos, sem carne/músculos; detalhes próprios: proteção craniana/runa/óculos/grampos/broche/monóculo/contas/amuletos, mantendo a identidade racial. Novos módulos assets/characters/skeleton-*, fontes/atlas/registro, perfis e scripts em gameplay-art.js/index.html; preparadores/testes/prévias/documentação próprios.
+
+Passaram o conjunto (26.240 desenhos/25 armas/oito direções e 90 origens externas/6.480 poses preservadas), 14 regressões (origens, HUD61, recuperação, Isca, dez Dragões e nove Goblins), integridade das 70 fontes ativas, 20 atlas sem recorte, 50 scripts/87 referências HTML/diff-check e sete arquivos de regras/itens/catálogo por SHA256. Pranchas das dez/ciclos/retratos inspecionados. Navegador interno indisponível, sem playtest nativo. Detalhes/tentativas em docs/arte/ESQUELETO_DEZ_20261205.md e .git/codex-evidence/skeleton-dez-20261205/final.json. Sem commit/push/importação/edição da Frente2, backup integral ou stash. Base comum76fee44intacta. Reserva encerrada.
+
+## P-ESQUELETO-PREVIA3-20261205 — CONCLUÍDA / B ESGUIO ESCOLHIDA
+
+Usuário confirmou três prévias Aventureiro (Clássico/Esguio/Veterano), mesmo traje/pose/estilo, diferenças em crânio/proporções e personalidade. Fundo transparente e leitura em tamanhos de seleção/mundo. Reservados previews/races/skeleton-20261205 e documentação própria; apenas imagem de escolha, sem novos atlas/animações/substituição do jogo, outras classes, integração da Frente2 ou publicação. Base76fee44 mais entregas locais preservadas. Escolha B Esguio registrada em selection.json; produção integral das dez autorizada e concluída na etapa acima.
+
+## P-DRAGAO-DEZ-20261205 — CONCLUÍDA / DEZ CLASSES ATIVAS LOCALMENTE
+
+Principal responsável, usuário confirmou as dez classes completas em lotes3 + 3 + 3 + 1, sem aprovações intermediárias. Dragão C Robusto aplicado a Aventureiro/Guardião/Elementalista/Alquimista/Berserker/Curandeiro/Ferreiro/Estudioso/Monge/Acumulador, todos registrados na seleção/mundo/inventário/HUD/Isca, oito direções/45 poses/oito laterais/25 armas. Novos módulos assets/characters/draconic-*, registros gameplay-art.js/index.html, fontes/prompts/recibos/README e prévias/testes locais.
+
+Teste completo aprovado:26.240 desenhos e90 origens/6.480 poses preservadas. Sete arquivos de regras/itens/catálogo preservados por SHA256,45 scripts/67 referências HTML/diff-check e fontes/alpha/ausência de recorte de borda aprovados. Conferência das dez pranchas armadas/ciclos/painel de retratos realizada. Passaram13 suítes: origens, HUD, recuperação de render, Isca controlável e nove classes Goblin; fixtures históricas intactas. Reserva encerrada. Navegador interno indisponível, sem playtest nativo. Frente2 independente em catálogo de fontes, sem importação/sincronização/publicação ou novo backup integral/stash. Base comum76fee44intacta. Evidências em .git/codex-evidence/draconic-dez-20261205 e docs/arte/DRAGAO_DEZ_20261205.md.
+
+## P-DRAGAO-PREVIA3-20261205 — C ROBUSTO APROVADA / APLICAÇÃO PENDENTE
+
+Usuário escolheu c: C — Robusto aprovada como base visual do Dragão. Referência previews/races/dragon-20261205/c-robusto.png, hash/registro em selection.json. As três fontes/prancha/derivados/prompts/validação permanecem nesse diretório. Registro de escolha continua a etapa de prévia aprovada, sem nova produção.
+
+Sem adaptação das classes/animações/aplicação ao jogo, integração da Frente2 ou commit/push. Jogo ativo preservado. Escolha visual concluída; nova produção depende de atribuição/escopo aprovado. Detalhes na revisão operacional.
+
+## P-GOBLIN-ACUMULADOR-20261205 — CONCLUÍDA / LOTE GOBLIN COMPLETO LOCALMENTE
+
+Goblin/Acumulador Pedras Rúnicas A completo e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas. Perfil próprio substitui visualmente Aventureiro; bônus/regras preservados. Fontes/prompts/atlas/mãos em assets/characters/goblin-accumulator; prévia em previews/races/goblin-accumulator/index.html. As dez classes Goblin aprovadas agora têm arte completa nesta Principal.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD com55aparências e recuperação de render. Uma fonte traseira corrigida antes da integração; pranchas/documentação conferidas. Resultados/limites no fechamento operacional e .git/codex-evidence/goblin-acumulador-20261205/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; nova produção depende de atribuição/escopo aprovado.
+
+## P-GOBLIN-MONGE-20261205 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Goblin/Monge Asceta A completo e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas. Perfil próprio substitui visualmente o Aventureiro; mecânicas da classe preservadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-monk; prévia em previews/races/goblin-monk/index.html. Nove classes Goblin com arte nova; somente Acumulador aguarda produção completa.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD com54aparências e recuperação de render, todos na primeira execução desta etapa. Pranchas/documentação conferidas. Resultados/limites no fechamento operacional e .git/codex-evidence/goblin-monge-20261205/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; Principal segue responsável pelos sprites.
+
+## P-GOBLIN-ESTUDIOSO-20261205 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Goblin/Estudioso Bibliotecário C completo e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas. Perfil próprio substitui o Aventureiro; sexta habilidade e regras preservadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-scholar; prévia em previews/races/goblin-scholar/index.html. Oito classes Goblin com arte nova; Monge/Acumulador aguardam produção completa.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD e recuperação de render. HUD agora espera53aparências distintas, após repetição aprovada. Pranchas/documentação conferidas. Resultados/tentativas/limites no fechamento operacional e .git/codex-evidence/goblin-estudioso-20261205/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; Principal segue responsável pelos sprites.
+
+## P-GOBLIN-FERREIRO-20261205 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Goblin/Ferreiro Mestre Ferreiro C completo e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas. Fontes/prompts/atlas/mãos em assets/characters/goblin-blacksmith; prévia em previews/races/goblin-blacksmith/index.html. Sete classes Goblin com arte nova; Estudioso/Monge/Acumulador aguardam produção completa.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD e recuperação de render. Duas fontes traseiras corrigidas antes da integração; Reforja/regras/catálogo preservados. Pranchas e documentação conferidas. Resultados/limites no fechamento operacional e .git/codex-evidence/goblin-ferreiro-20261205/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; Principal segue responsável pelos sprites.
+
+## P-GOBLIN-CURANDEIRO-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Goblin/Curandeiro Hierofante A completo e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas separadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-healer; prévia em previews/races/goblin-healer/index.html. Seis classes Goblin com arte nova; Ferreiro/Estudioso/Monge/Acumulador aguardam produção completa.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD e recuperação de renderização. Pranchas conferidas, Cura/regras/catálogo preservados e documentação atualizada. Resultados/limites no fechamento operacional e .git/codex-evidence/goblin-curandeiro-20261204/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; Principal segue responsável pelos sprites.
+
+## P-GOBLIN-BERSERKER-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Goblin/Berserker Selvagem A completo e ligado à seleção, mundo, inventário, HUD e Isca, com oito direções, oito quadros laterais e25armas separadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-berserker; prévia em previews/races/goblin-berserker/index.html. Cinco classes Goblin com arte nova; Curandeiro/Ferreiro/Estudioso/Monge/Acumulador aguardam produção completa.
+
+Passaram específico (99origens/7.128poses preservadas,1.824desenhos), origens-dez, HUD e recuperação de renderização. Pranchas conferidas e documentação atualizada. Limites/tentativas/evidências no fechamento operacional e .git/codex-evidence/goblin-berserker-20261204/final.json. Sem navegador nativo/playtest, commit/push/sincronização da Frente2. Reserva encerrada; Principal segue responsável pelos sprites.
+
+## P-GOBLIN-ALQUIMISTA-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Alquimista Sombrio C produzido e ligado à seleção, mundo, inventário, HUD e Isca, com oito direções, oito quadros laterais e 25 armas separadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-alchemist; prévia offline em previews/races/goblin-alchemist/index.html. Quatro classes Goblin agora novas (Aventureiro, Guardião, Elementalista e Alquimista); seis aguardam produção completa.
+
+Passaram teste específico (99 origens/7.128 poses preservadas e 1.824 desenhos), origens-dez, HUD e recuperação da renderização. Conferência das pranchas realizada e documentação atualizada; sem navegador nativo/playtest. Detalhes/tentativas/limites na revisão operacional e .git/codex-evidence/goblin-alquimista-20261204/final.json. Reserva encerrada, trabalho local sem commit/push/sincronização da Frente2. Principal segue responsável pelos sprites.
+
+## P-GOBLIN-ELEMENTALISTA-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Elementalista Casaco dividido B produzido e ligado à seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas separadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-elementalist; prévia completa em previews/races/goblin-elementalist/index.html. Principal responsável pelos sprites, usuário pediu a próxima classe na ordem aprovada. Agora Aventureiro/Guardião/Elementalista novos; sete classes Goblin aguardam sua etapa.
+
+Teste específico passou:99origens/7.128poses preservadas,1.824desenhos; origens/HUD/recuperação de render aprovados. Fixture de atraso do HUD mudou para Alquimista legado, preservando asserções. Conferência Canvas realizada, sem navegador nativo/playtest. Documentação atualizada; sem commit/push/sincronização da Frente2. Detalhes e tentativas no fechamento operacional e .git/codex-evidence/goblin-elementalista-20261204. Reserva específica encerrada.
+
+## P-RENDER-RECUPERACAO-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Escopo aprovado aplicado em game.js/frame e gameplay-art.js: limpeza de quadro/estado de pintura e invalidação/reconstrução de cenário/retrato por contextrestored. Regressão específica reproduziu rastros antes e passou após a correção, incluindo restauração simulada e34quadros de gelo normal/evoluído com movimento. HUD, segundo plano e Goblin/Guardião também passaram.
+
+O teste histórico de imagens do gelo falha no mesmo hash também com o código original76fee44, registrado em PENDENCIAS/revisão. O gatilho nativo da foto continua sem confirmação; não houve reprodução em navegador nativo. Documentação atualizada, sem alteração das regras ou sprites. Código apenas na Principal, sem commit/push/sincronização da Frente2. Detalhes e resultados no fechamento operacional e .git/codex-evidence/render-recuperacao-20261204.
+
+## P-GOBLIN-GUARDIAO-20261204 — CONCLUÍDA / ATIVA LOCALMENTE
+
+Principal responsável pelos sprites por atribuição do usuário. Goblin/Guardião Aço pesado produzido e ligado em seleção/mundo/inventário/HUD/Isca, oito direções, oito quadros laterais e25armas separadas. Fontes/prompts/atlas/mãos em assets/characters/goblin-guardian; prévia em previews/races/goblin-guardian/index.html. Oito outras classes Goblin seguem referências estáticas aprovadas, aguardando sua etapa.
+
+Teste específico passou:99origens/7.128poses preservadas e1.824desenhos novos; origens/criação/HUD/Isca aprovados. Teste histórico de integração falha no Humano/Aventureiro também com fontes originais76fee44, documentado no fechamento/PENDENCIAS. Sem navegador nativo/playtest; conferir naturalidade no jogo. Código ativo somente nesta Principal, sem commit/push ou atualização da Frente2. Catálogo da Frente2 preservado. Reserva específica encerrada; responsabilidade dos próximos sprites continua na Principal, mediante próxima atribuição.
+
+## P-ALINHAMENTO-CASA-20261204 — CONCLUÍDA
+
+Principal e Frente2 de casa atualizadas na base comum76fee4473b5abc149f717949411ddacdc630b4d8. Branches distintas preservadas. Código/artes/testes/planos iguais; AGENTS/COORDENACAO/protocolo compartilhados com os caminhos deste PC e regras de comparação. Cada frente conserva status e revisão próprios. Nenhuma implementação nova em andamento.
+
+Conferidos os276arquivos históricos da Frente2 contra o último conjunto integrado antes da substituição, sem novidades/exclusivos. Substituição autorizada pelo usuário sem nova cópia antiga ou stash. Origens-dez passou no destino:100combinações/4.000poses. Integridade de arquivos e base registrada em .git/codex-evidence/alinhamento-casa-20261204 e .git/codex-integration-base.json. Somente cinco documentos de coordenação/status/revisão têm mudanças locais em cada cópia, sem commit/push. Conferência nativa de navegador não executada.
+
+Ao pedir junte/importar, comparar com a base comum e importar diretamente trechos alterados apenas pela Frente2; combinar mudanças independentes compatíveis; perguntar por intenção/funcionamento incompatível. Consultar o status da outra frente e atualizar tarefa/base/arquivos/trechos/testes/conclusão em cada trabalho. Nenhuma sincronização contínua foi criada.
+
+## P-PULL-CASA-20261204 — CONCLUÍDA EM CASA
+
+Atualização confirmada pelo usuário e aplicada por avanço direto de 2bfe5f2 para 76fee44, igual à master recebida do GitHub. Branch local codex/corrige-recarga-corte-duplo-e-inventario preservada conforme escopo apresentado. Cinco suítes vigentes aprovadas e235scripts com sintaxe válida;38referências HTML locais existentes. Runtime e artes iguais ao commit recebido; apenas status/revisão têm registros locais desta atualização. Evidências em .git/codex-evidence/pull-casa-20261204.
+
+Ponto anterior em refs/codex-backups/antes-pull-20261204. Outras cópias e amostras de sprites preservadas. Frentes2/3 atuais da máquina de origem indisponíveis neste host; a cópia65a2 é antiga e não foi importada nem atualizada. Abertura de index.html solicitada no painel interno retornou queued; conferência visual/interativa nativa não executada. Sem nova funcionalidade, commit, push ou sincronização reversa. Nenhuma tarefa de implementação iniciada.
 
 ## P-PUBLICACAO-20261204 — CONCLUÍDA / PUBLICADA NO GITHUB
 

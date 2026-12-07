@@ -1,0 +1,25 @@
+{
+  "result": "passed",
+  "maps": 840,
+  "dominantFamilies": [
+    "slime-blue",
+    "rat",
+    "mushroom",
+    "scorpion",
+    "ent",
+    "beetle",
+    "golem-rock",
+    "skeleton",
+    "skeleton-skull",
+    "skeleton-full-armor",
+    "ghost-sword",
+    "golem-magma",
+    "ghost-knight",
+    "slime"
+  ],
+  "optionalRoutes": 5,
+  "scaleCases": 120,
+  "preview": "C:\\Users\\Robson\\Documents\\ChatGPT\\Hack Slash\\.git\\codex-evidence\\chefe-andar-20261130\\familias-normal-chefe.png",
+  "cases": "Extra dominant family, seeded ties, 2–6 tiles, collision/HP, normal stats, stair route alive, selection and feet scale, 1–3 independent guaranteed items, unique XP/score/drop, full bag and collection, common drops preserved",
+  "limitation": "Local generator, actual movement/rendering/events with simulated DOM; native browser pending"
+}

@@ -1,0 +1,25 @@
+{
+  "task": "F2-MEDIDORES-DESEMPENHO-20261206",
+  "complete": true,
+  "activeIn": "Frente2",
+  "readyToImport": true,
+  "integratedInPrincipal": false,
+  "published": false,
+  "benchmark": false,
+  "nativeBrowser": false,
+  "sharedChanges": [
+    "index.html: stylesheet performance-monitor.css and deferred script performance-monitor.js only",
+    "validation/goblin-personalidade-integridade.cjs: allow exact two subsequent diagnostic imports; fixtures unchanged"
+  ],
+  "hashes": {
+    "performance-monitor.js": "4b3755eb21e8aa79bb6d0b44d0026d09bfb8925dba1bf386df0fbfd904a65383",
+    "performance-monitor.css": "448dcdd34279fe3915ed1acd32ae4d9693008f5b41caf570eaffd03207b1018d",
+    "index.html": "9c1d4bf8bc1256e716ad67b31e5aaa852e5aaf84326f19c3daccee09df84c5d4",
+    "validation/performance-monitor.cjs": "ec1813820997009d4dd285e49f4d34b66c29091f2ec92755f9ecb6451b5c7dda",
+    "validation/performance-monitor-integracao.cjs": "652e3e53f8edc9de81bdedb98d6ccf204cc021ffae2f287e41bbaaa98d8d62cb",
+    "validation/goblin-personalidade-integridade.cjs": "f8730d60b248e5965a9cecc8b51a720c836e1b10592d0cb6706d9533231a4713",
+    "docs/desempenho/README.md": "c06cdd0c4233a4400791271ecdd36daabf8d88e55ffbf25bdedde60a9468552c",
+    "docs/desempenho/base-medidores.json": "0f1c19b9c97d846b0d08aa60cb68be7f9e6247a6ba883b23d656f54b1442a49c",
+    "docs/desempenho/validacao.json": "c67201b992c94f7b6b69c21ffa1df65fd390e5e3946b5c1e49ed31bf8f6ae2e0"
+  }
+}

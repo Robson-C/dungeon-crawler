@@ -1,0 +1,42 @@
+{
+  "task": "F2-MEDIDORES-DESEMPENHO-20261206",
+  "passed": true,
+  "tests": [
+    {
+      "test": "sintaxe",
+      "exitCode": 0,
+      "passed": true,
+      "output": ""
+    },
+    {
+      "test": "medidores",
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"kind\":\"deterministic correctness; not benchmark\",\"coverage\":[\"off by default/no timer\",\"exact elapsed/FPS/stalls/phases\",\"inclusive timers\",\"background/focus/pause exclusions\",\"inventory scene\",\"input-to-frame proxy\",\"optional APIs\",\"bounded buffers\",\"manual export\",\"panel key isolation\",\"returns/exceptions/restoration/restart\",\"10protected source files\"],\"nativeBrowser\":false}\n"
+    },
+    {
+      "test": "integracao",
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"kind\":\"real game scripts with simulated DOM/Canvas; no artwork decode; not benchmark\",\"identicalRunState\":true,\"frames\":9,\"monitorRestoresOriginals\":true,\"memoryAndGPUUnavailableExplicit\":true,\"nativeBrowser\":false}\n"
+    }
+  ],
+  "nativeBrowser": false,
+  "benchmark": false,
+  "browserLimitation": "Local browser access is unavailable for this chat; no external fallback.",
+  "additionalIntegrity": {
+    "passed": true,
+    "protectedFiles": 134,
+    "base": "P-SINCRONIZACAO-20261206",
+    "exactReversibleChanges": {
+      "profiles": 9,
+      "factories": 9,
+      "htmlImports": 18
+    },
+    "subsequentAuthorizedMonitorImports": 2,
+    "scripts": 210,
+    "historicalFixtureUntouched": true,
+    "integratedFixtureUntouched": true,
+    "nativeBrowser": false
+  }
+}

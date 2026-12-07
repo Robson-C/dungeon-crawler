@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "skills": 11,
+  "blockedAttempts": 300,
+  "cases": "Shared cooldown across five slots, activation and confirmation guards, exact deadline, one cost, preserved effects/movement, removed refill guard, inventory, floor transition and new run",
+  "limitation": "Local DOM/events and Canvas validation"
+}
+

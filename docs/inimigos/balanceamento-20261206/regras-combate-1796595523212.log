@@ -1,0 +1,6 @@
+{
+  "result": "passed",
+  "pulseCases": 15,
+  "cases": "K=30 physical curve for both sides, per-component minimum one, absent elements, weapon/accessory aggregation, five colors and separated labels, overkill/XP once, physical/magical skills, eight PC independent of frame rate, resistance, exit/re-entry and expiration catch-up",
+  "limitation": "Actual combat and Canvas/DOM harness; native browser placement remains unverified"
+}

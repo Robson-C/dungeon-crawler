@@ -1,0 +1,36 @@
+{
+  "result": "passed",
+  "profiles": {
+    "skeleton": {
+      "fireResistance": 0,
+      "iceResistance": 25,
+      "poisonResistance": 50,
+      "lightningResistance": 0
+    },
+    "slime": {
+      "fireResistance": 25,
+      "iceResistance": 0,
+      "poisonResistance": 75,
+      "lightningResistance": 0
+    },
+    "rat": {
+      "fireResistance": 0,
+      "iceResistance": 0,
+      "poisonResistance": 25,
+      "lightningResistance": 0
+    },
+    "beetle": {
+      "fireResistance": 0,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 25
+    },
+    "armor": {
+      "fireResistance": 25,
+      "iceResistance": 25,
+      "poisonResistance": 0,
+      "lightningResistance": 50
+    }
+  },
+  "cases": "Generated family resistances and elemental equipment mitigation per enemy"
+}

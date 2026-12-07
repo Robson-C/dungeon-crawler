@@ -1,0 +1,10 @@
+"use strict";
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict');
+const root=path.resolve(__dirname,'..'),j=JSON.parse(fs.readFileSync(process.argv[2],'utf8')),pub=path.join(root,'previews/races/draconic-personalidade-20261206');
+assert(/^(guardian|elementalist|alchemist|berserker|healer|blacksmith|scholar|monk|accumulator)$/.test(j.job));assert(/^(master|east|south|north|southeast|northeast|lateral-first|lateral-opposite)$/.test(j.key));
+const dir=path.join(root,'assets/characters/draconic-personalizado-'+j.job),file=path.join(dir,j.key==='master'?'master.png':'sources/'+j.key+'.png');
+if(fs.existsSync(file))throw Error('Never overwrite source '+file);fs.copyFileSync(j.generatedSource,file);const sha=crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+fs.writeFileSync(file.replace(/\.png$/,'.json'),JSON.stringify({...j,tool:'imagegen integrated',localSource:path.relative(dir,file).replaceAll('\\','/'),sha256:sha},null,2));
+const masters=JSON.parse(fs.readFileSync(path.join(pub,'masters-plan.json'))),sources=JSON.parse(fs.readFileSync(path.join(pub,'sources-plan.json')));
+for(const [name,plan]of [['pending-masters',masters],['pending-sources',sources]])fs.writeFileSync(path.join(pub,name+'.json'),JSON.stringify(plan.filter(x=>!fs.existsSync(path.join(root,'assets/characters/draconic-personalizado-'+x.job,x.localSource))),null,2));
+console.log(JSON.stringify({saved:path.relative(root,file),sha256:sha,sourceCopied:true,receiverChangedRuntime:false}));

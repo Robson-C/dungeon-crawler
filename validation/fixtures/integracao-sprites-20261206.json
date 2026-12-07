@@ -1,0 +1,806 @@
+{
+  "task": "P-INTEGRACAO-FRENTE2-20261206",
+  "capturedBeforeRuntime": true,
+  "origins": [
+    {
+      "race": "human",
+      "job": "adventurer",
+      "body": "0d0d369d51d02239e956297ad5247ca76ca14452d29a2548b4f5e27a1da8e99e",
+      "historical": "3704e5eb7386ba6efc67fc0a8eddc29e06bf43cef3efaaa6b6491bb1e6fdf8ef",
+      "current": "764bbf44a0018a7ce44bf5cab61684220227214b4e362bbca17b1f4385ecf17d",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "guardian",
+      "body": "e2b4416d109f3af2fee1daa426a14e36acb49baec94f0e63d258506214d47167",
+      "historical": "f66ad3ebea0ef9d22d923f5cd6faa5271932328751161a28306595643a38daa7",
+      "current": "19e172a613ab091e7e0b6fad1072b46d30d6ac61316ccf74bc7b89d30dcce09e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "elementalist",
+      "body": "214b5856968c0dffe27baea691c85a7029dfbbf9a80426bc6f12b7c0b6d63c31",
+      "historical": "fe6c0da6d43d1dfe5063b40fac326632b7bab083dfc709b53e732691e7a474ed",
+      "current": "723c976c88a57682f89d6ee5526f71df7336add7de92c3ced074574f4b3cd560",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "alchemist",
+      "body": "4e848720548068a152b4a9b49d576c0410acf1fe0de2f35a081f02d5132fe4c8",
+      "historical": "a71779aa2e4f929dbda41a3affae1daa3d93351e25cfdb1d316c3fd665543d3c",
+      "current": "4d636450b3dfceffb2f47228cada75a628642cd2b14d8084c552cae93c3e1b42",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "berserker",
+      "body": "03c36751ab418e47dae2f9b0116759bc9a45f4dcc3bd478e8363f80be52454d2",
+      "historical": "af14d8bb7793dddc810864cac23dc57f09cb7a663bd49db7da1e7aee3fce3b6b",
+      "current": "81896f8259ac2a061bbe9b25886bfbce3dcce9091d8a480415afa2a3d498c181",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "healer",
+      "body": "39a5e45fa4e91603172c244cc923559cd9c5d71eea1f5bbad5a37118d08e8ca2",
+      "historical": "612684bba30ebf1e839c55365aceaf66f0d3bd0962ad9ac8d9a43e4b5d23bf09",
+      "current": "5fb526903977cb8ff69963d2fa6d204f833490bb3ac951824cc5a39ff4f6ca76",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "blacksmith",
+      "body": "6e3f88f74ab47658eb903a15370005425523eaaa7641ec75161fdce4146ee5db",
+      "historical": "a7072f49b636af6ac2312d31529aa5625f8f9fe93486550efaf6c47e544873a8",
+      "current": "0025cf06a88094f7fa30314d872482b47690470701a044520b8e4b05481b375a",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "scholar",
+      "body": "fe6b0a1a50e51c29f3447530527cd8cf0d89fc810179a868384a43603d3bbc30",
+      "historical": "bc1a076a331387f223fb795059b70acd3cedf73265cc70e3850cb1eeabd45eae",
+      "current": "bcc219e6bda7bc3eec95fa5cb59647767bf2267b38fa8dc76e1ab47a14816b83",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "monk",
+      "body": "df2490934908e0cabc5ffa1e921e0116b10c42f1282b9c6d682ff8c8a709d3ac",
+      "historical": "b8f89a55b0d9edfd6d12527f0b11cc5b081ccc5ed2d272e9e2adb75b05defaf8",
+      "current": "1c193dca5e57b811af8fe132c80a501c0adb95d3672095737735d41917309283",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "human",
+      "job": "accumulator",
+      "body": "f1fb6e1bbc76ccdce590bb808d6219223c4c83e15927d0774c98c1c46a597d1d",
+      "historical": "0ec4a4ccc9b680cc4bca9f988f5071b52ebc12c3f0b40963da7042ccc02d1539",
+      "current": "4493a9de99fcd9345eafa3a5b9e926c8aa6d6dc8643cff077897da89f1767bd2",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "adventurer",
+      "body": "d6757de1ce535df5b675d138cf1a554376904f86e591386d8a54d31963cb1921",
+      "historical": "9e43c80eb4e58161134106ae59b9c212cc2461e44c586858274ac1f9809edfa3",
+      "current": "2050606e7ac206bba277b31c41f597e411220042fbe18e361ec23470ddb8400e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "guardian",
+      "body": "faf37c3b4b865ac87ad6b03d30d2e325685244c6b5887def053238552d3fafa1",
+      "historical": "b5e044a9897eceaee18c1797d9fed6d64c39c607f6fc7835d6fdaa7e40e3db44",
+      "current": "9e681807c5163e2d8160a8c34eae95e0ac2ba729df06bb937490c152ce987865",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "elementalist",
+      "body": "0e2df12ff62964e64cb4b4eb4075eb8e1e974d9e18824bfa26aa151e91b6b032",
+      "historical": "573ce5bb899e0a10f65625354d7211b689e6db1541e5ae24a4fe7ee1471515ab",
+      "current": "323972ef558074c97a738ca34aba5ea32a1f12e12c96b2a93128fad3df28b4d9",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "alchemist",
+      "body": "ff15318c3ecb9ce02c4fe9e5b5b0aaa1069d53faf2283e75058f05dbb0030af7",
+      "historical": "0fe8001230c798400c7fc57711b268a0a37aef5fe3251af79d759e4fe8746561",
+      "current": "51ce7d536a8ce4b1c9b5838fd859cdf8e625ae95b03cff89e599cd60a7ba92a7",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "berserker",
+      "body": "0b9c73dbbc2f47a7a94c2088d89f36d068a5c5010a2c3146f9bb9e1903666dea",
+      "historical": "3b5cc96caecef6a4238b2a54ffc2439758954cb015610d935ab4d86424a090e0",
+      "current": "65e5a6c104d92e8b0e63832e075eaa5d4fb76436a2d8843833fdfe6e22235983",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "healer",
+      "body": "ea63342eba748f4992fcfe677d9ebaf8f0f8901dacbe4150f27225e34bcbe1ea",
+      "historical": "ee36be64458d9e34c2f06333d032b8dbb7bcfd15922ff4f32a9b1c64cd5e7e9f",
+      "current": "0306ad6f1ae0480e46374e9b6ad2d2d14a805462fe7e48310c0d14ca6df6b2b3",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "blacksmith",
+      "body": "c29583fab00a2fa22854e18043f4061cd25b5bdfa250872af57008e895ed1252",
+      "historical": "2dfc259555f86f483dd9b78b24e3a96eab3d1d64831e529cf562d19e249435ce",
+      "current": "4f2a50de769e427a8d4e791698aab23f70c1639b02e1c402211138700668d06e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "scholar",
+      "body": "e533ae5a12d6aba5a615988ca716b23ae172f57721680830b949c4d75d7f646c",
+      "historical": "79af1a59c37067ef13e7cc63f5296da169bd97d770634658cf282ea6dbb1666d",
+      "current": "9d410d4ce715b19583cfcdcdca9dbf2e5d827af1774984d012fef649b726e4b4",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "monk",
+      "body": "720b92ffdc7a5d42e52a074c126d65030ada7d2bca859c78939dd137af15be53",
+      "historical": "a15674b85d1f26d9302410b9933f516770da383eb83fa89c8ddb8339742a3440",
+      "current": "1c1d85eac242a30fd5db0be3e5bb3db6fd64c728574ccc37d584e5f9bd7d3d9c",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "goblin",
+      "job": "accumulator",
+      "body": "3b08a2e9f28a1ebd4980cd5e0eaa23a8ae9496c08de643a03c1dfe4d0b992046",
+      "historical": "50f5bd744351d01c0d878157380bc4e84721ddb8d1ced954aea401033e90d348",
+      "current": "c8c4b951413cbf456c8a4952fa94dd676756ba8a0f8f8cd2151f7ccaf5567402",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "adventurer",
+      "body": "903c042b547f205f9e94c780f8e80db9e81a12a9937e54008e3e161a98d57f7a",
+      "historical": "ad1dc2386ae08fb9f59e663627f0d022918880122d7383d3e27e81bd98704a4a",
+      "current": "9ab5cf20e5f10c5d63a3c2214461383a3dc8a7471d6da88cec4e7322fabd6fd0",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "guardian",
+      "body": "672b46741032c2a756dd4132757a1f852bce01d23da4559099cf5698abe5419b",
+      "historical": "3cd7710bab0c7de9a8bc0cf08667ff168b9edb8615bfdaafe64a23d2352eedb5",
+      "current": "bc6072d86d82aa6388b1942a34b3223256ad0ba5ce7b17dc500874a473bc5738",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "elementalist",
+      "body": "a5835e6836c12ffb602ef72caa087d731099aeeb97d0539978396e38825b2b7e",
+      "historical": "62f5d1226edd454219bae2d127019a02747467950097a0278edd824f9e93f2b1",
+      "current": "3dcda0c0209b611b042852d7f44c5f59ee282d9d2790862a9796590fdb27ce0e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "alchemist",
+      "body": "496b63f116c43519a3124142c05c9c5bd319e022794474e668e1a8c9ad37c888",
+      "historical": "91ee11546767ac4da54480b79b4f05a27f6bf6540740d9ec7fea38a76ed64c8e",
+      "current": "e57007aac2a99bbfc8cfaadb7a7100d013fa29ffdcedd0fc36251fde8b4fb7a5",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "berserker",
+      "body": "b6e36644e3ab4fb6c2a70677927291f095076b7ebab01720d01c275c38c9bb60",
+      "historical": "203b83f57da1a13205bdf141f99ea0adb7922fd4d92aee96d6ddc41eae233bbb",
+      "current": "ff8a7864dce19070896fdaeef9ddded091d456132c934942889434929294d43b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "healer",
+      "body": "0a11243769210b2072fa7b07b8c1b13eb95ab17ef98586564d429001925ac250",
+      "historical": "b30289b0502b9f93164496ef3ebd8f33d51ee7b2a52bfa38bd480274ff63db96",
+      "current": "1aa69f2845e8b8b830f07b3fb1b6221a4e96e43e6d62fe348d94d1369ddc9b32",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "blacksmith",
+      "body": "010345120a21c40744d8eab4c4c68d8dc0ee116541783e1bfe98f16f1c0edbce",
+      "historical": "d00e9948de0f7c30f2a86b81df4f5e104dc87ab330fe0f9fa484ad19e831ca10",
+      "current": "3ab1cb5719d5675059a3def6625e0718aac81b2bc0351a02765bf62224547a1b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "scholar",
+      "body": "95f6ece8df4f8604e9fe4db9af5e0daa1440cd69c7e5715d09bcd12446fd0340",
+      "historical": "312adbdb8f92ba4e3d760f06a8df6d6d9c90630bdd19492cb170c7aeafc82527",
+      "current": "d6eca8093f2653aaa3f4874992de59e90459e640752c1fab548f8913fe759c6e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "monk",
+      "body": "250b9aa553af86b0607042cbd0f3389215ec46ec18a7e501739e16f5ebf0b825",
+      "historical": "fdff27077067c3209a8d1a7a623ead2f838aa8a3b14cadad476ed1fb13271854",
+      "current": "a3da7141af1332e78d3f6977c2899b73b89d333c43e7e27b32002f57fe9e0c31",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "skeleton",
+      "job": "accumulator",
+      "body": "471982b83e0d2287f01ef6e3007f351ecff3e886972f90bc88d349adfe5ae29f",
+      "historical": "caa3cfc69579d902ef46d6403755d79797e268423690c073bd8e7c766d773c1c",
+      "current": "a37c9a7162dc832c9b73e2d592c7af329b02a5054099975efc65ab160f964df6",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "adventurer",
+      "body": "96cd6007e00057123ea7cffe4a7a9248abd6ffdb80cd5960d7d7793830792711",
+      "historical": "e58b085377e7d5376ee8daf602d09c0076c2e13e85120f2fdf375044086b1054",
+      "current": "5c11259da7b84eab9c87ce314e68ae3ebbcba872977960d43f43fb63b964ed4b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "guardian",
+      "body": "c0e22fd20f0001488cdcd6047b7bd236c8fa43bf2adc17f61b0a17fb7e058be1",
+      "historical": "15e05d1c5e0d4239098b1b1001e01e216ad08bf4d73a13e747de658cd90f1bd3",
+      "current": "f692b1d8078469ba72a0e945da0ae006856cf103a14ef17eae090d8005b1e537",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "elementalist",
+      "body": "64b57767a072f5ffc6fbb3248bbd1806272217150edbd40b131d389239730d26",
+      "historical": "80e8016dca6b2b77a0d044fc38b3b5b69564ed31116db67542ab900cf0498477",
+      "current": "31ec3250bc9e3c9144c7dabbadac095c757d599b769e1f84229e7269ada436a5",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "alchemist",
+      "body": "f38f5f86b61f4f5ff1f836744f2dc0103fc090cfebe526a96405deb9450ff884",
+      "historical": "d48bacdbf72fe54156c9fd85b456baa39bf70437d8fc7b30af3ffedce864f97b",
+      "current": "725d1e948de728a2743b73961779d2547593def966f2536aade379388df675fb",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "berserker",
+      "body": "3b55aa1ba63d1f08756a94a75ee4e2f696a3d1e25ee592f998e97c020c7bcdf3",
+      "historical": "1488bf7cbb4a4cdf5cf0bb18c946726bc9b3e52253ce2c8fc6115ca29644f99f",
+      "current": "e2e10c0cbb769c166b63500dc5cf75a167ac1a3b5c2f0aa6702b42e7ef00e424",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "healer",
+      "body": "8347e633bcd245bf697b29a1d6b1c76832951c0a185d8ac38545854d4ee3223e",
+      "historical": "89f56dc1d16064a18b92123be8f2327dc8de3fd143df8ae538b03bbfc7068634",
+      "current": "03b26d5d258478a2184e62e7e12669816427a97f2a75fe4fb5f4af130671527d",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "blacksmith",
+      "body": "4d16749608896b50033fa997cac42bd6cf10069c40c486374ef4f87ef8100905",
+      "historical": "7b57bffdbd3d09a4371a9e8293bf194ec8901dc15fe74f62e7cd4b49ddc3d254",
+      "current": "2933ca8cd1a9fdf89434d99edaa29bc4ef9f118d31220c4102126f80cdc11486",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "scholar",
+      "body": "1b80832452a394f4ee3e94c0ddc9a694555307ae672dc63890357b102eb709c3",
+      "historical": "5db50a33e6faed002ab5af0789aeac4de5923b5324fbf1088ff582248539d4e1",
+      "current": "a35d2f25be80eb7577de5660799332f1aa1c1565698797f067b51d3404195fd3",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "monk",
+      "body": "be1dc4f82c8439649dbfd641287675a3a42e161ad1b402e169abcbf5495b32cf",
+      "historical": "712bddf9fcf6c3a296ce034634970dd97313b26d2b906ace1dc7bde1b443aefc",
+      "current": "9cb52d1186abbe17c4c7f5b4a4b522ab752abe5032d242e339922a2dfcf01197",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "draconic",
+      "job": "accumulator",
+      "body": "5b3b0e5e3327c7120817c6a44247e6d5591a985585ee532fa4e7f49792f75cbf",
+      "historical": "42296a76397babb08dfec9738f47845f9e4402d2815e55a49bd34e7ccbfdc880",
+      "current": "d30157a32f1d51fc5def938c3cc7121de27e73cda6a6508b8800022ef65bcf3d",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "adventurer",
+      "body": "acc11d6c266cbb69737a268e49d43838af94688fabf4d7ec802707601b0d1cef",
+      "historical": "b066c58f72172aa9c87f2184a07099bdb7dc2125b52e3a5bc2d6f1594f997b59",
+      "current": "1659ecfffc2f2e70b97498413242e53c429aa211da29d1a9b767d3d5a84c3f6a",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "guardian",
+      "body": "affa321f036807ac1b87e4bfd7f6c194d71513ded2f20264c599e8068a6cb145",
+      "historical": "cd3137637c74721798c165c932e6345bce2f0eaedcb187a633020b2f87cb851e",
+      "current": "84f218734ddc519e66aab4bef2ba9a38c3c843487f333a28e45f5353b4235ac8",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "elementalist",
+      "body": "f82fb8923b38301b2c6b53128a8455b9b4b0e23afedb10c66977b4457b5e0ed5",
+      "historical": "bdb21583e7b6b68eabc4389e892be5e6b5a16244fb46371b326f6b3fd5f08eed",
+      "current": "6a1754c337726a3c009397ace223e59c77046d117a0f4f4f5ed83f7ee42e1a03",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "alchemist",
+      "body": "c482c6cdd5276eaee2115429a6b24c4a0573498e9e69b5dc55e00f86fd0d69c1",
+      "historical": "a9471f60fd99298af3ea25ff824ea43738e2a65802bdbbd7688317d4297996e0",
+      "current": "9858ee5fa3636447a1118381af6ccca5d6546fda199ee3fc9dcb9e49328baca9",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "berserker",
+      "body": "912f6079fcacb978d0697d2ab3b6aa752889e4c2f8aee9d465a0eaf18b005f78",
+      "historical": "5a5b4df7738c39233cffbeab6b8a0296b2b0445c9e946a0b0717104a2b4e8571",
+      "current": "4de83acec7106a9094488cd8deb4b7f2c8c6611a0a2d3d19180693124155393b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "healer",
+      "body": "503219d9d29f9a24c233fe99a2d3adbdabe1bd37373e3c1807f1c4970d7cf18a",
+      "historical": "e11d0cd0dddc9be50c1fa41e2d5ad930ec017c541f6b59a4d8fa40f506c3cdbe",
+      "current": "caa8b7ffed32f7814d3d81ba6944b779e018be3f8456b8c3f85cddca3143dd93",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "blacksmith",
+      "body": "7f05421b2a2097e00899b29a1f6b6b3117cfa0880bbcf5bc8c3169a0b6dbc6d8",
+      "historical": "1515398fe0c6b19396b47c3f13e4aeb8fe857df3aa79366d6e0161c2961a0a62",
+      "current": "038187f39835b24e12caa8fd32466213fbf1010a36cf45cc527d439bf5bced68",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "scholar",
+      "body": "fff0ff87bc8d6f7fc46c0c5c646cfa2b35fe3e5df3a3c72d10eba21314c30274",
+      "historical": "046be4a64341bea941ba16bf97dbc373cebd58cdba7b621ba13a49dc25f970a8",
+      "current": "983214b242bea102bab346f9113729589537ca90d5079ba11481ebf9d93db2f4",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "monk",
+      "body": "bd137c425a32dbb9d1533f8df4ee671f7ef8b673df720d7346669bf81353cf43",
+      "historical": "38083f7e01a51f2c537aa1db958ac9fffee6244e3c725cc4ae19fbd0cb9abba6",
+      "current": "c4805bbe8a3b1de640fd5f50086a121ff1ef4fefcd5fbf0bcf7f3f79f1b7edfc",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "demon",
+      "job": "accumulator",
+      "body": "aa2532aedb2cfe33e1770b3e4816ec2298a71d299c69530b3df01212f58fd4fb",
+      "historical": "21cd5728b12478d545f6327b720834acf38fe4785b353776b813808c7b200aed",
+      "current": "0e322ab878ea5d8a141d2890c353c7b71b108b2f8763845776cb9077fac2ae87",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "adventurer",
+      "body": "699b863a80d941b48974cc7187c89b613e59891102bc23a6a34a1cc629119fe5",
+      "historical": "552aa4a6a6197de6bfd95f0f42afdbf39161b343e6d72998705183d73a55d44c",
+      "current": "79f37f35c5a0aba2f682d55e72e5c27fd12d21d4c1042320e245fe323f266a7e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "guardian",
+      "body": "30998d140b6da905b855a68015232c88ebb5950811c01759eb997c0818ed9cf0",
+      "historical": "40de0f5c0bad4784c02e00744f4ceae83fe2bf522e40edeabd64f482112e8403",
+      "current": "e7bea5358ea351034107bc40764aaecbcb99175d469e01ced61e99aa1ab3c957",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "elementalist",
+      "body": "c8223e3c702928cd010644e39a6bb0649fbe17db96e4fdd45483ac9fca132a2b",
+      "historical": "8a350e4ae26f5f2c942c36a7f34a26013ab64f982ec4131d7748fe87567c618c",
+      "current": "76d2be89b23a2dd139bbc6d643f82cc775dea4a997ec23692773ccea1ed3c155",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "alchemist",
+      "body": "9d46249a712ff46ed365e115db71bcbe8c9751ed9fd1d42c1e79c7c736365eeb",
+      "historical": "375e7566dc37f0908e44af722ce9d185c39edc79bb39ee73a5fd4eeb9285f796",
+      "current": "4a8ba80c58376340b20d882d1bd430d8db912b67de52cb49a4537ad3bf5ca2ee",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "berserker",
+      "body": "1cb11309cd0a6cefbae153b0e8580227a68b31cc75eed2843fec41aa4981c0b8",
+      "historical": "fec024193acc803e61f8e79f2fb674588f5091d6e26be4906b6ab30d5388b670",
+      "current": "662d28ab5c1e2edb94cb51783efcdbe8ac42ddf9eff16256a1a8351f6f09be34",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "healer",
+      "body": "1b921c91e89fe4d87aead6875e2f33ff0deae05bc20dc655c13d5bade14b8aea",
+      "historical": "23bf32f389be4718e31a6b5e5792f3b6b38639bf06ff50e6bb85eac3f87ab476",
+      "current": "1627263cfd469369ad9165ac2945adc1db8ebacdd6e21e325a7e824cb6c24501",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "blacksmith",
+      "body": "358c448d9ffb77e944867673173df10ae2574e565659730adbcbddbe6e3b18e4",
+      "historical": "0a11b7153f33d0dd984cb295f5cc3ffe94d1fa7d7dd1a121dd31019d0c5c08f4",
+      "current": "9219f4052c69aed638bb1effd869e2c64b47d1976103b04936ec111c9ed8cdbc",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "scholar",
+      "body": "073c3804db96886f7784271dd24377826dc80e412e3aaa184d29537a745008d8",
+      "historical": "a7d496a81ec6c9d62127111d7b29ebb2920cbc284edab5459357e1815628582f",
+      "current": "161c4b3c2a5618103a7026cfeab9b0b68aec313d451dff7666488fa0da0c625d",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "monk",
+      "body": "0c307396be6e07c4c4c330fda3afebe81881e535c3c2d08e6474611495483ac6",
+      "historical": "a04369869bec524ede72516f94f42d406be143b19eeb7db9f09f752a9ccdb4a3",
+      "current": "b6e658406e325a0d281dfee2f92019d602933df9a026e03f2ff6031f4aaa073b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "vampire",
+      "job": "accumulator",
+      "body": "412e72387735b1502c6106d349c3c59fa02f48e4c23c7155444dff874d6a74c8",
+      "historical": "834e8bd95274a61d92f3a6a40e6f27d02b16f6a101da5943ef268b220306b989",
+      "current": "4cc424550ae9f1207a23b80b638af1c4265ba849ce13c8ce37a8eb894dfa1d76",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "adventurer",
+      "body": "8af1213537172cdf4827514edd8cf2bf7e781293623d5d64ae495fb270f45380",
+      "historical": "ba7c183db89efe1a8ffee40002c69ff24e97b964035aef3dec260229f1af5662",
+      "current": "b3cd2ea41b57ebf772b78da20ec61fc53dd2eabb042d47f4ad4159caba7abd78",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "guardian",
+      "body": "16234363fdd2c780e7434c0853f9be105572077259d637bef5b6988b2647aef2",
+      "historical": "9f4a3b38282c76d9aec1b35d6ba141d9bd599a7fb7dfee2c1a144a4a8e8ce94b",
+      "current": "77283631882dd4d8cd2712f9e101c44d847475d76e7d68dca95db9e407754bb3",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "elementalist",
+      "body": "e9b27b29fc921bd416b30f207cbf13c19102801936fb02d09d5a53e8f7bd4eab",
+      "historical": "f3ef952de8e53e4b23cfffb7b35bfa0afde125fbf11bb8a6b0d95101846028b6",
+      "current": "c26bffb4b0c7890aa8540b8dc28f2eb5b4295190da9a44452b6d488e0a3f747b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "alchemist",
+      "body": "42bc146ae6f31a409491e61bb3b990c8ef9b328dc20f685f0c990f9aa4793335",
+      "historical": "453536270f465cfdd66fa81c6943813731f7a8c63d4558c640748cbcaf76cbe9",
+      "current": "6ae3a01df4ac4f035ff63c5cda95f8b0aed24da2e5d66d112af2f848ae29ac7e",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "berserker",
+      "body": "ae173b653b04aa1a61be507ae66f195601c08b5fde3422899944f94bcea423a2",
+      "historical": "65da1aab4ff7606fa66bffa6848c0cb95340bd4c26aead4351276dd0d018ddb2",
+      "current": "441b1b12e81c29de77250637ae7f71d27ebf17c127da78b7b6d2c84284a02916",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "healer",
+      "body": "1ce9f493c3c8c3fa972e50f0cd611ae3e354d5bb71d8242fc3b47963484a3da4",
+      "historical": "a011ec0b60a9014ea8a6ced4143de22124041dc7e32fbff3303684486f067f64",
+      "current": "2ba2efc051e408330dc82e0e55058785afa183406752c0b7322d1387542e2fe2",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "blacksmith",
+      "body": "3b1f34393ce6bba2f2c84ae93a3f9304cd34455aa93df173b239ee5d78884075",
+      "historical": "8fb7ec7a31483e9c6af5d70161e62026a109b7332912aa5d9100c418faab3c62",
+      "current": "b509d082b3013bb4df42cb73082410db9a27c16bfa6d80fee89a5cb9b331d55b",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "scholar",
+      "body": "fdd2b319afc493115976a2cedc84d5140020706ef793f915dba196189c4be6d0",
+      "historical": "a4551685801dd24ca7f5d6597b52d23c160bfdbd761a010dd3b8bfff6cc6825a",
+      "current": "88b83f0e32d1e121d98f11fd7a02e23e2fef4be3964527ebfd473a7ffc715b9a",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "monk",
+      "body": "aee94c12d3555dcc987faf1252d2076b78084d5199b9970557469a19d3dbd928",
+      "historical": "f94513da73e36a74fbf240566305c3f8cd83a074109c8237314131ee5093bba0",
+      "current": "f61ec459129a3a3cbf003d55c8bee0e34c15ea5beb1f758f0481705582f0e462",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "anomaly",
+      "job": "accumulator",
+      "body": "03992a2e539c60efa7c81bc100e940d99ba18ad6136100e18adcaf7a30a7b5ed",
+      "historical": "bf1fa50d6106be86143c9385ea0c65aa7dd26b63f65511b1ae6639650b98f133",
+      "current": "a219a3475330c67c076c83da37fe447aede1f68de5e735e12ba1319250831643",
+      "origin": "Principal before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "adventurer",
+      "body": "85136e2569b219ee2530d5b40501807b6b27e64992509df5290a2fe994c0dd46",
+      "historical": "e8180f61ef3025b388435ccfd8414f1a097be87d5004433c5f0cab94f4ffa660",
+      "current": "76a5c4ce5adeb6ba8026d84caa8d9909ff30c3eda8d776239b0088dadb1a0efb",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "guardian",
+      "body": "504a7db5dd33137ce3fb15a2f6cd7f5591704b52868d9d55267e44e3d29eb0d8",
+      "historical": "65ff4cef8cc4ea2cf4d3075339fbf1d91961b610b98536268cc1f5e38b6373bb",
+      "current": "8d8087a4435c5f17ccfc4bb0fe3a6508bda17dd0e2da1bb65c8f0577b9308c8d",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "elementalist",
+      "body": "7d2c53567f23f8eed8ea1bc4d0476e2d8ceffc779945b4fa730c49eeb1be8530",
+      "historical": "7fd20866f70012cf9fbf35250eb6079e82df81645dbc902d8059c1af43458c95",
+      "current": "13dc848bc6b03ebf3e09c372530dbef0e1a1e39ce8091103ad981d57017502c9",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "alchemist",
+      "body": "c199a514a6cd0167aede3cb951bf198258a157e2faa26f43fe888a039b6c9b39",
+      "historical": "a73abf779ed36c61ae34ae88d5fb1b81dc768676f8b59bb58948f00ffe242823",
+      "current": "f5596a22d06b083cf63b2ed76772d624a02d5771dad3ff8eeb96b7efa8bdedcc",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "berserker",
+      "body": "2c7be7694adce5adbcdc96c7ded8fc1e3223ee43788e7b3d57d338b337a130db",
+      "historical": "4525a3b0b13a8140d0842c51d36822b73ebd53ebd1ea5bb72db2dacc9953e9f6",
+      "current": "198a05f16a3c23a37fedc866bdc4d299c24c85fea7641a432a2db52793e4fc8a",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "healer",
+      "body": "1d74d9fa85caa1dac7521ea3b454937b6d4045dac1bf1622fd6ffe9fd5477112",
+      "historical": "73e055dc392b38de92d2fc63e01944a8a20f114ab6d2007e7bdea716a67ce3b7",
+      "current": "77519bd1a0c0931c05066b179f3f4edb1b745b52e219b8f6c4bcb07b9a92bb25",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "blacksmith",
+      "body": "af6ddc01210545dca58a159855e1718caa50210061b3d239022eceabf003a0c9",
+      "historical": "840319cfa2ec5d042abd88e7011b4e700a0a83747479c8779ae40f4ca678f3a9",
+      "current": "fb35df4bd67efd7a762647c0bb9cd811ed28658dd24899ee8ad7e5f1322acc97",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "scholar",
+      "body": "9c09d6d89a8081feae0f2f4f3c07af5dfdbc0097ae5a30bb620f1875eef7bd54",
+      "historical": "4a9d07f752b1fffdd5abc842f2ffc8433b9ada2a2375ce61b7bca3a1362ad37a",
+      "current": "fc42efb806013a1dd97ccb3e8b1ff46ab04d0178fb181bca167623e469492039",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "monk",
+      "body": "37455104d52c0bad69aa65192078960017be5fca8c1dcfa1bed1a28556326245",
+      "historical": "159431f6a95a25819d2c9a5f1e930dded4dde2593db6340f651bf0511195f684",
+      "current": "eb6791ecfb32496ed643a948c6a7d90091a8f76ed1a885b2a1c28aa0e091c5e8",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "ghost",
+      "job": "accumulator",
+      "body": "8e87f95bf72bb268899c205c784a9d98c666f7406877c6aade52d2c7a0474eaf",
+      "historical": "d1c06fc23c5e02cd4b0f76be45e1f8f2bbaf5981908d4ed7ce44fd865bfcc889",
+      "current": "5496d72d2350ea168b290d1448540d9d196b34461c4137c62cfb3d6911e15741",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "adventurer",
+      "body": "b16656a2656124ae7499cce4844e29eb821781e3a1d48cb79d3fe8f6939e13df",
+      "historical": "85a0fef9fa181378e5d59a1b1332eee7b88b7c06d93e4aa68a4573be773d0694",
+      "current": "f8c4bc786bfd46d8b4ae062eda27aa5aa49a661142f96ca13651afbb6a2dcd4f",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "guardian",
+      "body": "7c38010e5c87a202ad7b54c10cebdcdb6230d83ea09841861dd7e2d9f5e72320",
+      "historical": "76d63ce8c837ae8d92f0bdea8c0b98738b2b0cd55b4496ad447ba54aac8a9139",
+      "current": "5ddc6d54e7a8b92ea0e4e5027026728ac282292d1c7cf61f1be2cf40e3d84275",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "elementalist",
+      "body": "9eda5a60dd198f35e5dc4c5edb0341e084037dca8309fab5c40065daaac4913e",
+      "historical": "6930d0f9206ab1b998b2932b768b63b226c423c70497406176a40814d2bccc7f",
+      "current": "760b216e6d57dfdb76d8a343039ff8bb25a3e45611881f26eb10fb422b520776",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "alchemist",
+      "body": "a4fc5450644a9c2ecc6f981eb9872134d853fe83d64a36b29c82de34eb1ac62b",
+      "historical": "d3abb83f10f1e60a766da2432ccff9ccf1eaba9d4cc05f4cd8a342c8acbcc2e3",
+      "current": "a6650af53b16bd2402100081a626a5c8f21b84b0ee47864aed11abb9949404e2",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "berserker",
+      "body": "87278f380a14c3aa030d2e648f5c9872a250ad55b2eea34cd422d346d69b295b",
+      "historical": "d5cca8f4c43305a67339bf0a6cd75286faa8461059be382f990e0ffa782d8780",
+      "current": "57c1e92c6a6f3375a1635ffcf630a0e8fdd6253da7df6766df7a98deb8d62488",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "healer",
+      "body": "110fb13339236942a635e1970aaaaf37b868ab0984c9ac7663d063dfe33a535d",
+      "historical": "5a4f293a077b57f6bdd01b7cbb64c19b67d92d0b6dbf262ebde1089efc404fcf",
+      "current": "00d18953bbf30b7a00e0b8063bb18dab4fc034ad3793453dac1ae21ee9aedec4",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "blacksmith",
+      "body": "cb285be71563aa1f80823d5c6c0646a58c43aebcd93e25422c363f53721f12f9",
+      "historical": "0619506e6031b01b7065a395a371cfa68ea76b4d9df0b1f1b011db435f19a643",
+      "current": "4912a19a6b5bc752468a12635c4fb6c4595546cf7baef616378cc8041e40778b",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "scholar",
+      "body": "8b98dff3b8bb30065014a92217c4658ebab53723874554bfd1277e6adf8c7af5",
+      "historical": "f26da62f3bf10cf0729e9a4aa855a670219c4417d4aeec1aedb5b80cda74079e",
+      "current": "8ef8d5c55d737469e4a34be7676ad746fa3c6bfdfeff6b3f8f3005018d70345e",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "monk",
+      "body": "19d1799f0807066f41793ece5dad6625aabb88c9388a5b5bc6b9c8db3b3b41eb",
+      "historical": "1b435f4c0a3410d647525b651e72e1657fc7b3d77d229c6c0fdcf67a1df8486f",
+      "current": "13c2007df51bd04061006bc20335acc1f3b5d024233b3e9effb70fff1a54b1a0",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "robot",
+      "job": "accumulator",
+      "body": "b8384bf511d6b9f152a11daebea9cccb805c5af02596dbcc60c36b7d5fe3da22",
+      "historical": "2088e223de8c2f9d448fa236872c3c9a4463d13ee6c0e6d4a157e8bca249d446",
+      "current": "304b9cbb1d3e3cffcd42013566a763989dd14b47132e8f62dedcf4f4ea78925e",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "adventurer",
+      "body": "17a86acaf5b8aedce5bad8166aa14005106dd6aec4932b1e32cec2a1f213290e",
+      "historical": "f3a2ac1ea0edf54ac6f1b85d13158924b7208c3c128e94368bae3f3fa18d7b54",
+      "current": "2b68d7c969d0b4d308584892e27434b9d2f958b87479ea80752c770c6ed7775a",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "guardian",
+      "body": "ce35609c4bc91d2805c3afe617ef115578ed14e63a6eaa264b889f118b7bbf9d",
+      "historical": "5fb1ae2e0582d679f75463db9d81b64eabe398733c4429415cd60ab8a9328e85",
+      "current": "0fd270a1cf43187b3d4b1161714eb8a2e45fe7eb7ccd422418d4fe077ad22aec",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "elementalist",
+      "body": "bfe35acd14428bdd57f759e3ee20a705b252986b997ef6e02b79b5ac8766e9b8",
+      "historical": "9a100c0c868a4d52b22571512285c0dedc97f40a5bb01f6348201f626f4cb78f",
+      "current": "07b57c285acc2a6ce042f4ee33b9e2f097f5098b4343f00e103c867b9fdfe867",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "alchemist",
+      "body": "65c7471fe812b112500d01694004b1960f08c1a346cfef87a73d6421d046c0ca",
+      "historical": "63ca6e13461b1245dcebf9a07586741fcbcb3bcf965b31e00dcfb915aa368cdd",
+      "current": "bc60312feef239bef7f2d09222744369b485a5fb16a434aeeba77b0c363af950",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "berserker",
+      "body": "0d22d24c608964114fad939932ba81f85a0fa11f7f1c4ede1c548ea857deb865",
+      "historical": "ad66d6b7fcf357d7d85e81841e15916c092bb4771544398782f3655f4506b1b6",
+      "current": "c9424f7b29d8fb74fccd4e825cab85fb36921ae6e50ec9cd129feee17bfcb35a",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "healer",
+      "body": "b888db32a4dc03a784107f7a3fec8b90235a6478eacce9517fae07b86e9972e2",
+      "historical": "85f4c393ea9dcde1d9cc7af3b453b543d31537e7cca4020e3893672d72498dfe",
+      "current": "9c44df80e42b61987b4d3ec674a0d0bf0cfcac31646f3818147e4e95fd9319d6",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "blacksmith",
+      "body": "5429f4a9f4eaa494c482a299a306264f4589f3678a52a779c0ab72b0ed7181af",
+      "historical": "588fda54dcd4cc0d5c2c5f963f9fa686065b620b89e01ab073ee8e3abb895ac0",
+      "current": "fcd25ab01e672182682f2f3fa2f16e281be70951871c199ada17c72dfea8b8ce",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "scholar",
+      "body": "ab5e8339b3d0d9ab4fc78b0873c0d2024253aa0c00e3a4470f349355289eeef0",
+      "historical": "d711e3640fadccaa9eb07bdb6765215bb896fadc0961ab0a60422ea16f3dbb05",
+      "current": "e8c8837f202863ac66d5114956b2245cae329c45549b45fd9d2c457734f4ed93",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "monk",
+      "body": "6ddc5fc9aa2f4ac2acd18ebfe8d90e85a3e4e0f923e0d5eb11569e518b878b8f",
+      "historical": "6f61a51dc4d1a5ce5ba2fc7336d98025a26cb0879fbeeccb0a3a66115799a5de",
+      "current": "ec79e7ee9a9a404deee5f16a9c98d7cd177b87201669c40f2be7e949c1c650f3",
+      "origin": "Frente 2 before integration"
+    },
+    {
+      "race": "snowman",
+      "job": "accumulator",
+      "body": "bc097ada8d251f64282b43282f676dd5957d3cf7412f906da62f777073e1853d",
+      "historical": "20c40e891803c37afd425505057e2f8aba7d0718c1b36718814307233a6211c1",
+      "current": "b85ad35b4bee87567279d5963205b491d2e10ea68a19019f527868296ca180c8",
+      "origin": "Frente 2 before integration"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "result": "passed",
+  "equippedCategories": [
+    "head",
+    "armor",
+    "boots",
+    "necklace",
+    "ring",
+    "weapon"
+  ],
+  "cases": "Base stats, repeated aggregation, maxima without free healing, elemental ranges, idempotent refresh and matching resistance"
+}
+

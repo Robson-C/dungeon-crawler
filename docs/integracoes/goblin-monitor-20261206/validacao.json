@@ -1,0 +1,85 @@
+{
+  "task": "P-INTEGRACAO-GOBLIN-MONITOR-20261206",
+  "initialChecks": [
+    {
+      "test": "goblin-personalidade",
+      "passed": true,
+      "evidence": "goblin-guardian-elementalist-alchemist-berserker-healer-blacksmith-scholar-monk-accumulator.json",
+      "details": "23,616 draws / 25 weapons + 21,600 pre-import reference poses"
+    },
+    {
+      "test": "goblin-personalidade-integridade",
+      "passed": true,
+      "evidence": "integridade.json",
+      "details": "1,406 protected files, 326 exact imports, 246 scripts"
+    },
+    {
+      "test": "performance-monitor",
+      "passed": true,
+      "details": "Deterministic correctness passed in this Principal; no benchmark",
+      "evidence": "monitor-unit.json"
+    }
+  ],
+  "tests": [
+    {
+      "test": "goblin-personalidade-fontes",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 5.2,
+      "log": "logs/goblin-personalidade-fontes.log"
+    },
+    {
+      "test": "performance-monitor-integracao",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 1.8,
+      "log": "logs/performance-monitor-integracao.log"
+    },
+    {
+      "test": "hud-retrato-camadas",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 48.8,
+      "log": "logs/hud-retrato-camadas.log"
+    },
+    {
+      "test": "inventario-acoes-continuas",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 30.9,
+      "log": "logs/inventario-acoes-continuas.log"
+    },
+    {
+      "test": "isca-controlavel",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 73.6,
+      "log": "logs/isca-controlavel.log"
+    },
+    {
+      "test": "render-recuperacao",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 71,
+      "log": "logs/render-recuperacao.log"
+    },
+    {
+      "test": "catalogo-menu",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 70.7,
+      "log": "logs/catalogo-menu.log"
+    },
+    {
+      "test": "curva-inimigos",
+      "passed": true,
+      "status": 0,
+      "elapsedSeconds": 27.9,
+      "log": "logs/curva-inimigos.log"
+    }
+  ],
+  "complete": true,
+  "nativeBrowser": false,
+  "benchmark": false,
+  "passed": true
+}

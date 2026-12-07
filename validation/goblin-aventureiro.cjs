@@ -1,3 +1,4 @@
+// Anomaly replaced intentionally in P-ANOMALIA-DEZ-20261205; its current fixture preserves all other 90 origins. Historical fixture bytes remain unchanged.
 "use strict";
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const {setup}=require('./harness.cjs');

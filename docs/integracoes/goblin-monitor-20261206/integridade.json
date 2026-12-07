@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protectedFiles": 1406,
+  "exactImportedAssetsAndMonitor": 326,
+  "scripts": 246,
+  "exactEdits": {
+    "profiles": 9,
+    "factories": 9,
+    "replacedGoblinImports": 18,
+    "addedMonitorImports": 2
+  },
+  "fixtureOrigins": 100,
+  "historicalFixturesUnchanged": true,
+  "nativeBrowser": false
+}

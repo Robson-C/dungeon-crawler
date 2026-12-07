@@ -94,7 +94,7 @@ Etapas funcionais aplicadas em 30/11/2026 na Principal: Demônio, Vampiro e Fant
 | Corrosão | Dura alguns segundos e reduz a regeneração em **50%**, além de reduzir a Força em **10%**. |
 
 - [ ] Definir potência, duração exata, custo, recarga, aplicação e eventual acumulação de cada efeito.
-- [ ] Manter a unidade de PC de 0,5s em consideração ao definir os pulsos dos efeitos contínuos, sem confundir dano por pulso com dano por segundo.
+- [ ] Usar a unidade padrão pulso (0,5 s) ao definir efeitos contínuos, sem confundir dano por pulso com dano por segundo.
 
 ## 8. Planejar as famílias de inimigos até o andar 50
 
