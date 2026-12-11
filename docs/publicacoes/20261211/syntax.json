@@ -1,0 +1,1122 @@
+{
+  "scripts": 279,
+  "allPassed": true,
+  "entries": [
+    {
+      "file": "abilities.js",
+      "exit": 0
+    },
+    {
+      "file": "active-enemy-art.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/accumulator-runestones/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/accumulator-runestones/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/anomaly-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/demon-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-personalizado-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/draconic-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/ghost-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-explorer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-explorer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/goblin-personalizado-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/human-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/monk-ascetic/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/monk-ascetic/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/robot-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/scholar-librarian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/scholar-librarian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/skeleton-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/snowman-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-accumulator/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-accumulator/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-adventurer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-adventurer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-alchemist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-alchemist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-berserker/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-berserker/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-blacksmith/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-blacksmith/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-elementalist/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-elementalist/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-guardian/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-guardian/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-healer/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-healer/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-monk/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-monk/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-scholar/registration.js",
+      "exit": 0
+    },
+    {
+      "file": "assets/characters/vampire-scholar/renderer.js",
+      "exit": 0
+    },
+    {
+      "file": "carved-lettering.js",
+      "exit": 0
+    },
+    {
+      "file": "catalog-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "catalog-typography.js",
+      "exit": 0
+    },
+    {
+      "file": "catalog.js",
+      "exit": 0
+    },
+    {
+      "file": "character-loading.js",
+      "exit": 0
+    },
+    {
+      "file": "character-resolution-data.js",
+      "exit": 0
+    },
+    {
+      "file": "character-resolution.js",
+      "exit": 0
+    },
+    {
+      "file": "character-rules.js",
+      "exit": 0
+    },
+    {
+      "file": "chests.js",
+      "exit": 0
+    },
+    {
+      "file": "construct-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "enemy-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "enemy-definitions.js",
+      "exit": 0
+    },
+    {
+      "file": "enemy-pool.js",
+      "exit": 0
+    },
+    {
+      "file": "floor-boss.js",
+      "exit": 0
+    },
+    {
+      "file": "game.js",
+      "exit": 0
+    },
+    {
+      "file": "gameplay-art.js",
+      "exit": 0
+    },
+    {
+      "file": "ghost-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "guardian-resolution-test.js",
+      "exit": 0
+    },
+    {
+      "file": "instructions-content.js",
+      "exit": 0
+    },
+    {
+      "file": "instructions-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "instructions.js",
+      "exit": 0
+    },
+    {
+      "file": "inventory.js",
+      "exit": 0
+    },
+    {
+      "file": "items.js",
+      "exit": 0
+    },
+    {
+      "file": "language-test.js",
+      "exit": 0
+    },
+    {
+      "file": "menu-i18n.js",
+      "exit": 0
+    },
+    {
+      "file": "menu-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "natural-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "performance-monitor.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-content-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-portraits.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-samples.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-store.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-tooltip-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-tooltips.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-translation.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-view.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking.js",
+      "exit": 0
+    },
+    {
+      "file": "scorpion-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "screen-headers.js",
+      "exit": 0
+    },
+    {
+      "file": "slime-art-data.js",
+      "exit": 0
+    },
+    {
+      "file": "title-view.js",
+      "exit": 0
+    },
+    {
+      "file": "titles.js",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-art.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-details.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-divider.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-enemies.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-items.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-localized-art.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-skill-frame.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-skill-illustrations.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-skills.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-catalog-textless-header.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tools/prepare-pool-catalog.cjs",
+      "exit": 0
+    },
+    {
+      "file": "undead-art-data.js",
+      "exit": 0
+    }
+  ]
+}

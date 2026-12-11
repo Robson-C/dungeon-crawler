@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "staticPortraits": 100,
+  "animationSheetsRequested": 0,
+  "examples": [
+    {
+      "locale": "pt-BR",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "en",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "es",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "ru",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "zh-CN",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "de",
+      "record": "ranking-dev-20261210-v1-11",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "fr",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    }
+  ],
+  "localeFits": [
+    {
+      "locale": "pt-BR",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "en",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "es",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "ru",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "zh-CN",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "de",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    },
+    {
+      "locale": "fr",
+      "approximateMaximum": 282,
+      "available": 301,
+      "scrollForLongNames": false,
+      "namesClampedToTwoLines": true
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "Code/Canvas framing and approximate fixed-row composition; native CSS scrolling and line clamping remain unverified. Captions reserve two lines; full names remain in immediate tooltips."
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "backupFiles": 19,
+  "protectedHashes": 55,
+  "scopedHTMLImportOnly": true,
+  "instructionsBodyUnchanged": true,
+  "rankingTableAndDetailStylesUnchanged": true,
+  "sourcesAndLocalesUnchanged": true,
+  "syntax": true,
+  "diffCheck": true,
+  "tests": [
+    "cabecalhos-ranking",
+    "ranking-idiomas",
+    "ranking-tooltips",
+    "ranking-rolagem (in memory, viewport370)",
+    "instrucoes-idiomas",
+    "instrucoes-layout-visual",
+    "ranking-amostra-visual"
+  ],
+  "nativeCSS": false,
+  "visualAcceptance": "pending",
+  "playableFiles": 928,
+  "playableBytes": 169071016,
+  "synced": false,
+  "published": false
+}

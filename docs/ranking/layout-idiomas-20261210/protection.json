@@ -1,0 +1,33 @@
+{
+  "head": "b91ced1ccb8b91a9c49136fd76e0792cf6e4bd12",
+  "protected": {
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "items.js": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+    "abilities.js": "fa2798a0c74a90533a76895f648970d3d1bcc0c1d89f020f1c95e0824af3fc17",
+    "character-rules.js": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa",
+    "titles.js": "7116d7a91093c5dceb31d60f9ae3acf3bfd951ec03e95885c08fc3b7301f175c",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "catalog.css": "79d11959b8a202eeaca7e8c83eafbb2ec553668daed4da2e3aac33cd3d83b475",
+    "instructions.js": "7c326475a0bfde729622ea87a6fa895f6528137b29ed58236e4cd2651e5608d7",
+    "instructions.css": "bdcc69b35b63e1260c486caa7ce42f5baf4ba21c5a3e4bb1513fd7c2b68ee06c",
+    "instructions-content.js": "d46f5b6351a32316a9ba545f1c174ecf860212accfb6abb964ba26ffe9b53196",
+    "menu-locales.js": "49ca074ada65a4308ca50a23f51fb93992d2c1468776549302966d68fc800b43",
+    "menu-i18n.js": "646a188bf42a093cfce952d8082da4d02558a711a6f39cafc7a1631ced147125",
+    "menu-buttons.css": "d65e3863177e6fd73d4468a415189396d7240fafabcddfed6730d225354f65c6",
+    "assets/menu/background.webp": "a8a4888eced31d684a189463f25390461924fb921ca7a1207402406c35e9cf56",
+    "assets/instructions/background.webp": "7b9c852b0db9ebadd5e1307f98a63f8c2a637fbc79a18b350b5526092e1019eb"
+  },
+  "menuHTMLUnchanged": true,
+  "otherScreensHTMLUnchanged": true,
+  "deathMessagesAndStyleUnchanged": true,
+  "uniqueHTMLIds": true,
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-layout-idiomas-20261210",
+  "package": {
+    "files": 916,
+    "bytes": 167358903,
+    "changeBytes": 265926,
+    "newDependenciesIncluded": true,
+    "fullCopyTestRepeated": false
+  }
+}

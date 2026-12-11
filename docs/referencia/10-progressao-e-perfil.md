@@ -1,6 +1,22 @@
-## Ranking e recordes — estado de07/12/2026
+## Ranking preenchido para testes e escala revista — Principal local,10/12/2026
 
-`titles.js/createTitleProgress` guarda títulos e campos reservados; `finishRun` encerra e recompensa. Ainda não há ranking/histórico persistente de partidas. [Ranking, recordes e fim de partida](../planejamento/PROXIMOS_FLUXOS_20261207.md#1-ranking-recordes-e-fim-de-partida) aceitos como plano; âmbito local/online e critérios ainda a decidir. Regras10×10/Poder e perfil atual foram publicadas no conjunto06/12; resolução50%é posterior e local. Sem retomada de run criada.
+[Regra vigente e limites](../ranking/amostra-testes-20261210/README.md):15registros fictícios habilitados por padrão e misturados aos reais por autorização explícita; lote/marcador estáveis, sem duplicação ou títulos. IndexedDBv2 preserva runs e acrescenta metadata; limpeza seletiva preparada, ainda não ativada nos perfis do jogador. Retratos rosto/busto, tabela e ícones maiores, nomes sem reticências, plural corrigido e7idiomas. Testes locais passaram; Canvas100retratos/PT/DE inspecionado. Navegador interno indisponível nesta alteração, portanto visual/upgrade nativos atuais aguardam conferência. Sem sync/publicação. **Retirar/desativar o lote antes da versão definitiva**, conforme procedimento vinculado.
+
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](../ranking/README.md) · [Entrega e testes](../ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
+## Histórico — placas e ranking anterior ao painel tabela,10/12/2026
+
+[Contrato vigente e evidências](../arte/ranking-placas-20261210/README.md): basalto com textura integral nítida, cantos chanfrados e seleção dourada; título Ranking dentro do painel esquerdo e só Voltar abaixo. Exportar/Importar removidos da interface, registros/modelo preservados. Sete idiomas ativos, texto HTML separado das imagens. [Padrão de arte aprovado](../arte/PADRAO_BOTOES_20261210.md) aplicado somente ao ranking; outras telas aguardam etapa própria. Validado localmente, sem sync/publicação; navegador interno indisponível para conferência visual nativa.
+
+## Histórico — primeira organização traduzida do ranking,10/12/2026
+
+[Contrato atual e evidências](../ranking/layout-idiomas-20261210/README.md): detalhe com pontuação ao lado do herói, atributos/resistências em grupos, equipamentos e habilidades em grade. Tela de ranking usa os sete idiomas escolhidos no menu, com texto HTML separado da arte. Nomes/efeitos são traduzidos só na exibição; históricos, cálculos e JSON preservados. Ativo/testado localmente, sem publicação/sync; visual nativo e revisão por falantes nativos pendentes. Plano RANKING_LAYOUT_IDIOMAS_20261210 executado nesta etapa. Outras telas (criação/jogo/catálogo/instruções/morte) ainda não traduzidas.
+
+## Ranking pessoal — ativo localmente em10/12/2026
+
+[Contrato e entrega](../ranking/README.md):5.000snapshots em IndexedDB, tabela com pontos/andar/data, recordes gerais/combinação,11stats e ficha completa. Só runs encerradas, modo teste excluído, sem migração do protótipo. Ativo na Principal local e validado também no navegador interno; sem publicação/sync. Não permite retomar a run.
 
 # Progressão, pontuação e persistência
 
@@ -47,7 +63,7 @@ XP adicional no mesmo golpe/efeito pode abrir a distribuição e interromper a c
 
 Desbloquear todos os títulos de uma faixa esgota a recompensa dessa faixa; não avança nem sorteia uma faixa inferior automaticamente. Trocar a seleção de título muda memória do perfil, mas a gravação atual ocorre só ao concluir uma run. Falha de armazenamento não altera o cálculo da pontuação; não inventar um servidor de resultados ou salvar o personagem em localStorage.
 
-unlockedRaces/unlockedClasses são campos reservados sem portão de seleção; todas as origens disponíveis nesta cópia podem ser usadas desde já. Não existe retomada de run nem campo de recorde persistente no perfil atual. As 10 raças/classes e a revisão para Poder constam do conjunto publicado em06/12; as próximas alterações do perfil/ranking continuam planejadas.
+unlockedRaces/unlockedClasses são campos reservados sem portão de seleção; todas as origens disponíveis nesta cópia podem ser usadas desde já. Não existe retomada de run; recordes persistem agora no IndexedDB próprio do ranking, fora do perfil de títulos. As 10 raças/classes e a revisão para Poder constam do conjunto publicado em06/12; o ranking pessoal10/12é local; serviços online continuam planejados.
 
 ## Fontes e cobertura disponível
 

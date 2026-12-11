@@ -1,0 +1,64 @@
+{
+  "applied": "Principal local",
+  "published": false,
+  "syncedToOtherFronts": false,
+  "scope": "Ranking consultation screen only; other screens and death notices preserved",
+  "functional": {
+    "passed": true,
+    "locales": [
+      "pt-BR",
+      "en",
+      "es",
+      "ru",
+      "zh-CN",
+      "de",
+      "fr"
+    ],
+    "uiKeys": 49,
+    "contentCounts": {
+      "race": 10,
+      "class": 10,
+      "skill": 15,
+      "item": 75,
+      "title": 30,
+      "stat": 20,
+      "slot": 7,
+      "rarity": 3
+    },
+    "tabs": 21,
+    "immutableExport": true,
+    "sevenEquipmentSlots": true,
+    "sixSkills": true,
+    "unknownContentPreserved": true,
+    "translatedImportErrors": true,
+    "localDateFormatting": true,
+    "nativeBrowser": false
+  },
+  "visual": {
+    "nativeBrowser": false,
+    "limitation": "Font metrics and manually composed reference, not native CSS rendering/scroll/focus.",
+    "controlChecks": 294,
+    "localGlyphCoverage": true,
+    "uniqueCharacters": 533,
+    "embeddedFontExact": true
+  },
+  "protectedFiles": 16,
+  "package": {
+    "files": 916,
+    "bytes": 167358903,
+    "changeBytes": 265926,
+    "newDependenciesIncluded": true,
+    "fullCopyTestRepeated": false
+  },
+  "checks": {
+    "ranking.cjs": "passed",
+    "ranking-integracao.cjs": "passed/100 combinations",
+    "menu-idiomas.cjs": "passed",
+    "character-loading.cjs": "passed",
+    "syntax": "passed",
+    "diff-check": "passed"
+  },
+  "nativeBrowser": false,
+  "nativeLimitation": "Local browser access is unavailable for this chat",
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-layout-idiomas-20261210"
+}

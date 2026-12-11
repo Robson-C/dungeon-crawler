@@ -1,0 +1,65 @@
+{
+  "applied": "Principal local",
+  "published": false,
+  "nativeBrowser": false,
+  "limitation": "Local browser access is unavailable for this chat; DOM and Canvas only",
+  "checks": {
+    "ranking-idiomas": {
+      "passed": true,
+      "locales": [
+        "pt-BR",
+        "en",
+        "es",
+        "ru",
+        "zh-CN",
+        "de",
+        "fr"
+      ],
+      "uiKeys": 49,
+      "contentCounts": {
+        "race": 10,
+        "class": 10,
+        "skill": 15,
+        "item": 75,
+        "title": 30,
+        "stat": 20,
+        "slot": 7,
+        "rarity": 3
+      },
+      "tabs": 21,
+      "immutableExport": true,
+      "sevenEquipmentSlots": true,
+      "sixSkills": true,
+      "iconsAndEmptySlots": true,
+      "liveLanguagePreservesSelectionTabScrollNotice": true,
+      "gearAndExternalControlSynchronized": true,
+      "unknownContentPreserved": true,
+      "translatedImportErrors": true,
+      "localDateFormatting": true,
+      "nativeBrowser": false
+    },
+    "idioma-externo-integracao": {
+      "passed": true,
+      "realEntryPoint": true,
+      "liveRunUnchangedAcrossSevenLanguages": true,
+      "equipmentProfileAndRecordsUnchanged": true,
+      "openHistoryTranslatedWithoutReopening": true,
+      "selectionAndScrollPreserved": true,
+      "initialWeaponIcon": true,
+      "nativeBrowser": false
+    },
+    "ranking-integracao": "passed/100 combinations",
+    "menu-idiomas": "passed",
+    "character-loading": "passed",
+    "syntax": "passed",
+    "diff-check": "passed"
+  },
+  "protectedFiles": 16,
+  "package": {
+    "files": 918,
+    "bytes": 167364440,
+    "changeBytes": 5537,
+    "fullPackageCopyTestRepeated": false
+  },
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-icones-idioma-externo-20261210"
+}

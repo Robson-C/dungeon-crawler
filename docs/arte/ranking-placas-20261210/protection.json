@@ -1,0 +1,28 @@
+{
+  "head": "b91ced1ccb8b91a9c49136fd76e0792cf6e4bd12",
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-placas-padrao-20261210",
+  "protected": {
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "ranking-content-locales.js": "5d05e125d7eadeb100506078f76047519870e392f5a216ddfefcf1cdf663a0b9",
+    "ranking-translation.js": "4566af6e903689639c2d73c8a127df14078f0d94ccec82728205bf7a829a6629",
+    "menu-i18n.js": "485d42b222622a47844994babbe3e1e4865b63e5a8f6e936e3de1cf683535dda",
+    "menu-locales.js": "49ca074ada65a4308ca50a23f51fb93992d2c1468776549302966d68fc800b43",
+    "menu-buttons.css": "d65e3863177e6fd73d4468a415189396d7240fafabcddfed6730d225354f65c6",
+    "catalog.css": "48a77b802e2283f1215b97a31f6c590cc72d99fddc687c873e56df6ef70cf268",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "instructions.css": "2a24cc535818f15730151c348a69230170b518f0949e15c85360a3cca6d40651",
+    "instructions.js": "7c326475a0bfde729622ea87a6fa895f6528137b29ed58236e4cd2651e5608d7",
+    "style.css": "4be05c8f640d31c3a460792356a3974794dbbca7bf06ef45cf8ab6a2afb6fe1b",
+    "assets/instructions/background.webp": "7b9c852b0db9ebadd5e1307f98a63f8c2a637fbc79a18b350b5526092e1019eb",
+    "assets/menu/background.webp": "a8a4888eced31d684a189463f25390461924fb921ca7a1207402406c35e9cf56"
+  },
+  "otherScreensHTMLUnchanged": true,
+  "internalRankingLayoutCSSUnchanged": true,
+  "package": {
+    "files": 926,
+    "bytes": 169459423,
+    "changeBytes": 2093909,
+    "fullPackageCopyTestRepeated": false
+  }
+}

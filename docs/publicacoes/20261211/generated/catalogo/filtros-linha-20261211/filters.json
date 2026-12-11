@@ -1,0 +1,2324 @@
+{
+  "labels": 77,
+  "measurements": 231,
+  "viewports": [
+    925,
+    1160,
+    1672
+  ],
+  "minSize": 17,
+  "namesUnchanged": true,
+  "nativeBrowser": false,
+  "reports": [
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 925,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 925,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 2,
+      "text": "Elmos",
+      "viewport": 925,
+      "size": 23,
+      "used": 65.2300033569336,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 925,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 925,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 5,
+      "text": "Colares",
+      "viewport": 925,
+      "size": 23,
+      "used": 80.56999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 6,
+      "text": "Anéis",
+      "viewport": 925,
+      "size": 23,
+      "used": 57.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 1160,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 1160,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 2,
+      "text": "Elmos",
+      "viewport": 1160,
+      "size": 23,
+      "used": 65.2300033569336,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 1160,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 1160,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 5,
+      "text": "Colares",
+      "viewport": 1160,
+      "size": 23,
+      "used": 80.56999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 6,
+      "text": "Anéis",
+      "viewport": 1160,
+      "size": 23,
+      "used": 57.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 1672,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 1672,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 2,
+      "text": "Elmos",
+      "viewport": 1672,
+      "size": 23,
+      "used": 65.2300033569336,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 1672,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 1672,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 5,
+      "text": "Colares",
+      "viewport": 1672,
+      "size": 23,
+      "used": 80.56999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "item",
+      "index": 6,
+      "text": "Anéis",
+      "viewport": 1672,
+      "size": 23,
+      "used": 57.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 925,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 925,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementais",
+      "viewport": 925,
+      "size": 27,
+      "used": 138.16000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidade",
+      "viewport": 925,
+      "size": 27,
+      "used": 113.98999786376953,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 1160,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 1160,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementais",
+      "viewport": 1160,
+      "size": 27,
+      "used": 138.16000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidade",
+      "viewport": 1160,
+      "size": 27,
+      "used": 113.98999786376953,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 1672,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 1672,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementais",
+      "viewport": 1672,
+      "size": 27,
+      "used": 138.16000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidade",
+      "viewport": 1672,
+      "size": 27,
+      "used": 113.98999786376953,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 0,
+      "text": "All",
+      "viewport": 925,
+      "size": 23,
+      "used": 26.90999984741211,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 1,
+      "text": "Weapons",
+      "viewport": 925,
+      "size": 20,
+      "used": 85.27999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 2,
+      "text": "Helmets",
+      "viewport": 925,
+      "size": 22,
+      "used": 84.72000122070312,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 3,
+      "text": "Armor",
+      "viewport": 925,
+      "size": 23,
+      "used": 68.33000183105469,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 4,
+      "text": "Boots",
+      "viewport": 925,
+      "size": 23,
+      "used": 60.77000045776367,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 5,
+      "text": "Necklaces",
+      "viewport": 925,
+      "size": 18,
+      "used": 84.19999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 6,
+      "text": "Rings",
+      "viewport": 925,
+      "size": 23,
+      "used": 58.2400016784668,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 0,
+      "text": "All",
+      "viewport": 1160,
+      "size": 23,
+      "used": 26.90999984741211,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 1,
+      "text": "Weapons",
+      "viewport": 1160,
+      "size": 20,
+      "used": 85.27999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 2,
+      "text": "Helmets",
+      "viewport": 1160,
+      "size": 22,
+      "used": 84.72000122070312,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 3,
+      "text": "Armor",
+      "viewport": 1160,
+      "size": 23,
+      "used": 68.33000183105469,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 4,
+      "text": "Boots",
+      "viewport": 1160,
+      "size": 23,
+      "used": 60.77000045776367,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 5,
+      "text": "Necklaces",
+      "viewport": 1160,
+      "size": 18,
+      "used": 84.19999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 6,
+      "text": "Rings",
+      "viewport": 1160,
+      "size": 23,
+      "used": 58.2400016784668,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 0,
+      "text": "All",
+      "viewport": 1672,
+      "size": 23,
+      "used": 26.90999984741211,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 1,
+      "text": "Weapons",
+      "viewport": 1672,
+      "size": 20,
+      "used": 85.27999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 2,
+      "text": "Helmets",
+      "viewport": 1672,
+      "size": 22,
+      "used": 84.72000122070312,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 3,
+      "text": "Armor",
+      "viewport": 1672,
+      "size": 23,
+      "used": 68.33000183105469,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 4,
+      "text": "Boots",
+      "viewport": 1672,
+      "size": 23,
+      "used": 60.77000045776367,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 5,
+      "text": "Necklaces",
+      "viewport": 1672,
+      "size": 18,
+      "used": 84.19999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "item",
+      "index": 6,
+      "text": "Rings",
+      "viewport": 1672,
+      "size": 23,
+      "used": 58.2400016784668,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 0,
+      "text": "All",
+      "viewport": 925,
+      "size": 27,
+      "used": 31.59000015258789,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physical",
+      "viewport": 925,
+      "size": 27,
+      "used": 102.11000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elemental",
+      "viewport": 925,
+      "size": 27,
+      "used": 125.41000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utility",
+      "viewport": 925,
+      "size": 27,
+      "used": 78.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 0,
+      "text": "All",
+      "viewport": 1160,
+      "size": 27,
+      "used": 31.59000015258789,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physical",
+      "viewport": 1160,
+      "size": 27,
+      "used": 102.11000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elemental",
+      "viewport": 1160,
+      "size": 27,
+      "used": 125.41000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utility",
+      "viewport": 1160,
+      "size": 27,
+      "used": 78.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 0,
+      "text": "All",
+      "viewport": 1672,
+      "size": 27,
+      "used": 31.59000015258789,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physical",
+      "viewport": 1672,
+      "size": 27,
+      "used": 102.11000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elemental",
+      "viewport": 1672,
+      "size": 27,
+      "used": 125.41000366210938,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "en",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utility",
+      "viewport": 1672,
+      "size": 27,
+      "used": 78.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 925,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 925,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 2,
+      "text": "Yelmos",
+      "viewport": 925,
+      "size": 23,
+      "used": 76.83999633789062,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 925,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 925,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 5,
+      "text": "Collares",
+      "viewport": 925,
+      "size": 23,
+      "used": 86.81999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 6,
+      "text": "Anillos",
+      "viewport": 925,
+      "size": 23,
+      "used": 71.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 1160,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 1160,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 2,
+      "text": "Yelmos",
+      "viewport": 1160,
+      "size": 23,
+      "used": 76.83999633789062,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 1160,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 1160,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 5,
+      "text": "Collares",
+      "viewport": 1160,
+      "size": 23,
+      "used": 86.81999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 6,
+      "text": "Anillos",
+      "viewport": 1160,
+      "size": 23,
+      "used": 71.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 0,
+      "text": "Todos",
+      "viewport": 1672,
+      "size": 23,
+      "used": 64.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 1,
+      "text": "Armas",
+      "viewport": 1672,
+      "size": 23,
+      "used": 67.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 2,
+      "text": "Yelmos",
+      "viewport": 1672,
+      "size": 23,
+      "used": 76.83999633789062,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 3,
+      "text": "Armaduras",
+      "viewport": 1672,
+      "size": 22,
+      "used": 111.5199966430664,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 4,
+      "text": "Botas",
+      "viewport": 1672,
+      "size": 23,
+      "used": 59.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 5,
+      "text": "Collares",
+      "viewport": 1672,
+      "size": 23,
+      "used": 86.81999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "item",
+      "index": 6,
+      "text": "Anillos",
+      "viewport": 1672,
+      "size": 23,
+      "used": 71.44000244140625,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 925,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 925,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementales",
+      "viewport": 925,
+      "size": 27,
+      "used": 152.5500030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidad",
+      "viewport": 925,
+      "size": 27,
+      "used": 99.36000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 1160,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 1160,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementales",
+      "viewport": 1160,
+      "size": 27,
+      "used": 152.5500030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidad",
+      "viewport": 1160,
+      "size": 27,
+      "used": 99.36000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 0,
+      "text": "Todas",
+      "viewport": 1672,
+      "size": 27,
+      "used": 74.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 1,
+      "text": "Físicas",
+      "viewport": 1672,
+      "size": 27,
+      "used": 83.08000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementales",
+      "viewport": 1672,
+      "size": 27,
+      "used": 152.5500030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "es",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilidad",
+      "viewport": 1672,
+      "size": 27,
+      "used": 99.36000061035156,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 0,
+      "text": "Все",
+      "viewport": 925,
+      "size": 23,
+      "used": 38.88999938964844,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 1,
+      "text": "Оружие",
+      "viewport": 925,
+      "size": 22,
+      "used": 84.80999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 2,
+      "text": "Шлемы",
+      "viewport": 925,
+      "size": 23,
+      "used": 83.23999786376953,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 3,
+      "text": "Доспехи",
+      "viewport": 925,
+      "size": 23,
+      "used": 94.80999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 4,
+      "text": "Сапоги",
+      "viewport": 925,
+      "size": 23,
+      "used": 80.04000091552734,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 5,
+      "text": "Ожерелья",
+      "viewport": 925,
+      "size": 18,
+      "used": 88.06999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 6,
+      "text": "Кольца",
+      "viewport": 925,
+      "size": 23,
+      "used": 80.05999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 0,
+      "text": "Все",
+      "viewport": 1160,
+      "size": 23,
+      "used": 38.88999938964844,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 1,
+      "text": "Оружие",
+      "viewport": 1160,
+      "size": 22,
+      "used": 84.80999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 2,
+      "text": "Шлемы",
+      "viewport": 1160,
+      "size": 23,
+      "used": 83.23999786376953,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 3,
+      "text": "Доспехи",
+      "viewport": 1160,
+      "size": 23,
+      "used": 94.80999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 4,
+      "text": "Сапоги",
+      "viewport": 1160,
+      "size": 23,
+      "used": 80.04000091552734,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 5,
+      "text": "Ожерелья",
+      "viewport": 1160,
+      "size": 18,
+      "used": 88.06999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 6,
+      "text": "Кольца",
+      "viewport": 1160,
+      "size": 23,
+      "used": 80.05999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 0,
+      "text": "Все",
+      "viewport": 1672,
+      "size": 23,
+      "used": 38.88999938964844,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 1,
+      "text": "Оружие",
+      "viewport": 1672,
+      "size": 22,
+      "used": 84.80999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 2,
+      "text": "Шлемы",
+      "viewport": 1672,
+      "size": 23,
+      "used": 83.23999786376953,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 3,
+      "text": "Доспехи",
+      "viewport": 1672,
+      "size": 23,
+      "used": 94.80999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 4,
+      "text": "Сапоги",
+      "viewport": 1672,
+      "size": 23,
+      "used": 80.04000091552734,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 5,
+      "text": "Ожерелья",
+      "viewport": 1672,
+      "size": 18,
+      "used": 88.06999969482422,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "item",
+      "index": 6,
+      "text": "Кольца",
+      "viewport": 1672,
+      "size": 23,
+      "used": 80.05999755859375,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 0,
+      "text": "Все",
+      "viewport": 925,
+      "size": 27,
+      "used": 45.65999984741211,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 1,
+      "text": "Физические",
+      "viewport": 925,
+      "size": 27,
+      "used": 158.35000610351562,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 2,
+      "text": "Стихийные",
+      "viewport": 925,
+      "size": 27,
+      "used": 148.8000030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 3,
+      "text": "Поддержка",
+      "viewport": 925,
+      "size": 27,
+      "used": 147.77000427246094,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 0,
+      "text": "Все",
+      "viewport": 1160,
+      "size": 27,
+      "used": 45.65999984741211,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 1,
+      "text": "Физические",
+      "viewport": 1160,
+      "size": 27,
+      "used": 158.35000610351562,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 2,
+      "text": "Стихийные",
+      "viewport": 1160,
+      "size": 27,
+      "used": 148.8000030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 3,
+      "text": "Поддержка",
+      "viewport": 1160,
+      "size": 27,
+      "used": 147.77000427246094,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 0,
+      "text": "Все",
+      "viewport": 1672,
+      "size": 27,
+      "used": 45.65999984741211,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 1,
+      "text": "Физические",
+      "viewport": 1672,
+      "size": 27,
+      "used": 158.35000610351562,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 2,
+      "text": "Стихийные",
+      "viewport": 1672,
+      "size": 27,
+      "used": 148.8000030517578,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "ru",
+      "kind": "skill",
+      "index": 3,
+      "text": "Поддержка",
+      "viewport": 1672,
+      "size": 27,
+      "used": 147.77000427246094,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 0,
+      "text": "全部",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 1,
+      "text": "武器",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 2,
+      "text": "头盔",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 3,
+      "text": "护甲",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 4,
+      "text": "靴子",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 5,
+      "text": "项链",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 6,
+      "text": "戒指",
+      "viewport": 925,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 0,
+      "text": "全部",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 1,
+      "text": "武器",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 2,
+      "text": "头盔",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 3,
+      "text": "护甲",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 4,
+      "text": "靴子",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 5,
+      "text": "项链",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 6,
+      "text": "戒指",
+      "viewport": 1160,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 0,
+      "text": "全部",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 1,
+      "text": "武器",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 2,
+      "text": "头盔",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 3,
+      "text": "护甲",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 4,
+      "text": "靴子",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 5,
+      "text": "项链",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "item",
+      "index": 6,
+      "text": "戒指",
+      "viewport": 1672,
+      "size": 23,
+      "used": 46,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 0,
+      "text": "全部",
+      "viewport": 925,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 1,
+      "text": "物理",
+      "viewport": 925,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 2,
+      "text": "元素",
+      "viewport": 925,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 3,
+      "text": "辅助",
+      "viewport": 925,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 0,
+      "text": "全部",
+      "viewport": 1160,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 1,
+      "text": "物理",
+      "viewport": 1160,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 2,
+      "text": "元素",
+      "viewport": 1160,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 3,
+      "text": "辅助",
+      "viewport": 1160,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 0,
+      "text": "全部",
+      "viewport": 1672,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 1,
+      "text": "物理",
+      "viewport": 1672,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 2,
+      "text": "元素",
+      "viewport": 1672,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "zh-CN",
+      "kind": "skill",
+      "index": 3,
+      "text": "辅助",
+      "viewport": 1672,
+      "size": 27,
+      "used": 54,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 925,
+      "size": 23,
+      "used": 39.380001068115234,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 1,
+      "text": "Waffen",
+      "viewport": 925,
+      "size": 23,
+      "used": 75.94999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 2,
+      "text": "Helme",
+      "viewport": 925,
+      "size": 23,
+      "used": 69.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 3,
+      "text": "Rüstungen",
+      "viewport": 925,
+      "size": 22,
+      "used": 109.47000122070312,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 4,
+      "text": "Stiefel",
+      "viewport": 925,
+      "size": 23,
+      "used": 67.16000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 5,
+      "text": "Halsketten",
+      "viewport": 925,
+      "size": 17,
+      "used": 85.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 6,
+      "text": "Ringe",
+      "viewport": 925,
+      "size": 23,
+      "used": 59.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 1160,
+      "size": 23,
+      "used": 39.380001068115234,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 1,
+      "text": "Waffen",
+      "viewport": 1160,
+      "size": 23,
+      "used": 75.94999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 2,
+      "text": "Helme",
+      "viewport": 1160,
+      "size": 23,
+      "used": 69.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 3,
+      "text": "Rüstungen",
+      "viewport": 1160,
+      "size": 22,
+      "used": 109.47000122070312,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 4,
+      "text": "Stiefel",
+      "viewport": 1160,
+      "size": 23,
+      "used": 67.16000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 5,
+      "text": "Halsketten",
+      "viewport": 1160,
+      "size": 17,
+      "used": 85.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 6,
+      "text": "Ringe",
+      "viewport": 1160,
+      "size": 23,
+      "used": 59.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 1672,
+      "size": 23,
+      "used": 39.380001068115234,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 1,
+      "text": "Waffen",
+      "viewport": 1672,
+      "size": 23,
+      "used": 75.94999694824219,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 2,
+      "text": "Helme",
+      "viewport": 1672,
+      "size": 23,
+      "used": 69.18000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 3,
+      "text": "Rüstungen",
+      "viewport": 1672,
+      "size": 22,
+      "used": 109.47000122070312,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 4,
+      "text": "Stiefel",
+      "viewport": 1672,
+      "size": 23,
+      "used": 67.16000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 5,
+      "text": "Halsketten",
+      "viewport": 1672,
+      "size": 17,
+      "used": 85.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "item",
+      "index": 6,
+      "text": "Ringe",
+      "viewport": 1672,
+      "size": 23,
+      "used": 59.939998626708984,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 925,
+      "size": 27,
+      "used": 46.220001220703125,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physisch",
+      "viewport": 925,
+      "size": 27,
+      "used": 109.56999969482422,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementar",
+      "viewport": 925,
+      "size": 27,
+      "used": 129.75999450683594,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 3,
+      "text": "Unterstützung",
+      "viewport": 925,
+      "size": 23,
+      "used": 156.72000122070312,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 1160,
+      "size": 27,
+      "used": 46.220001220703125,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physisch",
+      "viewport": 1160,
+      "size": 27,
+      "used": 109.56999969482422,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementar",
+      "viewport": 1160,
+      "size": 27,
+      "used": 129.75999450683594,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 3,
+      "text": "Unterstützung",
+      "viewport": 1160,
+      "size": 23,
+      "used": 156.72000122070312,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 0,
+      "text": "Alle",
+      "viewport": 1672,
+      "size": 27,
+      "used": 46.220001220703125,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physisch",
+      "viewport": 1672,
+      "size": 27,
+      "used": 109.56999969482422,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 2,
+      "text": "Elementar",
+      "viewport": 1672,
+      "size": 27,
+      "used": 129.75999450683594,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "de",
+      "kind": "skill",
+      "index": 3,
+      "text": "Unterstützung",
+      "viewport": 1672,
+      "size": 23,
+      "used": 156.72000122070312,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 0,
+      "text": "Tous",
+      "viewport": 925,
+      "size": 23,
+      "used": 51.43000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 1,
+      "text": "Armes",
+      "viewport": 925,
+      "size": 23,
+      "used": 68.02999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 2,
+      "text": "Casques",
+      "viewport": 925,
+      "size": 22,
+      "used": 84.83000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 3,
+      "text": "Armures",
+      "viewport": 925,
+      "size": 23,
+      "used": 91.55999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 4,
+      "text": "Bottes",
+      "viewport": 925,
+      "size": 23,
+      "used": 68.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 5,
+      "text": "Colliers",
+      "viewport": 925,
+      "size": 23,
+      "used": 81.58000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 6,
+      "text": "Anneaux",
+      "viewport": 925,
+      "size": 21,
+      "used": 84.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 0,
+      "text": "Tous",
+      "viewport": 1160,
+      "size": 23,
+      "used": 51.43000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 1,
+      "text": "Armes",
+      "viewport": 1160,
+      "size": 23,
+      "used": 68.02999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 2,
+      "text": "Casques",
+      "viewport": 1160,
+      "size": 22,
+      "used": 84.83000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 3,
+      "text": "Armures",
+      "viewport": 1160,
+      "size": 23,
+      "used": 91.55999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 4,
+      "text": "Bottes",
+      "viewport": 1160,
+      "size": 23,
+      "used": 68.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 5,
+      "text": "Colliers",
+      "viewport": 1160,
+      "size": 23,
+      "used": 81.58000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 6,
+      "text": "Anneaux",
+      "viewport": 1160,
+      "size": 21,
+      "used": 84.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 0,
+      "text": "Tous",
+      "viewport": 1672,
+      "size": 23,
+      "used": 51.43000030517578,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 1,
+      "text": "Armes",
+      "viewport": 1672,
+      "size": 23,
+      "used": 68.02999877929688,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 2,
+      "text": "Casques",
+      "viewport": 1672,
+      "size": 22,
+      "used": 84.83000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 3,
+      "text": "Armures",
+      "viewport": 1672,
+      "size": 23,
+      "used": 91.55999755859375,
+      "available": 112.235173553719
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 4,
+      "text": "Bottes",
+      "viewport": 1672,
+      "size": 23,
+      "used": 68.91000366210938,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 5,
+      "text": "Colliers",
+      "viewport": 1672,
+      "size": 23,
+      "used": 81.58000183105469,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "item",
+      "index": 6,
+      "text": "Anneaux",
+      "viewport": 1672,
+      "size": 21,
+      "used": 84.36000061035156,
+      "available": 88.25013774104681
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 0,
+      "text": "Toutes",
+      "viewport": 925,
+      "size": 27,
+      "used": 85.44999694824219,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physiques",
+      "viewport": 925,
+      "size": 27,
+      "used": 125.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 2,
+      "text": "Élémentaires",
+      "viewport": 925,
+      "size": 26,
+      "used": 158.2100067138672,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilitaires",
+      "viewport": 925,
+      "size": 27,
+      "used": 124.16999816894531,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 0,
+      "text": "Toutes",
+      "viewport": 1160,
+      "size": 27,
+      "used": 85.44999694824219,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physiques",
+      "viewport": 1160,
+      "size": 27,
+      "used": 125.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 2,
+      "text": "Élémentaires",
+      "viewport": 1160,
+      "size": 26,
+      "used": 158.2100067138672,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilitaires",
+      "viewport": 1160,
+      "size": 27,
+      "used": 124.16999816894531,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 0,
+      "text": "Toutes",
+      "viewport": 1672,
+      "size": 27,
+      "used": 85.44999694824219,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 1,
+      "text": "Physiques",
+      "viewport": 1672,
+      "size": 27,
+      "used": 125.33000183105469,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 2,
+      "text": "Élémentaires",
+      "viewport": 1672,
+      "size": 26,
+      "used": 158.2100067138672,
+      "available": 162.90200000000002
+    },
+    {
+      "locale": "fr",
+      "kind": "skill",
+      "index": 3,
+      "text": "Utilitaires",
+      "viewport": 1672,
+      "size": 27,
+      "used": 124.16999816894531,
+      "available": 162.90200000000002
+    }
+  ]
+}

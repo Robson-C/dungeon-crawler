@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "records": 5000,
+  "maximumMountedRows": 24,
+  "continuousExtent": true,
+  "middleAndLastReachable": true,
+  "keyboardBeyondWindow": true,
+  "lazyPortraits": true,
+  "selectionScrollLanguagePreserved": true,
+  "sortBothDirections": true,
+  "snapshotUnchanged": true,
+  "sheetAndPaginationRemoved": true,
+  "fixedRows": [
+    {
+      "width": 560,
+      "equipmentHeight": 37.980861244019145,
+      "skillHeight": 34.631578947368425,
+      "nameHeight": 12.526315789473685,
+      "availableRow": 42.324866712235135
+    },
+    {
+      "width": 700,
+      "equipmentHeight": 47.47607655502393,
+      "skillHeight": 43.28947368421053,
+      "nameHeight": 15.657894736842106,
+      "availableRow": 52.78036910457964
+    },
+    {
+      "width": 836,
+      "equipmentHeight": 56.7,
+      "skillHeight": 51.7,
+      "nameHeight": 18.7,
+      "availableRow": 62.93714285714286
+    },
+    {
+      "width": 984,
+      "equipmentHeight": 66.7377990430622,
+      "skillHeight": 60.85263157894737,
+      "nameHeight": 22.01052631578947,
+      "availableRow": 73.9901025290499
+    },
+    {
+      "width": 1160,
+      "equipmentHeight": 78.67464114832536,
+      "skillHeight": 71.73684210526315,
+      "nameHeight": 25.94736842105263,
+      "availableRow": 87.13416267942584
+    },
+    {
+      "width": 1672,
+      "equipmentHeight": 113.4,
+      "skillHeight": 103.4,
+      "nameHeight": 37.4,
+      "availableRow": 125.37142857142857
+    }
+  ],
+  "nativeBrowser": false
+}

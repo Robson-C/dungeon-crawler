@@ -1,0 +1,94 @@
+{
+  "previewOnly": true,
+  "columns": 4,
+  "rows": 2,
+  "layerOrder": [
+    "base",
+    "clipped picture",
+    "transparent frame",
+    "plaque",
+    "clipped name"
+  ],
+  "metrics": [
+    {
+      "id": "fire",
+      "font": 24,
+      "textWidth": 160.25,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "ice",
+      "font": 24,
+      "textWidth": 161.0399932861328,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "chain",
+      "font": 20,
+      "textWidth": 161.02000427246094,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "poison",
+      "font": 21,
+      "textWidth": 165.1199951171875,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "double",
+      "font": 24,
+      "textWidth": 139.5800018310547,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "decoy",
+      "font": 24,
+      "textWidth": 133.9199981689453,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "circle",
+      "font": 23,
+      "textWidth": 166.72999572753906,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    },
+    {
+      "id": "heal",
+      "font": 24,
+      "textWidth": 53.709999084472656,
+      "safeWidth": 168.46198757763975,
+      "cropPercent": 5.6,
+      "clippedBeforeDrawing": true,
+      "frameAboveImage": true,
+      "textInsidePlaque": true
+    }
+  ]
+}

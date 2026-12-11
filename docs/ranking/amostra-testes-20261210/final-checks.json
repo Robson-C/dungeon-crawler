@@ -1,0 +1,77 @@
+{
+  "syntaxScripts": 10,
+  "gameOnlyInitialSamplesChange": true,
+  "indexOnlyTwoImports": true,
+  "files": [
+    {
+      "file": "ranking.js",
+      "bytes": 10758,
+      "sha256": "c631dcafa89c58a6d4b944b76f8cd7ef432ac83ef190f34e42079f2cd62d7ec2"
+    },
+    {
+      "file": "ranking-store.js",
+      "bytes": 4481,
+      "sha256": "f95171cde4a6fc9085194f646a58c2fb55a7ff194d89e8e8c1bfd60f46d2e38e"
+    },
+    {
+      "file": "ranking-view.js",
+      "bytes": 14351,
+      "sha256": "cdd5d5cdb3291452053f89fc2784bd174d20d25c3e8869a2b7f1239c9f8904f0"
+    },
+    {
+      "file": "ranking.css",
+      "bytes": 12249,
+      "sha256": "7d7f137364c73d7e3f426c386f8c0c63ce6897f640c09fb2ea7660f71ff8d1b6"
+    },
+    {
+      "file": "ranking-samples.js",
+      "bytes": 3778,
+      "sha256": "12bdf503169574c40bfb91edbf50b41b884a9d377e94d3244fbd078591012d20"
+    },
+    {
+      "file": "ranking-portraits.js",
+      "bytes": 1735,
+      "sha256": "8cd910e9e8c83b1df9664f308bead51e25238cada7a80b1b1b6c979bfa4cac19"
+    },
+    {
+      "file": "ranking-locales.js",
+      "bytes": 22287,
+      "sha256": "5f2de933823b2dd3f3d91a72129d2205ff97f6130be4600666ab512b7eb16830"
+    },
+    {
+      "file": "game.js",
+      "bytes": 144337,
+      "sha256": "29c1efff57df722cc04a876f92b866c218ebe1c4f39f7f026004b9945e01c951"
+    },
+    {
+      "file": "index.html",
+      "bytes": 54286,
+      "sha256": "c67dcd19bb416df4479bfc635e6b6431e5498e6339f8bb333eb0c59329f91944"
+    }
+  ],
+  "protectedChecks": [
+    {
+      "file": "assets/ranking/table-background.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/fonts/ranking-noto-serif-sc.ttf",
+      "unchanged": true
+    },
+    {
+      "file": "assets/fonts/ranking-noto-serif-sc.css",
+      "unchanged": true
+    }
+  ],
+  "limitations": [
+    "native browser unavailable, current visual not validated natively",
+    "Canvas references only, no Impeccable formal ship verdict"
+  ],
+  "published": false,
+  "synced": false,
+  "package": {
+    "files": 923,
+    "bytes": 169043545
+  },
+  "docLinksChecked": 88
+}

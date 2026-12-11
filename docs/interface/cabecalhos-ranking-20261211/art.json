@@ -1,0 +1,23 @@
+{
+  "tool": "built-in imagegen",
+  "sources": [
+    "frame-first-source.png",
+    "frame-final-source.png"
+  ],
+  "referenceAssets": [
+    "assets/ranking/table-background.webp",
+    "assets/instructions/background-v2.webp"
+  ],
+  "output": "assets/ranking/table-background-v2.webp",
+  "sourceSize": {
+    "width": 1670,
+    "height": 941
+  },
+  "size": {
+    "width": 1672,
+    "height": 941
+  },
+  "bytes": 285886,
+  "sha256": "b96f3dfc9fa33b57a745c75696a05005b19461beeeec290661383fa011c8c2e4",
+  "processing": "Resize to established canvas if required; WebP quality95. No blur, no text painted, old source preserved."
+}

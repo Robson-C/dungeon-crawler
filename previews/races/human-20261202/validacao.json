@@ -1,0 +1,57 @@
+{
+  "purpose": "Arte conceitual estática; não é captura do navegador nem validação de animações.",
+  "options": [
+    {
+      "file": "humano-atual.png",
+      "width": 160,
+      "height": 144,
+      "clearPixels": 16594,
+      "opaquePixels": 57,
+      "bounds": {
+        "left": 45,
+        "top": 15,
+        "width": 69,
+        "height": 117
+      }
+    },
+    {
+      "file": "humano-proposta-a.png",
+      "width": 1321,
+      "height": 1191,
+      "clearPixels": 1146094,
+      "opaquePixels": 491,
+      "bounds": {
+        "left": 318,
+        "top": 38,
+        "width": 615,
+        "height": 1121
+      }
+    },
+    {
+      "file": "humano-proposta-b.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1192721,
+      "opaquePixels": 513,
+      "bounds": {
+        "left": 336,
+        "top": 120,
+        "width": 587,
+        "height": 1013
+      }
+    },
+    {
+      "file": "humano-proposta-c.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1210463,
+      "opaquePixels": 391,
+      "bounds": {
+        "left": 370,
+        "top": 100,
+        "width": 534,
+        "height": 1048
+      }
+    }
+  ]
+}

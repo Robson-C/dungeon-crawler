@@ -1,0 +1,40 @@
+{
+  "mode": "built-in imagegen; crop/composite/lossless encode only",
+  "source": "catalog-textless-source.png",
+  "sourceSha256": "cf2371ead2d1de899edddd4e5fcb2e076ef5e3a4057032a4fd6a41ee1896d588",
+  "region": {
+    "left": 642,
+    "top": 0,
+    "width": 390,
+    "height": 88
+  },
+  "entries": [
+    {
+      "original": "assets/catalog/skills/items-background.png",
+      "target": "assets/catalog/skills/items-background-textless.webp",
+      "originalSha256": "c52638a88bfb8edf0fe14397084c52ffe55554a1614e523aa9da39a158933b2d",
+      "targetSha256": "f2d963b1895305d3319814bea9457a6b7a510891522c3dbd5cee837e1fc72be6",
+      "bytes": 1249644,
+      "changedInside": 34234,
+      "changedOutside": 0
+    },
+    {
+      "original": "assets/catalog/skills/background.png",
+      "target": "assets/catalog/skills/background-textless.webp",
+      "originalSha256": "82c5b21d51f80d895de024fc3332baa47980268fc25f00a1f94a7883edeaaab9",
+      "targetSha256": "b774eb3ed810d78017771add56905153130fcacbde37f04ccb061dc31633764b",
+      "bytes": 1475016,
+      "changedInside": 34234,
+      "changedOutside": 0
+    },
+    {
+      "original": "assets/catalog/enemies/background.png",
+      "target": "assets/catalog/enemies/background-textless.webp",
+      "originalSha256": "acb178077efc42217540130ad23aa448e007eea0dd22de2e8fd681186fac425e",
+      "targetSha256": "4a10dad9f34e688fb1acbab572be0d909d73c097c2363bbdecab859e037c8b33",
+      "bytes": 1688582,
+      "changedInside": 34234,
+      "changedOutside": 0
+    }
+  ]
+}

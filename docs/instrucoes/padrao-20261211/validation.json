@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "pages": 17,
+  "topics": 7,
+  "contentAndHandlersPreserved": true,
+  "readOnly": true,
+  "keyboardFocusAndReturn": true,
+  "proportionalPlaques": true,
+  "sharedArtworkAndClip": true,
+  "dimensions": [
+    {
+      "width": 375,
+      "height": 219.42857142857142,
+      "menuHeight": 219.42857142857142,
+      "backWidth": 69.52751196172248,
+      "backHeight": 12.8641211559061,
+      "pageButtonWidth": 51.58492822966507,
+      "pageButtonHeight": 9.544347954388456,
+      "moreContentHeight": 4.935189935064926
+    },
+    {
+      "width": 560,
+      "height": 325.14285714285717,
+      "menuHeight": 325.14285714285717,
+      "backWidth": 103.82775119617226,
+      "backHeight": 19.210420926153112,
+      "pageButtonWidth": 77.03349282296651,
+      "pageButtonHeight": 14.252892945220095,
+      "moreContentHeight": 5.875506493506521
+    },
+    {
+      "width": 700,
+      "height": 405.14285714285717,
+      "menuHeight": 405.14285714285717,
+      "backWidth": 129.7846889952153,
+      "backHeight": 24.01302615769139,
+      "pageButtonWidth": 96.29186602870814,
+      "pageButtonHeight": 17.81611618152512,
+      "moreContentHeight": 6.587097402597408
+    },
+    {
+      "width": 984,
+      "height": 567.4285714285714,
+      "menuHeight": 567.4285714285714,
+      "backWidth": 182.4401913875598,
+      "backHeight": 33.755453913097604,
+      "pageButtonWidth": 135.35885167464113,
+      "pageButtonHeight": 25.04436903231531,
+      "moreContentHeight": 8.030610389610445
+    },
+    {
+      "width": 1160,
+      "height": 668,
+      "menuHeight": 668,
+      "backWidth": 215.0717703349282,
+      "backHeight": 39.79301477560287,
+      "pageButtonWidth": 159.5693779904306,
+      "pageButtonHeight": 29.523849672241624,
+      "moreContentHeight": 8.92518181818184
+    }
+  ],
+  "protectedHashes": 56,
+  "nativeBrowser": false,
+  "limitation": "DOM and Canvas approximations; native CSS rendering pending known internal browser local-file block"
+}

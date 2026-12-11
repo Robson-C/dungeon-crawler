@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-10",
+  "browser": "Codex internal browser (iab), localhost:8784, 1280x720",
+  "storage": {
+    "passed": true,
+    "nativeIndexedDB": true,
+    "records": 5000,
+    "inserted": 5003,
+    "reload": true,
+    "indexes": [
+      "date",
+      "depth",
+      "score"
+    ],
+    "concurrentWrites": true,
+    "elapsedMs": 1674,
+    "jsonBytes": 3813392,
+    "limitation": "synthetic sparse snapshots; JSON byte size is not on-disk DB size"
+  },
+  "ui": {
+    "empty": true,
+    "fiveRows": true,
+    "pagination": true,
+    "selectedGoblinScholar": {
+      "equipment": 7,
+      "skills": 6
+    },
+    "fullSheet": true,
+    "escapeToTable": true,
+    "inertBehindSheet": true,
+    "languageSwitch": [
+      "pt-BR",
+      "en",
+      "es",
+      "ru",
+      "zh-CN",
+      "de",
+      "fr"
+    ],
+    "screenshotsInspected": [
+      "pt-BR",
+      "de",
+      "ru",
+      "zh-CN",
+      "fr"
+    ],
+    "geometry": {
+      "width": 984,
+      "tableClient": 201,
+      "tableScroll": 201,
+      "detailClient": 173,
+      "detailScroll": 173,
+      "overflowingStatRows": 0
+    },
+    "limitation": "native screenshots inspected in tool, not archived; only one browser/viewport, no native file:// test or native-speaker review"
+  },
+  "followup": {
+    "browserAvailable": false,
+    "reason": "Local browser access is unavailable for this chat",
+    "nativeEvidenceScope": "layout and native 5003-insertion test before final private-order metadata and atomic-import refinements",
+    "finalAdapterTest": "indexeddb-api.json; isolated fake-indexeddb 6.2.9, not native browser",
+    "visualChangesAfterNativeCheck": false
+  }
+}

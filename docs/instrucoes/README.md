@@ -1,3 +1,13 @@
+> **Cabeçalho vigente, 11/12/2026:** [Tipografia A aplicada](../interface/tipografia-cabecalhos-a-20261211/README.md), textoHTML/canvas decorativo emsete idiomas. Composição: [cabeçalho comum do Catálogo](../interface/cabecalhos-ranking-20261211/README.md): Voltar à esquerda e título central com ornamentos, sem placa grande. Corpo, paginação, sete temas/17 páginas e sete idiomas preservados. Testado localmente; aceite visual/CSS nativo pendentes. Placa grande da etapa anterior é histórica e não está ativa. Sem sync/commit/push.
+
+> **Vigente,11/12/2026:** [placa e navegação do Catálogo](placas-catalogo-20261211/README.md). Nova placa grande separada, textura sem blur e contador com setas/1/2 usando artes originais do Catálogo. Conteúdo/sete idiomas/layout interno preservados. Referência do pager confirmada; nova aplicação de título aguarda aceite visual. Resultados antigos são históricos nas partes substituídas. Sem sync/commit/push.
+
+> **Vigente,11/12/2026 — Principal local:** [layout e sete idiomas](idiomas-layout-20261211/README.md).17páginas respondem ao idioma selecionado; margens/nota/rodapé revistos. Funcionamento testado; revisãoCSS nativa/linguística pendente. A captura do usuário rejeitou a composição anterior; os resultados antigos abaixo não certificam esta revisão. Sem sync/commit/push.
+
+> **Vigente — Principal local,11/12/2026:** [altura e controles atuais](padrao-20261211/README.md). Mesma altura do menu/ranking; Voltar/Anterior/Próxima usam placa original do menu, sem deformação; contador sem placa. Sete temas/17páginas e textos preservados. Testes locais passaram, visualCSS nativo pendente. Os registros de origem/integração/proporção abaixo são históricos, não descrevem a cópia atual. Sem sync/commit/push.
+
+> **Tamanho vigente — Principal local, 10/12/2026:** Instruções usa o limite de largura do menu (1160 px, limitado pelo viewport/altura) e borda externa de 1 px; removida a ampliação exclusiva de main para 1600 px. [Contrato e validação](../ranking/margens-telas-20261210/README.md). Arte/proporção/textos/páginas preservados. Visual nativo pendente, sem publicação/sync.
+
 # Como jogar — tela própria, 05/12/2026
 
 **Concluída e ativa somente na Frente 2.** Escopo confirmado pelo usuário: substituir o diálogo de instruções com scroll por uma tela própria, no mesmo universo visual do menu/catálogo, explicando os fluxos da partida em linguagem simples. Base `76fee4473b5abc149f717949411ddacdc630b4d8` mais entregas locais. Sem integração, commit ou publicação.
@@ -26,7 +36,7 @@ Total: **17 páginas**. As descrições específicas de raças/classes/títulos 
 - `game.js`: removida a referência ao diálogo e trocada a chamada de abertura para `instructionsView.open()`. Nenhuma outra lógica de jogo foi modificada nesta tarefa.
 - `instructions-content.js`: rótulos e textos centralizados, IDs estáveis de tema/página; revisão de texto ou tradução não precisa alterar a lógica da tela.
 - `instructions.js`: renderização, paginação, foco e teclado; recebe somente dados de leitura das regras atuais. Não usa sorteio, não grava perfil, não modifica atributos nem inicia partida.
-- `instructions.css`: estilo restrito à tela, dimensionado pelo cenário 1672×941; a largura de main só muda quando a tela está visível. As demais telas/CSS não mudaram.
+- `instructions.css`: estilo restrito à tela, dimensionado pelo cenário 1672×941; o cenário mantém sua proporção, mas main agora segue o mesmo limite do menu. As demais telas/CSS não mudaram.
 - `assets/instructions/background.webp`: cenário completo novo, aproximadamente 197 KiB. Fontes/recibo de arte em [arte.json](arte.json) e `background-source.png`; nenhuma faixa de fundo recortada foi colada atrás dos textos.
 
 XP por nível, faixa de XP, chance de drop/habilidade, raridades/quantidades de extras, exemplos de nível dos itens, venda, pontos e faixas de título leem os mesmos dados do jogo. A cópia narrativa e os exemplos restantes continuam centralizados para manutenção; isto não implementa um seletor de idioma global.

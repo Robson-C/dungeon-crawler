@@ -1,0 +1,148 @@
+{
+  "result": "passed",
+  "actualCrop": {
+    "rgbaExact": true,
+    "size": [
+      160,
+      144
+    ]
+  },
+  "generatedSources": [
+    {
+      "id": "A",
+      "file": "proposta-a.png",
+      "dimensions": [
+        1322,
+        1190
+      ],
+      "clear": 1211280,
+      "solid": 340838,
+      "sha256": "0b2d896f449cb68a9a45beb74db16ec9f4e590e4df6a7158c3859a548a4be9e1",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "B",
+      "file": "proposta-b.png",
+      "dimensions": [
+        1322,
+        1190
+      ],
+      "clear": 1064894,
+      "solid": 370806,
+      "sha256": "df2d0611b6a1b5eaaa037a161bdc9fe0a034eb914b491e7062f7d27a8a46097f",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "C",
+      "file": "proposta-c.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1143716,
+      "solid": 409770,
+      "sha256": "4514123dbdf8f358b509c411f211f1bc08ec478e19a12934adb2941c863f18f0",
+      "identicalToGenerated": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "sha256": "6ac820f8cbaec3350ca4056f5fa6ddb50a58474cddfac64b6980cf910358ec70"
+    },
+    {
+      "file": "gameplay-art.js",
+      "sha256": "4ee2b4730580f035dac1ba96dbee42e95ffa0463d5ebc6eb6d38a736b29e3efe"
+    },
+    {
+      "file": "style.css",
+      "sha256": "3a16f3b533d969f55b75912bcd242e4e810d7b697fd63b482b6a1bc2de2624df"
+    },
+    {
+      "file": "items.js",
+      "sha256": "92dc3b76d43dc89bb1cdb0d250d4edb3549eed1a57a509267b2735e8ef08e03c"
+    },
+    {
+      "file": "inventory.js",
+      "sha256": "91b0cce4dc338c7af3fe620808c3295da33e28bc49948e6adc8be2fc0a283550"
+    },
+    {
+      "file": "abilities.js",
+      "sha256": "88b11d5e8189f26fe293dbd0b32f4970ae06b926ea045fc15f149810ecd2486e"
+    },
+    {
+      "file": "assets/characters/human-alchemist.webp",
+      "sha256": "f843700a77034ad31254594b7b89b7a8702b1032cfc0f9b9f3f25c62bc0cf388"
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "sha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca"
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "sha256": "ece0173ced9b95ac5da3be488aaa2463c2a52675f2aa6708b017545e27cf02d8"
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "sha256": "69e67d3d47610f1961cc3c831cf370140bc109f115d01d3ffd86ad3f22bfac85"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/alquimista-atual.png",
+      "sha256": "97e731ed6aa4c43dbfcab06ef4408826bd80f536aa02d86d1cc143453df0fc9d"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/alquimista-proposta-a.png",
+      "sha256": "a2bac229add01cbe738ea857ac9a337a9154fc15b4bc79b3ee2a9b491a451cfd"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/alquimista-proposta-b.png",
+      "sha256": "bed817fefb0b8cce91b5d2931cee89e7d356bfb99ace3e9d4e006753afcb1fff"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/alquimista-proposta-c.png",
+      "sha256": "c4cc0d5828e72fe6a393849668c9c6ae2b4584a9eaa7a2dc95dadb888c5300f4"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/comparacao-alquimista.png",
+      "sha256": "dbd9624433ff91917b5fd778834653f0f05eaa780bb48b2902228f5ad279b5b6"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/generated-results.json",
+      "sha256": "419b131d3577435be6d83efe694fe57221260d052dce131ab4a06b449b193058"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/montar-comparacao.cjs",
+      "sha256": "d580fb9fe27b6ca119a266fe7aa7ec8a84428eef2790e3c33353c2b707534a1f"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/prompts.json",
+      "sha256": "48eaca6a0e9f95086c4be84931fad216e94372b18d5369bb90dda934bc9e0ad7"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/README.md",
+      "sha256": "5a0a666611f4374055d459f52732155c0e06f93b1ecc78660f3bc103162976d0"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/validacao.json",
+      "sha256": "eeed860b1d94ee845ffc3e3ead666eb5beb7ca8fd6a11cfa0a38bb85e2a88966"
+    },
+    {
+      "file": "previews/classes/alchemist-20261202/verificacao.json",
+      "sha256": "87d19bb7c61b1576e643bc194d2285c753c2df973a7474610367db7fea8c1f59"
+    }
+  ],
+  "comparison": {
+    "size": [
+      1600,
+      830
+    ],
+    "visuallyInspected": true,
+    "displayHeights": [
+      380,
+      112
+    ]
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "limitation": "Conceito estático; não é screenshot nem validação de animação."
+}

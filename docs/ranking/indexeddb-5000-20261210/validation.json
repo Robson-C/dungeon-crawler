@@ -1,0 +1,69 @@
+{
+  "task": "P-RANKING-INDEXEDDB-5000-20261210",
+  "date": "2026-12-10",
+  "copy": "Principal local",
+  "head": "b91ced1ccb8b91a9c49136fd76e0792cf6e4bd12",
+  "tests": [
+    {
+      "script": "validation/ranking.cjs",
+      "coverage": "modelo:5002inserções/5000retidos, gravação assíncrona, cópias, duplicação, modo teste, ordens/páginas, quota/recusa e importação atômica",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/ranking-indexeddb.cjs",
+      "coverage": "adaptador real com fake-indexeddb6.2.9:5003/5000, empates após reabrir, serial privado, rollback e concorrência, ausência/bloqueio/timeout/fechamento",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/ranking-integracao.cjs",
+      "coverage": "morte real e100combinações, slots7/6, registro único, tabela/voltar e exclusão de testes",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/ranking-idiomas.cjs",
+      "coverage": "7idiomas×3ordens,11stats/7itens/6skills, ficha/páginas/ícones e snapshots imutáveis",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/idioma-externo-integracao.cjs",
+      "coverage": "run viva, perfil/equipamentos preservados, tradução aberta/seleção/ordem",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/menu-idiomas.cjs",
+      "coverage": "menu,idioma salvo, falhas e navegação existentes",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/character-loading.cjs",
+      "coverage": "100combinações, prioridade, fila30s/cache/cancelamento/erros",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "script": "validation/ranking-tabela-visual.cjs",
+      "coverage": "548glifos, fonte embutida e140medidas tipográficas",
+      "exitCode": 0,
+      "passed": true
+    }
+  ],
+  "nativeEvidence": "native-browser.json",
+  "finalAdapterEvidence": "indexeddb-api.json",
+  "limitations": [
+    "Repetição nativa dos dois refinamentos finais bloqueada por indisponibilidade do CUA interno",
+    "Sem teste nativo file://, outros motores ou revisão linguística por falantes nativos",
+    "Sem sync/commit/push"
+  ],
+  "standaloneTestDependency": {
+    "package": "fake-indexeddb",
+    "version": "6.2.9",
+    "location": "private Git evidence/test-runtime/package",
+    "productionDependency": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "result": "passed",
+  "tool": "image_gen built-in; composition only in Node/Canvas",
+  "variants": [
+    {
+      "id": "A",
+      "file": "goblin-a-cobicoso.png",
+      "sha256": "7d80d272d8a57bf8b82fd0e357622c29e07fca056ff86ebf8cd648e0b021d110",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 165,
+        "top": 64,
+        "width": 755,
+        "height": 1198
+      },
+      "transparentPixels": 1033715,
+      "solidPixels": 510412,
+      "exactOriginalCopy": true
+    },
+    {
+      "id": "B",
+      "file": "goblin-b-possessivo.png",
+      "sha256": "c65c87bfb09489f39d536dee83c7422b73650af23caddcb4e0ae099241855183",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 157,
+        "top": 28,
+        "width": 827,
+        "height": 1256
+      },
+      "transparentPixels": 907893,
+      "solidPixels": 632607,
+      "exactOriginalCopy": true
+    },
+    {
+      "id": "C",
+      "file": "goblin-c-ostentador.png",
+      "sha256": "5b28dcbe8aefbe228de1a643785897b10f6108aea2a543bca41a1f8488be6c7d",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 181,
+        "top": 45,
+        "width": 752,
+        "height": 1233
+      },
+      "transparentPixels": 974875,
+      "solidPixels": 557160,
+      "exactOriginalCopy": true
+    }
+  ],
+  "board": [
+    1440,
+    830
+  ],
+  "smallHeight": 112,
+  "scope": "Stationary proposals only; no animation or game integration",
+  "limitations": "Visual preference is decided by user. No native browser or gameplay test."
+}

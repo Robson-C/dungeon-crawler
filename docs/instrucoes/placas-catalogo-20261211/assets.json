@@ -1,0 +1,38 @@
+{
+  "builtInImagegen": true,
+  "original": {
+    "file": "assets/instructions/background.webp",
+    "sha256": "7b9c852b0db9ebadd5e1307f98a63f8c2a637fbc79a18b350b5526092e1019eb"
+  },
+  "background": {
+    "file": "assets/instructions/background-v2.webp",
+    "bytes": 1130488,
+    "sha256": "7cf3addda24c76d497f31bfa39ffc91c3a70ec83a73e094f218c514530f952d6",
+    "region": {
+      "left": 510,
+      "top": 0,
+      "width": 910,
+      "height": 180
+    },
+    "changedInside": 163784,
+    "changedOutside": 0
+  },
+  "title": {
+    "file": "assets/instructions/title-basalt-v2.webp",
+    "bytes": 984400,
+    "sha256": "a392207f1991ef175cb94822beb9c9429658cc5d6f0b1b610aad1fbdb4725697",
+    "bounds": {
+      "left": 11,
+      "top": 180,
+      "width": 2147,
+      "height": 350
+    },
+    "ratio": 6.134285714285714,
+    "alpha": true
+  },
+  "sourceFiles": [
+    "background-edit-source.png",
+    "title-source.png"
+  ],
+  "processing": "Crop/composite/lossless encode only. Original and all pixels outside the header region preserved."
+}

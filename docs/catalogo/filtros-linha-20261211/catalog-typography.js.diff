@@ -1,0 +1,41 @@
+--- before/catalog-typography.js
+
++++ catalog-typography.js
+
+@@ -34,12 +34,33 @@
+
+     }
+     node.style.fontSize=`calc(${Math.max(min,size)} * var(--cu))`;
+   }
++  function fitFilters(id,referenceWidth,gap,padding,normal){
++    const buttons=Array.from(doc.getElementById(id).children);
++    const weights=buttons.map((_,i)=>id==='catalog-item-filters'&&i===3?1.26:1);
++    // flex:1 has a zero content basis; padding is deducted BEFORE free space
++    // is divided by the grow factors. This fallback also covers hidden panels.
++    const free=referenceWidth-gap*(buttons.length-1)-2*padding*buttons.length;
++    const total=weights.reduce((a,b)=>a+b,0);
++    const win=doc.defaultView,scale=doc.getElementById('game-catalog').getBoundingClientRect().width/1672;
++    buttons.forEach((button,i)=>{
++      let width=free*weights[i]/total;
++      if(win?.getComputedStyle&&scale>0){
++        const rect=button.getBoundingClientRect(),style=win.getComputedStyle(button);
++        if(rect.width>0)width=(rect.width-['paddingLeft','paddingRight','borderLeftWidth','borderRightWidth'].reduce((n,k)=>n+(parseFloat(style[k])||0),0))/scale;
++      }
++      // Keep a small safety margin inside the painted face, in addition to CSS padding.
++      width=Math.max(1,width-4);
++      let size=Math.min(normal,Math.max(1,Math.floor(normal*width/Math.max(1,measure(button.textContent,normal)))));
++      while(size>1&&measure(button.textContent,size)>width)size--;
++      button.style.fontSize=`calc(${size} * var(--cu))`;
++    });
++  }
+   function refresh(){
+     const el=id=>doc.getElementById(id);
+     for(const [id,w]of [['catalog-back',242],['catalog-tab-items',294],['catalog-tab-enemies',314],['catalog-tab-skills',293]])
+       fit(el(id),w,48,id==='catalog-back'?25:44,id==='catalog-back'?20:30,600,1);
+-    for(const button of el('catalog-item-filters').children)fit(button,button.textContent===el('catalog-item-filters').children[3].textContent?130:100,40,23,18,600,1);
+-    for(const button of el('catalog-skill-filters').children)fit(button,164,36,27,19,600,1);
++    fitFilters('catalog-item-filters',1672*.513,8,10,23);
++    fitFilters('catalog-skill-filters',1672*.489,18,12,27);
+     for(const button of el('catalog-enemy-list').children)fit(button.children[1],135,66,25,20,600,1.05);
+     fit(el('catalog-item-name'),480,48,Math.max(28,Math.min(40,Math.floor(720/Math.max(1,el('catalog-item-name').textContent.length)))),26,600,1.05);
+     fit(el('catalog-item-category'),130,30,24,18,600,1);

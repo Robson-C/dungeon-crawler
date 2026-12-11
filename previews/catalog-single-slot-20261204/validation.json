@@ -1,0 +1,35 @@
+{
+  "previewOnly": true,
+  "geometry": {
+    "width": 322,
+    "height": 350,
+    "image": {
+      "x": 19,
+      "y": 19,
+      "width": 284,
+      "height": 267,
+      "corner": 8
+    },
+    "footer": {
+      "x": 19,
+      "y": 286,
+      "width": 284,
+      "height": 45
+    },
+    "text": {
+      "x": 40,
+      "y": 293,
+      "width": 242,
+      "height": 30,
+      "font": 26
+    }
+  },
+  "locale": "pt-BR",
+  "name": "Sopro de Fogo",
+  "textWidth": 173.60000610351562,
+  "safeWidth": 242,
+  "imagePixelsBelowFooter": 0,
+  "footerOpaque": true,
+  "frameHasNoText": true,
+  "visibleCropPercent": 5.98591549295775
+}

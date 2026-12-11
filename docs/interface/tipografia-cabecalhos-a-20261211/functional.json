@@ -1,0 +1,310 @@
+{
+  "passed": true,
+  "titles": 21,
+  "locales": 7,
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "id": "game-catalog-title",
+      "text": "Catálogo",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 500,
+        "minY": 3,
+        "maxX": 1174,
+        "maxY": 191,
+        "count": 47114
+      },
+      "sha256": "2874cd9e36f8cb63b93c1331ba6a3954f49aa0a14e61d511de295865105a0553"
+    },
+    {
+      "locale": "pt-BR",
+      "id": "ranking-title",
+      "text": "Ranking",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 499,
+        "minY": 3,
+        "maxX": 1176,
+        "maxY": 191,
+        "count": 49445
+      },
+      "sha256": "a183a599404d6bde96020434a3659d7634f2a4507b784f3af0e0d89d7fffec0a"
+    },
+    {
+      "locale": "pt-BR",
+      "id": "help-title",
+      "text": "Como jogar",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 392,
+        "minY": 7,
+        "maxX": 1282,
+        "maxY": 188,
+        "count": 56680
+      },
+      "sha256": "ba68b336974b66f6f8768bf1c1997b10aad07416d45bee14f1e380421fb4f0ec"
+    },
+    {
+      "locale": "en",
+      "id": "game-catalog-title",
+      "text": "Catalog",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 543,
+        "minY": 3,
+        "maxX": 1132,
+        "maxY": 191,
+        "count": 40833
+      },
+      "sha256": "d4c6bfb9b9834126c58d691df084770101bcb037912719a0390af92ab12df472"
+    },
+    {
+      "locale": "en",
+      "id": "ranking-title",
+      "text": "Rankings",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 469,
+        "minY": 3,
+        "maxX": 1207,
+        "maxY": 191,
+        "count": 53479
+      },
+      "sha256": "15493ec94e98ef8eed71bcf32d584c9e58625fcabca89b143cba9f254d1eab96"
+    },
+    {
+      "locale": "en",
+      "id": "help-title",
+      "text": "How to play",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 369,
+        "minY": 4,
+        "maxX": 1305,
+        "maxY": 191,
+        "count": 57071
+      },
+      "sha256": "69d4679c01404da164a99d96b3b9b8a18ffc5ee32e58f20eda425c724ef798ef"
+    },
+    {
+      "locale": "es",
+      "id": "game-catalog-title",
+      "text": "Catálogo",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 500,
+        "minY": 3,
+        "maxX": 1174,
+        "maxY": 191,
+        "count": 47114
+      },
+      "sha256": "2874cd9e36f8cb63b93c1331ba6a3954f49aa0a14e61d511de295865105a0553"
+    },
+    {
+      "locale": "es",
+      "id": "ranking-title",
+      "text": "Clasificación",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 355,
+        "minY": 28,
+        "maxX": 1320,
+        "maxY": 167,
+        "count": 64709
+      },
+      "sha256": "d554201bb387617d22926f4f883abfff19117701dc761323f45307f4cf64e046"
+    },
+    {
+      "locale": "es",
+      "id": "help-title",
+      "text": "Cómo jugar",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 387,
+        "minY": 7,
+        "maxX": 1287,
+        "maxY": 188,
+        "count": 58637
+      },
+      "sha256": "8a87ae361134290ff1ad2334ae5e064b84f6550a9d26e77527ceadfecb9337bf"
+    },
+    {
+      "locale": "ru",
+      "id": "game-catalog-title",
+      "text": "Каталог",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 519,
+        "minY": 31,
+        "maxX": 1156,
+        "maxY": 163,
+        "count": 39779
+      },
+      "sha256": "e9cf11a75577d549717b9df0d07b251f658afcb261f0a816c5c95e7528742184"
+    },
+    {
+      "locale": "ru",
+      "id": "ranking-title",
+      "text": "Рейтинг",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 507,
+        "minY": 32,
+        "maxX": 1168,
+        "maxY": 163,
+        "count": 44070
+      },
+      "sha256": "9f250d00418dfcefa6198b2ccfc1a16c26324d46e557d5cb83e5db2d958ea095"
+    },
+    {
+      "locale": "ru",
+      "id": "help-title",
+      "text": "Как играть",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 396,
+        "minY": 10,
+        "maxX": 1279,
+        "maxY": 185,
+        "count": 55263
+      },
+      "sha256": "9b3d8d748030f301be163207551742bc2141c57e0490c5f5e5346c5b88e350da"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "game-catalog-title",
+      "text": "图鉴",
+      "fontSize": "86",
+      "bounds": {
+        "minX": 673,
+        "minY": 12,
+        "maxX": 1002,
+        "maxY": 183,
+        "count": 37097
+      },
+      "sha256": "3f92011b21284cc2656bf5cf65b952a11e28cd2b96450865d77a899c5dd87be3"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "ranking-title",
+      "text": "排行榜",
+      "fontSize": "86",
+      "bounds": {
+        "minX": 580,
+        "minY": 12,
+        "maxX": 1096,
+        "maxY": 184,
+        "count": 48811
+      },
+      "sha256": "14cffa44c65e614a980a92bc041857c5c02a3f213df8f49303a1bf0541f37e1a"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "help-title",
+      "text": "游戏指南",
+      "fontSize": "86",
+      "bounds": {
+        "minX": 496,
+        "minY": 12,
+        "maxX": 1179,
+        "maxY": 183,
+        "count": 70733
+      },
+      "sha256": "090bfb84c841493dd0b31fccbc8d6340629607d875923b598591a86b63243134"
+    },
+    {
+      "locale": "de",
+      "id": "game-catalog-title",
+      "text": "Katalog",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 534,
+        "minY": 3,
+        "maxX": 1141,
+        "maxY": 191,
+        "count": 44506
+      },
+      "sha256": "6d7e416e852031e0a67766861e572a816bc9e14e9ab6c1ff0533d414963f4e7d"
+    },
+    {
+      "locale": "de",
+      "id": "ranking-title",
+      "text": "Rangliste",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 471,
+        "minY": 3,
+        "maxX": 1204,
+        "maxY": 191,
+        "count": 52954
+      },
+      "sha256": "b7f4ab80b88d88fc65a4ad500a9f702edcb5fd9e69a6808b334c46238ca890e7"
+    },
+    {
+      "locale": "de",
+      "id": "help-title",
+      "text": "Spielanleitung",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 284,
+        "minY": 3,
+        "maxX": 1391,
+        "maxY": 191,
+        "count": 79596
+      },
+      "sha256": "19ba78fe50bc63fc63fe769131782c473d53bff6482b196e9fe6796ace89208e"
+    },
+    {
+      "locale": "fr",
+      "id": "game-catalog-title",
+      "text": "Catalogue",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 457,
+        "minY": 3,
+        "maxX": 1218,
+        "maxY": 191,
+        "count": 51712
+      },
+      "sha256": "11275aea1c083990d0c54a06e3d1a329298e26c32469238420f588960f5ba41d"
+    },
+    {
+      "locale": "fr",
+      "id": "ranking-title",
+      "text": "Classement",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 407,
+        "minY": 28,
+        "maxX": 1268,
+        "maxY": 167,
+        "count": 54430
+      },
+      "sha256": "b43c7a99d38eb29d6111c90cf5795a6b29453afed56cd4807c3e981ef766becb"
+    },
+    {
+      "locale": "fr",
+      "id": "help-title",
+      "text": "Comment jouer",
+      "fontSize": "90",
+      "bounds": {
+        "minX": 240,
+        "minY": 7,
+        "maxX": 1435,
+        "maxY": 188,
+        "count": 72736
+      },
+      "sha256": "2c2fc98e5b4f356557a1acd5d2dba06885a4a112c04e5192c0241927040be34c"
+    }
+  ],
+  "dynamicLanguage": true,
+  "canvasRecoveryAfterLiveTextReset": true,
+  "unchangedTextNotRepainted": true,
+  "canvasFailureFallback": true,
+  "protectedFiles": 54,
+  "backupFiles": 18,
+  "catalogOnlyAssetPathsChanged": true,
+  "returnButtonsUnchanged": true,
+  "nativeBrowser": false
+}

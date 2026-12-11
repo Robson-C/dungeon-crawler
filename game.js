@@ -19,6 +19,8 @@ const resourcesPerAttribute = 10;
 const enemyDropChance = 0.5;
 const dropAnimation = { flight: 420, bounce: 180, deathFade: 180 };
 const titleProgress = createTitleProgress();
+const personalRanking = createPersonalRanking({initialSamples:createRankingDevelopmentSamples()});
+const rankingView = createRankingView(personalRanking);
 const baseCharacterStats = Object.freeze({
   armor: 10, strength: 10, stamina: 10, willpower: 10, power: 10,
   fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0
@@ -612,6 +614,7 @@ const levelUpPoints = document.getElementById("level-up-points");
 const play = document.getElementById("play");
 const canvas = document.getElementById("room");
 const ctx = canvas.getContext("2d");
+characterResolution.enableLazyLoading();
 const gameplayArt = createGameplayArt();
 const dropImages = new Map();
 const zoom = 1.5;
@@ -2760,8 +2763,37 @@ function showCharacterSheet() {
   drawInventoryFigure();
 }
 
+function snapshotRankingRun(result) {
+  const title=activeTitle(player.titleId);
+  const fields=Object.keys(rankingStatLabels);
+  const stats=Object.fromEntries(fields.map(key=>[key,Math.floor(resistanceKeys.includes(key)?effectiveResistance(player,key):player[key]||0)]));
+  const equipment=Object.keys(rankingSlotLabels).flatMap(slot=>{
+    const item=inventoryView.getEquipped(slot);if(!item)return [];
+    const rules=itemDropRulesByCategory[item.category],details=[];
+    const rangeText=range=>`${Math.floor(range.min)}–${Math.floor(range.max)}`;
+    if(item.damage)details.push(`Dano ${rangeText(item.damage)}`);
+    for(const extra of [...(item.baseStat?[item.baseStat]:[]),...(item.extras||[])]){
+      const definition=rules?.extraStats.find(stat=>stat.stat===extra.stat)||(rules?.baseStat?.stat===extra.stat?rules.baseStat:null);
+      const label=definition?.label||rankingStatLabels[extra.stat]||extra.stat;
+      details.push(extra.damage?`${label} ${rangeText(extra.damage)}`:`${label} ${extra.value>=0?"+":""}${Math.floor(extra.value)}`);
+    }
+    const granted=abilityCatalog.find(skill=>skill.id===item.grantedAbility);
+    if(granted)details.push(`Habilidade: ${granted.name}`);
+    return [{slot,name:item.name,level:item.level??1,rarity:itemRarityRules.find(r=>r.id===(item.rarity||"normal"))?.name||"Normal",details}];
+  });
+  const equipped=abilities.inspect();
+  return {id:runStats.rankingId,endedAt:new Date().toISOString(),race:{id:player.race,name:raceDefinitions[player.race].name},
+    characterClass:{id:player.characterClass,name:classDefinitions[player.characterClass].name},
+    title:title?{id:title.id,name:title.name}:null,level:player.level,seed:runSeed,rules:"score-100-10-1/balance-20261206",
+    testMode:player.skillTestMode===true,score:result,stats,equipment,
+    skills:equipped.slots.map(id=>{const skill=abilityCatalog.find(skill=>skill.id===id);return skill?{id:skill.id,name:skill.name,fixed:equipped.fixedSlots.includes(id)}:null;})};
+}
+
 function finishRun() {
+  characterLoading.stop();
   const result = runStats.result ??= Object.freeze(calculateRunScore());
+  runStats.rankingResult ??= personalRanking.record(snapshotRankingRun(result));
+  rankingView.showResult(runStats.rankingResult,runStats.rankingId);
   runStats.titleReward ??= titleProgress.completeRun(result);
   titleView.showReward(runStats.titleReward);
   player.finished = true;
@@ -2881,7 +2913,43 @@ function enterFloor(number) {
   drawMinimap();
 }
 
-function startRun() {
+const loadingScreen=document.getElementById("character-loading");
+const loadingActions=document.getElementById("character-loading-actions");
+const loadingError=document.getElementById("character-loading-error");
+let loadingRequest=0, loadingPending=false, loadingFlameTimer;
+let startRunPending=Promise.resolve();
+function startRun(){
+  if(loadingPending)return startRunPending;
+  loadingPending=true;
+  const request=++loadingRequest;
+  stopGameClock();characterLoading.stop();
+  const selection=characterSelection();
+  const appearance=characterAppearance(selection.race.value,selection.characterClass.value);
+  const id=`${appearance.race}-${appearance.characterClass}`;
+  characterCreate.hidden=true;menu.hidden=true;game.hidden=true;
+  loadingScreen.hidden=false;loadingActions.hidden=true;loadingError.hidden=true;
+  document.getElementById("loading-flame").hidden=true;
+  document.getElementById("character-loading-title").focus();
+  loadingFlameTimer=setTimeout(()=>{document.getElementById("loading-flame").hidden=false;},5000);
+  startRunPending=Promise.all([personalRanking.ready,characterLoading.prepare(id),gameplayArt.prepareScene()]).then(()=>{
+    if(request!==loadingRequest)return;
+    clearTimeout(loadingFlameTimer);loadingScreen.hidden=true;loadingPending=false;
+    beginPreparedRun();characterLoading.start();
+  }).catch(()=>{
+    if(request!==loadingRequest)return;
+    clearTimeout(loadingFlameTimer);loadingPending=false;characterLoading.stop();
+    loadingError.hidden=false;loadingActions.hidden=false;
+    document.getElementById("character-loading-retry").focus();
+  });
+  return startRunPending;
+}
+document.getElementById("character-loading-retry").addEventListener("click",startRun);
+document.getElementById("character-loading-back").addEventListener("click",()=>{
+  loadingRequest++;loadingPending=false;clearTimeout(loadingFlameTimer);characterLoading.stop();
+  loadingScreen.hidden=true;characterCreate.hidden=false;
+  document.getElementById("character-title").focus();
+});
+function beginPreparedRun() {
   stopGameClock();
   titleView.hideTooltip();
   levelUpPending = 0;
@@ -2890,6 +2958,8 @@ function startRun() {
   runStats.enemyPoints = 0;
   runStats.result = null;
   runStats.titleReward = null;
+  runStats.rankingResult = null;
+  runStats.rankingId = newRankingRunId();
   resetLevelUpChoice();
   if (levelUpDialog.open) levelUpDialog.close();
   abilities.reset();
@@ -2928,6 +2998,8 @@ function startRun() {
 }
 
 function showMenu() {
+  loadingRequest++;loadingPending=false;clearTimeout(loadingFlameTimer);
+  loadingScreen.hidden=true;characterLoading.stop();
   stopGameClock();
   titleView.hideTooltip();
   abilities.cancel();

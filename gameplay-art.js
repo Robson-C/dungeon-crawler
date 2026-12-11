@@ -358,6 +358,30 @@ function createGameplayArt() {
   directionalSlasher.src = "assets/player-directional-slash.webp";
   props.src = "assets/gameplay-props.png";
 
+  const sceneWaiters=new WeakMap();
+  function prepareScene() {
+    const sceneImages=[wallTorch,actors,runner,verticalRunner,diagonalRunner,slasher,directionalSlasher,props,
+      ...terrainThemes.map(theme=>theme.image),...itemSprites.values()];
+    for(const [type,definition] of Object.entries(enemyArtData)){
+      if(!enemySheets.has(type)){const image=new Image();image.src=definition.image;enemySheets.set(type,image);}
+      sceneImages.push(enemySheets.get(type));
+    }
+    return Promise.all(sceneImages.map(image=>{
+      if(sceneWaiters.has(image))return sceneWaiters.get(image);
+      const pending=new Promise((resolve,reject)=>{
+      if(ready(image)){resolve();return;}
+      let timer;
+      const cleanup=()=>{clearTimeout(timer);image.onload=null;image.onerror=null;};
+      image.onload=()=>{cleanup();resolve();};
+      image.onerror=()=>{cleanup();reject(Error("Não foi possível carregar a masmorra."));};
+      timer=setTimeout(()=>{cleanup();reject(Error("O carregamento demorou demais."));},20000);
+      // A previous error must be retryable without recreating the game.
+      if(image.complete && !image.naturalWidth)image.src=image.src;
+      }).finally(()=>sceneWaiters.delete(image));
+      sceneWaiters.set(image,pending);return pending;
+    }));
+  }
+
   function itemSprite(item) {
     if (!item) return null;
     const path = item.weaponSprite || gameItems.shortSword.weaponSprite;
@@ -1601,5 +1625,5 @@ function createGameplayArt() {
   }
 
   return { appearance, room, invalidateTerrain, actor, weapon, run, directional, slash, guardian, adventurer,
-    character, characterView, prepareCharacter, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
+    character, characterView, prepareCharacter, prepareScene, equippedWeapon, enemy, enemyView, enemyPose, enemyIdleBob };
 }

@@ -1,0 +1,18 @@
+{
+  "result": "passed",
+  "samples": 4,
+  "currentExactRGBA": true,
+  "activeFilesUnchanged": [
+    "game.js",
+    "gameplay-art.js",
+    "style.css",
+    "assets/human-guardian-cartoon.webp",
+    "assets/human-guardian-body.webp",
+    "assets/human-guardian-body-slash.webp",
+    "assets/characters/explorer/human-adventurer.webp"
+  ],
+  "trueAlpha": true,
+  "visualInspection": "Prancha inspecionada; três trajes distintos, rosto visível e mãos vazias.",
+  "testAdjustment": "A primeira verificação exigia pixels exatamente 255 no recorte legado, que possui alpha máximo 254. Corrigido o critério para alpha real com figura visível >128, sem alterar pixels.",
+  "limitations": "Conceitos parados, sem aplicação no jogo."
+}

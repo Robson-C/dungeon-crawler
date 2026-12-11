@@ -1,0 +1,58 @@
+{
+  "state": "applied_main_local_not_published",
+  "protectedHashesUnchanged": {
+    "style.css": "ae3aa4048c6fd83964b6af04633d14f1a0bdbc499133b05438924461228a74c7",
+    "assets/chaos-crawl-menu.png": "49b1f2b89393fca19c759d362ab22246cee972545ab10708bd9b74459618e45e",
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "ranking-view.js": "28997bb54ddd680b495cd52bff74d96753e0dee37a5d8e75fc609c624366260c",
+    "index.html": "387400330a12d526ba372cb4706feec3001d413cedf3f092112201dcd32f25a0",
+    "instructions.css": "bdcc69b35b63e1260c486caa7ce42f5baf4ba21c5a3e4bb1513fd7c2b68ee06c"
+  },
+  "assets": [
+    {
+      "file": "assets/menu/catalog.png",
+      "width": 454,
+      "height": 84,
+      "bytes": 77933,
+      "sha256": "6afaba8fb0414dc00800717e514d9bd1d758efed7f7a80336aacd1d3c96ff24f"
+    },
+    {
+      "file": "assets/menu/ranking.png",
+      "width": 454,
+      "height": 84,
+      "bytes": 75805,
+      "sha256": "7e2d43753a3fdbbc49d3255fc0e895a72589a2e7315871919a940943d1d60047"
+    }
+  ],
+  "referenceBounds": {
+    "left": 599,
+    "top": 514,
+    "width": 454,
+    "height": 84
+  },
+  "catalogBounds": {
+    "left": 599,
+    "top": 625,
+    "width": 454,
+    "height": 84
+  },
+  "rankingBounds": {
+    "left": 599,
+    "top": 736,
+    "width": 454,
+    "height": 84
+  },
+  "imageTool": "built-in image_gen",
+  "normalization": "alpha crop and resize only; original menu not edited",
+  "rankingIntegration": {
+    "passed": true,
+    "originCombinationsEnded": 100,
+    "menuAndExportImport": true
+  },
+  "visualReview": "Inspected source composition and reference assets at final dimensions; not native browser rendering",
+  "nativeBrowser": false,
+  "nativeError": "Local browser access is unavailable for this chat",
+  "diffCheck": true,
+  "published": false
+}

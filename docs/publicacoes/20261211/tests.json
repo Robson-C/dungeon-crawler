@@ -1,0 +1,98 @@
+[
+  {
+    "test": "menu-idiomas",
+    "exit": 0,
+    "seconds": 0.25,
+    "log": "menu-idiomas.log"
+  },
+  {
+    "test": "character-loading",
+    "exit": 0,
+    "seconds": 2.17,
+    "log": "character-loading.log"
+  },
+  {
+    "test": "ranking",
+    "exit": 0,
+    "seconds": 1.12,
+    "log": "ranking.log"
+  },
+  {
+    "test": "ranking-indexeddb",
+    "exit": 0,
+    "seconds": 2.48,
+    "log": "ranking-indexeddb.log"
+  },
+  {
+    "test": "ranking-samples",
+    "exit": 0,
+    "seconds": 0.23,
+    "log": "ranking-samples.log"
+  },
+  {
+    "test": "ranking-samples-entry",
+    "exit": 0,
+    "seconds": 1.84,
+    "log": "ranking-samples-entry.log"
+  },
+  {
+    "test": "ranking-idiomas",
+    "exit": 0,
+    "seconds": 0.58,
+    "log": "ranking-idiomas.log"
+  },
+  {
+    "test": "ranking-rolagem",
+    "exit": 0,
+    "seconds": 1.27,
+    "log": "ranking-rolagem.log"
+  },
+  {
+    "test": "ranking-tooltips",
+    "exit": 0,
+    "seconds": 0.34,
+    "log": "ranking-tooltips.log"
+  },
+  {
+    "test": "ranking-integracao",
+    "exit": 0,
+    "seconds": 3.36,
+    "log": "ranking-integracao.log"
+  },
+  {
+    "test": "idioma-externo-integracao",
+    "exit": 0,
+    "seconds": 1.47,
+    "log": "idioma-externo-integracao.log"
+  },
+  {
+    "test": "tooltip-apresentacao-compartilhada",
+    "exit": 0,
+    "seconds": 0.88,
+    "log": "tooltip-apresentacao-compartilhada.log"
+  },
+  {
+    "test": "instrucoes-idiomas",
+    "exit": 0,
+    "seconds": 1.25,
+    "log": "instrucoes-idiomas.log"
+  },
+  {
+    "test": "catalogo-filtros-linha",
+    "exit": 0,
+    "seconds": 11.73,
+    "log": "catalogo-filtros-linha.log"
+  },
+  {
+    "test": "catalogo-idiomas-layout",
+    "exit": 0,
+    "seconds": 1.05,
+    "log": "catalogo-idiomas-layout.log"
+  },
+  {
+    "test": "catalogo-idiomas-regressao",
+    "exit": 0,
+    "seconds": 4.92,
+    "log": "catalogo-idiomas-regressao.log"
+  }
+]

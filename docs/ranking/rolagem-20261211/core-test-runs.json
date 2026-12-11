@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "rolagem-5000",
+        "cmd": "node validation/ranking-rolagem.cjs",
+        "chunk_id": "65d8eb",
+        "wall_time_seconds": 1.489648,
+        "exit_code": 0,
+        "original_token_count": 275,
+        "output": "{\"passed\":true,\"records\":5000,\"maximumMountedRows\":24,\"continuousExtent\":true,\"middleAndLastReachable\":true,\"keyboardBeyondWindow\":true,\"lazyPortraits\":true,\"selectionScrollLanguagePreserved\":true,\"sortBothDirections\":true,\"snapshotUnchanged\":true,\"sheetAndPaginationRemoved\":true,\"fixedRows\":[{\"width\":560,\"equipmentHeight\":37.980861244019145,\"skillHeight\":34.631578947368425,\"nameHeight\":12.526315789473685,\"availableRow\":41.0488038277512},{\"width\":700,\"equipmentHeight\":47.47607655502393,\"skillHeight\":43.28947368421053,\"nameHeight\":15.657894736842106,\"availableRow\":51.311004784689},{\"width\":836,\"equipmentHeight\":56.7,\"skillHeight\":51.7,\"nameHeight\":18.7,\"availableRow\":61.28},{\"width\":984,\"equipmentHeight\":66.7377990430622,\"skillHeight\":60.85263157894737,\"nameHeight\":22.01052631578947,\"availableRow\":72.12861244019139},{\"width\":1160,\"equipmentHeight\":78.67464114832536,\"skillHeight\":71.73684210526315,\"nameHeight\":25.94736842105263,\"availableRow\":85.02966507177034},{\"width\":1672,\"equipmentHeight\":113.4,\"skillHeight\":103.4,\"nameHeight\":37.4,\"availableRow\":122.56}],\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-idiomas",
+        "cmd": "node validation/ranking-idiomas.cjs",
+        "chunk_id": "660438",
+        "wall_time_seconds": 0.8163498,
+        "exit_code": 0,
+        "original_token_count": 68,
+        "output": "{\"passed\":true,\"languages\":[\"pt-BR\",\"en\",\"es\",\"ru\",\"zh-CN\",\"de\",\"fr\"],\"translatedViews\":21,\"attributes\":11,\"gearSlots\":7,\"skillSlots\":6,\"realIcons\":true,\"fullSheetRemoved\":true,\"sortBothDirections\":true,\"continuousScroll\":true,\"immutableRecords\":true,\"removedTabs\":true}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "tooltips",
+        "cmd": "node validation/ranking-tooltips.cjs",
+        "chunk_id": "44ce19",
+        "wall_time_seconds": 0.6785993,
+        "exit_code": 0,
+        "original_token_count": 69,
+        "output": "{\"passed\":true,\"immediateCards\":84,\"languages\":7,\"skills\":15,\"fullSheetRemoved\":true,\"immutableSnapshots\":true,\"sharedGameModel\":true,\"recordedAccumulatorGrants\":true,\"healerAndGhost\":true,\"baseAndEvolvedTranslations\":true,\"edgesResizeDismissal\":true,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-integracao",
+        "cmd": "node validation/ranking-integracao.cjs",
+        "chunk_id": "6fa2f0",
+        "wall_time_seconds": 3.4227233,
+        "exit_code": 0,
+        "original_token_count": 75,
+        "output": "{\"passed\":true,\"realFinishAndScore\":true,\"oncePerDeath\":true,\"integerStats\":true,\"buildAndGoblinAccessory\":true,\"sixSkillSlots\":true,\"testModeExcluded\":true,\"tableSortDetailsBack\":true,\"importExportUIRemoved\":true,\"storedRecordsPreserved\":true,\"originCombinationsEnded\":100,\"nativeBrowser\":false}\n"
+      }
+    }
+  ]
+}

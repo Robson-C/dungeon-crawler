@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "file": "ranking-store.js",
+      "bytes": 3291,
+      "sha256": "315a102ffb12c135bd0d87d756eefc883609ab852f6848b405cdd571ad2bff86"
+    },
+    {
+      "file": "ranking.js",
+      "bytes": 10005,
+      "sha256": "8c4c914e69bcdd95db1b173b847a90a020e67e27a703cb553b2cd78cd24b905c"
+    },
+    {
+      "file": "ranking-view.js",
+      "bytes": 14386,
+      "sha256": "e337e7161038e0dab2a3476ea58916f4213e26438e9a066e9eea7a5eadcfcd04"
+    },
+    {
+      "file": "ranking.css",
+      "bytes": 11337,
+      "sha256": "d151608162462acbb7dd4f1215cd8e039cfdf8798f5da473337af7e6e9e46e7e"
+    },
+    {
+      "file": "ranking-locales.js",
+      "bytes": 21232,
+      "sha256": "400c9963c96f6f6f156a8d4e1e5f1251a211697af36708d02c24322d69ec5db8"
+    },
+    {
+      "file": "ranking-translation.js",
+      "bytes": 2873,
+      "sha256": "8869f39a5f39a15db73af6b1ace4fe241868de255d32504806dac47796553776"
+    },
+    {
+      "file": "game.js",
+      "bytes": 144287,
+      "sha256": "ab94170d47614765a7affc5dfaa964e75202b3f4f9569957e64d6db12de635e7"
+    },
+    {
+      "file": "index.html",
+      "bytes": 54182,
+      "sha256": "a31598a752ab2b993eff79d522900df3a5ec1431a2122557c0971e63de9a0f3e"
+    },
+    {
+      "file": "assets/ranking/table-background.webp",
+      "bytes": 1497676,
+      "sha256": "c3b36f6337c7e32f4db60f81dde815a1fdbb9711634f24b03a63ff751a724a6b"
+    },
+    {
+      "file": "assets/fonts/ranking-noto-serif-sc.ttf",
+      "bytes": 147388,
+      "sha256": "d2431588e992cc5113d9d7fbb1202c75c70bf633f6ef511bacd9b42e44c459c8"
+    },
+    {
+      "file": "assets/fonts/ranking-noto-serif-sc.css",
+      "bytes": 201084,
+      "sha256": "20771c7a23e3e6bfda4f68363993e752b51924d2474e8dffc26aa9758cb05afe"
+    }
+  ]
+}

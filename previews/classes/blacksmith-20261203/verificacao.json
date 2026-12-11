@@ -1,0 +1,140 @@
+{
+  "result": "passed",
+  "actualCrop": {
+    "rgbaExact": true,
+    "size": [
+      160,
+      144
+    ]
+  },
+  "generatedSources": [
+    {
+      "id": "A",
+      "file": "proposta-a.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1138496,
+      "solid": 414460,
+      "sha256": "747049e80c2ccffd6db7e6674aa6f7a9d2562b30a27c9bd4d7b735592d204893",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "B",
+      "file": "proposta-b.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1127245,
+      "solid": 426401,
+      "sha256": "48db1ce081c231064ad125f3a5923d7233e63ca13b84a320d5eb5577e8c26691",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "C",
+      "file": "proposta-c.png",
+      "dimensions": [
+        1083,
+        1452
+      ],
+      "clear": 1019113,
+      "solid": 521581,
+      "sha256": "a37d620ac508f6530dace845f04a067777eb960de5c22aa9b9bed818ac80c50b",
+      "identicalToGenerated": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "sha256": "5bf5d7340f5b9017040da4719e041a2a1426f2ae060e2305accde49b86114bcf"
+    },
+    {
+      "file": "gameplay-art.js",
+      "sha256": "c82b41fb0ab83934107903ee3dba80254fe9a94eb93bc997a7fc4183d70f9698"
+    },
+    {
+      "file": "style.css",
+      "sha256": "eba6d3bcb8cba86160e9588a566b3b7246da0a51b793f7581303db6bd495141c"
+    },
+    {
+      "file": "items.js",
+      "sha256": "92dc3b76d43dc89bb1cdb0d250d4edb3549eed1a57a509267b2735e8ef08e03c"
+    },
+    {
+      "file": "inventory.js",
+      "sha256": "91b0cce4dc338c7af3fe620808c3295da33e28bc49948e6adc8be2fc0a283550"
+    },
+    {
+      "file": "abilities.js",
+      "sha256": "88b11d5e8189f26fe293dbd0b32f4970ae06b926ea045fc15f149810ecd2486e"
+    },
+    {
+      "file": "assets/characters/human-blacksmith.webp",
+      "sha256": "5e0a0e65b57d9e7105c57f819ec37315bf4744aa61160f121aabb8337122c65f"
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "sha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca"
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "sha256": "ece0173ced9b95ac5da3be488aaa2463c2a52675f2aa6708b017545e27cf02d8"
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "sha256": "69e67d3d47610f1961cc3c831cf370140bc109f115d01d3ffd86ad3f22bfac85"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/human-alchemist.webp",
+      "sha256": "9b0080941bc2e6703abb83d0efa775ae4b106f84b48e91c24b1616aa81ee087f"
+    },
+    {
+      "file": "assets/characters/berserker-wild/human-berserker.webp",
+      "sha256": "d9a23150f96a0a9b9dafa842c5f0b89fa13c7df91f3a068307814454fcdd37c3"
+    },
+    {
+      "file": "assets/characters/healer-hierophant/human-healer.webp",
+      "sha256": "9f9e412060a3632e17e246660504d04736eee1434a54f2912ebaba97a8478fb2"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/adventurer.webp",
+      "sha256": "62e474c5ec1c6e33e395e0c36f0e00b97909171a8b6ffcb8a044ea679dd63c4e"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/guardian.webp",
+      "sha256": "29e04cd719e81023833d6e372eb7eb4588d08c1d02d50760e4a1292d6e334790"
+    },
+    {
+      "file": "assets/characters/elementalist-split/elementalist.webp",
+      "sha256": "55c5bed7ea28b7431c824f9a43f2b1ae3dac22d2acacbc3c92de5c2f54889303"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/alchemist.webp",
+      "sha256": "021d0d08826e6b65cf43944b6a7467f8c50f6460380ee9d6358c497ba2518500"
+    },
+    {
+      "file": "assets/characters/berserker-wild/berserker.webp",
+      "sha256": "2586ce10730bee37d7a84e832818a6a6ef1262eb64dd379b09ce1eac466e54f4"
+    },
+    {
+      "file": "assets/characters/healer-hierophant/healer.webp",
+      "sha256": "dc203ee2c60826da1f4cf1f4db3d01fb2506462ea8f2c5316042979cb3150e0a"
+    }
+  ],
+  "comparison": {
+    "size": [
+      1600,
+      830
+    ],
+    "visuallyInspected": true,
+    "displayHeights": [
+      380,
+      112
+    ]
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "limitation": "Conceitos estáticos, não screenshot ou teste de animação."
+}

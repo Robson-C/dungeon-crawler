@@ -1,3 +1,7 @@
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](../ranking/README.md) · [Entrega e testes](../ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
 # Mapa de dependências e interações
 
 **CONSOLIDADO — 03/12/2026.** Rotas abaixo são do código ativo da Principal local. [Estado por cópia](ESTADO_DOS_SISTEMAS.md) é responsável por integração/publicação; não transportar este mapa como prova de que as frentes executam as mesmas regras. Fontes rastreadas por leitura; testes novos e históricos separados no [parecer](REVISAO_FINAL.md).
@@ -101,3 +105,21 @@ Para mudanças futuras, seguir a cadeia até o consumidor final e reconferir mor
 ## Fronteiras futuras — planejamento07/12/2026
 
 [Plano canônico](../planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking liga resultado imutável, perfil e fim/reinício; comparação/proteção/ordenação liga instância de item, slots, venda, sacrifício e concessão de habilidades; fila de assets liga seleção, pré-início, armazenamento/versionamento e offline, sem pausar simulação; Cura evoluída ligará regeneração natural, Vampiro, Monge, Fantasma e teto, mas ainda não existe no código. Cache de minimapa/retrato precisa invalidar em mudanças e restauração de contexto. Todas essas conexões adicionais são planejadas, não ativas.
+
+## Ranking IndexedDB — interações atuais
+
+Menu → tabela; cabeçalhos/paginação → modelo em memória; seleção → resumo/ficha; game.finishRun → snapshot → fila assíncrona → transação IndexedDB → aviso final. game.startRun aguarda prontidão finita do ranking junto com sprites. Idioma troca rótulos e conserva ordem/página/seleção; títulos continuam no localStorage. Regras/catálogos não recalculam builds históricas. Sem migração/sync entre PCs ou retomada.
+
+## Amostras temporárias do ranking — vigente10/12
+
+Inicialização → ranking-samples (RNG próprio) → initialSamples/seedOnce → transação runs+metadatav2 →15snapshots misturados → ranking/lista/recordes. Não passa por finishRun ou títulos; memória e banco de run real preservados. Retratos usam quadros estáticos+recortes HUD, sem animações. Remoção futura do lote por removeSamples mantém marcador e todos os IDs reais. [Contrato](../ranking/amostra-testes-20261210/README.md).
+
+
+## Ranking: inspeção sem alterar a partida — 11/12/2026
+
+Snapshot → ranking-view/translation → ranking-tooltips → cartões visuais compartilhados. Itens: linhas de status já salvas e símbolos de inventoryStatIcon; habilidades: atributos finais + concessões registradas → describeAbilityTooltip (mesmo modelo do jogo) → tradução de apresentação. Não acessa o jogador vivo, cooldowns em andamento, reforja ou gravação. Mudança de idioma/seleção/tela/rolagem encerra a inspeção. Recursos correntes e efeitos temporários ausentes do snapshot não são reconstruídos. [Regra canônica e localização](../ranking/tooltips-20261211/README.md).
+
+
+## Atualização de consulta do ranking — 11/12/2026
+
+A lista agora rola continuamente; rolagem altera somente as linhas montadas, não a seleção. Selecionar atualiza o resumo inferior e fecha tooltip anterior. Ordem volta ao topo; idioma conserva seleção/posição e substitui textos. Itens/habilidades têm fileiras fixas com duas linhas de legenda e detalhes por tooltip, sem ficha completa. Banco/modelo/snapshots permanecem os mesmos. [Regra vigente](../ranking/rolagem-20261211/README.md) supera os fluxos anteriores de ficha/páginas.

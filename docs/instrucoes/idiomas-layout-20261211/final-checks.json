@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "backupProjectFiles": 13,
+  "backupSkill": true,
+  "protectedHashes": 50,
+  "portugueseSourcePreserved": true,
+  "onlyScopedHTMLChanges": true,
+  "embeddedFontMatchesTTF": true,
+  "syntax": true,
+  "diffCheck": true,
+  "tests": [
+    "instrucoes-idiomas:119",
+    "instrucoes-layout-visual:119",
+    "menu-idiomas",
+    "ranking-idiomas",
+    "skill-validator"
+  ],
+  "minModeledClearance": 10.489999999999895,
+  "nativeCSSReviewed": false,
+  "linguisticNativeReview": false,
+  "visualApproval": "pending",
+  "playableFiles": 927,
+  "playableBytes": 169353548,
+  "synced": false,
+  "published": false
+}

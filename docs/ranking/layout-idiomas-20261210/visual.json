@@ -1,0 +1,2068 @@
+{
+  "nativeBrowser": false,
+  "limitation": "Font metrics and manually composed reference, not native CSS rendering/scroll/focus.",
+  "controlChecks": 294,
+  "localGlyphCoverage": true,
+  "uniqueCharacters": 533,
+  "embeddedFontExact": true,
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "title",
+      "textWidth": 73.83999633789062,
+      "available": 134.4
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "back",
+      "textWidth": 32.380001068115234,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "score",
+      "textWidth": 22.479999542236328,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 28.780000686645508,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "history",
+      "textWidth": 19.75,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "export",
+      "textWidth": 14.899999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "import",
+      "textWidth": 15.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "title",
+      "textWidth": 86.61000061035156,
+      "available": 157.5
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "back",
+      "textWidth": 38.02000045776367,
+      "available": 67.5
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "score",
+      "textWidth": 26.389999389648438,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 33.790000915527344,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "history",
+      "textWidth": 23.190000534057617,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "export",
+      "textWidth": 17.469999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "import",
+      "textWidth": 17.760000228881836,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "title",
+      "textWidth": 138.6199951171875,
+      "available": 252
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "back",
+      "textWidth": 60.900001525878906,
+      "available": 108
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "score",
+      "textWidth": 42.27000045776367,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 54.130001068115234,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "history",
+      "textWidth": 37.150001525878906,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "export",
+      "textWidth": 28,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "import",
+      "textWidth": 28.469999313354492,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "title",
+      "textWidth": 207.9199981689453,
+      "available": 378
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "back",
+      "textWidth": 91.30000305175781,
+      "available": 162
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "score",
+      "textWidth": 63.369998931884766,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 81.13999938964844,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "history",
+      "textWidth": 55.689998626708984,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "export",
+      "textWidth": 42,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "import",
+      "textWidth": 42.70000076293945,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 267.94000244140625,
+      "available": 487.2
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 117.72000122070312,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 81.70999908447266,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 104.62000274658203,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 71.80000305175781,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 54.13999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 55.04999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 386.3599853515625,
+      "available": 702.24
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 169.77999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 117.83999633789062,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 150.88999938964844,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 103.55999755859375,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 78.08999633789062,
+      "available": 151.576
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 79.4000015258789,
+      "available": 151.576
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "title",
+      "textWidth": 77.9000015258789,
+      "available": 134.4
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "back",
+      "textWidth": 29.049999237060547,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "score",
+      "textWidth": 12.119999885559082,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 13.140000343322754,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "history",
+      "textWidth": 15.869999885559082,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "export",
+      "textWidth": 11.460000038146973,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "import",
+      "textWidth": 11.710000038146973,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "title",
+      "textWidth": 91.37000274658203,
+      "available": 157.5
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "back",
+      "textWidth": 34.099998474121094,
+      "available": 67.5
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "score",
+      "textWidth": 14.229999542236328,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 15.430000305175781,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "history",
+      "textWidth": 18.6299991607666,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "export",
+      "textWidth": 13.430000305175781,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "import",
+      "textWidth": 13.729999542236328,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "title",
+      "textWidth": 146.25,
+      "available": 252
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "back",
+      "textWidth": 54.630001068115234,
+      "available": 108
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "score",
+      "textWidth": 22.790000915527344,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 24.709999084472656,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "history",
+      "textWidth": 29.850000381469727,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "export",
+      "textWidth": 21.530000686645508,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "import",
+      "textWidth": 22,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "title",
+      "textWidth": 219.3699951171875,
+      "available": 378
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "back",
+      "textWidth": 81.88999938964844,
+      "available": 162
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "score",
+      "textWidth": 34.15999984741211,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 37.040000915527344,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "history",
+      "textWidth": 44.75,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "export",
+      "textWidth": 32.29999923706055,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "import",
+      "textWidth": 33.0099983215332,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 282.69000244140625,
+      "available": 487.2
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 105.58999633789062,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 44.04999923706055,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 47.7599983215332,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 57.689998626708984,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 41.63999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 42.54999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 407.6300048828125,
+      "available": 702.24
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 152.27999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 63.529998779296875,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 68.87999725341797,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 83.20999908447266,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 60.060001373291016,
+      "available": 151.576
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 61.369998931884766,
+      "available": 151.576
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "title",
+      "textWidth": 89.83000183105469,
+      "available": 134.4
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "back",
+      "textWidth": 31.56999969482422,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "score",
+      "textWidth": 24.290000915527344,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 26.299999237060547,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "history",
+      "textWidth": 18.270000457763672,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "export",
+      "textWidth": 14.899999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "import",
+      "textWidth": 15.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "title",
+      "textWidth": 105.37000274658203,
+      "available": 157.5
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "back",
+      "textWidth": 37.06999969482422,
+      "available": 67.5
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "score",
+      "textWidth": 28.520000457763672,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 30.8799991607666,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "history",
+      "textWidth": 21.450000762939453,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "export",
+      "textWidth": 17.469999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "import",
+      "textWidth": 17.760000228881836,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "title",
+      "textWidth": 168.64999389648438,
+      "available": 252
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "back",
+      "textWidth": 59.369998931884766,
+      "available": 108
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "score",
+      "textWidth": 45.68000030517578,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 49.459999084472656,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "history",
+      "textWidth": 34.36000061035156,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "export",
+      "textWidth": 28,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "import",
+      "textWidth": 28.469999313354492,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "title",
+      "textWidth": 252.97999572753906,
+      "available": 378
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "back",
+      "textWidth": 89,
+      "available": 162
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "score",
+      "textWidth": 68.4800033569336,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 74.1500015258789,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "history",
+      "textWidth": 51.5099983215332,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "export",
+      "textWidth": 42,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "import",
+      "textWidth": 42.70000076293945,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 326,
+      "available": 487.2
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 114.75,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 88.30000305175781,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 95.5999984741211,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 66.41000366210938,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 54.13999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 55.04999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 470.0799865722656,
+      "available": 702.24
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 165.5,
+      "available": 300.96
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 127.33999633789062,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 137.8800048828125,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 95.77999877929688,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 78.08999633789062,
+      "available": 151.576
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 79.4000015258789,
+      "available": 151.576
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "title",
+      "textWidth": 81.79000091552734,
+      "available": 134.4
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "back",
+      "textWidth": 35.15999984741211,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "score",
+      "textWidth": 11.520000457763672,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 18.18000030517578,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "history",
+      "textWidth": 18.989999771118164,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "export",
+      "textWidth": 14.680000305175781,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "import",
+      "textWidth": 13.850000381469727,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "title",
+      "textWidth": 95.93000030517578,
+      "available": 157.5
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "back",
+      "textWidth": 41.279998779296875,
+      "available": 67.5
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "score",
+      "textWidth": 13.520000457763672,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 21.34000015258789,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "history",
+      "textWidth": 22.290000915527344,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "export",
+      "textWidth": 17.219999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "import",
+      "textWidth": 16.239999771118164,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "title",
+      "textWidth": 153.5399932861328,
+      "available": 252
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "back",
+      "textWidth": 66.12000274658203,
+      "available": 108
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "score",
+      "textWidth": 21.65999984741211,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 34.189998626708984,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "history",
+      "textWidth": 35.709999084472656,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "export",
+      "textWidth": 27.600000381469727,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "import",
+      "textWidth": 26.020000457763672,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "title",
+      "textWidth": 230.30999755859375,
+      "available": 378
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "back",
+      "textWidth": 99.12000274658203,
+      "available": 162
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "score",
+      "textWidth": 32.470001220703125,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 51.25,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "history",
+      "textWidth": 53.540000915527344,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "export",
+      "textWidth": 41.400001525878906,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "import",
+      "textWidth": 39.040000915527344,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 296.7900085449219,
+      "available": 487.2
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 127.80000305175781,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 41.869998931884766,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 66.08000183105469,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 69.02999877929688,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 53.36000061035156,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 50.31999969482422,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 427.9599914550781,
+      "available": 702.24
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 184.32000732421875,
+      "available": 300.96
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 60.380001068115234,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 95.30000305175781,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 99.55000305175781,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 76.97000122070312,
+      "available": 151.576
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 72.58000183105469,
+      "available": 151.576
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "title",
+      "textWidth": 39.75,
+      "available": 134.4
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "back",
+      "textWidth": 22.889999389648438,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "score",
+      "textWidth": 9.15999984741211,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 9.15999984741211,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "history",
+      "textWidth": 9.15999984741211,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "export",
+      "textWidth": 7.25,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "import",
+      "textWidth": 7.25,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "title",
+      "textWidth": 46.630001068115234,
+      "available": 157.5
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "back",
+      "textWidth": 26.8700008392334,
+      "available": 67.5
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "score",
+      "textWidth": 10.75,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 10.75,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "history",
+      "textWidth": 10.75,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "export",
+      "textWidth": 8.5,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "import",
+      "textWidth": 8.5,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "title",
+      "textWidth": 74.62999725341797,
+      "available": 252
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "back",
+      "textWidth": 43.04999923706055,
+      "available": 108
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "score",
+      "textWidth": 17.219999313354492,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 17.219999313354492,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "history",
+      "textWidth": 17.219999313354492,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "export",
+      "textWidth": 13.630000114440918,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "import",
+      "textWidth": 13.630000114440918,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "title",
+      "textWidth": 111.94000244140625,
+      "available": 378
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "back",
+      "textWidth": 64.52999877929688,
+      "available": 162
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "score",
+      "textWidth": 25.809999465942383,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 25.809999465942383,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "history",
+      "textWidth": 25.809999465942383,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "export",
+      "textWidth": 20.440000534057617,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "import",
+      "textWidth": 20.440000534057617,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 144.25,
+      "available": 487.2
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 83.19999694824219,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 33.279998779296875,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 33.279998779296875,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 33.279998779296875,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 26.34000015258789,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 26.34000015258789,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 208,
+      "available": 702.24
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 120,
+      "available": 300.96
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 48,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 48,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 48,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 38,
+      "available": 151.576
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 38,
+      "available": 151.576
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "title",
+      "textWidth": 94.98999786376953,
+      "available": 134.4
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "back",
+      "textWidth": 38.869998931884766,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "score",
+      "textWidth": 15,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 10.699999809265137,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "history",
+      "textWidth": 15.119999885559082,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "export",
+      "textWidth": 20.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "import",
+      "textWidth": 20.399999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "title",
+      "textWidth": 111.41999816894531,
+      "available": 157.5
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "back",
+      "textWidth": 45.63999938964844,
+      "available": 67.5
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "score",
+      "textWidth": 17.610000610351562,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 12.569999694824219,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "history",
+      "textWidth": 17.75,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "export",
+      "textWidth": 23.6299991607666,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "import",
+      "textWidth": 23.920000076293945,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "title",
+      "textWidth": 178.33999633789062,
+      "available": 252
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "back",
+      "textWidth": 73.0999984741211,
+      "available": 108
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "score",
+      "textWidth": 28.200000762939453,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 20.1299991607666,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "history",
+      "textWidth": 28.43000030517578,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "export",
+      "textWidth": 37.869998931884766,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "import",
+      "textWidth": 38.34000015258789,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "title",
+      "textWidth": 267.5,
+      "available": 378
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "back",
+      "textWidth": 109.58999633789062,
+      "available": 162
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "score",
+      "textWidth": 42.279998779296875,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 30.170000076293945,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "history",
+      "textWidth": 42.619998931884766,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "export",
+      "textWidth": 56.810001373291016,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "import",
+      "textWidth": 57.5099983215332,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 344.7200012207031,
+      "available": 487.2
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 141.3000030517578,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 54.5099983215332,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 38.90999984741211,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 54.95000076293945,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 73.22000122070312,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 74.12999725341797,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 497.07000732421875,
+      "available": 702.24
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 203.77999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 78.62000274658203,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 56.11000061035156,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 79.25,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 105.62000274658203,
+      "available": 151.576
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 106.93000030517578,
+      "available": 151.576
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "title",
+      "textWidth": 102.2300033569336,
+      "available": 134.4
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "back",
+      "textWidth": 34.02000045776367,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "score",
+      "textWidth": 12.119999885559082,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "depth",
+      "textWidth": 24.299999237060547,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "history",
+      "textWidth": 22.520000457763672,
+      "available": 54.6230303030303
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "export",
+      "textWidth": 14.989999771118164,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "import",
+      "textWidth": 15.239999771118164,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "title",
+      "textWidth": 119.91000366210938,
+      "available": 157.5
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "back",
+      "textWidth": 39.939998626708984,
+      "available": 67.5
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "score",
+      "textWidth": 14.229999542236328,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "depth",
+      "textWidth": 28.520000457763672,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "history",
+      "textWidth": 26.43000030517578,
+      "available": 64.01136363636363
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "export",
+      "textWidth": 17.579999923706055,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "import",
+      "textWidth": 17.8700008392334,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "title",
+      "textWidth": 191.9199981689453,
+      "available": 252
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "back",
+      "textWidth": 63.97999954223633,
+      "available": 108
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "score",
+      "textWidth": 22.790000915527344,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "depth",
+      "textWidth": 45.689998626708984,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "history",
+      "textWidth": 42.34000015258789,
+      "available": 102.41818181818181
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "export",
+      "textWidth": 28.18000030517578,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "import",
+      "textWidth": 28.649999618530273,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "title",
+      "textWidth": 287.8800048828125,
+      "available": 378
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "back",
+      "textWidth": 95.91000366210938,
+      "available": 162
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "score",
+      "textWidth": 34.15999984741211,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "depth",
+      "textWidth": 68.48999786376953,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "history",
+      "textWidth": 63.470001220703125,
+      "available": 153.62727272727273
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "export",
+      "textWidth": 42.27000045776367,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "import",
+      "textWidth": 42.970001220703125,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "title",
+      "textWidth": 370.9700012207031,
+      "available": 487.2
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "back",
+      "textWidth": 123.66000366210938,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "score",
+      "textWidth": 44.04999923706055,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "depth",
+      "textWidth": 88.30999755859375,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "history",
+      "textWidth": 81.83999633789062,
+      "available": 198.00848484848484
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "export",
+      "textWidth": 54.47999954223633,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "import",
+      "textWidth": 55.38999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "title",
+      "textWidth": 534.9199829101562,
+      "available": 702.24
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "back",
+      "textWidth": 178.33999633789062,
+      "available": 300.96
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "score",
+      "textWidth": 63.529998779296875,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "depth",
+      "textWidth": 127.37000274658203,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "history",
+      "textWidth": 118.02999877929688,
+      "available": 285.4053333333333
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "export",
+      "textWidth": 78.58000183105469,
+      "available": 151.576
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "import",
+      "textWidth": 79.9000015258789,
+      "available": 151.576
+    }
+  ]
+}

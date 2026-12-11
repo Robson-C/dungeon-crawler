@@ -1,0 +1,29 @@
+{
+  "head": "b91ced1ccb8b91a9c49136fd76e0792cf6e4bd12",
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-margens-telas-20261210",
+  "protected": {
+    "index.html": "f31b12a4b2bcb4f17e4b77e693eb2681f4d4b4685e2017feca523cbc1d3d2912",
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "ranking-view.js": "fbfb28948f3c876fabfa51660f6dbbe1e7969beba8b6dcc46888e1a7935a0149",
+    "ranking-locales.js": "94d0a8276b801671ab42848640a827ee27b9abb69dd7bd54b2058860002b536b",
+    "ranking-content-locales.js": "5d05e125d7eadeb100506078f76047519870e392f5a216ddfefcf1cdf663a0b9",
+    "ranking-translation.js": "4566af6e903689639c2d73c8a127df14078f0d94ccec82728205bf7a829a6629",
+    "menu-i18n.js": "485d42b222622a47844994babbe3e1e4865b63e5a8f6e936e3de1cf683535dda",
+    "menu-locales.js": "49ca074ada65a4308ca50a23f51fb93992d2c1468776549302966d68fc800b43",
+    "language-test.js": "e1c10d4a5f8d5b7640ff9b399579067e20a5d03a8a7f4d55b61c82e89aeb105d",
+    "language-test.css": "f551c499ef816c47249e2ecbaeae66cd6c4b765d0945c3d9a418e0fb88af45c8",
+    "catalog.js": "4f523cd4387714034ee73321f30376a2791f91842498771a03d930a5bf81f8a5",
+    "instructions.js": "7c326475a0bfde729622ea87a6fa895f6528137b29ed58236e4cd2651e5608d7",
+    "instructions-content.js": "d46f5b6351a32316a9ba545f1c174ecf860212accfb6abb964ba26ffe9b53196",
+    "assets/menu/background.webp": "a8a4888eced31d684a189463f25390461924fb921ca7a1207402406c35e9cf56",
+    "assets/instructions/background.webp": "7b9c852b0db9ebadd5e1307f98a63f8c2a637fbc79a18b350b5526092e1019eb"
+  },
+  "approvedCSSIsolation": true,
+  "package": {
+    "files": 918,
+    "bytes": 167365514,
+    "changeBytes": 1074,
+    "fullPackageCopyTestRepeated": false
+  }
+}

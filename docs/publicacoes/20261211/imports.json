@@ -1,0 +1,2658 @@
+[
+  {
+    "front": "frente2",
+    "source": "AGENTS.md",
+    "target": "docs/frentes/20261211-historico/frente2/AGENTS.md",
+    "mode": "archival-variant",
+    "sha256": "d92bcaa30f0d8e490f3a0dc1f75e40bb2c8ac04b3dd249448c4cb5a40848b705",
+    "bytes": 6965
+  },
+  {
+    "front": "frente2",
+    "source": "ATRIBUTOS_E_TEMPO.md",
+    "target": "docs/frentes/20261211-historico/frente2/ATRIBUTOS_E_TEMPO.md",
+    "mode": "archival-variant",
+    "sha256": "197bf360f50a2fbab1cb92f36a3e128b362f2441a0952b8aca1d59087cdfccb4",
+    "bytes": 40030
+  },
+  {
+    "front": "frente2",
+    "source": "COORDENACAO.md",
+    "target": "docs/frentes/20261211-historico/frente2/COORDENACAO.md",
+    "mode": "archival-variant",
+    "sha256": "251352356c73110aba8bba56285408b992d2a2a0ef0097e119cecd153d70e442",
+    "bytes": 105122
+  },
+  {
+    "front": "frente2",
+    "source": "HABILIDADES_TESTE.md",
+    "target": "docs/frentes/20261211-historico/frente2/HABILIDADES_TESTE.md",
+    "mode": "archival-variant",
+    "sha256": "e876b2e1177755f2cc9ea560b97da6e160caa64419d2116829840ab96456a492",
+    "bytes": 33082
+  },
+  {
+    "front": "frente2",
+    "source": "PLANEJAMENTO_COMPARTILHADO.md",
+    "target": "docs/frentes/20261211-historico/frente2/PLANEJAMENTO_COMPARTILHADO.md",
+    "mode": "archival-variant",
+    "sha256": "bf7d8fe8e8bbc37baa291ca30bc6224a2861840cc6688b0ff396e93ea8e4e253",
+    "bytes": 21889
+  },
+  {
+    "front": "frente2",
+    "source": "PLANO_PROXIMAS_ETAPAS.md",
+    "target": "docs/frentes/20261211-historico/frente2/PLANO_PROXIMAS_ETAPAS.md",
+    "mode": "archival-variant",
+    "sha256": "125500f3cfc6f3ca267054951702a87242183c5f44a1b485420414054b97bbf8",
+    "bytes": 17753
+  },
+  {
+    "front": "frente2",
+    "source": "TITULOS_E_PERFIL.md",
+    "target": "docs/frentes/20261211-historico/frente2/TITULOS_E_PERFIL.md",
+    "mode": "archival-variant",
+    "sha256": "1097cbed996ece884e4c2bfd462f3009a5b991f3b06c4b0d410357d7919444ff",
+    "bytes": 15687
+  },
+  {
+    "front": "frente2",
+    "source": "catalog.js",
+    "target": "docs/frentes/20261211-historico/frente2/catalog.js",
+    "mode": "archival-variant",
+    "sha256": "47da37198d1d9b71f94214f155d0bc6d723a45c751294a826c15a41855c6dcec",
+    "bytes": 19966
+  },
+  {
+    "front": "frente2",
+    "source": "docs/CATALOGO.md",
+    "target": "docs/frentes/20261211-historico/frente2/docs/CATALOGO.md",
+    "mode": "archival-variant",
+    "sha256": "3c2c6d28540dea5bb01a8b09e35de9d105f02c0f22cfd52d79bdfd8673f67a0a",
+    "bytes": 44416
+  },
+  {
+    "front": "frente2",
+    "source": "docs/inimigos/FAMILIAS_E_TIPOS.md",
+    "target": "docs/frentes/20261211-historico/frente2/docs/inimigos/FAMILIAS_E_TIPOS.md",
+    "mode": "archival-variant",
+    "sha256": "7e1a0cc678bdc61665bc0c40cbba2448c03a3294bedc781df2df2078c0125b61",
+    "bytes": 22906
+  },
+  {
+    "front": "frente2",
+    "source": "docs/inimigos/POOL_FUNCIONAL.md",
+    "target": "docs/frentes/20261211-historico/frente2/docs/inimigos/POOL_FUNCIONAL.md",
+    "mode": "archival-variant",
+    "sha256": "a6a5ffa5f2461c6d47ee6c58168754e75e62897af1873c9a493f5b640120f10d",
+    "bytes": 8944
+  },
+  {
+    "front": "frente2",
+    "source": "docs/planejamento/CATALOGO_HABILIDADES_LAYOUT.md",
+    "target": "docs/planejamento/CATALOGO_HABILIDADES_LAYOUT.md",
+    "mode": "inactive-missing-path",
+    "sha256": "84032bc78c6bb4a656eaca2c5b2d598d2914104675ba05e86676ddaba55877cb",
+    "bytes": 11286
+  },
+  {
+    "front": "frente2",
+    "source": "game.js",
+    "target": "docs/frentes/20261211-historico/frente2/game.js",
+    "mode": "archival-variant",
+    "sha256": "b0fee1af8589f32149e0dddf08efeae71e829971ea8375b92a7c406b962a7902",
+    "bytes": 125334
+  },
+  {
+    "front": "frente2",
+    "source": "gameplay-art.js",
+    "target": "docs/frentes/20261211-historico/frente2/gameplay-art.js",
+    "mode": "archival-variant",
+    "sha256": "ac8fcc0289da3dddc21171f8cc31e6197481f0d0fd487a11b5a051210efd8697",
+    "bytes": 62722
+  },
+  {
+    "front": "frente2",
+    "source": "index.html",
+    "target": "docs/frentes/20261211-historico/frente2/index.html",
+    "mode": "archival-variant",
+    "sha256": "7010a46f7b32d9f5d4e81d57de22570b7d615fefd023eae61d8019300b2275bc",
+    "bytes": 27675
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/README.md",
+    "target": "previews/catalog-monsters-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "5d876971e4ada23a68aebd0efe49c45230cda58b43ea7d1abea2c02ddc8ddf2d",
+    "bytes": 2479
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/beetle-ficha.png",
+    "target": "previews/catalog-monsters-20261203/beetle-ficha.png",
+    "mode": "inactive-missing-path",
+    "sha256": "270f6af92a245f5be71148919fc0f3beace56997a2aca4eb93f5990f9cdd898c",
+    "bytes": 706577
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/build-preview.cjs",
+    "target": "previews/catalog-monsters-20261203/build-preview.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "47506b769e80d596792f412c4ed12ec60c3854a3fe4e2500d277676f26bee310",
+    "bytes": 3750
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/comparacao-monstros.png",
+    "target": "previews/catalog-monsters-20261203/comparacao-monstros.png",
+    "mode": "inactive-missing-path",
+    "sha256": "8f9529e3fe935aef3bdf4edbcc7c25644761cdad70b0590b3d4c16c539e27d96",
+    "bytes": 1203579
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/comparison-metrics.json",
+    "target": "previews/catalog-monsters-20261203/comparison-metrics.json",
+    "mode": "inactive-missing-path",
+    "sha256": "fd80ef91269d807f25afe51bc5e6e38399a43c50fa4265f9d24ea5ab80f6cc8c",
+    "bytes": 1062
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/images.json",
+    "target": "previews/catalog-monsters-20261203/images.json",
+    "mode": "inactive-missing-path",
+    "sha256": "7d78d4c6dc8255ed708accd96dd8282a81a81a26ea3c95d0527a3dd71bdcd743",
+    "bytes": 675
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/rat-ficha.png",
+    "target": "previews/catalog-monsters-20261203/rat-ficha.png",
+    "mode": "inactive-missing-path",
+    "sha256": "d0f8d8161b3cceea627074e4598a1441e4bc3097c193c1c4e173129ec24541c7",
+    "bytes": 673911
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-monsters-20261203/scorpion-ficha.png",
+    "target": "previews/catalog-monsters-20261203/scorpion-ficha.png",
+    "mode": "inactive-missing-path",
+    "sha256": "3361677d8a867bfcd6924dd4009800976fd0c1bca51860126373bb33296a3fbb",
+    "bytes": 714639
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/README.md",
+    "target": "previews/catalog-single-slot-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "03a0df45074e5e47a1f272f5abe8e95f7df1d87354bccc06084d65535947f926",
+    "bytes": 1251
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/base.png",
+    "target": "previews/catalog-single-slot-20261204/base.png",
+    "mode": "inactive-missing-path",
+    "sha256": "39c0e8ae7e4616d1729851ee54077d3eec7b93e6858111cd513d834952b62f8f",
+    "bytes": 112334
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/build.cjs",
+    "target": "previews/catalog-single-slot-20261204/build.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "e50684785d2ea972ed4439c4b43b6b3704c5f06956e2403ef776498a5182ca2d",
+    "bytes": 3882
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/content.json",
+    "target": "previews/catalog-single-slot-20261204/content.json",
+    "mode": "inactive-missing-path",
+    "sha256": "2155c4625810eb8efd6d7d70dfb1f5b6ef26754a81c83292b5be803c6903dacc",
+    "bytes": 158
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/frame-footer.png",
+    "target": "previews/catalog-single-slot-20261204/frame-footer.png",
+    "mode": "inactive-missing-path",
+    "sha256": "1e23fc09d666aecf406cdfef6dde2c6ef96a4e604a2da63f3c9108868b6a0c46",
+    "bytes": 59598
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/icon-layer.png",
+    "target": "previews/catalog-single-slot-20261204/icon-layer.png",
+    "mode": "inactive-missing-path",
+    "sha256": "2af27b4a530a767a398bddf880369a73e375ea05941b499a80a65b5b6c0c9716",
+    "bytes": 157866
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/index.html",
+    "target": "previews/catalog-single-slot-20261204/index.html",
+    "mode": "inactive-missing-path",
+    "sha256": "ffc98405d81278a4fce5c300cfc0475a381c5fe606fc48bb776d7b2ab1594456",
+    "bytes": 938
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/previa.png",
+    "target": "previews/catalog-single-slot-20261204/previa.png",
+    "mode": "inactive-missing-path",
+    "sha256": "83ab26e6adf4dec0957eb0385854a4cb3adcba334a309a2ceb5287bfcdc49784",
+    "bytes": 392027
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/slot.png",
+    "target": "previews/catalog-single-slot-20261204/slot.png",
+    "mode": "inactive-missing-path",
+    "sha256": "e9117744b2e03e0a43eba19323137bf5402bd0323372546f80cad07b6c3a1f1a",
+    "bytes": 220960
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-single-slot-20261204/validation.json",
+    "target": "previews/catalog-single-slot-20261204/validation.json",
+    "mode": "inactive-missing-path",
+    "sha256": "1b48131327dfe80829be602a7268dee503db14a44c2d5abd5d4d1759c1881d26",
+    "bytes": 622
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-fill-20261204/README.md",
+    "target": "previews/catalog-skill-fill-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "c49f85cb4a48ceec6042c580b63bda3670912ab39c99bdba93cd8a7f2874c82c",
+    "bytes": 917
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-fill-20261204/build.cjs",
+    "target": "previews/catalog-skill-fill-20261204/build.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "6f03c629255109704aa47ea1dd656783d1f3f67671f424ac43234af2622156e9",
+    "bytes": 4647
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-fill-20261204/layout.json",
+    "target": "previews/catalog-skill-fill-20261204/layout.json",
+    "mode": "inactive-missing-path",
+    "sha256": "b88cd45c14e329dfd55a2795207508d559de4aaf7821965c030a0bce52af3ce2",
+    "bytes": 1609
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-fill-20261204/previa.png",
+    "target": "previews/catalog-skill-fill-20261204/previa.png",
+    "mode": "inactive-missing-path",
+    "sha256": "1a43eed0864395b85c896980f51091547d6817ba318d977d26c8a556489b2f8c",
+    "bytes": 2737118
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-fill-20261204/slots.png",
+    "target": "previews/catalog-skill-fill-20261204/slots.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5b1d7a42891509f5b3abe4d0b0dd0784af073b08f4fc3cd49a010972c8c17bfd",
+    "bytes": 1312634
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/README.md",
+    "target": "previews/catalog-skill-layers-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "9449cc2d577e7b97941d6b5173d019452abf5158ab2cf63ea91eda9b35b35f77",
+    "bytes": 726
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/build.cjs",
+    "target": "previews/catalog-skill-layers-20261204/build.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "0df4f13d6977840dba7557c95456f051fa895f0953309bfc5f5996ccac161ca7",
+    "bytes": 5136
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/frame-overlay.png",
+    "target": "previews/catalog-skill-layers-20261204/frame-overlay.png",
+    "mode": "inactive-missing-path",
+    "sha256": "efadb3aa386399203ad3fa49bf0148523244b6d4dc63233be11a4083af1d497b",
+    "bytes": 40575
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/layout.json",
+    "target": "previews/catalog-skill-layers-20261204/layout.json",
+    "mode": "inactive-missing-path",
+    "sha256": "e23afe7fe6e2d56952945631d43f30da0c27a79f6e23f8c3b617b1884a33aa16",
+    "bytes": 2205
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/previa.png",
+    "target": "previews/catalog-skill-layers-20261204/previa.png",
+    "mode": "inactive-missing-path",
+    "sha256": "720bf0354ad9da3054d3e9d29cbd8a2f130a333fe24c24ca4dc056595f036c7f",
+    "bytes": 2689316
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-skill-layers-20261204/slots.png",
+    "target": "previews/catalog-skill-layers-20261204/slots.png",
+    "mode": "inactive-missing-path",
+    "sha256": "29db9e3d957e4cae8581bc4238f35ba772ac905db8e088e1a15d092f2febfe1f",
+    "bytes": 2016172
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/README.md",
+    "target": "previews/catalog-slot-reviewed-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "d4c19da2c9be23373e034eecaa91e9be19b1d989c726109749384d838214f738",
+    "bytes": 1633
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/art.png",
+    "target": "previews/catalog-slot-reviewed-20261204/art.png",
+    "mode": "inactive-missing-path",
+    "sha256": "933bb9d10bdc783902acfd1dcb8093522df86014436be81a0886cdc59984b4b5",
+    "bytes": 798759
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/base.png",
+    "target": "previews/catalog-slot-reviewed-20261204/base.png",
+    "mode": "inactive-missing-path",
+    "sha256": "bae1dcbb5548ea57328544cdbe672fec6460989f5948207b5b13be370d7a08ef",
+    "bytes": 397392
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/build.cjs",
+    "target": "previews/catalog-slot-reviewed-20261204/build.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "3afe652e19a4dde701f92de42409522447d13a1e05969c6d8895f07df9f808ed",
+    "bytes": 3556
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/content.json",
+    "target": "previews/catalog-slot-reviewed-20261204/content.json",
+    "mode": "inactive-missing-path",
+    "sha256": "1ebd454758316c6ac38976fab6af1de508dbcc9b64ce9e5450c2460ceab61d86",
+    "bytes": 162
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/frame.png",
+    "target": "previews/catalog-slot-reviewed-20261204/frame.png",
+    "mode": "inactive-missing-path",
+    "sha256": "0790cf113e784ce389fb1261dec5a245cf9d2c8779e45c6cee4f7dff99e918d8",
+    "bytes": 194529
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/index.html",
+    "target": "previews/catalog-slot-reviewed-20261204/index.html",
+    "mode": "inactive-missing-path",
+    "sha256": "e6d9670f1dd7fc98cf69888d7d155ca3144f1ff2ad3142ccc1a421e1ebeacab2",
+    "bytes": 889
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/native.png",
+    "target": "previews/catalog-slot-reviewed-20261204/native.png",
+    "mode": "inactive-missing-path",
+    "sha256": "ac2e1411a1eb59698d01d43de9545e6847f98abe3a19847f251f93b35e5b1d49",
+    "bytes": 278700
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/preview.png",
+    "target": "previews/catalog-slot-reviewed-20261204/preview.png",
+    "mode": "inactive-missing-path",
+    "sha256": "a9faf4e4b4f680dc8e4be272b80ee5097b3aeb4be1c2dee7dc941f78f4132446",
+    "bytes": 1001083
+  },
+  {
+    "front": "frente2",
+    "source": "previews/catalog-slot-reviewed-20261204/validation.json",
+    "target": "previews/catalog-slot-reviewed-20261204/validation.json",
+    "mode": "inactive-missing-path",
+    "sha256": "40868188c347b68662cd8ab5a4efb359e0c14d34bc6a4590cfa149f06c511a34",
+    "bytes": 313
+  },
+  {
+    "front": "frente2",
+    "source": "previews/constructs/index.html",
+    "target": "docs/frentes/20261211-historico/frente2/previews/constructs/index.html",
+    "mode": "archival-variant",
+    "sha256": "94e21a3931e1ea768acb8d395f7f8e3de66dd1702a33e9b4c50b5928c5300e8f",
+    "bytes": 2460
+  },
+  {
+    "front": "frente2",
+    "source": "previews/constructs/preview.js",
+    "target": "docs/frentes/20261211-historico/frente2/previews/constructs/preview.js",
+    "mode": "archival-variant",
+    "sha256": "7345673e6e49d8129f22082751afa8861d0f6c3c11c04c4134f86ef7372a656a",
+    "bytes": 4869
+  },
+  {
+    "front": "frente2",
+    "source": "previews/ghost/index.html",
+    "target": "docs/frentes/20261211-historico/frente2/previews/ghost/index.html",
+    "mode": "archival-variant",
+    "sha256": "40baa2292e2a4b5dd4af0aeaa14f4c59a0f3c0a38f970e5ddeae4f3f687cc60b",
+    "bytes": 2411
+  },
+  {
+    "front": "frente2",
+    "source": "previews/ghost/preview.js",
+    "target": "docs/frentes/20261211-historico/frente2/previews/ghost/preview.js",
+    "mode": "archival-variant",
+    "sha256": "7c132dfea1e81c8915299db9c8322d35c6b4d1d12c06e5571514332aa18fb240",
+    "bytes": 4589
+  },
+  {
+    "front": "frente2",
+    "source": "previews/naturals/index.html",
+    "target": "docs/frentes/20261211-historico/frente2/previews/naturals/index.html",
+    "mode": "archival-variant",
+    "sha256": "9d1d7615921636157a0ac8d6367c29dc76c0d0887d34a7644c46d42266b9bd53",
+    "bytes": 2331
+  },
+  {
+    "front": "frente2",
+    "source": "previews/naturals/preview.js",
+    "target": "docs/frentes/20261211-historico/frente2/previews/naturals/preview.js",
+    "mode": "archival-variant",
+    "sha256": "cf93159506d532f3dce1fad2d523a8e3907ba8b73179dbee9fbbc76016615ccc",
+    "bytes": 4371
+  },
+  {
+    "front": "frente2",
+    "source": "previews/scorpion/index.html",
+    "target": "docs/frentes/20261211-historico/frente2/previews/scorpion/index.html",
+    "mode": "archival-variant",
+    "sha256": "3f551dd489d7eb4eb72d295d97e0818c4485b7916dba3370fa9fe41368665306",
+    "bytes": 2428
+  },
+  {
+    "front": "frente2",
+    "source": "previews/scorpion/preview.js",
+    "target": "docs/frentes/20261211-historico/frente2/previews/scorpion/preview.js",
+    "mode": "archival-variant",
+    "sha256": "3eafd92e1f5afc9b4a3803ff00f2643fba374a2715871b95036bc47870c38a94",
+    "bytes": 4465
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/README.md",
+    "target": "previews/skill-covers-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "ec7ce342d4e922023bc88eaea0759d223ade5f446f9057ff9d6d274ef151b0d3",
+    "bytes": 708
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/a.png",
+    "target": "previews/skill-covers-20261204/a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "a30e4f360ddc8f6613f51452268df26f38cecf518405780d2f58978be80a7cfb",
+    "bytes": 1451920
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/b.png",
+    "target": "previews/skill-covers-20261204/b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "7b4ca8d77c47cda992d3692646be5a79272ce3c6c7a5a12d2dc3bf744602e39e",
+    "bytes": 1468448
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/c.png",
+    "target": "previews/skill-covers-20261204/c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "d5a9706f998dbe090469224ce1f03d0258a350bd8e5d547386278ffd1a75da06",
+    "bytes": 1367332
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/opcoes.png",
+    "target": "previews/skill-covers-20261204/opcoes.png",
+    "mode": "inactive-missing-path",
+    "sha256": "c9af2a7780b9d4d8d256bb6407503cbeb371ee18b187411855d08f922c18f61d",
+    "bytes": 476053
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-20261204/sources.json",
+    "target": "previews/skill-covers-20261204/sources.json",
+    "mode": "inactive-missing-path",
+    "sha256": "dd99db17fd77151c1dd06eba7bc4f3e03c1918878fee46959e31fc922200d4e6",
+    "bytes": 1185
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/1.png",
+    "target": "previews/skill-covers-a2-details-20261204/1.png",
+    "mode": "inactive-missing-path",
+    "sha256": "b533e21b0c497312a327d99df43e59b9250b3001836d48c0a662996e41bc371a",
+    "bytes": 1653338
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/2.png",
+    "target": "previews/skill-covers-a2-details-20261204/2.png",
+    "mode": "inactive-missing-path",
+    "sha256": "bebc0d00175fab66f77fecc6ca4ba5648670deb71aa29cb170d84c8ce5e0f055",
+    "bytes": 1497085
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/3.png",
+    "target": "previews/skill-covers-a2-details-20261204/3.png",
+    "mode": "inactive-missing-path",
+    "sha256": "065248f369977a8451daaa3efe15c29a6b5aa7e363c54c161b1d0d222a403bb6",
+    "bytes": 1659527
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/README.md",
+    "target": "previews/skill-covers-a2-details-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "bca29b7e333a993ae9240c64b39e9926c5f93e31bfd18a094585df426152c8e6",
+    "bytes": 619
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/opcoes.png",
+    "target": "previews/skill-covers-a2-details-20261204/opcoes.png",
+    "mode": "inactive-missing-path",
+    "sha256": "e44ab6f9119f5c97f2e16563f20b290c8bf26c7b3866f30f15b12d7d58a72903",
+    "bytes": 617865
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-a2-details-20261204/sources.json",
+    "target": "previews/skill-covers-a2-details-20261204/sources.json",
+    "mode": "inactive-missing-path",
+    "sha256": "18674a78e8ef6bbc470d104e8b0435268d6d297422248dc3ba9a4bc88aa72296",
+    "bytes": 1185
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/README.md",
+    "target": "previews/skill-covers-stone-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "d895c32b8203e23ca80fce668a537fb7b8a9143f987eccfa77256776431bb78e",
+    "bytes": 640
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/a1.png",
+    "target": "previews/skill-covers-stone-20261204/a1.png",
+    "mode": "inactive-missing-path",
+    "sha256": "93f3e9dc183c31a421401a8b3f60c4b32df26a4638d29610acc0501002d23b30",
+    "bytes": 1236054
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/a2.png",
+    "target": "previews/skill-covers-stone-20261204/a2.png",
+    "mode": "inactive-missing-path",
+    "sha256": "dea960f84fc3830ab147e437cefc8a34f376c1f03f1633355fbc15994cb32b7e",
+    "bytes": 1471725
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/a3.png",
+    "target": "previews/skill-covers-stone-20261204/a3.png",
+    "mode": "inactive-missing-path",
+    "sha256": "d644117d9dfc51a9f9947b403e70c5eaf4c77175a4ceeaeef90524fbd704e609",
+    "bytes": 1331979
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/opcoes.png",
+    "target": "previews/skill-covers-stone-20261204/opcoes.png",
+    "mode": "inactive-missing-path",
+    "sha256": "e2e7a1e4250d7b06e32fdba86f8291bf02bd08753d3a79876e1b396596a5feb6",
+    "bytes": 479504
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-covers-stone-20261204/sources.json",
+    "target": "previews/skill-covers-stone-20261204/sources.json",
+    "mode": "inactive-missing-path",
+    "sha256": "c439d694c62ec19a4ed0ca9b3c44cc311c22483cb69944158f30df06b447f53c",
+    "bytes": 1178
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/1.png",
+    "target": "previews/skill-nameplates-20261204/1.png",
+    "mode": "inactive-missing-path",
+    "sha256": "420aa117509a07da31014b2b22c9f703a295b536808661cb06a9d5a7906cfa20",
+    "bytes": 1509002
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/2.png",
+    "target": "previews/skill-nameplates-20261204/2.png",
+    "mode": "inactive-missing-path",
+    "sha256": "99dfe25ee4d3556192a75f1bc0649aad758d8cfc304adc7567ef2538f9253955",
+    "bytes": 1503544
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/3.png",
+    "target": "previews/skill-nameplates-20261204/3.png",
+    "mode": "inactive-missing-path",
+    "sha256": "c84851f80b24673790adc71d82c1186fa6fc47abc052e7750a5c1bd12fc3a6c0",
+    "bytes": 1398061
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/README.md",
+    "target": "previews/skill-nameplates-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "20dd295cbfd6913260cc31bbb93a718eda84e5d97b2bd5367413a0cdf80f6731",
+    "bytes": 741
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/opcoes.png",
+    "target": "previews/skill-nameplates-20261204/opcoes.png",
+    "mode": "inactive-missing-path",
+    "sha256": "843244c06ac3838564a6cef0eaf70dff880c0a817b0ed6b4fb1220e146d67a9f",
+    "bytes": 748435
+  },
+  {
+    "front": "frente2",
+    "source": "previews/skill-nameplates-20261204/sources.json",
+    "target": "previews/skill-nameplates-20261204/sources.json",
+    "mode": "inactive-missing-path",
+    "sha256": "8cb0a046183d834829f289ff8ddfb01559149baaf34c51da5a8e37acfce4d32e",
+    "bytes": 1400
+  },
+  {
+    "front": "frente2",
+    "source": "previews/slimes/preview.js",
+    "target": "docs/frentes/20261211-historico/frente2/previews/slimes/preview.js",
+    "mode": "archival-variant",
+    "sha256": "907bdf4c34549743708a4ae0d1ae7fe8817325e286189d02e4da1d157168d8c5",
+    "bytes": 5013
+  },
+  {
+    "front": "frente2",
+    "source": "titles.js",
+    "target": "docs/frentes/20261211-historico/frente2/titles.js",
+    "mode": "archival-variant",
+    "sha256": "9ccf8e5bcc4e932010893f3a305d5d4ce3ead8491da758e3616e90217c7a516b",
+    "bytes": 11306
+  },
+  {
+    "front": "frente2",
+    "source": "validation/README.md",
+    "target": "docs/frentes/20261211-historico/frente2/validation/README.md",
+    "mode": "archival-variant",
+    "sha256": "6e75f42cc23caa349eefc6c0f59630fec8b6865ceeb18f588c1f30377563f319",
+    "bytes": 83023
+  },
+  {
+    "front": "frente2",
+    "source": "validation/catalogo-menu.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/catalogo-menu.cjs",
+    "mode": "archival-variant",
+    "sha256": "d16ee18596df592568b9b3b1e663d83eb7dabc40f51fd16a394750dd4c11e125",
+    "bytes": 38163
+  },
+  {
+    "front": "frente2",
+    "source": "validation/chefe-andar.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/chefe-andar.cjs",
+    "mode": "archival-variant",
+    "sha256": "68f464727d49a9a2bbb3ba38b688f7334a540755c0f3671caa6506506b5baf67",
+    "bytes": 13288
+  },
+  {
+    "front": "frente2",
+    "source": "validation/crescimento-vida.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/crescimento-vida.cjs",
+    "mode": "archival-variant",
+    "sha256": "a7a4abd72530c8fd2376b0d5d9b2a1df8cf71d4dfbf1643821ed6bd7186b777e",
+    "bytes": 11727
+  },
+  {
+    "front": "frente2",
+    "source": "validation/familias-tipos.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/familias-tipos.cjs",
+    "mode": "archival-variant",
+    "sha256": "4cd0691128babfd900813db48bd20ceb4e64279afc67e3f05e2eb1334f725751",
+    "bytes": 7809
+  },
+  {
+    "front": "frente2",
+    "source": "validation/harness.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/harness.cjs",
+    "mode": "archival-variant",
+    "sha256": "4842d91a3ed3772b2ba3dd86ebb51fe25f381d013aefa00a6692618995159084",
+    "bytes": 10905
+  },
+  {
+    "front": "frente2",
+    "source": "validation/inimigos.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/inimigos.cjs",
+    "mode": "archival-variant",
+    "sha256": "2828073f7a9a813f017108dde78d6c70b92f628838dc9d122ae5bd0fd1ed9979",
+    "bytes": 11914
+  },
+  {
+    "front": "frente2",
+    "source": "validation/perfis-inimigos.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/perfis-inimigos.cjs",
+    "mode": "archival-variant",
+    "sha256": "825bdee87b45edc256ca436111a254e394e8eae88f7747126256349845f4f109",
+    "bytes": 5870
+  },
+  {
+    "front": "frente2",
+    "source": "validation/pool-50.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/pool-50.cjs",
+    "mode": "archival-variant",
+    "sha256": "b235a054edeac560349933cb26feb60c1753a4ff82613940d591702f4593a1db",
+    "bytes": 11843
+  },
+  {
+    "front": "frente2",
+    "source": "validation/progressao-inimigos.cjs",
+    "target": "docs/frentes/20261211-historico/frente2/validation/progressao-inimigos.cjs",
+    "mode": "archival-variant",
+    "sha256": "2ecb595639d43b82086e0ec4950732ccdc710d167ffd57d64275528cfd6c6482",
+    "bytes": 8680
+  },
+  {
+    "front": "frente3",
+    "source": "AGENTS.md",
+    "target": "docs/frentes/20261211-historico/frente3/AGENTS.md",
+    "mode": "archival-variant",
+    "sha256": "e0f2d967b30715440480d51ef967608efcea4b4cd45dc9f4b82951bc4f11c8f5",
+    "bytes": 5756
+  },
+  {
+    "front": "frente3",
+    "source": "ATRIBUTOS_E_TEMPO.md",
+    "target": "docs/frentes/20261211-historico/frente3/ATRIBUTOS_E_TEMPO.md",
+    "mode": "archival-variant",
+    "sha256": "ef921da869a52a19bb4d777c43c32e3249295141f3097f5ced1682de7a6f8abb",
+    "bytes": 39194
+  },
+  {
+    "front": "frente3",
+    "source": "COORDENACAO.md",
+    "target": "docs/frentes/20261211-historico/frente3/COORDENACAO.md",
+    "mode": "archival-variant",
+    "sha256": "c3037d77460120fe9ceca776ef2fd6669beed6cd899c6c0bdd21710c29f06b34",
+    "bytes": 104416
+  },
+  {
+    "front": "frente3",
+    "source": "PLANEJAMENTO_COMPARTILHADO.md",
+    "target": "docs/frentes/20261211-historico/frente3/PLANEJAMENTO_COMPARTILHADO.md",
+    "mode": "archival-variant",
+    "sha256": "32b22b834726223f4b3cf4d36c396889a4935551bd791342e1a450f8f3e2093e",
+    "bytes": 21057
+  },
+  {
+    "front": "frente3",
+    "source": "PLANO_PROXIMAS_ETAPAS.md",
+    "target": "docs/frentes/20261211-historico/frente3/PLANO_PROXIMAS_ETAPAS.md",
+    "mode": "archival-variant",
+    "sha256": "8e0aa47ce638fcf5cf91300b3daaafd7e14a82eea5573f30b39b86d45b07bd95",
+    "bytes": 17186
+  },
+  {
+    "front": "frente3",
+    "source": "assets/characters/accumulator-runestones/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/assets/characters/accumulator-runestones/README.md",
+    "mode": "archival-variant",
+    "sha256": "bc9f026fb40268bba760b3307a58aff61993820c70264d23cb8122143eb9a49b",
+    "bytes": 4429
+  },
+  {
+    "front": "frente3",
+    "source": "assets/characters/blacksmith-master/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/assets/characters/blacksmith-master/README.md",
+    "mode": "archival-variant",
+    "sha256": "db53bc86fea6b8b148fde159c5e3854b74ba03f228519c41c814fab8beb13224",
+    "bytes": 2385
+  },
+  {
+    "front": "frente3",
+    "source": "assets/characters/goblin-explorer/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/assets/characters/goblin-explorer/README.md",
+    "mode": "archival-variant",
+    "sha256": "1424f517b6754eaff6c956c90eb44002c8b013eea6097ae7cbef264296e0fb8b",
+    "bytes": 5558
+  },
+  {
+    "front": "frente3",
+    "source": "assets/characters/monk-ascetic/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/assets/characters/monk-ascetic/README.md",
+    "mode": "archival-variant",
+    "sha256": "e3d92cd0f6d9ed089950caaabb2db36e549d8dc2cd68f758c87d3fb6942f9991",
+    "bytes": 4749
+  },
+  {
+    "front": "frente3",
+    "source": "assets/characters/scholar-librarian/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/assets/characters/scholar-librarian/README.md",
+    "mode": "archival-variant",
+    "sha256": "a640a33fa922fe223d63881bc973f1044cb75cf6c7fba6d8ea703039f53b415b",
+    "bytes": 6839
+  },
+  {
+    "front": "frente3",
+    "source": "docs/inimigos/FAMILIAS_E_TIPOS.md",
+    "target": "docs/frentes/20261211-historico/frente3/docs/inimigos/FAMILIAS_E_TIPOS.md",
+    "mode": "archival-variant",
+    "sha256": "e05e2e345ef3f536c5ee775601b2b5985169f6de42585e243af11f745df3ac53",
+    "bytes": 19310
+  },
+  {
+    "front": "frente3",
+    "source": "game.js",
+    "target": "docs/frentes/20261211-historico/frente3/game.js",
+    "mode": "archival-variant",
+    "sha256": "71da2195e98c4e9d517c001783e2245a6238705de81281c047cd7f2079db239e",
+    "bytes": 125116
+  },
+  {
+    "front": "frente3",
+    "source": "gameplay-art.js",
+    "target": "docs/frentes/20261211-historico/frente3/gameplay-art.js",
+    "mode": "archival-variant",
+    "sha256": "5cd1d9400e59222cba4c1faa0934ef23036db69cfc7f5bfbec76df4ce59c8072",
+    "bytes": 75004
+  },
+  {
+    "front": "frente3",
+    "source": "index.html",
+    "target": "docs/frentes/20261211-historico/frente3/index.html",
+    "mode": "archival-variant",
+    "sha256": "7c0e804eb667874708a69c505b16594e687092fc6b5a663fce50cda59fd2f8e6",
+    "bytes": 27309
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/README.md",
+    "target": "previews/classes/accumulator-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "43f40866d15db411615cfce16dd451ff9865e8aa2374dd614a1ab60883abfdb7",
+    "bytes": 2239
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/baseline.json",
+    "target": "previews/classes/accumulator-20261203/baseline.json",
+    "mode": "inactive-missing-path",
+    "sha256": "0c070a66f346afb5468883287b96ca93f8ce99110f3d14d508543307f5752cef",
+    "bytes": 443
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/comparacao-acumulador.png",
+    "target": "previews/classes/accumulator-20261203/comparacao-acumulador.png",
+    "mode": "inactive-missing-path",
+    "sha256": "2999d2700366154a839c9e7913f5d6a48022888896486bce12653e5e6bc05618",
+    "bytes": 501906
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/generated-a.json",
+    "target": "previews/classes/accumulator-20261203/generated-a.json",
+    "mode": "inactive-missing-path",
+    "sha256": "aa11a6f05e85fcbc540800e9f2551e7c7a55e4f8f3201252baa873c1a14e8018",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/generated-b.json",
+    "target": "previews/classes/accumulator-20261203/generated-b.json",
+    "mode": "inactive-missing-path",
+    "sha256": "467324d3053636fd4730508aa4b9e4538597b6a6c9f1eddb994023a7600d0254",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/generated-c.json",
+    "target": "previews/classes/accumulator-20261203/generated-c.json",
+    "mode": "inactive-missing-path",
+    "sha256": "2da4b71abc5f05607e33b4e14ec071616f3fc12c03e894e5919761db4bdd28f8",
+    "bytes": 623
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/generated-results.json",
+    "target": "previews/classes/accumulator-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "7f06a03644371e1c322e0aba61890b47f44519a5bfe9de56273c71d07367078e",
+    "bytes": 1839
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/accumulator-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "a997c06d3b85e6d60afc2c2d2da3e2adb982f9af62bff6f05ccdc516dec1b9e0",
+    "bytes": 3410
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/prompts.json",
+    "target": "previews/classes/accumulator-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "747a34ea34de3cc53bfe9d362a7fa92d9ad3effd17a9cc7d7b5e7a53a42a8ee5",
+    "bytes": 8272
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/proposta-a.png",
+    "target": "previews/classes/accumulator-20261203/proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "479a052f37b1ab49dbe5908bf5b738b7d8d87484f6136d93b6dacdb627b405de",
+    "bytes": 984405
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/proposta-b.png",
+    "target": "previews/classes/accumulator-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "450730617f23734eda61d8558961e398446bcd57b9e47aebb880ca190dbf990d",
+    "bytes": 913558
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/proposta-c.png",
+    "target": "previews/classes/accumulator-20261203/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "696c7b54fdf6a16995eeaaed94ac28bfe237623fbe0ec5054fbd70d085046f6e",
+    "bytes": 828380
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/referencia-provisoria.png",
+    "target": "previews/classes/accumulator-20261203/referencia-provisoria.png",
+    "mode": "inactive-missing-path",
+    "sha256": "646e775a60b1c76d5198ea531e43c0182d83e02d5c849a8c483b38e515180edf",
+    "bytes": 66357
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/registro-entrega.txt",
+    "target": "previews/classes/accumulator-20261203/registro-entrega.txt",
+    "mode": "inactive-missing-path",
+    "sha256": "f5480352e4c9b3f8cfca8e67b7f0268ea748fcc11a6d7b18352db2422855423a",
+    "bytes": 2528
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/validacao.json",
+    "target": "previews/classes/accumulator-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "e102328b3da2ff6d130ba758d3ea54259fcff625da6eaa8e393513a355956665",
+    "bytes": 1156
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-20261203/verificacao.json",
+    "target": "previews/classes/accumulator-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "43f94563efca821f45440b5013197b77053a7b85444a732f0e2c68225f705497",
+    "bytes": 1170
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/README.md",
+    "target": "previews/classes/accumulator-refined-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "d8e8569eb80cbaef97e527668f845bc5fbe51803a9a059b4427fe9ff61843d2e",
+    "bytes": 2255
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/comparacao-acumulador.png",
+    "target": "previews/classes/accumulator-refined-20261204/comparacao-acumulador.png",
+    "mode": "inactive-missing-path",
+    "sha256": "95b8435338c3a2af781c1db98466b4ec5745379e2514535f86be89bb163eb674",
+    "bytes": 555218
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/condutor-anterior.png",
+    "target": "previews/classes/accumulator-refined-20261204/condutor-anterior.png",
+    "mode": "inactive-missing-path",
+    "sha256": "696c7b54fdf6a16995eeaaed94ac28bfe237623fbe0ec5054fbd70d085046f6e",
+    "bytes": 828380
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/generated-a.json",
+    "target": "previews/classes/accumulator-refined-20261204/generated-a.json",
+    "mode": "inactive-missing-path",
+    "sha256": "f071d900582c4d52dc2fa819e8aa34f0bffa9eb7211c8e01aa5e5aad0b7da694",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/generated-b.json",
+    "target": "previews/classes/accumulator-refined-20261204/generated-b.json",
+    "mode": "inactive-missing-path",
+    "sha256": "e6ecdb14f60d54b0c5f398f9f0bbd3d4e55561fb4cbea0f250510add0c18cbef",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/generated-c.json",
+    "target": "previews/classes/accumulator-refined-20261204/generated-c.json",
+    "mode": "inactive-missing-path",
+    "sha256": "0cb9826a64dea88623c4aee7be6f26a8b0339712c89bf07b964e189da629b6ec",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/generated-results.json",
+    "target": "previews/classes/accumulator-refined-20261204/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "0f34b411b2eafbbfd50ab980e5a638edaef8efe6b218a584d0b5680ce53aa533",
+    "bytes": 1806
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/montar-comparacao.cjs",
+    "target": "previews/classes/accumulator-refined-20261204/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "52e7146f5cff1eb842c8a04568abc2527bfbc50031961e88a8f05853f3ceacd1",
+    "bytes": 3397
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/prompts.json",
+    "target": "previews/classes/accumulator-refined-20261204/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "ea95aa51055e046c399593cabc57f1b79c1cfdaff0dde91ebc2b8c28b4cdf35d",
+    "bytes": 9400
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/proposta-b.png",
+    "target": "previews/classes/accumulator-refined-20261204/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "2ef54f470f3dade1d3ce42c9e1ec303454a14c3b595d682fd02c827865f5c2fd",
+    "bytes": 898471
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/proposta-c.png",
+    "target": "previews/classes/accumulator-refined-20261204/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "6d7744ca7a28d4dc873b9680dc6b929d6881587f8dd3091bf15e650f4f2ca78a",
+    "bytes": 925880
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/registro-entrega.txt",
+    "target": "previews/classes/accumulator-refined-20261204/registro-entrega.txt",
+    "mode": "inactive-missing-path",
+    "sha256": "87d2dc181a25726fb5062a8b7f33ecae390fa9903f47919a41221a7c44b4661c",
+    "bytes": 2310
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/validacao.json",
+    "target": "previews/classes/accumulator-refined-20261204/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "43a861eafb2303693b424d0be862b84cad0c8245bb00f46258af2e2e90534f56",
+    "bytes": 1157
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-refined-20261204/verificacao.json",
+    "target": "previews/classes/accumulator-refined-20261204/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "cd529a0757585659cd17d9a621e92a05ec7172b4691e3f808e93400c97efa994",
+    "bytes": 1182
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/accumulator-runestones/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/accumulator-runestones/validation.json",
+    "mode": "archival-variant",
+    "sha256": "adcfca7d2b005b1f818ca0d282e31ff067feb64e6026e9a18e1bfebb1401d909",
+    "bytes": 4326
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/README.md",
+    "target": "previews/classes/alchemist-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "5a0a666611f4374055d459f52732155c0e06f93b1ecc78660f3bc103162976d0",
+    "bytes": 2128
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/alquimista-atual.png",
+    "target": "previews/classes/alchemist-20261202/alquimista-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "97e731ed6aa4c43dbfcab06ef4408826bd80f536aa02d86d1cc143453df0fc9d",
+    "bytes": 34077
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/alquimista-proposta-a.png",
+    "target": "previews/classes/alchemist-20261202/alquimista-proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "a2bac229add01cbe738ea857ac9a337a9154fc15b4bc79b3ee2a9b491a451cfd",
+    "bytes": 1050007
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/alquimista-proposta-b.png",
+    "target": "previews/classes/alchemist-20261202/alquimista-proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "bed817fefb0b8cce91b5d2931cee89e7d356bfb99ace3e9d4e006753afcb1fff",
+    "bytes": 1022039
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/alquimista-proposta-c.png",
+    "target": "previews/classes/alchemist-20261202/alquimista-proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "c4cc0d5828e72fe6a393849668c9c6ae2b4584a9eaa7a2dc95dadb888c5300f4",
+    "bytes": 1086455
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/comparacao-alquimista.png",
+    "target": "previews/classes/alchemist-20261202/comparacao-alquimista.png",
+    "mode": "inactive-missing-path",
+    "sha256": "dbd9624433ff91917b5fd778834653f0f05eaa780bb48b2902228f5ad279b5b6",
+    "bytes": 473921
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/generated-results.json",
+    "target": "previews/classes/alchemist-20261202/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "419b131d3577435be6d83efe694fe57221260d052dce131ab4a06b449b193058",
+    "bytes": 744
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/montar-comparacao.cjs",
+    "target": "previews/classes/alchemist-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "d580fb9fe27b6ca119a266fe7aa7ec8a84428eef2790e3c33353c2b707534a1f",
+    "bytes": 3393
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/prompts.json",
+    "target": "previews/classes/alchemist-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "48eaca6a0e9f95086c4be84931fad216e94372b18d5369bb90dda934bc9e0ad7",
+    "bytes": 10233
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/validacao.json",
+    "target": "previews/classes/alchemist-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "eeed860b1d94ee845ffc3e3ead666eb5beb7ca8fd6a11cfa0a38bb85e2a88966",
+    "bytes": 1180
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/alchemist-20261202/verificacao.json",
+    "target": "previews/classes/alchemist-20261202/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "87d19bb7c61b1576e643bc194d2285c753c2df973a7474610367db7fea8c1f59",
+    "bytes": 2815
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/README.md",
+    "target": "previews/classes/berserker-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "b3abaa19bfebdf3a014e39f41966c85618934d79d1bb81926e84c14f4217accb",
+    "bytes": 1898
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/atual.png",
+    "target": "previews/classes/berserker-20261202/atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "b9b766c2311d4d9d35c206e610ee1cdc9de87da99e5f8be5dd046d4667e8b23d",
+    "bytes": 23406
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/comparacao-berserker.png",
+    "target": "previews/classes/berserker-20261202/comparacao-berserker.png",
+    "mode": "inactive-missing-path",
+    "sha256": "e7439382efedfac85e31c61ef6ad844b0613acb942c3648bad38c4e4e8eefe57",
+    "bytes": 472631
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/generated-results.json",
+    "target": "previews/classes/berserker-20261202/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "05ef990d60a14079dac34b7f017b2a3e257be16cbfeaa57059d6ddfddae25187",
+    "bytes": 711
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/montar-comparacao.cjs",
+    "target": "previews/classes/berserker-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "890a715ff9248d746f1b60c80ab60a26d0b710901ea6eb415fd712b30acacfec",
+    "bytes": 3357
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/prompts.json",
+    "target": "previews/classes/berserker-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "1bc803208cdc41a787f41b84ff6ca8493fa7787393e41bc87801722738590f40",
+    "bytes": 10024
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/proposta-b.png",
+    "target": "previews/classes/berserker-20261202/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "b6320a8d6b9d7607fb2a9071209ee7bc230534e38007e6d701fa4e2374922a82",
+    "bytes": 869666
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/proposta-c.png",
+    "target": "previews/classes/berserker-20261202/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "3f3132fde70c24c93590da0880fe845aaef13733994b4a517b9158b2a47ca7b9",
+    "bytes": 1032320
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/validacao.json",
+    "target": "previews/classes/berserker-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "fdb061d60c46be364179f411248ca977ac1d08db59239fc6602cad55c5c186e3",
+    "bytes": 1137
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-20261202/verificacao.json",
+    "target": "previews/classes/berserker-20261202/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "f87ada1929a4313a2c721ad1af1e1d95753a9aba670548ecaa01e06723754c6d",
+    "bytes": 3142
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/berserker-wild/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/berserker-wild/validation.json",
+    "mode": "archival-variant",
+    "sha256": "005986c099f6d115581686bc1e66e06e1409c50623cdc1045bfa31ee6db10847",
+    "bytes": 435
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/README.md",
+    "target": "previews/classes/blacksmith-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "4111b95fd6bcc8f27dc6ea6399b9bbdfeeaa9b99a954eae5c4f6f2817674fc53",
+    "bytes": 1888
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/atual.png",
+    "target": "previews/classes/blacksmith-20261203/atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5bc112b71020e5de1e254626388235f774b17ef47081ba571fe42b0264dae186",
+    "bytes": 24834
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/comparacao-ferreiro.png",
+    "target": "previews/classes/blacksmith-20261203/comparacao-ferreiro.png",
+    "mode": "inactive-missing-path",
+    "sha256": "ca012605a7cdaff87251b803880c15a3a591f9a04cb0cc2a5b91ffdc5a12c534",
+    "bytes": 456622
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/generated-results.json",
+    "target": "previews/classes/blacksmith-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6a529eee73235d0384c0dc100efa5c32d64be05adb703daf4cb8777445aa5f6e",
+    "bytes": 711
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/blacksmith-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "b1d03aa95721adf6c1f02837a62ba68692874aa2430ba45a82b6422631473341",
+    "bytes": 3364
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/prompts.json",
+    "target": "previews/classes/blacksmith-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6537939c4dab8bab41a9cdbad69cc6253335c0d26837fcebc11bd94665d4bcca",
+    "bytes": 10594
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/proposta-a.png",
+    "target": "previews/classes/blacksmith-20261203/proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "747049e80c2ccffd6db7e6674aa6f7a9d2562b30a27c9bd4d7b735592d204893",
+    "bytes": 1036201
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/proposta-b.png",
+    "target": "previews/classes/blacksmith-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "48db1ce081c231064ad125f3a5923d7233e63ca13b84a320d5eb5577e8c26691",
+    "bytes": 1048425
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/validacao.json",
+    "target": "previews/classes/blacksmith-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "35ac1ec66884b1a040f64d67d7237581a457d6c4e29cb4aac56df5ddac22c34c",
+    "bytes": 1137
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-20261203/verificacao.json",
+    "target": "previews/classes/blacksmith-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "3dfa462df2f407277e5f7c476f49ab70f41821e5e3d9f837e5c6d2693c2d65b1",
+    "bytes": 4172
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/blacksmith-master/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/blacksmith-master/validation.json",
+    "mode": "archival-variant",
+    "sha256": "3b6529c651c92931b938ca2ddc398b982568ae1addf732eb3a2f0373750c001f",
+    "bytes": 435
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/README.md",
+    "target": "previews/classes/elementalist-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "b6922d35f85067e197e020b8b1a5e8e195be0074c8c6122b7d872db229692b2a",
+    "bytes": 1982
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/comparacao-elementalista.png",
+    "target": "previews/classes/elementalist-20261202/comparacao-elementalista.png",
+    "mode": "inactive-missing-path",
+    "sha256": "7dc6e85c92aea3e4da699e768c7f616e9a298e51101b64ad60ff0d7ea1b9f7d3",
+    "bytes": 459908
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/elementalista-atual.png",
+    "target": "previews/classes/elementalist-20261202/elementalista-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "91a99940697916a4256a2040f4de44407c8508a37db97bd3e25f60c9d92d1032",
+    "bytes": 30803
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/elementalista-proposta-a.png",
+    "target": "previews/classes/elementalist-20261202/elementalista-proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "cde71f2e0f23208b8800b31e9a2baef79fe05218794102aa81884e364e706c1e",
+    "bytes": 865002
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/elementalista-proposta-c.png",
+    "target": "previews/classes/elementalist-20261202/elementalista-proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "8084f5f19c026b0288f1683acf95170a59c228486f85a7d636f8e62c21c0c822",
+    "bytes": 885559
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/montar-comparacao.cjs",
+    "target": "previews/classes/elementalist-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "17602f67f7c91efa7d6581457ec1896bd8944fc1bc1850e11289290a2a9415e7",
+    "bytes": 3398
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/prompts.json",
+    "target": "previews/classes/elementalist-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "c34262bf4cdc58a60367b66e4fcd0ae5cff333eb0e0626b74381e2318d6f552a",
+    "bytes": 8157
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/validacao.json",
+    "target": "previews/classes/elementalist-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "9c34e0de864c5089363bea7254d13293aed78fc11c75ff0c6620975a0425ad33",
+    "bytes": 1285
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-20261202/verificacao.json",
+    "target": "previews/classes/elementalist-20261202/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "21f220d499617682a6ab4095cc5bc30b6a493fc3756ad095ef613ff384a98d4a",
+    "bytes": 671
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/elementalist-split/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/elementalist-split/validation.json",
+    "mode": "archival-variant",
+    "sha256": "070779bd6780f8597ce631342d0648d56462f016666795ac7903bb8105c87c97",
+    "bytes": 412
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/README.md",
+    "target": "previews/classes/guardian-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "71d2fb63e8cdc23bc837003e3ba2a65dac16a962b7d5c2083454079aaed6c003",
+    "bytes": 2160
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/comparacao-guardiao.png",
+    "target": "previews/classes/guardian-20261202/comparacao-guardiao.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5f7c91cf09b8edec69a815e14732918690ccb5de299b1f830bee1e793e98220b",
+    "bytes": 536106
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/guardiao-atual.png",
+    "target": "previews/classes/guardian-20261202/guardiao-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5f3e3ed1b5debb6cb66c76539ea537d97ddded13526931756fdfef0b81690d19",
+    "bytes": 32066
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/guardiao-proposta-a.png",
+    "target": "previews/classes/guardian-20261202/guardiao-proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "c9ac17b220220bdbba463df1bc4760a870cbe6adabe6bbf3a2cd0de8e41e83e5",
+    "bytes": 1127791
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/guardiao-proposta-c.png",
+    "target": "previews/classes/guardian-20261202/guardiao-proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "3d18d7c8921f36967924c8b19d3dd198d5a1e9b4cc5ccb3de86756a55b53747a",
+    "bytes": 983090
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/montar-comparacao.cjs",
+    "target": "previews/classes/guardian-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "bc178348d901edeb3d405644e4b4ce39df520d855e3141b2015af855c7a67b76",
+    "bytes": 3373
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/prompts.json",
+    "target": "previews/classes/guardian-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "2d4b19723946c1cd1a671080b7a82f638ceca4e82169a7d398f49d2d73c7ce1a",
+    "bytes": 7194
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/validacao.json",
+    "target": "previews/classes/guardian-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "25642f69cf89e8d1ffce010c57718e20e0cfaeec5ca53e9d6c7b2843314c2a36",
+    "bytes": 1264
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-20261202/verificacao.json",
+    "target": "previews/classes/guardian-20261202/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "a9caf7c4dede9cc3aa76261e28722b572a90b28a03020661a3e0869a09721406",
+    "bytes": 735
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/guardian-steel/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/guardian-steel/validation.json",
+    "mode": "archival-variant",
+    "sha256": "255ec5f55eca6776315d90767dbdfd75579301d12f7e99e64f41a8d7a55efd73",
+    "bytes": 348
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/README.md",
+    "target": "previews/classes/healer-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "1c69f961813a0ce2a1e5b2026631aaf7d2d3ac18cf4535b3a22889f41ce804cf",
+    "bytes": 1845
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/atual.png",
+    "target": "previews/classes/healer-20261203/atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "4bf3fdf3ab6c680dda515f486fa4465b4633be62e91efb13d15f865cc9567bca",
+    "bytes": 21932
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/comparacao-curandeiro.png",
+    "target": "previews/classes/healer-20261203/comparacao-curandeiro.png",
+    "mode": "inactive-missing-path",
+    "sha256": "fce0cc353ab30ca941319c582eff06859b45327827ad52d583b0d83ba887a9e3",
+    "bytes": 475192
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/generated-results.json",
+    "target": "previews/classes/healer-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "8ebb2a59bae68240c309ab3bc7c1a390d5eb0003f05a0815e3c6f655d8f45a11",
+    "bytes": 711
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/healer-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "8862cf6f9e3351a80a8bbd065d7e251bba0bfab67df34e15e37de90ee4d0b675",
+    "bytes": 3347
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/prompts.json",
+    "target": "previews/classes/healer-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "9cffc3dfc34e2228b440e9030f70a34afd5a67e484881100d754c2b0e8eec892",
+    "bytes": 9870
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/proposta-a.png",
+    "target": "previews/classes/healer-20261203/proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5dec6aa5f2eefd3cdb399a51b58dee07791498e81ccc6062bd521b0014c6d041",
+    "bytes": 866699
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/proposta-b.png",
+    "target": "previews/classes/healer-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "4b104ec4272f7144c32325a34f2648fc00b346b262e00ffc86e126dde3956de3",
+    "bytes": 903717
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/proposta-c.png",
+    "target": "previews/classes/healer-20261203/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "0d928d9e89c48d4a9243b3fb7f3e83bf1a41e99ce70ab9bec2507e4585ba2ebb",
+    "bytes": 890746
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/validacao.json",
+    "target": "previews/classes/healer-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "acb8a6956701650704c330bc9d3849d9f8b44f4d0c5885680d94f89b5cb39d1c",
+    "bytes": 1137
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-20261203/verificacao.json",
+    "target": "previews/classes/healer-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "062db849bdf08a24fd5ff80f7c4729b8d627bd619940dbf8c2303ce5cc8fa5d8",
+    "bytes": 3474
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-hierophant/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/healer-hierophant/validation.json",
+    "mode": "archival-variant",
+    "sha256": "73cbd700ca032900c7c7b7cb0db35e9d3360549925c0724224284ce497374242",
+    "bytes": 435
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/README.md",
+    "target": "previews/classes/healer-striking-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "504a69170f238e15185b8cd1c157338df7ecfa995f8800c10ac7c2a78b622097",
+    "bytes": 1816
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/atual.png",
+    "target": "previews/classes/healer-striking-20261203/atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "4bf3fdf3ab6c680dda515f486fa4465b4633be62e91efb13d15f865cc9567bca",
+    "bytes": 21932
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/comparacao-curandeiro.png",
+    "target": "previews/classes/healer-striking-20261203/comparacao-curandeiro.png",
+    "mode": "inactive-missing-path",
+    "sha256": "64bcab80d36ae6061f5cf98e87fc29bfa60144afcc05887c6aa99fcda855a981",
+    "bytes": 500924
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/generated-results.json",
+    "target": "previews/classes/healer-striking-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "cf00fb4e3ec2530f780cb6b478a54ea0ecd323abb3240b6c1fd81007c7c00c59",
+    "bytes": 711
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/healer-striking-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "56eb93e8dfc1139e3d42404ac90b2cf24bf7c05fd7e5a88239c6b3c16a099c3f",
+    "bytes": 3384
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/prompts.json",
+    "target": "previews/classes/healer-striking-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "d2fe73ecc6340a016e131069e47b433f6ca91b34d9a46ce677a43c77a46e5558",
+    "bytes": 10787
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/proposta-b.png",
+    "target": "previews/classes/healer-striking-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "0917e70307621abd77db6e988f0a62f207c71c373807e6b6a18541a11b07ca42",
+    "bytes": 962892
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/proposta-c.png",
+    "target": "previews/classes/healer-striking-20261203/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "bdf38a54d0e3ce2870b896790c9e1f77b879a3b8732051c1a8886a1024f7b6ff",
+    "bytes": 1095622
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/validacao.json",
+    "target": "previews/classes/healer-striking-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "7e8fb52a845da9fb777b634bebc1db0abdef0cf65f017d0c46911ce0ad4fbb30",
+    "bytes": 1137
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/healer-striking-20261203/verificacao.json",
+    "target": "previews/classes/healer-striking-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "85c70d63ce6890755e6a37dd8b40c387495dfb5dcec2950817dc317d0105d2f8",
+    "bytes": 5251
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/README.md",
+    "target": "previews/classes/monk-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "6b5b35c18aac02cb499a3e08b652a81db50f9f11a672f8b2724ad66bb971e23a",
+    "bytes": 1934
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/baseline.json",
+    "target": "previews/classes/monk-20261203/baseline.json",
+    "mode": "inactive-missing-path",
+    "sha256": "21051295a3e9b09d96448406c5a0c442366662290a6f3b74af5d2555b115fc1f",
+    "bytes": 430
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/comparacao-monge.png",
+    "target": "previews/classes/monk-20261203/comparacao-monge.png",
+    "mode": "inactive-missing-path",
+    "sha256": "6052549c83682b631aa78eae4e17c3aefc7fa16194aac9d2bc456627ca88b5bb",
+    "bytes": 497349
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/generated-results.json",
+    "target": "previews/classes/monk-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "d6cc2467fc5db18cf3c69c50df5dacdd8650a0e7a6e7015c6dc0bc5abec7a956",
+    "bytes": 1806
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/monk-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "8e06da00cf5456907893d3b8a50f07c8ba79b985f36ed2c9af0869271daeeaf5",
+    "bytes": 3381
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/prompts.json",
+    "target": "previews/classes/monk-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6a2905d9fb7c1a8cc2180d4d810a9723e5b78897cbb34d5c4f8388328836c1ad",
+    "bytes": 7164
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/proposta-b.png",
+    "target": "previews/classes/monk-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "520d44803ce28290d8e814ce613f2f6871d444c63e0c97265ccadaeba2ed505f",
+    "bytes": 897775
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/proposta-c.png",
+    "target": "previews/classes/monk-20261203/proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "0a5e95cbf6d6e617a9b9d668545a9df4a757732e1b86465b669f77af2b39316f",
+    "bytes": 819049
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/referencia-provisoria.png",
+    "target": "previews/classes/monk-20261203/referencia-provisoria.png",
+    "mode": "inactive-missing-path",
+    "sha256": "646e775a60b1c76d5198ea531e43c0182d83e02d5c849a8c483b38e515180edf",
+    "bytes": 66357
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/registro-entrega.txt",
+    "target": "previews/classes/monk-20261203/registro-entrega.txt",
+    "mode": "inactive-missing-path",
+    "sha256": "6b4a52884e05dc1915d2b6f98c7f5a72792d39a41b648c96a01daa8ec85df0a7",
+    "bytes": 2094
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/validacao.json",
+    "target": "previews/classes/monk-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "d15a15236548d425519a72ea0c98e0102365829119e20803d5420b2cbacb24cf",
+    "bytes": 1156
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-20261203/verificacao.json",
+    "target": "previews/classes/monk-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "b2fa7710d4884cc6262e49ba7efcaff5507985ff3f431574c286cc6ca0a61b17",
+    "bytes": 1098
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-ascetic/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/monk-ascetic/README.md",
+    "mode": "archival-variant",
+    "sha256": "817b7f22962621efb7f79904df8b70eb49dc0121c93f7a6a02ad26cdfd20f1be",
+    "bytes": 866
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/monk-ascetic/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/monk-ascetic/validation.json",
+    "mode": "archival-variant",
+    "sha256": "8b769c582933b8b3732b299e93a7d8c6ac2a87d0976679bef9eb44454d1d0085",
+    "bytes": 4296
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/README.md",
+    "target": "previews/classes/poison-dark-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "a53d7546b9196989fd930f2ded06a94446080f6e3740ccd7331c2adba67706be",
+    "bytes": 2091
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/atual.png",
+    "target": "previews/classes/poison-dark-20261202/atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "97e731ed6aa4c43dbfcab06ef4408826bd80f536aa02d86d1cc143453df0fc9d",
+    "bytes": 34077
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/comparacao-veneno.png",
+    "target": "previews/classes/poison-dark-20261202/comparacao-veneno.png",
+    "mode": "inactive-missing-path",
+    "sha256": "f8059fe9942959bf93339133461ab23186dc6ef40547f0c167243c9bac4f937e",
+    "bytes": 460511
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/generated-results.json",
+    "target": "previews/classes/poison-dark-20261202/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6adf0fdb545a2b426df67d52373bb4722e3f966332f9651f93a5c4412af8218f",
+    "bytes": 711
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/montar-comparacao.cjs",
+    "target": "previews/classes/poison-dark-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "63b80bcc387541215245ce25e22b5fef886479c36ecfa6fbf05791fb56341433",
+    "bytes": 3354
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/prompts.json",
+    "target": "previews/classes/poison-dark-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "f48a9a5bab36f97f3b3059e02610c46380b6b5c9f0d912aa74bd3cfacc00064b",
+    "bytes": 9833
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/proposta-a.png",
+    "target": "previews/classes/poison-dark-20261202/proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "0b2d896f449cb68a9a45beb74db16ec9f4e590e4df6a7158c3859a548a4be9e1",
+    "bytes": 836004
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/proposta-b.png",
+    "target": "previews/classes/poison-dark-20261202/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "df2d0611b6a1b5eaaa037a161bdc9fe0a034eb914b491e7062f7d27a8a46097f",
+    "bytes": 918831
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/validacao.json",
+    "target": "previews/classes/poison-dark-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "e21a6b47b97e43eb92734bcdb90e7efae8a4af2561325c71b1a69b2397cfd6df",
+    "bytes": 1136
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poison-dark-20261202/verificacao.json",
+    "target": "previews/classes/poison-dark-20261202/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "4faf22db6a0d0ec9a0ba3d9a99e0fc28419d792567a2e9a5ef14f3322985e10f",
+    "bytes": 4565
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/poisoner-dark/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/poisoner-dark/validation.json",
+    "mode": "archival-variant",
+    "sha256": "a3ba07cf01020c98cd0c61e9f441e9f7c386b7753222543f150768b0d722f243",
+    "bytes": 435
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/README.md",
+    "target": "previews/classes/scholar-20261203/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "c94fb09176a0e48b0c0b9d0cfb0c64e5322a66287cf0eafece5c2235f424c0f8",
+    "bytes": 1955
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/baseline.json",
+    "target": "previews/classes/scholar-20261203/baseline.json",
+    "mode": "inactive-missing-path",
+    "sha256": "3aea155439da43f215cccf98093e6c97e8f9c84986ffb0664ca8be848f3eb85a",
+    "bytes": 509
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/comparacao-estudioso.png",
+    "target": "previews/classes/scholar-20261203/comparacao-estudioso.png",
+    "mode": "inactive-missing-path",
+    "sha256": "da0713c08d5864ac959fcddb31842568d60700028e8ef23debb841b1800d7461",
+    "bytes": 509837
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/generated-results.json",
+    "target": "previews/classes/scholar-20261203/generated-results.json",
+    "mode": "inactive-missing-path",
+    "sha256": "49d79f07ce2e6780628da3f65613230f5c49c5d360d850bb088b96e239bc2ce6",
+    "bytes": 1806
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/montar-comparacao.cjs",
+    "target": "previews/classes/scholar-20261203/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "546395aff7e9f2ee58962a77e1e67b013e195d882807569775784476294db758",
+    "bytes": 3398
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/prompts.json",
+    "target": "previews/classes/scholar-20261203/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "c089cd53b754e07b36620d69ffd5f52eb6789337762eef5cb30565b47cdaa9f6",
+    "bytes": 7149
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/proposta-a.png",
+    "target": "previews/classes/scholar-20261203/proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "f10864b15eb962df4324221cf0c09bd543a25d7327fa714f3e80051bc77bcd5c",
+    "bytes": 899974
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/proposta-b.png",
+    "target": "previews/classes/scholar-20261203/proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "8a3d7459ab6df2bf49dbaaa7ca3b4be44de453f019ce55d023c2e646de1b8c96",
+    "bytes": 908783
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/referencia-provisoria.png",
+    "target": "previews/classes/scholar-20261203/referencia-provisoria.png",
+    "mode": "inactive-missing-path",
+    "sha256": "646e775a60b1c76d5198ea531e43c0182d83e02d5c849a8c483b38e515180edf",
+    "bytes": 66357
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/registro-entrega.txt",
+    "target": "previews/classes/scholar-20261203/registro-entrega.txt",
+    "mode": "inactive-missing-path",
+    "sha256": "1855cf512a6014f581dd36f8ef5ce1f9960d0ed38c450babd5165e0a45ba5609",
+    "bytes": 2129
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/validacao.json",
+    "target": "previews/classes/scholar-20261203/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "0f93b58bd227d9f2bcfe03512837ffdcff175b28f1fd54ef774380344f1fd79b",
+    "bytes": 1156
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-20261203/verificacao.json",
+    "target": "previews/classes/scholar-20261203/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "b6fab317cd37cd5900b879db27015f3f3cba43600e707c976179b342ca5a3263",
+    "bytes": 2965
+  },
+  {
+    "front": "frente3",
+    "source": "previews/classes/scholar-librarian/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/classes/scholar-librarian/validation.json",
+    "mode": "archival-variant",
+    "sha256": "3efffbc88288fb50508581edc6f04a91ea091553f14f303892bf0177d06281b5",
+    "bytes": 4311
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/README.md",
+    "target": "previews/races/goblin-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "0f8c2f130b0d9f7f10174c54db38af724b5753e45784d16ac583f6ca85aa92e5",
+    "bytes": 1835
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/comparacao-goblin.png",
+    "target": "previews/races/goblin-20261204/comparacao-goblin.png",
+    "mode": "inactive-missing-path",
+    "sha256": "14592a9fdfbdfabb5e65bd0ca8723af0e04bc4ad64b7540744e2a93364785247",
+    "bytes": 686633
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/generated-a.json",
+    "target": "previews/races/goblin-20261204/generated-a.json",
+    "mode": "inactive-missing-path",
+    "sha256": "fe99a24c8f8f08b351feb2cdb5813f327b686618474ce1252fb6818c6ca21e55",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/generated-b.json",
+    "target": "previews/races/goblin-20261204/generated-b.json",
+    "mode": "inactive-missing-path",
+    "sha256": "ef118fa632a8d4bbeb66c46c73feb1801afe3aba0871e1abfdf308b4f0aeca81",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/generated-c.json",
+    "target": "previews/races/goblin-20261204/generated-c.json",
+    "mode": "inactive-missing-path",
+    "sha256": "086efb7d6ae0d2d1803ebcc86f312b0ab126948d219209e3888696dad97c7de8",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/goblin-a-agil.png",
+    "target": "previews/races/goblin-20261204/goblin-a-agil.png",
+    "mode": "inactive-missing-path",
+    "sha256": "73a6c7b09a68bd322d281606b3dacb913c9f50d271c9d98b5bc391929b815c99",
+    "bytes": 920686
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/goblin-atual.png",
+    "target": "previews/races/goblin-20261204/goblin-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5e7788c0cbd94be6c9992bff5b8773be0ad46b8d1dd18c909c1a7c5f2b8b291e",
+    "bytes": 31440
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/goblin-b-robusto.png",
+    "target": "previews/races/goblin-20261204/goblin-b-robusto.png",
+    "mode": "inactive-missing-path",
+    "sha256": "a8530dd4f929e99cd7c6d5f6c759451011d8d332cd0fd86f7a187137b1cd3bf1",
+    "bytes": 1304878
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/goblin-c-matreiro.png",
+    "target": "previews/races/goblin-20261204/goblin-c-matreiro.png",
+    "mode": "inactive-missing-path",
+    "sha256": "ff54a5f5339f7aeba06e30dcb327104cd120ac8d7e1af429657d0cf9e125d1df",
+    "bytes": 1069644
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/make-preview.cjs",
+    "target": "previews/races/goblin-20261204/make-preview.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "31ce00026a94624af1f4b958a9209221115c57163188b24f1d312e5e9312c78a",
+    "bytes": 3175
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/prompts.json",
+    "target": "previews/races/goblin-20261204/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "73a3d120b7641f4760bfe5669453930ea617e5496c883acdf35a831d420116ba",
+    "bytes": 9522
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/traje-aventureiro-aprovado.png",
+    "target": "previews/races/goblin-20261204/traje-aventureiro-aprovado.png",
+    "mode": "inactive-missing-path",
+    "sha256": "90f1b1663e6d035cd39c89f7bb145f4e74b28fe792e362ef4c2cd47c133310c1",
+    "bytes": 961649
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/validacao.json",
+    "target": "previews/races/goblin-20261204/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "33a1e68b02333294b1b79416d3b32e86331c80f4df72053bc3e025642a8127e5",
+    "bytes": 1546
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-20261204/verificacao.json",
+    "target": "previews/races/goblin-20261204/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "aa46070123c1de006824732ce03b30c86959833fb98c72c9f91e8a0bbc54e2ca",
+    "bytes": 1152
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-classes-20261204/make-preview.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/previews/races/goblin-classes-20261204/make-preview.cjs",
+    "mode": "archival-variant",
+    "sha256": "c4a01723959b7ff9d7c8f060dd0fb4c71d257da8f8a455752ebd87d878e4c7f5",
+    "bytes": 4165
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-explorer/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/previews/races/goblin-explorer/README.md",
+    "mode": "archival-variant",
+    "sha256": "2ae4c5b52d2548b31eed6b520d4c334fbfdc92abff53d966c6d1ef7c8ca5f1cc",
+    "bytes": 1229
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-explorer/index.html",
+    "target": "docs/frentes/20261211-historico/frente3/previews/races/goblin-explorer/index.html",
+    "mode": "archival-variant",
+    "sha256": "51d4732fc9d7e480ac633c0ffa18665fa00d32f55a70d36bc7cd3cef222b3b73",
+    "bytes": 1416
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-explorer/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/races/goblin-explorer/validation.json",
+    "mode": "archival-variant",
+    "sha256": "4f5185820c3f18dca8345980110e28389720f849767075a180a24428f5a5d02b",
+    "bytes": 4605
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/README.md",
+    "target": "previews/races/goblin-greed-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "cc3deb783a5233700d6c69f21a602992ece649ae820e1fb43637fabdbc494238",
+    "bytes": 1958
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/comparacao-goblin.png",
+    "target": "previews/races/goblin-greed-20261204/comparacao-goblin.png",
+    "mode": "inactive-missing-path",
+    "sha256": "859a58ff8f925fb1525b0c27949ed014d143cece2b9e201a68054107a2a32d1b",
+    "bytes": 763314
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/generated-a.json",
+    "target": "previews/races/goblin-greed-20261204/generated-a.json",
+    "mode": "inactive-missing-path",
+    "sha256": "97091342cdecf2466e78c7651d15a942933734a997c20f504a5ef45d747e3086",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/generated-b.json",
+    "target": "previews/races/goblin-greed-20261204/generated-b.json",
+    "mode": "inactive-missing-path",
+    "sha256": "d960cb1f9da6c624f703a5a4d57bb1354f344b5dbf60da43754dd0e3b2b9acb2",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/generated-c.json",
+    "target": "previews/races/goblin-greed-20261204/generated-c.json",
+    "mode": "inactive-missing-path",
+    "sha256": "069cb85d72202b23dfff1a2b48b9c7e62311dd9388bb3282cbc309c6aa2ef4a7",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/goblin-a-cobicoso.png",
+    "target": "previews/races/goblin-greed-20261204/goblin-a-cobicoso.png",
+    "mode": "inactive-missing-path",
+    "sha256": "7d80d272d8a57bf8b82fd0e357622c29e07fca056ff86ebf8cd648e0b021d110",
+    "bytes": 1255031
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/goblin-atual.png",
+    "target": "previews/races/goblin-greed-20261204/goblin-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5e7788c0cbd94be6c9992bff5b8773be0ad46b8d1dd18c909c1a7c5f2b8b291e",
+    "bytes": 31440
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/goblin-b-possessivo.png",
+    "target": "previews/races/goblin-greed-20261204/goblin-b-possessivo.png",
+    "mode": "inactive-missing-path",
+    "sha256": "c65c87bfb09489f39d536dee83c7422b73650af23caddcb4e0ae099241855183",
+    "bytes": 1517998
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/goblin-c-ostentador.png",
+    "target": "previews/races/goblin-greed-20261204/goblin-c-ostentador.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5b28dcbe8aefbe228de1a643785897b10f6108aea2a543bca41a1f8488be6c7d",
+    "bytes": 1389124
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/make-preview.cjs",
+    "target": "previews/races/goblin-greed-20261204/make-preview.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "e97c3a527a6c458419eef96d29829c071dc52eda8d412adafb268049273b4f45",
+    "bytes": 3137
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/prompts.json",
+    "target": "previews/races/goblin-greed-20261204/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6ba193a0f0fb025d59146a35f5332903c924a657c8b7ed930cee98aa67e42032",
+    "bytes": 11809
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/traje-aventureiro-aprovado.png",
+    "target": "previews/races/goblin-greed-20261204/traje-aventureiro-aprovado.png",
+    "mode": "inactive-missing-path",
+    "sha256": "90f1b1663e6d035cd39c89f7bb145f4e74b28fe792e362ef4c2cd47c133310c1",
+    "bytes": 961649
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/validacao.json",
+    "target": "previews/races/goblin-greed-20261204/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "3989b08dd493c0da8b18888f05baf60139a0fa6853fbfc8799cef3026be1856b",
+    "bytes": 1553
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-greed-20261204/verificacao.json",
+    "target": "previews/races/goblin-greed-20261204/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "3fb81b610219949ad284d8ba312364ee768eb7e52ab88db517e9bc1692acf18e",
+    "bytes": 1194
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/README.md",
+    "target": "previews/races/goblin-ostentador-20261204/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "b0865c2868f8dbde0645068483fcd5e619d7bcbdcf1514050bdaec1816bbf038",
+    "bytes": 2456
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/comparacao-goblin.png",
+    "target": "previews/races/goblin-ostentador-20261204/comparacao-goblin.png",
+    "mode": "inactive-missing-path",
+    "sha256": "9d1c72b8650d8b8e80dc473bc39b6b91db89ec46bd7464f900816ca137402cd0",
+    "bytes": 832965
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/generated-a.json",
+    "target": "previews/races/goblin-ostentador-20261204/generated-a.json",
+    "mode": "inactive-missing-path",
+    "sha256": "3b41697979a2570e756db644f40519ffe06eb53ce71dcd4f07d3d50883841f29",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/generated-b.json",
+    "target": "previews/races/goblin-ostentador-20261204/generated-b.json",
+    "mode": "inactive-missing-path",
+    "sha256": "b422b3cb2161765bcc57d2efed8ebff0a6b93ba74a800ac812064495da8da27c",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/generated-c.json",
+    "target": "previews/races/goblin-ostentador-20261204/generated-c.json",
+    "mode": "inactive-missing-path",
+    "sha256": "e4b4a40d7b8b9f4bd572a84f3a09d7b7010480627902e53dcea5d9e262cec012",
+    "bytes": 592
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/goblin-a-compacto.png",
+    "target": "previews/races/goblin-ostentador-20261204/goblin-a-compacto.png",
+    "mode": "inactive-missing-path",
+    "sha256": "2a4b4af599c4a54d001cf214a9f7414b65d764dcb116ab320e4f73b190c6a307",
+    "bytes": 1121322
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/goblin-c-anguloso.png",
+    "target": "previews/races/goblin-ostentador-20261204/goblin-c-anguloso.png",
+    "mode": "inactive-missing-path",
+    "sha256": "709e1439306eab4f2b527f10329e9ab6179299aaa681192327439a79f4e3d940",
+    "bytes": 1133232
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/make-preview.cjs",
+    "target": "previews/races/goblin-ostentador-20261204/make-preview.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "231ceda97b6ba89a6c69feed6e3e26770663a0caa7bea0907e3d2f65dd04d009",
+    "bytes": 3986
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/ostentador-anterior.png",
+    "target": "previews/races/goblin-ostentador-20261204/ostentador-anterior.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5b28dcbe8aefbe228de1a643785897b10f6108aea2a543bca41a1f8488be6c7d",
+    "bytes": 1389124
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/pose-selecao-enviada.png",
+    "target": "previews/races/goblin-ostentador-20261204/pose-selecao-enviada.png",
+    "mode": "inactive-missing-path",
+    "sha256": "98ff09ffb0f95fb1014691a45473e57da2b4e951e9a6ba99e3621352dec0c9c2",
+    "bytes": 66288
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/prompts.json",
+    "target": "previews/races/goblin-ostentador-20261204/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "1c70e995d08f0e39e4e5320b8dc9e5d71187d74296c20cd1e08c6dae0c4b3de3",
+    "bytes": 12602
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/selecao-a.png",
+    "target": "previews/races/goblin-ostentador-20261204/selecao-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "715b7f5146a6d879d480fb8a4c4c7fb715042ae202d432662d316f406f4d4960",
+    "bytes": 269496
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/selecao-b.png",
+    "target": "previews/races/goblin-ostentador-20261204/selecao-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "ddb484b5c75928107bda00869e94bdb5e2059b4f8a5766ae35c8204db94d51a1",
+    "bytes": 266313
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/selecao-c.png",
+    "target": "previews/races/goblin-ostentador-20261204/selecao-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "257aece72d86dbe984a76958bcb82dddde5ba78d1dd2deef6b1314f25d321747",
+    "bytes": 269021
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/traje-aventureiro-aprovado.png",
+    "target": "previews/races/goblin-ostentador-20261204/traje-aventureiro-aprovado.png",
+    "mode": "inactive-missing-path",
+    "sha256": "90f1b1663e6d035cd39c89f7bb145f4e74b28fe792e362ef4c2cd47c133310c1",
+    "bytes": 961649
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/validacao.json",
+    "target": "previews/races/goblin-ostentador-20261204/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "6fa8aa41b2e1202d2efef2a2cbabac367e046aa1092b30f1b8d777d5614ff6e2",
+    "bytes": 2154
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/goblin-ostentador-20261204/verificacao.json",
+    "target": "previews/races/goblin-ostentador-20261204/verificacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "189d796c8ed69820d6dc4799681694f9db811adbddf2553ab9f5c6859ee28019",
+    "bytes": 1610
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/README.md",
+    "target": "previews/races/human-20261202/README.md",
+    "mode": "inactive-missing-path",
+    "sha256": "2082871593e2a6ddd7324eccd8d31527a82d8db9229fbcb4ea47cde7807b77d0",
+    "bytes": 1923
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/comparacao-humano.png",
+    "target": "previews/races/human-20261202/comparacao-humano.png",
+    "mode": "inactive-missing-path",
+    "sha256": "ad442b898b7cf39cf3e0fe6ad7f7ebe9768b187573bc5fa719b3a903c8541984",
+    "bytes": 511075
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/humano-atual.png",
+    "target": "previews/races/human-20261202/humano-atual.png",
+    "mode": "inactive-missing-path",
+    "sha256": "a980084607aaf52c44b5c0dcec8b76b2a6d9096f10a08965072262a820541249",
+    "bytes": 27383
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/humano-proposta-a.png",
+    "target": "previews/races/human-20261202/humano-proposta-a.png",
+    "mode": "inactive-missing-path",
+    "sha256": "90f1b1663e6d035cd39c89f7bb145f4e74b28fe792e362ef4c2cd47c133310c1",
+    "bytes": 961649
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/humano-proposta-b.png",
+    "target": "previews/races/human-20261202/humano-proposta-b.png",
+    "mode": "inactive-missing-path",
+    "sha256": "4aec63ec906c82e166c0f2435574f800a645cb50d963ffdeb1e3aa894baa5cc5",
+    "bytes": 796024
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/humano-proposta-c.png",
+    "target": "previews/races/human-20261202/humano-proposta-c.png",
+    "mode": "inactive-missing-path",
+    "sha256": "5002fd74a697bde9c39b60cecea41bf3e9052df18ef348fbfc79bf7fb155ec98",
+    "bytes": 772602
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/montar-comparacao.cjs",
+    "target": "previews/races/human-20261202/montar-comparacao.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "fae459e7468aa0d7c98867e525773cbcc28c4a03f7547f12a88510e0f575234d",
+    "bytes": 3367
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/prompts.json",
+    "target": "previews/races/human-20261202/prompts.json",
+    "mode": "inactive-missing-path",
+    "sha256": "569150476c9cdaf30771c0323fbcae6d73496cb13f02fc74af46f094fe3f7194",
+    "bytes": 5987
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-20261202/validacao.json",
+    "target": "previews/races/human-20261202/validacao.json",
+    "mode": "inactive-missing-path",
+    "sha256": "132e8842d35dd1dba35a0c25746601670a6d432c3293539e56a194735f7ab293",
+    "bytes": 1167
+  },
+  {
+    "front": "frente3",
+    "source": "previews/races/human-explorer/validation.json",
+    "target": "docs/frentes/20261211-historico/frente3/previews/races/human-explorer/validation.json",
+    "mode": "archival-variant",
+    "sha256": "d2e827a79bf394693a212339dec2d15b2ab496ac40f3b3918396268fb6ae855f",
+    "bytes": 321
+  },
+  {
+    "front": "frente3",
+    "source": "style.css",
+    "target": "docs/frentes/20261211-historico/frente3/style.css",
+    "mode": "archival-variant",
+    "sha256": "d37fb9b4e8f3169d82fab76865dd4b62187319835e7400c516dc4ffac8eaf6b6",
+    "bytes": 41476
+  },
+  {
+    "front": "frente3",
+    "source": "validation/README.md",
+    "target": "docs/frentes/20261211-historico/frente3/validation/README.md",
+    "mode": "archival-variant",
+    "sha256": "d703ab7e0e64bfefa567b3aaeecf35a61666097b99bf57c9bc59349f1ff2e3ba",
+    "bytes": 79049
+  },
+  {
+    "front": "frente3",
+    "source": "validation/corrida-lateral-oito.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/corrida-lateral-oito.cjs",
+    "mode": "archival-variant",
+    "sha256": "b5d012b97d24804cf05b1f3716da9595b5c863df6deb3700be329e8eb2f74bc9",
+    "bytes": 6341
+  },
+  {
+    "front": "frente3",
+    "source": "validation/estudioso-direcional-parcial.cjs",
+    "target": "validation/estudioso-direcional-parcial.cjs",
+    "mode": "inactive-missing-path",
+    "sha256": "a9a79e406f5104cd6112b82de845f62e7a85799224f36b852b2aa12a20362be7",
+    "bytes": 6724
+  },
+  {
+    "front": "frente3",
+    "source": "validation/goblin-aventureiro.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/goblin-aventureiro.cjs",
+    "mode": "archival-variant",
+    "sha256": "ba1a855d0a6fa2304157eec2afa081f303f46fa6f7c4fd1d87ef7fdacddb6426",
+    "bytes": 16915
+  },
+  {
+    "front": "frente3",
+    "source": "validation/harness.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/harness.cjs",
+    "mode": "archival-variant",
+    "sha256": "528679c03d6feca3e697eb3975ee8f167f02d5c6cb18520ec704f83d0acce083",
+    "bytes": 10842
+  },
+  {
+    "front": "frente3",
+    "source": "validation/hud-retrato-camadas.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/hud-retrato-camadas.cjs",
+    "mode": "archival-variant",
+    "sha256": "70c3f4540b1c51a1f4e46b42eadc31d3dc92dce71e32fe71d780a7dafe9d7ef1",
+    "bytes": 8015
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-acumulador-a.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-acumulador-a.cjs",
+    "mode": "archival-variant",
+    "sha256": "8dd703708182a642295bf4761e6e678cdf2a42a16044bd090298f6e9ba864602",
+    "bytes": 10842
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-alquimista-c.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-alquimista-c.cjs",
+    "mode": "archival-variant",
+    "sha256": "69eb88aaf4aefab429cb07b0f6593ed3daab5427e75be5a44e3a9ff29deb1830",
+    "bytes": 8493
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-berserker-a.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-berserker-a.cjs",
+    "mode": "archival-variant",
+    "sha256": "2f2e9cc5b8422f2b55ff5bce2b3d6b8eb1becdd702f3d7532f2d9b1fd95fdcda",
+    "bytes": 8490
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-curandeiro-a.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-curandeiro-a.cjs",
+    "mode": "archival-variant",
+    "sha256": "56d593a766b8de982edb0fac368cf03aab14c5e85868aa1443fc1a9ee8786d12",
+    "bytes": 8463
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-elementalista-b.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-elementalista-b.cjs",
+    "mode": "archival-variant",
+    "sha256": "f23319f3db707d3f55da9a9b2c3065781807ae0e66ee71e6eeeadafc426931c7",
+    "bytes": 8231
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-estudioso-c.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-estudioso-c.cjs",
+    "mode": "archival-variant",
+    "sha256": "a55ccb343b4db0a9d360b0ef34c582c15e4f74e92ad196a3e0d7c4e30ee76ea1",
+    "bytes": 11731
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-explorador.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-explorador.cjs",
+    "mode": "archival-variant",
+    "sha256": "f85163102b11c55f7afbd2b6002d3251ce00172886e37ba12b276a9e7aba1de0",
+    "bytes": 7270
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-ferreiro-c.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-ferreiro-c.cjs",
+    "mode": "archival-variant",
+    "sha256": "c9d311c54adae7aa531aea27ef8033ed0e87f161648ef8937ad07c5401e9fe25",
+    "bytes": 8357
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-guardiao-aco.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-guardiao-aco.cjs",
+    "mode": "archival-variant",
+    "sha256": "975415b044c4ecf027cc0b3baa195499b9fed19c68b121e77bcdbebe06d053a3",
+    "bytes": 8449
+  },
+  {
+    "front": "frente3",
+    "source": "validation/humano-monge-a.cjs",
+    "target": "docs/frentes/20261211-historico/frente3/validation/humano-monge-a.cjs",
+    "mode": "archival-variant",
+    "sha256": "000cd172711083728aa0fdc04329c3adb478e489f153be624594696f84b1072d",
+    "bytes": 10695
+  }
+]

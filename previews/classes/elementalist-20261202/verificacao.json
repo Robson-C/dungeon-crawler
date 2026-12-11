@@ -1,0 +1,18 @@
+{
+  "result": "passed",
+  "samples": 4,
+  "currentExactRGBA": true,
+  "trueAlpha": true,
+  "activeFilesUnchanged": [
+    "game.js",
+    "gameplay-art.js",
+    "style.css",
+    "assets/characters/human-elementalist.webp",
+    "assets/characters/explorer/human-adventurer.webp",
+    "assets/characters/guardian-steel/human-guardian.webp",
+    "assets/characters/lateral-run-eight/adventurer.webp",
+    "assets/characters/lateral-run-eight/guardian.webp"
+  ],
+  "visualInspection": "Prancha inspecionada: três trajes distintos, rosto humano aprovado, mãos vazias e pernas visíveis.",
+  "limitation": "Somente propostas paradas, sem aplicação no jogo ou animações."
+}

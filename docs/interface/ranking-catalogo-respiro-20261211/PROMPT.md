@@ -1,0 +1,9 @@
+# Fonte da moldura superior do Ranking
+
+Ferramenta integrada imagegen, sem API/CLI externo. Alvo inspecionado: assets/ranking/table-background-v2.webp. Fonte gerada preservada em C:/Users/robson.colaco/.codex/generated_images/01a2143c-1bdc-75e1-8321-ad6eee5b6837/exec-fcffd004-7164-480e-8457-9bea90cddc9c.png, copiada para ranking-edit-source.png. Recorte/composição no script tools/prepare-ranking-header-space.cjs; hashes e regiões em art.json. Não foi aplicada a geração inteira sobre a ficha inferior.
+
+Prompt exato:
+
+> Edit target: Chaos Crawl blank ranking backdrop supplied, 1672x941. Narrow local layout adjustment ONLY. Lower the TOP horizontal thick bronze/dark stone frame of the large panel by 68 pixels, from y105 to y173. It should retain exactly its existing style, thickness, bevel and corner shapes. This creates a taller empty teal dungeon header above the frame for an editable title. Continue the existing sharp teal dungeon arches and stone scenery into the vacated strip y105..173 above the new panel edge. Rejoin the new upper corners with existing vertical side frames naturally. Keep the rest of the panel intact: side borders at same x coordinates, horizontal DIVIDER at y579 unchanged, bottom frame y925 unchanged, dark content surface, torches, rock/cave details. No words, no title, no buttons, no new decoration. Preserve original 1672x941 widescreen composition and sharp texture. No blurry patch or flat fill, no other redesign. Only the upper border moves; the upper table region becomes shorter and the lower character-details region is preserved.
+
+A borda gerada ficou próxima194, não173. O resultado foi inspecionado e o layout usa a geometria real. Um primeiro recorte deslocando20px a geração e compondo só260px deixou emenda na pedra; descartado. A composição final mantém a geração sem deslocamento na parte superior até579 e conserva exatamente os pixels originais abaixo da divisória de bronze.

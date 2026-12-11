@@ -1,14 +1,14 @@
 {
-  "bytes": 165058000,
-  "files": 899,
+  "bytes": 171481050,
+  "files": 936,
   "entries": [
     {
       "file": "abilities.css",
-      "bytes": 5017
+      "bytes": 5493
     },
     {
       "file": "abilities.js",
-      "bytes": 66463
+      "bytes": 66734
     },
     {
       "file": "active-enemy-art.js",
@@ -79,8 +79,8 @@
       "bytes": 7520
     },
     {
-      "file": "assets/catalog/enemies/background.png",
-      "bytes": 2430261
+      "file": "assets/catalog/enemies/background-localized.webp",
+      "bytes": 1679854
     },
     {
       "file": "assets/catalog/enemies/family.png",
@@ -799,16 +799,16 @@
       "bytes": 33257
     },
     {
-      "file": "assets/catalog/menu-plaque.png",
-      "bytes": 79998
-    },
-    {
       "file": "assets/catalog/plaque.png",
       "bytes": 11788
     },
     {
-      "file": "assets/catalog/skills/background.png",
-      "bytes": 2082356
+      "file": "assets/catalog/skills/background-localized.webp",
+      "bytes": 1463984
+    },
+    {
+      "file": "assets/catalog/skills/background-textless.webp",
+      "bytes": 1475016
     },
     {
       "file": "assets/catalog/skills/chain.webp",
@@ -851,8 +851,12 @@
       "bytes": 303004
     },
     {
-      "file": "assets/catalog/skills/items-background.png",
-      "bytes": 1884438
+      "file": "assets/catalog/skills/items-background-localized.webp",
+      "bytes": 1243526
+    },
+    {
+      "file": "assets/catalog/skills/items-background-textless.webp",
+      "bytes": 1249644
     },
     {
       "file": "assets/catalog/skills/nameplate-stone-reinforced-matched.png",
@@ -884,7 +888,7 @@
     },
     {
       "file": "assets/chaos-crawl-menu.png",
-      "bytes": 3599573
+      "bytes": 3600009
     },
     {
       "file": "assets/characters/accumulator-runestones/registration.js",
@@ -3099,6 +3103,30 @@
       "bytes": 966528
     },
     {
+      "file": "assets/fonts/carved-titles.css",
+      "bytes": 241187
+    },
+    {
+      "file": "assets/fonts/catalog-noto-serif-sc.css",
+      "bytes": 306193
+    },
+    {
+      "file": "assets/fonts/instructions-noto-serif-sc.css",
+      "bytes": 248921
+    },
+    {
+      "file": "assets/fonts/menu-noto-serif-sc.css",
+      "bytes": 24504
+    },
+    {
+      "file": "assets/fonts/ranking-noto-serif-sc.css",
+      "bytes": 201084
+    },
+    {
+      "file": "assets/fonts/ranking-tooltip-noto-serif-sc.css",
+      "bytes": 104146
+    },
+    {
       "file": "assets/gameplay-actors.png",
       "bytes": 1271241
     },
@@ -3135,8 +3163,8 @@
       "bytes": 1691098
     },
     {
-      "file": "assets/instructions/background.webp",
-      "bytes": 202030
+      "file": "assets/instructions/background-v2.webp",
+      "bytes": 1130488
     },
     {
       "file": "assets/inventory-backpack.png",
@@ -3443,6 +3471,30 @@
       "bytes": 25245
     },
     {
+      "file": "assets/menu/background.webp",
+      "bytes": 1734272
+    },
+    {
+      "file": "assets/menu/catalog-blank.png",
+      "bytes": 64903
+    },
+    {
+      "file": "assets/menu/help-blank.png",
+      "bytes": 72420
+    },
+    {
+      "file": "assets/menu/play-blank.png",
+      "bytes": 97499
+    },
+    {
+      "file": "assets/menu/ranking-blank.png",
+      "bytes": 63628
+    },
+    {
+      "file": "assets/menu/settings-gear.svg",
+      "bytes": 1251
+    },
+    {
       "file": "assets/player-diagonal.png",
       "bytes": 1690918
     },
@@ -3463,6 +3515,10 @@
       "bytes": 1304471
     },
     {
+      "file": "assets/ranking/table-background-v4.webp",
+      "bytes": 1361304
+    },
+    {
       "file": "assets/sabre-curved.png",
       "bytes": 32206
     },
@@ -3475,12 +3531,28 @@
       "bytes": 17657
     },
     {
+      "file": "carved-lettering.js",
+      "bytes": 5591
+    },
+    {
+      "file": "catalog-locales.js",
+      "bytes": 50306
+    },
+    {
+      "file": "catalog-typography.js",
+      "bytes": 5518
+    },
+    {
       "file": "catalog.css",
-      "bytes": 20144
+      "bytes": 20497
     },
     {
       "file": "catalog.js",
-      "bytes": 22859
+      "bytes": 26367
+    },
+    {
+      "file": "character-loading.js",
+      "bytes": 4676
     },
     {
       "file": "character-resolution-data.js",
@@ -3488,7 +3560,7 @@
     },
     {
       "file": "character-resolution.js",
-      "bytes": 2325
+      "bytes": 4467
     },
     {
       "file": "character-rules.js",
@@ -3520,11 +3592,11 @@
     },
     {
       "file": "game.js",
-      "bytes": 136717
+      "bytes": 144337
     },
     {
       "file": "gameplay-art.js",
-      "bytes": 104052
+      "bytes": 105377
     },
     {
       "file": "ghost-art-data.js",
@@ -3532,19 +3604,23 @@
     },
     {
       "file": "index.html",
-      "bytes": 47303
+      "bytes": 54609
     },
     {
       "file": "instructions-content.js",
       "bytes": 13791
     },
     {
+      "file": "instructions-locales.js",
+      "bytes": 67526
+    },
+    {
       "file": "instructions.css",
-      "bytes": 6131
+      "bytes": 6827
     },
     {
       "file": "instructions.js",
-      "bytes": 5027
+      "bytes": 6029
     },
     {
       "file": "inventory-desktop.css",
@@ -3552,11 +3628,31 @@
     },
     {
       "file": "inventory.js",
-      "bytes": 24169
+      "bytes": 24139
     },
     {
       "file": "items.js",
       "bytes": 26896
+    },
+    {
+      "file": "language-test.css",
+      "bytes": 759
+    },
+    {
+      "file": "language-test.js",
+      "bytes": 654
+    },
+    {
+      "file": "menu-buttons.css",
+      "bytes": 4689
+    },
+    {
+      "file": "menu-i18n.js",
+      "bytes": 3573
+    },
+    {
+      "file": "menu-locales.js",
+      "bytes": 2940
     },
     {
       "file": "natural-art-data.js",
@@ -3571,8 +3667,60 @@
       "bytes": 16988
     },
     {
+      "file": "ranking-content-locales.js",
+      "bytes": 48885
+    },
+    {
+      "file": "ranking-locales.js",
+      "bytes": 22287
+    },
+    {
+      "file": "ranking-portraits.js",
+      "bytes": 1830
+    },
+    {
+      "file": "ranking-samples.js",
+      "bytes": 3778
+    },
+    {
+      "file": "ranking-store.js",
+      "bytes": 4481
+    },
+    {
+      "file": "ranking-tooltip-locales.js",
+      "bytes": 32337
+    },
+    {
+      "file": "ranking-tooltips.js",
+      "bytes": 5986
+    },
+    {
+      "file": "ranking-translation.js",
+      "bytes": 3210
+    },
+    {
+      "file": "ranking-view.js",
+      "bytes": 11336
+    },
+    {
+      "file": "ranking.css",
+      "bytes": 12711
+    },
+    {
+      "file": "ranking.js",
+      "bytes": 10758
+    },
+    {
       "file": "scorpion-art-data.js",
       "bytes": 11820
+    },
+    {
+      "file": "screen-header.css",
+      "bytes": 3552
+    },
+    {
+      "file": "screen-headers.js",
+      "bytes": 3592
     },
     {
       "file": "slime-art-data.js",
@@ -3580,7 +3728,7 @@
     },
     {
       "file": "style.css",
-      "bytes": 44524
+      "bytes": 46753
     },
     {
       "file": "title-view.js",

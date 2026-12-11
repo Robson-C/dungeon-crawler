@@ -1,0 +1,57 @@
+{
+  "purpose": "Arte conceitual estática; não é captura do navegador nem validação de animações.",
+  "options": [
+    {
+      "file": "referencia-provisoria.png",
+      "width": 320,
+      "height": 288,
+      "clearPixels": 73485,
+      "opaquePixels": 375,
+      "bounds": {
+        "left": 101,
+        "top": 28,
+        "width": 122,
+        "height": 236
+      }
+    },
+    {
+      "file": "proposta-a.png",
+      "width": 1190,
+      "height": 1322,
+      "clearPixels": 1151961,
+      "opaquePixels": 771,
+      "bounds": {
+        "left": 358,
+        "top": 31,
+        "width": 502,
+        "height": 1257
+      }
+    },
+    {
+      "file": "proposta-b.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1206670,
+      "opaquePixels": 461,
+      "bounds": {
+        "left": 440,
+        "top": 32,
+        "width": 489,
+        "height": 1127
+      }
+    },
+    {
+      "file": "proposta-c.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1220292,
+      "opaquePixels": 602,
+      "bounds": {
+        "left": 450,
+        "top": 36,
+        "width": 486,
+        "height": 1122
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "appliedMainLocal": true,
+  "dimensions": [
+    1659,
+    948
+  ],
+  "changedPixels": 8409,
+  "allOtherPixelsEqual": true,
+  "allowedTextRegion": {
+    "left": 730,
+    "top": 405,
+    "rightExclusive": 933,
+    "bottomExclusive": 479
+  },
+  "actualBounds": {
+    "left": 737,
+    "top": 407,
+    "right": 922,
+    "bottom": 476
+  },
+  "protectedHashesUnchanged": {
+    "assets/menu/catalog.png": "6afaba8fb0414dc00800717e514d9bd1d758efed7f7a80336aacd1d3c96ff24f",
+    "assets/menu/ranking.png": "7e2d43753a3fdbbc49d3255fc0e895a72589a2e7315871919a940943d1d60047",
+    "style.css": "ae3aa4048c6fd83964b6af04633d14f1a0bdbc499133b05438924461228a74c7",
+    "catalog.css": "58f19a6367a6a76ab84c20b644dcff6f88d2e9edbe81974d458eccf8c5fc106b",
+    "ranking.css": "6cf9e703f33b3550b159544ef69747dc374933acb4a105834e0c3b58797a9000",
+    "index.html": "387400330a12d526ba372cb4706feec3001d413cedf3f092112201dcd32f25a0",
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "instructions.css": "bdcc69b35b63e1260c486caa7ce42f5baf4ba21c5a3e4bb1513fd7c2b68ee06c",
+    "tools/prepare-menu-buttons.cjs": "45be48def1592fca5bbc8439abf63d45b02fdf97c2d6dbfb7ee549697b64452b"
+  },
+  "imageTool": "built-in image_gen",
+  "normalization": "generated text mask only; alpha crop/resize and blend of letters/shadow; no repaint of approved border/glow",
+  "nativeBrowser": false,
+  "published": false
+}

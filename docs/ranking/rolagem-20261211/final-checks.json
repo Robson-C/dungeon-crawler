@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "syntaxFiles": 7,
+  "utf8": true,
+  "diffCheck": true,
+  "excludedWhitespace": "pre-existing gameplay-art.js outside scope",
+  "verifiedBackupFiles": 25,
+  "htmlOutsideRankingIdentical": true,
+  "sheetAndPagingRemoved": true,
+  "playableFiles": 926,
+  "playableBytes": 169183525,
+  "sourceHashes": {
+    "ranking-view.js": "05b0360d94ce9d204773ce791108f3e849d9d23ff87d51860fb8c82ca2b07722",
+    "ranking.css": "9ef440de535fcfdc37643a3598279a90ceecc63a7702651dcc11e357d7d46b3c",
+    "ranking-portraits.js": "8caf2626dc64ee2d363655bed3613312aec5464865e91e2352a978320a92481b",
+    "index.html": "016bf4577330a053c3c097c3a4ba73ac5ea64ca3f96516fb2ee9f05be0ad493a"
+  },
+  "nativeBrowser": false,
+  "browserLimitation": "Local file protocol blocked; no bypass. CSS scrolling/sticky/clamp await user check.",
+  "published": false
+}

@@ -1,0 +1,169 @@
+{
+  "method": "Minimize difference between the three exterior gaps; no size changes",
+  "chosen": {
+    "shift": 27,
+    "score": 9.821453303622896,
+    "widths": [
+      {
+        "width": 560,
+        "shiftPixels": 9.329284955214817,
+        "aboveTitle": 9.431748773246998,
+        "belowTitle": 10.089788138300548,
+        "belowPanel": 9.67481402763018
+      },
+      {
+        "width": 700,
+        "shiftPixels": 11.624715348413542,
+        "aboveTitle": 11.6755742465041,
+        "belowTitle": 12.498170181225454,
+        "belowPanel": 12.055260361317748
+      },
+      {
+        "width": 984,
+        "shiftPixels": 16.281159860330956,
+        "aboveTitle": 16.227334492254208,
+        "belowTitle": 17.383745182587404,
+        "belowPanel": 16.884165781083954
+      },
+      {
+        "width": 1160,
+        "shiftPixels": 19.16684378320935,
+        "aboveTitle": 19.04814365863456,
+        "belowTitle": 20.41142546512161,
+        "belowPanel": 19.87672688629118
+      },
+      {
+        "width": 1672,
+        "shiftPixels": 27.56156064976469,
+        "aboveTitle": 27.254133960831936,
+        "belowTitle": 29.21922265067556,
+        "belowPanel": 28.582359192348566
+      }
+    ]
+  },
+  "next": [
+    {
+      "shift": 26,
+      "score": 16.984400644336045,
+      "widths": [
+        {
+          "width": 560,
+          "shiftPixels": 8.983755882799453,
+          "aboveTitle": 9.60451330945468,
+          "belowTitle": 10.262552674508221,
+          "belowPanel": 9.329284955214817
+        },
+        {
+          "width": 700,
+          "shiftPixels": 11.194170335509337,
+          "aboveTitle": 11.890846752956202,
+          "belowTitle": 12.713442687677556,
+          "belowPanel": 11.624715348413542
+        },
+        {
+          "width": 984,
+          "shiftPixels": 15.678153939577957,
+          "aboveTitle": 16.52883745263071,
+          "belowTitle": 17.685248142963914,
+          "belowPanel": 16.281159860330956
+        },
+        {
+          "width": 1160,
+          "shiftPixels": 18.456960680127523,
+          "aboveTitle": 19.403085210175476,
+          "belowTitle": 20.766367016662514,
+          "belowPanel": 19.16684378320935
+        },
+        {
+          "width": 1672,
+          "shiftPixels": 26.540762107180807,
+          "aboveTitle": 27.764533232123874,
+          "belowTitle": 29.72962192196752,
+          "belowPanel": 27.56156064976469
+        }
+      ]
+    },
+    {
+      "shift": 28,
+      "score": 18.440667945841767,
+      "widths": [
+        {
+          "width": 560,
+          "shiftPixels": 9.67481402763018,
+          "aboveTitle": 9.258984237039316,
+          "belowTitle": 9.917023602092868,
+          "belowPanel": 10.020343100045546
+        },
+        {
+          "width": 700,
+          "shiftPixels": 12.055260361317748,
+          "aboveTitle": 11.460301740051996,
+          "belowTitle": 12.282897674773352,
+          "belowPanel": 12.485805374221954
+        },
+        {
+          "width": 984,
+          "shiftPixels": 16.884165781083954,
+          "aboveTitle": 15.92583153187771,
+          "belowTitle": 17.082242222210922,
+          "belowPanel": 17.487171701836953
+        },
+        {
+          "width": 1160,
+          "shiftPixels": 19.87672688629118,
+          "aboveTitle": 18.693202107093647,
+          "belowTitle": 20.056483913580678,
+          "belowPanel": 20.586609989373006
+        },
+        {
+          "width": 1672,
+          "shiftPixels": 28.582359192348566,
+          "aboveTitle": 26.74373468954,
+          "belowTitle": 28.70882337938363,
+          "belowPanel": 29.60315773493244
+        }
+      ]
+    },
+    {
+      "shift": 25,
+      "score": 39.92950996798122,
+      "widths": [
+        {
+          "width": 560,
+          "shiftPixels": 8.63822681038409,
+          "aboveTitle": 9.777277845662361,
+          "belowTitle": 10.435317210715908,
+          "belowPanel": 8.983755882799453
+        },
+        {
+          "width": 700,
+          "shiftPixels": 10.763625322605131,
+          "aboveTitle": 12.106119259408306,
+          "belowTitle": 12.928715194129651,
+          "belowPanel": 11.194170335509337
+        },
+        {
+          "width": 984,
+          "shiftPixels": 15.075148018824958,
+          "aboveTitle": 16.830340413007207,
+          "belowTitle": 17.98675110334041,
+          "belowPanel": 15.678153939577957
+        },
+        {
+          "width": 1160,
+          "shiftPixels": 17.747077577045697,
+          "aboveTitle": 19.758026761716387,
+          "belowTitle": 21.121308568203432,
+          "belowPanel": 18.456960680127523
+        },
+        {
+          "width": 1672,
+          "shiftPixels": 25.51996356459693,
+          "aboveTitle": 28.274932503415812,
+          "belowTitle": 30.24002119325945,
+          "belowPanel": 26.540762107180807
+        }
+      ]
+    }
+  ]
+}

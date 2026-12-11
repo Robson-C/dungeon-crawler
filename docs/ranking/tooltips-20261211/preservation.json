@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "combatHandlersIdentical": true,
+  "inventoryHandlersIdentical": true,
+  "originalTooltipCSSPreserved": [
+    {
+      "file": "style.css",
+      "unchangedLiveDeclarations": 20
+    },
+    {
+      "file": "abilities.css",
+      "unchangedLiveDeclarations": 13
+    }
+  ]
+}

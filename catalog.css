@@ -1,26 +1,13 @@
-/* Coordinates follow the three approved 1672 × 941 compositions. Only the art
-   is a background: entries, selections, values and navigation are live DOM. */
-.menu-cover #open-game-catalog {
-  /* 27 artwork pixels below Instruções, matching the gap above it. */
-  left:36.10609%;top:65.92827%;width:27.36588%;height:8.86076%;
-  color:transparent;font-size:0;text-shadow:none;
-  background:url("assets/catalog/menu-plaque.png") center/100% 100% no-repeat;
-  clip-path:none;
-}
-.menu-cover #open-game-catalog:hover { filter:brightness(1.18); }
-.menu-cover #open-game-catalog:focus-visible { filter:brightness(1.2); }
-main:has(#game-catalog:not([hidden])) {
-  width:min(1600px,96vw,calc((100dvh - 36px) * 1672 / 941));margin:18px 0;
-}
+/* Menu button appearance is centralized in menu-buttons.css. */
 #game-catalog {
-  --catalog-header-art:url("assets/catalog/skills/items-background.png");
+  --catalog-header-art:url("assets/catalog/skills/items-background-localized.webp");
   --cu:calc(100cqw / 1672);position:relative;width:100%;aspect-ratio:1672/941;
   container-type:inline-size;overflow:hidden;color:#ffe5b0;
-  font-family:"Lora",Georgia,serif;text-shadow:0 calc(2 * var(--cu)) calc(3 * var(--cu)) #000;
+  font-family:"Lora","Catalog Noto Serif SC",Georgia,serif;text-shadow:0 calc(2 * var(--cu)) calc(3 * var(--cu)) #000;
 }
 #catalog-backdrop { position:absolute;inset:0;width:100%;height:100%;pointer-events:none; }
-#game-catalog[data-view="enemies"] { --catalog-header-art:url("assets/catalog/enemies/background.png"); }
-#game-catalog[data-view="skills"] { --catalog-header-art:url("assets/catalog/skills/background.png"); }
+#game-catalog[data-view="enemies"] { --catalog-header-art:url("assets/catalog/enemies/background-localized.webp"); }
+#game-catalog[data-view="skills"] { --catalog-header-art:url("assets/catalog/skills/background-localized.webp"); }
 .catalog-accessible { position:absolute;width:1px;height:1px;margin:-1px;clip-path:inset(50%);overflow:hidden; }
 #game-catalog :is(h3,h4,p,dl) { margin:0; }
 #game-catalog :is(button,input) { font-family:inherit;cursor:var(--cursor-point); }
@@ -43,7 +30,7 @@ main:has(#game-catalog:not([hidden])) {
   border-radius:0;isolation:isolate;background:transparent;box-shadow:none;
 }
 #game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills)::before {
-  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;
   background-image:var(--catalog-header-art);background-repeat:no-repeat;
   background-size:calc(1672 * var(--cu)) calc(941 * var(--cu));
   background-position:calc(-1 * var(--catalog-control-x) * var(--cu)) calc(-1 * var(--catalog-control-y) * var(--cu));
@@ -174,3 +161,18 @@ main:has(#game-catalog:not([hidden])) {
 #catalog-skill-stats dt { color:#e2b96d;font-size:calc(18 * var(--cu));font-weight:700;line-height:1.2; }
 #catalog-skill-stats dd { margin:calc(3 * var(--cu)) 0 0;color:#f0e1c1;font-size:calc(20 * var(--cu));font-weight:600;line-height:1.2; }
 #game-catalog #catalog-skill-evolution { color:#ffad52;font-weight:700;white-space:pre-line;font-size:calc(20 * var(--cu));line-height:1.25;padding-top:calc(10 * var(--cu)); }
+
+/* Localized labels are live HTML over letter-free stone. The existing geometry,
+   selected art, rims and contour-only hover remain the approved catalog's. */
+#game-catalog :is(#catalog-back,#catalog-tab-items,#catalog-tab-enemies,#catalog-tab-skills) {
+  display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+  padding:0 calc(22 * var(--cu));color:#ffe5b0;font-size:calc(44 * var(--cu));
+  font-weight:600;line-height:1;white-space:nowrap;
+  text-shadow:0 calc(2 * var(--cu)) 0 #735537,0 calc(4 * var(--cu)) calc(3 * var(--cu)) #080a08;
+}
+#game-catalog #catalog-back { font-size:calc(25 * var(--cu)); }
+#game-catalog :is(h3,h4,p,dt,.catalog-plaque,.catalog-skill-label) { overflow-wrap:anywhere; }
+/* Filter names are whole, single-line labels; only their font size adapts. */
+#game-catalog :is(#catalog-item-filters,#catalog-skill-filters) button {
+  white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none;
+}

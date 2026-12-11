@@ -1,0 +1,67 @@
+{
+  "state": "implemented_validated_main_local_not_published",
+  "base": "b91ced1 plus approved local character loading",
+  "tests": {
+    "ranking.cjs": {
+      "passed": true,
+      "scoreDepthHistory": true,
+      "stableTies": true,
+      "limits": [
+        50,
+        50,
+        30
+      ],
+      "combinationRetention": true,
+      "immutableBuild": true,
+      "oncePerId": true,
+      "testModeExcluded": true,
+      "reload": true,
+      "mergeDeduplicate": true,
+      "invalidConflictAtomic": true,
+      "quotaUnavailableUnreadablePreserved": true,
+      "titleProfileUntouched": true
+    },
+    "ranking-integracao.cjs": {
+      "passed": true,
+      "originCombinationsEnded": 100,
+      "realFinishScore": true,
+      "goblinAccessoryAndScholarSixSkills": true,
+      "oncePerDeath": true,
+      "integerStats": true,
+      "menuTabsDetailsBack": true,
+      "exportHandler": true,
+      "importMergeAndInvalid": true
+    },
+    "character-loading.cjs": {
+      "passed": true,
+      "combinations": 100,
+      "delayMs": 30000,
+      "priorityCancellation": true,
+      "cacheAndLocalFile": true
+    },
+    "performance-monitor-integracao.cjs": {
+      "passed": true,
+      "frames": 9,
+      "identicalState": true,
+      "fixtureIdDeterministic": true
+    },
+    "character-resolution-package.cjs": {
+      "passed": true,
+      "files": 903,
+      "bytes": 165100949,
+      "combinations": 100,
+      "hudAndInventory": true,
+      "originalAtlasesAbsent": true,
+      "temporaryCopyRemoved": true
+    }
+  },
+  "syntaxScripts": 251,
+  "diffCheck": true,
+  "rankingLinksVerified": 9,
+  "nativeBrowser": false,
+  "nativeBrowserError": "Local browser access is unavailable for this chat",
+  "physicalDownloadOrNativeStorageNotValidated": true,
+  "otherFrontsEdited": false,
+  "subagents": false,
+  "published": false
+}

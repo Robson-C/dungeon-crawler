@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "scope": "Static monk previews only",
+  "protectedFiles": 1340,
+  "allPreserved": true,
+  "baselineExactRGBA": true,
+  "sourceUnchanged": true,
+  "variants": [
+    {
+      "id": "a",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1220560,
+      "solidPixels": 335979,
+      "exactOriginalCopy": true,
+      "sha256": "042b5b6381770603bd1472c3d5a7738a80134fd15e1ff110fa97b08626a74b55"
+    },
+    {
+      "id": "b",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1210372,
+      "solidPixels": 345809,
+      "exactOriginalCopy": true,
+      "sha256": "520d44803ce28290d8e814ce613f2f6871d444c63e0c97265ccadaeba2ed505f"
+    },
+    {
+      "id": "c",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1228289,
+      "solidPixels": 328454,
+      "exactOriginalCopy": true,
+      "sha256": "0a5e95cbf6d6e617a9b9d668545a9df4a757732e1b86465b669f77af2b39316f"
+    }
+  ],
+  "board": [
+    1600,
+    830
+  ],
+  "limitations": "Static image inspection. No animation, gameplay or native browser validation."
+}

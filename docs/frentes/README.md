@@ -1,3 +1,5 @@
+> **Conferência11/12/2026:** Frentes2/3 destePC continuam nos cortes de04/12 já integrados, sem nova funcionalidade. Prévias e variantes históricas exclusivas foram preservadas para viajar noGit; não são código ativo. [Auditoria/mapa/limites](../publicacoes/20261211/README.md). Sem sincronização reversa.
+
 > **Publicação06/12/2026:** snapshots históricos atuais daFrente2: [status](20261206-publicacao/frente2-status.md) e [revisão](20261206-publicacao/frente2-revisao-operacional.md). Código consolidado na master; frentes ausentes em outroPC não devem ser recriadas automaticamente.
 
 # Snapshots das frentes — corte de 04/12/2026

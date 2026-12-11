@@ -1,0 +1,50 @@
+{
+  "metrics": [
+    {
+      "id": "rat",
+      "sourceVisible": [
+        599,
+        292
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.7396994991652756,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "beetle",
+      "sourceVisible": [
+        600,
+        401
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.7384666666666667,
+      "requiresUpscaling": false
+    },
+    {
+      "id": "scorpion",
+      "sourceVisible": [
+        1071,
+        880
+      ],
+      "designBox": {
+        "x": 468.16,
+        "y": 336.878,
+        "w": 443.08000000000004,
+        "h": 454.503
+      },
+      "displayScale": 0.4137068160597573,
+      "requiresUpscaling": false
+    }
+  ],
+  "note": "Canvas comparison at the same catalog design coordinates; not native browser screenshot. Originals preserved; bounds used only for display."
+}

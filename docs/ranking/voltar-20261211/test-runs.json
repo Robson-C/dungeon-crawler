@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "botao-e-dimensoes",
+        "cmd": "node validation/ranking-voltar.cjs",
+        "chunk_id": "3db6e0",
+        "wall_time_seconds": 5.3810638,
+        "exit_code": 0,
+        "original_token_count": 224,
+        "output": "{\"passed\":true,\"styleOnly\":true,\"protectedHashes\":14,\"plaqueRatio\":5.404761904764976,\"languageMeasurements\":42,\"backActionSevenLanguages\":true,\"recordsUnchanged\":true,\"dimensionsCheck\":{\"sameWidth\":true,\"heightDifferenceConfirmed\":true,\"screenSizeChanged\":false,\"samples\":[{\"width\":560,\"menuHeight\":325.14285714285717,\"rankingHeight\":315.1674641148325,\"difference\":9.975393028024655},{\"width\":700,\"menuHeight\":405.14285714285717,\"rankingHeight\":393.9593301435407,\"difference\":11.183526999316484},{\"width\":984,\"menuHeight\":567.4285714285714,\"rankingHeight\":553.7942583732057,\"difference\":13.634313055365737},{\"width\":1160,\"menuHeight\":668,\"rankingHeight\":652.8468899521531,\"difference\":15.153110047846894}]},\"nativeBrowser\":false,\"preview\":\"button-states-canvas.png\",\"limitation\":\"Font metrics/code/Canvas only; native CSS hover/focus not inspected due known internal browser local-file block\"}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "idiomas",
+        "cmd": "node validation/ranking-idiomas.cjs",
+        "chunk_id": "375314",
+        "wall_time_seconds": 4.3628819,
+        "exit_code": 0,
+        "original_token_count": 68,
+        "output": "{\"passed\":true,\"languages\":[\"pt-BR\",\"en\",\"es\",\"ru\",\"zh-CN\",\"de\",\"fr\"],\"translatedViews\":21,\"attributes\":11,\"gearSlots\":7,\"skillSlots\":6,\"realIcons\":true,\"fullSheetRemoved\":true,\"sortBothDirections\":true,\"continuousScroll\":true,\"immutableRecords\":true,\"removedTabs\":true}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "rolagem",
+        "cmd": "node validation/ranking-rolagem.cjs",
+        "chunk_id": "c18a9a",
+        "wall_time_seconds": 4.9479752,
+        "exit_code": 0,
+        "original_token_count": 275,
+        "output": "{\"passed\":true,\"records\":5000,\"maximumMountedRows\":24,\"continuousExtent\":true,\"middleAndLastReachable\":true,\"keyboardBeyondWindow\":true,\"lazyPortraits\":true,\"selectionScrollLanguagePreserved\":true,\"sortBothDirections\":true,\"snapshotUnchanged\":true,\"sheetAndPaginationRemoved\":true,\"fixedRows\":[{\"width\":560,\"equipmentHeight\":37.980861244019145,\"skillHeight\":34.631578947368425,\"nameHeight\":12.526315789473685,\"availableRow\":41.0488038277512},{\"width\":700,\"equipmentHeight\":47.47607655502393,\"skillHeight\":43.28947368421053,\"nameHeight\":15.657894736842106,\"availableRow\":51.311004784689},{\"width\":836,\"equipmentHeight\":56.7,\"skillHeight\":51.7,\"nameHeight\":18.7,\"availableRow\":61.28},{\"width\":984,\"equipmentHeight\":66.7377990430622,\"skillHeight\":60.85263157894737,\"nameHeight\":22.01052631578947,\"availableRow\":72.12861244019139},{\"width\":1160,\"equipmentHeight\":78.67464114832536,\"skillHeight\":71.73684210526315,\"nameHeight\":25.94736842105263,\"availableRow\":85.02966507177034},{\"width\":1672,\"equipmentHeight\":113.4,\"skillHeight\":103.4,\"nameHeight\":37.4,\"availableRow\":122.56}],\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "tooltips",
+        "cmd": "node validation/ranking-tooltips.cjs",
+        "chunk_id": "94f761",
+        "wall_time_seconds": 4.2446955,
+        "exit_code": 0,
+        "original_token_count": 69,
+        "output": "{\"passed\":true,\"immediateCards\":84,\"languages\":7,\"skills\":15,\"fullSheetRemoved\":true,\"immutableSnapshots\":true,\"sharedGameModel\":true,\"recordedAccumulatorGrants\":true,\"healerAndGhost\":true,\"baseAndEvolvedTranslations\":true,\"edgesResizeDismissal\":true,\"nativeBrowser\":false}\n"
+      }
+    }
+  ]
+}

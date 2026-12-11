@@ -1,0 +1,61 @@
+{
+  "protected": 54,
+  "changedProtected": [],
+  "backups": [
+    {
+      "path": "catalog.js",
+      "valid": true
+    },
+    {
+      "path": "catalog.css",
+      "valid": true
+    },
+    {
+      "path": "index.html",
+      "valid": true
+    },
+    {
+      "path": "STATUS_FRENTE.md",
+      "valid": true
+    },
+    {
+      "path": "REVISAO_OPERACIONAL.md",
+      "valid": true
+    },
+    {
+      "path": "DOCUMENTACAO.md",
+      "valid": true
+    },
+    {
+      "path": "PLANEJAMENTO_COMPARTILHADO.md",
+      "valid": true
+    },
+    {
+      "path": "docs/CATALOGO.md",
+      "valid": true
+    },
+    {
+      "path": "docs/arte/PADROES_INTERFACE.md",
+      "valid": true
+    },
+    {
+      "path": "docs/referencia/11-interface-e-controles.md",
+      "valid": true
+    },
+    {
+      "path": "docs/desempenho/resolucao-20261207/playable-manifest.json",
+      "valid": true
+    },
+    {
+      "path": "validation/README.md",
+      "valid": true
+    },
+    {
+      "path": "docs/referencia/ESTADO_DOS_SISTEMAS.md",
+      "valid": true
+    }
+  ],
+  "allBackupsValid": true,
+  "rankingInstructionsUnchanged": true,
+  "baseHead": "b91ced1ccb8b91a9c49136fd76e0792cf6e4bd12"
+}

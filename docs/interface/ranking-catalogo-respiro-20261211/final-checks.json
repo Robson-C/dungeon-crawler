@@ -1,0 +1,15 @@
+{
+  "sourceHashes": {
+    "screen-header.css": "4a4c9a9be62d405178ae7b7187f75c1c4922527d10cbcd307d324cbe921e0594",
+    "ranking.css": "bce702a65eb7e2628c7f7a68f8e28355a900aba58caf1d9020c114019457618c",
+    "tools/prepare-ranking-header-space.cjs": "44ba5782bf6f914c82fb512e9663cbab1a59efbf8515bcbc3e6c02bb38d748a9",
+    "assets/ranking/table-background-v3.webp": "c02ee41a4ac6cf2876071d4192ffef844da8dca3eca9d243254bbb7bfdd5c47c"
+  },
+  "package": {
+    "bytes": 168409546,
+    "files": 931
+  },
+  "onlyPrincipal": true,
+  "instructionsUnchanged": true,
+  "nativeVisualPending": true
+}

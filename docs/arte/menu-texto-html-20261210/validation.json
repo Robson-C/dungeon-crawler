@@ -1,0 +1,68 @@
+{
+  "appliedMainLocal": true,
+  "keys": [
+    "menu.play",
+    "menu.help",
+    "menu.catalog",
+    "menu.ranking"
+  ],
+  "textMetrics": [
+    {
+      "key": "play",
+      "text": "Jogar",
+      "referenceFont": 52,
+      "width": 127.66000366210938,
+      "available": 364.8
+    },
+    {
+      "key": "help",
+      "text": "Instruções",
+      "referenceFont": 52,
+      "width": 256.4100036621094,
+      "available": 363.20000000000005
+    },
+    {
+      "key": "catalog",
+      "text": "Catálogo",
+      "referenceFont": 52,
+      "width": 213.25,
+      "available": 363.20000000000005
+    },
+    {
+      "key": "ranking",
+      "text": "Ranking",
+      "referenceFont": 52,
+      "width": 193.91000366210938,
+      "available": 363.20000000000005
+    }
+  ],
+  "onlyOldWordsChangedInNewBackground": 26079,
+  "sharedOriginalMenuUnchanged": true,
+  "otherScreensAndLogicUnchanged": true,
+  "protectedHashesUnchanged": {
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "ranking-view.js": "28997bb54ddd680b495cd52bff74d96753e0dee37a5d8e75fc609c624366260c",
+    "instructions.css": "bdcc69b35b63e1260c486caa7ce42f5baf4ba21c5a3e4bb1513fd7c2b68ee06c",
+    "instructions.js": "7c326475a0bfde729622ea87a6fa895f6528137b29ed58236e4cd2651e5608d7",
+    "instructions-content.js": "d46f5b6351a32316a9ba545f1c174ecf860212accfb6abb964ba26ffe9b53196"
+  },
+  "preview": "Canvas source composition with actual Lora font; not native CSS screenshot",
+  "nativeBrowser": false,
+  "published": false,
+  "background": "assets/menu/background.webp",
+  "losslessBackgroundPixelsExact": true,
+  "checks": {
+    "rankingIntegration": true,
+    "originCombinations": 100,
+    "characterLoading": true,
+    "instructionsTopics": 7,
+    "instructionsPages": 17,
+    "menuNavigation": true,
+    "diffCheck": true
+  },
+  "manifest": {
+    "bytes": 167057448,
+    "files": 908
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "purpose": "Arte conceitual estática; não é captura do navegador nem validação de animações.",
+  "options": [
+    {
+      "file": "elementalista-atual.png",
+      "width": 160,
+      "height": 144,
+      "clearPixels": 15212,
+      "opaquePixels": 48,
+      "bounds": {
+        "left": 40,
+        "top": 12,
+        "width": 76,
+        "height": 122
+      },
+      "alphaMax": 255
+    },
+    {
+      "file": "elementalista-proposta-a.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1175769,
+      "opaquePixels": 295,
+      "bounds": {
+        "left": 347,
+        "top": 41,
+        "width": 511,
+        "height": 1237
+      },
+      "alphaMax": 255
+    },
+    {
+      "file": "elementalista-proposta-b.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1182989,
+      "opaquePixels": 573,
+      "bounds": {
+        "left": 396,
+        "top": 34,
+        "width": 523,
+        "height": 1133
+      },
+      "alphaMax": 255
+    },
+    {
+      "file": "elementalista-proposta-c.png",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1211200,
+      "opaquePixels": 582,
+      "bounds": {
+        "left": 439,
+        "top": 33,
+        "width": 472,
+        "height": 1139
+      },
+      "alphaMax": 255
+    }
+  ]
+}

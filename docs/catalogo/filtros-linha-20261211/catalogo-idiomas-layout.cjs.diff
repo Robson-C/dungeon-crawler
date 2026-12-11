@@ -1,0 +1,36 @@
+--- before/validation/catalogo-idiomas-layout.cjs
+
++++ validation/catalogo-idiomas-layout.cjs
+
+@@ -1,7 +1,7 @@
+
+ 'use strict';
+ const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict');
+ const raster=require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
+-const root=path.resolve(__dirname,'..'),out=path.join(root,'docs/catalogo/idiomas-20261211');
++const root=path.resolve(__dirname,'..'),out=path.join(root,process.env.CATALOG_EVIDENCE_DIR||'docs/catalogo/idiomas-20261211');
+ raster.GlobalFonts.registerFromPath(path.join(root,'assets/fonts/lora-variable.ttf'),'Lora');
+ raster.GlobalFonts.registerFromPath(path.join(root,'assets/fonts/catalog-noto-serif-sc.ttf'),'Catalog Noto Serif SC');
+ const ctx=raster.createCanvas(1672,941).getContext('2d'),scope={};
+@@ -31,8 +31,8 @@
+
+   let width=300,height=30,lineHeight=1;
+   if(c.id==='catalog-back'){width=242;height=48;}
+   else if(c.id.startsWith('catalog-tab-')){width=c.id.endsWith('enemies')?314:294;height=48;}
+-  else if(c.id.startsWith('catalog-item-filters-')){width=c.id.endsWith('-3')?130:100;height=40;}
+-  else if(c.id.startsWith('catalog-skill-filters-')){width=164;height=36;}
++  else if(c.id.startsWith('catalog-item-filters-')){width=(1672*.513-6*8-7*20)/7.26*(c.id.endsWith('-3')?1.26:1)-4;height=40;}
++  else if(c.id.startsWith('catalog-skill-filters-')){width=(1672*.489-3*18-4*24)/4-4;height=36;}
+   else if(c.id.startsWith('catalog-enemy-list-')){width=135;height=66;lineHeight=1.05;}
+   else if(c.id==='catalog-item-category'){width=130;height=30;}
+   else if(c.id==='catalog-item-reference'){width=460;height=38;lineHeight=1.16;}
+@@ -42,7 +42,7 @@
+
+   else if(c.id==='catalog-enemy-resistance-title'){width=400;height=42;lineHeight=1.16;}
+   const wrapped=lines(c.text,c.size,width,600),used=wrapped.length*c.size*lineHeight;
+   assert(used<=height+.1,JSON.stringify({...c,used,height}));
+-  if(c.id==='catalog-back'||c.id.startsWith('catalog-tab-'))assert.equal(wrapped.length,1,'No wrapping on stone header buttons');
++  if(c.id==='catalog-back'||c.id.startsWith('catalog-tab-')||c.id.startsWith('catalog-item-filters-')||c.id.startsWith('catalog-skill-filters-'))assert.equal(wrapped.length,1,'No wrapping on stone header buttons');
+ }
+ fs.writeFileSync(path.join(out,'layout.json'),JSON.stringify({nativeBrowser:false,measurements:reports.length,controls:controls.length,report:reports},null,2));
+ console.log(JSON.stringify({entries:entries.length,measurements:reports.length,controls:controls.length,overflow:0,nativeBrowser:false}));

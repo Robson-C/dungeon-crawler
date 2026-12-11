@@ -1,0 +1,108 @@
+{
+  "applied": "Principal local",
+  "published": false,
+  "synced": false,
+  "scopeRevisionConfirmed": true,
+  "nativeBrowser": false,
+  "nativeLimitation": "Local browser access is unavailable for this chat",
+  "checks": {
+    "ranking-placas": {
+      "passed": true,
+      "nativeBrowser": false,
+      "plaques": [
+        {
+          "file": "score.png",
+          "width": 608,
+          "height": 116,
+          "sha256": "15c1ed1751cd0efc004f00154dbaa17f6f4cac1772cebee2dddffbdc747d94e7",
+          "transparent": 2808,
+          "opaque": 67179
+        },
+        {
+          "file": "depth.png",
+          "width": 608,
+          "height": 116,
+          "sha256": "cff3e37ebcfc7db4084286682af3f9dfde44dd8a16cd934f6e771396f1fecdf1",
+          "transparent": 2713,
+          "opaque": 67242
+        },
+        {
+          "file": "history.png",
+          "width": 608,
+          "height": 116,
+          "sha256": "3f3ab663f395392626ccd2913289947ec3c1caaad900ab240fab600ed0b27703",
+          "transparent": 2808,
+          "opaque": 67179
+        },
+        {
+          "file": "back.png",
+          "width": 688,
+          "height": 112,
+          "sha256": "9c997bfc5206db08ddd5aa77a70d38dad7d4e62444dcea652a1a90594d069ca8",
+          "transparent": 2538,
+          "opaque": 73987
+        }
+      ],
+      "selectedInteriorExact": true,
+      "backgroundOnlyHeaderRegionChanged": true,
+      "changedPixels": 164771,
+      "importExportUIAbsent": true,
+      "fourVisibleControls": true,
+      "titleInsideLeftPanel": true,
+      "backBelowPanel": true,
+      "alphaAndOpaqueStoneChecked": true
+    },
+    "ranking-idiomas": {
+      "passed": true,
+      "locales": [
+        "pt-BR",
+        "en",
+        "es",
+        "ru",
+        "zh-CN",
+        "de",
+        "fr"
+      ],
+      "uiKeys": 49,
+      "contentCounts": {
+        "race": 10,
+        "class": 10,
+        "skill": 15,
+        "item": 75,
+        "title": 30,
+        "stat": 20,
+        "slot": 7,
+        "rarity": 3
+      },
+      "tabs": 21,
+      "immutableExport": true,
+      "sevenEquipmentSlots": true,
+      "sixSkills": true,
+      "iconsAndEmptySlots": true,
+      "liveLanguagePreservesSelectionTabScroll": true,
+      "gearAndExternalControlSynchronized": true,
+      "unknownContentPreserved": true,
+      "importExportUIRemoved": true,
+      "localDateFormatting": true,
+      "nativeBrowser": false
+    },
+    "ranking.cjs": "passed/model import-export APIs intact",
+    "ranking-integracao": "passed/100 combinations/UI removal verified",
+    "idioma-externo-integracao": "passed",
+    "menu-idiomas": "passed",
+    "character-loading": "passed",
+    "fontMeasurements": 210,
+    "glyphs": 535,
+    "localGlyphCoverage": true,
+    "syntax": "passed",
+    "diff-check": "passed"
+  },
+  "protectedFiles": 14,
+  "package": {
+    "files": 926,
+    "bytes": 169459423,
+    "changeBytes": 2093909,
+    "fullPackageCopyTestRepeated": false
+  },
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-placas-padrao-20261210"
+}

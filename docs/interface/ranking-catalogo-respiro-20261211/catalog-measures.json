@@ -1,0 +1,175 @@
+{
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "view": 0,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "pt-BR",
+      "view": 1,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "pt-BR",
+      "view": 2,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "en",
+      "view": 0,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "en",
+      "view": 1,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "en",
+      "view": 2,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "es",
+      "view": 0,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "es",
+      "view": 1,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "es",
+      "view": 2,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "ru",
+      "view": 0,
+      "topInk": 23.5,
+      "bottomInk": 89.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "ru",
+      "view": 1,
+      "topInk": 23.5,
+      "bottomInk": 89.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "ru",
+      "view": 2,
+      "topInk": 23.5,
+      "bottomInk": 89.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "zh-CN",
+      "view": 0,
+      "topInk": 14.5,
+      "bottomInk": 99.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "zh-CN",
+      "view": 1,
+      "topInk": 14.5,
+      "bottomInk": 99.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "zh-CN",
+      "view": 2,
+      "topInk": 14.5,
+      "bottomInk": 99.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "de",
+      "view": 0,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "de",
+      "view": 1,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "de",
+      "view": 2,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "fr",
+      "view": 0,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "fr",
+      "view": 1,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    },
+    {
+      "locale": "fr",
+      "view": 2,
+      "topInk": 9.5,
+      "bottomInk": 103.5,
+      "tabsTop": 108,
+      "loweredBy": 8
+    }
+  ],
+  "compositions": 7,
+  "views": 21,
+  "nativeBrowser": false
+}

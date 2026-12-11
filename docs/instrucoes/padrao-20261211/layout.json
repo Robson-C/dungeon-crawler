@@ -1,0 +1,121 @@
+[
+  {
+    "topic": "run",
+    "page": "descent",
+    "needed": 496.78,
+    "available": 565.7765714285547,
+    "clearance": 68.99657142855472
+  },
+  {
+    "topic": "run",
+    "page": "exploration",
+    "needed": 409.74,
+    "available": 565.7765714285547,
+    "clearance": 156.03657142855468
+  },
+  {
+    "topic": "controls",
+    "page": "clicks",
+    "needed": 500.79999999999995,
+    "available": 565.7765714285547,
+    "clearance": 64.97657142855473
+  },
+  {
+    "topic": "controls",
+    "page": "hud",
+    "needed": 500.79999999999995,
+    "available": 565.7765714285547,
+    "clearance": 64.97657142855473
+  },
+  {
+    "topic": "progression",
+    "page": "levels",
+    "needed": 465.28,
+    "available": 565.7765714285547,
+    "clearance": 100.4965714285546
+  },
+  {
+    "topic": "progression",
+    "page": "attributes",
+    "needed": 500.5999999999999,
+    "available": 565.7765714285547,
+    "clearance": 65.17657142855467
+  },
+  {
+    "topic": "abilities",
+    "page": "slots",
+    "needed": 520.64,
+    "available": 565.7765714285547,
+    "clearance": 45.13657142855459
+  },
+  {
+    "topic": "abilities",
+    "page": "aim",
+    "needed": 445.79999999999995,
+    "available": 565.7765714285547,
+    "clearance": 119.97657142855473
+  },
+  {
+    "topic": "abilities",
+    "page": "evolution",
+    "needed": 437.03999999999996,
+    "available": 565.7765714285547,
+    "clearance": 128.7365714285546
+  },
+  {
+    "topic": "loot",
+    "page": "rolls",
+    "needed": 471.78,
+    "available": 565.7765714285547,
+    "clearance": 93.99657142855472
+  },
+  {
+    "topic": "loot",
+    "page": "item-completion",
+    "needed": 465.28,
+    "available": 565.7765714285547,
+    "clearance": 100.4965714285546
+  },
+  {
+    "topic": "loot",
+    "page": "rarities",
+    "needed": 496,
+    "available": 565.7765714285547,
+    "clearance": 69.77657142855458
+  },
+  {
+    "topic": "loot",
+    "page": "bases",
+    "needed": 500.5999999999999,
+    "available": 565.7765714285547,
+    "clearance": 65.17657142855467
+  },
+  {
+    "topic": "inventory",
+    "page": "equipment",
+    "needed": 467.4,
+    "available": 565.7765714285547,
+    "clearance": 98.3765714285546
+  },
+  {
+    "topic": "inventory",
+    "page": "forge",
+    "needed": 502.14,
+    "available": 565.7765714285547,
+    "clearance": 63.6365714285547
+  },
+  {
+    "topic": "ending",
+    "page": "score",
+    "needed": 471.78,
+    "available": 565.7765714285547,
+    "clearance": 93.99657142855472
+  },
+  {
+    "topic": "ending",
+    "page": "profile",
+    "needed": 478.5,
+    "available": 565.7765714285547,
+    "clearance": 87.27657142855458
+  }
+]

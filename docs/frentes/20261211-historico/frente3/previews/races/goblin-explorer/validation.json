@@ -1,0 +1,165 @@
+{
+  "result": "passed",
+  "poses": 1800,
+  "movingAttacks": 600,
+  "grips": 72,
+  "lateralPoses": 400,
+  "lateralGrips": 16,
+  "unarmedPoses": 72,
+  "protectedFiles": 1712,
+  "otherPoses": 3456,
+  "activeConsumers": {
+    "creation": true,
+    "hud": true,
+    "inventoryWeapons": 25,
+    "worldDirections": 8,
+    "clickMovement": true,
+    "unarmed": true,
+    "environment": "Actual game functions, real Canvas and simulated DOM"
+  },
+  "sources": [
+    {
+      "key": "east",
+      "sha256": "755fd1b97b083749dcf8666b0d3456b374ebe4ea6f8c3962b46f22f1617bcd5b",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1103909,
+      "solidPixels": 329820,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "south",
+      "sha256": "5a6dad9150b70bc44db456f22e21b0e71ed0f46db6a26d6d14399be2a1881b52",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1007847,
+      "solidPixels": 355345,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "north",
+      "sha256": "27b1f80b282787c642c0dc8a5f5d96b072ed5f56ad973b65885101cea2dbba51",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1112594,
+      "solidPixels": 269063,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "southeast",
+      "sha256": "6eb30890279481c9084acbfb563c74f80cf022ceaf8abb38b5b116a1e41780d1",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 1121672,
+      "solidPixels": 360728,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "northeast",
+      "sha256": "7cfb464ba8da886908a76a3fa1ab8d22c683e6187ab16f7b3936fdffb410e2d4",
+      "width": 1323,
+      "height": 1189,
+      "clearPixels": 984493,
+      "solidPixels": 347255,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-0",
+      "sha256": "1d68903dc2f24d493b96e02e9812e89121c4a12be77c44e5d85005e584cfa5d8",
+      "width": 1448,
+      "height": 1086,
+      "clearPixels": 1219936,
+      "solidPixels": 331190,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-1",
+      "sha256": "5baaf8e52d0c9e04648029ea7d8e13c261ea15eacd3cb1ce587c2f84f39e5f01",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1281128,
+      "solidPixels": 273943,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-2",
+      "sha256": "221fce94ee48d719f21910cb8caf12fde353c1b5278fcd06e290ab2634cc2eb1",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1300685,
+      "solidPixels": 250013,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-3",
+      "sha256": "c5d7b0f82bb465378e49460698f82225c4c45c6cb37cc73f9bca70b50203120d",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1244462,
+      "solidPixels": 305929,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-4",
+      "sha256": "6dd799a2e25f06ea8fd96751ec1dbf52f6f0dd849e4574cd1cbf7a7ada47b03c",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1249573,
+      "solidPixels": 304412,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-5",
+      "sha256": "15d332e7c90db6f6586307fb403340f2cc5024c023ed09185ec0ed3c0244d6fb",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1288560,
+      "solidPixels": 267128,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-6",
+      "sha256": "899623ad85c21cd44229425841e5e5fb3fb1aa20d16236a6038a5d676e02f96b",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1284624,
+      "solidPixels": 267127,
+      "exactOriginalCopy": true
+    },
+    {
+      "key": "lateral-7",
+      "sha256": "cc6c8b74f1a40d5537096ba854f3fdfebfd9e9fa5c2202275d1a61ac7254a3a9",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1242378,
+      "solidPixels": 309191,
+      "exactOriginalCopy": true
+    }
+  ],
+  "offlineScripts": [
+    "items.js",
+    "gameplay-art.js",
+    "assets/characters/goblin-explorer/registration.js",
+    "assets/characters/goblin-explorer/renderer.js",
+    "previews/races/goblin-explorer/preview.js"
+  ],
+  "previewControls": {
+    "weapons": 25,
+    "empty": true,
+    "pause": true,
+    "resume": true,
+    "environment": "simulated DOM and real Canvas"
+  },
+  "atlas": [
+    2880,
+    1440
+  ],
+  "lateral": [
+    2560,
+    288
+  ],
+  "animationFrames": 36,
+  "lateralFrames": 8,
+  "weapons": 25,
+  "limitations": "Activated only for Goblin Adventurer in this worktree; Principal integration is separate. Real game/weapon renderer with simulated DOM. Alpha confirms registration touches opaque pixels, not anatomical correctness. Naturalness requires user evaluation; no native browser playback."
+}

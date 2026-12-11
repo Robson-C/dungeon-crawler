@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "status": "Static previews complete, no active game changes",
+  "baselineExactRGBA": true,
+  "sourceUnchanged": true,
+  "preservedFiles": 1438,
+  "priorDocsPreserved": true,
+  "variants": [
+    {
+      "id": "a",
+      "size": [
+        1190,
+        1322
+      ],
+      "clearPixels": 1151961,
+      "solidPixels": 401472,
+      "exactOriginalCopy": true,
+      "sha256": "479a052f37b1ab49dbe5908bf5b738b7d8d87484f6136d93b6dacdb627b405de"
+    },
+    {
+      "id": "b",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1206670,
+      "solidPixels": 349472,
+      "exactOriginalCopy": true,
+      "sha256": "450730617f23734eda61d8558961e398446bcd57b9e47aebb880ca190dbf990d"
+    },
+    {
+      "id": "c",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1220292,
+      "solidPixels": 335702,
+      "exactOriginalCopy": true,
+      "sha256": "696c7b54fdf6a16995eeaaed94ac28bfe237623fbe0ec5054fbd70d085046f6e"
+    }
+  ],
+  "board": [
+    1600,
+    830
+  ],
+  "syntax": "passed",
+  "diffCheck": "passed",
+  "limitations": "Static image inspection only; no animation/gameplay/native browser test."
+}

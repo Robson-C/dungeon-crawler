@@ -1,0 +1,572 @@
+{
+  "race": [
+    {
+      "id": "human",
+      "name": "Humano"
+    },
+    {
+      "id": "draconic",
+      "name": "Dragão"
+    },
+    {
+      "id": "skeleton",
+      "name": "Esqueleto"
+    },
+    {
+      "id": "vampire",
+      "name": "Vampiro"
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin"
+    },
+    {
+      "id": "ghost",
+      "name": "Fantasma"
+    },
+    {
+      "id": "demon",
+      "name": "Demônio"
+    },
+    {
+      "id": "robot",
+      "name": "Robô"
+    },
+    {
+      "id": "anomaly",
+      "name": "Anomalia"
+    },
+    {
+      "id": "snowman",
+      "name": "Boneco de Neve"
+    }
+  ],
+  "class": [
+    {
+      "id": "adventurer",
+      "name": "Aventureiro"
+    },
+    {
+      "id": "guardian",
+      "name": "Guardião"
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker"
+    },
+    {
+      "id": "healer",
+      "name": "Curandeiro"
+    },
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro"
+    },
+    {
+      "id": "scholar",
+      "name": "Estudioso"
+    },
+    {
+      "id": "monk",
+      "name": "Monge"
+    },
+    {
+      "id": "accumulator",
+      "name": "Acumulador"
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalista"
+    },
+    {
+      "id": "alchemist",
+      "name": "Alquimista"
+    }
+  ],
+  "title": [
+    {
+      "id": "quebra-ossos",
+      "name": "Quebra-ossos"
+    },
+    {
+      "id": "caca-ratos",
+      "name": "Caça-ratos"
+    },
+    {
+      "id": "racha-cascos",
+      "name": "Racha-cascos"
+    },
+    {
+      "id": "dissolve-gosmas",
+      "name": "Dissolve-gosmas"
+    },
+    {
+      "id": "exorcista",
+      "name": "Exorcista"
+    },
+    {
+      "id": "braco-forte",
+      "name": "Braço forte"
+    },
+    {
+      "id": "tenaz",
+      "name": "Tenaz"
+    },
+    {
+      "id": "resoluto",
+      "name": "Resoluto"
+    },
+    {
+      "id": "erudito",
+      "name": "Erudito"
+    },
+    {
+      "id": "reforcado",
+      "name": "Reforçado"
+    },
+    {
+      "id": "piromante",
+      "name": "Piromante"
+    },
+    {
+      "id": "glacial",
+      "name": "Glacial"
+    },
+    {
+      "id": "toxicologista",
+      "name": "Toxicologista"
+    },
+    {
+      "id": "condutor",
+      "name": "Condutor"
+    },
+    {
+      "id": "resistente",
+      "name": "Resistente"
+    },
+    {
+      "id": "canalizador",
+      "name": "Canalizador"
+    },
+    {
+      "id": "guarda-brasas",
+      "name": "Guarda-brasas"
+    },
+    {
+      "id": "sangue-frio",
+      "name": "Sangue-frio"
+    },
+    {
+      "id": "antidoto",
+      "name": "Antídoto"
+    },
+    {
+      "id": "isolante",
+      "name": "Isolante"
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker"
+    },
+    {
+      "id": "arquimago",
+      "name": "Arquimago"
+    },
+    {
+      "id": "colosso",
+      "name": "Colosso"
+    },
+    {
+      "id": "oraculo",
+      "name": "Oráculo"
+    },
+    {
+      "id": "bastiao",
+      "name": "Bastião"
+    },
+    {
+      "id": "elemental",
+      "name": "Elemental"
+    },
+    {
+      "id": "duelista",
+      "name": "Duelista"
+    },
+    {
+      "id": "devastador",
+      "name": "Devastador"
+    },
+    {
+      "id": "sobrevivente",
+      "name": "Sobrevivente"
+    },
+    {
+      "id": "equilibrado",
+      "name": "Equilibrado"
+    }
+  ],
+  "skill": [
+    {
+      "id": "double",
+      "name": "Golpe Duplo"
+    },
+    {
+      "id": "hook",
+      "name": "Gancho de Guerra"
+    },
+    {
+      "id": "circle",
+      "name": "Ataque Circular"
+    },
+    {
+      "id": "iron",
+      "name": "Pele de Ferro"
+    },
+    {
+      "id": "fire",
+      "name": "Sopro de Fogo"
+    },
+    {
+      "id": "poison",
+      "name": "Frasco Venenoso"
+    },
+    {
+      "id": "ice",
+      "name": "Prisão de Gelo"
+    },
+    {
+      "id": "chain",
+      "name": "Corrente Elétrica"
+    },
+    {
+      "id": "snowball",
+      "name": "Bola de Neve"
+    },
+    {
+      "id": "aura",
+      "name": "Aura de Fogo"
+    },
+    {
+      "id": "weakness",
+      "name": "Veneno de Fraqueza"
+    },
+    {
+      "id": "rage",
+      "name": "Raiva"
+    },
+    {
+      "id": "mind",
+      "name": "Controle Mental"
+    },
+    {
+      "id": "decoy",
+      "name": "Isca Ilusória"
+    },
+    {
+      "id": "heal",
+      "name": "Cura"
+    }
+  ],
+  "item": [
+    {
+      "id": "short-sword",
+      "name": "Espada de guarda reta"
+    },
+    {
+      "id": "curved-sabre",
+      "name": "Sabre de lâmina curva"
+    },
+    {
+      "id": "crystal-sword",
+      "name": "Espada de cristal"
+    },
+    {
+      "id": "spear",
+      "name": "Lança"
+    },
+    {
+      "id": "adaga-de-osso",
+      "name": "Adaga de osso"
+    },
+    {
+      "id": "machado-de-ferro",
+      "name": "Machado de ferro"
+    },
+    {
+      "id": "machado-draconico",
+      "name": "Machado dracônico"
+    },
+    {
+      "id": "maca-de-bronze",
+      "name": "Maça de bronze"
+    },
+    {
+      "id": "martelo-de-pedra",
+      "name": "Martelo de pedra"
+    },
+    {
+      "id": "espada-serrilhada",
+      "name": "Espada serrilhada"
+    },
+    {
+      "id": "lamina-de-obsidiana",
+      "name": "Lâmina de obsidiana"
+    },
+    {
+      "id": "foice-curta",
+      "name": "Foice curta"
+    },
+    {
+      "id": "tridente-de-cobre",
+      "name": "Tridente de cobre"
+    },
+    {
+      "id": "lanca-de-osso",
+      "name": "Lança de osso"
+    },
+    {
+      "id": "cutelo-do-alquimista",
+      "name": "Cutelo do alquimista"
+    },
+    {
+      "id": "peixe-parrudo",
+      "name": "Peixe parrudo"
+    },
+    {
+      "id": "cenoura-gigante",
+      "name": "Cenoura gigante"
+    },
+    {
+      "id": "pa-de-coveiro",
+      "name": "Pá de coveiro"
+    },
+    {
+      "id": "frigideira-de-ferro",
+      "name": "Frigideira de ferro"
+    },
+    {
+      "id": "ancora-partida",
+      "name": "Âncora partida"
+    },
+    {
+      "id": "espada-montante",
+      "name": "Espada montante"
+    },
+    {
+      "id": "machado-de-batalha",
+      "name": "Machado de batalha"
+    },
+    {
+      "id": "martelo-de-guerra",
+      "name": "Martelo de guerra"
+    },
+    {
+      "id": "alabarda",
+      "name": "Alabarda"
+    },
+    {
+      "id": "florete",
+      "name": "Florete"
+    },
+    {
+      "id": "elmo-com-viseira",
+      "name": "Elmo com viseira"
+    },
+    {
+      "id": "elmo-de-chifres",
+      "name": "Elmo de chifres"
+    },
+    {
+      "id": "capuz-em-runas",
+      "name": "Capuz em runas"
+    },
+    {
+      "id": "diadema-de-ambar",
+      "name": "Diadema de âmbar"
+    },
+    {
+      "id": "mascara-de-ossos",
+      "name": "Máscara de ossos"
+    },
+    {
+      "id": "elmo-draconico",
+      "name": "Elmo dracônico"
+    },
+    {
+      "id": "capuz-do-explorador",
+      "name": "Capuz do explorador"
+    },
+    {
+      "id": "capuz-elemental",
+      "name": "Capuz elemental"
+    },
+    {
+      "id": "touca-do-alquimista",
+      "name": "Touca do alquimista"
+    },
+    {
+      "id": "mascara-solar",
+      "name": "Máscara solar"
+    },
+    {
+      "id": "peitoral-de-placas",
+      "name": "Peitoral de placas"
+    },
+    {
+      "id": "gibao-de-couro",
+      "name": "Gibão de couro"
+    },
+    {
+      "id": "couraca-laminada",
+      "name": "Couraça laminada"
+    },
+    {
+      "id": "cota-de-malha",
+      "name": "Cota de malha"
+    },
+    {
+      "id": "peitoral-de-escamas",
+      "name": "Peitoral de escamas"
+    },
+    {
+      "id": "brigantina-negra",
+      "name": "Brigantina negra"
+    },
+    {
+      "id": "colete-carmesim",
+      "name": "Colete carmesim"
+    },
+    {
+      "id": "armadura-de-ossos",
+      "name": "Armadura de ossos"
+    },
+    {
+      "id": "manto-elemental",
+      "name": "Manto elemental"
+    },
+    {
+      "id": "avental-do-alquimista",
+      "name": "Avental do alquimista"
+    },
+    {
+      "id": "botas-de-montaria",
+      "name": "Botas de montaria"
+    },
+    {
+      "id": "botas-de-placas",
+      "name": "Botas de placas"
+    },
+    {
+      "id": "botas-de-tecido",
+      "name": "Botas de tecido"
+    },
+    {
+      "id": "botas-de-malha",
+      "name": "Botas de malha"
+    },
+    {
+      "id": "botas-draconicas",
+      "name": "Botas dracônicas"
+    },
+    {
+      "id": "sandalias-do-andarilho",
+      "name": "Sandálias do andarilho"
+    },
+    {
+      "id": "botas-do-vigia",
+      "name": "Botas do vigia"
+    },
+    {
+      "id": "grevas-de-ossos",
+      "name": "Grevas de ossos"
+    },
+    {
+      "id": "botas-de-pele",
+      "name": "Botas de pele"
+    },
+    {
+      "id": "botas-do-alquimista",
+      "name": "Botas do alquimista"
+    },
+    {
+      "id": "presa-em-cordao",
+      "name": "Presa em cordão"
+    },
+    {
+      "id": "medalhao-solar",
+      "name": "Medalhão solar"
+    },
+    {
+      "id": "pingente-de-jade",
+      "name": "Pingente de jade"
+    },
+    {
+      "id": "colar-de-vertebras",
+      "name": "Colar de vértebras"
+    },
+    {
+      "id": "dente-draconico",
+      "name": "Dente dracônico"
+    },
+    {
+      "id": "medalhao-lunar",
+      "name": "Medalhão lunar"
+    },
+    {
+      "id": "frasco-de-esmeralda",
+      "name": "Frasco de esmeralda"
+    },
+    {
+      "id": "coracao-de-brasa",
+      "name": "Coração de brasa"
+    },
+    {
+      "id": "amuleto-dos-quatro-ventos",
+      "name": "Amuleto dos quatro ventos"
+    },
+    {
+      "id": "bussola-antiga",
+      "name": "Bússola antiga"
+    },
+    {
+      "id": "sinete-de-bronze",
+      "name": "Sinete de bronze"
+    },
+    {
+      "id": "aro-de-espinhos",
+      "name": "Aro de espinhos"
+    },
+    {
+      "id": "anel-de-jade",
+      "name": "Anel de jade"
+    },
+    {
+      "id": "garra-de-ambar",
+      "name": "Garra de âmbar"
+    },
+    {
+      "id": "anel-de-ossos",
+      "name": "Anel de ossos"
+    },
+    {
+      "id": "aro-lunar",
+      "name": "Aro lunar"
+    },
+    {
+      "id": "serpente-de-cobre",
+      "name": "Serpente de cobre"
+    },
+    {
+      "id": "selo-da-brasa",
+      "name": "Selo da brasa"
+    },
+    {
+      "id": "anel-prismatico",
+      "name": "Anel prismático"
+    },
+    {
+      "id": "selo-do-alquimista",
+      "name": "Selo do alquimista"
+    }
+  ]
+}

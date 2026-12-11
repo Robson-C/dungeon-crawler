@@ -1,3 +1,7 @@
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](../ranking/README.md) · [Entrega e testes](../ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
 ## Desempenho e carregamento — 07/12/2026
 
 Monitor F8 integrado e publicado no conjunto06/12; resolução50%aplicada apenas naPrincipal local. [Arquitetura da redução](../desempenho/resolucao-20261207/README.md). `createGameplayArt()` ainda inicializa todas as combinações. Fila automática30s, cache offline completo, cache de minimapa/retrato e agrupamento de scripts estão [planejados](../planejamento/PROXIMOS_FLUXOS_20261207.md). Pacote157,41MiB não mede tráfego inicial ou RAM. Testes/recibos anteriores não são novas execuções desta revisão documental.
@@ -79,3 +83,25 @@ Testes relacionados (execuções da integração atual discriminadas no parecer)
 ## Medidores opcionais — Frente2,06/12/2026
 
 performance-monitor.js/css instalados após os scripts do jogo; F8, coleta local eJSON manual. Sem alteração dos módulos de regras, relógio, arte, gameplay ou perfil. Tempos por função são inclusivos; FPS é cadência de chamadas, não apresentaçãoGPU; heapJS opcional não é RAMtotal. Roteiro, APIs, testes reais executados e limites em [docs/desempenho](../desempenho/README.md). Três verificações aprovadas (sintaxe, correção determinística e integração com estado idêntico em9quadros reais de código/DOMsimulado). Navegador interno indisponível; não chamar debenchmark ou medição de economia. Entrega pronta paraimportar seletivamente naPrincipal, sem publicação.
+
+## Carregamento por combinação — 10/12/2026
+
+Ativo na Principal local: nova seção no tamanho padrão entre confirmação e início; aguarda recursos do herói/cena. “Carregando” com pontos, chama após5s e ações de falha; sem espera artificial. Fila de sprites após30s reais, serial, pausa/cancelamento na troca/morte/menu, cache de bytes separado de imagens decodificadas. Nenhuma pausa adicional na run viva. [Contrato, módulos, testes e limites offline](../desempenho/carregamento-20261210/README.md). Sem publicação ou validação nativa nesta etapa.
+
+## Ranking pessoal — 10/12/2026
+
+Botão novo no menu, seção no tamanho padrão, três abas/lista/detalhes, recordes na morte e transporte JSON. `ranking.js` é responsável por persistência própria/ordenação/retenção; `ranking-view.js` e ranking.css apresentam dados; game.js faz snapshot único na morte e cria ID após carregamento. [Regras, interações, testes e limitações](../ranking/README.md). Ativo apenas na Principal local; sem publicação/sync e conferência visual nativa pendente.
+
+## Dependência vigente do ranking
+
+index.html carrega ranking-store.js antes de ranking.js. O primeiro é o adaptador IndexedDB; o segundo mantém snapshots em memória e valida/ordena/pagina, com ready/flush/subscribe. startRun espera ready com carregamento dos sprites, sem bloquear jogo ativo; finishRun registra uma vez e a UI acompanha confirmação/erro. validation/harness.cjs usa adapter explícito de memória; validation/ranking-browser.html testa IndexedDB nativo em banco exclusivo. APIs internas JSON não são botões de transporte.
+
+
+## Apresentação compartilhada dos tooltips — 11/12/2026
+
+`describeAbilityTooltip(skill, actor, {items, time, key})`, em abilities.js, é o modelo puro usado no tooltip ao vivo e pelo ranking. `inventoryStatIcon` expõe somente os símbolos do inventário. ranking-tooltips.js mantém duas instâncias de apresentação somente leitura, fora do contêiner recortado; ranking-tooltip-locales.js traduz seus textos, sem regravar dados ou fórmulas. [Contrato, dados históricos e evidências](../ranking/tooltips-20261211/README.md). Ativo/testado localmente na Principal, sem sync/publicação; CSS/hover nativos aguardam conferência por bloqueio do navegador interno.
+
+
+## Ranking: lista contínua — 11/12/2026
+
+ranking-view consulta até5.000registros da API existente e monta integralmente até100ou somente uma janela visível acima disso. Linhas fixas de60unidades e espaçadores preservam a extensão; cabeçalho aderente e teclado alcançam os extremos. Seleção atualiza apenas o resumo. A API interna list(offset/limit) continua disponível, sem paginação visual. Removida a ficha/handlers/markup; regras de banco e snapshots intactos. Fileiras e legendas limitadas por CSS; tooltips compartilhados preservados. [Contrato/evidências/limites](../ranking/rolagem-20261211/README.md).

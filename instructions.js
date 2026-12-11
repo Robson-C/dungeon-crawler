@@ -4,13 +4,17 @@
 // the profile, starts a run or writes game state.
 function createInstructionsView(api) {
   const doc=api.document,el=id=>doc.getElementById(id),screen=el("instructions"),menuScreen=el("menu"),opener=el("help");
-  const topics=api.topics,labels=api.labels,state={topic:0,page:0},buttons=[];
+  let topics=api.topics,labels=api.labels;const state={topic:0,page:0},buttons=[];
   const make=(tag,text,className)=>{const node=doc.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;};
+  function render() {
+    const locale=typeof gameLanguage!=="undefined"?gameLanguage.get():"pt-BR";
+    if(api.translate){const content=api.translate(locale);topics=content.topics;labels=content.labels;}
+    screen.setAttribute("lang",locale);
   el("help-title").textContent=labels.title;el("instructions-back").textContent=labels.back;
   el("instructions-previous").textContent=labels.previous;el("instructions-next").textContent=labels.next;
   el("instructions-reference").textContent=labels.reference;el("instructions-keyboard").textContent=labels.keyboard;
   el("instructions-topics").setAttribute("aria-label",labels.topics);el("instructions-flow").setAttribute("aria-label",labels.flow);
-  function render() {
+    buttons.forEach((button,index)=>{button.children[1].textContent=topics[index].label;});
     const topic=topics[state.topic],page=topic.pages[state.page];
     screen.dataset.topic=topic.id;screen.dataset.page=page.id;
     buttons.forEach((b,i)=>{if(i===state.topic)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
@@ -25,7 +29,10 @@ function createInstructionsView(api) {
       return section;
     }));
     el("instructions-note").textContent=page.note||"";el("instructions-note").hidden=!page.note;
-    el("instructions-page").textContent=`${labels.page} ${state.page+1} ${labels.of} ${topic.pages.length}`;
+    const pageLabel=locale==="zh-CN"?`第 ${state.page+1} / ${topic.pages.length} 页`:`${labels.page} ${state.page+1} ${labels.of} ${topic.pages.length}`;
+    el("instructions-page").replaceChildren(make("span",String(state.page+1),"catalog-page-number"),make("span"," / ","catalog-page-divider"),make("span",String(topic.pages.length),"catalog-page-number"));
+    el("instructions-page").setAttribute("aria-label",pageLabel);
+    el("instructions-previous").setAttribute("aria-label",labels.previous);el("instructions-next").setAttribute("aria-label",labels.next);
     el("instructions-previous").disabled=state.page===0;el("instructions-next").disabled=state.page===topic.pages.length-1;
   }
   function selectTopic(index){if(index<0||index>=topics.length)return;state.topic=index;state.page=0;render();}
@@ -48,11 +55,13 @@ function createInstructionsView(api) {
       event.preventDefault();const next=Math.max(0,Math.min(topics.length-1,current+(event.code==="ArrowDown"?1:-1)));selectTopic(next);buttons[next].focus();
     }
   });
-  render();return{open,close,state:()=>({...state}),topics};
+  render();return{open,close,refresh:render,state:()=>({...state}),get topics(){return topics;}};
 }
 
-const instructionTopics=createInstructionContent({levelXp:experiencePerLevel,xpMin:experienceRules.baseMin,xpMax:experienceRules.baseMax,
+const instructionRules={levelXp:experiencePerLevel,xpMin:experienceRules.baseMin,xpMax:experienceRules.baseMax,
   dropChance:enemyDropChance,abilityChance:itemAbilityChance,itemRange:itemLevelRange,rarities:itemRarityRules,
   rarityWeight:itemRarityRules.reduce((sum,r)=>sum+r.weight,0),sales:[...itemSaleValues],rarityNames:Object.fromEntries(itemRarityRules.map(r=>[r.id,r.name])),
-  floorPoints:runScoreRules.perFloor,enemyPoints:runScoreRules.enemyPerDepth,pearlPoints:runScoreRules.perPearl,titleBands:titleScoreBands});
-const instructionsView=createInstructionsView({document,topics:instructionTopics,labels:instructionLabels});
+  floorPoints:runScoreRules.perFloor,enemyPoints:runScoreRules.enemyPerDepth,pearlPoints:runScoreRules.perPearl,titleBands:titleScoreBands};
+const instructionTopics=createInstructionContent(instructionRules);
+const instructionsView=createInstructionsView({document,topics:instructionTopics,labels:instructionLabels,translate:locale=>localizeInstructions(instructionTopics,instructionRules,locale)});
+gameLanguage.subscribe(()=>instructionsView.refresh());

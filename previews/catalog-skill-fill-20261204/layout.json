@@ -1,0 +1,75 @@
+{
+  "previewOnly": true,
+  "columns": 4,
+  "rows": 2,
+  "width": 240.89,
+  "height": 262.008,
+  "metrics": [
+    {
+      "id": "fire",
+      "name": "Sopro de Fogo",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "ice",
+      "name": "Prisão de Gelo",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "chain",
+      "name": "Corrente Elétrica",
+      "font": 23,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "poison",
+      "name": "Frasco Venenoso",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "double",
+      "name": "Golpe Duplo",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "decoy",
+      "name": "Isca Ilusória",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "circle",
+      "name": "Ataque Circular",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    },
+    {
+      "id": "heal",
+      "name": "Cura",
+      "font": 24,
+      "cropAreaPercent": 8.1,
+      "fill": true,
+      "graySideStrips": false
+    }
+  ],
+  "detailCropPercent": 20,
+  "note": "Eight sample skills including Cure; illustrative order, no production pagination change. Header hover and descriptions are outside this preview scope."
+}

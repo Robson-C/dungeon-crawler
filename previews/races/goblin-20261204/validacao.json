@@ -1,0 +1,61 @@
+{
+  "result": "passed",
+  "tool": "image_gen built-in; composition only in Node/Canvas",
+  "variants": [
+    {
+      "id": "A",
+      "file": "goblin-a-agil.png",
+      "sha256": "73a6c7b09a68bd322d281606b3dacb913c9f50d271c9d98b5bc391929b815c99",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 281,
+        "top": 85,
+        "width": 574,
+        "height": 1157
+      },
+      "transparentPixels": 1175237,
+      "solidPixels": 376227,
+      "exactOriginalCopy": true
+    },
+    {
+      "id": "B",
+      "file": "goblin-b-robusto.png",
+      "sha256": "a8530dd4f929e99cd7c6d5f6c759451011d8d332cd0fd86f7a187137b1cd3bf1",
+      "width": 1227,
+      "height": 1282,
+      "bounds": {
+        "left": 187,
+        "top": 107,
+        "width": 780,
+        "height": 1122
+      },
+      "transparentPixels": 991660,
+      "solidPixels": 559791,
+      "exactOriginalCopy": true
+    },
+    {
+      "id": "C",
+      "file": "goblin-c-matreiro.png",
+      "sha256": "ff54a5f5339f7aeba06e30dcb327104cd120ac8d7e1af429657d0cf9e125d1df",
+      "width": 1199,
+      "height": 1312,
+      "bounds": {
+        "left": 245,
+        "top": 60,
+        "width": 629,
+        "height": 1197
+      },
+      "transparentPixels": 1105395,
+      "solidPixels": 444530,
+      "exactOriginalCopy": true
+    }
+  ],
+  "board": [
+    1440,
+    830
+  ],
+  "smallHeight": 112,
+  "scope": "Stationary proposals only; no animation or game integration",
+  "limitations": "Visual preference is decided by user. No native browser or gameplay test."
+}

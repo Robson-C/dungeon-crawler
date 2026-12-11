@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "edit approved reference",
+  "reference": "visualizations/ranking-impeccable-20261210/01-tabela-atributos-completos.png",
+  "original": "C:/Users/robson.colaco/.codex/generated_images/01a2143c-1bdc-75e1-8321-ad6eee5b6837/exec-1281df2c-1dc1-40bb-94fe-9424323e1eee.png",
+  "preservedSource": "background-source.png",
+  "runtime": "assets/ranking/table-background.webp",
+  "conversion": "Sharp, lossless WebP, no pixel editing or resizing",
+  "prompt": "Edit target: the approved Chaos Crawl ranking screen reference. Produce the production background plate ONLY, landscape 1672x941 aspect. Preserve outer cavern with torches, the restrained carved dark basalt outer frame at x70 to1605, y14 to910, cold teal-black matte readable stone face, fine aged bronze edge accents, and ONE fine horizontal divider at y579 separating table above from lower dossier. REMOVE ALL lettering, every number, ALL portraits, ALL icons, ALL buttons, all table rules/row outlines, and ALL interior vertical dividers. The entire inner face should be continuous beautifully detailed but low contrast dark teal/charcoal basalt, no blurred patches or remnants of text, no engraved words, no symbols. The top 60% and bottom35% are empty dark texture ready for crisp HTML labels and real game assets to be overlaid. Preserve material fidelity, sharply resolved stone/chisel/cracks, subtle golden edge wear. DO NOT invent UI or characters, not even silhouettes. Only a text-free, content-free frame with cavern outside and exactly one quiet horizontal separator at 61.5% height. Keep the face very dark for warm ivory text readability. This is a whole-surface background asset, no baked-in UI."
+}

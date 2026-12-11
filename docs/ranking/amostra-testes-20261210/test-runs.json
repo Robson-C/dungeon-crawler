@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "tests": [
+    {
+      "label": "amostras e entrada real",
+      "chunk_id": "e19b98",
+      "wall_time_seconds": 2.210796,
+      "exit_code": 0,
+      "original_token_count": 144,
+      "output": "{\"passed\":true,\"samples\":15,\"defaultEntryPoint\":true,\"version1To2Upgrade\":true,\"realRecordPreserved\":true,\"reloadWithoutDuplication\":true,\"concurrentSeedWithoutDuplication\":true,\"removalOnlyBatch\":true,\"tombstonePreventsReinsertion\":true,\"seedQuotaKeepsRealHistory\":true,\"disabledMode\":true,\"extraEquipmentAndSkillSlots\":true,\"nativeBrowser\":false}\n{\"passed\":true,\"realIndexScriptOrder\":true,\"productionSeedingDefault\":true,\"samples\":15,\"threePages\":true,\"realDeathAdds16th\":true,\"seedAndBrowseDoNotGrantTitles\":true,\"storageEngine\":\"fake-indexeddb\",\"nativeBrowser\":false}\n"
+    },
+    {
+      "label": "modelo e banco",
+      "chunk_id": "9350e8",
+      "wall_time_seconds": 4.8300475,
+      "exit_code": 0,
+      "original_token_count": 148,
+      "output": "{\"passed\":true,\"asyncCommit\":true,\"reload\":true,\"oncePerId\":true,\"immutableSnapshot\":true,\"testExcluded\":true,\"sortAndPagination\":true,\"maxRecords\":5000,\"recordsInserted\":5002,\"recordRetention\":true,\"quotaAndDenied\":true,\"invalidAtomic\":true,\"nativeIndexedDB\":\"separate browser test\"}\n{\"passed\":true,\"engine\":\"fake-indexeddb\",\"records\":5000,\"inserted\":5003,\"asyncTransactionCommit\":true,\"stableTiesAfterReload\":true,\"privateMetadata\":true,\"atomicRollback\":true,\"concurrentWrites\":true,\"protectedRecords\":true,\"unavailableBlockedTimeoutAndClosed\":true,\"elapsedMs\":2695,\"nativeBrowser\":false}\n"
+    },
+    {
+      "label": "interface e idiomas",
+      "chunk_id": "1cb634",
+      "wall_time_seconds": 5.1661112,
+      "exit_code": 0,
+      "original_token_count": 202,
+      "output": "{\"passed\":true,\"realFinishAndScore\":true,\"oncePerDeath\":true,\"integerStats\":true,\"buildAndGoblinAccessory\":true,\"sixSkillSlots\":true,\"testModeExcluded\":true,\"tableSortDetailsBack\":true,\"importExportUIRemoved\":true,\"storedRecordsPreserved\":true,\"originCombinationsEnded\":100,\"nativeBrowser\":false}\n{\"passed\":true,\"languages\":[\"pt-BR\",\"en\",\"es\",\"ru\",\"zh-CN\",\"de\",\"fr\"],\"translatedViews\":21,\"attributes\":11,\"gearSlots\":7,\"skillSlots\":6,\"realIcons\":true,\"fullSheet\":true,\"sortBothDirections\":true,\"pagination\":true,\"immutableRecords\":true,\"removedTabs\":true}\n{\"passed\":true,\"realEntryPoint\":true,\"liveRunUnchangedAcrossSevenLanguages\":true,\"equipmentProfileAndRecordsUnchanged\":true,\"openHistoryTranslatedWithoutReopening\":true,\"selectionAndScrollPreserved\":true,\"initialWeaponIcon\":true,\"nativeBrowser\":false}\n"
+    },
+    {
+      "label": "menu e carregamento",
+      "chunk_id": "014a95",
+      "wall_time_seconds": 2.553918,
+      "exit_code": 0,
+      "original_token_count": 189,
+      "output": "PASS menu: 7 locales, labels/ARIA, persistence/reload/denial, safe fallback, settings focus/Escape/outside/navigation, profile/ranking preservation\n{\"passed\":true,\"combinations\":100,\"noAnimationBeforeChoice\":true,\"foregroundSheets\":2,\"backgroundDelayMs\":30000,\"serialGapMs\":1500,\"priorityCancellation\":true,\"repeatAndSecondSessionCache\":true,\"localFile\":true,\"noCacheAndQuota\":true,\"timeout\":true,\"realStartFailureAndBack\":true,\"nativeBrowser\":false}\n{\"passed\":true,\"glyphs\":548,\"fontBytes\":147388,\"fontHash\":\"d2431588e992cc5113d9d7fbb1202c75c70bf633f6ef511bacd9b42e44c459c8\",\"embeddedFontIdentical\":true,\"textMeasurements\":140,\"widths\":[560,700,984,1160],\"nativeCSS\":\"Current adjustment not inspected natively: internal browser unavailable; Canvas only\"}\n"
+    }
+  ],
+  "canvas": "visual-canvas.json",
+  "nativeBrowser": {
+    "available": false,
+    "error": "Local browser access is unavailable for this chat",
+    "currentLayoutReviewed": false
+  },
+  "productionDatabaseTouchedByAssistant": false,
+  "productionSeedingOnNextLaunch": true
+}

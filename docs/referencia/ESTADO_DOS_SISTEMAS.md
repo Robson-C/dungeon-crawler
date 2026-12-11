@@ -1,3 +1,65 @@
+> **Corte para publicação11/12/2026:** [recibo](../publicacoes/20261211/README.md) centraliza situação decommit/push eSHAremoto do carregamento, ranking e telas traduzidas. Após confirmação, avisos locais anteriores de publicação pendente desses recursos são históricos. Criação de personagem multilíngue permanece planejada.
+
+## Tipografia A dos três cabeçalhos — Principal local, 11/12/2026
+
+[Contrato e evidências](../interface/tipografia-cabecalhos-a-20261211/README.md): opção A aplicada aos títulos de Catálogo, Ranking e Como jogar, com textoHTML traduzível nos sete idiomas e canvas decorativo. EB Garamond800 latino/cirílico e Noto Serif SC800; fundos do Catálogo sem a palavra pintada, originais preservados. Validado localmente; CSS nativo/aceite da aplicação pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push.
+
+## Cabeçalhos comuns e moldura do ranking — 11/12/2026
+
+[Contrato e evidências](../interface/cabecalhos-ranking-20261211/README.md): ranking com moldura de pedra/bronze na família do Catálogo; ranking e instruções com Voltar à esquerda e título central ornamentado, sem placa grande. Tabela/ficha e conteúdo/sete idiomas mantidos, com recuos mínimos no ranking. Cabeçalho em CSS compartilhado; dados e regras preservados. Testes locais passaram; aplicação visual/CSS nativo pendentes. [Padrões atualizados](../arte/PADROES_INTERFACE.md). Somente Principal local, sem sync/commit/push.
+
+## Instruções: nova placa e paginação do Catálogo — 11/12/2026
+
+[Contrato e evidências](../instrucoes/placas-catalogo-20261211/README.md): cabeçalho agora tem placa nítida independente/textoHTML; cenário antigo preservado fora da região reconstruída. Navegação reutiliza classes/artes do Catálogo, com setas e1/2.17páginas/sete idiomas mantidos;119visitas/testes e composições passaram. Nova aplicação visual aguarda avaliação, sem alegarCSS nativo. [Registro de padrões](../arte/PADROES_INTERFACE.md) e skill agora indicam referências, versões, divergências e ausência de conferência. Apenas Principal local, sem sync/commit/push.
+
+## Instruções: sete idiomas e revisão deUX — 11/12/2026
+
+[Contrato vigente](../instrucoes/idiomas-layout-20261211/README.md): recuos internos, nota fora da borda, dica visual removida e paginação agrupada. Sete temas/17páginas traduzidos nos sete idiomas, com troca ao vivo e números das regras. Skill reforçada para área útil/hierarquia/idioma real.119visitas e medidas de composição passaram; funcionamento validado, revisão visualCSS nativa e linguística pendentes. Ativo somente nesta Principal, sem sync/commit/push. Supera a entrega anterior nos pontos alterados.
+
+## Instruções alinhadas ao menu/ranking — 11/12/2026
+
+[Contrato vigente](../instrucoes/padrao-20261211/README.md): altura externa comum (668px em1.160px), Voltar e Anterior/Próxima com placa sem texto do menu na proporção original, hover/foco só na arte e contador informativo sem placa. Sete temas/17páginas/conteúdo preservados. Testes locais de navegação, estado, proporções e composições passaram; CSS nativo pendente pelo bloqueio local conhecido. Só Principal local, sem sync/commit/push.
+
+## Altura comum e consulta proporcional à skill — 11/12/2026
+
+[Contrato vigente](../ranking/altura-skill-20261211/README.md): ranking agora usa a mesma altura externa do menu (668px em1.160px de largura), preservando o Voltar e demais estilos. AGENTS exige consultar a skill somente para alterações e consequências diretas/indiretas relacionadas, com casos representativos para comportamentos equivalentes. Testes locais passaram; CSS nativo permanece pendente. Apenas Principal local, sem sync/commit/push. Supera os diagnósticos anteriores de diferença de altura.
+
+## Ranking com rolagem e fileiras fixas — Principal local, 11/12/2026
+
+[Regra vigente e evidências](../ranking/rolagem-20261211/README.md): tabela contínua sem paginação, cabeçalhos fixos e montagem limitada para históricos grandes. Seleção/ordenação/sete idiomas preservados. Itens e habilidades em duas fileiras fixas, sem scroll; nomes até duas linhas, completos nos tooltips imediatos. Ficha completa e botão removidos. Testes locais com5.000registros/100combinações passaram; visual nativo de rolagem/corte pendente. Sem sincronização/publicação. Este registro supera as referências anteriores a cinco linhas por página, ficha completa e scroll interno de itens.
+
+## Tooltips imediatos no ranking — Principal local, 11/12/2026
+
+[Contrato e evidências](../ranking/tooltips-20261211/README.md): equipamentos e habilidades usam os cartões visuais do jogo em hover/foco, sem espera; resumo/ficha completa, sete idiomas e fechamento coordenado. Itens usam valores salvos; habilidades usam atributos finais salvos e regras atuais, sem inventar recursos/efeitos situacionais ausentes do registro. Modelo de apresentação compartilhado; combate e snapshots preservados. Testes locais passaram; visual nativo pendente por bloqueio do protocolo local no navegador interno. Sem sync ou publicação.
+
+## Ranking preenchido para testes e escala revista — Principal local,10/12/2026
+
+[Regra vigente e limites](../ranking/amostra-testes-20261210/README.md):15registros fictícios habilitados por padrão e misturados aos reais por autorização explícita; lote/marcador estáveis, sem duplicação ou títulos. IndexedDBv2 preserva runs e acrescenta metadata; limpeza seletiva preparada, ainda não ativada nos perfis do jogador. Retratos rosto/busto, tabela e ícones maiores, nomes sem reticências, plural corrigido e7idiomas. Testes locais passaram; Canvas100retratos/PT/DE inspecionado. Navegador interno indisponível nesta alteração, portanto visual/upgrade nativos atuais aguardam conferência. Sem sync/publicação. **Retirar/desativar o lote antes da versão definitiva**, conforme procedimento vinculado.
+
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](../ranking/README.md) · [Entrega e testes](../ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
+## Histórico — placas e ranking anterior ao painel tabela,10/12/2026
+
+[Contrato vigente e evidências](../arte/ranking-placas-20261210/README.md): basalto com textura integral nítida, cantos chanfrados e seleção dourada; título Ranking dentro do painel esquerdo e só Voltar abaixo. Exportar/Importar removidos da interface, registros/modelo preservados. Sete idiomas ativos, texto HTML separado das imagens. [Padrão de arte aprovado](../arte/PADRAO_BOTOES_20261210.md) aplicado somente ao ranking; outras telas aguardam etapa própria. Validado localmente, sem sync/publicação; navegador interno indisponível para conferência visual nativa.
+
+## Margens e tamanho comum das telas — Principal local, 10/12/2026
+
+[Correção vigente e validação](../ranking/margens-telas-20261210/README.md): ranking com recuo da lista, valores próximos dos rótulos, abas dentro da moldura e rolagem discreta. Catálogo/Instruções deixaram de ampliar main para 1600 px; usam o limite de 1160 px do menu. Borda externa comum aplicada também ao ranking, mantendo as proporções de cada arte. Apenas CSS alterado, sem textos/regras/dados. Testes locais passaram; CSS/scrollbar nativos pendentes por indisponibilidade do navegador interno. Sem sync ou publicação.
+
+## Ranking com ícones e teste externo de idiomas — Principal local, 10/12/2026
+
+[Contrato vigente e evidências](../ranking/icones-idioma-externo-20261210/README.md): equipamentos à esquerda, habilidades à direita, com ícones atuais e status salvos. Faixa temporária **Idioma · teste** abaixo/fora da tela usa a mesma escolha da engrenagem e traduz menu/ranking abertos sem reiniciar partida, preservando aba, seleção e rolagem. Sete idiomas; demais telas ainda em português. Aplicado/testado localmente, sem sync/publicação; conferência nativa pendente por navegador interno indisponível.
+
+## Histórico — primeira organização traduzida do ranking,10/12/2026
+
+[Contrato atual e evidências](../ranking/layout-idiomas-20261210/README.md): detalhe com pontuação ao lado do herói, atributos/resistências em grupos, equipamentos e habilidades em grade. Tela de ranking usa os sete idiomas escolhidos no menu, com texto HTML separado da arte. Nomes/efeitos são traduzidos só na exibição; históricos, cálculos e JSON preservados. Ativo/testado localmente, sem publicação/sync; visual nativo e revisão por falantes nativos pendentes. Plano RANKING_LAYOUT_IDIOMAS_20261210 executado nesta etapa. Outras telas (criação/jogo/catálogo/instruções/morte) ainda não traduzidas.
+
+## Menu em sete idiomas — Principal local, 10/12/2026
+
+[Contrato e validação](../menu/idiomas-20261210/README.md): pt-BR/en/es/ru/zh-CN/de/fr nos quatro botões e configurações; engrenagem inferior direita abre seletor, escolha salva localmente. Textos HTML separados, fontes locais e 196 medidas de encaixe. Além do ranking traduzido na etapa seguinte, outras telas permanecem em português. Ativo/testado localmente, sem publicação/sync e com conferência nativa pendente. [Ranking reorganizado](../planejamento/RANKING_LAYOUT_IDIOMAS_20261210.md) foi aplicado localmente na etapa seguinte; conferir o contrato vigente acima.
+
 > **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
 
 > **07/12/2026 — estado vigente da resolução:** Principal local usa animações a 50% nas 100 combinações e estáticos em alta para criação/HUD/inventário. Experimento F7 retirado da página normal. [Entrega](../desempenho/resolucao-20261207/README.md). Testes Canvas/DOM aprovados; conferência nativa bloqueada. Publicado no GitHub em e5382df, sem sincronização reversa às frentes; avisos de redução apenas planejada abaixo são históricos.
@@ -70,7 +132,7 @@ Base publicada: `e5382df1c27bd08d76e5c198ee1a7444358982ae`, confirmada em origin
 
 | Sistema | Principal local | Publicação / frentes / próximo passo |
 | --- | --- | --- |
-| Menu, criação, mouse e combate | Ativos | Base publicada06/12; nova tela de carregamento planejada |
+| Menu, criação, mouse e combate | Ativos | Base publicada06/12; tela de carregamento ativa localmente em10/12, ainda não publicada |
 | Raças/classes/atributos/passivas | 10×10, Poder, Vigor/5, Fantasma/Monge/sobrevida e regras atuais ativos | Código consolidado publicado06/12; outras frentes deste host conservam base6ecff3d e mudanças próprias |
 | Habilidades | 15ativas,14evoluções; Orbes fora da oferta | Base publicada; Cura evoluída ainda planejada: regen natural+50%/5s aos50Poder |
 | Controle Mental/equipes/Isca | Ativos; aliados ignorados por dano hostil do herói | Publicados no conjunto06/12; regras não alteradas pela otimização |
@@ -78,10 +140,10 @@ Base publicada: `e5382df1c27bd08d76e5c198ee1a7444358982ae`, confirmada em origin
 | Inimigos/chefes | 24perfis, crescimento12/6/2; chefes opcionais ativos | Publicados06/12; calibrar antes de conteúdo novo |
 | Pool | 24tipos em1–50; cinco legados após50 | Continuidade postergada pelo usuário até após balanceamento |
 | Mundo e relógio | Seed, escadas e simulação em segundo plano; única pausa deliberada na distribuição de nível | Preservados; fila de download futura não pausa combate |
-| XP, pontuação e perfil | XP/nível/resultado/títulos ativos; perfil persiste títulos e campos reservados | Ranking, recordes e histórico ainda planejados; local/online a definir |
-| Catálogo | Itens/habilidades/24inimigos, crescimento12/6/2 e textos atuais | Integrado e publicado no conjunto06/12; texto de Cura não ativa sua evolução |
+| XP, pontuação e perfil | XP/nível/resultado/títulos ativos; ranking tabela/5.000snapshots IndexedDBv2,15amostras padrão,11stats/build/ficha/7idiomas | Principal local10/12; testes locais/amostras/upgrade/100combinações passaram, visual atual nativo pendente; sem sync/publicação. [Regras](../ranking/README.md); limpar lote antes da versão definitiva |
+| Catálogo | 75 itens/15 habilidades/24 inimigos, consulta sem mutação; sete idiomas completos e texto fora das placas | Base publicada06/12; tradução integral Principal local11/12, testada emDOM/Canvas, sem sync/publicação. CSS nativo/aceite pendentes. [Contrato](../catalogo/idiomas-20261211/README.md); Cura evoluída continua planejada |
 | Resolução dos personagens | 100combinações,200atlas50%, estáticos em alta | Publicado em e5382df; pacote157,41MiB testado emCanvas/DOM; sem sincronização reversa |
-| Carregamento/offline | Inicialização de todas as combinações; pacote local completo disponível | Fila automática30s e cache offline web planejados; cache comum sem garantia |
+| Carregamento/offline | Estáticos na seleção; duas folhas do escolhido; tela e fila serial após30s; cache de sprites | Principal local10/12, não publicado/sincronizado. [Regras e testes](../desempenho/carregamento-20261210/README.md). Offline integral do site continua planejado |
 | Desempenho | F8 ativo; terreno já possui cache, minimapa ainda redesenha fundo | Cache de minimapa/retrato e agrupamento de scripts planejados; medir ganho |
 | Áudio | Ausente nos módulos principais consultados | Planejado após balanceamento e antes de novos inimigos |
 

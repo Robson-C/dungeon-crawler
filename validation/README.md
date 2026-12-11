@@ -1,3 +1,47 @@
+## Catálogo: filtros emuma linha — 11/12/2026
+
+`node validation/catalogo-filtros-linha.cjs` confere77rótulos em925/1160/1672px, nomes completos, largura útil flex/padding e fallback oculto versus geometria simulada visível. Executa também798fichas com saída separada. Depois executar `catalogo-idiomas-layout.cjs` com CATALOG_EVIDENCE_DIR=docs/catalogo/filtros-linha-20261211. [Evidências e limites](../docs/catalogo/filtros-linha-20261211/README.md). Filtros agora exigem uma linha; a validação antiga aceitava quebra e foi contradita pelas capturas do usuário.
+
+## Catálogo completo em sete idiomas — Principal, 11/12/2026
+
+`node validation/catalogo-idiomas.cjs` percorre798fichas e verifica idioma/números/estado/foco/RNG. Depois, `catalogo-idiomas-layout.cjs` mede2.436blocos/210controles com fontes reais; `catalogo-idiomas-regressao.cjs` reutiliza os testes funcionais existentes75/15/24 sem atlas alheios; `catalogo-idiomas-composicao.cjs` gera cabeçalhos/painéis de texto atuais. [Evidências e limites](../docs/catalogo/idiomas-20261211/README.md). Zero ausências/overflow nas medidas, sem conferirCSS nativo. Nenhuma fixture histórica foi regravada. Notas anteriores de tradução futura do Catálogo são históricas.
+
+## Escala da amostra e registros de teste —10/12/2026
+
+[Contrato/resultados/limites](../docs/ranking/amostra-testes-20261210/README.md). Novos: node validation/ranking-samples.cjs <pacote-fake-indexeddb> (seed15/upgrade/limpeza segura) e ranking-samples-entry.cjs <pacote> (entrada padrão/3páginas/morte16); pacote6.2.9 em evidência Git privada, não no runtime. ranking-amostra-visual.cjs gera100recortes e2composiçõesCanvas, não screenshots. ranking-tabela-visual.cjs mede tipografia atual, ranking-idiomas.cjs também confere singular. Testes comuns de combate desligam amostras no harness; a verificação de entrada padrão usa código real com amostras ligadas e IndexedDB simulado. Navegador interno indisponível: conferência visual nativa atual pendente.
+
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](../docs/ranking/README.md) · [Entrega e testes](../docs/ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
+# Placas e ranking simplificado — 10/12/2026
+
+`node validation/ranking-placas.cjs` verifica novas artes/alpha, interior da seleção intacto, região do fundo preservada e quatro controles. ranking-idiomas.cjs/ranking-integracao.cjs agora verificam a ausência dos botões Exportar/Importar; APIs do modelo continuam em ranking.cjs. ranking-idiomas-visual.cjs grava a saída atual em [ranking-placas-20261210](../docs/arte/ranking-placas-20261210/README.md):210medidas/535caracteres e composiçõesCanvas. As evidências antigas com título superior/7controles são históricas. Sem certificação CSS nativa.
+
+# Margens e tamanho comum — 10/12/2026
+
+[Recibo de CSS/medidas/testes e limites](../docs/ranking/margens-telas-20261210/README.md): ranking-idiomas, idioma-externo-integracao e ranking-integracao passaram; instruções DOM foi reaproveitada em memória (17 páginas e catálogo abrir/voltar), sem regravar composições antigas. Medidas de 294 controles, respiro/valores e largura comum estão em layout-metrics.json. Não certificam CSS/scrollbar nativos; composições das etapas anteriores não representam as coordenadas desta correção.
+
+# Ícones e idioma ao vivo — 10/12/2026
+
+`node validation/idioma-externo-integracao.cjs` testa a entrada real com run viva preservada em sete trocas e depois Histórico aberto sem reabrir. `node validation/ranking-idiomas.cjs` cobre ícones/vazios/colunas, sincronização com engrenagem, aba/seleção/offsets/avisos/JSON. A saída atual desses testes e de ranking-idiomas-visual.cjs está em [icones-idioma-externo-20261210](../docs/ranking/icones-idioma-externo-20261210/README.md). DOM/Canvas não substituem renderização nativa. As fontes/composições das etapas anteriores foram preservadas.
+
+# Ranking reorganizado e traduzido — 10/12/2026
+
+`node validation/ranking-idiomas.cjs` testa sete idiomas/21 abas, build completa, vazio, datas, erros/importação e JSON imutável. `node validation/ranking-idiomas-visual.cjs` mede 294 rótulos de controles, verifica glifos/bytes das fontes locais e gera composições de referência; não certifica CSS/rolagem nativos. [Contrato, evidências e limites](../docs/ranking/layout-idiomas-20261210/README.md). Manter ranking.cjs/ranking-integracao.cjs, menu-idiomas.cjs e character-loading.cjs como regressões relevantes.
+
+# Menu em sete idiomas — 10/12/2026
+
+`node validation/menu-idiomas.cjs` testa scripts reais: rótulos/ARIA, sete idiomas, persistência/reload, erro de armazenamento, valor inválido, foco/Escape/clique fora/navegação e preservação de perfil/ranking. `node validation/menu-idiomas-visual.cjs` mede 28 rótulos em sete larguras com fontes locais reais e gera composições Canvas, sem certificar renderização CSS/navegador. [Contrato e limites](../docs/menu/idiomas-20261210/README.md).
+
+# Ranking pessoal — 10/12/2026
+
+`node validation/ranking.cjs` confere persistência/ordenação/retenção/importação/recordes e títulos preservados. `node validation/ranking-integracao.cjs` usa os scripts reais com DOM simulado para morte/build/exportação/importação/menu e100combinações. Regressores: character-loading.cjs, performance-monitor-integracao.cjs e character-resolution-package.cjs. [Contrato e evidências](../docs/ranking/README.md). Sem certificação visual nativa.
+
+# Carregamento do personagem — 10/12/2026
+
+`node validation/character-loading.cjs` testa escolha prioritária/100 fábricas, fila30s, cache, preempção, falhas e início real com DOM simulado. `character-resolution-production.cjs` preserva a regressão de geometria/estáticos. `character-resolution-package.cjs` testa o pacote local com a entrada assíncrona. O teste do monitor isola prontidão de arte por ser sem decode; não mede carregamento. [Contrato e evidências](../docs/desempenho/carregamento-20261210/README.md).
+
 ## Comparação local Humano/Guardião — 07/12/2026
 
 `node validation/guardiao-resolucao.cjs`: valida seletorF7, atlas75/50 e preservação da empunhadura/Original. Escopo, tamanhos, limites e uso em [prévia](../previews/humano-guardiao-resolucao-20261207/README.md). O teste usa históricoGit2fd9537 como rendererOriginal, e grava somente evidências privadas. Não executa o carregamento/decodificação completo das100origens.
@@ -625,3 +669,63 @@ node validation/demon-dez.cjs:dezclasses/26.240desenhos/25armas/oito direções 
 ## Personagens a 50% — 07/12/2026
 
 Uso atual: `node validation/character-resolution-production.cjs` e `node validation/character-resolution-package.cjs` (após `node tools/package-playable.cjs`). Relatório em docs/desempenho/resolucao-20261207/README.md. O teste guardiao-resolucao detecta promoção e encaminha para a cobertura geral; seu ramo antigo só testa a versão experimental F7, já retirada do entrypoint. Fontes e fixtures históricas preservadas.
+
+## Execução vigente — ranking tabela/IndexedDB
+
+Bateria: node validation/ranking.cjs, ranking-integracao.cjs, ranking-idiomas.cjs, idioma-externo-integracao.cjs, menu-idiomas.cjs, character-loading.cjs e ranking-tabela-visual.cjs. Adaptador: node validation/ranking-indexeddb.cjs <pasta-do-pacote-fake-indexeddb>, versão6.2.9 test-only, sem dependência produtiva. Neste PC o pacote está no Git privado/codex-evidence/ranking-indexeddb-5000-20261210/test-runtime/package; procedência/integridade no origin.json.
+
+Teste nativo separado: abrir validation/ranking-browser.html no navegador interno e usar Testar5.000registros; banco exclusivo, sem dados do jogador. Última execução nativa anterior aos refinamentos finais está no recibo; indisponibilidade posterior registrada. Testes antigos ranking-placas.cjs e ranking-idiomas-visual.cjs descrevem o layout substituído, não são critérios vigentes. Evidências históricas mantidas.
+
+
+## Tooltips imediatos no ranking — 11/12/2026
+
+- `node validation/ranking-tooltips.cjs`: hover/foco imediato, sete idiomas, campos salvos, Acumulador, Cura/Fantasma, evolução, ficha, fechamento/posição e snapshots imutáveis.
+- `node validation/tooltip-apresentacao-compartilhada.cjs`: entrada real com DOM/relógio isolados sem decodificar atlas; 15 habilidades base/evoluídas, valores conhecidos e tooltip do inventário.
+- `node validation/ranking-tooltips-visual.cjs`: cobertura das fontes locais e composição Canvas aproximada, sem equivaler a CSS/hover nativos.
+
+Evidências e limites em [tooltips do ranking](../docs/ranking/tooltips-20261211/README.md). Não escreve no perfil do jogador; utiliza fixtures/adaptadores de teste existentes.
+
+
+## Ranking com rolagem — 11/12/2026
+
+`node validation/ranking-rolagem.cjs` verifica lista real da view com5.000fixtures, extensão/linhas limitadas, extremos/teclado/idioma/seleção, ausência de ficha/paginação e geometria fixa das fileiras. `ranking-idiomas.cjs`, `ranking-tooltips.cjs`, `ranking-samples-entry.cjs` e `ranking-amostra-visual.cjs` foram atualizados para o fluxo sem ficha/páginas; o modelo mantém seus testes de consultas internas offset/limit. As novas evidências ficam em docs/ranking/rolagem-20261211; relatórios anteriores são históricos, não comprovam a nova interface. Canvas não substitui rolagem/CSS nativos.
+
+
+## Botão Voltar do ranking e dimensões — 11/12/2026
+
+`node validation/ranking-voltar.cjs`: verifica42medidas/7idiomas, proporção original da placa, seletores de hover/foco, ação de retorno, dados preservados,14hashes e diagnóstico matemático das dimensões. Produz prévia Canvas dos estados; não é conferência de CSS nativo. `ranking-amostra-visual.cjs` agora gera composições com o botão vigente em docs/ranking/voltar-20261211, preservando relatórios históricos anteriores. Sem alteração de tamanho das telas. Ver [entrega](../docs/ranking/voltar-20261211/README.md).
+
+
+## Altura comum do ranking — 11/12/2026
+
+ranking-voltar.cjs agora verifica altura explícita igual à do menu e preservação dos demais estilos/retorno. ranking-rolagem.cjs calcula a folga inferior com a altura vigente e borda descontada. Ambos gravam evidências em docs/ranking/altura-skill-20261211; evidências anteriores preservadas. Idiomas e tooltips executados como regressões relacionadas; sem suites de combate. [Contrato e limites](../docs/ranking/altura-skill-20261211/README.md).
+
+
+## Instruções no padrão do menu — 11/12/2026
+
+`node validation/instrucoes-padrao.cjs`: navegação real por17páginas, limites/foco/Escape/retorno, consultas sem mutação/RNG, proporções/altura dos controles e56hashes protegidos. Harness adaptado só em memória para dispensar atlas alheios à tarefa e aguardar entrada assíncrona. Gera evidências em docs/instrucoes/padrao-20261211. O teste histórico instrucoes-tela.cjs/composições anteriores conservam a geometria antiga; para esta entrega ele foi reaproveitado em memória com altura/placa atuais, sem regravar fontes/fixtures. [Contrato/limites](../docs/instrucoes/padrao-20261211/README.md). Não certificaCSS nativo.
+
+
+## Instruções: sete idiomas e área útil — 11/12/2026
+
+`node validation/instrucoes-idiomas.cjs`:119páginas localizadas, troca ao vivo com estado/foco preservados, valores das regras, ausência deRNG/mutação e navegação. Gera states.json para `node validation/instrucoes-layout-visual.cjs`, que mede119composições e guarda22WebP representativas. Script visual usa fontes reais e modeloCanvas aproximado, nãoCSS nativo; geometria/layout.json e imagens devem ser inspecionados, não convertidos automaticamente em aprovação visual. Sem atlas animados decodificados no teste funcional. menu-idiomas e ranking-idiomas são regressões do seletor compartilhado. [Contrato e pendências](../docs/instrucoes/idiomas-layout-20261211/README.md). Testes anteriores instrucoes-padrao/instrucoes-tela conservam suas bases e evidências históricas.
+
+
+## Placa e paginação do Catálogo nas instruções — 11/12/2026
+
+instrucoes-idiomas.cjs e instrucoes-layout-visual.cjs agora geram resultados em docs/instrucoes/placas-catalogo-20261211. Conferem119visitas, setas acessíveis e três spans de contador, classes compartilhadas e nova arte separada. Canvas usa cenário/placa novos, filter/badge e medidas originais do Catálogo. tools/prepare-instructions-title.cjs normaliza fontes imagegen e prova preservação pixel a pixel fora da região do título. Nenhuma expectativa/fixture histórica foi sobrescrita. [Contrato/limites](../docs/instrucoes/placas-catalogo-20261211/README.md); nova placa não está automaticamente aceita porque testes passaram.
+
+
+## Cabeçalhos e moldura — 11/12/2026
+
+`node validation/cabecalhos-ranking.cjs`: cabeçalho CSS compartilhado, 14 medidas de títulos/7 retornos, dados preservados e hashes de componentes protegidos. ranking-idiomas e ranking-tooltips passaram. ranking-rolagem foi reaproveitado em memória com viewport da lista de370px e evidência nesta tarefa; não sobrescreveu a anterior. instrucoes-idiomas e instrucoes-layout-visual agora escrevem em docs/interface/cabecalhos-ranking-20261211/instrucoes; 119 páginas/idioma e nova composição sem placa grande. ranking-amostra-visual escreve em ranking nessa pasta e usa moldura/cabeçalho atuais. Modelos Canvas não são CSS nativo; testes históricos de estilos anteriores não devem ter expectativas regravadas para esconder substituições intencionais. [Contrato](../docs/interface/cabecalhos-ranking-20261211/README.md).
+
+
+## Tipografia A dos cabeçalhos — 11/12/2026
+
+`node validation/tipografia-cabecalhos.cjs` testa21títulos/sete idiomas usando fontes reais e o renderizador de produção; troca de idioma/textContent, máscara sem corte, acessibilidade/fallback, ausência de loops/repaint redundante, hashes/caminhos e preservação de botões. Gera composições dos cabeçalhos em docs/interface/tipografia-cabecalhos-a-20261211; não equivale aCSS nativo. Depende do backup privado desta entrega para a conferência dos hashes. `node validation/tipografia-telas.cjs` reaproveita só a parte funcional do Catálogo existente, sem decodificar atlas ou sobrescrever pinturas históricas;75itens/15habilidades/24inimigos/filtros/páginas/teclado/retorno/estado. O antigo cabecalhos-ranking.cjs descreve geometria/fontes anteriores e é histórico nessa parte; não regravar expectativas para tratar o novo contrato como se fosse o antigo. [Contrato vigente](../docs/interface/tipografia-cabecalhos-a-20261211/README.md).
+
+
+## Espaçamento Ranking/Catálogo — 11/12/2026
+
+[Contrato/evidências](../docs/interface/ranking-catalogo-respiro-20261211/README.md): ranking-idiomas passou21vistas e ranking-rolagem foi executado em memória com alturas251/126 para lista normal e205/103 para caso com avisos; resultados nessa entrega,5.000registros. Composições/medidas emcinco larguras e14máscaras de títulos,60fontes protegidos, estilos efetivos doComo jogar preservados. Fonte/fontes/ficha idênticos; testes antigos de geometria anterior não descrevem esta revisão. tools/prepare-ranking-header-space.cjs compõe arteimagegen acima da divisória579 e prova pixels inferiores preservados. Conferência Canvas não equivale aCSS nativo.

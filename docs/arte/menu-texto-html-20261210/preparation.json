@@ -1,0 +1,54 @@
+[
+  {
+    "name": "play",
+    "file": "assets/menu/play-blank.png",
+    "width": 456,
+    "height": 96,
+    "changedPixels": 10621,
+    "generatedCrop": {
+      "left": 0,
+      "top": 134,
+      "width": 2172,
+      "height": 459
+    }
+  },
+  {
+    "name": "help",
+    "file": "assets/menu/help-blank.png",
+    "width": 454,
+    "height": 84,
+    "changedPixels": 15458,
+    "generatedCrop": {
+      "left": 6,
+      "top": 155,
+      "width": 2164,
+      "height": 423
+    }
+  },
+  {
+    "name": "catalog",
+    "file": "assets/menu/catalog-blank.png",
+    "width": 454,
+    "height": 84,
+    "changedPixels": 13225,
+    "generatedCrop": {
+      "left": 0,
+      "top": 163,
+      "width": 2167,
+      "height": 390
+    }
+  },
+  {
+    "name": "ranking",
+    "file": "assets/menu/ranking-blank.png",
+    "width": 454,
+    "height": 84,
+    "changedPixels": 12029,
+    "generatedCrop": {
+      "left": 5,
+      "top": 158,
+      "width": 2161,
+      "height": 409
+    }
+  }
+]

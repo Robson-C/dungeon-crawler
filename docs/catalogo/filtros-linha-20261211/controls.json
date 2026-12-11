@@ -1,0 +1,1262 @@
+[
+  {
+    "locale": "pt-BR",
+    "id": "catalog-back",
+    "text": "Voltar ao menu",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-tab-items",
+    "text": "Itens",
+    "size": 44
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-tab-enemies",
+    "text": "Inimigos",
+    "size": 44
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-tab-skills",
+    "text": "Habilidades",
+    "size": 44
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-category",
+    "text": "Anel",
+    "size": 24
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-reference",
+    "text": "Referência: nível 1",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-base-title",
+    "text": "Base sorteada",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-extras-title",
+    "text": "Extras possíveis",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-ability-title",
+    "text": "Habilidade aleatória",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-ability",
+    "text": "Qualquer habilidade pode aparecer",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-kind",
+    "text": "Combate corpo a corpo",
+    "size": 27
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-level-label",
+    "text": "Nível",
+    "size": 29
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Resistências",
+    "size": 36
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-0",
+    "text": "Todos",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-1",
+    "text": "Armas",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-2",
+    "text": "Elmos",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-3",
+    "text": "Armaduras",
+    "size": 22
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-4",
+    "text": "Botas",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-5",
+    "text": "Colares",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-item-filters-6",
+    "text": "Anéis",
+    "size": 23
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-skill-filters-0",
+    "text": "Todas",
+    "size": 27
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-skill-filters-1",
+    "text": "Físicas",
+    "size": 27
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-skill-filters-2",
+    "text": "Elementais",
+    "size": 27
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-skill-filters-3",
+    "text": "Utilidade",
+    "size": 27
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-0",
+    "text": "Mortos-vivos",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-1",
+    "text": "Slimes",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-2",
+    "text": "Monstros",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-3",
+    "text": "Fantasmas",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-4",
+    "text": "Constructos",
+    "size": 25
+  },
+  {
+    "locale": "pt-BR",
+    "id": "catalog-enemy-list-5",
+    "text": "Naturais",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-back",
+    "text": "Back to menu",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-tab-items",
+    "text": "Items",
+    "size": 44
+  },
+  {
+    "locale": "en",
+    "id": "catalog-tab-enemies",
+    "text": "Enemies",
+    "size": 44
+  },
+  {
+    "locale": "en",
+    "id": "catalog-tab-skills",
+    "text": "Skills",
+    "size": 44
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-category",
+    "text": "Ring",
+    "size": 24
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-reference",
+    "text": "Reference: level 1",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-base-title",
+    "text": "Random base",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-extras-title",
+    "text": "Possible extras",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-ability-title",
+    "text": "Random skill",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-ability",
+    "text": "Any skill can appear",
+    "size": 23
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-kind",
+    "text": "Melee combat",
+    "size": 27
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-level-label",
+    "text": "Level",
+    "size": 29
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Resistances",
+    "size": 36
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-0",
+    "text": "All",
+    "size": 23
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-1",
+    "text": "Weapons",
+    "size": 20
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-2",
+    "text": "Helmets",
+    "size": 22
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-3",
+    "text": "Armor",
+    "size": 23
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-4",
+    "text": "Boots",
+    "size": 23
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-5",
+    "text": "Necklaces",
+    "size": 18
+  },
+  {
+    "locale": "en",
+    "id": "catalog-item-filters-6",
+    "text": "Rings",
+    "size": 23
+  },
+  {
+    "locale": "en",
+    "id": "catalog-skill-filters-0",
+    "text": "All",
+    "size": 27
+  },
+  {
+    "locale": "en",
+    "id": "catalog-skill-filters-1",
+    "text": "Physical",
+    "size": 27
+  },
+  {
+    "locale": "en",
+    "id": "catalog-skill-filters-2",
+    "text": "Elemental",
+    "size": 27
+  },
+  {
+    "locale": "en",
+    "id": "catalog-skill-filters-3",
+    "text": "Utility",
+    "size": 27
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-0",
+    "text": "Undead",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-1",
+    "text": "Slimes",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-2",
+    "text": "Monsters",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-3",
+    "text": "Ghosts",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-4",
+    "text": "Constructs",
+    "size": 25
+  },
+  {
+    "locale": "en",
+    "id": "catalog-enemy-list-5",
+    "text": "Wildlife",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-back",
+    "text": "Volver al menú",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-tab-items",
+    "text": "Objetos",
+    "size": 44
+  },
+  {
+    "locale": "es",
+    "id": "catalog-tab-enemies",
+    "text": "Enemigos",
+    "size": 44
+  },
+  {
+    "locale": "es",
+    "id": "catalog-tab-skills",
+    "text": "Habilidades",
+    "size": 44
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-category",
+    "text": "Anillo",
+    "size": 24
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-reference",
+    "text": "Referencia: nivel 1",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-base-title",
+    "text": "Base aleatoria",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-extras-title",
+    "text": "Extras posibles",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-ability-title",
+    "text": "Habilidad aleatoria",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-ability",
+    "text": "Puede aparecer cualquier habilidad",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-kind",
+    "text": "Combate cuerpo a cuerpo",
+    "size": 27
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-level-label",
+    "text": "Nivel",
+    "size": 29
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Resistencias",
+    "size": 36
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-0",
+    "text": "Todos",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-1",
+    "text": "Armas",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-2",
+    "text": "Yelmos",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-3",
+    "text": "Armaduras",
+    "size": 22
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-4",
+    "text": "Botas",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-5",
+    "text": "Collares",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-item-filters-6",
+    "text": "Anillos",
+    "size": 23
+  },
+  {
+    "locale": "es",
+    "id": "catalog-skill-filters-0",
+    "text": "Todas",
+    "size": 27
+  },
+  {
+    "locale": "es",
+    "id": "catalog-skill-filters-1",
+    "text": "Físicas",
+    "size": 27
+  },
+  {
+    "locale": "es",
+    "id": "catalog-skill-filters-2",
+    "text": "Elementales",
+    "size": 27
+  },
+  {
+    "locale": "es",
+    "id": "catalog-skill-filters-3",
+    "text": "Utilidad",
+    "size": 27
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-0",
+    "text": "No muertos",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-1",
+    "text": "Slimes",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-2",
+    "text": "Monstruos",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-3",
+    "text": "Fantasmas",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-4",
+    "text": "Constructos",
+    "size": 25
+  },
+  {
+    "locale": "es",
+    "id": "catalog-enemy-list-5",
+    "text": "Naturales",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-back",
+    "text": "В главное меню",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-tab-items",
+    "text": "Предметы",
+    "size": 44
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-tab-enemies",
+    "text": "Враги",
+    "size": 44
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-tab-skills",
+    "text": "Умения",
+    "size": 44
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-category",
+    "text": "Кольцо",
+    "size": 24
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-reference",
+    "text": "Образец: уровень 1",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-base-title",
+    "text": "Случайная основа",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-extras-title",
+    "text": "Возможные бонусы",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-ability-title",
+    "text": "Случайное умение",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-ability",
+    "text": "Может выпасть любое умение",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-kind",
+    "text": "Ближний бой",
+    "size": 27
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-level-label",
+    "text": "Уровень",
+    "size": 29
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Сопротивления",
+    "size": 36
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-0",
+    "text": "Все",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-1",
+    "text": "Оружие",
+    "size": 22
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-2",
+    "text": "Шлемы",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-3",
+    "text": "Доспехи",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-4",
+    "text": "Сапоги",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-5",
+    "text": "Ожерелья",
+    "size": 18
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-item-filters-6",
+    "text": "Кольца",
+    "size": 23
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-skill-filters-0",
+    "text": "Все",
+    "size": 27
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-skill-filters-1",
+    "text": "Физические",
+    "size": 27
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-skill-filters-2",
+    "text": "Стихийные",
+    "size": 27
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-skill-filters-3",
+    "text": "Поддержка",
+    "size": 27
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-0",
+    "text": "Нежить",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-1",
+    "text": "Слизни",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-2",
+    "text": "Монстры",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-3",
+    "text": "Призраки",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-4",
+    "text": "Конструкты",
+    "size": 25
+  },
+  {
+    "locale": "ru",
+    "id": "catalog-enemy-list-5",
+    "text": "Природные",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-back",
+    "text": "返回主菜单",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-tab-items",
+    "text": "物品",
+    "size": 44
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-tab-enemies",
+    "text": "敌人",
+    "size": 44
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-tab-skills",
+    "text": "技能",
+    "size": 44
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-category",
+    "text": "戒指",
+    "size": 24
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-reference",
+    "text": "参考：等级1",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-base-title",
+    "text": "随机基础属性",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-extras-title",
+    "text": "可能的附加属性",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-ability-title",
+    "text": "随机技能",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-ability",
+    "text": "可能出现任意技能",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-kind",
+    "text": "近战",
+    "size": 27
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-level-label",
+    "text": "等级",
+    "size": 29
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-resistance-title",
+    "text": "抗性",
+    "size": 36
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-0",
+    "text": "全部",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-1",
+    "text": "武器",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-2",
+    "text": "头盔",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-3",
+    "text": "护甲",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-4",
+    "text": "靴子",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-5",
+    "text": "项链",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-item-filters-6",
+    "text": "戒指",
+    "size": 23
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-skill-filters-0",
+    "text": "全部",
+    "size": 27
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-skill-filters-1",
+    "text": "物理",
+    "size": 27
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-skill-filters-2",
+    "text": "元素",
+    "size": 27
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-skill-filters-3",
+    "text": "辅助",
+    "size": 27
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-0",
+    "text": "亡灵",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-1",
+    "text": "史莱姆",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-2",
+    "text": "怪物",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-3",
+    "text": "幽灵",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-4",
+    "text": "构装体",
+    "size": 25
+  },
+  {
+    "locale": "zh-CN",
+    "id": "catalog-enemy-list-5",
+    "text": "自然生物",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-back",
+    "text": "Zurück zum Menü",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-tab-items",
+    "text": "Gegenstände",
+    "size": 44
+  },
+  {
+    "locale": "de",
+    "id": "catalog-tab-enemies",
+    "text": "Gegner",
+    "size": 44
+  },
+  {
+    "locale": "de",
+    "id": "catalog-tab-skills",
+    "text": "Fähigkeiten",
+    "size": 44
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-category",
+    "text": "Ring",
+    "size": 24
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-reference",
+    "text": "Referenz: Stufe 1",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-base-title",
+    "text": "Zufälliger Grundwert",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-extras-title",
+    "text": "Mögliche Extras",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-ability-title",
+    "text": "Zufällige Fähigkeit",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-ability",
+    "text": "Jede Fähigkeit ist möglich",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-kind",
+    "text": "Nahkampf",
+    "size": 27
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-level-label",
+    "text": "Stufe",
+    "size": 29
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Resistenzen",
+    "size": 36
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-0",
+    "text": "Alle",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-1",
+    "text": "Waffen",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-2",
+    "text": "Helme",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-3",
+    "text": "Rüstungen",
+    "size": 22
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-4",
+    "text": "Stiefel",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-5",
+    "text": "Halsketten",
+    "size": 17
+  },
+  {
+    "locale": "de",
+    "id": "catalog-item-filters-6",
+    "text": "Ringe",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-skill-filters-0",
+    "text": "Alle",
+    "size": 27
+  },
+  {
+    "locale": "de",
+    "id": "catalog-skill-filters-1",
+    "text": "Physisch",
+    "size": 27
+  },
+  {
+    "locale": "de",
+    "id": "catalog-skill-filters-2",
+    "text": "Elementar",
+    "size": 27
+  },
+  {
+    "locale": "de",
+    "id": "catalog-skill-filters-3",
+    "text": "Unterstützung",
+    "size": 23
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-0",
+    "text": "Untote",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-1",
+    "text": "Schleime",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-2",
+    "text": "Monster",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-3",
+    "text": "Geister",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-4",
+    "text": "Konstrukte",
+    "size": 25
+  },
+  {
+    "locale": "de",
+    "id": "catalog-enemy-list-5",
+    "text": "Naturwesen",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-back",
+    "text": "Retour au menu",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-tab-items",
+    "text": "Objets",
+    "size": 44
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-tab-enemies",
+    "text": "Ennemis",
+    "size": 44
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-tab-skills",
+    "text": "Compétences",
+    "size": 44
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-category",
+    "text": "Bague",
+    "size": 24
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-reference",
+    "text": "Référence : niveau 1",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-base-title",
+    "text": "Base aléatoire",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-extras-title",
+    "text": "Bonus possibles",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-ability-title",
+    "text": "Compétence aléatoire",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-ability",
+    "text": "Toute compétence peut apparaître",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-kind",
+    "text": "Combat rapproché",
+    "size": 27
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-level-label",
+    "text": "Niveau",
+    "size": 29
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-resistance-title",
+    "text": "Résistances",
+    "size": 36
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-0",
+    "text": "Tous",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-1",
+    "text": "Armes",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-2",
+    "text": "Casques",
+    "size": 22
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-3",
+    "text": "Armures",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-4",
+    "text": "Bottes",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-5",
+    "text": "Colliers",
+    "size": 23
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-item-filters-6",
+    "text": "Anneaux",
+    "size": 21
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-skill-filters-0",
+    "text": "Toutes",
+    "size": 27
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-skill-filters-1",
+    "text": "Physiques",
+    "size": 27
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-skill-filters-2",
+    "text": "Élémentaires",
+    "size": 26
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-skill-filters-3",
+    "text": "Utilitaires",
+    "size": 27
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-0",
+    "text": "Morts-vivants",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-1",
+    "text": "Slimes",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-2",
+    "text": "Monstres",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-3",
+    "text": "Fantômes",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-4",
+    "text": "Constructions",
+    "size": 25
+  },
+  {
+    "locale": "fr",
+    "id": "catalog-enemy-list-5",
+    "text": "Créatures naturelles",
+    "size": 25
+  }
+]

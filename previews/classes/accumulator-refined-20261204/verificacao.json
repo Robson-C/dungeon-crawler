@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "scope": "Three static revised accumulator costume previews only",
+  "priorConductorExactCopy": true,
+  "preservedFiles": 1454,
+  "priorDocContentPreserved": true,
+  "variants": [
+    {
+      "id": "a",
+      "size": [
+        1197,
+        1314
+      ],
+      "clearPixels": 1130820,
+      "solidPixels": 420807,
+      "exactOriginalCopy": true,
+      "sha256": "8a4b8cb2517933dd625e221e46b9b485a9e066f2e740e3e8557419e1d649ab0d"
+    },
+    {
+      "id": "b",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1208549,
+      "solidPixels": 347396,
+      "exactOriginalCopy": true,
+      "sha256": "2ef54f470f3dade1d3ce42c9e1ec303454a14c3b595d682fd02c827865f5c2fd"
+    },
+    {
+      "id": "c",
+      "size": [
+        1322,
+        1190
+      ],
+      "clearPixels": 1201800,
+      "solidPixels": 353929,
+      "exactOriginalCopy": true,
+      "sha256": "6d7744ca7a28d4dc873b9680dc6b929d6881587f8dd3091bf15e650f4f2ca78a"
+    }
+  ],
+  "board": [
+    1600,
+    830
+  ],
+  "syntax": "passed",
+  "diffCheck": "passed",
+  "limitations": "Static image inspection; no animation, gameplay, native browser, new skill icons or mechanics."
+}

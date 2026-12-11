@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "backupFiles": 12,
+  "preservedHashes": 14,
+  "syntax": true,
+  "diffCheck": true,
+  "diffException": "pre-existing gameplay-art.js whitespace outside task",
+  "playableFiles": 925,
+  "playableBytes": 169034535,
+  "onlyButtonCSSChanged": true,
+  "screenSizeUnchanged": true,
+  "nativeBrowser": false,
+  "published": false,
+  "sourceHashes": {
+    "ranking.css": "b0f977769d9e8f510530b41d127b07906c65c3c4a1f20d3ac36047e5974499d6",
+    "validation/ranking-voltar.cjs": "c14afbc47bde48e3391a6398d8754813ee7da26ab2a06801edec6a69bb2bf05c",
+    "validation/ranking-amostra-visual.cjs": "92cc321edd7679de6192e8c838b8b57e04315237f10b1d7f91891a746101b5bd"
+  }
+}

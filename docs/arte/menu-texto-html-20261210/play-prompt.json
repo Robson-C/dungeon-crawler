@@ -1,0 +1,4 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Edit the provided approved fantasy-game UI button asset. Remove ONLY all lettering (the word Jogar) and its extruded shadows from the central face. Inpaint the vacated central region with the SAME continuous matte brown charcoal stone grain and lighting as the surrounding stone. Output one BLANK button with absolutely NO text, letters, symbols or decoration added. Strictly preserve silhouette, cracks, bevels, gold/orange edge glow and illumination, proportions, drop shadow and transparent surroundings. No bright patches or rectangular flat fills where the text was. The original approved gold border must remain as is. This is text removal for future live HTML labels, NOT a redesigned button. Orthographic straight on, original 456:96 aspect and framing; no additional padding or buttons."
+}

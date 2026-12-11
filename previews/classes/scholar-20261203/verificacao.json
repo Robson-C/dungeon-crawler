@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-03",
+  "scope": "Static Scholar previews only",
+  "baselineExactRGBA": true,
+  "baselineSourceHashUnchanged": true,
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "unchanged": true
+    },
+    {
+      "file": "gameplay-art.js",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "unchanged": true
+    },
+    {
+      "file": "items.js",
+      "unchanged": true
+    },
+    {
+      "file": "inventory.js",
+      "unchanged": true
+    },
+    {
+      "file": "abilities.js",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/poisoner-dark/human-alchemist.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/berserker-wild/human-berserker.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/healer-hierophant/human-healer.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/blacksmith-master/human-blacksmith.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/adventurer.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/guardian.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/elementalist-split/elementalist.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/poisoner-dark/alchemist.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/berserker-wild/berserker.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/healer-hierophant/healer.webp",
+      "unchanged": true
+    },
+    {
+      "file": "assets/characters/blacksmith-master/blacksmith.webp",
+      "unchanged": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "a",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1207033,
+      "solidPixels": 349554,
+      "exactGeneratedCopy": true,
+      "sha256": "f10864b15eb962df4324221cf0c09bd543a25d7327fa714f3e80051bc77bcd5c"
+    },
+    {
+      "id": "b",
+      "width": 1322,
+      "height": 1190,
+      "clearPixels": 1204467,
+      "solidPixels": 350064,
+      "exactGeneratedCopy": true,
+      "sha256": "8a3d7459ab6df2bf49dbaaa7ca3b4be44de453f019ce55d023c2e646de1b8c96"
+    },
+    {
+      "id": "c",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1166017,
+      "solidPixels": 388903,
+      "exactGeneratedCopy": true,
+      "sha256": "45334a03b9aa6521ee9bad8ad26c03ed666e3f3946fc9fb0245d41651189d806"
+    }
+  ],
+  "board": [
+    1600,
+    830
+  ],
+  "limitations": "Static image inspection; no animation, gameplay or browser validation. No active game changes."
+}

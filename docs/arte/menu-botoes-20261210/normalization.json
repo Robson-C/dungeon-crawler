@@ -1,0 +1,28 @@
+[
+  {
+    "name": "catalog",
+    "source": "sources/catalog.png",
+    "crop": {
+      "left": 35,
+      "top": 130,
+      "width": 2101,
+      "height": 449
+    },
+    "output": "assets/menu/catalog.png",
+    "width": 454,
+    "height": 84
+  },
+  {
+    "name": "ranking",
+    "source": "sources/ranking.png",
+    "crop": {
+      "left": 20,
+      "top": 118,
+      "width": 2133,
+      "height": 463
+    },
+    "output": "assets/menu/ranking.png",
+    "width": 454,
+    "height": 84
+  }
+]

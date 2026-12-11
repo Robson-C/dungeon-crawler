@@ -99,13 +99,7 @@ const abilityCatalog = [
   {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"power",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Poder, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
 ];
 
-function createAbilitySystem(api) {
-  const bar=document.getElementById("ability-slots"), picker=document.getElementById("ability-picker");
-  const choices=document.getElementById("ability-choices");
-  const tooltip=document.getElementById("ability-tooltip");
-  const tip=Object.fromEntries(["icon","type","name","key","description","evolution","cost","cooldown","power-label","power","note"]
-    .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
-  const summaries={
+const abilityTooltipSummaries={
     double:"Desfere dois cortes rápidos à frente.",hook:"Puxa o primeiro inimigo atingido.",
     heal:"Recupera sua Vida imediatamente.",
     circle:"Golpeia todos os inimigos ao redor.",iron:"Reduz o dano físico recebido por 4 s.",
@@ -120,6 +114,88 @@ function createAbilitySystem(api) {
     mind:"Um inimigo vira aliado, segue você e combate outros inimigos.",
     decoy:"Distrai inimigos por até 6 s e resiste a 2 golpes."
   };
+
+// One read-only presentation model for live skills and saved ranking builds.
+// Callers supply the actor/items explicitly; no state, clocks or resources mutate.
+function describeAbilityTooltip(skill,p,{items=[],time=0,key=""}={}) {
+  const view={};
+  const summaries=abilityTooltipSummaries;
+
+    const elements={fireResistance:"Fogo",poisonResistance:"Veneno",iceResistance:"Gelo",lightningResistance:"Elétrico"};
+    view.icon=`assets/abilities/${skill.id}.webp`;
+    view.type=elements[skill.element]||(skill.physical?"Físico":skill.stat?"Mágico":"Suporte");
+    view.name=skill.name;view.description=summaries[skill.id];
+    const cuts=skill.id==="double"?doubleAttackCuts(p):0;
+    const circle=skill.id==="circle"?circularAttackValues(p,skill):null;
+    const fire=skill.id==="fire"?fireBreathValues(p,skill):null;
+    const chain=skill.id==="chain"?chainLightningValues(p,skill):null;
+    const poison=skill.id==="poison"?poisonFlaskValues(p,skill):null;
+    const ice=skill.id==="ice"&&icePrisonEvolved(p);
+    const hook=skill.id==="hook"&&hookEvolved(p);
+    const skin=skill.id==="iron"?ironSkinValues(p):null;
+    const illusionHits=skill.id==="decoy"?decoyHitCount(p):0;
+    const variant=newSkillVariants[skill.id]?newSkillValues(skill.id,p):null;
+    const newEvolution={snowball:"Acumula mais dano ao crescer.",aura:"Chamas mais amplas e intensas.",weakness:"Reduz ainda mais o dano do inimigo.",rage:"Concede mais Força.",mind:"Controle mais duradouro."};
+    const evolution=variant?.evolved?newEvolution[skill.id]:cuts===3?"Um golpe adicional.":circle?.evolved?"Corte ampliado e mais poderoso.":fire?.evolved?"Chamas mais longas e poderosas.":chain?.evolved?"Descargas mais poderosas.":poison?.evolved?"Poça duradoura e veneno persistente.":ice?"Gelo denso: golpes reduzem sua duração.":hook?"Atordoa por 1s após puxar.":skin?.evolved?"Proteção mais forte e duradoura.":illusionHits===4?"Resiste a 4 golpes.":"";
+
+    view.evolution=evolution;
+    view.cost=String(Math.floor(skill.cost));view.cooldown=`${Math.floor(abilityCooldown(p,skill,items))} s`;
+    view.key=key||"";
+    const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*factor*abilityPotency(p,skill,items)*outgoingDamageMultiplier(p,time)));
+    const damage=damageFor(circle?.factor??fire?.factor??skill.factor??0);
+    const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por pulso",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
+    view["power-label"]=labels[skill.id]||"Dano";
+    view.power=chain?chain.factors.map(damageFor).join(" → "):skill.id==="double"?`${damage} × ${cuts}`:String(damage);
+    view.note="Dano base, antes da defesa do alvo.";
+    if(poison){
+      view.description=`Cria uma poça venenosa por ${poison.durationPC} pulsos (${poison.durationPC/2} s).`;
+      view.note=`1 pulso = 0,5 s. Até ${poison.durationPC} pulsos; mínimo de 1 após a resistência.`;
+    }
+    if(skill.id==="ice"){
+      view.description=ice?"Congela um alvo por até 3 s.":summaries.ice;
+      view.note="Estilhaça ao terminar. Reaplicar quebra a prisão anterior.";
+    }
+    if(skill.healing){
+      view.type="Recuperação";view["power-label"]="Cura";
+      view.power=String(p.race==="ghost"?0:Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor*abilityPotency(p,skill,items))));
+      view.note=p.race==="ghost"?"Fantasma não recupera Vida nem Energia com Cura.":"Limitada à Vida máxima. Curandeiro recebe o dobro.";
+    }else if(skill.id==="iron"){
+      view.type="Proteção";view["power-label"]="Redução física";
+      view.description=`Reduz o dano físico recebido por ${skin.duration/1000} s.`;
+      view.power=String(Math.floor(skin.reduction));view.note="Após a Armadura. Não acumula.";
+    }else if(skill.id==="decoy"){
+      view.description=`Distrai inimigos por até 6 s e resiste a ${illusionHits} golpes.`;
+      view["power-label"]="Resistência da isca";view.power=`${illusionHits} golpes`;view.note="Não causa dano.";
+    }else if(variant){
+      if(skill.id==="snowball"){
+        view["power-label"]="Dano de gelo";view.power=`${damageFor(1)} → ${damageFor(variant.maxFactor)}`;
+        view.note=`Cresce até ${formatMapDistance(80)} unidades. Alcance ${formatMapDistance(skill.range)} unidades; atinge o primeiro inimigo.`;
+      }else if(skill.id==="aura"){
+        view["power-label"]="Dano por pulso";view.power=String(damageFor(variant.factor));
+        view.note=`8 pulsos em 4 s. Raio ${formatMapDistance(variant.radius)} unidade. Não acumula.`;
+      }else if(skill.id==="weakness"){
+        view["power-label"]="Dano único";view.note=`Reduz o dano do inimigo em ${Math.round(variant.reduction*100)}% por 4 s.`;
+      }else if(skill.id==="rage"){
+        view.type="Fortalecimento";
+        view["power-label"]="Força extra";view.power=`+${Math.floor(Math.max(0,p.power||0)*variant.factor*abilityPotency(p,skill,items))}`;
+        view.note="Autoveneno: 2% do máximo vital por pulso. Pode matar.";
+      }else if(skill.id==="mind"){
+        view.type="Controle";
+        view["power-label"]="Duração";view.power=`${variant.duration/1000} s`;
+        view.note="Um aliado por vez. Chefes imunes; sem fogo amigo.";
+      }
+    }
+    view.color=skill.color;
+  return view;
+}
+
+function createAbilitySystem(api) {
+  const summaries=abilityTooltipSummaries;
+  const bar=document.getElementById("ability-slots"), picker=document.getElementById("ability-picker");
+  const choices=document.getElementById("ability-choices");
+  const tooltip=document.getElementById("ability-tooltip");
+  const tip=Object.fromEntries(["icon","type","name","key","description","evolution","cost","cooldown","power-label","power","note"]
+    .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
   let tooltipSource=null,tooltipSignature="";
   const modes={instant:"Imediata",direction:"Direção",ground:"Local",target:"Alvo"};
   let slots=[], aiming=null, editing=null, cooldowns=new Map(), effects=[], missiles=[], scheduled=[];
@@ -167,72 +243,12 @@ function createAbilitySystem(api) {
     const signature=[skill.id,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
     if(signature===tooltipSignature)return;
     tooltipSignature=signature;
+    const view=describeAbilityTooltip(skill,p,{items:api.equippedItems?.()||[],time:now(),key:tooltipSource.key});
     tooltip.dataset.ability=skill.id;
-    const elements={fireResistance:"Fogo",poisonResistance:"Veneno",iceResistance:"Gelo",lightningResistance:"Elétrico"};
-    tip.icon.src=`assets/abilities/${skill.id}.webp`;
-    tip.type.textContent=elements[skill.element]||(skill.physical?"Físico":skill.stat?"Mágico":"Suporte");
-    tip.name.textContent=skill.name;tip.description.textContent=summaries[skill.id];
-    const cuts=skill.id==="double"?doubleAttackCuts(p):0;
-    const circle=skill.id==="circle"?circularAttackValues(p,skill):null;
-    const fire=skill.id==="fire"?fireBreathValues(p,skill):null;
-    const chain=skill.id==="chain"?chainLightningValues(p,skill):null;
-    const poison=skill.id==="poison"?poisonFlaskValues(p,skill):null;
-    const ice=skill.id==="ice"&&icePrisonEvolved(p);
-    const hook=skill.id==="hook"&&hookEvolved(p);
-    const skin=skill.id==="iron"?ironSkinValues(p):null;
-    const illusionHits=skill.id==="decoy"?decoyHitCount(p):0;
-    const variant=newSkillVariants[skill.id]?newSkillValues(skill.id,p):null;
-    const newEvolution={snowball:"Acumula mais dano ao crescer.",aura:"Chamas mais amplas e intensas.",weakness:"Reduz ainda mais o dano do inimigo.",rage:"Concede mais Força.",mind:"Controle mais duradouro."};
-    const evolution=variant?.evolved?newEvolution[skill.id]:cuts===3?"Um golpe adicional.":circle?.evolved?"Corte ampliado e mais poderoso.":fire?.evolved?"Chamas mais longas e poderosas.":chain?.evolved?"Descargas mais poderosas.":poison?.evolved?"Poça duradoura e veneno persistente.":ice?"Gelo denso: golpes reduzem sua duração.":hook?"Atordoa por 1s após puxar.":skin?.evolved?"Proteção mais forte e duradoura.":illusionHits===4?"Resiste a 4 golpes.":"";
-    tip.evolution.hidden=!evolution;
-    tip.evolution.textContent=evolution;
-    tip.cost.textContent=String(Math.floor(skill.cost));tip.cooldown.textContent=`${Math.floor(cooldown(skill))} s`;
-    tip.key.hidden=!tooltipSource.key;tip.key.textContent=tooltipSource.key||"";
-    const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(p,now())));
-    const damage=damageFor(circle?.factor??fire?.factor??skill.factor??0);
-    const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por pulso",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
-    tip["power-label"].textContent=labels[skill.id]||"Dano";
-    tip.power.textContent=chain?chain.factors.map(damageFor).join(" → "):skill.id==="double"?`${damage} × ${cuts}`:String(damage);
-    tip.note.textContent="Dano base, antes da defesa do alvo.";
-    if(poison){
-      tip.description.textContent=`Cria uma poça venenosa por ${poison.durationPC} pulsos (${poison.durationPC/2} s).`;
-      tip.note.textContent=`1 pulso = 0,5 s. Até ${poison.durationPC} pulsos; mínimo de 1 após a resistência.`;
-    }
-    if(skill.id==="ice"){
-      tip.description.textContent=ice?"Congela um alvo por até 3 s.":summaries.ice;
-      tip.note.textContent="Estilhaça ao terminar. Reaplicar quebra a prisão anterior.";
-    }
-    if(skill.healing){
-      tip.type.textContent="Recuperação";tip["power-label"].textContent="Cura";
-      tip.power.textContent=String(p.race==="ghost"?0:Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor*potency(skill))));
-      tip.note.textContent=p.race==="ghost"?"Fantasma não recupera Vida nem Energia com Cura.":"Limitada à Vida máxima. Curandeiro recebe o dobro.";
-    }else if(skill.id==="iron"){
-      tip.type.textContent="Proteção";tip["power-label"].textContent="Redução física";
-      tip.description.textContent=`Reduz o dano físico recebido por ${skin.duration/1000} s.`;
-      tip.power.textContent=String(Math.floor(skin.reduction));tip.note.textContent="Após a Armadura. Não acumula.";
-    }else if(skill.id==="decoy"){
-      tip.description.textContent=`Distrai inimigos por até 6 s e resiste a ${illusionHits} golpes.`;
-      tip["power-label"].textContent="Resistência da isca";tip.power.textContent=`${illusionHits} golpes`;tip.note.textContent="Não causa dano.";
-    }else if(variant){
-      if(skill.id==="snowball"){
-        tip["power-label"].textContent="Dano de gelo";tip.power.textContent=`${damageFor(1)} → ${damageFor(variant.maxFactor)}`;
-        tip.note.textContent=`Cresce até ${formatMapDistance(80)} unidades. Alcance ${formatMapDistance(skill.range)} unidades; atinge o primeiro inimigo.`;
-      }else if(skill.id==="aura"){
-        tip["power-label"].textContent="Dano por pulso";tip.power.textContent=String(damageFor(variant.factor));
-        tip.note.textContent=`8 pulsos em 4 s. Raio ${formatMapDistance(variant.radius)} unidade. Não acumula.`;
-      }else if(skill.id==="weakness"){
-        tip["power-label"].textContent="Dano único";tip.note.textContent=`Reduz o dano do inimigo em ${Math.round(variant.reduction*100)}% por 4 s.`;
-      }else if(skill.id==="rage"){
-        tip.type.textContent="Fortalecimento";
-        tip["power-label"].textContent="Força extra";tip.power.textContent=`+${Math.floor(Math.max(0,p.power||0)*variant.factor*potency(skill))}`;
-        tip.note.textContent="Autoveneno: 2% do máximo vital por pulso. Pode matar.";
-      }else if(skill.id==="mind"){
-        tip.type.textContent="Controle";
-        tip["power-label"].textContent="Duração";tip.power.textContent=`${variant.duration/1000} s`;
-        tip.note.textContent="Um aliado por vez. Chefes imunes; sem fogo amigo.";
-      }
-    }
-    tooltip.style.setProperty("--ability-color",skill.color);
+    tip.icon.src=view.icon;
+    for(const name of ["type","name","key","description","evolution","cost","cooldown","power-label","power","note"])tip[name].textContent=view[name];
+    tip.evolution.hidden=!view.evolution;tip.key.hidden=!view.key;
+    tooltip.style.setProperty("--ability-color",view.color);
     positionTooltip();
   }
   function bindTooltip(button,skill,key=""){

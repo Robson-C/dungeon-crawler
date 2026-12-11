@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "protectedHashes": 55,
+  "sharedHeader": true,
+  "returnLanguages": 7,
+  "titleMeasurements": [
+    {
+      "locale": "pt-BR",
+      "title": "Ranking",
+      "width": 261.0299987792969,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "pt-BR",
+      "title": "Como jogar",
+      "width": 376.17999267578125,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "en",
+      "title": "Rankings",
+      "width": 293.44000244140625,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "en",
+      "title": "How to play",
+      "width": 387.45001220703125,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "es",
+      "title": "Clasificación",
+      "width": 413.3500061035156,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "es",
+      "title": "Cómo jugar",
+      "width": 377.0199890136719,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "ru",
+      "title": "Рейтинг",
+      "width": 276.989990234375,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "ru",
+      "title": "Как играть",
+      "width": 362.5299987792969,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "zh-CN",
+      "title": "排行榜",
+      "width": 210,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "zh-CN",
+      "title": "游戏指南",
+      "width": 280,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "de",
+      "title": "Rangliste",
+      "width": 299.1099853515625,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "de",
+      "title": "Spielanleitung",
+      "width": 464.1700134277344,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "fr",
+      "title": "Classement",
+      "width": 376.32000732421875,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    },
+    {
+      "locale": "fr",
+      "title": "Comment jouer",
+      "width": 509.6000061035156,
+      "available": 835,
+      "ornamentsAndGaps": 168
+    }
+  ],
+  "geometry": [
+    {
+      "width": 560,
+      "height": 325.14285714285717,
+      "tableBottom": 191.94685714285714,
+      "detailTop": 203.58,
+      "headerTitleTop": 3.877714285714286,
+      "backLeft": 27.44
+    },
+    {
+      "width": 700,
+      "height": 405.14285714285717,
+      "tableBottom": 239.46685714285715,
+      "detailTop": 253.98000000000002,
+      "headerTitleTop": 4.837714285714286,
+      "backLeft": 34.300000000000004
+    },
+    {
+      "width": 984,
+      "height": 567.4285714285714,
+      "tableBottom": 335.8645714285714,
+      "detailTop": 356.22,
+      "headerTitleTop": 6.785142857142858,
+      "backLeft": 48.216
+    },
+    {
+      "width": 1160,
+      "height": 668,
+      "tableBottom": 395.604,
+      "detailTop": 419.58,
+      "headerTitleTop": 7.992,
+      "backLeft": 56.84
+    }
+  ],
+  "snapshotsPreserved": true,
+  "nativeBrowser": false
+}

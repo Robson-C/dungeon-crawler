@@ -1,0 +1,12 @@
+/* Temporary controls live below the screen, never over the artwork/game. */
+#language-test-controls {
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;
+  margin-top:12px;padding:9px 12px;border:1px solid #685639;
+  background:#17201e;color:#c8b994;
+  font:13px/1.4 "Lora","Menu Noto Serif SC",Georgia,serif;
+}
+#language-test-controls label { color:#ecd4a7;font-weight:600; }
+#language-test-select { min-height:30px;max-width:100%;padding:4px 8px;border:1px solid #8d734c;background:#111b1b;color:#f0dfbd;font:inherit;cursor:var(--cursor-point); }
+#language-test-select option { font-family:inherit; }
+#language-test-select:focus-visible { outline:2px solid #d9b574;outline-offset:2px; }
+#language-test-warning { flex-basis:100%;color:#efc58b; }

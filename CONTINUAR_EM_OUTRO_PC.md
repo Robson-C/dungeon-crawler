@@ -1,5 +1,11 @@
 # Chaos Crawl — continuar em outro computador
 
+## Retomada preparada em11/12/2026
+
+Consultar primeiro o [recibo da publicação11/12](docs/publicacoes/20261211/README.md), que distingue candidata, envio eSHA confirmado. Esta entrega inclui carregamento sob demanda/fila30s, rankingIndexedDB5.000 e menu/Ranking/Como jogar/Catálogo nos seteidiomas. Os15registros falsos do ranking continuam ativos por autorização para testes. Dados reais do navegador não viajam porGit. Próximo trabalho escolhido: criação de personagem (tradução/revisão), ainda não implementado.
+
+A skill obrigatória acompanha oGit em [.agents/skills/chaos-crawl-desenvolvimento/SKILL.md](.agents/skills/chaos-crawl-desenvolvimento/SKILL.md). Consulte essa cópia portátil se a instalação global de casa estiver ausente; ela não depende dos caminhos doPC de origem. Documentação e código do clone continuam sendo a fonte das regras. Não instalar dependências de teste para jogar.
+
 ## Recuperar a versão
 
 O repositório é `https://github.com/Robson-C/dungeon-crawler`, branch **master**. No GitHub Desktop, selecionar esse repositório e essa branch, usar **Fetch origin** e **Pull origin** quando oferecido. Se houver alterações locais, preservá-las e conferir as diferenças antes de atualizar; não descartar nem forçar a atualização.

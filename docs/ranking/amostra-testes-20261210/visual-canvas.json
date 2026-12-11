@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "staticPortraits": 100,
+  "animationSheetsRequested": 0,
+  "examples": [
+    {
+      "locale": "pt-BR",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 267.8,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "de",
+      "record": "ranking-dev-20261210-v1-11",
+      "loadoutHeight": 267.8,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    }
+  ],
+  "localeFits": [
+    {
+      "locale": "pt-BR",
+      "approximateMaximum": 287,
+      "available": 301,
+      "scrollForLongNames": false
+    },
+    {
+      "locale": "en",
+      "approximateMaximum": 287,
+      "available": 301,
+      "scrollForLongNames": false
+    },
+    {
+      "locale": "es",
+      "approximateMaximum": 306,
+      "available": 301,
+      "scrollForLongNames": true
+    },
+    {
+      "locale": "ru",
+      "approximateMaximum": 306,
+      "available": 301,
+      "scrollForLongNames": true
+    },
+    {
+      "locale": "zh-CN",
+      "approximateMaximum": 250,
+      "available": 301,
+      "scrollForLongNames": false
+    },
+    {
+      "locale": "de",
+      "approximateMaximum": 324,
+      "available": 301,
+      "scrollForLongNames": true
+    },
+    {
+      "locale": "fr",
+      "approximateMaximum": 324,
+      "available": 301,
+      "scrollForLongNames": true
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "Code/Canvas framing and approximate composition; native CSS layout, line breaks and hyphenation remain unverified. Long translated builds have internal scrolling, no label truncation."
+}

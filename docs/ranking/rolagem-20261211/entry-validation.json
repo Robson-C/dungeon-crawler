@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "realIndexScriptOrder": true,
+  "productionSeedingDefault": true,
+  "samples": 15,
+  "continuousHistory": true,
+  "realDeathAdds16th": true,
+  "seedAndBrowseDoNotGrantTitles": true,
+  "storageEngine": "fake-indexeddb",
+  "nativeBrowser": false
+}

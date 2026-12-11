@@ -1,0 +1,57 @@
+{
+  "purpose": "Arte conceitual estática; não é captura do navegador nem validação de animações.",
+  "options": [
+    {
+      "file": "alquimista-atual.png",
+      "width": 160,
+      "height": 144,
+      "clearPixels": 14114,
+      "opaquePixels": 70,
+      "bounds": {
+        "left": 38,
+        "top": 9,
+        "width": 81,
+        "height": 128
+      }
+    },
+    {
+      "file": "alquimista-proposta-a.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1130197,
+      "opaquePixels": 516,
+      "bounds": {
+        "left": 350,
+        "top": 22,
+        "width": 512,
+        "height": 1272
+      }
+    },
+    {
+      "file": "alquimista-proposta-b.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1146796,
+      "opaquePixels": 352,
+      "bounds": {
+        "left": 359,
+        "top": 32,
+        "width": 525,
+        "height": 1233
+      }
+    },
+    {
+      "file": "alquimista-proposta-c.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1123326,
+      "opaquePixels": 590,
+      "bounds": {
+        "left": 318,
+        "top": 36,
+        "width": 534,
+        "height": 1257
+      }
+    }
+  ]
+}

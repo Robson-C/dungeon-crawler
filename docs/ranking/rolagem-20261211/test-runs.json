@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "idioma-externo",
+        "cmd": "node validation/idioma-externo-integracao.cjs",
+        "chunk_id": "ccf6f2",
+        "wall_time_seconds": 1.6481058,
+        "exit_code": 0,
+        "original_token_count": 63,
+        "output": "{\"passed\":true,\"realEntryPoint\":true,\"liveRunUnchangedAcrossSevenLanguages\":true,\"equipmentProfileAndRecordsUnchanged\":true,\"openHistoryTranslatedWithoutReopening\":true,\"selectionAndScrollPreserved\":true,\"initialWeaponIcon\":true,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "tooltip-jogo",
+        "cmd": "node validation/tooltip-apresentacao-compartilhada.cjs",
+        "chunk_id": "3db47f",
+        "wall_time_seconds": 1.6375750999999998,
+        "exit_code": 0,
+        "original_token_count": 52,
+        "output": "{\"passed\":true,\"liveCards\":30,\"actualEntryAndEvents\":true,\"unchangedExpectedValues\":true,\"readOnlyInspection\":true,\"baseAndEvolved\":true,\"deathHides\":true,\"inventoryIconsAndHover\":true,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-modelo",
+        "cmd": "node validation/ranking.cjs",
+        "chunk_id": "b1ef0a",
+        "wall_time_seconds": 1.730058,
+        "exit_code": 0,
+        "original_token_count": 72,
+        "output": "{\"passed\":true,\"asyncCommit\":true,\"reload\":true,\"oncePerId\":true,\"immutableSnapshot\":true,\"testExcluded\":true,\"sortAndPagination\":true,\"maxRecords\":5000,\"recordsInserted\":5002,\"recordRetention\":true,\"quotaAndDenied\":true,\"invalidAtomic\":true,\"nativeIndexedDB\":\"separate browser test\"}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "menu-idiomas",
+        "cmd": "node validation/menu-idiomas.cjs",
+        "chunk_id": "634abc",
+        "wall_time_seconds": 0.6401446,
+        "exit_code": 0,
+        "original_token_count": 37,
+        "output": "PASS menu: 7 locales, labels/ARIA, persistence/reload/denial, safe fallback, settings focus/Escape/outside/navigation, profile/ranking preservation\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "carregamento",
+        "cmd": "node validation/character-loading.cjs",
+        "chunk_id": "e3a3ae",
+        "wall_time_seconds": 2.0591372,
+        "exit_code": 0,
+        "original_token_count": 76,
+        "output": "{\"passed\":true,\"combinations\":100,\"noAnimationBeforeChoice\":true,\"foregroundSheets\":2,\"backgroundDelayMs\":30000,\"serialGapMs\":1500,\"priorityCancellation\":true,\"repeatAndSecondSessionCache\":true,\"localFile\":true,\"noCacheAndQuota\":true,\"timeout\":true,\"realStartFailureAndBack\":true,\"nativeBrowser\":false}\n"
+      }
+    }
+  ]
+}

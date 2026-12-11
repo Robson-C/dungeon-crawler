@@ -3638,3 +3638,416 @@ P-PUBLICACAO-20261207: validacoes finais passaram:200fontes/derivados,257400caso
 > **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
 
 Conteúdo completo: 471 arquivos; commit e5382df. Testes finais e limites em docs/publicacoes/20261207/README.md e validacao.json. Originais preservados, backups seletivos privados mantidos. Sem nova entrega das frentes, sem edição das origens. Registro documental posterior mantém runtime intacto; próximo passo seguro é playtest e seleção de nova etapa planejada.
+
+
+## P-CARREGAMENTO-HEROI-20261210 — implementação concluída localmente
+
+Autorização explícita do usuário para tela do escolhido e fila das outras combinações após30s. Base b91ced1; backup seletivo antes das edições em codex-backups/carregamento-heroi-20261210 no Git privado, base.json e documentos/testes originais preservados. Sem subagentes, edição de outras frentes, sync ou publicação.
+
+Ativo: carregador novo character-loading.js, registro/ativação em character-resolution.js, porta assíncrona no início de game.js e cancelamento na morte/menu, preparação de cena compartilhada em gameplay-art.js, seção padrão HTML/CSS com pontos e chama CSS após5s/ações de falha. Apenas duas folhas animadas do herói são ativadas; demais downloads ficam como bytes em Cache Storage versionado. Após30s reais de cada início, fila serial1,5s entre arquivos. Nova escolha aborta secundário; recursos guardados reutilizados entre sessões. Falha/timeout/cota sem loop infinito; file:// sem fetch. Nenhuma alteração em combate, atributos, artes ou coordenadas. Não é instalação offline integral do site. Contrato e limites em docs/desempenho/carregamento-20261210/README.md.
+
+Validação: character-loading.cjs passou100fábricas reais sem atlas antecipado, escolha/30s/fila/preempção/cancelamento obsoleto/cache por sessão/cache truncado/rede/cota/local/timeout e UI real DOM de falha/início/retorno; character-resolution-production.cjs passou257.400casos/418.671recortes/200estáticos exatos/200fontes; pacote900arquivos/165.075.383bytes testado100seleções HUD/inventário sem originais; monitor integração9quadros idênticos; sintaxe de249scripts e diff-check aprovados. Não são testes nativos de rede ou benchmark. Prontidão do harness passou a aguardar startRunPending; teste do monitor sem imagens isola explicitamente prontidão de arte (primeira tentativa falhou por esse contrato e foi interrompida sem produto alterado para contornar teste). Testes novos cobrem o carregador real separadamente. Nenhum atlas original ou regra alterado.
+
+Tentativa de navegador interno retornou Local browser access is unavailable for this chat, sem alternativa externa ou controle do PC. Conferência visual/nativa, rede real, persistência/quota nativa e ganhoFPS/RAM permanecem pendentes. Pacote temporário deste teste removido após validação; recibo JSON preservado. Planos/capítulos/matriz/pendências atualizados distinguindo funcional local, base publicada e offline integral futuro; ranking e inventário aguardam etapas próprias. Reversão seletiva pelos backups após conferir alterações posteriores, sem reset/clean/exclusão de arte ou perfis. Reserva encerrada; próximo seguro é usuário testar a versão local.
+
+
+## P-RANKING-PESSOAL-20261210 — aplicado e validado na Principal local
+
+Escopo aprovado: ranking pessoal por pontuação/profundidade, histórico, builds e recordes gerais/por combinação, retenção50/50/30, exportação/importação JSON e apresentação no estilo do menu. Base b91ced1 mais carregamento local já concluído; backup seletivo antes de editar em codex-backups/ranking-pessoal-20261210 no Git privado (base.json inclui hashes do estado local). Sem mensagens/subagentes, sincronização ou edição das frentes. Sem publicação.
+
+Criados ranking.js, ranking-view.js e ranking.css; menu/section/imports em index.html; ID por nova run e snapshot único em game.js antes de limpar efeitos/habilidades na morte. Perfil de títulos/chavechaos-crawl.profile intactos; ranking em chaos-crawl.personal-ranking/version1. Guarda união dos tops50/50, últimos30 e campeões por combinação até330registros. Critérios/empates e preservação de nomes/build documentados em docs/ranking/README.md. Teste de habilidades excluído; sem penalidade de tempo. Importação valida e combina sem sobrescrever/duplicar; conflitoID ou versão inválida recusa tudo. Sem quota/armazenamento, mantém sessão e avisa para exportar; dados previamente ilegíveis preservados sem escrita. Proteção de limites permite exportação reimportável. Não concede atributos/desbloqueios nem ressuscita personagem.
+
+Validações finais executadas: ranking.cjs (critérios/empates/retenção/cópias/persistência/JSON/quota/futuro ilegível/perfil preservado), ranking-integracao.cjs (scripts reais e DOM simulado, score274, Goblin/acessório e Estudioso6slots, morte única, modeTeste, menu/abas/detalhes/Voltar, export/import e100origens encerradas), character-loading.cjs, performance-monitor-integracao.cjs9quadros idênticos. Primeira comparação do monitor encontrou IDs únicos diferentes entre fixtures: ID constante aplicado somente ao teste; produção mantém ID único. Uma tentativa intermediária de escaping da fixture falhou e foi corrigida antes de aprovação. Pacote903arquivos/165.100.949bytes aprovado100seleções/HUD/inventário sem originais. Sintaxe251scripts e diff-check aprovados. Cópia temporária deste pacote removida após validação; recibo em docs/ranking/validation.json. Não se declarou toda bateria histórica verde; fixtures antigas que reiniciam sincronicamente ainda exigem aguardar startRunPending, conforme registro do carregamento.
+
+Navegador interno tentou abrir index e retornou Local browser access is unavailable for this chat. Sem navegador externo/controlePC. Visual nativo, download físico de exportação/persistência real do navegador e playtest pendentes. Interface usa fontes/arte existentes, dimensões padrão, detalhes roláveis e card de morte com rolagem para os novos avisos. Nenhuma arte regenerada. Registros novos começam daqui em diante; não existem runs antigas persistidas para reconstruir.
+
+Documentação alinhada: docs/ranking/README.md/validation.json, capítulos10/11/14, matriz, pendênciasP09, planejamento e índices. Ativo apenas na Principal local; online/servidor/temporadas futuros. Próximo é inventário por escopo próprio. Reversão seletiva contra backup local desta tarefa, preservando o carregamento e resultados pessoais; não usar reset/clean nem apagar localStorage/exportações. Reserva encerrada, sem commit/push.
+
+
+## P-RANKING-INSTRUCOES-VISUAL-20261210 — aplicado localmente
+
+Usuário aprovou corrigir apresentação do ranking e paginação das instruções após capturas. Backup seletivo do estado local em codex-backups/ranking-instrucoes-visual-20261210 no Git privado, base.json com hashes. Preservados carregamento e ranking já implementados. Outras frentes consultadas por leitura, sem editar/enviar mensagens/sincronizar. Sem subagentes ou publicação.
+
+Correção em ranking.css/ranking-view.js/index.html/instructions.css: placa inteira no menu para Ranking; arte de instruções sem texto como fundo, título no entalhe superior, três abas e ações com placas existentes, lista/detalhes separados nos dois painéis. Apresentação proporcional no tamanho padrão, rolagem interna; valores em rodapé de cada linha sem sobreposição forçada. Anterior/contador/Próxima em três placas alinhadas e centralizadas, mantendo setas/estado desabilitado. Sem novos assets nem transformação de imagens. ranking.js/game.js/instructions.js/instructions-content.js idênticos ao início por SHA: regras/dados preservados.
+
+Validação: ranking.cjs e ranking-integracao.cjs aprovados (100combinações), instrucoes-tela.cjs reaproveitado em memória somente suas asserçõesDOM7tópicos/17páginas, teclado/foco e preservação de estado/perfil. Harness sem pré-decode de arte e awaitstartRunPending para compatibilidade; não executadas nem regravadas as composiçõesCanvas históricas. Medidas de9controles pela fonteLora aprovadas nos limites de referência; não equivalem a renderização CSS. URLs de artes existentes/sintaxeJS/diff-check conferidos. Manifesto903arquivos/165.103.870bytes regenerado; pacote completo não repetido por alteração visual. Evidências em docs/ranking/visual-20261210.json e text-fit.json no backup privado.
+
+Tentativa no navegador interno retornou Local browser access is unavailable for this chat. Sem alternativa externa/controlePC. Aplicação local concluída; aparência nativa/playtest ainda aguardam conferência. Documentação atualizada, reserva encerrada. Reversão apenas dos trechos visuais por backup após conferir alterações posteriores, preservando dados pessoais, ranking e carregamento. Próximo seguro: usuário avaliar tela local; sem commit/push/sync por esta tarefa.
+
+
+## P-MENU-INSTRUCOES-PADRAO-20261210 — aplicação local concluída
+
+Aprovação específica: corrigir somente Catálogo e Ranking tomando Instruções como padrão, rachaduras diferentes e Jogar/Instruções intactos. Aplicadas skills frontend-design e imagegen. Backup seletivo do estado local anterior em codex-backups/menu-instrucoes-padrao-20261210 no Git privado/base.json; preserva tarefas anteriores. Sem subagentes, outras frentes editadas ou envio/publicação.
+
+Built-in image_gen gerou duas imagens com referência no fundo original, letras incorporadas/material espesso/borda cinza discreta. Fontes/prompts preservados em docs/arte/menu-botoes-20261210; normalização alfa/resize Sharp para454×84 com tools/prepare-menu-buttons.cjs. Runtime assets/menu/catalog.png e ranking.png; catalog.css só aponta nova arte; ranking.css somente bloco do botão no menu. Posições x599,y625/y736 em1659×948, mesma dimensão do Instruções emx599/y514. A arte anterior de Catálogo permanece no repositório sem uso neste menu. Nenhuma edição de style.css/fundo/HTML/lógica/telas internas.
+
+Conferidas composição completa e recorte de botões no tamanho final, PNGs/alfa/transparência/hash distinto e7arquivos protegidos por SHA. ranking-integracao.cjs passou100origens/menu/import-export; diff-check passou. Manifesto904arquivos/165.177.428bytes atualizado. Comparação é composição de artes, não screenshot nativo. Tentativa navegador interno: Local browser access is unavailable for this chat, sem alternativa externa/controlePC. CSS/hover nativos e aprovação do jogador permanecem pendentes. Prompts integrais e recibo em docs/arte/menu-botoes-20261210/README.md e validation.json.
+
+Documentação atualizada, reserva encerrada. Reversão só dos blocosCSS/novosassets desta tarefa após conferir modificações posteriores; não restaurar fundo/style nem apagar ranking/perfis. Sem commit/push/sync. Próximo seguro: usuário avaliar os botões na cópia local.
+
+
+## P-JOGAR-TEXTO-3D-20261210 — aplicação local concluída
+
+Usuário autorizou apenas letrasJogar com relevo3D equivalente aos outros, mantendo placa dourada/brilho. Skills frontend-design e imagegen; backup seletivo jogar-texto-3d-20261210 no Git privado/base.json, inclui fundo original completo. Referências botãoJogarcrop456×96 e Catálogo. Built-in image_gen editou a arte; fonte/prompt preservados em docs/arte/jogar-texto-3d-20261210. tools/apply-jogar-text-relief.cjs prepara candidato usando máscara unificada de letras antigas/novas e margem suave de sombra; não foi aplicada a placa inteira gerada. Apenas candidato conferido copiado para assets/chaos-crawl-menu.png.
+
+Comparação RGBA integral antes/depois comprovou8.409pixels alterados somente na regiãox737..922/y407..476; todos os demais pixels idênticos, incluindo placa, borda/brilho, rachaduras externas, fundo e Instruções. PNG1659×948 preservado. Dez hashes protegidos passaram para artesCatálogo/Ranking, CSSstyle/catalog/ranking/instructions, HTML, game/ranking e scriptnormalização anterior. Sem reposicionamento/hover/áreas clicáveis/combate/perfil. Sintaxe do script e diff-check passaram; manifesto904arquivos/165.177.864bytes atualizado. Não houve teste funcional adicional por só mudar imagem. Prévia final dos4botões inspecionada como composição de fontes; primeiro recorte de comparação corrigido sem alterar runtime. Não é screenshot nativo.
+
+Navegador/playtest nativos não usados nesta etapa; indisponibilidade interna já registrada, sem recorrer a alternativa externa/PC. Fontes/candidato/recibo/prompts/prévias e explicação/reversão em docs/arte/jogar-texto-3d-20261210/README.md. Estados históricos da tarefa anterior de botões preservados e nota aponta retoque aprovado posterior. Reserva encerrada, backup intacto. Próximo usuárioavaliar localmente. Sem commit/push/sync, subagentes ou edição de outras frentes. Reversão só da região textual contra backup após conferir retoques posteriores, sem restaurar cegamente outros arquivos.
+
+
+## P-MENU-TEXTO-HTML-20261210 — aplicado e validado localmente
+
+Aprovado separar texto/imagem dos4botões menu, reduzir relevo e preparar tradução futura, sem outras telas. Backup seletivo menu-texto-html-20261210 noGit privado/base.json; preserva estado local com carregamento/ranking/arte anteriores. Skills frontend-design/imagegen, sem subagentes/frentes editadas/mensagens/sync/publicação.
+
+Built-in image_gen removeu letras nos4recortes; fontes/prompts preservados em docs/arte/menu-texto-html-20261210. tools/prepare-textless-menu.cjs normaliza/inpinta por máscara de texto antigo, conservando bordas/cracks/glow. Novasplacas assets/menu/{play,help,catalog,ranking}-blank.png e fundo específico assets/menu/background.webp; imagem compartilhada assets/chaos-crawl-menu.png intacta para outras telas. Original comletras permanece versionado. index.html tem spans.menu-button-label/data-i18n nosmesmos4IDs, rótulos reais emHTML. menu-buttons.css centraliza Lora600/até52px/corcreme/sombra curta1–2px e arte em::before; hover só na arte, foco sublinha texto; posições intactas. Removidos só estilos legados do menu emstyle/catalog/rankingCSS. Sem dicionário/seletor nem alteração de idiomas reais ou JS.
+
+Validações: seisfonteslógica/instruções eimagemcompartilhada preservadasSHA; blocosHTML/CSS de outras telas idênticos;26.079pixels no novo fundo alterados exclusivamente sobre velhaspalavras, demaisRGBA iguais. WebPnovo lossless comparado byteapixel aoPNGcandidato. Quatronomes medidosLora cabem em80%largura; chaves únicas. ranking-integracao passou100combinações/menu/importação/exportação; character-loading passou; instruçõesDOM7tópicos17páginas/readOnly/teclado/menu passaram emmemória com awaitstartRunPending e semdecodearte. Não regravadas composições históricas nem alegado toda bateria histórica verde. Scriptsyntax/diff-check aprovados; manifesto908arquivos/167.057.448bytes, sem repetir cópia/teste completo de pacote.
+
+PréviaCanvas com placas/fonte inspecionada, não screenshotHTML/CSS. Navegadorinterno retornou Local browser access is unavailable for this chat, sem fallbackexterno/PC. Visualnativo/foco/hover/testes deidiomasfuturos pendentes. Contrato/recibo/fontes/prompts/prévias e notas históricas atualizados; reserva encerrada. Reversão seletiva dosblocosmenu/import/novaart pelo backup, sem resetHEAD nem apagar dadospessoais. Sem commit/push. Próximo usuário avaliar menu local.
+
+
+## P-MENU-IDIOMAS-20261210 — aplicação local concluída
+
+Autorização: sete idiomas no menu, substituindo seletor solto por engrenagem inferior direita/painel. Registrar organização futura do ranking sem implementar essa tela. Skill frontend-design aplicada, paleta/placas/cenário existentes preservados. Backup seletivo no Git privado codex-backups/menu-idiomas-20261210/base.json, base b91ced1 e estado local anterior com carregamento/ranking/artes. Frentes locais consultadas por leitura; sem subagentes/mensagens/sync/publicação.
+
+Arquivos: menu-locales.js (chaves/dicionários), menu-i18n.js (tradução/foco/persistência), menu-buttons.css (gear/painel/fontes/encaixe), index.html (marcação/imports), SVG e fonte chinesa local/embutida com licença OFL. pt-BR/en/es/ru/zh-CN/de/fr; Lora já cobre cirílico, Noto Serif SC menu 14.880 bytes atende caracteres chineses atuais. Sem fontes/dependências instaladas no Windows ou chamadas remotas runtime. Somente #menu/painel recebem lang; outras telas continuam pt-BR. Chave chaos-crawl.language independente de perfil/ranking/cache. Seleção não fecha painel; Escape/fora/navegação/fechar tratam foco e armazenamento indisponível avisa sem bloquear sessão.
+
+Validação: menu-idiomas.cjs passou os sete idiomas, persistência/reload/negação/valor inválido e interações de painel, mantendo dados; menu-idiomas-visual.cjs passou 196 medidas com fontes reais/200 a 1659 px. ranking-integracao.cjs (100 combinações) e character-loading.cjs passaram. Instruções: asserções DOM existentes adaptadas em memória à entrada assíncrona e sem decode/Canvas passaram 7 temas/17 páginas; primeira execução deixou relógio vivo após asserções, contida; segunda com limpeza explícita encerrou exit 0. Fontes/proteção/sintaxe/diff-check/manifesto conferidos. 14 arquivos/artes protegidos por SHA e HTML desde ranking idênticos ao início.
+
+Composições Canvas revistas, não screenshots CSS. Nova tentativa do navegador interno: Local browser access is unavailable for this chat; nenhum fallback externo/controle do PC. Visual nativo/select/hover/foco e revisão linguística por falantes nativos pendentes. docs/menu/idiomas-20261210 tem contrato/recibos/prévias/fonte; planejamento RANKING_LAYOUT_IDIOMAS_20261210 tem topo compacto, atributos em grupos, equipamentos em grade e próxima tradução. Guia/matriz/pendências/status alinhados. Reserva encerrada; sem commit/push. Reversão seletiva pelo backup, preservando trabalhos anteriores/dados; próximo usuário avaliar menu local e aprovar execução do ranking.
+
+Recibo final desta tarefa: docs/menu/idiomas-20261210/validation.json. Manifesto 912 arquivos/167092977 bytes, +35529 bytes. Cobertura de 126 caracteres locais e fonte embutida idêntica conferidas. Teste integral de cópia do pacote não repetido.
+
+
+## P-RANKING-LAYOUT-IDIOMAS-20261210 — aplicação local concluída
+
+Autorização do usuário: aplicar a organização planejada e traduzir o ranking nos sete idiomas mantendo textos separados da arte; continuação após limite sem ampliação. Principal/master b91ced1 com tarefas locais anteriores preservadas. Backup seletivo no Git privado codex-backups/ranking-layout-idiomas-20261210/base.json (arquivos anteriores, hashes e proteção), inclusive referências documentais tocadas. Skill frontend-design aplicada; sem nova arte ou mudança nas outras telas. Frentes 2/3 lidas, sem mensagens/edição/sync ou subagentes.
+
+Na retomada, os dois dicionários já existiam; foram ligados por ranking-translation.js à apresentação, sem mudar ranking.js/game.js ou o schema de snapshot. Interface com 49 chaves; conteúdo 10 raças/10 classes/75 itens/15 habilidades/30 títulos, mais stats/categorias/raridades. Idioma é lido do menu e aplicado só ao ranking; datas formatadas por Intl no fuso do navegador. Históricos exportam bytes idênticos ao trocar idioma; nomes desconhecidos ficam originais, efeitos reconhecidos conservam o sufixo numérico. Itens legados sem ID são reconhecidos pelo nome português exato. Importação traduz erros conhecidos e falha genérica de leitura. Morte mantém textos/estilo anteriores. Fontes locais: Lora existente e novo Noto Serif SC restrito ao ranking, 388 caracteres CJK/pontuação, TTF 141.324 bytes, CSS embutido com licença OFL; nenhuma fonte/dependência instalada ou rede runtime.
+
+ranking-view.js/CSS/HTML agrupam topo com resumo de score ao lado do herói, stats/resists em grupos e equipamentos/habilidades em duas colunas; área de detalhe até 450px passa a uma coluna. Valores inteiros, categorias e todos os slots preservados; rolagem/foco de detalhe e linha selecionada tratados. Avisos ficam acima da rolagem, sem coordenadas de sobreposição. Placas são pseudo-elementos de imagem sem letras, rótulos HTML e foco por sublinhado; cenário/dimensões intactos.
+
+Validações atuais: ranking-idiomas.cjs passou sete idiomas×três abas, vazio, dados/JSON imutáveis, datas/nomes/legados, sete equipamentos/seis habilidades, importação/erros/conflitos e perfil. ranking.cjs passou modelo/retencão/persistência/empates; ranking-integracao.cjs passou 100 combinações reais e handlers/build; menu-idiomas.cjs e character-loading.cjs passaram. Sintaxe/diff-check e 16 hashes/HTML do menu, outras telas e renderer/CSS de morte preservados. ranking-idiomas-visual.cjs: 294 medidas em seis larguras e cobertura de 533 caracteres das fontes, bytes embutidos idênticos. Composições Canvas em sete idiomas e grade de equipamentos revistas, não screenshots CSS. Manifesto 916 arquivos/167.358.903 bytes (+265.926); dependências novas incluídas. Não repetido o teste completo de cópia do pacote/100 retratos por mudança só de apresentação.
+
+Navegador interno novamente retornou Local browser access is unavailable for this chat. Sem fallback externo/PC. CSS/scroll/foco nativos e revisão por falantes nativos permanecem pendentes. Contrato/recibos/fontes/métricas/prévias em docs/ranking/layout-idiomas-20261210; plano executado, índice/capítulos/matriz/pendências e menu atualizados com estado local e histórico superado. Reserva encerrada, sem commit/push/publicação. Reversão seletiva dos imports/HTML ranking/view/CSS pelo backup após conferir edições posteriores, preservando dados e trabalhos anteriores. Próximo usuário avaliar ranking local; nenhuma tela seguinte iniciada.
+
+
+## P-RANKING-ICONES-IDIOMA-EXTERNO-20261210 — aplicação local concluída
+
+Confirmação explícita do usuário ao escopo: ícones e status no histórico, equipamentos à esquerda/habilidades à direita, faixa temporária de idiomas fora da tela para testar sem iniciar outra run. Principal/master b91ced1 com alterações locais anteriores preservadas. Backup seletivo ranking-icones-idioma-externo-20261210 no Git privado/base.json. Skill frontend-design; mesma família visual, fontes/arte existente. Frentes 2/3 consultadas por leitura, sem alterações/mensagens/sync ou subagentes.
+
+ranking-view.js/CSS montam ranking-loadout com lista de equipamentos à esquerda e habilidades à direita; tiles usam ícones atuais e marcadores neutros quando vazio/desconhecido. Status continuam os snapshots, ícones lidos apenas de catálogos conhecidos via ranking-translation.js. As duas colunas empilham em detalhes até 450px. menu-i18n expõe gameLanguage get/set/saved/subscribe; engrenagem e nova faixa language-test.js/CSS/aside abaixo das telas compartilham chave chaos-crawl.language. Ranking aberto assina alterações e restaura aba/ID/offsets; notices viram callbacks para traduzir também erro/importação atual. Não mexe em RNG, início/fim de run, perfil, histórico ou stats. HTML das telas intacto salvo ID na lista; faixa/imports fora delas. Morte preservada. Faixa temporária visível para testes, não removida automaticamente nem apresentada como tradução das telas ainda em português.
+
+Testes: ranking-idiomas.cjs passou 7 idiomas×3 abas/ícones/caminhos/7itens/6slots/vazios, sincronização, contexto/avisos/JSON preservados. idioma-externo-integracao.cjs passou entrada real e sete trocas com run viva sem mudar herói/andar/seed/equipamentos/perfil/registros, depois Histórico sem reabrir com offsets/seleção preservados. menu-idiomas.cjs, ranking-integracao.cjs (100 combinações) e character-loading.cjs passaram. Primeiro ensaio isolado de ranking não tinha abilityCatalog no fixture, corrigido carregando abilities.js real; ensaios repetidos passaram sem contornar a consulta de ícones. ranking-idiomas-visual.cjs conferiu294 medidas/533caracteres e composições com ícones/faixa, sem certificar CSS. 16 hashes protegidos, markup/tela de morte, sintaxe/diff-check e manifesto918arquivos/167.364.440bytes (+5.537) conferidos; pacote completo não copiado/retestado. Novas evidências em docs/ranking/icones-idioma-externo-20261210; scripts de idiomas passaram a gravar ali, fontes/composições anteriores mantidas.
+
+Tentativa atual navegador interno: Local browser access is unavailable for this chat. Sem fallback externo/controlePC. CSS/scroll/foco nativos e validação real do select pendentes; DOM valida offsets atribuídos e Canvas é composição, não screenshot. Documentação/guia/matriz/pendências/status atualizados, reserva encerrada. Reversão seletiva por backup sem resetHEAD ou apagar dados/preferência. Sem commit/push/sync. Próximo usuário testar pelo seletor abaixo da tela, mesma partida/aba em sete idiomas.
+
+
+## P-RANKING-MARGENS-TELAS-20261210 — aplicação local concluída
+
+Autorização explícita ao lote apresentado: recuar lista/abas/rolagem do ranking, aproximar números dos rótulos e aplicar limite/borda do menu às telas de consulta. Principal/master b91ced1 com trabalho local preservado. Backup seletivo ranking-margens-telas-20261210 no Git privado/base.json, incluindo capítulos donos. Skill frontend-design preservando artes/fontes existentes. Frentes 2/3 lidas, sem edição/mensagens/sync ou subagentes.
+
+Somente CSS runtime: ranking.css muda lista/cabeçalho para esquerda 8,5%/largura 19,2%, abas/painel direito para esquerda 33,8%/largura 57%, margens inferiores e grid compartilhado de rótulos/valores com gap 1,25em. Números não são enviados à extremidade inteira do painel. Scrollbar em trilho transparente e thumb estreito, botões WebKit ocultos e fallback thin; área permanece recuada da arte. catalog.css/instructions.css perderam apenas o bloco main:has que ampliava para 1600px/96vw/margem própria; style.css recebeu apenas borda 1px #75634a/sombra comuns. Menu/criação/game e proporções próprias preservados. Borda/largura comuns não significam distorcer artes para alturas idênticas.
+
+Validação: ranking-idiomas.cjs passou 7 idiomas/21 abas e contexto/JSON; idioma-externo-integracao.cjs passou run viva/seleção/offsets preservados; ranking-integracao.cjs passou 100 combinações. Asserções DOM de instrucoes-tela.cjs executadas em memória sem decode/Canvas histórico e com entrada assíncrona: 7 temas/17 páginas, teclado/foco, catálogo abrir/voltar, criação/run e perfil preservados; exit 0. Medidas isoladas de CSS/fontes locais passaram 294 controles nas seis larguras/7 idiomas, além de resumo de pontuação com 9 dígitos. Cálculo da regra comum em cinco viewports, inclusive 1920×960 com largura1160. Apenas referências aritméticas de moldura, não caixas computadas de navegador. 16 hashes de scripts/HTML/artes intactos e isolamento exato de style/catalog/instructions conferidos contra backup. diff-check/manifesto aprovados: 918 arquivos/167.365.514 bytes (+1.074). Não repetido pacote completo ou bateria visual histórica do catálogo.
+
+Tentativa atual de navegador interno retornou Local browser access is unavailable for this chat; sem alternativa externa/PC. Aparência CSS/scrollbar/foco nativos ainda pendentes; não alegado screenshot ou desaparecimento visual verificado das setas em todos os motores. Guia/capítulos donos/matriz/pendências/status atualizados e reserva encerrada. Fontes/arte/textos/idiomas/dados/regras não mudaram. Recibos em docs/ranking/margens-telas-20261210. Reversão apenas dos quatro CSS pelo backup após conferir mudanças posteriores, sem resetHEAD/dados. Sem commit/push/sync. Próximo usuário avaliar as telas na mesma janela.
+
+
+## P-RANKING-PLACAS-PADRAO-20261210 — aplicação local concluída
+
+Usuário confirmou a família de botões baseada nas abas do catálogo, textura de toda face refeita sem faixa borrada e aplicação só no ranking. Durante o trabalho revisou e confirmou o layout: Ranking no lugar do cabeçalho50melhores dentro do painel esquerdo; sem placa superior; retirar Exportar/Importar da interface e manter só Voltar embaixo no espaço antigo dessas ações. Autorização registrada antes de ampliar implementação. Principal/master b91ced1 com trabalho local anterior preservado. Backup ranking-placas-padrao-20261210/base.json no Git privado ampliado proporcionalmente com HTML/view/locales/fontes/testes e capítulos afetados. Frentes2/3 consultadas só leitura; sem mensagens/sync/edição ou subagentes.
+
+Skills frontend-design/imagegen aplicadas. Built-in gerou fontes neutra/alternativa/selecionada/caverna, copiadas para docs/arte/ranking-placas-20261210/sources; prompts integrais e originais generated_images preservados. A segunda fonte inicialmente seria título, depois da revisão virou textura alternativa de Profundidade/Voltar, sem criar título gráfico extra. tools/prepare-ranking-plaques.cjs normaliza alpha, escala por altura e divide em3fatias preservando chanfros; abas608×116 e Voltar688×112. Seleção incorpora só faixa de bisel gerada, miolo idêntico ao normal. Fonte alternativa e espelhamento dão4hashes/rachaduras diferentes. Fundo próprio lossless do ranking aplica só regiãox500..1429/y0..179 do render sem placa, com transição no cenário;164.771pixels alterados e todos demaisRGBA idênticos. Compartilhado instructions/background intacto. Nenhum blur/texto aplicado na face dos botões.
+
+ranking.css passa a novas artes e título interno/Voltar inferior. index.html retira controles/input de arquivo e mantém caption de contagem visualmente oculto como descrição acessível. ranking-view retira handlers/labels de import/export. ranking.js/game.js/schema/dados/JSON/APIs de arquivo intactos; modelo continua testável e resultados salvos preservados. Textos de falha de armazenamento foram adequados em7idiomas; a única alteração relacionada na morte foi tirar direção obsoleta para exportar. Ranking simplificado traduzido nos7idiomas; novo título chinês exigiu390caracteres/142.184bytes no subconjunto local, CSS embutido e licençaOFL. Documentação de padrão registra uso futuro sem aplicar outras telas.
+
+Passaram ranking-placas.cjs (dimensões/alpha/cantos/centro/interiorseleção/pixelsfundo/4controles), ranking-idiomas.cjs (7idiomas/21abas/slots/ícones/troca/JSON), ranking.cjs (modelo/retencão/APIs/erros), ranking-integracao.cjs (100combinações e registros/menu), idioma-externo-integracao.cjs, menu-idiomas.cjs e character-loading.cjs. Testes deUI foram adaptados à remoção aprovada, sem alegar handlers de botões ausentes. Primeiro ensaio de glifos detectou 行 ausente, fonte ampliada e210medidas/535caracteres passaram. Checagem inicial de alpha exigia255, mas fonte gerada usa253 no centro: validação agora exige>=250 preservando alpha original e documentação registra isso; cantos transparentes e centro sólido conferidos. Sintaxe/diff-check,14hashes, HTML das outras telas e CSS do layout interno intactos. Manifesto926arquivos/169.459.423bytes (+2.093.909), sem teste completo de cópia do pacote.
+
+Composições Canvas em sete idiomas e artes finais revistas; não screenshotsCSS. Nova tentativa navegador interno: Local browser access is unavailable for this chat. Sem alternativa externa/PC. Hover/foco/scroll nativos e aceite visual pendentes. Contrato/recibos/fontes/métricas/guia/padrão/matriz/pendências atualizados, estados anteriores indicados como históricos. Reserva encerrada. Reversão seletiva de imports/HTMLranking/view/CSS/locales/fontes/artes pelo backup após conferir mudanças posteriores, sem resetHEAD nem apagar registros/preferências. Sem commit/push/sync. Próximo usuário avaliar ranking e atribuir próxima tela quando quiser.
+
+
+## P-RANKING-INDEXEDDB-5000-20261210 — EM IMPLEMENTAÇÃO
+
+Autorizado: painel tabela escolhido, 11 atributos, cabeçalhos Pontos/Andar/Data ordenáveis, paginação, sete idiomas e IndexedDB até 5.000 partidas. Usuário dispensou migração de histórico experimental. Sem favoritos/repetir run, outras telas, sync ou publicação. Backup seletivo ranking-indexeddb-5000-20261210 no Git privado. Principal/master b91ced1 com alterações anteriores preservadas; frentes consultadas só leitura. Próximo: implementar armazenamento e tela, testar limite/recarga/falhas/idiomas e conferir navegador interno.
+
+## P-RANKING-INDEXEDDB-5000-20261210 — APLICADO / VALIDADO LOCALMENTE
+
+Tela aprovada substituiu o painel anterior: tabela única, cabeçalhos Pontuação/Andar/Data em duas ordens, cinco linhas/página, seleção com11stats, equipamentos/habilidades reais e ficha completa. IndexedDB até5.000snapshots, campeão global/por combinação protegido e vagas preenchidas com recentes; sem migração do protótipo conforme decisão explícita.7idiomas e textos separados da arte. [Regras atuais](docs/ranking/README.md) · [Entrega/testes/limites](docs/ranking/indexeddb-5000-20261210/README.md).
+
+Oito verificações finais passaram, incluindo100combinações e adaptador real com fake-indexeddb6.2.9/5003inserções/5000retidos, empates/reabertura/rollback/concorrência. Interface e IndexedDB nativo foram conferidos anteriormente no CUA interno,7idiomas/slots7e6; nova tentativa após retomada indisponível, então os dois ajustes finais internos (serial de desempate/importação atômica) têm validação local, sem repetição nativa. Sem alteração visual desde a conferência. Corpo game.js difere do backup apenas na prontidão do banco e acompanhamento do recibo; HTML das outras telas preservado.
+
+Principal/master b91ced1 com mudanças locais anteriores preservadas. Backup seletivo ranking-indexeddb-5000-20261210 no Git privado. Impeccable/imagegen; arte/fonte/procedência/limitações documentadas, sem revisor independente ou detector formal. Teste de IndexedDB usa dependência só no Git privado, não no jogo. Sem subagentes, navegador externo, edição/sync de frentes, commit/push. Reserva encerrada. Próximo: usuário avaliar; inventário aguarda escopo próprio.
+
+## P-RANKING-AMOSTRA-TESTES-20261210 — EM IMPLEMENTAÇÃO
+
+Usuário confirmou15registros fictícios por padrão, misturados ao histórico real, e ajustes de proporções/retratos/ícones/nomes/plural para aproximar a amostra aprovada. Identificar lote e preparar remoção antes da versão final; sem apagar partidas reais agora. Principal/master b91ced1+trabalho local preservado; backup ranking-amostra-testes-20261210. Sete idiomas, ordenação/IndexedDB5.000 preservados. Sem outras telas, sprites novos, sync ou publicação. Frentes2/3 lidas somente. Próximo: inserir amostras uma vez, reutilizar recortes HUD sem atlas, ajustar escala e validar.
+
+## P-RANKING-AMOSTRA-TESTES-20261210 — APLICADO / TESTES LOCAIS CONCLUÍDOS
+
+Autorizado:15amostras padrão misturadas ao histórico real; escala/retratos/ícones/nomes e plural para aproximar a amostra aprovada. Lote ranking-dev-20261210-v1, seed uma vez com marcador; IndexedDBv2 acrescenta metadata preservando runs. Limpeza seletiva preparada e testada apenas em bancos descartáveis; não ativada nos perfis do jogador. Antes da versão definitiva, desativar flag e executar limpeza do lote conforme [contrato](docs/ranking/amostra-testes-20261210/README.md).
+
+Tabela30unidades/linhas60, retratos rosto/busto usando HUD/estáticos e7idiomas; cabeçalho único Equipamentos e habilidades, ícones70/60 e nomes sem reticências. Legendas traduzidas extensas podem rolar internamente.11stats, ordenação por cabeçalhos,5linhas/página e5000snapshots preservados. Dados reais/artes/cálculos de combate não alterados.
+
+Passaram10verificações funcionais/fontes (lote, entrada padrão, modelo, adaptadorIndexedDBsimulado,100combinações,7idiomas e singular, idioma externo, menu, carregamento e tipografia) mais composiçãoCanvas/100recortes.15padrão/3páginas e morte real acrescentando16º, sem recompensas por amostras; upgrade1→2, recargas/concorrência sem duplicação, limpeza que preserva run real, tombstone e quota testados. CanvasPT/DE e100retratos inspecionados, sem atlas animados; não são screenshotsCSS. Navegador interno tentou e retornou Local browser access is unavailable for this chat: visual/scroll/hifenização/upgrade nativos desta revisão pendentes, sem recorrer a navegador externo/PC.
+
+Principal/master b91ced1+trabalho local anterior preservado. Backup ranking-amostra-testes-20261210/base.json no Git privado. Impeccable por guias/revisão inline, sem revisão independente/detector formal/subagentes. Alterações do game.js limitadas à configuração de amostras; HTML só recebeu2imports, outras telas preservadas. Sem sync/commit/push. Reserva encerrada. Próximo: usuário avaliar a tela preenchida; inventário e outras telas aguardam escopo próprio.
+
+
+## Início P-RANKING-TOOLTIPS-20261211 — 11/12/2026
+
+Usuário confirmou apresentação comum imediata de equipamentos/habilidades no ranking. Principal/master, alterações locais anteriores preservadas. Reserva e exclusões no STATUS; backup seletivo de17arquivos no Git privado, com hashes. Somente leitura das outras frentes; nenhuma delegação/publicação. Conferir dados da build histórica, acessibilidade, idiomas e regressões do tooltip ao vivo.
+
+
+## Fechamento P-RANKING-TOOLTIPS-20261211 — 11/12/2026
+
+Escopo explicitamente aprovado concluído na Principal/master: cartões imediatos nos equipamentos/habilidades do ranking e ficha completa, com hover/foco e descarte por saída/blur/clique/Escape/rolagem/troca de registro/idioma/tela. Retirados titles nativos desses ícones; clique abre a ficha como antes. Duas instâncias somente leitura compartilham declarações CSS e símbolos do inventário. Apresentação das habilidades extraída para describeAbilityTooltip; nenhum handler de combate alterado. Sete idiomas,67modelos de texto, fonte chinesa local adicional de74.668bytes incorporada aoCSS. Regras detalhadas e fontes: docs/ranking/tooltips-20261211/README.md.
+
+Os itens exibem seus valores registrados. Habilidades calculam informação pelas regras atuais a partir dos atributos finais inteiros e concessões dos itens salvos; recursos correntes/efeitos situacionais não gravados não são reconstruídos. Em especial, não inventa bônus de Vida perdida do Berserker de uma run antiga nem usa o jogador vivo. Nenhum esquema de gravação, IDB, pontuação, amostra, arte, outra tela ou código de outra frente foi alterado por esta tarefa.
+
+Validação efetivamente executada: ranking-tooltips(84aberturas/7idiomas/ficha/fechamento/imutabilidade), tooltip-apresentacao-compartilhada(30cartões da entrada real e inventário), ranking-tooltips-visual(210composições estimadas/343caracteres/cobertura offline), ranking-idiomas(21vistas), ranking-integracao(100origens), idioma-externo-integracao, menu-idiomas, ranking/modelo5.000, character-loading e ranking-samples-entry com fake-indexeddb(15amostras/3páginas/morte real16a). Todos passaram; comandos/resultados em test-runs.json. Prova adicional compara3.000modelos ao bloco exato anterior no backup; handlers de combate/inventário e33declaraçõesCSS anteriores preservados. Verificados UTF-8, sintaxe10arquivos,20backups porSHA256 e diff-check com exclusão do whitespace antigo em gameplay-art.js, fora do escopo. Manifesto jogável atualizado:926arquivos,169.189.483bytes(161,35MiB), acréscimo de145.938bytes nesta etapa.
+
+A tentativa de conferência nativa no navegador interno foi recusada por política de URL file:. Não contornado por servidor, navegador externo ou controle do PC. A prévia Canvas usa as fontes/ícones/materiais locais e foi inspecionada, mas não comprova layout/hover nativos; essa conferência permanece pendente. Impeccable aplicada como refinamento do estilo já aprovado, sem nova engine/instalação/subagentes.
+
+Backup seletivo: codex-backups/ranking-tooltips-20261211/base.json no Git privado desta worktree,20cópias anteriores. Para reverter, conferir dependências posteriores e restaurar somente os trechos desta tarefa; os arquivos novos estão relacionados no contrato e não devem ser retirados sem remover suas referências. Nenhum reset/restauro global. Registros/documentação anteriores preservados. Reserva encerrada; ativo somente nesta Principal, sem sincronização, commit ou push. Próximo passo seguro: usuário recarregar o index desta cópia e avaliar os cartões no ranking; publicação depende de pedido próprio.
+
+
+## Início P-RANKING-ROLAGEM-20261211
+
+Usuário confirmou rolagem contínua em lugar de paginação, fileiras fixas sem scroll e retirada da ficha, preservando tooltips. Principal/master local; reserva no STATUS e20cópias anteriores com hashes em codex-backups/ranking-rolagem-20261211/base.json. Preservar dados/regras/idiomas e outras frentes. Testar lista até5.000, nomes longos e inspeção; sem publicação.
+
+
+## Fechamento P-RANKING-ROLAGEM-20261211 — 11/12/2026
+
+Escopo aprovado concluído só na Principal/master: histórico com rolagem contínua, cabeçalhos aderentes e retirada de Anterior/Próxima/contador; fichas/painel/handlers/botão removidos. Seleção preserva a posição e atualiza o resumo; ordenação volta ao topo e idioma conserva seleção/scroll. Equipamentos/habilidades em duas fileiras fixas com espaço reservado para duas linhas de nome, sem scroll interno; até7itens/6habilidades. Ícones continuam focáveis e tooltips imediatos preservam nomes/detalhes completos. Históricos acima de100montam janela visível e espaçadores, preservando extensão total; retratos lazy/async, setas/Home/End atravessam a janela. API interna offset/limit preservada sem paginação da interface. Nenhuma mudança no banco, snapshots, pontuação, amostras, combate ou artes. HTML fora do bloco ranking idêntico ao backup.
+
+Evidências em docs/ranking/rolagem-20261211: ranking-rolagem passou5.000registros com no máximo24linhas simultâneas nas dimensões atuais, acesso a meio/fim/teclado, altura total e posição/seleção/idioma/duas ordens/snapshots imutáveis. Dimensões fixas verificadas por cálculo em6larguras560–1672. ranking-idiomas passou21vistas/11stats/7itens6skills; ranking-tooltips84aberturas/7idiomas e fluxo sem ficha; ranking-integracao100origens com morte/snapshot; samples-entry15amostras sem páginas e morte16a via fake-indexeddb. Passaram também idioma-externo com partida viva, tooltip compartilhado30cartões/inventário, modelo5.000/5.002inserções, menu e carregamento100combinações. Comandos/resultados guardados em test-runs.json/core-test-runs.json e relatórios próprios. Nenhum banco do usuário foi escrito pelos testes.
+
+CanvasPT/DE com7itens6habilidades e100recortes inspecionado, nomes limitados e sem botão/ficha/páginas; composição estimada ocupa282de301unidades nos7idiomas. Essa prévia não é CSS/screenshot nativo. Restrição já observada do navegador interno a file: permaneceu sem contorno; visual de rolagem, cabeçalho aderente e line-clamp nativos pendentes. Não houve navegador externo, servidor de contorno, controle doPC, instalação/engine ou subagente.
+
+Backup seletivo ampliado para25arquivos (documentação/contrato visual incluídos), conferido porSHA256 em codex-backups/ranking-rolagem-20261211/base.json no Git privado. Reversão somente dos trechos desta tarefa após conferir dependências, sem restaurar toda a worktree/dados. Documentação central/Design/pendências e notas históricas alinhadas; reserva encerrada. Sintaxe/diff/UTF8 e manifesto conferidos na versão final:926arquivos,169.183.525bytes(161,35MiB). Sem sync/commit/push. Próximo: usuário recarregar esta cópia para avaliação visual; nenhuma próxima funcionalidade iniciada.
+
+
+## Início P-RANKING-VOLTAR-20261211
+
+Pedido “confira isso e mude o botão para um padrão” confirma a proposta anterior de usar a placa sem texto de Instruções só no Voltar do ranking. Diagnóstico de tamanho separado: largura comum, altura diferente; não autorizada/realizada troca de dimensões nesta etapa. Reserva e limites no STATUS. Backup de10arquivos e14hashes protegidos no Git privado. Validar rótulos7idiomas/retorno/shape e preservar regras/outros componentes.
+
+
+## Fechamento P-RANKING-VOLTAR-20261211 — 11/12/2026
+
+Pedido “confira isso e mude o botão para um padrão” executado na Principal/master, retomado após limite com estado preservado. Estilo alterado somente nos seletores ranking-back de ranking.css: placa sem letras assets/menu/help-blank.png original, proporção454:84 em310×57,3568unidades, legendaHTML central com Lora25/relevo curto. Hover/foco por pseudo-elemento com mesmo recorte de Instruções; foco sublinhado sem retângulo. Sem nova arte, alteração de imagem, menu, dimensão, regras, registro, rolagem, fileiras ou tooltip. Assets antigos preservados no Git local; back.png deixa de ser dependência runtime.
+
+Conferência de dimensões separada, somente leitura de CSS: ambos usam main largura máxima1160e mesmas restrições de viewport/altura. Menu((W−12)*4/7)+12; rankingW*941/1672. ComW1160: menu668px versus ranking652,85px (diferença15,15px). Diferença entre9,98e15,15px nas larguras560–1160, documentada sem alterar o painel nesta etapa.
+
+Testes atuais: ranking-voltar42medidas7idiomas×6larguras, arte/ratio/shape idênticos,7retornos e snapshots preservados; ranking-idiomas21vistas; ranking-rolagem5.000registros/janela24linhas/seleção/teclado/idiomas; ranking-tooltips84aberturas. Todos passaram e resultados em docs/ranking/voltar-20261211/test-runs.json. Canvas normal/hover/foco7idiomas e PT/DE com botão atual inspecionados;100retratos e composições fixas aprovados em teste aproximado. Não equivale a renderização CSS nativa; não repetido contorno ao bloqueio conhecido de file: no navegador interno. Sem navegador externo/servidor de contorno/controle doPC/subagentes/engine nova.
+
+Backup seletivo de12arquivos,14hashes de componentes protegidos; registro codex-backups/ranking-voltar-20261211/base.json no Git privado. Comparação doCSS confirma mudança somente no botão; hashes de menu/view/modelo/store/markup/artes preservados. Reversão seletiva dos seletores após conferir dependências posteriores; não restaurar toda worktree ou apagar assets. Documentação/Design/padrão de botões e testes alinhados. Manifesto atual925arquivos,169.034.535bytes(161,20MiB), sem excluir a fonte histórica do jogo; sintaxe/diff/backup/hashes no final-checks.json. Reserva encerrada, aplicado somente na Principal local. Sem sync/commit/push. Próximo: usuário recarregar e avaliar o botão; eventual igualar alturas não foi implementado nem iniciado.
+
+
+## Início P-SKILL-CHAOS-20261211
+
+Criação autorizada da skill local de desenvolvimento; referências seletivas ao projeto, sem copiar regras nem alterar código, arte, testes ou configurações do jogo. Backup de três documentos e inventário de preservação no Git privado, codex-backups/skill-chaos-crawl-20261211/base.json. Consulta das frentes somente leitura. Validar estrutura e caminhos, revisar três cenários sem implementar funcionalidades.
+
+
+## Fechamento P-SKILL-CHAOS-20261211 — 11/12/2026
+
+Autorização “pode criar essa skill enxuta pro Chaos Crawl, usando a documentação e os testes q já temos, sem duplicar as regras nem alterar o jogo” concluída. Criados somente SKILL.md (695 palavras) e agents/openai.yaml em C:/Users/robson.colaco/.codex/skills/chaos-crawl-desenvolvimento. Skill local ao perfil, limitada ao projeto e com consulta seletiva aos capítulos existentes; não contém balanceamento, fórmulas, cópias dos contratos nem scripts próprios. Descoberta implícita padrão preservada; não altera AGENTS ou config.toml. Referência no DOCUMENTACAO.md, sem segunda cópia. Outra máquina não recebe essa instalação por Git automaticamente.
+
+Validação: quick_validate.py oficial retornou “Skill is valid!”; metadados YAML e 18 caminhos referidos conferidos. Revisão manual de encaminhamento em três casos (botão do ranking, Cura e equipamento) identificou fontes e testes existentes, inclusive a necessidade de revisar cobertura/destinos de testes históricos antes de executá-los. Não foi uma avaliação independente, playtest, execução das suítes do jogo ou comprovação de economia de tokens. Eficácia operacional fica para tarefas reais autorizadas.
+
+Primeira tentativa do validador falhou por ausência de PyYAML; resolvido usando PyYAML 6.0.3 somente em codex-evidence/skill-chaos-crawl-20261211/python no Git privado, sem instalação global nem dependência produtiva. Resultado e casos em validation.json nessa evidência. Preservação por hashes de 462 arquivos de runtime/testes/ferramentas e metadados de 6.745 arquivos de arte; conferência final em preservation.json. Nenhuma alteração de jogo, testes, arte ou outra frente. Frentes 2/3 consultadas somente por leitura; nenhuma delegação ou navegador usados.
+
+Backup dos três documentos editados: codex-backups/skill-chaos-crawl-20261211/base.json no Git privado desta worktree. Reversão seletiva: retirar apenas as entradas documentais desta tarefa e, após conferir uso posterior, a pasta nova da skill; não restaurar documentos inteiros sobre trabalho futuro. Sem sincronização, commit ou push. Reserva encerrada; skill criada e estrutura validada, ganho real ainda não medido.
+
+
+## Início P-RANKING-ALTURA-SKILL-20261211
+
+Escopo confirmado em11/12: altura do ranking igual ao menu e consulta proporcional obrigatória à skill no AGENTS. Consulta dos status F2/F3 somente leitura; base master com alterações anteriores. Backup de dez arquivos no Git privado, codex-backups/ranking-altura-skill-20261211. Validar dimensões, preservação do Voltar, idiomas/rolagem e tooltips; visual nativo continua limitado pelo bloqueio conhecido do navegador interno.
+
+
+## Fechamento P-RANKING-ALTURA-SKILL-20261211
+
+Retomado após limite e conferido o estado aplicado. ranking.css trocou somente aspect-ratio por altura explícita igual à de #menu; largura comum, bordas, Voltar, textos, ícones e regras preservados. Fundo adapta verticalmente cerca de2,32% em1.160px; regiões percentuais ganham folga. AGENTS recebeu seção de consulta obrigatória à skill, distinguindo efeitos indiretos realmente relacionados (exemplo Cura/regen com Vampiro/Fantasma) e permitindo um representante de fluxos padrão equivalentes, sem auditoria geral. A skill não foi duplicada ou alterada.
+
+Passaram ranking-voltar(42medidas/sete retornos e igualdade de alturas), ranking-idiomas(21vistas), ranking-rolagem(5.000registros/janela24linhas/teclado/seleção/geometria atual) e ranking-tooltips(84aberturas). Testes direcionados; nenhuma suite de combate rodada. Resultados em docs/ranking/altura-skill-20261211. A conferência CSS nativa permanece pendente devido ao bloqueio já identificado do protocolo local no navegador interno, sem contorno. Canvas dos estados do botão não certifica o fundo redimensionado.
+
+Backup seletivo de12arquivos no Git privado, codex-backups/ranking-altura-skill-20261211/base.json. Reversão seletiva da altura/seçãoAGENTS, com testes/documentação correspondentes, preservando trabalho posterior. Índice/capítulo/matriz/Design/contrato do ranking alinhados. Preservação de arquivos e backups registrada em final-checks.json. Sem subagentes, mudanças de arte/dados/regras, edição de outras frentes, sync, commit ou push. Reserva encerrada. Próximo passo seguro: usuário avaliar visualmente esta cópia; continuação em outra tela requer atribuição própria.
+
+
+## Início P-INSTRUCOES-PADRAO-20261211
+
+Usuário confirmou altura/botões das instruções com17páginas preservadas. Principal/master com trabalho anterior preservado; skill chaos-crawl-desenvolvimento consultada. Backup seletivo de nove documentos/CSS e hashes de consumidores/artes no Git privado. Testar navegação17páginas, altura, proporções/foco/hover dos três controles; sem testes de combate sem vínculo.
+
+
+## Fechamento P-INSTRUCOES-PADRAO-20261211
+
+Escopo aprovado concluído: runtime somente instructions.css. Altura igual ao menu/ranking, Voltar310×57,3568 e Anterior/Próxima230×42,5551unidades com placa454:84 original help-blank.png, sem nova arte. Hover/foco recortados na arte; textoHTML/relevo discreto, foco sublinhado; setasCSS e contador sem placa. Sete temas/17páginas, conteúdo, scripts/HTML e demais telas preservados por56hashes. Área de conteúdo ganha altura; estilos internos de leitura/temas iguais à base.
+
+Teste novo instrucoes-padrao passou:17páginas, foco/teclado/retorno/limites, leitura sem mutação/RNG, fluxo menu→catálogo→criar→partida, proporções e medidas375–1160. Usou harness real com decode de atlas dispensado em memória, preparo de arte simulado e início assíncrono aguardado. Teste histórico instrucoes-tela reaproveitado em memória para17composiçõesCanvas com altura/placas atuais e três imagens reais; folga mínima45,14unidades, sem sobrescrever evidências anteriores. Primeiro teste novo falhou por nome local repetido, corrigido antes da execução válida; primeira adaptação Canvas falhou por substituição decimal, corrigida antes da composição válida. Sem falha do jogo encontrada nessas tentativas.
+
+Inspecionada composição inicial e estados dos botões. Canvas não é screenshotCSS; posição de texto do rodapé na composição histórica é aproximada. Navegador interno continua com bloqueio local conhecido; sem tentativa de contorno. Sem suites de combate desnecessárias. Backup de nove arquivos e56hashes no Git privado, codex-backups/instrucoes-padrao-20261211/base.json. Resultado/medidas/layout e final-checks em docs/instrucoes/padrao-20261211. Documentação dona, índice, planejamento e matriz atualizados; reversão seletiva descrita no contrato. Sem edição de outras frentes, subagentes, sync, commit ou push. Reserva encerrada. Próximo passo: usuário avaliar visualmente; tradução e outras telas ficam para escopo próprio.
+
+
+## Início P-INSTRUCOES-IDIOMAS-LAYOUT-20261211
+
+Escopo confirmado após captura do usuário: recuos/áreas úteis/nota/paginação, tradução17páginas/sete idiomas, skill com revisão visual explícita. Entrega anterior validou funções e proporções, não aprovação visual; captura demonstrou lacunas deUX. Preservar conteúdo factual, organização e regras. Backup de11arquivos e skill no Git privado; usar evidências proporcionais, sem afirmarCSS nativo a partir deCanvas.
+
+
+## Fechamento P-INSTRUCOES-IDIOMAS-LAYOUT-20261211
+
+Retomado após limite; backup/reserva/skill já existiam. Concluído o escopo confirmado: recuos internos dos tópicos e área reservada para nota, dica de teclado ocultada sem remover atalhos, faixa de paginação com contador destacado e agrupamento. Altura comum mantida; conteúdo português/organização17páginas preservados. instructions-locales.js acrescenta seis traduções e adapta linhas dinâmicas das regras, sem copiar fórmulas produtivas. instructions.js atualiza textos/atributoslang e preserva tema/página/foco ao trocar idioma. index.html recebe import de locale/fonte e atualiza alcance da faixa de teste. Não modificadas regras de combate/salvamento ou outras telas.
+
+Fonte chinesa local Noto Serif SC600:183.228bytes, licençaOFL/recibo e cobertura685caracteres conjunta comLora. Primeira fonte omitia pontuação de largura cheia, identificada ao inspecionarCanvas e corrigida; separador francêsU+202F normalizado paraU+00A0 suportado. fontTools4.61.1 instalado exclusivamente na evidênciaGit privada para cobertura, sem dependência produtiva/global. Traduções autorais não revisadas por falantes nativos.
+
+Executados: instrucoes-idiomas(119visitas, mudança ao vivo semreset/foco,17páginas/7idiomas, semRNG/mutação, valores de entrada diferentes); instrucoes-layout-visual(119medições,22composiçõesWebP representativas); menu-idiomas; ranking-idiomas; validação da skill oficial. A primeira medição rejeitou três páginasRU/DE, corrigidas por redação equivalente/intervalos; folga mínima final10,49unidades no modelo. Corrigidos problemas do próprio rendererCanvas (cor/alinhamento do contador e estados desabilitados) antes das imagens finais. PNG preliminares próprios119removidos nominalmente após validar diretório, sem afetar imagens/fixtures históricos.
+
+Skill recebeu somente orientações de área útil da moldura, recuos/nota/rodapé/hierarquia e idioma realmente exibido, além de separar parecer funcional e visual. Não copia contratos do jogo. O validador estrutural não comprova eficácia. Documentação atual distingue essa limitação e supera a impressão indevida de aprovaçãoUX da etapa anterior.
+
+CSS nativo ainda não conferido pelo bloqueio local conhecido do navegador interno; sem contorno ou controlePC. ComposiçõesPT/FR/DE/RU/ZH inspecionadas, inclusiveHUD/forja/perfil; são aproximações, não aprovação nativa. Nenhuma suíte de combate alheia ao escopo ou subagente. Pacote jogável927arquivos/169.353.548bytes; manifesto atualizado com backup anterior. Backup13arquivos+skill em codex-backups/instrucoes-idiomas-layout-20261211; hashes e fechamento em docs/instrucoes/idiomas-layout-20261211/final-checks.json. Reversão seletiva no contrato. Reserva encerrada, aplicado e funcional validado só na Principal; visual/linguística pendentes, sem sync/commit/push. Próximo: avaliação local do usuário.
+
+
+## Início P-INSTRUCOES-PLACAS-CATALOGO-20261211
+
+Autorizado novo cabeçalho sem blur/placa antiga e navegação Catálogo;17páginas/sete idiomas preservados. Atualizar referência dos padrões com estados de aplicação/divergência, sem prometer aprovação visual pela skill. Backup de16arquivos+skill e hashes de fontes/menu/catálogo. imagegen será usado para a nova arte, com preservação das fontes antigas. Skill de desenvolvimento e skill-creator consultadas; sem delegação/publicação.
+
+
+## Fechamento P-INSTRUCOES-PLACAS-CATALOGO-20261211
+
+Usuário confirmou substituir título borrado, usar navegação do Catálogo e reforçar padrões da skill. Implementado na Principal/master preservando mudanças anteriores. Nova placa separada title-basalt-v2.webp2147×350, alpha, textura integral gerada com imagegen integrado usando menu/help e catalog/items/heading como referências. Fundo gerado sem placa antiga foi aproveitado somente no retângulo510,0,910×180; composição lossless com original preserva exatamente pixels fora dele. Nenhum blur/recobrimento de texto por fumaça. Fontes antigas intocadas; prompts/fontes e hashes no contrato da entrega.
+
+Pager usa as classes genéricas já existentes do Catálogo, alias de escala --cu e artes filter.png/badge.png, células88/176/88 ealtura56. Contador com três spans simétricos earia-label localizado; setas sem palavras visuais mas com nomes acessíveis traduzidos.17páginas/sete idiomas/corpo e organização preservados. Alterações runtime apenas instructions.css/js eindex.html; Catálogo/menu/ranking e suas artes protegidos. Tool de preparação reproduz crop/composite sem pintar textura por código.
+
+Registro docs/arte/PADROES_INTERFACE.md mantém versões de referência, aplicações e estados: pagerCatálogo aprovado como referência, nova placa grande candidata, outras superfícies não conferidas. Skill passa a consultar registro, inspecionar raster efetivo inclusive embutido no cenário e avisar falta/conflito/divergência. Mudança futura deve apontar aplicações conhecidas afetadas; revisão geral apenas quando solicitada. Validação estrutural da skill passou, não é certificaçãoUX.
+
+Testes instrucoes-idiomas:119visitas/sete idiomas/estado-foco preservados/regra dinâmica/semRNG e novo contador acessível. instrucoes-layout-visual:119composições medidas, folga mínima10,49unidades;22WebP representativas, PT/FR atuais inspecionados com cabeçalho e navegação. Pixel check:zero diferenças fora da região do cabeçalho. Sintaxe/backup/hashes/HTML/links/manifesto no final-checks. Composições são aproximadas; CSS nativo permanece pendente pelo bloqueio local conhecido do navegador interno, sem contorno. Nova placa ainda aguarda aceite do usuário; traduções sem revisão por falantes nativos. Não declarar revisão visual geral concluída.
+
+Pacote928arquivos/171.266.077bytes(163,33MiB), incluindo as duas novas artes sem perdas; mestras/fontes/evidências preservadas fora do pacote. Backup16arquivos+skill no Git privado, codex-backups/instrucoes-placas-catalogo-20261211. Reversão seletiva do runtime/refs conforme contrato; manter decisões do registro de padrões mesmo se candidato for rejeitado. Reserva encerrada; sem subagentes, outras frentes, sync, commit ou push. Próximo: usuário avaliar aplicação, sem ampliar automaticamente a outras telas.
+
+
+## Início P-CABECALHOS-RANKING-MOLDURA-20261211
+
+Escopo conjunto confirmado: nova moldura ranking comtabela/ficha preservadas e cabeçalho comumCatálogo emranking/instruções. Semplaca grande; título central ornamentado eVoltar àesquerda. Skill/documentação/statusfrentes consultados; outras cópias somenteleitura. Backup19arquivos ehashes noGit privado. Criar nova arte comimagegen, preservar fontes evalidar idiomas/retorno/rolagem/tooltips/layout. Sempublicação.
+
+
+## Fechamento P-CABECALHOS-RANKING-MOLDURA-20261211
+
+Escopo confirmado concluído na Principal/master com mudanças anteriores preservadas. Nova table-background-v2.webp gerada via imagegen integrado: moldura espessa de pedra/bronze, duas áreas largas com divisória horizontal. Primeiro candidato reduziu espaço inferior; segunda geração baixou a borda inferior antes da aplicação. Fonte1670×941 normalizada para1672×941, WebPquality95,285.886bytes. Fontes/prompts/recibo no contrato, antiga arte preservada. Nenhuma mudança de arte do Catálogo ou instruções.
+
+Cabeçalhos em novo screen-header.css compartilhado: Voltar à esquerda, título central no eixo do Catálogo (57% da tela), ornamentos existentes de divider.png, textoHTML nos sete idiomas. Sem placa grande; title-basalt-v2 deixa de ser referenciada e permanece fonte histórica. instructions.css perde só o título; restante preservado. index.html recebe só importCSS. ranking.css troca fundo, remove definição antiga de cabeçalho e ajusta lista left5,7→7%, width88,6→86%, height40→38,6%, resumo15→16,2% e aviso11,9→8,8% para áreas úteis da nova borda. Ficha/ícones/fontes/colunas/dados/regras preservados.
+
+Passaram cabecalhos-ranking (55hashes protegidos,14medidas/títulos e7retornos,dimensões/dados), ranking-idiomas21vistas, ranking-tooltips84cartões, ranking-rolagem5.000/24linhas/teclado/idioma reaproveitado em memória com altura370. instrucoes-idiomas119visitas e instrucoes-layout-visual119composições, folga mínima10,49unidades; novos cabeçalhosPT/FR e rankingPT/DE inspecionados. ranking-amostra-visual100retratos/7composições com arte atual; modelos Canvas continuam aproximados e podem divergir da quebraCSS. Uma tentativa de comparação do trechoCSS no check anterior falhou por delimitador de comentário do próprio verificador e foi corrigida; nenhuma alteração do corpo em decorrência.
+
+Padrões registrados no projeto como CABECALHO/v2 e MOLDURA-PAINEL/v1. Nova placa grande anterior está superada nestas telas; outras aplicações não revistas permanecem não conferidas. Skill já consulta esse registro, não foi duplicada nem alterada nesta tarefa. Referência aprovada é diferente de aceite visual da aplicação; este último eCSS nativo continuam pendentes por bloqueio local conhecido do navegador interno, sem contorno. Revisão linguística anterior também não foi inventada como concluída.
+
+Backup19arquivos em codex-backups/cabecalhos-ranking-moldura-20261211 no Git privado; hashes/fontes/HTML e fechamento em docs/interface/cabecalhos-ranking-20261211/final-checks.json. Manifesto jogável atualizado,928arquivos/169.071.016bytes(161,24MiB), placa grande inativa deixa do pacote sem exclusão do repositório. Reversão seletiva CSS/import/artes e testes/documentação correspondentes após conferir dependências posteriores; sem reset global. Reserva encerrada; sem subagentes, outras frentes, sync, commit ou push. Próximo: avaliação do usuário destas telas.
+
+
+## Início P-TIPOGRAFIA-PREVIA-20261211
+
+Escopo de prévia confirmado; nenhuma aplicação ao jogo autorizada. Skills Chaos Crawl/Impeccable consultadas, referência original de Catálogo e comparação enviada pelo usuário inspecionadas. O acabamento atual de Ranking/Como jogar não reproduz as letras entalhadas. Criar candidato isolado com texto dinâmico e comparação PT/FR/DE. Backup seletivo e hashes de todos os JS/CSS/HTML da raiz preservados em codex-backups/tipografia-previa-20261211. Outras frentes somente leitura; sem subagentes/publicação.
+
+
+## Fechamento P-TIPOGRAFIA-PREVIA-20261211
+
+Prévia isolada concluída conforme autorização, nada aplicado ao runtime. A: EB Garamond ExtraBold800; B: IM Fell English com leve espessamento. Fontes locais/OFL/proveniência preservadas; Alegreya900 pesquisada e descartada da comparação por corpo arredondado demais. Canvas desenha strings com bisel iluminado do alto/esquerda, textura e fraturas; PNGs são exportações de comparação e não palavras fixas carregadas pelo HTML. PT/FR/DE com idioma e campo livre na prévia.
+
+18renders inspecionados em três pranchas; teste local do controlador HTML com DOM isolado verificou troca de idioma, nomes acessíveis e texto novo; métricas/18hashes de desenho únicos/glifos PT-FR-DE/sintaxe passaram.55JS-CSS-HTML ativos preservados por hash e5backups conferidos; nenhuma importação do estudo no jogo. Evidências/contrato em docs/interface/tipografia-previa-20261211. Native FontFaceSet/interação/rasterização de navegador não conferidos por bloqueio local conhecido, sem alternativa externa. RU/Chinês não homologados; B exige cirílico e ambos exigem fonte chinesa correspondente antes de adoção em sete idiomas.
+
+Registro de padrões reconhece tipografia ativa de Ranking/Como jogar como divergente/rejeitada em relação à imagem original: composição anterior não comprova equivalência das letras. Nenhum novo padrão aprovado. Backup documental no Git privado/codex-backups/tipografia-previa-20261211; reversão somente dos acréscimos deste estudo/documentação após conferir alterações posteriores. Reserva encerrada. Sem integração, outras frentes, subagentes, commit ou push. Próximo: escolha/refinamento pelo usuário e eventual autorização de aplicação.
+
+
+## Início P-TIPOGRAFIA-CABECALHOS-A-20261211
+
+Usuário escolheu A e autorizou aplicação nas três telas mantendo sete idiomas. Fontes/efeito do estudo servirão como base; fonte chinesa serifada compatível para glifos ausentes, mesma técnica de bisel. Catálogo ainda tem palavra pintada nos três fundos: retirar somente essa região por imagegen, preservando originais e pixels externos. Conteúdo/abas/ações/botões fora do escopo. Consulta à skill e status das frentes realizada; backup seletivo15arquivos e hashes dos fontes protegidos. Sem subagentes/publicação.
+
+
+## Fechamento P-TIPOGRAFIA-CABECALHOS-A-20261211
+
+Aplicada opção A escolhida pelo usuário em Catálogo/Ranking/Como jogar. Novo carved-lettering.js deriva do estudo aceito: fonte EB Garamond800, face clara/bisel/depth/grão/fraturas, strings dinâmicas. Fonte latina/cirílica subconjunto175.212bytes e chinesa Noto Serif SC800/noveglifos5.356bytes, ambas locais/incorporadas emCSS; OFL/proveniência/cobertura preservadas. screen-headers.js atualiza trêsh2 a partir das traduções existentes; canvas decorativo aria-hidden e textoHTML mantido. Fontes são aguardadas, desenho não repinta sem mudança, MutationObserver recupera após textContent das telas; falhas preservam texto/navegação. FontFaceSet/Observer ausentes no harness não bloqueiam testes/jogo.
+
+screen-header.css centraliza os três títulos no eixo50% real do Catálogo; escala90latim/cirílico e86chinês emcaixa836×100, correção de corte detectado com98. Botões/retorno/layoutconteúdo/dimensões preservados; Catálogo recebeu só título traduzido, abas/corpo/retorno originais. index importaCSS e doisJS. catalog.js e catalog.css só trocam caminhos de três fundos; verificador compara contra backup, ignorando somenteLF/CRLF. Novos*-textless.webp recortam arteimagegen integrada na região642/0/390×88; originais preservados e zero alteração fora dessa região nos três derivados. Fonte/prompt/hash em docs/interface/tipografia-cabecalhos-a-20261211.
+
+Passaram: tipografia-cabecalhos21títulos/seteidiomas, troca/reset/fallback/semloops/54hashes/18backups; FontTools cobertura50caracteres distinta e embutidos iguais aosTTF; ranking-idiomas21vistas; instrucoes-idiomas119visitas em memória com saída redirecionada; tipografia-telas75itens/15habilidades/24inimigos/filtros/páginas/teclado/retorno/sem mutação. Sete composições dos cabeçalhos com renderizador/fontes reais; PT/FR/DE/RU/ZH inspecionados. Novo teste inclui ausência de FontFaceSet; nenhuma imagem por palavra.
+
+Tentativa antiga catalogo-menu com todos os atlas falhou por memória nativaSkBitmap e saiu1, não conta como aprovada. Repetida só parte funcional existente sem decodificar atlas não relacionados; passou. Teste inicial deHTML apontou diferençaLF/CRLF do verificador, corrigido somente na comparação; mudanças reais são imports e caminho do fundo. Scripts/testes antigos de tipografia são históricos, não foram regravados para fingir mesma geometria.
+
+Navegador interno tentou file da cópia e retornou Local browser access is unavailable for this chat; nenhuma alternativa externa/controlePC. CSS nativo/FontFaceSet real/aceite da aplicação pendentes. Atualizados padrãoTIPOGRAFIA-TITULO/v1, contratos/índice/plano/matriz/pendências e estado vivo; referênciaA aprovada é diferente de aceite emcada destino. Manifesto931arquivos/167.338.432bytes(159,59MiB), fontes/fontesoriginais/mestras preservadas noGit. final-checks.json documenta versão exata/evidências.
+
+Backup seletivo18arquivos emcodex-backups/tipografia-cabecalhos-a-20261211 noGit privado. Reversão seletiva de imports/scripts/CSS/caminhos/registros desta tarefa após conferir dependências posteriores; nenhumreset. Reserva encerrada; sem subagentes, edições nas outras frentes, sync, commit oupush. Próximo: usuário avaliar visualmente a aplicação local.
+
+
+## Início P-CABECALHOS-ORNAMENTO-POSICAO-20261211
+
+Usuário confirmou proposta após capturas reais: Ranking sem sublinhado/diamante eComo jogar ainda colado ao topo com sobra abaixo. Ajustar só ornamento inferior e alinhamento vertical emscreen-header.css; reaproveitar divider.png já existente, sem nova geração. Fonte/materialA e seteidiomas/botões/conteúdo preservados. Backup8arquivos e hashes dosdemaisfontes da raiz noGit privado; validar folgas e composições proporcionais, sematestarnavegador indisponível.
+
+
+## Fechamento P-CABECALHOS-ORNAMENTO-POSICAO-20261211
+
+Escopo confirmado concluído localmente: umbloco adicional emscreen-header.css reutiliza divider.png para ornamento inferior nos títulosRanking/Como jogar. Grupos106/116unidades centrados na faixa real(centros5,58%/9,78% da altura). Como jogar desce cerca24px em1160px; Ranking canvas95% preserva desenho/material e resolve descendente deRangliste sobre o diamante. Retornos, conteúdo, dimensões eCatálogo preservados; nenhuma fonte/JS/arte alterada.
+
+Composições com renderizador/fontes existentes e escala final;14máscaras/seteidiomas sem sobreposição opaca efolgas antes da moldura em560/700/984/1160.56fontes de raiz preservados porhash; diffCSS contra backup limitado ao bloco novo. PT/DE/ZH inspecionados. Primeiro cálculo de máscaras usou1x contra2x efoicorrigido; depois detectou sobreposição real emalemão naescala100%, corrigida para95%. Não rodados testes de combate sem relação. ConferênciaCSS nativa permanece pendente pelo bloqueio interno jácomprovado; sem navegador externo/subagentes.
+
+Backup8arquivos emcodex-backups/cabecalhos-ornamento-posicao-20261211 noGit privado. Contrato/fontes/validação/render emdocs/interface/cabecalhos-ornamento-posicao-20261211. PadrãoCABECALHO/v3 atualizado, tipografiaA/v1 preservada. Manifesto931arquivos/167.339.418bytes; sem aumento de assets. Reversão seletiva do blocoCSS e registros após conferir alterações posteriores. Reserva encerrada, sem edição das outrasfrentes/sync/commit/push. Próximo: avaliação visual do usuário.
+
+
+## Início P-RANKING-CATALOGO-RESPIRO-20261211
+
+Usuário confirmou proposta: criar espaço acima/abaixo noRanking, baixar moldura superior e título, mantendo ficha inferior; Catálogo cabeçalho levemente abaixo; Como jogar intocado e aprovado visualmente pelo usuário. Skill/documentação e statusfrentes consultados. Backup12documentos/fontes e proteçãohash dos demaisfontes/fundos. Trabalhar só área superior doRanking e títuloCatálogo; eventuais ajustes da arte limitados ao cabeçalho autorizado. Sem subagentes/publicação.
+
+
+## Fechamento P-RANKING-CATALOGO-RESPIRO-20261211
+
+Escopo confirmado concluído naPrincipal: Ranking abre faixa superior com novo fundo-v3, títuloA emescala integral e centro10,31% daaltura/grupo116; deixa de reduzir95%. Em1160px, topo28,63px e folga inferior29,99px. Moldura superior próxima194 em941, ficha/divisória inferior preservadas; resumo28%, lista33,3%/26,1%, mesmo final59,4%. Avisos32,6% reservam listatop38%/21,4% quando visíveis. Catálogo só títuloCSStop8unidades(5,55px em1160), fontes/abas/artes/corpo preservados. Como jogar código/arte/estilos efetivos idênticos; capturaPT aceita pelo usuário.
+
+Artegerada comimagegen integrado, fonte/prompt preservados emdocs/interface/ranking-catalogo-respiro-20261211. Geração moveu borda a194 emvez de173pedido, layout usa posição real. Recorte inicial260px comdeslocamento20 deixouemenda na pedra efoidescartado; finalcompõe painel superior completo e junta na divisória579, zeropixels alterados abaixo. Originais preservados.60fontes/fundosprotegidos; CSS de tabela/ficha idêntico;5larguras com margens perceptíveis medidas.
+
+Passaram ranking-idiomas21vistas/seteidiomas; ranking-rolagem5.000/max24linhas emmemória com viewport251/126 e205/103 paraavisos, saídas novas sem sobrescrever histórico.14máscaras de títulos/seteidiomas sem sobreposição efolgas; Catálogo21vistas/seteidiomas abaixo sem alcançarabas.21mensagens medidas cabem numa linha, reservadasduas. ComposiçõesPT/DE/ZH inspecionadas. Compositor legadoCanvas de corpoDE temartefatos emalguns glifos iniciais já conhecidos: não éprovaCSS nem aprovação do corpo. Código/dados/bodyCSS deorigem preservados. Navegadorinterno continua indisponível conforme tentativa anterior, semcontorno/controlePC.
+
+Documentação/padrãoCABECALHO/v4 atualizados: ausência deoverflow não éfolga; V3Ranking rejeitada porencostaracima/abaixo. Manifesto931arquivos/168.409.546bytes(160,61MiB). Backup12arquivos emcodex-backups/ranking-catalogo-respiro-20261211 noGit privado; final-checks comhashes. Reversão seletivaCSS/caminhofundo/registros apósconferir alterações posteriores; nenhumreset. Reservaencerrada, semsubagentes/outrasfrentes/sync/commit/push. Próximo: usuárioavaliarvisualmente estaaplicação, semalegarrevisãoCSSnativa.
+
+
+## Início P-RANKING-REDISTRIBUICAO-20261211
+
+Usuário corrigiu a interpretação anterior: recuo inferior da moldura inteira; proibiu reduzir mais a área dos dados. Autorizou escolher melhor combinação, não24px fixos. Redistribuir espaço do cabeçalho para abaixo do painel por translação integral, dimensões preservadas. FonteA/Catálogo/Como jogar mantidos. Backup10arquivos ehashes protegidos. Arte nova somente para reconstruir fundo exposto; quadro original será reaproveitado sem escala. Sem subagentes/publicação.
+
+
+## Fechamento P-RANKING-REDISTRIBUICAO-20261211
+
+Escopo autorizado concluído: redistribuição do espaço externo, semdiminuir dados. Comparados deslocamentos16–40 na referência;27minimiza diferença dos3vãos em5larguras. Em1160px, painel sobe19,17px; acima título19,05, título/moldura20,41, abaixo quadro19,88. ranking.css acrescenta sóvariávelCSS proporcional e translateY emresumo/aviso/lista/ficha, além docaminho-v4; screen-header.css sobe sótítuloRanking pela metade. Removendo estes trechos, CSS fica idêntico ao backup. Catálogo/Como jogar/fontes/JS intactos.
+
+Fundo-v4: quadro-v3 original recortado pelocontornogeométrico e transladado27pixels, escala1;1.169.741pixels opacos comparados semdiferença. Pisoexpôsto gerado viaimagegen integrado efonte/prompt preservados; nenhumredesenho do painel.60fontes/fundos protegidos e10backups conferidos. Setecomposições comextração doraster de dados anterior semescala; PT/DE inspecionados. Compositor legadoDE temartefatos deglifos/moldura preexistentes, nãoaprovaCSSnativo.
+
+Testes anteriores nesta tarefa: ranking-rolagem5.000/max24 comviewport251/126(mesmaaltura), seleção/ordem/idioma/teclado; ranking-idiomas21vistas/seteidiomas. Retomada conferiu84tooltips/seteidiomas earestas, saída nestaentrega, semsobrescreverhistórico. Tooltips usamgetBoundingClientRect, queinclui translação. Fontes/regras nãoafetadas. Navegadorinterno indisponível conforme tentativa anterior; semalternativa externa. Visualnativo/aceitependentes.
+
+Atualizados contrato/docs/padrãoCABECALHO/v5: checageminclui margemdamoldurainteira, nãoapenas título. Pacote931arquivos/168.415.534bytes(160,61MiB). Backupcodex-backups/ranking-redistribuicao-20261211 noGitprivado. Reversão seletivaCSS/top/caminhofundo apósconferir dependências, nãousarreset. Reservaencerrada; semsubagentes/outrasfrentes/sync/commit/push. Próximo: usuárioavaliaraplicação local.
+
+
+## Início P-CATALOGO-IDIOMAS-20261211
+
+Escopo integral confirmado: textos de interface, nomes/detalhes de75itens/24inimigos/15habilidades/evoluções emseteidiomas, Voltar/abas separados da arte. Reaproveitar traduções já existentes porID; não alterar regras nemclassificação dos conteudos. Preservar estado/seleção/foco, visual e organização. Ranking/Como jogar protegidos. Backup12arquivos/hashesdemaisfontes emcodex-backups/catalogo-idiomas-20261211. Skills/documentação/frentes consultadas; sem subagentes/publicação.
+
+## Fechamento P-CATALOGO-IDIOMAS-20261211
+
+Tradução integral confirmada aplicada na Principal: sete idiomas, fontes próprias e reutilização porID dos nomes existentes; catalog-locales.js/catalog-typography.js, integração emcatalog.js/index.html e CSS restrito aoCatálogo. Voltar/abas emHTML sobre derivados sem letras. Imagens originais e bordas/cenário preservados; imagegen integrado + composição com máscaras, zero pixels alterados fora das faces. Ranking/Como jogar e demais fontes/regras protegidos por hash.
+
+Testes:798fichas,210controles/2.436medidas, zero ausências e overflow nas regiões medidas; números comparados comPT, estado/foco/nível80 preservados, RNG bloqueado. Regressão75/15/24 de filtros/páginas/valores/teclado/Esc/retorno aprovada sem atlas alheios. Fontes672caracteres semfaltas, CSS embutido idêntico aoTTF; primeira coleta corrigiu pontuação chinesa ausente e filtro russo longo. Composições7cabeçalhos/105painéis de texto; cabeçalhos eDE/ZH inspecionados. Rascunhos preservados e identificados no recibo, não contam como falhas atuais.
+
+Navegador interno indisponível nesta tarefa: Local browser access is unavailable for this chat; sem alternativa externa/controle doPC. CSS nativo/aceite e revisão linguística por falantes não certificados. FontFaceSet ausente no harness usa fallback já existente. Contrato/testes/fontes/arte/reversão emdocs/catalogo/idiomas-20261211/README.md; backup13arquivos/protegidos noGitprivado/codex-backups/catalogo-idiomas-20261211. Reverter somente esta entrega após verificar dependências, semresetglobal. Docs donas/índice/plano/padrões/estado atualizados. Reserva encerrada, sem subagentes/sync/commit/push; próximo: avaliação visual da cópia local.
+
+## Início P-CATALOGO-FILTROS-LINHA-20261211
+
+Aprovado pelo usuário: filtros sempre emuma linha emseteidiomas, nomes íntegros, mesmas placas/posições. CapturasEN/PT/RU invalidam o encaixe anterior: fit aceitava duaslinhas e largura fixa ignorava parte do padding. Backup11arquivos e hashes de fontes/artes antes da mudança. Ajustar apenas CSS/fitterdosfiltros, teste dirigido e documentação. Navegador interno indisponível na tentativa anterior; sem alternativas externas.
+
+## Fechamento P-CATALOGO-FILTROS-LINHA-20261211
+
+Aplicado apenas aos filtros de itens/habilidades: CSS nowrap/overflow-wrapnormal/word-breaknormal/semhífen; fitter específico mede linha completa e largura real descontandopadding/bordas, fallback idêntico para paineloculto pela distribuiçãoflex. Nenhuma tradução abreviada/cortada, placa/posição/arte alterada. As capturasPT/EN/RU invalidaram a aprovação anterior das medidas dosfiltros: o testeaceitava2linhas. Teste agora exige uma e usa conteúdo útil real.
+
+Executados catalogo-filtros-linha (77rótulos/231medidas/3larguras, íntegros, menorfonte17), regressão798fichas/zeroausências/valores/estado/foco/RNG e catalogo-idiomas-layout com2.436blocos/210controles. Saídas separadas, semregravarhistórico; composição7idiomas inspecionada.427fontes/artes protegidas/11backups íntegros. Sintaxe/pacote936arquivos/171.481.050bytes. Recibo emdocs/catalogo/filtros-linha-20261211/README.md, reversãoseletiva noGitprivado/codex-backups/catalogo-filtros-linha-20261211. Navegadorinterno indisponível na tentativa imediatamenteanterior; CSSnativo/aceitependentes, semalternativaexterna. Reservaencerrada, semsubagentes/outrasfrentes/sync/commit/push. Próximo: usuárioavaliar cópialocal.
+
+## Início P-PUBLICACAO-20261211
+
+Pedido explícito decommit/push; inclui conferência/importação dasFrentes2/3 conforme acordo. Principalmasterb91ced1 com mudanças locais, origin/masterb91ced1 conferido via ls-remote. Frentesreaisdc50/329d permanecem6ecff3dcom trabalho localde04/12, snapshots jáintegradosnaPrincipal conforme docs/frentes. Auditar arquivos, não presumir pendências pelas datas. Backup documental seletivo noGitprivado/publicacao-20261211. Sem subagentes/navegador externo/controlePC.
+
+## Revisão concluída P-PUBLICACAO-20261211
+
+Candidata completa pronta:16testes pertinentes passaram, 279scripts comsintaxe aprovada, pacote936arquivos/171.481.050bytes. Conferência dasFrentes2/3 contra6ecff3d,Principal eobjetos dahistória: status04/12coincidemcom snapshotsintegrados; semnova entrega funcional.332variantes únicas preservadas,90.481.293bytes inativos, semsubstituir caminhos ativos. Origens [{'front': 'frente2', 'files': 1049, 'allHashesUnchanged': True}, {'front': 'frente3', 'files': 1724, 'allHashesUnchanged': True}] preservadas porhash. Nenhumconflito deintenção novo. Skilljáaprovada copiada integralmente em.agents/skills paraoutroPC. Recibo/docs/guia atualizados; próximas mudanças da criação ainda pendentes. Logs novos emdocs/publicacoes/20261211, semregravar evidências antigas; Canvas/DOM e IndexedDBsimulado, semCSSnativo/playtest/Pages confirmado. Candidata pronta paracommit/push autorizado, semlimpeza/forcepush/sincronização reversa.

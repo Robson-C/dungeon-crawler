@@ -1,16 +1,20 @@
 # Próximos sistemas e melhorias — decisões de 07/12/2026
 
-**Estado:** planejamento aceito pelo usuário; nenhuma implementação autorizada nesta tarefa documental. Principal mantém esta fonte canônica. Distribuição de execução às frentes depende de atribuição explícita. [Estado real](../referencia/ESTADO_DOS_SISTEMAS.md) · [Pendências](../referencia/PENDENCIAS.md) · [Plano central](../../PLANEJAMENTO_COMPARTILHADO.md).
+**Estado:** planejamento aceito pelo usuário; atualização de10/12 registra tela/fila do herói implementadas na Principal local por autorização própria. Demais itens continuam planejados. Principal mantém esta fonte canônica. Distribuição de execução às frentes depende de atribuição explícita. [Estado real](../referencia/ESTADO_DOS_SISTEMAS.md) · [Pendências](../referencia/PENDENCIAS.md) · [Plano central](../../PLANEJAMENTO_COMPARTILHADO.md).
 
 ## 1. Ranking, recordes e fim de partida
 
-O usuário já pretendia um sistema de ranking e concordou com a proposta de recordes/histórico. Planejar maior andar e pontuação geral, recordes por raça/classe, últimas partidas com atributos/equipamentos/habilidades finais, resultado comparado ao recorde e opções de repetir combinação ou sortear outra. Persistir resultados sem acrescentar poder permanente e sem restaurar personagem morto.
+**Ativo na Principal local em10/12/2026:** painel tabela ampliado, retratos rosto/busto,15amostras padrão misturadas aos reais,11stats e ficha completa; cinco linhas/página; cabeçalhos Pontos/Andar/Data alternam as duas direções. IndexedDB até5.000snapshots, protegendo campeões globais e por combinação e preenchendo vagas com recentes. Sete idiomas/textos separados da arte. [Regras canônicas](../ranking/README.md) · [Testes/evidências](../ranking/indexeddb-5000-20261210/README.md). Pontuação100/10×andar/1, sem punição por tempo; modo teste excluído; perfil de títulos preservado.
 
-**Atual:** `titles.js/createTitleProgress` persiste títulos, título selecionado e campos reservados de desbloqueios; `game.js/finishRun` calcula resultado e recompensa. Não há ranking ou histórico persistente de runs nessa estrutura.
+**Decisões posteriores substituem o protótipo:** sem migração de histórico experimental; novo banco em vez de localStorage; tabela única em vez de abas/listas50/50/30; botões Exportar/Importar removidos, APIs internas mantidas. Até5.000inclui campeões, sem duplicação. Não há download de imagens junto aos snapshots.
 
-**Decisões ainda necessárias:** ranking pessoal/local ou online entre jogadores; critério principal (andar/pontos), desempates, quantidade de registros e compatibilidade de versões/seeds. Não inferir autorização de servidor, conta, publicação de dados ou antitrapaça. A proposta de recorde local pode ser a primeira etapa; ranking público é um fluxo próprio se escolhido. Integrar migração de perfil, falha de armazenamento e exportação/importação somente quando definidos. Salvar uma vez por encerramento, sem duplicar resultado em callbacks repetidos.
+**Antes da versão definitiva:** desativar rankingDevelopmentSamples.enabled e executar limpeza seletiva do lote ranking-dev-20261210-v1 nos perfis existentes; API/marcador prontos, chamada automática ainda não ativada. [Contrato atual](../ranking/amostra-testes-20261210/README.md).
+
+**Ainda futuro:** ranking público/servidor/antitrapaça, temporadas/separação por balanceamento, favoritos, repetir combinação/seed e retomada de personagem. Usuário citou consulta para repetir outro dia como motivação; atalho não foi implementado nesta etapa. Sem sync às frentes/publicação.
 
 ## 2. Carregamento automático e preparação offline
+
+**Execução em 10/12/2026:** tela, prioridade por combinação e fila serial após 30s implementadas na Principal local. Cache gerenciado de sprites e arquivo local validados em testes isolados. [Regras, parâmetros e limites](../desempenho/carregamento-20261210/README.md). Offline integral do site (código/interface/fontes/cache completo) permanece futuro. Texto de “Atual” abaixo registra a fotografia de 07/12; o contrato originalmente proposto permanece referência do restante do plano.
 
 ### Fluxo aceito
 
@@ -21,7 +25,7 @@ O usuário já pretendia um sistema de ranking e concordou com a proposta de rec
 5. Depois de iniciar essa partida, repetir a espera de 30 segundos e retomar o que falta. Continuar até completar o conjunto offline.
 6. Reaproveitar arquivos concluídos e válidos entre partidas e sessões; uma combinação já pronta não deve exigir novo download.
 
-**Atual:** a resolução50% já está aplicada localmente, mas `createGameplayArt()` ainda instancia todas as combinações; `characterResolution.setSource` carrega atlas e estáticos. Não existem fila priorizada, tela intermediária ou armazenamento offline completo. O pacote local completo já reúne os arquivos sem depender de atlas originais; isso é diferente de garantir cache do site.
+**Atual em10/12:** `createGameplayArt()` instancia os renderers com imagens estáticas, sem baixar os200atlas antes da escolha. Tela, prioridade e fila30s/cache de sprites estão implementados localmente; offline integral do site continua pendente. O pacote local completo continua independente da rede.
 
 ### Contrato técnico proposto, ainda a implementar
 

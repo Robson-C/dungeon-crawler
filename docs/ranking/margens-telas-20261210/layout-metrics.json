@@ -1,0 +1,2165 @@
+{
+  "passed": true,
+  "nativeBrowser": false,
+  "limitation": "CSS source and real-font measurements, not native computed layout or scrollbar rendering; panel guides approximate.",
+  "geometry": {
+    "leftInset": 24.120000000000005,
+    "leftEnd": 463.144,
+    "tabEnd": 1518.176,
+    "rightEnd": 1518.176,
+    "rightBottom": 799.8500000000001
+  },
+  "sharedFrame": {
+    "border": "1px solid #75634a",
+    "box-shadow": "0 18px 60px #0007"
+  },
+  "viewports": [
+    {
+      "viewport": [
+        1920,
+        960
+      ],
+      "allScreensWidth": 1160
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "allScreensWidth": 997.5
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "allScreensWidth": 962.56
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "allScreensWidth": 366.59999999999997
+    },
+    {
+      "viewport": [
+        320,
+        540
+      ],
+      "allScreensWidth": 313.6
+    }
+  ],
+  "controlChecks": 294,
+  "compactScoreChecks": [
+    {
+      "locale": "pt-BR",
+      "exampleDigits": 9,
+      "scoreWidth": 310.10999450683596,
+      "available": 441.4829268292683,
+      "freeAtRight": 131.37293232243235
+    },
+    {
+      "locale": "en",
+      "exampleDigits": 9,
+      "scoreWidth": 255.89999542236328,
+      "available": 441.4829268292683,
+      "freeAtRight": 185.58293140690503
+    },
+    {
+      "locale": "es",
+      "exampleDigits": 9,
+      "scoreWidth": 320.15000305175784,
+      "available": 441.4829268292683,
+      "freeAtRight": 121.33292377751047
+    },
+    {
+      "locale": "ru",
+      "exampleDigits": 9,
+      "scoreWidth": 292.1599975585938,
+      "available": 441.4829268292683,
+      "freeAtRight": 149.32292927067454
+    },
+    {
+      "locale": "zh-CN",
+      "exampleDigits": 9,
+      "scoreWidth": 249.24999389648437,
+      "available": 441.4829268292683,
+      "freeAtRight": 192.23293293278394
+    },
+    {
+      "locale": "de",
+      "exampleDigits": 9,
+      "scoreWidth": 309.7199951171875,
+      "available": 441.4829268292683,
+      "freeAtRight": 131.76293171208079
+    },
+    {
+      "locale": "fr",
+      "exampleDigits": 9,
+      "scoreWidth": 304.1999908447266,
+      "available": 441.4829268292683,
+      "freeAtRight": 137.28293598454172
+    }
+  ],
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "title",
+      "measured": 73.83999633789062,
+      "available": 134.4
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "back",
+      "measured": 32.380001068115234,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "score",
+      "measured": 22.479999542236328,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "depth",
+      "measured": 28.780000686645508,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "history",
+      "measured": 19.75,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "export",
+      "measured": 14.899999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "key": "import",
+      "measured": 15.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "title",
+      "measured": 86.61000061035156,
+      "available": 157.5
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "back",
+      "measured": 38.02000045776367,
+      "available": 67.5
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "score",
+      "measured": 26.389999389648438,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "depth",
+      "measured": 33.790000915527344,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "history",
+      "measured": 23.190000534057617,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "export",
+      "measured": 17.469999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "key": "import",
+      "measured": 17.760000228881836,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "title",
+      "measured": 138.6199951171875,
+      "available": 252
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "back",
+      "measured": 60.900001525878906,
+      "available": 108
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "score",
+      "measured": 42.27000045776367,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "depth",
+      "measured": 54.130001068115234,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "history",
+      "measured": 37.150001525878906,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "export",
+      "measured": 28,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "pt-BR",
+      "width": 600,
+      "key": "import",
+      "measured": 28.469999313354492,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "title",
+      "measured": 207.9199981689453,
+      "available": 378
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "back",
+      "measured": 91.30000305175781,
+      "available": 162
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "score",
+      "measured": 63.369998931884766,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "depth",
+      "measured": 81.13999938964844,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "history",
+      "measured": 55.689998626708984,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "export",
+      "measured": 42,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "pt-BR",
+      "width": 900,
+      "key": "import",
+      "measured": 42.70000076293945,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "title",
+      "measured": 267.94000244140625,
+      "available": 487.2
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "back",
+      "measured": 117.72000122070312,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "score",
+      "measured": 81.70999908447266,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "depth",
+      "measured": 104.62000274658203,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "history",
+      "measured": 71.80000305175781,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "export",
+      "measured": 54.13999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "key": "import",
+      "measured": 55.04999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "title",
+      "measured": 386.3599853515625,
+      "available": 702.24
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "back",
+      "measured": 169.77999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "score",
+      "measured": 117.83999633789062,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "depth",
+      "measured": 150.88999938964844,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "history",
+      "measured": 103.55999755859375,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "export",
+      "measured": 78.08999633789062,
+      "available": 151.576
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "key": "import",
+      "measured": 79.4000015258789,
+      "available": 151.576
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "title",
+      "measured": 77.9000015258789,
+      "available": 134.4
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "back",
+      "measured": 29.049999237060547,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "score",
+      "measured": 12.119999885559082,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "depth",
+      "measured": 13.140000343322754,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "history",
+      "measured": 15.869999885559082,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "export",
+      "measured": 11.460000038146973,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "key": "import",
+      "measured": 11.710000038146973,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "title",
+      "measured": 91.37000274658203,
+      "available": 157.5
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "back",
+      "measured": 34.099998474121094,
+      "available": 67.5
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "score",
+      "measured": 14.229999542236328,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "depth",
+      "measured": 15.430000305175781,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "history",
+      "measured": 18.6299991607666,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "export",
+      "measured": 13.430000305175781,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "key": "import",
+      "measured": 13.729999542236328,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "title",
+      "measured": 146.25,
+      "available": 252
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "back",
+      "measured": 54.630001068115234,
+      "available": 108
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "score",
+      "measured": 22.790000915527344,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "depth",
+      "measured": 24.709999084472656,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "history",
+      "measured": 29.850000381469727,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "export",
+      "measured": 21.530000686645508,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "en",
+      "width": 600,
+      "key": "import",
+      "measured": 22,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "title",
+      "measured": 219.3699951171875,
+      "available": 378
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "back",
+      "measured": 81.88999938964844,
+      "available": 162
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "score",
+      "measured": 34.15999984741211,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "depth",
+      "measured": 37.040000915527344,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "history",
+      "measured": 44.75,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "export",
+      "measured": 32.29999923706055,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "en",
+      "width": 900,
+      "key": "import",
+      "measured": 33.0099983215332,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "title",
+      "measured": 282.69000244140625,
+      "available": 487.2
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "back",
+      "measured": 105.58999633789062,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "score",
+      "measured": 44.04999923706055,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "depth",
+      "measured": 47.7599983215332,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "history",
+      "measured": 57.689998626708984,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "export",
+      "measured": 41.63999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "key": "import",
+      "measured": 42.54999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "title",
+      "measured": 407.6300048828125,
+      "available": 702.24
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "back",
+      "measured": 152.27999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "score",
+      "measured": 63.529998779296875,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "depth",
+      "measured": 68.87999725341797,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "history",
+      "measured": 83.20999908447266,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "export",
+      "measured": 60.060001373291016,
+      "available": 151.576
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "key": "import",
+      "measured": 61.369998931884766,
+      "available": 151.576
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "title",
+      "measured": 89.83000183105469,
+      "available": 134.4
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "back",
+      "measured": 31.56999969482422,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "score",
+      "measured": 24.290000915527344,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "depth",
+      "measured": 26.299999237060547,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "history",
+      "measured": 18.270000457763672,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "export",
+      "measured": 14.899999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "es",
+      "width": 320,
+      "key": "import",
+      "measured": 15.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "title",
+      "measured": 105.37000274658203,
+      "available": 157.5
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "back",
+      "measured": 37.06999969482422,
+      "available": 67.5
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "score",
+      "measured": 28.520000457763672,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "depth",
+      "measured": 30.8799991607666,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "history",
+      "measured": 21.450000762939453,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "export",
+      "measured": 17.469999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "key": "import",
+      "measured": 17.760000228881836,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "title",
+      "measured": 168.64999389648438,
+      "available": 252
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "back",
+      "measured": 59.369998931884766,
+      "available": 108
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "score",
+      "measured": 45.68000030517578,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "depth",
+      "measured": 49.459999084472656,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "history",
+      "measured": 34.36000061035156,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "export",
+      "measured": 28,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "es",
+      "width": 600,
+      "key": "import",
+      "measured": 28.469999313354492,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "title",
+      "measured": 252.97999572753906,
+      "available": 378
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "back",
+      "measured": 89,
+      "available": 162
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "score",
+      "measured": 68.4800033569336,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "depth",
+      "measured": 74.1500015258789,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "history",
+      "measured": 51.5099983215332,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "export",
+      "measured": 42,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "es",
+      "width": 900,
+      "key": "import",
+      "measured": 42.70000076293945,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "title",
+      "measured": 326,
+      "available": 487.2
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "back",
+      "measured": 114.75,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "score",
+      "measured": 88.30000305175781,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "depth",
+      "measured": 95.5999984741211,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "history",
+      "measured": 66.41000366210938,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "export",
+      "measured": 54.13999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "key": "import",
+      "measured": 55.04999923706055,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "title",
+      "measured": 470.0799865722656,
+      "available": 702.24
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "back",
+      "measured": 165.5,
+      "available": 300.96
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "score",
+      "measured": 127.33999633789062,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "depth",
+      "measured": 137.8800048828125,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "history",
+      "measured": 95.77999877929688,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "export",
+      "measured": 78.08999633789062,
+      "available": 151.576
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "key": "import",
+      "measured": 79.4000015258789,
+      "available": 151.576
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "title",
+      "measured": 81.79000091552734,
+      "available": 134.4
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "back",
+      "measured": 35.15999984741211,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "score",
+      "measured": 11.520000457763672,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "depth",
+      "measured": 18.18000030517578,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "history",
+      "measured": 18.989999771118164,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "export",
+      "measured": 14.680000305175781,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "key": "import",
+      "measured": 13.850000381469727,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "title",
+      "measured": 95.93000030517578,
+      "available": 157.5
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "back",
+      "measured": 41.279998779296875,
+      "available": 67.5
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "score",
+      "measured": 13.520000457763672,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "depth",
+      "measured": 21.34000015258789,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "history",
+      "measured": 22.290000915527344,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "export",
+      "measured": 17.219999313354492,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "key": "import",
+      "measured": 16.239999771118164,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "title",
+      "measured": 153.5399932861328,
+      "available": 252
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "back",
+      "measured": 66.12000274658203,
+      "available": 108
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "score",
+      "measured": 21.65999984741211,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "depth",
+      "measured": 34.189998626708984,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "history",
+      "measured": 35.709999084472656,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "export",
+      "measured": 27.600000381469727,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "ru",
+      "width": 600,
+      "key": "import",
+      "measured": 26.020000457763672,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "title",
+      "measured": 230.30999755859375,
+      "available": 378
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "back",
+      "measured": 99.12000274658203,
+      "available": 162
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "score",
+      "measured": 32.470001220703125,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "depth",
+      "measured": 51.25,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "history",
+      "measured": 53.540000915527344,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "export",
+      "measured": 41.400001525878906,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "ru",
+      "width": 900,
+      "key": "import",
+      "measured": 39.040000915527344,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "title",
+      "measured": 296.7900085449219,
+      "available": 487.2
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "back",
+      "measured": 127.80000305175781,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "score",
+      "measured": 41.869998931884766,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "depth",
+      "measured": 66.08000183105469,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "history",
+      "measured": 69.02999877929688,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "export",
+      "measured": 53.36000061035156,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "key": "import",
+      "measured": 50.31999969482422,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "title",
+      "measured": 427.9599914550781,
+      "available": 702.24
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "back",
+      "measured": 184.32000732421875,
+      "available": 300.96
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "score",
+      "measured": 60.380001068115234,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "depth",
+      "measured": 95.30000305175781,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "history",
+      "measured": 99.55000305175781,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "export",
+      "measured": 76.97000122070312,
+      "available": 151.576
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "key": "import",
+      "measured": 72.58000183105469,
+      "available": 151.576
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "title",
+      "measured": 39.75,
+      "available": 134.4
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "back",
+      "measured": 22.889999389648438,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "score",
+      "measured": 9.15999984741211,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "depth",
+      "measured": 9.15999984741211,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "history",
+      "measured": 9.15999984741211,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "export",
+      "measured": 7.25,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "zh-CN",
+      "width": 320,
+      "key": "import",
+      "measured": 7.25,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "title",
+      "measured": 46.630001068115234,
+      "available": 157.5
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "back",
+      "measured": 26.8700008392334,
+      "available": 67.5
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "score",
+      "measured": 10.75,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "depth",
+      "measured": 10.75,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "history",
+      "measured": 10.75,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "export",
+      "measured": 8.5,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "key": "import",
+      "measured": 8.5,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "title",
+      "measured": 74.62999725341797,
+      "available": 252
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "back",
+      "measured": 43.04999923706055,
+      "available": 108
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "score",
+      "measured": 17.219999313354492,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "depth",
+      "measured": 17.219999313354492,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "history",
+      "measured": 17.219999313354492,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "export",
+      "measured": 13.630000114440918,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "zh-CN",
+      "width": 600,
+      "key": "import",
+      "measured": 13.630000114440918,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "title",
+      "measured": 111.94000244140625,
+      "available": 378
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "back",
+      "measured": 64.52999877929688,
+      "available": 162
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "score",
+      "measured": 25.809999465942383,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "depth",
+      "measured": 25.809999465942383,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "history",
+      "measured": 25.809999465942383,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "export",
+      "measured": 20.440000534057617,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "zh-CN",
+      "width": 900,
+      "key": "import",
+      "measured": 20.440000534057617,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "title",
+      "measured": 144.25,
+      "available": 487.2
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "back",
+      "measured": 83.19999694824219,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "score",
+      "measured": 33.279998779296875,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "depth",
+      "measured": 33.279998779296875,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "history",
+      "measured": 33.279998779296875,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "export",
+      "measured": 26.34000015258789,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "key": "import",
+      "measured": 26.34000015258789,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "title",
+      "measured": 208,
+      "available": 702.24
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "back",
+      "measured": 120,
+      "available": 300.96
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "score",
+      "measured": 48,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "depth",
+      "measured": 48,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "history",
+      "measured": 48,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "export",
+      "measured": 38,
+      "available": 151.576
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "key": "import",
+      "measured": 38,
+      "available": 151.576
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "title",
+      "measured": 94.98999786376953,
+      "available": 134.4
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "back",
+      "measured": 38.869998931884766,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "score",
+      "measured": 15,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "depth",
+      "measured": 10.699999809265137,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "history",
+      "measured": 15.119999885559082,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "export",
+      "measured": 20.149999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "key": "import",
+      "measured": 20.399999618530273,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "title",
+      "measured": 111.41999816894531,
+      "available": 157.5
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "back",
+      "measured": 45.63999938964844,
+      "available": 67.5
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "score",
+      "measured": 17.610000610351562,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "depth",
+      "measured": 12.569999694824219,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "history",
+      "measured": 17.75,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "export",
+      "measured": 23.6299991607666,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "key": "import",
+      "measured": 23.920000076293945,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "title",
+      "measured": 178.33999633789062,
+      "available": 252
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "back",
+      "measured": 73.0999984741211,
+      "available": 108
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "score",
+      "measured": 28.200000762939453,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "depth",
+      "measured": 20.1299991607666,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "history",
+      "measured": 28.43000030517578,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "export",
+      "measured": 37.869998931884766,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "de",
+      "width": 600,
+      "key": "import",
+      "measured": 38.34000015258789,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "title",
+      "measured": 267.5,
+      "available": 378
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "back",
+      "measured": 109.58999633789062,
+      "available": 162
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "score",
+      "measured": 42.279998779296875,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "depth",
+      "measured": 30.170000076293945,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "history",
+      "measured": 42.619998931884766,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "export",
+      "measured": 56.810001373291016,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "de",
+      "width": 900,
+      "key": "import",
+      "measured": 57.5099983215332,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "title",
+      "measured": 344.7200012207031,
+      "available": 487.2
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "back",
+      "measured": 141.3000030517578,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "score",
+      "measured": 54.5099983215332,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "depth",
+      "measured": 38.90999984741211,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "history",
+      "measured": 54.95000076293945,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "export",
+      "measured": 73.22000122070312,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "key": "import",
+      "measured": 74.12999725341797,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "title",
+      "measured": 497.07000732421875,
+      "available": 702.24
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "back",
+      "measured": 203.77999877929688,
+      "available": 300.96
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "score",
+      "measured": 78.62000274658203,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "depth",
+      "measured": 56.11000061035156,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "history",
+      "measured": 79.25,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "export",
+      "measured": 105.62000274658203,
+      "available": 151.576
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "key": "import",
+      "measured": 106.93000030517578,
+      "available": 151.576
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "title",
+      "measured": 102.2300033569336,
+      "available": 134.4
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "back",
+      "measured": 34.02000045776367,
+      "available": 57.599999999999994
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "score",
+      "measured": 12.119999885559082,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "depth",
+      "measured": 24.299999237060547,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "history",
+      "measured": 22.520000457763672,
+      "available": 51.103030303030295
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "export",
+      "measured": 14.989999771118164,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "key": "import",
+      "measured": 15.239999771118164,
+      "available": 29.009760765550237
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "title",
+      "measured": 119.91000366210938,
+      "available": 157.5
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "back",
+      "measured": 39.939998626708984,
+      "available": 67.5
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "score",
+      "measured": 14.229999542236328,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "depth",
+      "measured": 28.520000457763672,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "history",
+      "measured": 26.43000030517578,
+      "available": 59.886363636363626
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "export",
+      "measured": 17.579999923706055,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "key": "import",
+      "measured": 17.8700008392334,
+      "available": 33.99581339712918
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "title",
+      "measured": 191.9199981689453,
+      "available": 252
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "back",
+      "measured": 63.97999954223633,
+      "available": 108
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "score",
+      "measured": 22.790000915527344,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "depth",
+      "measured": 45.689998626708984,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "history",
+      "measured": 42.34000015258789,
+      "available": 95.8181818181818
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "export",
+      "measured": 28.18000030517578,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "fr",
+      "width": 600,
+      "key": "import",
+      "measured": 28.649999618530273,
+      "available": 54.39330143540669
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "title",
+      "measured": 287.8800048828125,
+      "available": 378
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "back",
+      "measured": 95.91000366210938,
+      "available": 162
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "score",
+      "measured": 34.15999984741211,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "depth",
+      "measured": 68.48999786376953,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "history",
+      "measured": 63.470001220703125,
+      "available": 143.7272727272727
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "export",
+      "measured": 42.27000045776367,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "fr",
+      "width": 900,
+      "key": "import",
+      "measured": 42.970001220703125,
+      "available": 81.58995215311003
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "title",
+      "measured": 370.9700012207031,
+      "available": 487.2
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "back",
+      "measured": 123.66000366210938,
+      "available": 208.79999999999998
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "score",
+      "measured": 44.04999923706055,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "depth",
+      "measured": 88.30999755859375,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "history",
+      "measured": 81.83999633789062,
+      "available": 185.24848484848482
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "export",
+      "measured": 54.47999954223633,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "key": "import",
+      "measured": 55.38999938964844,
+      "available": 105.1603827751196
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "title",
+      "measured": 534.9199829101562,
+      "available": 702.24
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "back",
+      "measured": 178.33999633789062,
+      "available": 300.96
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "score",
+      "measured": 63.529998779296875,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "depth",
+      "measured": 127.37000274658203,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "history",
+      "measured": 118.02999877929688,
+      "available": 267.01333333333326
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "export",
+      "measured": 78.58000183105469,
+      "available": 151.576
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "key": "import",
+      "measured": 79.9000015258789,
+      "available": 151.576
+    }
+  ]
+}

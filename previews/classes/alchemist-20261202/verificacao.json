@@ -1,0 +1,95 @@
+{
+  "result": "passed",
+  "actualCrop": {
+    "size": [
+      160,
+      144
+    ],
+    "rgbaExact": true
+  },
+  "generatedSources": [
+    {
+      "file": "alquimista-proposta-a.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1130197,
+      "solidPixels": 423272,
+      "sha256": "a2bac229add01cbe738ea857ac9a337a9154fc15b4bc79b3ee2a9b491a451cfd",
+      "identicalToGenerated": true
+    },
+    {
+      "file": "alquimista-proposta-b.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1146796,
+      "solidPixels": 405601,
+      "sha256": "bed817fefb0b8cce91b5d2931cee89e7d356bfb99ace3e9d4e006753afcb1fff",
+      "identicalToGenerated": true
+    },
+    {
+      "file": "alquimista-proposta-c.png",
+      "width": 1199,
+      "height": 1312,
+      "clearPixels": 1123326,
+      "solidPixels": 432394,
+      "sha256": "c4cc0d5828e72fe6a393849668c9c6ae2b4584a9eaa7a2dc95dadb888c5300f4",
+      "identicalToGenerated": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "sha256": "6ac820f8cbaec3350ca4056f5fa6ddb50a58474cddfac64b6980cf910358ec70"
+    },
+    {
+      "file": "gameplay-art.js",
+      "sha256": "4ee2b4730580f035dac1ba96dbee42e95ffa0463d5ebc6eb6d38a736b29e3efe"
+    },
+    {
+      "file": "style.css",
+      "sha256": "3a16f3b533d969f55b75912bcd242e4e810d7b697fd63b482b6a1bc2de2624df"
+    },
+    {
+      "file": "assets/characters/human-alchemist.webp",
+      "sha256": "f843700a77034ad31254594b7b89b7a8702b1032cfc0f9b9f3f25c62bc0cf388"
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "sha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca"
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "sha256": "ece0173ced9b95ac5da3be488aaa2463c2a52675f2aa6708b017545e27cf02d8"
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "sha256": "69e67d3d47610f1961cc3c831cf370140bc109f115d01d3ffd86ad3f22bfac85"
+    },
+    {
+      "file": "assets/characters/elementalist-split/elementalist.webp",
+      "sha256": "55c5bed7ea28b7431c824f9a43f2b1ae3dac22d2acacbc3c92de5c2f54889303"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/adventurer.webp",
+      "sha256": "62e474c5ec1c6e33e395e0c36f0e00b97909171a8b6ffcb8a044ea679dd63c4e"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/guardian.webp",
+      "sha256": "29e04cd719e81023833d6e372eb7eb4588d08c1d02d50760e4a1292d6e334790"
+    }
+  ],
+  "comparison": {
+    "size": [
+      1600,
+      830
+    ],
+    "visuallyInspected": true,
+    "displayHeights": [
+      380,
+      112
+    ]
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "limitation": "Comparação estática de imagens; não é captura de navegador nem teste de animação."
+}

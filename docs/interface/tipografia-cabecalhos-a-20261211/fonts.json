@@ -1,0 +1,30 @@
+{
+  "fonts": {
+    "CarvedTitleLatin": {
+      "file": "assets/fonts/header-eb-garamond.ttf",
+      "bytes": 175212,
+      "sha256": "7a12810bc65e638b7862cd796a3c83ea45d44c64011b9f9dccabebe9af992b2f",
+      "weight": 800,
+      "testedCharacters": 41,
+      "missing": [],
+      "source": "https://github.com/google/fonts/tree/main/ofl/ebgaramond"
+    },
+    "CarvedTitleSC": {
+      "file": "assets/fonts/header-noto-serif-sc.ttf",
+      "bytes": 5356,
+      "sha256": "e397ccfd6049eae8043ef76a5b252e98675df651f538adbde2161c7dfcd54f43",
+      "weight": 800,
+      "testedCharacters": 9,
+      "missing": [],
+      "source": "https://github.com/google/fonts/tree/main/ofl/notoserifsc"
+    }
+  },
+  "embeddedBytesMatch": true,
+  "selfHosted": true,
+  "runtimeExternalRequests": false,
+  "scRequest": "noto-request.css",
+  "licenses": [
+    "assets/fonts/OFL-EBGaramond.txt",
+    "assets/fonts/OFL-NotoSerifSC.txt"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "result": "passed",
+  "tool": "image_gen built-in; deterministic cropping/scaling/composition only in Canvas",
+  "variants": [
+    {
+      "id": "A",
+      "file": "goblin-a-compacto.png",
+      "sha256": "2a4b4af599c4a54d001cf214a9f7414b65d764dcb116ab320e4f73b190c6a307",
+      "width": 1206,
+      "height": 1304,
+      "bounds": {
+        "left": 229,
+        "top": 62,
+        "width": 676,
+        "height": 1175
+      },
+      "transparentPixels": 1074711,
+      "solidPixels": 477558,
+      "exactOriginalCopy": true,
+      "stageHeight": 185,
+      "stageAnchor": [
+        813,
+        310
+      ]
+    },
+    {
+      "id": "B",
+      "file": "goblin-b-esguio.png",
+      "sha256": "3ca5d76e27f297f45dda78d23b93ee4db9b3bf91914c3c27f0614db9feba136d",
+      "width": 1086,
+      "height": 1448,
+      "bounds": {
+        "left": 172,
+        "top": 90,
+        "width": 639,
+        "height": 1296
+      },
+      "transparentPixels": 1054557,
+      "solidPixels": 496355,
+      "exactOriginalCopy": true,
+      "stageHeight": 185,
+      "stageAnchor": [
+        813,
+        310
+      ]
+    },
+    {
+      "id": "C",
+      "file": "goblin-c-anguloso.png",
+      "sha256": "709e1439306eab4f2b527f10329e9ab6179299aaa681192327439a79f4e3d940",
+      "width": 1179,
+      "height": 1334,
+      "bounds": {
+        "left": 228,
+        "top": 88,
+        "width": 660,
+        "height": 1192
+      },
+      "transparentPixels": 1071417,
+      "solidPixels": 481087,
+      "exactOriginalCopy": true,
+      "stageHeight": 185,
+      "stageAnchor": [
+        813,
+        310
+      ]
+    }
+  ],
+  "board": [
+    1440,
+    980
+  ],
+  "stage": {
+    "background": "assets/chaos-crawl-creation-floor.png",
+    "backgroundSha256": "a8ef0d0431c5198a990b36c6bdea25dccae25ceb0ad517126a721726ac54512c",
+    "sourceCrop": [
+      540,
+      70,
+      580,
+      300
+    ],
+    "characterHeight": 185,
+    "feetAnchor": [
+      813,
+      310
+    ]
+  },
+  "scope": "Three static appearance proposals only",
+  "limitations": "Stage is a static composition using real art, not a native-browser screenshot or integrated game. Aesthetic approval belongs to user."
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaos Crawl · estudo de letras entalhadas</title>
+  <style>
+    @font-face{font-family:StoneA;src:url(fonts/EBGaramond-ExtraBold.ttf)}
+    @font-face{font-family:StoneB;src:url(fonts/IMFellEnglish.ttf)}
+    *{box-sizing:border-box}body{margin:0;background:#10191a;color:#eee0c6;font:16px/1.5 system-ui,sans-serif}
+    main{max-width:1440px;padding:32px;margin:auto}h1{font-size:24px;font-weight:550;margin:0 0 6px}p{margin:0 0 24px;color:#c2b89f}
+    .controls{display:flex;gap:20px;align-items:end;flex-wrap:wrap;margin:24px 0}label{display:grid;gap:6px}select,input{font:inherit;padding:8px;background:#1a2c2d;color:#f5e7cc;border:1px solid #7e745e;max-width:100%}
+    .reference{display:flex;gap:30px;align-items:center;flex-wrap:wrap}.reference img{width:299px;max-width:100%;height:auto}.reference p{margin:0;max-width:55ch}
+    .variants{display:grid;grid-template-columns:1fr 1fr;gap:32px}h2{font-size:18px;font-weight:600;margin:10px 0 0}.subtitle{font-size:14px;margin-bottom:16px}
+    canvas{width:100%;height:auto;display:block;margin:0 0 12px}footer{margin-top:24px;font-size:14px;color:#c2b89f}
+    @media(max-width:800px){main{padding:20px}.variants{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Chaos Crawl · letras entalhadas</h1>
+  <p>Prévia isolada. Títulos dinâmicos, sem alteração no jogo.</p>
+  <div class="reference"><img src="referencia-catalogo.png" alt="Referência original enviada: Catálogo, letras esculpidas em pedra clara"><p>Referência original. Compare o desenho das letras e o acabamento, além da cor e da sombra.</p></div>
+  <div class="controls">
+    <label>Idioma<select id="language"><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option></select></label>
+    <label>Experimente outro título<input id="custom" type="text" maxlength="48" placeholder="Opcional · substitui o terceiro título"></label>
+  </div>
+  <div class="variants" id="variants"></div>
+  <footer id="state" role="status" aria-live="polite">Carregando as duas fontes locais…</footer>
+</main>
+<script src="lettering.js"></script>
+<script>
+  const engine=StoneLettering, create=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+  async function start(){
+    await Promise.all([document.fonts.load('77px StoneA'),document.fonts.load('77px StoneB')]);
+    function update(){
+      const language=document.getElementById('language').value;
+      const words=[...engine.labels[language]];
+      const custom=document.getElementById('custom').value.trim();if(custom)words[2]=custom;
+      const target=document.getElementById('variants');target.replaceChildren();
+      for(const variant of engine.variants){
+        const column=document.createElement('section'),title=document.createElement('h2'),note=document.createElement('p');
+        title.textContent=variant.name;note.className='subtitle';note.textContent=variant.subtitle;column.append(title,note);
+        for(const text of words){
+          const result=engine.lettering(create,text,variant),canvas=create(1320,248),ctx=canvas.getContext('2d');
+          engine.backdrop(ctx,0,0,1320,248);ctx.drawImage(result.canvas,0,0);
+          canvas.setAttribute('role','img');canvas.setAttribute('aria-label',`${variant.name}: ${text}`);column.append(canvas);
+        }
+        target.append(column);
+      }
+      document.getElementById('state').textContent='Texto redesenhado a partir do idioma ou do título digitado. Sem palavras incorporadas nas imagens e sem conexão necessária após abrir estes arquivos locais.';
+    }
+    document.getElementById('language').addEventListener('change',update);
+    document.getElementById('custom').addEventListener('input',update);update();
+  }
+  start().catch(error=>{document.getElementById('state').textContent=`Não foi possível carregar a prévia: ${error.message}`});
+</script>
+</body>
+</html>

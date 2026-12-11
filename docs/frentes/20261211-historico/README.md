@@ -1,0 +1,3 @@
+# Variantes históricas preservadas — 11/12/2026
+
+Estes arquivos são cópias exatas de versões antigas das Frentes2/3 que diferem dos caminhos já existentes da Principal. Não são código ativo, reservas vivas ou instruções para substituir a master. Referências e caminhos dentro dos arquivos descrevem a origem histórica. A publicação preserva também os arquivos exclusivos ausentes nos caminhos originais, todos inativos. [Mapa e contexto](../../publicacoes/20261211/README.md). Usar DOCUMENTACAO.md/STATUS_FRENTE.md da raiz como estado atual. Não executar scripts arquivados ou restaurar uma pasta inteira para retomar o jogo.

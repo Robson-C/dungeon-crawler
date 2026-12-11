@@ -1,8 +1,112 @@
+## Publicação consolidada para continuar emcasa — 11/12/2026
+
+[Recibo atual](docs/publicacoes/20261211/README.md) registra o conjunto completo, conferência dasFrentes2/3,16verificações e situação deenvio. Estágios locais anteriores ficam históricos quando o recibo confirmar oSHAremoto. Próxima etapa escolhida: criação de personagem emseteidiomas, ainda pendente deproposta/implementação. Skillportátil versionada em.agents/skills/chaos-crawl-desenvolvimento.
+
+## Catálogo: filtros sem quebra — 11/12/2026
+
+[Correção vigente](docs/catalogo/filtros-linha-20261211/README.md): nomes completos emuma linha nos seteidiomas, mesmas placas/posições, fonte ajustada pela largura útil. 77rótulos/3larguras e regressão local aprovados; CSSnativo/aceitependentes. Principal local, semsync/publicação.
+
+## Catálogo: sete idiomas — 11/12/2026
+
+Catálogo completo em pt-BR/en/es/ru/zh-CN/de/fr: retorno, abas, filtros, famílias, 75 itens, 24 inimigos, 15 habilidades e evoluções. Texto HTML separado das placas; estado/foco e regras preservados. Testes locais passaram; CSS nativo/aceite pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push. [Contrato e evidências](docs/catalogo/idiomas-20261211/README.md).
+
+## Ranking: redistribuição sem reduzir os dados — 11/12/2026
+
+[Distribuição vigente](docs/interface/ranking-redistribuicao-20261211/README.md): painel doRanking e todos os dados sobem juntos, sem mudar largura/altura de lista ou ficha. Espaço do cabeçalho transferido para a margem inferior; em1160px ficam cerca19–20px nas três folgas externas. Título recentralizado, Catálogo/Como jogar intocados. Testes locais passaram; visual nativo/aceite pendentes. Só Principal, sem sync/commit/push.
+
+## Respiro do Ranking e descida do Catálogo — 11/12/2026
+
+[Ajuste vigente](docs/interface/ranking-catalogo-respiro-20261211/README.md): Ranking com faixa superior ampliada, título central com folgas perceptíveis acima/abaixo e moldura superior mais baixa; ficha inferior preservada e lista rolável menor. Catálogo título8unidades abaixo. Como jogar mantido, com aceite visual da capturaPT. Sete idiomas/testes locais; CSS nativo/aceite da nova aplicação pendentes. Somente Principal, sem sync/commit/push.
+
+## Cabeçalhos: ornamento e posição — 11/12/2026
+
+[Ajuste vigente](docs/interface/cabecalhos-ornamento-posicao-20261211/README.md): Ranking e Como jogar agora têm ornamento inferior e conjunto centralizado na faixa acima de cada moldura. Como jogar desce; Ranking usa95% da escala decorativa para folga. FonteA e seteidiomas preservados; Catálogo não alterado. Validado por máscaras/medidas/composições locais; CSS nativo e aceite da aplicação pendentes. Só Principal, sem sync/commit/push.
+
+## Tipografia A dos cabeçalhos — aplicada localmente · 11/12/2026
+
+[Contrato e evidências](docs/interface/tipografia-cabecalhos-a-20261211/README.md): opção A aplicada aos títulos de Catálogo, Ranking e Como jogar, com textoHTML traduzível nos sete idiomas e canvas decorativo. EB Garamond800 latino/cirílico e Noto Serif SC800; fundos do Catálogo sem a palavra pintada, originais preservados. Validado localmente; CSS nativo/aceite da aplicação pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push.
+
+## Estudo tipográfico anterior — histórico
+
+[Prévia A/B](docs/interface/tipografia-previa-20261211/README.md): usuário escolheu A e autorizou aplicação; etapa de escolha encerrada. O contrato acima descreve o estado ativo.
+
+## Cabeçalhos comuns e moldura do ranking — 11/12/2026
+
+[Contrato e evidências](docs/interface/cabecalhos-ranking-20261211/README.md): ranking com moldura de pedra/bronze na família do Catálogo; ranking e instruções com Voltar à esquerda e título central ornamentado, sem placa grande. Tabela/ficha e conteúdo/sete idiomas mantidos, com recuos mínimos no ranking. Cabeçalho em CSS compartilhado; dados e regras preservados. Testes locais passaram; aplicação visual/CSS nativo pendentes. [Padrões atualizados](docs/arte/PADROES_INTERFACE.md). Somente Principal local, sem sync/commit/push.
+
+## Instruções: nova placa e paginação do Catálogo — 11/12/2026
+
+[Contrato e evidências](docs/instrucoes/placas-catalogo-20261211/README.md): cabeçalho agora tem placa nítida independente/textoHTML; cenário antigo preservado fora da região reconstruída. Navegação reutiliza classes/artes do Catálogo, com setas e1/2.17páginas/sete idiomas mantidos;119visitas/testes e composições passaram. Nova aplicação visual aguarda avaliação, sem alegarCSS nativo. [Registro de padrões](docs/arte/PADROES_INTERFACE.md) e skill agora indicam referências, versões, divergências e ausência de conferência. Apenas Principal local, sem sync/commit/push.
+
+## Instruções: sete idiomas e revisão deUX — 11/12/2026
+
+[Contrato vigente](docs/instrucoes/idiomas-layout-20261211/README.md): recuos internos, nota fora da borda, dica visual removida e paginação agrupada. Sete temas/17páginas traduzidos nos sete idiomas, com troca ao vivo e números das regras. Skill reforçada para área útil/hierarquia/idioma real.119visitas e medidas de composição passaram; funcionamento validado, revisão visualCSS nativa e linguística pendentes. Ativo somente nesta Principal, sem sync/commit/push. Supera a entrega anterior nos pontos alterados.
+
+## Instruções alinhadas ao menu/ranking — 11/12/2026
+
+[Contrato vigente](docs/instrucoes/padrao-20261211/README.md): altura externa comum (668px em1.160px), Voltar e Anterior/Próxima com placa sem texto do menu na proporção original, hover/foco só na arte e contador informativo sem placa. Sete temas/17páginas/conteúdo preservados. Testes locais de navegação, estado, proporções e composições passaram; CSS nativo pendente pelo bloqueio local conhecido. Só Principal local, sem sync/commit/push.
+
+## Altura comum e consulta proporcional à skill — 11/12/2026
+
+[Contrato vigente](docs/ranking/altura-skill-20261211/README.md): ranking agora usa a mesma altura externa do menu (668px em1.160px de largura), preservando o Voltar e demais estilos. AGENTS exige consultar a skill somente para alterações e consequências diretas/indiretas relacionadas, com casos representativos para comportamentos equivalentes. Testes locais passaram; CSS nativo permanece pendente. Apenas Principal local, sem sync/commit/push. Supera os diagnósticos anteriores de diferença de altura.
+
+## Skill de desenvolvimento — 11/12/2026
+
+Instalada neste perfil: [chaos-crawl-desenvolvimento](C:/Users/robson.colaco/.codex/skills/chaos-crawl-desenvolvimento/SKILL.md). Pode ser chamada por `$chaos-crawl-desenvolvimento`; orienta consultas e verificações proporcionais para interface, regras, conteúdo, arte e persistência. Fórmulas, estados e testes continuam nas fontes existentes deste índice. Skill com uma única fonte local, sem cópia das regras e sem dependência do jogo. Não foi distribuída às outras máquinas ou publicada no Git. Validação estrutural e referências conferidas; eficácia em tarefas reais ainda deve ser observada.
+
+## Voltar do ranking no padrão do menu — Principal local, 11/12/2026
+
+[Entrega e conferência de dimensões](docs/ranking/voltar-20261211/README.md): Voltar usa a placa sem texto de Instruções na proporção original, legenda HTML nos sete idiomas e destaque apenas da arte. Estilo restrito ao botão, dados/rolagem/tooltips preservados. Testes locais passaram; visual CSS nativo pendente. Diagnóstico: mesma largura máxima de1.160px; ranking cerca de15px mais baixo nessa largura por outra proporção. Tamanho das telas não alterado. Sem sincronização/publicação.
+
+## Ranking com rolagem e fileiras fixas — Principal local, 11/12/2026
+
+[Regra vigente e evidências](docs/ranking/rolagem-20261211/README.md): tabela contínua sem paginação, cabeçalhos fixos e montagem limitada para históricos grandes. Seleção/ordenação/sete idiomas preservados. Itens e habilidades em duas fileiras fixas, sem scroll; nomes até duas linhas, completos nos tooltips imediatos. Ficha completa e botão removidos. Testes locais com5.000registros/100combinações passaram; visual nativo de rolagem/corte pendente. Sem sincronização/publicação. Este registro supera as referências anteriores a cinco linhas por página, ficha completa e scroll interno de itens.
+
+## Tooltips imediatos no ranking — Principal local, 11/12/2026
+
+[Contrato e evidências](docs/ranking/tooltips-20261211/README.md): equipamentos e habilidades usam os cartões visuais do jogo em hover/foco, sem espera; resumo/ficha completa, sete idiomas e fechamento coordenado. Itens usam valores salvos; habilidades usam atributos finais salvos e regras atuais, sem inventar recursos/efeitos situacionais ausentes do registro. Modelo de apresentação compartilhado; combate e snapshots preservados. Testes locais passaram; visual nativo pendente por bloqueio do protocolo local no navegador interno. Sem sync ou publicação.
+
+## Ranking preenchido para testes e escala revista — Principal local,10/12/2026
+
+[Regra vigente e limites](docs/ranking/amostra-testes-20261210/README.md):15registros fictícios habilitados por padrão e misturados aos reais por autorização explícita; lote/marcador estáveis, sem duplicação ou títulos. IndexedDBv2 preserva runs e acrescenta metadata; limpeza seletiva preparada, ainda não ativada nos perfis do jogador. Retratos rosto/busto, tabela e ícones maiores, nomes sem reticências, plural corrigido e7idiomas. Testes locais passaram; Canvas100retratos/PT/DE inspecionado. Navegador interno indisponível nesta alteração, portanto visual/upgrade nativos atuais aguardam conferência. Sem sync/publicação. **Retirar/desativar o lote antes da versão definitiva**, conforme procedimento vinculado.
+
+## Ranking tabela e IndexedDB5.000 — Principal local,10/12/2026
+
+[Contrato vigente](docs/ranking/README.md) · [Entrega e testes](docs/ranking/indexeddb-5000-20261210/README.md). Tabela única, cabeçalhos Pontos/Andar/Data com duas ordens, cinco linhas/página e resumo inferior completo11stats, ícones reais e ficha completa. IndexedDB até5.000snapshots; protege recordes e completa com recentes. Migração do protótipo dispensada explicitamente. Sete idiomas; textos separados da arte. Node/DOM/100combinações e IndexedDB nativo5.003inserções/reabertura/concorrência passaram; navegador interno voltou a funcionar. Ativo só nesta Principal, sem sync/publicação. Os registros anteriores de abas,50/50/30, chave localStorage do ranking e navegador indisponível são históricos superados para esta superfície. A retomada acrescentou serial privado para desempates e corrigiu importação interna atômica; testes locais finais passaram, repetição nativa desses dois ajustes ficou bloqueada pela indisponibilidade posterior do navegador. Detalhes na entrega vinculada.
+
+## Histórico — placas e ranking anterior ao painel tabela,10/12/2026
+
+[Contrato vigente e evidências](docs/arte/ranking-placas-20261210/README.md): basalto com textura integral nítida, cantos chanfrados e seleção dourada; título Ranking dentro do painel esquerdo e só Voltar abaixo. Exportar/Importar removidos da interface, registros/modelo preservados. Sete idiomas ativos, texto HTML separado das imagens. [Padrão de arte aprovado](docs/arte/PADRAO_BOTOES_20261210.md) aplicado somente ao ranking; outras telas aguardam etapa própria. Validado localmente, sem sync/publicação; navegador interno indisponível para conferência visual nativa.
+
+## Margens e tamanho comum das telas — Principal local, 10/12/2026
+
+[Correção vigente e validação](docs/ranking/margens-telas-20261210/README.md): ranking com recuo da lista, valores próximos dos rótulos, abas dentro da moldura e rolagem discreta. Catálogo/Instruções deixaram de ampliar main para 1600 px; usam o limite de 1160 px do menu. Borda externa comum aplicada também ao ranking, mantendo as proporções de cada arte. Apenas CSS alterado, sem textos/regras/dados. Testes locais passaram; CSS/scrollbar nativos pendentes por indisponibilidade do navegador interno. Sem sync ou publicação.
+
+## Ranking com ícones e teste externo de idiomas — Principal local, 10/12/2026
+
+[Contrato vigente e evidências](docs/ranking/icones-idioma-externo-20261210/README.md): equipamentos à esquerda, habilidades à direita, com ícones atuais e status salvos. Faixa temporária **Idioma · teste** abaixo/fora da tela usa a mesma escolha da engrenagem e traduz menu/ranking abertos sem reiniciar partida, preservando aba, seleção e rolagem. Sete idiomas; demais telas ainda em português. Aplicado/testado localmente, sem sync/publicação; conferência nativa pendente por navegador interno indisponível.
+
+## Histórico — primeira organização traduzida do ranking,10/12/2026
+
+[Contrato atual e evidências](docs/ranking/layout-idiomas-20261210/README.md): detalhe com pontuação ao lado do herói, atributos/resistências em grupos, equipamentos e habilidades em grade. Tela de ranking usa os sete idiomas escolhidos no menu, com texto HTML separado da arte. Nomes/efeitos são traduzidos só na exibição; históricos, cálculos e JSON preservados. Ativo/testado localmente, sem publicação/sync; visual nativo e revisão por falantes nativos pendentes. Plano RANKING_LAYOUT_IDIOMAS_20261210 executado nesta etapa. Outras telas (criação/jogo/catálogo/instruções/morte) ainda não traduzidas.
+
+## Menu em sete idiomas — Principal local, 10/12/2026
+
+[Contrato e validação](docs/menu/idiomas-20261210/README.md): pt-BR/en/es/ru/zh-CN/de/fr nos quatro botões e configurações; engrenagem inferior direita abre seletor, escolha salva localmente. Textos HTML separados, fontes locais e 196 medidas de encaixe. Além do ranking traduzido na etapa seguinte, outras telas permanecem em português. Ativo/testado localmente, sem publicação/sync e com conferência nativa pendente. [Ranking reorganizado](docs/planejamento/RANKING_LAYOUT_IDIOMAS_20261210.md) foi aplicado localmente na etapa seguinte; conferir o contrato vigente acima.
+
+## Ranking pessoal — Principal local, 10/12/2026
+
+[Funcionamento e entrega](docs/ranking/README.md): menu Ranking,50 melhores pontuações,50 maiores profundidades,30 partidas recentes, builds e recordes por combinação; avisos na morte e exportação/importação JSON. Salvo separadamente dos títulos; partidas de teste excluídas. Implementado/testado localmente, sem publicação/sync e com visual nativo pendente. Avisos anteriores de ranking apenas planejado são históricos; ranking online continua futuro.
+
+## Carregamento do herói — Principal local, 10/12/2026
+
+[Entrega e regras atuais](docs/desempenho/carregamento-20261210/README.md): seleção com estáticos, tela intermediária e duas folhas do escolhido, fila automática serial após 30s, prioridade na troca e Cache Storage de sprites. Pacote local preservado. Offline integral do site continua planejado. Sem publicação ou sincronização às frentes nesta tarefa; avisos anteriores de carregamento totalmente planejado descrevem estados anteriores.
+
 > **Publicado no GitHub em 07/12/2026:** código, sprites a 50%, ferramentas, testes e documentação no commit `e5382df1c27bd08d76e5c198ee1a7444358982ae` da `origin/master`, confirmado por consulta remota após push normal. Planos futuros continuam não implementados. Frentes 2/3 conferidas, sem nova entrega a importar e sem sincronização reversa. GitHub Pages e playtest nativo não verificados. Os registros anteriores de estado local descrevem etapas históricas.
 
 ## Guia vigente — atualização documental de 07/12/2026
 
-Consultar primeiro a [matriz atual](docs/referencia/ESTADO_DOS_SISTEMAS.md#matriz-funcional-vigente--conferida-em-07122026), as [pendências reconciliadas](docs/referencia/PENDENCIAS.md) e o [planejamento futuro aceito](docs/planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking/recordes, fila automática após30s, melhorias de inventário, otimizações e áudio estão planejados. Cura+50%regen/5s está definida, mas não implementada. Resolução50%está ativa na Principal e publicada no GitHub. Os avisos datados mais antigos abaixo preservam histórico; não representam reservas ou pendências novas.
+Consultar primeiro a [matriz atual](docs/referencia/ESTADO_DOS_SISTEMAS.md#matriz-funcional-vigente--conferida-em-07122026), as [pendências reconciliadas](docs/referencia/PENDENCIAS.md) e o [planejamento futuro aceito](docs/planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking pessoal e fila de sprites após30s estão ativos localmente em10/12. Melhorias de inventário, otimizações e áudio continuam planejadas. Cura+50%regen/5s está definida, mas não implementada. Resolução50%está ativa na Principal e publicada no GitHub. Os avisos datados mais antigos abaixo preservam histórico; não representam reservas ou pendências novas.
 
 Regra de manutenção: cada implementação/integração deve atualizar o capítulo dono, matriz, pendências e status; arquivar estados substituídos, preservar decisões/recibos e não declarar efeito ativo apenas porque o catálogo o descreve. Local, frentes e publicado devem permanecer distintos.
 

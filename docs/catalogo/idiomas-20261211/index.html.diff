@@ -1,0 +1,53 @@
+--- before/index.html
+
++++ index.html
+
+@@ -8,6 +8,7 @@
+
+   <link rel="stylesheet" href="inventory-desktop.css">
+   <link rel="stylesheet" href="abilities.css">
+   <link rel="stylesheet" href="catalog.css">
++  <link rel="stylesheet" href="assets/fonts/catalog-noto-serif-sc.css">
+   <link rel="stylesheet" href="titles.css">
+   <link rel="stylesheet" href="assets/fonts/ranking-noto-serif-sc.css">
+   <link rel="stylesheet" href="assets/fonts/ranking-tooltip-noto-serif-sc.css">
+@@ -277,6 +278,8 @@
+
+   <script src="ranking-tooltips.js" defer></script>
+   <script src="ranking-view.js" defer></script>
+   <script src="game.js" defer></script>
++  <script src="catalog-locales.js" defer></script>
++  <script src="catalog-typography.js" defer></script>
+   <script src="catalog.js" defer></script>
+   <script src="instructions-content.js" defer></script>
+   <script src="instructions-locales.js" defer></script>
+@@ -344,7 +347,7 @@
+
+       </div>
+     </section>
+     <section id="game-catalog" data-view="items" aria-labelledby="game-catalog-title" hidden>
+-      <img id="catalog-backdrop" src="assets/catalog/skills/items-background-textless.webp" alt="" draggable="false" width="1672" height="941">
++      <img id="catalog-backdrop" src="assets/catalog/skills/items-background-localized.webp" alt="" draggable="false" width="1672" height="941">
+       <h2 id="game-catalog-title" class="catalog-accessible" tabindex="-1">Catálogo</h2>
+       <button type="button" id="catalog-back" class="catalog-hit">Voltar ao menu</button>
+       <nav id="catalog-tabs" aria-label="Seções do catálogo" role="tablist">
+@@ -377,7 +380,7 @@
+
+         <p id="catalog-enemy-kind">Combate corpo a corpo</p>
+         <img id="catalog-enemy-art" alt="">
+         <div id="catalog-enemy-level-control" class="catalog-plaque">
+-          <label for="catalog-enemy-level">Nível</label>
++          <label id="catalog-enemy-level-label" for="catalog-enemy-level">Nível</label>
+           <button type="button" id="catalog-level-down" aria-label="Diminuir nível do inimigo">◀</button>
+           <input id="catalog-enemy-level" type="number" min="1" step="1" value="1" inputmode="numeric" aria-label="Nível consultado do inimigo">
+           <button type="button" id="catalog-level-up" aria-label="Aumentar nível do inimigo">▶</button>
+@@ -696,7 +699,7 @@
+
+             <option value="de" lang="de">Deutsch</option>
+             <option value="fr" lang="fr">Français</option>
+       </select>
+-      <span>Troca o idioma da tela aberta. Tradução ativa: menu, ranking e instruções.</span>
++      <span>Troca o idioma da tela aberta. Tradução ativa: menu, ranking, instruções e catálogo.</span>
+       <span id="language-test-warning" role="status" hidden></span>
+     </aside>
+   </main>

@@ -1,0 +1,12 @@
+Carved fonts unavailable; showing live text. Error: FontFaceSet unavailable
+    at createScreenHeaders (evalmachine.<anonymous>:55:23)
+    at evalmachine.<anonymous>:62:33
+    at evalmachine.<anonymous>:70:3
+    at Script.runInContext (node:vm:150:12)
+    at Object.runInContext (node:vm:302:6)
+    at run (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:193:24)
+    at Object.setup (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:209:5)
+    at main (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\ranking-samples-entry.cjs:13:32)
+    at Object.<anonymous> (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\ranking-samples-entry.cjs:27:1)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+{"passed":true,"realIndexScriptOrder":true,"productionSeedingDefault":true,"samples":15,"continuousHistory":true,"realDeathAdds16th":true,"seedAndBrowseDoNotGrantTitles":true,"storageEngine":"fake-indexeddb","nativeBrowser":false}

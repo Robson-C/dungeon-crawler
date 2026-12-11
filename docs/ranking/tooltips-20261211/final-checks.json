@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "syntax": [
+    {
+      "file": "abilities.js",
+      "exit": 0
+    },
+    {
+      "file": "inventory.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-view.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-translation.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-tooltips.js",
+      "exit": 0
+    },
+    {
+      "file": "ranking-tooltip-locales.js",
+      "exit": 0
+    },
+    {
+      "file": "validation/ranking-idiomas.cjs",
+      "exit": 0
+    },
+    {
+      "file": "validation/ranking-tooltips.cjs",
+      "exit": 0
+    },
+    {
+      "file": "validation/ranking-tooltips-visual.cjs",
+      "exit": 0
+    },
+    {
+      "file": "validation/tooltip-apresentacao-compartilhada.cjs",
+      "exit": 0
+    }
+  ],
+  "utf8": true,
+  "diffCheck": true,
+  "diffLimitation": "Excluded pre-existing gameplay-art.js whitespace outside task",
+  "verifiedBackupFiles": 20,
+  "playablePackage": {
+    "files": 926,
+    "bytes": 169189483,
+    "MiB": 161.35166454315186
+  },
+  "browser": "Internal browser rejected local file protocol; no alternate browser, server or desktop control used",
+  "publication": false
+}

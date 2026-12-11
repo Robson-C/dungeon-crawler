@@ -1,0 +1,43 @@
+{
+  "tool": "image_gen built-in",
+  "date": "2026-12-03",
+  "scope": "Three static previews only; no game or animation changes",
+  "variants": [
+    {
+      "id": "a",
+      "name": "Erudito",
+      "prompt": "Use case: identity-preserve / stylized-concept.\nAsset: a single full-body static idle character costume proposal for Chaos Crawl, hand-painted detailed 2D fantasy game sprite, readable at 112 pixels tall.\nInput 1 is the approved human identity and painting style. Input 2 is only the provisional human/adventurer currently used for Scholar in the main game. Preserve the same young adult human man, chestnut tousled hair, clean shaven face, normal human ears, warm skin, compact roughly four-head proportions, face and head size. Change costume only.\nComposition: one character, planted neutral idle, facing three-quarter right, full body including both boots, head uncovered and face unobstructed, both hands EMPTY relaxed by sides, knees and legs distinct. Straps secure props to waist or bag, nothing floating.\nStyle: painterly fantasy game art, crisp readable silhouette and material shading matching reference, NOT photorealistic, NOT 3D, NOT coarse low-resolution pixel art. Restrained detail, dominant costume shapes read immediately at 112px.\nTransparent background with real alpha, no floor, no scene, no shadow, no grid, no text, no labels. No sword, staff, shield, magic effects, potion bottles, wizard hat, graduation cap or modern accessories. No long skirt hiding feet; short/split cloth allows eventual run animations.\nCostume A — Erudito: navy dark-blue scholarly vestment, restrained ivory stole draped over shoulders, brown belt with one large clearly readable closed leather-bound book securely strapped at waist. Short or divided tunic below belt, brown trousers and boots, fitted sleeves. Recognizable field scholar rather than cleric; no broad white ceremonial shoulders, no religious symbols. Replace adventurer red cape entirely.",
+      "referenced_image_paths": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/scholar-20261203/referencia-provisoria.png"
+      ],
+      "transparent_background": true,
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-9c520d32-479f-4c03-ba7a-c46f73131fff.png"
+    },
+    {
+      "id": "b",
+      "name": "Escriba",
+      "prompt": "Use case: identity-preserve / stylized-concept.\nAsset: a single full-body static idle character costume proposal for Chaos Crawl, hand-painted detailed 2D fantasy game sprite, readable at 112 pixels tall.\nInput 1 is the approved human identity and painting style. Input 2 is only the provisional human/adventurer currently used for Scholar in the main game. Preserve the same young adult human man, chestnut tousled hair, clean shaven face, normal human ears, warm skin, compact roughly four-head proportions, face and head size. Change costume only.\nComposition: one character, planted neutral idle, facing three-quarter right, full body including both boots, head uncovered and face unobstructed, both hands EMPTY relaxed by sides, knees and legs distinct. Straps secure props to waist or bag, nothing floating.\nStyle: painterly fantasy game art, crisp readable silhouette and material shading matching reference, NOT photorealistic, NOT 3D, NOT coarse low-resolution pixel art. Restrained detail, dominant costume shapes read immediately at 112px.\nTransparent background with real alpha, no floor, no scene, no shadow, no grid, no text, no labels. No sword, staff, shield, magic effects, potion bottles, wizard hat, graduation cap or modern accessories. No long skirt hiding feet; short/split cloth allows eventual run animations.\nCostume B — Escriba: closed forest-green scholarly coat to mid-thigh with split lower panels, light linen sleeves, brown belt with two secured parchment scrolls and a leather pen case with visible quill ends. Clearly recognizable traveling scribe, not alchemist. Brown trousers and boots, replace red cape entirely. Strong green body and light sleeves silhouette.",
+      "referenced_image_paths": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/scholar-20261203/referencia-provisoria.png"
+      ],
+      "transparent_background": true,
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-99effda3-05ff-46ba-bc5e-f318527c3f3e.png"
+    },
+    {
+      "id": "c",
+      "name": "Bibliotecário",
+      "prompt": "Use case: identity-preserve / stylized-concept.\nAsset: a single full-body static idle character costume proposal for Chaos Crawl, hand-painted detailed 2D fantasy game sprite, readable at 112 pixels tall.\nInput 1 is the approved human identity and painting style. Input 2 is only the provisional human/adventurer currently used for Scholar in the main game. Preserve the same young adult human man, chestnut tousled hair, clean shaven face, normal human ears, warm skin, compact roughly four-head proportions, face and head size. Change costume only.\nComposition: one character, planted neutral idle, facing three-quarter right, full body including both boots, head uncovered and face unobstructed, both hands EMPTY relaxed by sides, knees and legs distinct. Straps secure props to waist or bag, nothing floating.\nStyle: painterly fantasy game art, crisp readable silhouette and material shading matching reference, NOT photorealistic, NOT 3D, NOT coarse low-resolution pixel art. Restrained detail, dominant costume shapes read immediately at 112px.\nTransparent background with real alpha, no floor, no scene, no shadow, no grid, no text, no labels. No sword, staff, shield, magic effects, potion bottles, wizard hat, graduation cap or modern accessories. No long skirt hiding feet; short/split cloth allows eventual run animations.\nCostume C — Bibliotecário: plum-colored short tunic under a beige buttoned vest, compact crossbody leather side bag secured against hip with two clearly visible book spines emerging from its open top. Simple bookish traveling scholar, brown trousers and boots, sleeves clear of wrists, legs free. Replace red cape entirely. Books stay in bag, hands empty, no giant backpack.",
+      "referenced_image_paths": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/scholar-20261203/referencia-provisoria.png"
+      ],
+      "transparent_background": true,
+      "status": "generated",
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-7081f929-4cec-49be-9353-78c30721068d.png"
+    }
+  ]
+}

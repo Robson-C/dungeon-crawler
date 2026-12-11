@@ -1,0 +1,26 @@
+{
+  "applied": "Principal local",
+  "published": false,
+  "synced": false,
+  "runtimeScope": "CSS only",
+  "protectedFiles": 16,
+  "approvedCSSIsolation": true,
+  "checks": {
+    "ranking-idiomas": "passed",
+    "idioma-externo-integracao": "passed",
+    "ranking-integracao": "passed/100 combinations",
+    "instructionsDOM": "passed/7 topics/17 pages; in-memory adaptation; catalog open/back",
+    "controlMeasurements": 294,
+    "compactScoreLanguages": 7,
+    "diff-check": "passed"
+  },
+  "nativeBrowser": false,
+  "limitation": "Local browser access is unavailable for this chat; native scrollbar and layout unverified",
+  "package": {
+    "files": 918,
+    "bytes": 167365514,
+    "changeBytes": 1074,
+    "fullPackageCopyTestRepeated": false
+  },
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\ranking-margens-telas-20261210"
+}

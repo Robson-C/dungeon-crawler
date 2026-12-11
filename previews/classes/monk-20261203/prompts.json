@@ -1,0 +1,43 @@
+{
+  "tool": "image_gen built-in",
+  "date": "2026-12-03",
+  "scope": "Static previews only; no game changes or animations",
+  "variants": [
+    {
+      "id": "a",
+      "name": "Asceta",
+      "prompt": "Use case: identity-preserve / stylized-concept. One full-body static idle costume proposal for MONK class in Chaos Crawl. First input is the approved HUMAN face, proportions and painting style. Second input is the provisional human/adventurer appearance used for Monk in main game, context only.\nKeep exactly the same young adult human man, chestnut swept tousled hair, clean-shaven face, normal human ears, warm skin, compact four-head heroic proportions. Do not shave head or change race/age/face. Change costume only, preserve approachable strong neutral expression.\nOne whole character in planted relaxed idle, three-quarter RIGHT view, arms relaxed by sides, EMPTY hands available for separately equipped weapons. Entire head and both boots visible; legs/knees free and clearly separated. No battle/action pose.\nHand-painted detailed stylized 2D fantasy game illustration matching first input; crisp material shading and silhouette readable downsampled to 112px, NOT coarse low-resolution pixels, NOT photo, NOT 3D.\nTrue transparent alpha background, no scene, floor, shadow, pedestal, halo, grid, captions or text. No weapon, shield, staff, potion, floating magic, books, full armor or oversized bulky accessories. No red adventurer cape. Cloth at hip may be split or short, not an ankle-length skirt hiding the legs.\nCostume A — ASCETA: simple OCHRE orange-brown crossed wrap tunic, visibly overlapping diagonal chest panels, broad plain brown cloth waist sash with short ends. Off-white cloth wraps around forearms/wrists, hands bare. Brown fitted trousers, simple rugged brown boots. Strong recognizable disciplined fantasy martial monk silhouette, modest restrained fabrics; no ornamental priest vestments, metal armor, bag or cape.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/monk-20261203/referencia-provisoria.png"
+      ],
+      "status": "generated",
+      "transparent_background": true,
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-6cb5ed58-bafa-4728-ac86-f2de5cddd01e.png"
+    },
+    {
+      "id": "b",
+      "name": "Peregrino",
+      "prompt": "Use case: identity-preserve / stylized-concept. One full-body static idle costume proposal for MONK class in Chaos Crawl. First input is the approved HUMAN face, proportions and painting style. Second input is the provisional human/adventurer appearance used for Monk in main game, context only.\nKeep exactly the same young adult human man, chestnut swept tousled hair, clean-shaven face, normal human ears, warm skin, compact four-head heroic proportions. Do not shave head or change race/age/face. Change costume only, preserve approachable strong neutral expression.\nOne whole character in planted relaxed idle, three-quarter RIGHT view, arms relaxed by sides, EMPTY hands available for separately equipped weapons. Entire head and both boots visible; legs/knees free and clearly separated. No battle/action pose.\nHand-painted detailed stylized 2D fantasy game illustration matching first input; crisp material shading and silhouette readable downsampled to 112px, NOT coarse low-resolution pixels, NOT photo, NOT 3D.\nTrue transparent alpha background, no scene, floor, shadow, pedestal, halo, grid, captions or text. No weapon, shield, staff, potion, floating magic, books, full armor or oversized bulky accessories. No red adventurer cape. Cloth at hip may be split or short, not an ankle-length skirt hiding the legs.\nCostume B — PEREGRINO: layered charcoal and medium GREY monastic short/split traveling tunic, cloth HOOD LOWERED resting behind neck/shoulders, uncovered head. Natural plain rope cord tied at waist with modest short ends. Simple muted grey forearm wraps, dark brown fitted trousers and sturdy boots. Recognizable austere traveling monk rather than wizard/assassin. No face covering, big cloak, armor, staff or pack.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/monk-20261203/referencia-provisoria.png"
+      ],
+      "status": "generated",
+      "transparent_background": true,
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-109b410e-724f-4b16-a613-9045045790fa.png"
+    },
+    {
+      "id": "c",
+      "name": "Combatente",
+      "prompt": "Use case: identity-preserve / stylized-concept. One full-body static idle costume proposal for MONK class in Chaos Crawl. First input is the approved HUMAN face, proportions and painting style. Second input is the provisional human/adventurer appearance used for Monk in main game, context only.\nKeep exactly the same young adult human man, chestnut swept tousled hair, clean-shaven face, normal human ears, warm skin, compact four-head heroic proportions. Do not shave head or change race/age/face. Change costume only, preserve approachable strong neutral expression.\nOne whole character in planted relaxed idle, three-quarter RIGHT view, arms relaxed by sides, EMPTY hands available for separately equipped weapons. Entire head and both boots visible; legs/knees free and clearly separated. No battle/action pose.\nHand-painted detailed stylized 2D fantasy game illustration matching first input; crisp material shading and silhouette readable downsampled to 112px, NOT coarse low-resolution pixels, NOT photo, NOT 3D.\nTrue transparent alpha background, no scene, floor, shadow, pedestal, halo, grid, captions or text. No weapon, shield, staff, potion, floating magic, books, full armor or oversized bulky accessories. No red adventurer cape. Cloth at hip may be split or short, not an ankle-length skirt hiding the legs.\nCostume C — MONGE COMBATENTE: contrasting BLACK and IVORY martial tunic with crossed chest panels, snug sleeves leaving wrapped forearms visible, broad WINE-BURGUNDY cloth sash around waist with short tails. Tunic ends above mid-thigh with side splits, fitted dark trousers and plain brown boots for free running. Ivory forearm/wrist cloth wraps and empty bare hands. Clear disciplined martial monk, no metal armor, priest stole, hood or cape.",
+      "refs": [
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/races/human-20261202/humano-proposta-a.png",
+        "C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/previews/classes/monk-20261203/referencia-provisoria.png"
+      ],
+      "status": "generated",
+      "transparent_background": true,
+      "generatedSource": "C:\\Users\\robson.colaco\\.codex\\generated_images\\01a21e09-8a0d-7441-bcee-b89522ff9be7\\exec-a700da1c-7131-44d0-bd21-0c7fce4b44a4.png"
+    }
+  ]
+}

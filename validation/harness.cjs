@@ -176,7 +176,7 @@ const profileStorage = {
 };
 const sandbox = vm.createContext({
   performance: { now: () => clockNow },
-  setTimeout, clearTimeout,
+  setTimeout, clearTimeout, AbortController, DOMException, structuredClone,
   document, window, console, Uint8Array, Uint32Array, Int16Array, localStorage: profileStorage,
   Path2D: raster.Path2D, DOMMatrix: raster.DOMMatrix,
   getComputedStyle: () => ({ width: "48px", height: "48px" }),
@@ -205,7 +205,8 @@ async function setup({ profile = null } = {}) {
   // Exercise the production entry point, including imported art modules, in
   // exactly the same order instead of maintaining a second, stale script list.
   for (const file of [...html.matchAll(/<script\s+src="([^"]+)"[^>]*><\/script>/g)].map(match=>match[1])) {
-    run(fs.readFileSync(path.join(root,file),"utf8"));
+    if(file === "game.js")run("rankingDevelopmentSamples.enabled=false");
+    run(fs.readFileSync(path.join(root,file === "ranking-store.js" ? "validation/ranking-memory-store.js" : file),"utf8"));
   }
   elements.get("play").dispatch("click");
   assert.equal(elements.get("character-create").hidden, false);
@@ -215,6 +216,7 @@ async function setup({ profile = null } = {}) {
   classes.forEach(option => option.checked = option.value === "adventurer");
   run("updateCharacter()");
   elements.get("start").dispatch("click");
+  await run("startRunPending");
   const bag = elements.get("bag-slots").children;
   const weaponSlot = equipment[1];
   const inventory = elements.get("inventory");

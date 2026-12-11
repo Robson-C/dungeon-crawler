@@ -1,0 +1,164 @@
+{
+  "result": "passed",
+  "actualCrop": {
+    "rgbaExact": true,
+    "size": [
+      160,
+      144
+    ]
+  },
+  "generatedSources": [
+    {
+      "id": "A",
+      "file": "proposta-a.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1069621,
+      "solid": 485002,
+      "sha256": "9c0f23c28466c32f859f77b1623ae0de818676b322b3cfd1d7a465a521ebdb34",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "B",
+      "file": "proposta-b.png",
+      "dimensions": [
+        1322,
+        1190
+      ],
+      "clear": 1187819,
+      "solid": 366950,
+      "sha256": "0917e70307621abd77db6e988f0a62f207c71c373807e6b6a18541a11b07ca42",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "C",
+      "file": "proposta-c.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1133314,
+      "solid": 416527,
+      "sha256": "bdf38a54d0e3ce2870b896790c9e1f77b879a3b8732051c1a8886a1024f7b6ff",
+      "identicalToGenerated": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "sha256": "628eaa8e860207a6cac8b4ea9bdb350df4131540e887d103e857880379a4eae4"
+    },
+    {
+      "file": "gameplay-art.js",
+      "sha256": "7e8e6951e1bc1b288978d24a2b4ee68ccc48974857788813edb7be04f15decd2"
+    },
+    {
+      "file": "style.css",
+      "sha256": "19eca21a548699bfd6cceed8be691fec980d00cd6d411527dd927fd8d43f0e0d"
+    },
+    {
+      "file": "assets/characters/human-healer.webp",
+      "sha256": "113249b3fb0ed99bdcf0d2040e2a7cf731cf6c13293abd1c746393a7b9da3e60"
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "sha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca"
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "sha256": "ece0173ced9b95ac5da3be488aaa2463c2a52675f2aa6708b017545e27cf02d8"
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "sha256": "69e67d3d47610f1961cc3c831cf370140bc109f115d01d3ffd86ad3f22bfac85"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/human-alchemist.webp",
+      "sha256": "9b0080941bc2e6703abb83d0efa775ae4b106f84b48e91c24b1616aa81ee087f"
+    },
+    {
+      "file": "assets/characters/berserker-wild/human-berserker.webp",
+      "sha256": "d9a23150f96a0a9b9dafa842c5f0b89fa13c7df91f3a068307814454fcdd37c3"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/adventurer.webp",
+      "sha256": "62e474c5ec1c6e33e395e0c36f0e00b97909171a8b6ffcb8a044ea679dd63c4e"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/guardian.webp",
+      "sha256": "29e04cd719e81023833d6e372eb7eb4588d08c1d02d50760e4a1292d6e334790"
+    },
+    {
+      "file": "assets/characters/elementalist-split/elementalist.webp",
+      "sha256": "55c5bed7ea28b7431c824f9a43f2b1ae3dac22d2acacbc3c92de5c2f54889303"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/alchemist.webp",
+      "sha256": "021d0d08826e6b65cf43944b6a7467f8c50f6460380ee9d6358c497ba2518500"
+    },
+    {
+      "file": "assets/characters/berserker-wild/berserker.webp",
+      "sha256": "2586ce10730bee37d7a84e832818a6a6ef1262eb64dd379b09ce1eac466e54f4"
+    },
+    {
+      "file": "previews/classes/healer-20261203/atual.png",
+      "sha256": "4bf3fdf3ab6c680dda515f486fa4465b4633be62e91efb13d15f865cc9567bca"
+    },
+    {
+      "file": "previews/classes/healer-20261203/comparacao-curandeiro.png",
+      "sha256": "fce0cc353ab30ca941319c582eff06859b45327827ad52d583b0d83ba887a9e3"
+    },
+    {
+      "file": "previews/classes/healer-20261203/generated-results.json",
+      "sha256": "8ebb2a59bae68240c309ab3bc7c1a390d5eb0003f05a0815e3c6f655d8f45a11"
+    },
+    {
+      "file": "previews/classes/healer-20261203/montar-comparacao.cjs",
+      "sha256": "8862cf6f9e3351a80a8bbd065d7e251bba0bfab67df34e15e37de90ee4d0b675"
+    },
+    {
+      "file": "previews/classes/healer-20261203/prompts.json",
+      "sha256": "9cffc3dfc34e2228b440e9030f70a34afd5a67e484881100d754c2b0e8eec892"
+    },
+    {
+      "file": "previews/classes/healer-20261203/proposta-a.png",
+      "sha256": "5dec6aa5f2eefd3cdb399a51b58dee07791498e81ccc6062bd521b0014c6d041"
+    },
+    {
+      "file": "previews/classes/healer-20261203/proposta-b.png",
+      "sha256": "4b104ec4272f7144c32325a34f2648fc00b346b262e00ffc86e126dde3956de3"
+    },
+    {
+      "file": "previews/classes/healer-20261203/proposta-c.png",
+      "sha256": "0d928d9e89c48d4a9243b3fb7f3e83bf1a41e99ce70ab9bec2507e4585ba2ebb"
+    },
+    {
+      "file": "previews/classes/healer-20261203/README.md",
+      "sha256": "1c69f961813a0ce2a1e5b2026631aaf7d2d3ac18cf4535b3a22889f41ce804cf"
+    },
+    {
+      "file": "previews/classes/healer-20261203/validacao.json",
+      "sha256": "acb8a6956701650704c330bc9d3849d9f8b44f4d0c5885680d94f89b5cb39d1c"
+    },
+    {
+      "file": "previews/classes/healer-20261203/verificacao.json",
+      "sha256": "062db849bdf08a24fd5ff80f7c4729b8d627bd619940dbf8c2303ce5cc8fa5d8"
+    }
+  ],
+  "comparison": {
+    "size": [
+      1600,
+      830
+    ],
+    "visuallyInspected": true,
+    "displayHeights": [
+      380,
+      112
+    ]
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "limitation": "Conceito estático; não screenshot ou teste de animação."
+}

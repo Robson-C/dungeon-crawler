@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "locale": "pt-BR",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "pt-BR",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "pt-BR",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "en",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "en",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "en",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "es",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "es",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "es",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "ru",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "ru",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "ru",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "zh-CN",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "zh-CN",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "zh-CN",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "de",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "de",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "de",
+      "key": "saveError",
+      "lines": 1
+    },
+    {
+      "locale": "fr",
+      "key": "loadingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "fr",
+      "key": "savingRecords",
+      "lines": 1
+    },
+    {
+      "locale": "fr",
+      "key": "saveError",
+      "lines": 1
+    }
+  ],
+  "warningListTop": "38%",
+  "noticeTop": "32.6%",
+  "noticeMaximumLines": 2
+}

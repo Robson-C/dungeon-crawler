@@ -1,0 +1,7029 @@
+{
+  "pages": [
+    {
+      "locale": "pt-BR",
+      "page": "descent",
+      "clearance": 68.14999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "page": "exploration",
+      "clearance": 153.19000000000005
+    },
+    {
+      "locale": "pt-BR",
+      "page": "clicks",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "pt-BR",
+      "page": "hud",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "pt-BR",
+      "page": "levels",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "page": "attributes",
+      "clearance": 62.32999999999993
+    },
+    {
+      "locale": "pt-BR",
+      "page": "slots",
+      "clearance": 44.289999999999964
+    },
+    {
+      "locale": "pt-BR",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "pt-BR",
+      "page": "evolution",
+      "clearance": 125.88999999999999
+    },
+    {
+      "locale": "pt-BR",
+      "page": "rolls",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "page": "item-completion",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "pt-BR",
+      "page": "rarities",
+      "clearance": 89.82999999999993
+    },
+    {
+      "locale": "pt-BR",
+      "page": "bases",
+      "clearance": 62.32999999999993
+    },
+    {
+      "locale": "pt-BR",
+      "page": "equipment",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "pt-BR",
+      "page": "forge",
+      "clearance": 62.789999999999964
+    },
+    {
+      "locale": "pt-BR",
+      "page": "score",
+      "clearance": 65.84999999999991
+    },
+    {
+      "locale": "pt-BR",
+      "page": "profile",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "en",
+      "page": "descent",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "en",
+      "page": "exploration",
+      "clearance": 183.54999999999995
+    },
+    {
+      "locale": "en",
+      "page": "clicks",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "en",
+      "page": "hud",
+      "clearance": 89.63
+    },
+    {
+      "locale": "en",
+      "page": "levels",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "en",
+      "page": "attributes",
+      "clearance": 95.93000000000006
+    },
+    {
+      "locale": "en",
+      "page": "slots",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "en",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "en",
+      "page": "evolution",
+      "clearance": 125.88999999999999
+    },
+    {
+      "locale": "en",
+      "page": "rolls",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "en",
+      "page": "item-completion",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "en",
+      "page": "rarities",
+      "clearance": 89.82999999999993
+    },
+    {
+      "locale": "en",
+      "page": "bases",
+      "clearance": 62.32999999999993
+    },
+    {
+      "locale": "en",
+      "page": "equipment",
+      "clearance": 159.68999999999994
+    },
+    {
+      "locale": "en",
+      "page": "forge",
+      "clearance": 96.59000000000003
+    },
+    {
+      "locale": "en",
+      "page": "score",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "en",
+      "page": "profile",
+      "clearance": 107.32999999999993
+    },
+    {
+      "locale": "es",
+      "page": "descent",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "es",
+      "page": "exploration",
+      "clearance": 183.54999999999995
+    },
+    {
+      "locale": "es",
+      "page": "clicks",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "es",
+      "page": "hud",
+      "clearance": 95.93000000000006
+    },
+    {
+      "locale": "es",
+      "page": "levels",
+      "clearance": 130.01
+    },
+    {
+      "locale": "es",
+      "page": "attributes",
+      "clearance": 123.43000000000006
+    },
+    {
+      "locale": "es",
+      "page": "slots",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "es",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "es",
+      "page": "evolution",
+      "clearance": 153.19000000000005
+    },
+    {
+      "locale": "es",
+      "page": "rolls",
+      "clearance": 62.789999999999964
+    },
+    {
+      "locale": "es",
+      "page": "item-completion",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "es",
+      "page": "rarities",
+      "clearance": 89.82999999999993
+    },
+    {
+      "locale": "es",
+      "page": "bases",
+      "clearance": 89.63
+    },
+    {
+      "locale": "es",
+      "page": "equipment",
+      "clearance": 129.32999999999993
+    },
+    {
+      "locale": "es",
+      "page": "forge",
+      "clearance": 71.59000000000003
+    },
+    {
+      "locale": "es",
+      "page": "score",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "es",
+      "page": "profile",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "ru",
+      "page": "descent",
+      "clearance": 68.14999999999998
+    },
+    {
+      "locale": "ru",
+      "page": "exploration",
+      "clearance": 153.19000000000005
+    },
+    {
+      "locale": "ru",
+      "page": "clicks",
+      "clearance": 11.730000000000018
+    },
+    {
+      "locale": "ru",
+      "page": "hud",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "ru",
+      "page": "levels",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "ru",
+      "page": "attributes",
+      "clearance": 68.63
+    },
+    {
+      "locale": "ru",
+      "page": "slots",
+      "clearance": 44.289999999999964
+    },
+    {
+      "locale": "ru",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "ru",
+      "page": "evolution",
+      "clearance": 156.2499999999999
+    },
+    {
+      "locale": "ru",
+      "page": "rolls",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "ru",
+      "page": "item-completion",
+      "clearance": 101.95000000000005
+    },
+    {
+      "locale": "ru",
+      "page": "rarities",
+      "clearance": 89.63
+    },
+    {
+      "locale": "ru",
+      "page": "bases",
+      "clearance": 89.63
+    },
+    {
+      "locale": "ru",
+      "page": "equipment",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "ru",
+      "page": "forge",
+      "clearance": 71.59000000000003
+    },
+    {
+      "locale": "ru",
+      "page": "score",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "ru",
+      "page": "profile",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "zh-CN",
+      "page": "descent",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "exploration",
+      "clearance": 204.93000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "clicks",
+      "clearance": 123.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "hud",
+      "clearance": 156.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "levels",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "attributes",
+      "clearance": 123.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "slots",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "aim",
+      "clearance": 156.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "evolution",
+      "clearance": 239.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "rolls",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "item-completion",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "rarities",
+      "clearance": 90.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "bases",
+      "clearance": 123.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "equipment",
+      "clearance": 189.43000000000006
+    },
+    {
+      "locale": "zh-CN",
+      "page": "forge",
+      "clearance": 114.52999999999997
+    },
+    {
+      "locale": "zh-CN",
+      "page": "score",
+      "clearance": 149.0300000000001
+    },
+    {
+      "locale": "zh-CN",
+      "page": "profile",
+      "clearance": 146.43000000000006
+    },
+    {
+      "locale": "de",
+      "page": "descent",
+      "clearance": 68.14999999999998
+    },
+    {
+      "locale": "de",
+      "page": "exploration",
+      "clearance": 153.19000000000005
+    },
+    {
+      "locale": "de",
+      "page": "clicks",
+      "clearance": 39.23000000000002
+    },
+    {
+      "locale": "de",
+      "page": "hud",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "de",
+      "page": "levels",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "de",
+      "page": "attributes",
+      "clearance": 34.82999999999993
+    },
+    {
+      "locale": "de",
+      "page": "slots",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "de",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "de",
+      "page": "evolution",
+      "clearance": 125.88999999999999
+    },
+    {
+      "locale": "de",
+      "page": "rolls",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "de",
+      "page": "item-completion",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "de",
+      "page": "rarities",
+      "clearance": 89.82999999999993
+    },
+    {
+      "locale": "de",
+      "page": "bases",
+      "clearance": 117.13
+    },
+    {
+      "locale": "de",
+      "page": "equipment",
+      "clearance": 125.88999999999999
+    },
+    {
+      "locale": "de",
+      "page": "forge",
+      "clearance": 37.789999999999964
+    },
+    {
+      "locale": "de",
+      "page": "score",
+      "clearance": 68.14999999999998
+    },
+    {
+      "locale": "de",
+      "page": "profile",
+      "clearance": 84.42999999999995
+    },
+    {
+      "locale": "fr",
+      "page": "descent",
+      "clearance": 68.14999999999998
+    },
+    {
+      "locale": "fr",
+      "page": "exploration",
+      "clearance": 183.54999999999995
+    },
+    {
+      "locale": "fr",
+      "page": "clicks",
+      "clearance": 62.129999999999995
+    },
+    {
+      "locale": "fr",
+      "page": "hud",
+      "clearance": 95.93000000000006
+    },
+    {
+      "locale": "fr",
+      "page": "levels",
+      "clearance": 99.64999999999998
+    },
+    {
+      "locale": "fr",
+      "page": "attributes",
+      "clearance": 34.82999999999993
+    },
+    {
+      "locale": "fr",
+      "page": "slots",
+      "clearance": 44.289999999999964
+    },
+    {
+      "locale": "fr",
+      "page": "aim",
+      "clearance": 117.13
+    },
+    {
+      "locale": "fr",
+      "page": "evolution",
+      "clearance": 156.2499999999999
+    },
+    {
+      "locale": "fr",
+      "page": "rolls",
+      "clearance": 93.14999999999998
+    },
+    {
+      "locale": "fr",
+      "page": "item-completion",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "fr",
+      "page": "rarities",
+      "clearance": 89.82999999999993
+    },
+    {
+      "locale": "fr",
+      "page": "bases",
+      "clearance": 89.63
+    },
+    {
+      "locale": "fr",
+      "page": "equipment",
+      "clearance": 95.52999999999986
+    },
+    {
+      "locale": "fr",
+      "page": "forge",
+      "clearance": 10.489999999999895
+    },
+    {
+      "locale": "fr",
+      "page": "score",
+      "clearance": 126.95000000000005
+    },
+    {
+      "locale": "fr",
+      "page": "profile",
+      "clearance": 95.52999999999986
+    }
+  ],
+  "textMetrics": [
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "pt-BR",
+      "control": "back",
+      "width": 176.85000610351562,
+      "max": 246
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "pt-BR",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "en",
+      "control": "back",
+      "width": 158.6300048828125,
+      "max": 246
+    },
+    {
+      "locale": "en",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "en",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "es",
+      "control": "back",
+      "width": 172.39999389648438,
+      "max": 246
+    },
+    {
+      "locale": "es",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "es",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "ru",
+      "control": "back",
+      "width": 168.9600067138672,
+      "max": 246
+    },
+    {
+      "locale": "ru",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "ru",
+      "control": "reference",
+      "height": 48.6,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "zh-CN",
+      "control": "back",
+      "width": 125,
+      "max": 246
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "zh-CN",
+      "control": "reference",
+      "height": 24.3,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "de",
+      "control": "back",
+      "width": 212.27999877929688,
+      "max": 246
+    },
+    {
+      "locale": "de",
+      "topic": "run",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "controls",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "progression",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "abilities",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "loot",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "inventory",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "topic": "ending",
+      "height": 25.2,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "de",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    },
+    {
+      "locale": "fr",
+      "control": "back",
+      "width": 185.77999877929688,
+      "max": 246
+    },
+    {
+      "locale": "fr",
+      "topic": "run",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "controls",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "progression",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "abilities",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "loot",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "inventory",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "topic": "ending",
+      "height": 26.4,
+      "max": 43.147346938775506
+    },
+    {
+      "locale": "fr",
+      "control": "reference",
+      "height": 72.9,
+      "max": 77.64428571428572
+    }
+  ],
+  "failed": [],
+  "nativeBrowser": false
+}

@@ -1,0 +1,338 @@
+{
+  "passed": true,
+  "styleOnly": true,
+  "protectedHashes": 14,
+  "plaqueRatio": 5.404761904764976,
+  "languageMeasurements": [
+    {
+      "locale": "pt-BR",
+      "width": 375,
+      "label": "Voltar ao menu",
+      "textWidth": 39.56999969482422,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "pt-BR",
+      "width": 560,
+      "label": "Voltar ao menu",
+      "textWidth": 59.130001068115234,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "pt-BR",
+      "width": 700,
+      "label": "Voltar ao menu",
+      "textWidth": 73.94999694824219,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "pt-BR",
+      "width": 984,
+      "label": "Voltar ao menu",
+      "textWidth": 104.01000213623047,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "label": "Voltar ao menu",
+      "textWidth": 122.69000244140625,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "label": "Voltar ao menu",
+      "textWidth": 176.85000610351562,
+      "available": 246
+    },
+    {
+      "locale": "en",
+      "width": 375,
+      "label": "Back to menu",
+      "textWidth": 35.4900016784668,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "en",
+      "width": 560,
+      "label": "Back to menu",
+      "textWidth": 53.040000915527344,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "en",
+      "width": 700,
+      "label": "Back to menu",
+      "textWidth": 66.33000183105469,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "en",
+      "width": 984,
+      "label": "Back to menu",
+      "textWidth": 93.29000091552734,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "label": "Back to menu",
+      "textWidth": 110.05000305175781,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "label": "Back to menu",
+      "textWidth": 158.6300048828125,
+      "available": 246
+    },
+    {
+      "locale": "es",
+      "width": 375,
+      "label": "Volver al menú",
+      "textWidth": 38.56999969482422,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "es",
+      "width": 560,
+      "label": "Volver al menú",
+      "textWidth": 57.650001525878906,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "es",
+      "width": 700,
+      "label": "Volver al menú",
+      "textWidth": 72.08000183105469,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "es",
+      "width": 984,
+      "label": "Volver al menú",
+      "textWidth": 101.38999938964844,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "label": "Volver al menú",
+      "textWidth": 119.5999984741211,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "label": "Volver al menú",
+      "textWidth": 172.39999389648438,
+      "available": 246
+    },
+    {
+      "locale": "ru",
+      "width": 375,
+      "label": "В главное меню",
+      "textWidth": 42.959999084472656,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "ru",
+      "width": 560,
+      "label": "В главное меню",
+      "textWidth": 64.19999694824219,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "ru",
+      "width": 700,
+      "label": "В главное меню",
+      "textWidth": 80.27999877929688,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "ru",
+      "width": 984,
+      "label": "В главное меню",
+      "textWidth": 112.91999816894531,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "label": "В главное меню",
+      "textWidth": 133.1999969482422,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "label": "В главное меню",
+      "textWidth": 192,
+      "available": 246
+    },
+    {
+      "locale": "zh-CN",
+      "width": 375,
+      "label": "返回主菜单",
+      "textWidth": 27.969999313354492,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "zh-CN",
+      "width": 560,
+      "label": "返回主菜单",
+      "textWidth": 41.79999923706055,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "zh-CN",
+      "width": 700,
+      "label": "返回主菜单",
+      "textWidth": 52.27000045776367,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "zh-CN",
+      "width": 984,
+      "label": "返回主菜单",
+      "textWidth": 73.5199966430664,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "label": "返回主菜单",
+      "textWidth": 86.72000122070312,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "label": "返回主菜单",
+      "textWidth": 125,
+      "available": 246
+    },
+    {
+      "locale": "de",
+      "width": 375,
+      "label": "Zurück zum Menü",
+      "textWidth": 47.5,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "de",
+      "width": 560,
+      "label": "Zurück zum Menü",
+      "textWidth": 70.9800033569336,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "de",
+      "width": 700,
+      "label": "Zurück zum Menü",
+      "textWidth": 88.76000213623047,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "de",
+      "width": 984,
+      "label": "Zurück zum Menü",
+      "textWidth": 124.83999633789062,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "label": "Zurück zum Menü",
+      "textWidth": 147.27000427246094,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "label": "Zurück zum Menü",
+      "textWidth": 212.27999877929688,
+      "available": 246
+    },
+    {
+      "locale": "fr",
+      "width": 375,
+      "label": "Retour au menu",
+      "textWidth": 41.56999969482422,
+      "available": 55.17344497607655
+    },
+    {
+      "locale": "fr",
+      "width": 560,
+      "label": "Retour au menu",
+      "textWidth": 62.119998931884766,
+      "available": 82.39234449760767
+    },
+    {
+      "locale": "fr",
+      "width": 700,
+      "label": "Retour au menu",
+      "textWidth": 77.68000030517578,
+      "available": 102.99043062200957
+    },
+    {
+      "locale": "fr",
+      "width": 984,
+      "label": "Retour au menu",
+      "textWidth": 109.26000213623047,
+      "available": 144.77511961722487
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "label": "Retour au menu",
+      "textWidth": 128.8800048828125,
+      "available": 170.66985645933013
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "label": "Retour au menu",
+      "textWidth": 185.77999877929688,
+      "available": 246
+    }
+  ],
+  "backActionSevenLanguages": true,
+  "recordsUnchanged": true,
+  "dimensionsCheck": {
+    "sameWidth": true,
+    "heightDifferenceConfirmed": true,
+    "screenSizeChanged": false,
+    "samples": [
+      {
+        "width": 560,
+        "menuHeight": 325.14285714285717,
+        "rankingHeight": 315.1674641148325,
+        "difference": 9.975393028024655
+      },
+      {
+        "width": 700,
+        "menuHeight": 405.14285714285717,
+        "rankingHeight": 393.9593301435407,
+        "difference": 11.183526999316484
+      },
+      {
+        "width": 984,
+        "menuHeight": 567.4285714285714,
+        "rankingHeight": 553.7942583732057,
+        "difference": 13.634313055365737
+      },
+      {
+        "width": 1160,
+        "menuHeight": 668,
+        "rankingHeight": 652.8468899521531,
+        "difference": 15.153110047846894
+      }
+    ]
+  },
+  "nativeBrowser": false,
+  "preview": "button-states-canvas.png",
+  "limitation": "Font metrics/code/Canvas only; native CSS hover/focus not inspected due known internal browser local-file block"
+}

@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "locale": "pt-BR",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "en",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "es",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "ru",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "zh-CN",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "de",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    },
+    {
+      "locale": "fr",
+      "record": "ranking-dev-20261210-v1-01",
+      "loadoutHeight": 281.96000000000004,
+      "availableHeight": 301,
+      "kind": "Canvas composition, not CSS screenshot"
+    }
+  ],
+  "nativeBrowser": false,
+  "source": "ranking-amostra-visual.cjs helpers with current header renderer/list coordinates in memory; no historical fixture changes"
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "sharedModelLayouts": 210,
+  "maximumEstimatedHeight": 361,
+  "fontCharacters": 343,
+  "addedFontBytes": 74668,
+  "fontEmbeddedIdentically": true,
+  "languages": [
+    "pt-BR",
+    "en",
+    "es",
+    "ru",
+    "zh-CN",
+    "de",
+    "fr"
+  ],
+  "preview": "cards-canvas.png",
+  "limitation": "Canvas approximation with shipped fonts/materials/icons; native CSS/hover not inspected because internal browser blocked file URL"
+}

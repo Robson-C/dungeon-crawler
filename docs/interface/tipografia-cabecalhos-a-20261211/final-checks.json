@@ -1,0 +1,66 @@
+{
+  "state": "Applied only in Principal; native visual review pending; not published",
+  "sourceHashes": {
+    "index.html": "889ab710ad6568b04d2ac5467d6748c87559b12b14f9c98b09a54b64d0b7841e",
+    "screen-header.css": "71fb60dfc4732d3beda7b69cf748da7d9ad2b867c99d9ac6b51531917940d01c",
+    "screen-headers.js": "308bd77a177469e06666b8eea9f9284e7f7162ab6ee3b9f6d5b056499671e5dc",
+    "carved-lettering.js": "ef7b5cd9680042213648360efa40e6dd9c1d8509ed945b7a4ac58ec55653a1f1",
+    "catalog.js": "06b834a161a5dde7943386c13c7612c04efde230daace9c7bd906d29c199a20d",
+    "catalog.css": "010401546d65a81dbfd9c8fa9530d2dc873e09a990d6612a8918ff9daa2e20fd",
+    "assets/fonts/carved-titles.css": "0e56f7903596ae6589075f23da9527487027f95663bd31fbd3a2379939fddc34",
+    "assets/fonts/header-eb-garamond.ttf": "7a12810bc65e638b7862cd796a3c83ea45d44c64011b9f9dccabebe9af992b2f",
+    "assets/fonts/header-noto-serif-sc.ttf": "e397ccfd6049eae8043ef76a5b252e98675df651f538adbde2161c7dfcd54f43",
+    "validation/tipografia-cabecalhos.cjs": "c1f57cfd992c64531e6d5be037029f420e027b4c4f2bb734f16292074089a538",
+    "validation/tipografia-telas.cjs": "7de4c247f59bda74749320df1b9605df673df16d15a283e1541b85e9bf0a1abb"
+  },
+  "titleTests": 21,
+  "protectedFiles": 54,
+  "backupFiles": 18,
+  "artChangedOutside": 0,
+  "documentationLinksChecked": [
+    {
+      "document": "DOCUMENTACAO.md",
+      "target": "docs/interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "PLANEJAMENTO_COMPARTILHADO.md",
+      "target": "docs/interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "docs/arte/PADROES_INTERFACE.md",
+      "target": "../interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "docs/arte/PADROES_INTERFACE.md",
+      "target": "../interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "docs/referencia/11-interface-e-controles.md",
+      "target": "../interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "docs/ranking/README.md",
+      "target": "../interface/tipografia-cabecalhos-a-20261211/README.md"
+    },
+    {
+      "document": "docs/instrucoes/README.md",
+      "target": "../interface/tipografia-cabecalhos-a-20261211/README.md"
+    }
+  ],
+  "package": {
+    "files": 931,
+    "bytes": 167338432
+  },
+  "browserAttempt": "Local browser access is unavailable for this chat",
+  "regressions": {
+    "catalog": "passed;75 items/15 skills/24 enemies;isolated existing checks",
+    "ranking": "passed;21 views/7 locales",
+    "instructions": "passed;119 visits/7 locales"
+  },
+  "failedAttempts": [
+    "catalog full-atlas test: native SkBitmap allocation failure; replaced with isolated behavior checks",
+    "initial header98: clipping; corrected to90;Chinese86",
+    "harness missing MutationObserver/FontFaceSet: safe fallback added, rerun passed",
+    "HTML delta verifier LF/CRLF mismatch: normalized line endings in comparison, actual edits unchanged"
+  ]
+}

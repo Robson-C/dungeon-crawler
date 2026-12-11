@@ -1,5 +1,31 @@
 "use strict";
 
+// Small engraved icons share a metallic finish and do not depend on system emoji fonts.
+const statShapes = {
+  damage: '<path d="m9 3 13 13-2 2L7 5Zm-3 4 13 13-2 2L4 9Z"/><path d="m3 16 5 5m-2-7 5 5m5-16 5 5m-7-2 5 5" fill="none"/>',
+  armor: '<path d="m12 2 9 4-2 10-7 6-7-6L3 6Z"/><path d="m12 5 6 3-1.5 7L12 19.5 7.5 15 6 8Z" fill="#334448"/><path d="M12 5v14.5l4.5-4.5L18 8Z" fill="#8b9591"/>',
+  power: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0Z"/><path d="M12 6v14M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1" fill="none" stroke="#3b4442"/>',
+  strength: '<path d="m5 17-2-6 3-1V5h3v5-7h3v7-7h3v7-5h3v8l-2 6H8Z"/><path d="M6 10h11M8 19v3h8v-3" fill="none"/>',
+  stamina: '<path d="m3 16 4-9 4-1 1 4-3 2 4 2 4-5 4 2-2 8-6 3-8-2Z"/><path d="m7 7 1-4 4 1-1 4"/>',
+  willpower: '<path d="m12 2 2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5Z"/><path d="m3 21 5-5m10-1 3 4" fill="none"/>',
+  maxHealth: '<path d="M12 21C-4 11 3-3 12 5c9-8 16 6 0 16Z"/><path d="m5 11 4 1 2-4 2 7 2-3h4" fill="none" stroke="#46514c"/>',
+  maxEnergy: '<path d="m12 2 8 8-3 10H7L4 10Z"/><path d="m12 2-4 8 4 10 4-10Z" fill="#a1c0c5"/><path d="M4 10h16" fill="none"/>',
+  fire: '<path d="M13 2c1 6-7 7-5 13 1-3 4-3 4-6 7 5 8 12 1 13-12 0-12-10-7-15-1 5 2 5 3 2Z"/>',
+  ice: '<path d="m12 2 6 9-3 11H9L6 11Z"/><path d="M12 2v20M6 11l6 3 6-3" fill="none" stroke="#566b70"/>',
+  poison: '<path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><circle cx="9" cy="15" r="1.5" fill="#405447"/><circle cx="15" cy="15" r="1.5" fill="#405447"/><path d="M10 19h4" fill="none" stroke="#405447"/>',
+  lightning: '<path d="M13 1 4 14h7l-1 9 10-14h-7Z"/>'
+};
+const statIconUrls = new Map();
+function inventoryStatIcon(stat) {
+  if (!statIconUrls.has(stat)) {
+    const element = stat.replace(/Damage|Resistance/g, "");
+    const shape = statShapes[stat] || statShapes[element] || statShapes.armor;
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><defs><linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#fff3da"/><stop offset=".45" stop-color="#b9b8ac"/><stop offset=".6" stop-color="#757e7b"/><stop offset="1" stop-color="#e7dac1"/></linearGradient></defs><g fill="url(#metal)" stroke="#c4bba6" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round">' + shape + '</g></svg>';
+    statIconUrls.set(stat, "data:image/svg+xml," + encodeURIComponent(svg));
+  }
+  return statIconUrls.get(stat);
+}
+
 function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, describeAbility, canReforge = () => false }) {
   const bagGrid = dialog.querySelector("#bag-slots");
   const feedback = dialog.querySelector("#inventory-feedback");
@@ -72,31 +98,6 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
     tooltip.style.top = `${Math.max(8, Math.min(slot.top, height - popup.height - 8))}px`;
   }
 
-  // Small engraved icons share a metallic finish and do not depend on system emoji fonts.
-  const statShapes = {
-    damage: '<path d="m9 3 13 13-2 2L7 5Zm-3 4 13 13-2 2L4 9Z"/><path d="m3 16 5 5m-2-7 5 5m5-16 5 5m-7-2 5 5" fill="none"/>',
-    armor: '<path d="m12 2 9 4-2 10-7 6-7-6L3 6Z"/><path d="m12 5 6 3-1.5 7L12 19.5 7.5 15 6 8Z" fill="#334448"/><path d="M12 5v14.5l4.5-4.5L18 8Z" fill="#8b9591"/>',
-    power: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0Z"/><path d="M12 6v14M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1" fill="none" stroke="#3b4442"/>',
-    strength: '<path d="m5 17-2-6 3-1V5h3v5-7h3v7-7h3v7-5h3v8l-2 6H8Z"/><path d="M6 10h11M8 19v3h8v-3" fill="none"/>',
-    stamina: '<path d="m3 16 4-9 4-1 1 4-3 2 4 2 4-5 4 2-2 8-6 3-8-2Z"/><path d="m7 7 1-4 4 1-1 4"/>',
-    willpower: '<path d="m12 2 2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5Z"/><path d="m3 21 5-5m10-1 3 4" fill="none"/>',
-    maxHealth: '<path d="M12 21C-4 11 3-3 12 5c9-8 16 6 0 16Z"/><path d="m5 11 4 1 2-4 2 7 2-3h4" fill="none" stroke="#46514c"/>',
-    maxEnergy: '<path d="m12 2 8 8-3 10H7L4 10Z"/><path d="m12 2-4 8 4 10 4-10Z" fill="#a1c0c5"/><path d="M4 10h16" fill="none"/>',
-    fire: '<path d="M13 2c1 6-7 7-5 13 1-3 4-3 4-6 7 5 8 12 1 13-12 0-12-10-7-15-1 5 2 5 3 2Z"/>',
-    ice: '<path d="m12 2 6 9-3 11H9L6 11Z"/><path d="M12 2v20M6 11l6 3 6-3" fill="none" stroke="#566b70"/>',
-    poison: '<path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><circle cx="9" cy="15" r="1.5" fill="#405447"/><circle cx="15" cy="15" r="1.5" fill="#405447"/><path d="M10 19h4" fill="none" stroke="#405447"/>',
-    lightning: '<path d="M13 1 4 14h7l-1 9 10-14h-7Z"/>'
-  };
-  const statIconUrls = new Map();
-  function statIcon(stat) {
-    if (!statIconUrls.has(stat)) {
-      const element = stat.replace(/Damage|Resistance/g, "");
-      const shape = statShapes[stat] || statShapes[element] || statShapes.armor;
-      const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><defs><linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#fff3da"/><stop offset=".45" stop-color="#b9b8ac"/><stop offset=".6" stop-color="#757e7b"/><stop offset="1" stop-color="#e7dac1"/></linearGradient></defs><g fill="url(#metal)" stroke="#c4bba6" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round">' + shape + '</g></svg>';
-      statIconUrls.set(stat, "data:image/svg+xml," + encodeURIComponent(svg));
-    }
-    return statIconUrls.get(stat);
-  }
 
   function showTooltip(slot) {
     if (forge) return;
@@ -142,7 +143,7 @@ function createInventoryView(dialog, { getSaleValue, canSell, onSell, onChange, 
       const symbol = document.createElement("img");
       symbol.className = "item-tooltip-stat-icon";
       symbol.dataset.stat = stat;
-      symbol.src = statIcon(stat);symbol.alt = "";
+      symbol.src = inventoryStatIcon(stat);symbol.alt = "";
       symbol.setAttribute("width", "23");symbol.setAttribute("height", "23");
       symbol.setAttribute("aria-hidden", "true");
       const label = document.createElement("span");

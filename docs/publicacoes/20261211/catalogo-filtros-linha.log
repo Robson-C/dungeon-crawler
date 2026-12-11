@@ -1,0 +1,24 @@
+Carved fonts unavailable; showing live text. Error: FontFaceSet unavailable
+    at createScreenHeaders (evalmachine.<anonymous>:55:23)
+    at evalmachine.<anonymous>:62:33
+    at evalmachine.<anonymous>:70:3
+    at Script.runInContext (node:vm:150:12)
+    at Object.runInContext (node:vm:302:6)
+    at run (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:193:24)
+    at Object.setup (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:209:5)
+    at setup (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-idiomas.cjs:10:20)
+    at main (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-filtros-linha.cjs:20:17)
+    at Object.<anonymous> (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-filtros-linha.cjs:67:1)
+Carved fonts unavailable; showing live text. Error: FontFaceSet unavailable
+    at createScreenHeaders (evalmachine.<anonymous>:55:23)
+    at evalmachine.<anonymous>:62:33
+    at evalmachine.<anonymous>:70:3
+    at Script.runInContext (node:vm:150:12)
+    at Object.runInContext (node:vm:302:6)
+    at run (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:193:24)
+    at Object.setup (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\harness.cjs:209:5)
+    at setup (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-idiomas.cjs:10:20)
+    at Object.main (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-idiomas.cjs:13:17)
+    at main (C:\Users\robson.colaco\.codex\worktrees\chaos-principal\dungeon-crawler\validation\catalogo-filtros-linha.cjs:64:19)
+{"entries":798,"items":525,"skills":105,"enemies":168,"missing":0,"gameStateUnchanged":true,"languagePreservesState":true,"nativeBrowser":false}
+{"labels":77,"measurements":231,"minSize":17,"nativeBrowser":false}

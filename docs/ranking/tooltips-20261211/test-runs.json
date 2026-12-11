@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-11",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-idiomas",
+        "chunk_id": "887eab",
+        "wall_time_seconds": 1.5215744,
+        "exit_code": 0,
+        "original_token_count": 65,
+        "output": "{\"passed\":true,\"languages\":[\"pt-BR\",\"en\",\"es\",\"ru\",\"zh-CN\",\"de\",\"fr\"],\"translatedViews\":21,\"attributes\":11,\"gearSlots\":7,\"skillSlots\":6,\"realIcons\":true,\"fullSheet\":true,\"sortBothDirections\":true,\"pagination\":true,\"immutableRecords\":true,\"removedTabs\":true}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-integracao",
+        "chunk_id": "115c00",
+        "wall_time_seconds": 4.6968566,
+        "exit_code": 0,
+        "original_token_count": 75,
+        "output": "{\"passed\":true,\"realFinishAndScore\":true,\"oncePerDeath\":true,\"integerStats\":true,\"buildAndGoblinAccessory\":true,\"sixSkillSlots\":true,\"testModeExcluded\":true,\"tableSortDetailsBack\":true,\"importExportUIRemoved\":true,\"storedRecordsPreserved\":true,\"originCombinationsEnded\":100,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "idioma-externo",
+        "chunk_id": "33c640",
+        "wall_time_seconds": 2.1572371,
+        "exit_code": 0,
+        "original_token_count": 63,
+        "output": "{\"passed\":true,\"realEntryPoint\":true,\"liveRunUnchangedAcrossSevenLanguages\":true,\"equipmentProfileAndRecordsUnchanged\":true,\"openHistoryTranslatedWithoutReopening\":true,\"selectionAndScrollPreserved\":true,\"initialWeaponIcon\":true,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "menu-idiomas",
+        "chunk_id": "11c361",
+        "wall_time_seconds": 1.0453753,
+        "exit_code": 0,
+        "original_token_count": 37,
+        "output": "PASS menu: 7 locales, labels/ARIA, persistence/reload/denial, safe fallback, settings focus/Escape/outside/navigation, profile/ranking preservation\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "ranking-modelo",
+        "chunk_id": "b4188b",
+        "wall_time_seconds": 2.2985435,
+        "exit_code": 0,
+        "original_token_count": 72,
+        "output": "{\"passed\":true,\"asyncCommit\":true,\"reload\":true,\"oncePerId\":true,\"immutableSnapshot\":true,\"testExcluded\":true,\"sortAndPagination\":true,\"maxRecords\":5000,\"recordsInserted\":5002,\"recordRetention\":true,\"quotaAndDenied\":true,\"invalidAtomic\":true,\"nativeIndexedDB\":\"separate browser test\"}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "name": "carregamento",
+        "chunk_id": "ebd381",
+        "wall_time_seconds": 2.6256149,
+        "exit_code": 0,
+        "original_token_count": 76,
+        "output": "{\"passed\":true,\"combinations\":100,\"noAnimationBeforeChoice\":true,\"foregroundSheets\":2,\"backgroundDelayMs\":30000,\"serialGapMs\":1500,\"priorityCancellation\":true,\"repeatAndSecondSessionCache\":true,\"localFile\":true,\"noCacheAndQuota\":true,\"timeout\":true,\"realStartFailureAndBack\":true,\"nativeBrowser\":false}\n"
+      }
+    },
+    {
+      "name": "tooltips-ranking",
+      "command": "node validation/ranking-tooltips.cjs",
+      "exit_code": 0,
+      "result": {
+        "passed": true,
+        "immediateCards": 84,
+        "languages": 7,
+        "skills": 15,
+        "fullSheet": true,
+        "immutableSnapshots": true,
+        "sharedGameModel": true,
+        "recordedAccumulatorGrants": true,
+        "healerAndGhost": true,
+        "baseAndEvolvedTranslations": true,
+        "edgesResizeDismissal": true,
+        "nativeBrowser": false
+      }
+    },
+    {
+      "name": "tooltip-compartilhado",
+      "command": "node validation/tooltip-apresentacao-compartilhada.cjs",
+      "exit_code": 0,
+      "result": {
+        "passed": true,
+        "liveCards": 30,
+        "actualEntryAndEvents": true,
+        "unchangedExpectedValues": true,
+        "readOnlyInspection": true,
+        "baseAndEvolved": true,
+        "deathHides": true,
+        "inventoryIconsAndHover": true,
+        "nativeBrowser": false
+      }
+    },
+    {
+      "name": "fontes-canvas",
+      "command": "node validation/ranking-tooltips-visual.cjs",
+      "exit_code": 0,
+      "result": {
+        "passed": true,
+        "sharedModelLayouts": 210,
+        "maximumEstimatedHeight": 361,
+        "fontCharacters": 343,
+        "addedFontBytes": 74668,
+        "fontEmbeddedIdentically": true,
+        "languages": [
+          "pt-BR",
+          "en",
+          "es",
+          "ru",
+          "zh-CN",
+          "de",
+          "fr"
+        ],
+        "preview": "cards-canvas.png",
+        "limitation": "Canvas approximation with shipped fonts/materials/icons; native CSS/hover not inspected because internal browser blocked file URL"
+      }
+    },
+    {
+      "name": "amostras-entrada-real",
+      "command": "node validation/ranking-samples-entry.cjs <Git privado>/codex-evidence/ranking-indexeddb-5000-20261210/test-runtime/package",
+      "exit_code": 0,
+      "result": {
+        "passed": true,
+        "realIndexScriptOrder": true,
+        "productionSeedingDefault": true,
+        "samples": 15,
+        "threePages": true,
+        "realDeathAdds16th": true,
+        "seedAndBrowseDoNotGrantTitles": true,
+        "storageEngine": "fake-indexeddb",
+        "nativeBrowser": false
+      }
+    }
+  ]
+}

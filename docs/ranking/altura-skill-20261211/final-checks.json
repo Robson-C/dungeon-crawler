@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "backupFiles": 12,
+  "protectedHashes": 241,
+  "onlyRuntimeChange": "ranking.css: explicit menu height instead of aspect-ratio",
+  "backUnchanged": true,
+  "testsPassed": [
+    "ranking-voltar",
+    "ranking-idiomas",
+    "ranking-rolagem",
+    "ranking-tooltips"
+  ],
+  "syntax": true,
+  "diffCheck": true,
+  "nativeBrowser": false,
+  "synced": false,
+  "published": false
+}

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "nativeBrowser": false,
+  "plaques": [
+    {
+      "file": "score.png",
+      "width": 608,
+      "height": 116,
+      "sha256": "15c1ed1751cd0efc004f00154dbaa17f6f4cac1772cebee2dddffbdc747d94e7",
+      "transparent": 2808,
+      "opaque": 67179
+    },
+    {
+      "file": "depth.png",
+      "width": 608,
+      "height": 116,
+      "sha256": "cff3e37ebcfc7db4084286682af3f9dfde44dd8a16cd934f6e771396f1fecdf1",
+      "transparent": 2713,
+      "opaque": 67242
+    },
+    {
+      "file": "history.png",
+      "width": 608,
+      "height": 116,
+      "sha256": "3f3ab663f395392626ccd2913289947ec3c1caaad900ab240fab600ed0b27703",
+      "transparent": 2808,
+      "opaque": 67179
+    },
+    {
+      "file": "back.png",
+      "width": 688,
+      "height": 112,
+      "sha256": "9c997bfc5206db08ddd5aa77a70d38dad7d4e62444dcea652a1a90594d069ca8",
+      "transparent": 2538,
+      "opaque": 73987
+    }
+  ],
+  "selectedInteriorExact": true,
+  "backgroundOnlyHeaderRegionChanged": true,
+  "changedPixels": 164771,
+  "importExportUIAbsent": true,
+  "fourVisibleControls": true,
+  "titleInsideLeftPanel": true,
+  "backBelowPanel": true,
+  "alphaAndOpaqueStoneChecked": true
+}

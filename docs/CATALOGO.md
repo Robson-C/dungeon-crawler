@@ -1,3 +1,7 @@
+> **Estado vigente — 11/12/2026:** Catálogo completo em pt-BR/en/es/ru/zh-CN/de/fr: retorno, abas, filtros, famílias, 75 itens, 24 inimigos, 15 habilidades e evoluções. Texto HTML separado das placas; estado/foco e regras preservados. Testes locais passaram; CSS nativo/aceite pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push. [Contrato atual](catalogo/idiomas-20261211/README.md). Notas datadas anteriores sobre idioma original ou tradução futura são históricas.
+
+> **Tamanho vigente — Principal local, 10/12/2026:** o catálogo usa o mesmo limite de largura do menu (1160 px, limitado pelo viewport/altura), com a mesma borda externa de 1 px. A ampliação exclusiva para 1600 px foi removida. [Contrato e validação](ranking/margens-telas-20261210/README.md). Proporção e estilos internos preservados; sem publicação/sync e com visual nativo pendente.
+
 # Catálogo do menu — 29/11/2026
 
 ## Fontes dos itens — conclusão de 05/12/2026
@@ -28,17 +32,15 @@ Campo Alvo descreve o destino/aplicação, não o tempo de lançamento. Tabela a
 | Inimigo | Prisão de Gelo, Corrente Elétrica, Veneno de Fraqueza, Controle Mental |
 | Local | Frasco Venenoso, Isca Ilusória |
 
-catalogSkillTargets relaciona IDs estáveis de habilidades a chaves semânticas self/around/direction/enemy/ground. catalogSkillTargetLabels guarda separadamente os cinco textos em português, facilitando sua futura tradução sem alterar metadados ou mecânicas. Os modos técnicos instant/target/direction/ground de abilities.js e a forma de selecionar/lançar continuam intactos. A tabela cobre as15habilidades; o teste de catálogo verifica todos os rótulos, incluindo Aura=Próprio. Inimigo na Corrente representa o primeiro alvo, com os saltos explicados na descrição. Não usar novamente Alvo:Alvo ou Imediato como destino.
+catalogSkillTargets relaciona IDs estáveis de habilidades a chaves semânticas self/around/direction/enemy/ground. catalogSkillTargetLabels conserva as cinco fontes em português; catalog-locales.js traduz sua apresentação nos sete idiomas, sem alterar metadados ou mecânicas. Os modos técnicos instant/target/direction/ground de abilities.js e a forma de selecionar/lançar continuam intactos. A tabela cobre as15habilidades; o teste de catálogo verifica todos os rótulos, incluindo Aura=Próprio. Inimigo na Corrente representa o primeiro alvo, com os saltos explicados na descrição. Não usar novamente Alvo:Alvo ou Imediato como destino.
 
 ### Unidade de efeitos periódicos — F2-UNIDADE-PULSO-20261204
 
 Terminologia vigente aprovada: **1 pulso = 0,5 s (500 ms)**, a unidade padrão de dano periódico. Frasco Venenoso e Aura de Fogo mostram **Dano por pulso** no rótulo e somente o valor, como20%doPoder, ao lado; não usar abreviação da unidade no valor. Duração usa8pulsos(4s)ou12pulsos(6s). Tooltip do Frasco informa1pulso=0,5s, sem mudar número de impactos, dano ou tempo. Raiva e veneno passivo mantêm a mesma unidade de0,5s. Nomes internos pcMs/durationPC são preservados por compatibilidade, sem aparecer ao jogador. Registros históricos/snapshots conservam a terminologia original e os usos de PC=computador continuam válidos. Esta atualização só está aplicada na Frente2, sem integração/publicação.
 
-### Tradução futura — diagnóstico, sem implementação
+### Tradução integral — Principal local, 11/12/2026
 
-Consulta de04/12/2026: não há carregador de idiomas/dicionários/função de tradução no runtime desta cópia. O único dataset.i18n no catálogo identifica nomes de habilidades, mas não traduz nada. Português está em index.html, catalog.js, definições de items/abilities/titles/character-rules e mensagens de game/inventory/title-view. IDs técnicos já separados dos nomes são um ponto útil para migração; o HTML atual declara pt-BR.
-
-As descrições/ficha são texto real editável, enquanto certas palavras do menu/abas estão pintadas nos fundos e seus botões HTML têm texto visual transparente. Traduzir apenas o HTML não muda essas palavras. Preparação futura proposta, ainda aguardando escopo/confirmacão: dicionário pt-BR por chaves estáveis, mensagens com parâmetros numéricos/pluralização e acesso comum; migração por sistema começando no catálogo. Textos pintados devem ser separados da arte em etapa visual própria. Não foram criados idiomas novos, seletor, regravação de arte ou migração global nesta entrega. Registrar português/inglês e textos mais longos nos testes futuros de encaixe; conservar valores do jogo fora das frases traduzidas.
+O diagnóstico de04/12 registrava a ausência de tradução e letras pintadas. Foi superado pela implementação confirmada P-CATALOGO-IDIOMAS-20261211: catalog-locales.js, catalog-typography.js e fundos-localized sem rótulos pintados. Usa o idioma do menu/seletor externo, mantém seleção/filtros/página/foco e não muda os modelos de combate. [Contrato, fontes, arte, testes e limites](catalogo/idiomas-20261211/README.md).
 
 Validação e evidências realmente executadas ficam no fechamento F2-CATALOGO-LAYOUT-20261204 da revisão operacional. Composições locais usam arte/fonte/textos reais e medidas do CSS; não equivalem a captura nativa. Registros históricos abaixo descrevem as etapas nas datas indicadas.
 
@@ -75,7 +77,7 @@ Escopo escolhido e confirmado pelo usuário: reproduzir a amostra de **itens em 
 ## Organização e dados
 
 - `catalog.js`: navegação, abas acessíveis pelo teclado, filtros, paginação, seleção, retorno pelo botão ou Esc e consulta às regras existentes.
-- `catalog.css`: composição nas coordenadas das três amostras de 1672 × 941; proporções para PC, sem rolagem. O catálogo usa mais largura disponível sem alterar o tamanho da partida ao voltar.
+- `catalog.css`: composição nas coordenadas das três amostras de 1672 × 941; proporções para PC, sem rolagem. A ampliação exclusiva do catálogo era o comportamento anterior; agora segue o limite comum do menu, sem alterar a regra de tamanho da partida.
 - `index.html`: botão e seção do catálogo; carrega o componente depois de `game.js`.
 - `assets/catalog/`: fundos preparados, bordas, placas e ilustrações recortadas. Textos variáveis, valores, controles e seleção permanecem em HTML.
 - `tools/prepare-catalog-art.cjs`: preparação offline e reproduzível das peças a partir das artes preservadas. Não é executado pelo jogo e não faz parte da bateria de testes.

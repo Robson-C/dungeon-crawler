@@ -1,0 +1,32 @@
+{
+  "result": "passed",
+  "date": "2026-12-04",
+  "protectedFiles": 1563,
+  "backupCopies": 2,
+  "sourceCopies": 3,
+  "alpha": true,
+  "currentReferenceExactRGBA": true,
+  "costumeReferenceExactCopy": true,
+  "syntax": "passed",
+  "diffCheck": "passed",
+  "newFilesOnlyIn": "previews/races/goblin-20261204",
+  "addedFiles": [
+    "previews/races/goblin-20261204/README.md",
+    "previews/races/goblin-20261204/comparacao-goblin.png",
+    "previews/races/goblin-20261204/generated-a.json",
+    "previews/races/goblin-20261204/generated-b.json",
+    "previews/races/goblin-20261204/generated-c.json",
+    "previews/races/goblin-20261204/goblin-a-agil.png",
+    "previews/races/goblin-20261204/goblin-atual.png",
+    "previews/races/goblin-20261204/goblin-b-robusto.png",
+    "previews/races/goblin-20261204/goblin-c-matreiro.png",
+    "previews/races/goblin-20261204/make-preview.cjs",
+    "previews/races/goblin-20261204/prompts.json",
+    "previews/races/goblin-20261204/traje-aventureiro-aprovado.png",
+    "previews/races/goblin-20261204/validacao.json"
+  ],
+  "activeGameChanged": false,
+  "integration": false,
+  "commit": false,
+  "push": false
+}

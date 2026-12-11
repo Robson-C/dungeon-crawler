@@ -1,0 +1,13 @@
+--- before/catalog.css
+
++++ catalog.css
+
+@@ -172,3 +172,7 @@
+
+ }
+ #game-catalog #catalog-back { font-size:calc(25 * var(--cu)); }
+ #game-catalog :is(h3,h4,p,dt,.catalog-plaque,.catalog-skill-label) { overflow-wrap:anywhere; }
++/* Filter names are whole, single-line labels; only their font size adapts. */
++#game-catalog :is(#catalog-item-filters,#catalog-skill-filters) button {
++  white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none;
++}

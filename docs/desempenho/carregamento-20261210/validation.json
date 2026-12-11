@@ -1,0 +1,49 @@
+{
+  "state": "implemented_and_tested_in_main_worktree_not_published",
+  "base": "b91ced1",
+  "networkCacheTests": {
+    "passed": true,
+    "actualRendererFactories": 100,
+    "noAnimationBeforeChoice": true,
+    "foregroundSheets": 2,
+    "delayMs": 30000,
+    "serialGapMs": 1500,
+    "priorityCancellation": true,
+    "repeatAcrossSessions": true,
+    "truncatedCacheRepair": true,
+    "overlappingRequest": true,
+    "quotaOrNoStorage": true,
+    "localFile": true,
+    "timeout": true,
+    "realStartFailureBackDOM": true
+  },
+  "productionRegression": {
+    "passed": true,
+    "modules": 99,
+    "geometryCases": 257400,
+    "sourceBoundsCalls": 418671,
+    "staticFramesPixelExact": 200,
+    "sourcesPreserved": 200
+  },
+  "package": {
+    "passed": true,
+    "bytes": 165075383,
+    "files": 900,
+    "combinations": 100,
+    "hudAndInventory": true,
+    "originalAtlasesAbsent": true,
+    "temporaryCopyRemovedAtClose": true
+  },
+  "monitor": {
+    "passed": true,
+    "frames": 9,
+    "identicalState": true
+  },
+  "syntaxScripts": 249,
+  "diffCheck": true,
+  "nativeBrowser": false,
+  "nativeBrowserError": "Local browser access is unavailable for this chat",
+  "offlineWholeSite": false,
+  "otherFrontsEdited": false,
+  "published": false
+}

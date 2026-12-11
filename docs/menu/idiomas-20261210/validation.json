@@ -1,0 +1,27 @@
+{
+  "applied": "Principal local",
+  "published": false,
+  "nativeBrowser": false,
+  "glyphCoverage": true,
+  "uniqueCharacters": 126,
+  "embeddedFontExact": true,
+  "fontFitChecks": 196,
+  "checks": {
+    "menu-idiomas": "passed",
+    "menu-idiomas-visual": "passed",
+    "ranking-integracao": "passed/100 combinations",
+    "character-loading": "passed",
+    "instrucoes-dom": "passed/7 topics/17 pages/in-memory adaptation",
+    "syntax": "passed",
+    "diff-check": "passed",
+    "protectedHashes": 14
+  },
+  "package": {
+    "files": 912,
+    "bytes": 167092977,
+    "changeFromPreviousBytes": 35529,
+    "fullPackageTestRepeated": false
+  },
+  "rankingNextStep": "planned only",
+  "backup": "C:\\Users\\robson.colaco\\Downloads\\CODEX\\Hack Slash\\dungeon-crawler\\.git\\worktrees\\dungeon-crawler\\codex-backups\\menu-idiomas-20261210"
+}

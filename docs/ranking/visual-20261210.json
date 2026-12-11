@@ -1,0 +1,100 @@
+{
+  "state": "applied_main_local",
+  "scope": "ranking menu plaque, ranking painted backdrop/panels/controls, instructions pagination plaques",
+  "protectedLogicHashesUnchanged": {
+    "ranking.js": "9c778b36d8dead741ad1deba08aadf3e810c1e1ed8cf7dbf1cc2185e8b1c716d",
+    "game.js": "6a73bb1d55fcee5cbfaec5c6e05629dce6cb06222b51fd19d15ccbb778e0fe45",
+    "instructions.js": "7c326475a0bfde729622ea87a6fa895f6528137b29ed58236e4cd2651e5608d7",
+    "instructions-content.js": "d46f5b6351a32316a9ba545f1c174ecf860212accfb6abb964ba26ffe9b53196"
+  },
+  "existingArtworkReused": [
+    "assets/creation-selector-plaque.png",
+    "assets/catalog/plaque.png",
+    "assets/instructions/background.webp"
+  ],
+  "nativeBrowser": false,
+  "nativeBrowserError": "Local browser access is unavailable for this chat",
+  "checks": {
+    "rankingUnit": true,
+    "rankingIntegration": true,
+    "originCombinationsEnded": 100,
+    "instructionsExistingDOMAssertions": {
+      "passed": true,
+      "topics": 7,
+      "pages": 17,
+      "readOnly": true,
+      "keyboardFocus": true,
+      "menuCatalogCreationRun": true,
+      "adaptation": "Existing test loaded in memory without artwork preload; awaited async startRunPending; stopped before obsolete Canvas composition, no tracked test modified"
+    },
+    "buttonTextFits": {
+      "metrics": [
+        {
+          "label": "Ranking",
+          "font": 32,
+          "needed": 170,
+          "available": 317
+        },
+        {
+          "label": "Ranking pessoal",
+          "font": 57,
+          "needed": 454,
+          "available": 836
+        },
+        {
+          "label": "Voltar ao menu",
+          "font": 26,
+          "needed": 244,
+          "available": 367
+        },
+        {
+          "label": "PontuaÃ§Ã£o",
+          "font": 24,
+          "needed": 150,
+          "available": 325
+        },
+        {
+          "label": "Profundidade",
+          "font": 24,
+          "needed": 183,
+          "available": 325
+        },
+        {
+          "label": "HistÃ³rico",
+          "font": 24,
+          "needed": 136,
+          "available": 325
+        },
+        {
+          "label": "Anterior",
+          "font": 23,
+          "needed": 138,
+          "available": 231
+        },
+        {
+          "label": "PrÃ³xima",
+          "font": 23,
+          "needed": 137,
+          "available": 231
+        },
+        {
+          "label": "PÃ¡gina 1 de 3",
+          "font": 19,
+          "needed": 133,
+          "available": 231
+        }
+      ],
+      "limitation": "Font measurements at reference dimensions, not native CSS layout"
+    },
+    "assetURLsExist": true,
+    "diffCheck": true
+  },
+  "packageManifest": {
+    "files": 903,
+    "bytes": 165103870,
+    "regenerated": true,
+    "wholePackageTestRerun": false
+  },
+  "otherFrontsEdited": false,
+  "published": false
+}

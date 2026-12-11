@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "locales": [
+    "pt-BR",
+    "en",
+    "es",
+    "ru",
+    "zh-CN",
+    "de",
+    "fr"
+  ],
+  "uiKeys": 49,
+  "contentCounts": {
+    "race": 10,
+    "class": 10,
+    "skill": 15,
+    "item": 75,
+    "title": 30,
+    "stat": 20,
+    "slot": 7,
+    "rarity": 3
+  },
+  "tabs": 21,
+  "immutableExport": true,
+  "sevenEquipmentSlots": true,
+  "sixSkills": true,
+  "iconsAndEmptySlots": true,
+  "liveLanguagePreservesSelectionTabScrollNotice": true,
+  "gearAndExternalControlSynchronized": true,
+  "unknownContentPreserved": true,
+  "translatedImportErrors": true,
+  "localDateFormatting": true,
+  "nativeBrowser": false
+}

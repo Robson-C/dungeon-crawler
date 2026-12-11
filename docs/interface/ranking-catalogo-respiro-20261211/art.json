@@ -1,0 +1,22 @@
+{
+  "builtInImagegen": true,
+  "source": "ranking-edit-source.png",
+  "sourceRegion": {
+    "left": 0,
+    "top": 0,
+    "width": 1672,
+    "height": 579
+  },
+  "target": "assets/ranking/table-background-v3.webp",
+  "region": {
+    "left": 0,
+    "top": 0,
+    "width": 1672,
+    "height": 579
+  },
+  "changedInside": 960356,
+  "changedOutside": 0,
+  "bytes": 1355796,
+  "sha256": "c02ee41a4ac6cf2876071d4192ffef844da8dca3eca9d243254bbb7bfdd5c47c",
+  "normalization": "Generated top frame begins near194 instead of requested173; use actual position in CSS. Composite the complete upper panel and join at its existing bronze divider y579; no seam across the middle of the texture. Lower character-details pixels preserved exactly."
+}

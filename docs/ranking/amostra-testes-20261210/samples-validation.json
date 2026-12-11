@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "samples": 15,
+  "defaultEntryPoint": true,
+  "version1To2Upgrade": true,
+  "realRecordPreserved": true,
+  "reloadWithoutDuplication": true,
+  "concurrentSeedWithoutDuplication": true,
+  "removalOnlyBatch": true,
+  "tombstonePreventsReinsertion": true,
+  "seedQuotaKeepsRealHistory": true,
+  "disabledMode": true,
+  "extraEquipmentAndSkillSlots": true,
+  "nativeBrowser": false
+}

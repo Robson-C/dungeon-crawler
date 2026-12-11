@@ -1,0 +1,32 @@
+{
+  "result": "passed",
+  "date": "2026-12-04",
+  "protectedFiles": 1577,
+  "manifestFiles": 1579,
+  "backupCopies": 2,
+  "sourceCopies": 3,
+  "alpha": true,
+  "priorRoundPreserved": true,
+  "referencesExact": true,
+  "syntax": "passed",
+  "diffCheck": "passed",
+  "addedFiles": [
+    "previews/races/goblin-greed-20261204/README.md",
+    "previews/races/goblin-greed-20261204/comparacao-goblin.png",
+    "previews/races/goblin-greed-20261204/generated-a.json",
+    "previews/races/goblin-greed-20261204/generated-b.json",
+    "previews/races/goblin-greed-20261204/generated-c.json",
+    "previews/races/goblin-greed-20261204/goblin-a-cobicoso.png",
+    "previews/races/goblin-greed-20261204/goblin-atual.png",
+    "previews/races/goblin-greed-20261204/goblin-b-possessivo.png",
+    "previews/races/goblin-greed-20261204/goblin-c-ostentador.png",
+    "previews/races/goblin-greed-20261204/make-preview.cjs",
+    "previews/races/goblin-greed-20261204/prompts.json",
+    "previews/races/goblin-greed-20261204/traje-aventureiro-aprovado.png",
+    "previews/races/goblin-greed-20261204/validacao.json"
+  ],
+  "activeGameChanged": false,
+  "integration": false,
+  "commit": false,
+  "push": false
+}

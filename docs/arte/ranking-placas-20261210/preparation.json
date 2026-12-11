@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "file": "score.png",
+      "width": 608,
+      "height": 116,
+      "flip": false,
+      "source": "button-source.png",
+      "interiorPixelsPreservedOnSelection": 55976
+    },
+    {
+      "file": "depth.png",
+      "width": 608,
+      "height": 116,
+      "flip": false,
+      "source": "alternate-source.png",
+      "interiorPixelsPreservedOnSelection": 56031
+    },
+    {
+      "file": "history.png",
+      "width": 608,
+      "height": 116,
+      "flip": true,
+      "source": "button-source.png",
+      "interiorPixelsPreservedOnSelection": 55976
+    },
+    {
+      "file": "back.png",
+      "width": 688,
+      "height": 112,
+      "flip": true,
+      "source": "alternate-source.png",
+      "interiorPixelsPreservedOnSelection": 61422
+    }
+  ],
+  "background": {
+    "width": 1672,
+    "height": 941,
+    "region": {
+      "left": 500,
+      "top": 0,
+      "right": 1430,
+      "bottom": 180
+    },
+    "feather": 14,
+    "changedPixels": 164771,
+    "allOtherRGBAExact": true
+  }
+}

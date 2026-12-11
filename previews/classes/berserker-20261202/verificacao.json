@@ -1,0 +1,112 @@
+{
+  "result": "passed",
+  "actualCrop": {
+    "rgbaExact": true,
+    "size": [
+      160,
+      144
+    ]
+  },
+  "generatedSources": [
+    {
+      "id": "A",
+      "file": "proposta-a.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1119582,
+      "solid": 428963,
+      "sha256": "97bbd9dc7dccbb7c11ca6f0100c33667f82b6654675ffdaa2c28d3bf74dbbef3",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "B",
+      "file": "proposta-b.png",
+      "dimensions": [
+        1322,
+        1190
+      ],
+      "clear": 1197561,
+      "solid": 355859,
+      "sha256": "b6320a8d6b9d7607fb2a9071209ee7bc230534e38007e6d701fa4e2374922a82",
+      "identicalToGenerated": true
+    },
+    {
+      "id": "C",
+      "file": "proposta-c.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "clear": 1131399,
+      "solid": 420406,
+      "sha256": "3f3132fde70c24c93590da0880fe845aaef13733994b4a517b9158b2a47ca7b9",
+      "identicalToGenerated": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "game.js",
+      "sha256": "b9bab42d7e9566537efbaceaa5f3a5b322d4c381df3fe18c76cfd713d190dc3a"
+    },
+    {
+      "file": "gameplay-art.js",
+      "sha256": "e191d27d895d08458a5992535479558316bac7e03c0902287a531f922a187df1"
+    },
+    {
+      "file": "style.css",
+      "sha256": "c3de57c8ef47b705b74099c3236d70ca238340e63b89e32adefb4e5f52002d75"
+    },
+    {
+      "file": "assets/characters/human-berserker.webp",
+      "sha256": "3154d0ed32067ecb4dcb7e5b11bbf6f4a84978dad1e43bae6d05786a26f9c792"
+    },
+    {
+      "file": "assets/characters/explorer/human-adventurer.webp",
+      "sha256": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca"
+    },
+    {
+      "file": "assets/characters/guardian-steel/human-guardian.webp",
+      "sha256": "ece0173ced9b95ac5da3be488aaa2463c2a52675f2aa6708b017545e27cf02d8"
+    },
+    {
+      "file": "assets/characters/elementalist-split/human-elementalist.webp",
+      "sha256": "69e67d3d47610f1961cc3c831cf370140bc109f115d01d3ffd86ad3f22bfac85"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/human-alchemist.webp",
+      "sha256": "9b0080941bc2e6703abb83d0efa775ae4b106f84b48e91c24b1616aa81ee087f"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/adventurer.webp",
+      "sha256": "62e474c5ec1c6e33e395e0c36f0e00b97909171a8b6ffcb8a044ea679dd63c4e"
+    },
+    {
+      "file": "assets/characters/lateral-run-eight/guardian.webp",
+      "sha256": "29e04cd719e81023833d6e372eb7eb4588d08c1d02d50760e4a1292d6e334790"
+    },
+    {
+      "file": "assets/characters/elementalist-split/elementalist.webp",
+      "sha256": "55c5bed7ea28b7431c824f9a43f2b1ae3dac22d2acacbc3c92de5c2f54889303"
+    },
+    {
+      "file": "assets/characters/poisoner-dark/alchemist.webp",
+      "sha256": "021d0d08826e6b65cf43944b6a7467f8c50f6460380ee9d6358c497ba2518500"
+    }
+  ],
+  "comparison": {
+    "size": [
+      1600,
+      830
+    ],
+    "visuallyInspected": true,
+    "displayHeights": [
+      380,
+      112
+    ]
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "limitation": "Prancha estática; não é screenshot nem teste de animação."
+}
