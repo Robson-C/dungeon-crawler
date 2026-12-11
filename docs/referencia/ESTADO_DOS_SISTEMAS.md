@@ -1,4 +1,4 @@
-> **Corte para publicação11/12/2026:** [recibo](../publicacoes/20261211/README.md) centraliza situação decommit/push eSHAremoto do carregamento, ranking e telas traduzidas. Após confirmação, avisos locais anteriores de publicação pendente desses recursos são históricos. Criação de personagem multilíngue permanece planejada.
+> **Publicado11/12/2026:** [recibo](../publicacoes/20261211/README.md) confirma commitfuncional 4e0c1c4 na master remota: carregamento, ranking e quatro telas traduzidas, testes/docs/skillportátil. Avisos locais anteriores de publicação pendente desses recursos são históricos. Criação de personagem multilíngue permanece planejada.
 
 ## Tipografia A dos três cabeçalhos — Principal local, 11/12/2026
 

@@ -1,6 +1,6 @@
 ## Publicação consolidada para continuar emcasa — 11/12/2026
 
-[Recibo atual](docs/publicacoes/20261211/README.md) registra o conjunto completo, conferência dasFrentes2/3,16verificações e situação deenvio. Estágios locais anteriores ficam históricos quando o recibo confirmar oSHAremoto. Próxima etapa escolhida: criação de personagem emseteidiomas, ainda pendente deproposta/implementação. Skillportátil versionada em.agents/skills/chaos-crawl-desenvolvimento.
+[Recibo publicado](docs/publicacoes/20261211/README.md): conjunto completo na master 4e0c1c4, push eSHAremoto conferidos; Frentes2/3preservadas,16verificações/279scripts aprovados. Avisos locais anteriores de publicação pendente desses recursos são históricos. Próxima etapa escolhida: criação de personagem emseteidiomas, ainda pendente deproposta/implementação. Skillportátil versionada em.agents/skills/chaos-crawl-desenvolvimento.
 
 ## Catálogo: filtros sem quebra — 11/12/2026
 

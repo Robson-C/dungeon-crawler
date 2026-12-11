@@ -1,6 +1,6 @@
 # Publicação consolidada — 11/12/2026
 
-**Candidata completa validada localmente; aguardando commit/push e confirmação do SHA remoto.** Pedido explícito do usuário para atualizar o GitHub e continuar em casa. Branch master; base local/remota conferida b91ced1. Este estado será atualizado após o envio. Não comprova implantação no GitHub Pages.
+**PUBLICADO NO GITHUB em11/12/2026.** Código, artes, documentação, skill e históricos enviados por avanço normal na master, commit [`4e0c1c4`](https://github.com/Robson-C/dungeon-crawler/commit/4e0c1c4d216e4d0134b4b10e8ed85a8529390f35). Push concluído e `git ls-remote origin refs/heads/master` confirmou exatamente esseSHA. [Confirmação](remote-confirmation.json). O commit posterior registra apenas recibo/continuidade; não altera a versão funcional testada. GitHub Pages não foi conferido.
 
 ## Conteúdo desta versão
 

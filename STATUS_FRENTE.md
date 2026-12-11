@@ -1,6 +1,6 @@
-## P-PUBLICACAO-20261211 — CANDIDATA COMPLETA / AGUARDA COMMIT E PUSH
+## P-PUBLICACAO-20261211 — PUBLICADO / REMOTO CONFERIDO
 
-Conjunto concluído revisado e16verificações aprovadas. Frentes2/3 conferidas: semnova funcionalidade;332arquivos históricos exclusivos preservados, semalterar origens. Carregamento, ranking5.000, quatro telas em7idiomas e skillportátil incluídos. Criação de personagem é próxima etapa, não implementada. [Recibo/limites](docs/publicacoes/20261211/README.md). Fontes ativas/sintaxe/pacote conferidos, CSSnativo eplaytest não certificados. Pedido explícito autoriza commit/push normalmaster; semsubagentes/forcepush/limpeza/sync reverso.
+Conjunto completo enviado na master em4e0c1c4, confirmado porls-remote. 16testes e279scripts aprovados. Frentes2/3semnovidades funcionais,332arquivos históricos preservados semalterar origens. Carregamento, ranking5.000, menu/Ranking/Como jogar/Catálogo em7idiomas, documentação e skillportátil publicados. Criação de personagem multilíngue continua próxima etapa, não implementada. [Recibo](docs/publicacoes/20261211/README.md). CSSnativo/playtest/Pages não certificados. Semsync reverso/subagentes/forcepush/limpeza; reserva encerrada. Próximo: Fetch/Pullmaster emcasa e consultar CONTINUAR_EM_OUTRO_PC.md.
 
 ## P-CATALOGO-FILTROS-LINHA-20261211 — NA PRINCIPAL / TESTADO LOCALMENTE
 
