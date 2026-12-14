@@ -2,7 +2,7 @@
 
 ## Começar aqui · 13/12/2026
 
-Esta entrega reúne as duas frentes de casa. [Conferir versão e verificações](docs/publicacoes/20261213/README.md). As datas e caminhos mais antigos abaixo são históricos. A criação de personagem, o inventário, as habilidades, a subida de nível e o placar final já receberam as alterações desta rodada.
+O GitHub recebeu as duas frentes de casa no commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f). O commit seguinte acrescenta o recibo. Depois de atualizar, `git merge-base --is-ancestor 2791f3f HEAD` deve terminar com código 0. [Conferir versão e verificações](docs/publicacoes/20261213/README.md). As datas e caminhos mais antigos abaixo são históricos. A criação de personagem, o inventário, as habilidades, a subida de nível e o placar final já receberam as alterações desta rodada.
 
 1. No computador do serviço, conferir `git rev-parse --show-toplevel`, `git status -sb`, `git worktree list` e `git remote -v`. Usar a Principal real do repositório `Robson-C/dungeon-crawler`. Preservar trabalho local ou divergente antes de integrar. Não copiar por cima de outra frente.
 2. Em uma Principal limpa na branch `master`, executar `git fetch origin` e conferir `git log -3 --oneline origin/master`. Atualizar com `git merge --ff-only origin/master`. Se não for avanço direto, comparar as alterações e pedir decisão sobre intenções incompatíveis. Conferir `git rev-parse HEAD` e `git rev-parse origin/master`.

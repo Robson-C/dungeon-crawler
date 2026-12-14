@@ -1,6 +1,6 @@
-## P-INTEGRACAO-PUBLICACAO-20261213 — INTEGRADA E VALIDADA NA PRINCIPAL
+## P-INTEGRACAO-PUBLICACAO-20261213 — PUBLICADA EM ORIGIN/MASTER
 
-Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O envio a origin/master depende de confirmação do SHA no remoto.
+Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O GitHub confirmou o commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f) em HEAD e master. O commit seguinte registra somente este recibo.
 ## P-DIAGNOSTICO-50-20261213 — DIAGNÓSTICO CONCLUÍDO NA PRINCIPAL
 
 Base 1439160 mais o trabalho local. [Relatório, método e limites](docs/balanceamento/diagnostico-20261213/README.md). O ensaio `validation/diagnostico-50.cjs` calculou 448 progressões condicionais, 39.424 duelos e 1.792 séries. A regeneração com foco total em Vigor merece o próximo teste. A hipótese não foi aplicada. Sem alteração do jogo, integração da Frente 2 ou publicação.

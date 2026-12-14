@@ -1,5 +1,7 @@
 # Chaos Crawl · entrega de desenvolvimento de 13/12/2026
 
+**Publicação confirmada no GitHub.** O avanço direto de `1439160` para [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f) foi verificado com `git ls-remote --symref origin HEAD refs/heads/master`. O hash remoto completo era `2791f3f08555db5e72800f3986c792486f63703f`, igual à Principal. A árvore local estava limpa após o envio dos 825 arquivos alterados. O commit seguinte apenas registra o recibo e atualiza os apontamentos de continuidade.
+
 A Principal consolidou as duas frentes de casa para continuar no trabalho. Base Git comum `14391601ef4660b36f1690a2feef7977e83def13` mais o manifesto local de 11/12. Destino autorizado `origin/master`. [Como retomar em outro computador](../../../CONTINUAR_EM_OUTRO_PC.md).
 
 ## O que entrou
