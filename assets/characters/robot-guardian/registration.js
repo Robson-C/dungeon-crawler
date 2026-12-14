@@ -208,7 +208,7 @@ const robotGuardianRegistration = {
       [
         151,
         160,
-        -35
+        -18
       ],
       [
         222,

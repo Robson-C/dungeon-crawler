@@ -5,7 +5,7 @@ const {setup}=require("./harness.cjs");
 
 async function main(){
   const profile={version:1,unlockedTitles:["quebra-ossos","caca-ratos","racha-cascos","dissolve-gosmas","exorcista","braco-forte","tenaz","resoluto","erudito","reforcado","toxicologista"],selectedTitle:"tenaz",unlockedRaces:[],unlockedClasses:[]};
-  const {run,elements,raster,loaded,inventory,races,classes}=await setup({profile});inventory.close();run("showMenu()");elements.get("play").dispatch("click");
+  const {run,elements,raster,loaded,inventory,races,classes}=await setup({profile});inventory.close();run("showMenu()");elements.get("play").dispatch("click");run("settleCharacterRolls()");
   raster.GlobalFonts.registerFromPath(path.resolve("assets/fonts/lora-variable.ttf"),"Preview Lora");
   const css=fs.readFileSync("titles.css","utf8");
   const lock=await raster.loadImage(Buffer.from(decodeURIComponent(css.match(/mask: url\("data:image\/svg\+xml,([^\"]+)"\)/)[1]).replace("stroke='white'","stroke='#b89a65'")));

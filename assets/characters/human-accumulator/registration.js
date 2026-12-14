@@ -206,9 +206,9 @@ const humanAccumulatorRegistration = {
         -45
       ],
       [
-        218,
-        119,
-        -35
+        152,
+        154,
+        -18
       ],
       [
         212,

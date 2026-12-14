@@ -125,7 +125,7 @@ const goblinPersonalizadoAccumulatorRegistration = {
       [
         224,
         76,
-        -150
+        -73
       ],
       [
         248,
@@ -207,9 +207,9 @@ const goblinPersonalizadoAccumulatorRegistration = {
         -50
       ],
       [
-        220,
-        112,
-        -40
+        148,
+        145,
+        -18
       ],
       [
         225,
@@ -244,16 +244,16 @@ const goblinPersonalizadoAccumulatorRegistration = {
       124
     ],
     [
-      217,
-      128
+      107,
+      149
     ],
     [
-      209,
-      115
+      108,
+      151
     ],
     [
-      211,
-      116
+      98,
+      147
     ],
     [
       89,

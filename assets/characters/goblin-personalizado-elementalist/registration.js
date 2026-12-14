@@ -125,7 +125,7 @@ const goblinPersonalizadoElementalistRegistration = {
       [
         219,
         98,
-        -150
+        -73
       ],
       [
         237,
@@ -207,9 +207,9 @@ const goblinPersonalizadoElementalistRegistration = {
         -50
       ],
       [
-        224,
-        118,
-        -40
+        163,
+        158,
+        -18
       ],
       [
         224,
@@ -217,9 +217,9 @@ const goblinPersonalizadoElementalistRegistration = {
         -55
       ],
       [
-        127,
-        82,
-        -145
+        222,
+        141,
+        -76
       ],
       [
         244,
@@ -248,12 +248,12 @@ const goblinPersonalizadoElementalistRegistration = {
       124
     ],
     [
-      200,
-      122
+      108,
+      153
     ],
     [
-      198,
-      117
+      94,
+      144
     ],
     [
       97,

@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen",
+  "prompt": "Very precise edit to image 1. Render the exact same two characters as the first image, with the exact very long LEGS SPREAD running pose of the FIRST reference, left character lighter brown leg trailing back and DARK SHADOWED leg extended forward HEEL FIRST to touch ground and knees nearly straight. Right character light leg forward, darker leg back. DUPLICATE arms only from image 2: in the LEFT figure shorten the reach of the trailing left arm beneath cape, point the forearm down and slightly back, trailing fist near waist just behind belt pouch and well inside cape as in image 2. Preserve the near arm/fist over the belly and all details. Do not shift the faces, clothes, or poses, keep red cape and exactly matching light and subdued colors as image 1. Careful to maintain soft muted darker slightly desaturated midtones and even neutral lighting on both figures, deep brown shadow on pants and dark boots. Keep fine original painterly details, no new highlights. Do not brighten. Leave fully transparent padding everywhere around each full figure. No props, weapons, background or ground shadow. Two wide strides straight out in a 2:1 landscape transparent sprite sheet.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/contact.png",
+    "assets/characters/lateral-run-eight/sources/run-v2/rise-v3.png"
+  ],
+  "transparent_background": true,
+  "sha256": "d333b7c44a9e22472c4ba1a9b1ff86d06585344a02e317ee30ccdce01e6a0246"
+}

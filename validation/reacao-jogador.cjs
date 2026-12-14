@@ -84,7 +84,7 @@ async function main() {
     hit();assert.equal(run("playerOrder"),null,state+" prevents automatic selection");
     suppressed++;
   }
-  fresh();equipAbility("fire");elements.get("ability-slots").children[0].dispatch("click");
+  fresh();equipAbility("fire");elements.get("ability-slots").children[0].dispatch("pointerdown",{button:2});
   hit();assert(reaction(),"The skill picker leaves automatic retaliation active");assert(run("abilities.isPicking()"));
 
   fresh();hit();clickWorld(240,160);assert.equal(run("playerOrder.type"),"move","A user click overrides retaliation");

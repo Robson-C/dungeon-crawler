@@ -1,0 +1,9 @@
+{
+  "tool": "imagegen",
+  "prompt": "Single full-body transparent game sprite, square image, exactly ONE character. Extract and carefully revise ONLY the BOTTOM LEFT character pose in the supplied sprite sheet. Keep that same face, hair, scale, build, costume, warm colors, folds, painted game art style, cape flaring to viewer left, planted feet apart, slight torso twist, eyes toward the viewer. Sharp details like original. From hair to boots, clear margin all around, transparent, no ground shadow.\nKey correction: lower the arm crossing his chest so his RIGHT closed gripping fist (the one crossing from viewer LEFT toward viewer right) finishes at his LOWER RIBS, centered halfway between the gold brooch and the belt buckle, slightly to the viewer right of the breastbone. Arm bent, right elbow in front of his side, forearm moving smoothly across stomach below chest in a relaxed follow-through, with a visible gloved clenched fist and thumb. It should look like a natural cross-body swinging motion, not a punch. The small gap between brooch and arm should clearly show his brown tunic. Keep the free hand farther behind to the right, well clear of his gripping fist. His gaze is straight at us, facing south as in the reference. No item held, no blade, no motion effects. Same character exactly. One pose only, no text.",
+  "reference": "golpe.png",
+  "referenceHash": "e2e72100db6b8e12be9190dfa7316ccb92cb67f3b7be9d18c35289db3423bd56",
+  "sha256": "6f6558012495f7c34d52dc15e8b92f196be523fe05d97db303f607bfae7b0dde",
+  "width": 1254,
+  "height": 1254
+}

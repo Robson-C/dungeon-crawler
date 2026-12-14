@@ -13,9 +13,7 @@ function createDemonScholarArt(baseArt = createGameplayArt()) {
   })));
   function figure(context,image,frame,x,y,sign,flashing) {
     context.save();
-    const shadow = context.createRadialGradient(x,y,1,x,y,9);
-    shadow.addColorStop(0,'#050b10a0');shadow.addColorStop(1,'#050b1000');
-    context.fillStyle=shadow;context.fillRect(x-9,y-3,18,6);
+    drawGroundShadow(context,x,y);
     context.translate(x,y);context.scale(sign,1);
     if(flashing)context.globalAlpha=.45;
     drawCharacterImage(context,image,frame.x,frame.y,320,288,-160*scale,-ground*scale,320*scale,288*scale);

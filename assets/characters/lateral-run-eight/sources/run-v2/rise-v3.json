@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen",
+  "prompt": "Precise small production sprite edit. First reference is the actual artwork to edit. Second reference is only to show the desired REAR ARM. Preserve original full figures pixel-faithfully wherever possible. Exactly TWO sprites SIDE BY SIDE, in a single 2:1 wide landscape sheet with TRUE TRANSPARENT background, one figure centered in each half with transparent padding. Both face screen right. No labels, extra poses, ground shadow, effects, weapons or background. Keep the exact original size, facial features, painterly fine texture, warm brown hair, subdued palette, SAME light and details of the adventurer in image 1. The near RIGHT arm visible over the leather vest is LOCKED unchanged in both figures, with front clenched fist just in front of stomach above brass belt buckle, elbow above pouch. Keep every detail of the costume, pouch and long red cape. ONLY change the two FAR trailing arms peeking out beneath the cape behind the torso. In each one make the bare forearm slant DOWN AND LEFT at about 45 degrees, cuff and closed gloved fist in a single natural straight line with forearm, no bent wrists. See image 2 for the correct intermediate arm angle. LEFT sprite in first image: the rear arm is currently reaching way too far back, SHORTEN its swing so the glove sits about one fist width behind the pouch, level with belt. Slightly bend elbow. RIGHT sprite: far wrist is currently kinked and arm hangs vertically, let that arm trail a little diagonally behind, forearm angling down-left with aligned fist just half a fist width behind the pouch, level with belt. Retain distinction in both poses. DO NOT CHANGE ANY LEGS IN IMAGE 1. Keep both forward knees raised, trailing boot extended toward the ground to the left exactly like image 1.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png",
+    "assets/characters/lateral-run-eight/sources/run-v2/reach.png"
+  ],
+  "transparent_background": true,
+  "sha256": "353beed6c22c70dc8bb50f871cf3db4f08cecc82fe294e0e79615cdcc938b011"
+}

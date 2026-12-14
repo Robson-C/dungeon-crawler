@@ -30,12 +30,12 @@ async function main(){
  run("gameLanguage.set('de')");assert.equal(panel.scrollTop,savedScroll);assert.equal(records().find(row=>row.dataset.recordId===selected).dataset.selected,"true");checkWindow();
  // Scroll alone never changes the inspected build.
  panel.scrollTop=0;await panel.fire("scroll");assert(text(el("ranking-detail")).includes("Stufe 14"));
- // Keyboard can traverse outside the mounted window and jump to both ends.
- await records()[0].children[1].children[0].fire("keydown",{key:"End"});visible=checkWindow();
+ // Keyboard leaves the current window unchanged. Scroll and click still select records.
+ await records()[0].children[1].children[0].fire("keydown",{key:"End"});assert.equal(panel.scrollTop,0);panel.scrollTop=savedScroll;await panel.fire("scroll");visible=checkWindow();
  assert(visible.some(row=>row.dataset.recordId==="scroll-0"&&row.dataset.selected==="true"));
  const bottom=visible.find(row=>row.dataset.selected==="true").children[1].children[0];
- await bottom.fire("keydown",{key:"ArrowUp"});assert(records().some(row=>row.dataset.recordId==="scroll-1"&&row.dataset.selected==="true"));
- await records().find(row=>row.dataset.selected==="true").children[1].children[0].fire("keydown",{key:"Home"});assert.equal(panel.scrollTop,0);assert.equal(records()[0].dataset.selected,"true");
+ await bottom.fire("keydown",{key:"ArrowUp"});assert.equal(records().find(row=>row.dataset.selected==="true").dataset.recordId,"scroll-0");await records().find(row=>row.dataset.recordId==="scroll-1").fire("click");assert(records().some(row=>row.dataset.recordId==="scroll-1"&&row.dataset.selected==="true"));
+ await records().find(row=>row.dataset.selected==="true").children[1].children[0].fire("keydown",{key:"Home"});assert.equal(panel.scrollTop,savedScroll);assert(records().some(row=>row.dataset.recordId==="scroll-1"&&row.dataset.selected==="true"));
  await el("ranking-order-history").fire("click");assert.equal(panel.scrollTop,0);assert.equal(records()[0].dataset.recordId,"scroll-4999");
  await el("ranking-order-history").fire("click");assert.equal(records()[0].dataset.recordId,"scroll-0");
  // Smaller viewport keeps exact physical spacer scale without mounting more rows.
@@ -53,7 +53,7 @@ async function main(){
    assert(113.4*unit<=row);assert(103.4*unit<=row);
    dimensions.push({width,equipmentHeight:113.4*unit,skillHeight:103.4*unit,nameHeight:37.4*unit,availableRow:row});
  }
- const result={passed:true,records:5000,maximumMountedRows:24,continuousExtent:true,middleAndLastReachable:true,keyboardBeyondWindow:true,lazyPortraits:true,selectionScrollLanguagePreserved:true,sortBothDirections:true,snapshotUnchanged:true,sheetAndPaginationRemoved:true,fixedRows:dimensions,nativeBrowser:false};
+ const result={passed:true,records:5000,maximumMountedRows:24,continuousExtent:true,middleAndLastReachable:true,keyboardNavigationDisabled:true,lazyPortraits:true,selectionScrollLanguagePreserved:true,sortBothDirections:true,snapshotUnchanged:true,sheetAndPaginationRemoved:true,fixedRows:dimensions,nativeBrowser:false};
  const out=path.join(root,"docs/ranking/altura-skill-20261211");fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"scroll-validation.json"),JSON.stringify(result,null,2));console.log(JSON.stringify(result));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

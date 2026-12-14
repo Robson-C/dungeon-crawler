@@ -124,7 +124,7 @@ const skeletonBlacksmithRegistration = {
       [
         219,
         76,
-        -150
+        -73
       ],
       [
         239,
@@ -208,7 +208,7 @@ const skeletonBlacksmithRegistration = {
       [
         126,
         166,
-        -40
+        -18
       ],
       [
         217,
@@ -216,9 +216,9 @@ const skeletonBlacksmithRegistration = {
         -55
       ],
       [
-        136,
-        72,
-        -145
+        232,
+        137,
+        -76
       ],
       [
         241,
@@ -239,20 +239,20 @@ const skeletonBlacksmithRegistration = {
   ],
   "lateralHands": [
     [
-      194,
-      129
+      89,
+      147
     ],
     [
-      187,
-      133
+      99,
+      153
     ],
     [
-      190,
-      125
+      96,
+      144
     ],
     [
-      179,
-      131
+      83,
+      146
     ],
     [
       100,

@@ -124,7 +124,7 @@ const skeletonBerserkerRegistration = {
       [
         220,
         77,
-        -150
+        -73
       ],
       [
         244,
@@ -159,8 +159,8 @@ const skeletonBerserkerRegistration = {
         -50
       ],
       [
-        100,
-        164,
+        201,
+        136,
         -50
       ],
       [
@@ -206,9 +206,9 @@ const skeletonBerserkerRegistration = {
         -50
       ],
       [
-        225,
-        111,
-        -40
+        133,
+        157,
+        -18
       ],
       [
         214,
@@ -239,20 +239,20 @@ const skeletonBerserkerRegistration = {
   ],
   "lateralHands": [
     [
-      190,
-      130
+      94,
+      154
     ],
     [
-      188,
-      139
+      102,
+      149
     ],
     [
-      184,
-      118
+      103,
+      143
     ],
     [
-      184,
-      124
+      90,
+      143
     ],
     [
       85,

@@ -4,8 +4,9 @@ const {setup} = require("./harness.cjs");
 async function main() {
   const {run,inventory,elements,clickWorld,equipAbility} = await setup();
   run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};drawInventoryFigure=()=>{};abilities.draw=()=>{}");
-  function fresh() {
-    run("startRun()");inventory.close();
+  async function fresh() {
+    await run("startRun()");
+    inventory.close();
     run(`floor.tiles.fill(1);floor.drops=[];floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:160,y:160,health:70,maxHealth:100,energy:200,maxEnergy:200,
         stamina:10,willpower:10,strength:12,power:10,armor:10,finished:false});
@@ -24,7 +25,7 @@ async function main() {
       effects:state.effects,missiles:state.missiles,scheduled:state.scheduled,iron:state.iron,
       orbs:state.orbs,decoy:state.decoy,cooldowns:[...state.cooldowns]};})())`);
   }
-  fresh();run("frame(100)");
+  await fresh();run("frame(100)");
   for(const [id,category,point]of [
     ["iron","ring",null],["decoy","necklace",{x:210,y:200}],
     ["hook","weapon",{x:160,y:60}],["poison","armor",{x:220,y:190}],
@@ -54,7 +55,7 @@ async function main() {
   assert.equal(run("abilities.inspect().iron.end"),4100,"Timed effects retain their original simulation deadline");
 
   // Six freely assignable points remain paused through the first five allocations.
-  fresh();run("floor.enemies=[];gainExperience(experiencePerLevel*3)");
+  await fresh();run("floor.enemies=[];gainExperience(experiencePerLevel*3)");
   assert.equal(run("levelUpPending"),6);assert.equal(elements.get("level-up-points").textContent,"6");
   assert.equal(elements.get("level-up-title").textContent,"Nível 4 alcançado");
   for(let point=0;point<5;point++){
@@ -64,7 +65,7 @@ async function main() {
   spend("strength",1);assert.equal(run("player.strength"),18);
 
   // The kill that levels up resolves before another enemy's ready hit in that same frame.
-  fresh();run(`player.xp=experiencePerLevel-1;player.health=20;player.armor=0;player.stamina=0;player.willpower=0;
+  await fresh();run(`player.xp=experiencePerLevel-1;player.health=20;player.armor=0;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:144,y:160,health:100,strength:99,state:'recovery',direction:0,remaining:1000}];`);
   // Put the blade at impact so both events are due in the same physics step.
@@ -77,7 +78,7 @@ async function main() {
   run("frame(90050)");assert(run("player.finished"),"The existing almost-ready attack resumes after real simulation time advances");
 
   // A poison pulse is one event; later pulses and the enemy stage wait for allocation.
-  fresh();equipAbility("poison");run(`player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
+  await fresh();equipAbility("poison");run(`player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:190,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:176,y:160,health:1000,strength:99,state:'recovery',remaining:1000}];
     abilities.assign(0,'poison');abilities.activate(0);abilities.confirm({x:190,y:160});frame(350);
@@ -89,7 +90,7 @@ async function main() {
   spend();run("frame(90000)");assert.equal(run("floor.enemies[1].health"),997,"A frozen poison pulse cannot execute again on resume");
 
   // A level gained on the first cut preserves the scheduled second cut exactly once.
-  fresh();equipAbility("double");run(`player.power=12;player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
+  await fresh();equipAbility("double");run(`player.power=12;player.xp=experiencePerLevel-1;player.stamina=0;player.willpower=0;
     floor.enemies=[{...enemySpawn,x:178,y:160,health:1,state:'recovery',remaining:1000},
       {...enemySpawn,x:184,y:166,health:100,state:'recovery',remaining:1000}];
     abilities.assign(0,'double');abilities.activate(0);abilities.confirm({x:190,y:150});`);
@@ -101,7 +102,7 @@ async function main() {
   run("frame(60200)");assert(Math.abs(run("floor.enemies[1].health")-(secondHealth-14))<1e-8);
 
   // Inventory remains live: the clock, regeneration and an enemy's attack still progress.
-  fresh();inventory.show();run(`floor.enemies=[{...enemySpawn,x:176,y:160,health:100,strength:18,
+  await fresh();inventory.show();run(`floor.enemies=[{...enemySpawn,x:176,y:160,health:100,strength:18,
     state:'windup',remaining:.01,direction:Math.PI}];regenerationElapsedMs=490;frame(500);`);
   assert.equal(run("gameTime"),500);assert(Math.abs(run("player.health")-(70-13.5+100*.05*.1**.2*.5))<1e-8,"Inventory permits K=30 damage and the approved HP pulse");
   assert.equal(run("regenerationElapsedMs"),490);

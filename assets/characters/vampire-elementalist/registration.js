@@ -206,9 +206,9 @@ const vampireElementalistRegistration = {
         -45
       ],
       [
-        231,
-        111,
-        -35
+        146,
+        153,
+        -18
       ],
       [
         230,
@@ -216,9 +216,9 @@ const vampireElementalistRegistration = {
         -45
       ],
       [
-        137,
-        68,
-        -125
+        238,
+        136,
+        -76
       ],
       [
         242,

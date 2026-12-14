@@ -208,7 +208,7 @@ const robotScholarRegistration = {
       [
         154,
         154,
-        -35
+        -18
       ],
       [
         225,
@@ -216,9 +216,9 @@ const robotScholarRegistration = {
         -35
       ],
       [
-        125,
-        80,
-        -125
+        220,
+        138,
+        -76
       ],
       [
         236,
@@ -239,12 +239,12 @@ const robotScholarRegistration = {
   ],
   "lateralHands": [
     [
-      204,
-      122
+      97,
+      158
     ],
     [
-      199,
-      120
+      98,
+      163
     ],
     [
       103,

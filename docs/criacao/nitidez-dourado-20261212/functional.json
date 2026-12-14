@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "languages": [
+    {
+      "locale": "pt-BR",
+      "heading": "Criar personagem",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "Não foi possível carregar. Confira sua conexão e tente novamente."
+    },
+    {
+      "locale": "en",
+      "heading": "Create character",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "Could not load. Check your connection and try again."
+    },
+    {
+      "locale": "es",
+      "heading": "Crear personaje",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "No se pudo cargar. Comprueba tu conexión e inténtalo de nuevo."
+    },
+    {
+      "locale": "ru",
+      "heading": "Создание героя",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "Не удалось загрузить. Проверьте соединение и повторите попытку."
+    },
+    {
+      "locale": "zh-CN",
+      "heading": "创建角色",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "加载失败，请检查网络连接后重试。"
+    },
+    {
+      "locale": "de",
+      "heading": "Charakter erstellen",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "Laden fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut."
+    },
+    {
+      "locale": "fr",
+      "heading": "Créer un personnage",
+      "attributes": 11,
+      "titles": 30,
+      "origins": 20,
+      "loadError": "Chargement impossible. Vérifiez votre connexion et réessayez."
+    }
+  ],
+  "profileAndSelectionPreserved": true,
+  "statsAndRunPreserved": true,
+  "noTranslationRNG": true,
+  "editableTitleCopy": true,
+  "lockedTitlePrivate": true,
+  "titleToggleAndSelectors": true,
+  "nativeBrowser": false
+}

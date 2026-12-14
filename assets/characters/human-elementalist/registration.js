@@ -206,9 +206,9 @@ const humanElementalistRegistration = {
         -45
       ],
       [
-        223,
-        120,
-        -35
+        151,
+        152,
+        -18
       ],
       [
         225,
@@ -216,9 +216,9 @@ const humanElementalistRegistration = {
         -45
       ],
       [
-        122,
-        83,
-        -125
+        220,
+        138,
+        -76
       ],
       [
         246,

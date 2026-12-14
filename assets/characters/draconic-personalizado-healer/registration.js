@@ -124,7 +124,7 @@ const draconicPersonalizedHealerRegistration = {
       [
         226,
         83,
-        -150
+        -73
       ],
       [
         240,
@@ -206,9 +206,9 @@ const draconicPersonalizedHealerRegistration = {
         -50
       ],
       [
-        224,
-        120,
-        -40
+        147,
+        156,
+        -18
       ],
       [
         226,
@@ -216,9 +216,9 @@ const draconicPersonalizedHealerRegistration = {
         -55
       ],
       [
-        136,
-        77,
-        -145
+        244,
+        135,
+        -76
       ],
       [
         249,
@@ -239,20 +239,20 @@ const draconicPersonalizedHealerRegistration = {
   ],
   "lateralHands": [
     [
-      212,
-      135
+      105,
+      145
     ],
     [
-      215,
-      136
+      112,
+      145
     ],
     [
-      216,
-      129
+      109,
+      146
     ],
     [
-      209,
-      130
+      102,
+      145
     ],
     [
       103,

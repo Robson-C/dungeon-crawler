@@ -24,7 +24,7 @@ async function main() {
     // its image before the first scheduled game frame: no world click needed.
     for(const [race,characterClass] of [["goblin","guardian"],["draconic","adventurer"]]) {
       elements.get("back-menu").dispatch("click");
-      elements.get("play").dispatch("click");
+      elements.get("play").dispatch("click");run("settleCharacterRolls()");
       const image=run(`gameplayArt.prepareCharacter('${race}','${characterClass}')`);
       const surface=image.surface;images.push([image,surface]);image.surface=null;
       races.forEach(option=>option.checked=option.value===race);

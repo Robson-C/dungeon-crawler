@@ -1,3 +1,7 @@
+## Atualização de 13/12/2026
+
+[Entrega consolidada](../publicacoes/20261213/README.md) · [Próximo estudo de balanceamento](../planejamento/BALANCEAMENTO_20261213.md) · [Revisão de sprites](../arte/revisao-sprites/RETOMADA.md). O redutor de regeneração e o novo cálculo de Poder continuam em planejamento.
+
 # Próximos sistemas e melhorias — decisões de 07/12/2026
 
 **Estado:** planejamento aceito pelo usuário; atualização de10/12 registra tela/fila do herói implementadas na Principal local por autorização própria. Demais itens continuam planejados. Principal mantém esta fonte canônica. Distribuição de execução às frentes depende de atribuição explícita. [Estado real](../referencia/ESTADO_DOS_SISTEMAS.md) · [Pendências](../referencia/PENDENCIAS.md) · [Plano central](../../PLANEJAMENTO_COMPARTILHADO.md).
@@ -50,11 +54,11 @@ Planejados e aceitos:
 - Sinalizar habilidade nova ou repetida, sem alterar o funcionamento de repetições/Acumulador.
 - Um único botão **Organizar** alterna os modos nesta sequência: **categoria → nível → ordem alfabética → categoria**. Primeiro clique ordena por categoria. Aplicar na mochila em fila contínua de slots: categorias consecutivas, sem cabeçalhos, separadores ou espaços reservados entre grupos. Não mover equipamentos vestidos.
 
-Proposta de detalhes para aprovação na etapa funcional: nível decrescente, nome A–Z, categorias numa ordem fixa correspondente à interface; desempates estáveis e vazios no fim. Mostrar o critério aplicado no próprio botão/tooltip sem três controles novos. Persistir ou reiniciar o ciclo ao abrir o inventário ainda precisa ser escolhido. Durante arrasto ou sacrifício reservado, não reorganizar de modo que a origem do item mude sob a ação; usar IDs de instância e bloquear/adicionar tratamento seguro.
+Decisão de 12/12. O botão dividido preserva o modo durante a partida. Geral percorre os três critérios. Categoria, Nível e Nome permitem inversão, começando sempre pela direção padrão, com nível do menor para o maior. Empates estáveis e vazios no fim. Durante arrasto ou reforja a ação fica bloqueada.
 
 Comparação precisa tratar o slot extra do Goblin (anel/colar) e dois destinos possíveis: não comparar silenciosamente com o slot errado. Definir escolha de referência sem presumir equipar/vender. Ordenar/proteger/comparar não pausa combate nem muda stats, XP, loot ou habilidade por si só.
 
-**Atual:** arrasto/troca/restrições, tooltip, venda e reforja estão ativos; esses novos controles não foram implementados em `inventory.js`.
+**Atualização da Principal em 12/12/2026.** [Comparativo e identificação de habilidades](../inventario/comparativo-20261212/README.md) implementados localmente. [Comparação simultânea por categoria](../inventario/controles-comparativo-20261212/README.md) aplicada, incluindo o espaço extra do Goblin. [Proteção por cópia](../inventario/protecao-20261212/README.md) aplicada na Principal. [Organização por modo](../inventario/organizacao-20261212/README.md) aplicada na Principal.
 
 ## 4. Conteúdo e áudio — prioridade revista
 
@@ -70,7 +74,7 @@ Depois, acrescentar inimigos/itens/classes/raças sobre o padrão consolidado. C
 - Guardar a figura do inventário e redesenhar quando arma/aparência/recursos visuais/contexto mudarem, sem deixar retrato vazio se o asset terminar de carregar depois. Hoje `drawRoom` chama `drawInventoryFigure` enquanto aberto.
 - Avaliar agrupamento dos scripts na distribuição, preservando fontes modulares e ordem/dependências, abertura local e depuração. Hoje o entrypoint possui248scripts únicos. Não afirmar ganho de FPS ou tamanho sem comparar a mesma versão.
 
-São otimizações futuras, não entregues pela redução de sprites. Comparar coletas F8 antes/depois; uma medição truncada de recursos não mede o download completo. Lista/pacote de157,41MiB é medição de arquivos, não tráfego inicial nem RAM total.
+São otimizações futuras, não entregues pela redução de sprites. Comparar coletas do monitor antes e depois; uma medição truncada de recursos não mede o download completo. Lista/pacote de157,41MiB é medição de arquivos, não tráfego inicial nem RAM total.
 
 ## 6. Cura evoluída — plano confirmado, execução pendente
 

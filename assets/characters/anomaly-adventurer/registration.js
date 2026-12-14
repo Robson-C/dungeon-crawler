@@ -206,9 +206,9 @@ const anomalyAdventurerRegistration = {
         -45
       ],
       [
-        238,
-        113,
-        -35
+        149,
+        149,
+        -18
       ],
       [
         236,
@@ -216,9 +216,9 @@ const anomalyAdventurerRegistration = {
         -45
       ],
       [
-        128,
-        73,
-        -125
+        248,
+        136,
+        -76
       ],
       [
         246,
@@ -239,20 +239,20 @@ const anomalyAdventurerRegistration = {
   ],
   "lateralHands": [
     [
-      212,
-      122
+      205,
+      137
     ],
     [
-      208,
-      118
+      207,
+      141
     ],
     [
-      208,
-      121
+      205,
+      136
     ],
     [
-      209,
-      120
+      204,
+      138
     ],
     [
       109,

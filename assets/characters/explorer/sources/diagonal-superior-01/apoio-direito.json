@@ -1,0 +1,18 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "A precise single full-body sprite edit of the FIRST image. A small pose correction: extend the planted RIGHT leg by straightening the knee a little. Keep the existing head position, hair, neck, pouch, face, cloak, arms and the SAME pose of the lifted back leg. The second image is a guide ONLY for how tall he should be and the leg length. Keep the boot on the RIGHT side grounded with toe pointing right, but move the PLANTED RIGHT boot slightly lower to near the bottom edge, with the knee of this leg still gently flexed. The boot to the LEFT stays raised and folded behind him showing sole. The character must stand slightly taller, nearly 90 percent of frame height, leave about 5 percent clear margin below boots. Keep character jogging AWAY to upper right in rear 3/4. Preserve hand painted style, compact proportions, lighting, and colors exactly. One figure only. Empty fists, no weapon. No shadow, no ground. True transparent background.",
+  "refs": [
+    {
+      "file": "dois.png",
+      "sha256": "05f1ae3a2e4174c66a7bbe3485b4171bc23b3801793a706936afd4745fe594be"
+    },
+    {
+      "file": "quatro.png",
+      "sha256": "a99aeb2a595aa644bdf5065bf5a9a6bc6595711e62b24dc54dea598d1f2053aa"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "95ff1c94d9eb0c2b9fd0eb2daca43d64751eb57f4ad8dbff2d8d640da74cb4d2"
+}

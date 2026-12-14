@@ -124,7 +124,7 @@ const draconicPersonalizedMonkRegistration = {
       [
         228,
         101,
-        -150
+        -73
       ],
       [
         246,
@@ -206,9 +206,9 @@ const draconicPersonalizedMonkRegistration = {
         -50
       ],
       [
-        218,
-        117,
-        -40
+        142,
+        154,
+        -18
       ],
       [
         234,
@@ -216,9 +216,9 @@ const draconicPersonalizedMonkRegistration = {
         -55
       ],
       [
-        123,
-        75,
-        -145
+        250,
+        134,
+        -76
       ],
       [
         253,
@@ -259,8 +259,8 @@ const draconicPersonalizedMonkRegistration = {
       149
     ],
     [
-      116,
-      189
+      115,
+      154
     ],
     [
       112,

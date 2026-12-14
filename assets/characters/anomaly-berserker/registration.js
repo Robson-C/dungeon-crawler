@@ -206,9 +206,9 @@ const anomalyBerserkerRegistration = {
         -45
       ],
       [
-        222,
-        115,
-        -35
+        130,
+        156,
+        -18
       ],
       [
         204,

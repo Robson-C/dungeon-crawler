@@ -1,0 +1,346 @@
+{
+  "checks": 3388,
+  "failures": [],
+  "traitHeights": [
+    {
+      "locale": "pt-BR",
+      "W": 908,
+      "used": 105.58239324894515,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "W": 925,
+      "used": 107.55915611814345,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "W": 1160,
+      "used": 134.88499578059074,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "W": 1672,
+      "used": 194.42044219409286,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "en",
+      "W": 908,
+      "used": 90.33981531042797,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "en",
+      "W": 925,
+      "used": 92.0311995177818,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "en",
+      "W": 1160,
+      "used": 115.41209885473178,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "en",
+      "W": 1672,
+      "used": 166.35261145268234,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "es",
+      "W": 908,
+      "used": 105.58239324894515,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "alchemist",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "es",
+      "W": 925,
+      "used": 107.55915611814345,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "alchemist",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "es",
+      "W": 1160,
+      "used": 134.88499578059074,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "alchemist",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "es",
+      "W": 1672,
+      "used": 194.42044219409286,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "alchemist",
+        "exorcista"
+      ]
+    },
+    {
+      "locale": "ru",
+      "W": 908,
+      "used": 94.54846919831223,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "ru",
+      "W": 925,
+      "used": 96.31864978902954,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "ru",
+      "W": 1160,
+      "used": 120.78879324894517,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "ru",
+      "W": 1672,
+      "used": 174.10246751054854,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "W": 908,
+      "used": 86.1311614225437,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "W": 925,
+      "used": 87.74374924653405,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "W": 1160,
+      "used": 110.0354044605184,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "W": 1672,
+      "used": 158.60275539481617,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "de",
+      "W": 908,
+      "used": 90.33981531042797,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "de",
+      "W": 925,
+      "used": 92.0311995177818,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "de",
+      "W": 1160,
+      "used": 115.41209885473178,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "de",
+      "W": 1672,
+      "used": 166.35261145268234,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "healer",
+        "equilibrado"
+      ]
+    },
+    {
+      "locale": "fr",
+      "W": 908,
+      "used": 105.58239324894515,
+      "available": 125.03741145268232,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "dissolve-gosmas"
+      ]
+    },
+    {
+      "locale": "fr",
+      "W": 925,
+      "used": 107.55915611814345,
+      "available": 127.35323158529233,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "dissolve-gosmas"
+      ]
+    },
+    {
+      "locale": "fr",
+      "W": 1160,
+      "used": 134.88499578059074,
+      "available": 159.3660393007836,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "dissolve-gosmas"
+      ]
+    },
+    {
+      "locale": "fr",
+      "W": 1672,
+      "used": 194.42044219409286,
+      "available": 229.11309270644966,
+      "worst": [
+        "snowman",
+        "accumulator",
+        "dissolve-gosmas"
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "creation-pt-BR.jpg"
+    },
+    {
+      "locale": "en",
+      "file": "creation-en.jpg"
+    },
+    {
+      "locale": "es",
+      "file": "creation-es.jpg"
+    },
+    {
+      "locale": "ru",
+      "file": "creation-ru.jpg"
+    },
+    {
+      "locale": "zh-CN",
+      "file": "creation-zh-CN.jpg"
+    },
+    {
+      "locale": "de",
+      "file": "creation-de.jpg"
+    },
+    {
+      "locale": "fr",
+      "file": "creation-fr.jpg"
+    }
+  ],
+  "nativeBrowser": false,
+  "limits": "Measured font metrics and Canvas reconstruction of CSS regions; not native CSS rendering."
+}

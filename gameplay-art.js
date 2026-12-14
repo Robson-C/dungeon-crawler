@@ -1,5 +1,20 @@
 "use strict";
 
+// Common to the world and sprite viewer. Draw before mirroring or bobbing.
+function drawGroundShadow(context,x,y) {
+  context.save();
+  context.translate(x,y);
+  context.scale(9,3);
+  const shade=context.createRadialGradient(0,0,0,0,0,1);
+  shade.addColorStop(0,"#050b109c");
+  shade.addColorStop(.38,"#050b1078");
+  shade.addColorStop(.78,"#050b101f");
+  shade.addColorStop(1,"#050b1000");
+  context.fillStyle=shade;
+  context.fillRect(-1,-1,2,2);
+  context.restore();
+}
+
 function characterAppearance(race, characterClass) {
   const anomalyReady = race === "anomaly" && additionalCharacterProfiles[`anomaly-${characterClass}`] && typeof globalThis["createAnomaly" + characterClass[0].toUpperCase() + characterClass.slice(1) + "Art"] === "function";
   const snowmanReady = race === "snowman" && !!additionalCharacterProfiles[`snowman-${characterClass}`];
@@ -456,12 +471,6 @@ function createGameplayArt() {
     }
     const frame = definition.frames[view.row * 8 + pose];
     const scale = definition.height / definition.referenceHeight;
-    context.save();
-    context.fillStyle = "#07111666";
-    context.beginPath();
-    context.ellipse(target.x, target.y, 5.5, 1.8, 0, 0, Math.PI * 2);
-    context.fill();
-    context.restore();
     context.save();
     if (target.type === "golem-magma") context.filter = `brightness(${1+.12*(.5+.5*Math.sin(now*Math.PI*2/1200))})`;
     const drawn = drawFigure(context, image, frame, scale, frame.ground, target.x, target.y,
@@ -1145,11 +1154,7 @@ function createGameplayArt() {
   function drawFigure(context, sheet, frame, scale, ground, x, y, facing, flashing, bob = 0) {
     const width = frame.w * scale, height = frame.h * scale;
     context.save();
-    const shadow = context.createRadialGradient(x, y, 1, x, y, 9);
-    shadow.addColorStop(0, "#050b10a0");
-    shadow.addColorStop(1, "#050b1000");
-    context.fillStyle = shadow;
-    context.fillRect(x - 9, y - 3, 18, 6);
+    drawGroundShadow(context,x,y);
     context.translate(x, y + bob);
     context.scale(facing, 1);
     if (frame.clip) {
@@ -1261,12 +1266,14 @@ function createGameplayArt() {
   // unchanged. Rows E/S/N/SE/NE; idle, four steps, three swing poses, recovery.
   const explorerFrames = [
     [[145,174,10],[124,169,-35],[209,126,-50],[211,132,-50],[145,152,-35],[129,92,-125],[239,99,0],[227,159,55],[144,173,10]],
-    [[132,178,70],[150,150,30],[164,150,-20],[133,153,80],[133,151,75],[118,89,-110],[225,106,10],[196,156,70],[132,178,70]],
-    [[209,168,60],[220,153,-50],[214,113,-80],[226,126,-75],[223,114,-75],[214,80,-150],[245,91,-60],[247,143,20],[209,168,60]],
-    [[147,173,25],[145,164,-35],[150,154,-50],[199,133,-50],[127,171,-35],[117,89,-125],[238,99,-5],[222,156,45],[147,173,25]],
-    [[202,169,20],[222,113,-50],[219,118,-50],[139,151,-40],[225,104,-55],[123,85,-145],[244,87,-45],[245,133,10],[206,161,20]]
+    [[132,178,70],[151,153,35],[163,151,29],[132,157,37],[130,153,49],[80,136,138],[125,187,86],[178,132,47],[124,161,66]],
+    [[209,168,60],[216,143,-53],[212,150,-57],[210,134,-62],[219,148,-56],[235,125,-19],[173,131,-78],[144,131,-148],[211,135,-30]],
+    [[147,173,25],[147,155,-38],[153,165,-42],[155,155,-38],[157,164,-34],[117,89,-125],[238,99,-5],[222,156,45],[147,173,25]],
+    [[202,169,20],[225,106,-48],[220,109,-52],[223,103,-56],[222,111,-52],[216,134,-76],[244,87,-45],[245,133,10],[206,161,20]]
   ].map((row,r)=>row.map(([fistX,fistY,angle],c)=>({
     x:c*320,y:r*288,w:320,h:288,anchorX:160,fistX,fistY,
+    gripRadius:r===1 && c>=5 ? [9.5,9.5,10,9.5][c-5] :
+      (r===1 || r===3) && c>=1 && c<=4 ? 9.5 : 0,
     weaponAngle:angle*Math.PI/180,weaponBehind:r===2||r===4,handCover:18
   })));
   // Measured only for the Human/Elementalist's split-coat whole-body art.
@@ -1413,16 +1420,16 @@ function createGameplayArt() {
   // 36 world units as the old four poses; attack and other views use their
   // original atlases. The whole pose/weapon is mirrored together for west.
   const lateralRunHands = {
-    adventurer: [[185,140],[180,140],[176,143],[167,139],[185,147],[183,153],[165,145],[176,138]],
+    adventurer: [[180,146,-35],[179,150,-32],[183,144,-34],[187,141,-38],[186,144,-39],[184,144,-36],[181,145,-34],[179,143,-35]],
     guardian: [[186,139],[180,146],[179,144],[170,143],[184,147],[182,155],[167,148],[170,140]]
   };
   function lateralRun(context, x, y, job, sign, stride, flashing, item) {
     const sheet = lateralRunSheets[job];
     if (!ready(sheet)) return false;
     const pose = ((Math.floor(stride / 4.5) % 8) + 8) % 8;
-    const [fistX, fistY] = lateralRunHands[job][pose];
+    const [fistX, fistY, angle = -35] = lateralRunHands[job][pose];
     const frame = { x: pose * 320, y: 0, w: 320, h: 288, anchorX: 160,
-      fistX, fistY, weaponAngle: -35 * Math.PI / 180, handCover: 18 };
+      fistX, fistY, weaponAngle: angle * Math.PI / 180, handCover: 18 };
     drawEquippedPose(context, sheet, frame, 21 / 236, 264, x, y, sign, flashing, item);
     return true;
   }
@@ -1441,6 +1448,8 @@ function createGameplayArt() {
     const { row, facing: sign } = characterView(direction);
     if (row === 0 && moving && !blade && lateralRun(context, x, y, "adventurer", sign, stride, flashing, item)) return true;
     let pose = moving ? 1 + Math.floor(stride / 9) % 4 : 0;
+    // Facing south, the raised knees (4, 2) precede the extended boots (3, 1).
+    if (row === 1 && moving && !blade) pose = 5 - pose;
     if (blade) pose = blade.phase < .83 ? 5 + (blade.sweep < .22 ? 0 : blade.sweep < .76 ? 1 : 2) : 8;
     // Mirroring the complete pose also mirrors its blade: keep chronological
     // wind-up/contact/follow-through on both sides, without swapping hands.
@@ -1581,7 +1590,16 @@ function createGameplayArt() {
     if (flashing) context.globalAlpha = .45;
     context.translate(x, y);
     context.scale(sign, 1);
-    const cover = frame.handCover || 10, half = cover / 2;
+    // Round the finger overlay for the front run so the corners cannot hide the guard.
+    const cover = frame.gripRadius ? 2*Math.ceil(frame.gripRadius) : frame.handCover || 10;
+    const half = cover / 2;
+    if (frame.gripRadius) {
+      context.beginPath();
+      context.arc((frame.fistX-frame.anchorX)*scale,(frame.fistY-ground)*scale,
+        frame.gripRadius*scale,0,2*Math.PI);
+      context.clip();
+      context.beginPath();
+    }
     drawCharacterImage(context,sheet, frame.x + frame.fistX - half, frame.y + frame.fistY - half, cover, cover,
       (frame.fistX - half - frame.anchorX) * scale, (frame.fistY - half - ground) * scale, cover * scale, cover * scale);
     context.restore();

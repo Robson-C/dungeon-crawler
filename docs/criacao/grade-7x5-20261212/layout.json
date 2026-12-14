@@ -1,0 +1,36 @@
+{
+  "checks": 1988,
+  "failures": [],
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "creation-pt-BR.jpg"
+    },
+    {
+      "locale": "en",
+      "file": "creation-en.jpg"
+    },
+    {
+      "locale": "es",
+      "file": "creation-es.jpg"
+    },
+    {
+      "locale": "ru",
+      "file": "creation-ru.jpg"
+    },
+    {
+      "locale": "zh-CN",
+      "file": "creation-zh-CN.jpg"
+    },
+    {
+      "locale": "de",
+      "file": "creation-de.jpg"
+    },
+    {
+      "locale": "fr",
+      "file": "creation-fr.jpg"
+    }
+  ],
+  "nativeBrowser": false,
+  "limits": "Measured font metrics and Canvas reconstruction of CSS regions; not native CSS rendering."
+}

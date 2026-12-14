@@ -124,7 +124,7 @@ const humanBerserkerRegistration = {
       [
         218,
         84,
-        -125
+        -73
       ],
       [
         246,
@@ -206,9 +206,9 @@ const humanBerserkerRegistration = {
         -45
       ],
       [
-        218,
-        120,
-        -35
+        135,
+        159,
+        -18
       ],
       [
         221,

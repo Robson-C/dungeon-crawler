@@ -1,0 +1,131 @@
+{
+  "capturedBeforeChange": true,
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "id": "game-catalog-title",
+      "text": "Catálogo",
+      "sha256": "2874cd9e36f8cb63b93c1331ba6a3954f49aa0a14e61d511de295865105a0553"
+    },
+    {
+      "locale": "pt-BR",
+      "id": "ranking-title",
+      "text": "Ranking",
+      "sha256": "a183a599404d6bde96020434a3659d7634f2a4507b784f3af0e0d89d7fffec0a"
+    },
+    {
+      "locale": "pt-BR",
+      "id": "help-title",
+      "text": "Como jogar",
+      "sha256": "ba68b336974b66f6f8768bf1c1997b10aad07416d45bee14f1e380421fb4f0ec"
+    },
+    {
+      "locale": "en",
+      "id": "game-catalog-title",
+      "text": "Catalog",
+      "sha256": "d4c6bfb9b9834126c58d691df084770101bcb037912719a0390af92ab12df472"
+    },
+    {
+      "locale": "en",
+      "id": "ranking-title",
+      "text": "Rankings",
+      "sha256": "15493ec94e98ef8eed71bcf32d584c9e58625fcabca89b143cba9f254d1eab96"
+    },
+    {
+      "locale": "en",
+      "id": "help-title",
+      "text": "How to play",
+      "sha256": "69d4679c01404da164a99d96b3b9b8a18ffc5ee32e58f20eda425c724ef798ef"
+    },
+    {
+      "locale": "es",
+      "id": "game-catalog-title",
+      "text": "Catálogo",
+      "sha256": "2874cd9e36f8cb63b93c1331ba6a3954f49aa0a14e61d511de295865105a0553"
+    },
+    {
+      "locale": "es",
+      "id": "ranking-title",
+      "text": "Clasificación",
+      "sha256": "d554201bb387617d22926f4f883abfff19117701dc761323f45307f4cf64e046"
+    },
+    {
+      "locale": "es",
+      "id": "help-title",
+      "text": "Cómo jugar",
+      "sha256": "8a87ae361134290ff1ad2334ae5e064b84f6550a9d26e77527ceadfecb9337bf"
+    },
+    {
+      "locale": "ru",
+      "id": "game-catalog-title",
+      "text": "Каталог",
+      "sha256": "e9cf11a75577d549717b9df0d07b251f658afcb261f0a816c5c95e7528742184"
+    },
+    {
+      "locale": "ru",
+      "id": "ranking-title",
+      "text": "Рейтинг",
+      "sha256": "9f250d00418dfcefa6198b2ccfc1a16c26324d46e557d5cb83e5db2d958ea095"
+    },
+    {
+      "locale": "ru",
+      "id": "help-title",
+      "text": "Как играть",
+      "sha256": "9b3d8d748030f301be163207551742bc2141c57e0490c5f5e5346c5b88e350da"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "game-catalog-title",
+      "text": "图鉴",
+      "sha256": "3f92011b21284cc2656bf5cf65b952a11e28cd2b96450865d77a899c5dd87be3"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "ranking-title",
+      "text": "排行榜",
+      "sha256": "14cffa44c65e614a980a92bc041857c5c02a3f213df8f49303a1bf0541f37e1a"
+    },
+    {
+      "locale": "zh-CN",
+      "id": "help-title",
+      "text": "游戏指南",
+      "sha256": "090bfb84c841493dd0b31fccbc8d6340629607d875923b598591a86b63243134"
+    },
+    {
+      "locale": "de",
+      "id": "game-catalog-title",
+      "text": "Katalog",
+      "sha256": "6d7e416e852031e0a67766861e572a816bc9e14e9ab6c1ff0533d414963f4e7d"
+    },
+    {
+      "locale": "de",
+      "id": "ranking-title",
+      "text": "Rangliste",
+      "sha256": "b7f4ab80b88d88fc65a4ad500a9f702edcb5fd9e69a6808b334c46238ca890e7"
+    },
+    {
+      "locale": "de",
+      "id": "help-title",
+      "text": "Spielanleitung",
+      "sha256": "19ba78fe50bc63fc63fe769131782c473d53bff6482b196e9fe6796ace89208e"
+    },
+    {
+      "locale": "fr",
+      "id": "game-catalog-title",
+      "text": "Catalogue",
+      "sha256": "11275aea1c083990d0c54a06e3d1a329298e26c32469238420f588960f5ba41d"
+    },
+    {
+      "locale": "fr",
+      "id": "ranking-title",
+      "text": "Classement",
+      "sha256": "b43c7a99d38eb29d6111c90cf5795a6b29453afed56cd4807c3e981ef766becb"
+    },
+    {
+      "locale": "fr",
+      "id": "help-title",
+      "text": "Comment jouer",
+      "sha256": "2c2fc98e5b4f356557a1acd5d2dba06885a4a112c04e5192c0241927040be34c"
+    }
+  ]
+}

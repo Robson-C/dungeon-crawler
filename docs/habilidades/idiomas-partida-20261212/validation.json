@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "languages": 7,
+  "cards": 210,
+  "baseAndEvolved": true,
+  "ghostHealing": true,
+  "pickerFocusAndSixthSlot": true,
+  "floorProgression": true,
+  "aimAndCooldownPreserved": true,
+  "noDoubleCast": true,
+  "translatedFeedbackDoesNotExtendExpiry": true,
+  "realResourceCost": 18,
+  "liveNumbersAndIconsPreserved": true,
+  "profileAndRankingUnchanged": true,
+  "nativeBrowser": false
+}

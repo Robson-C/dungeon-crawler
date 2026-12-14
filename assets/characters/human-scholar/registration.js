@@ -206,9 +206,9 @@ const humanScholarRegistration = {
         -45
       ],
       [
-        219,
-        112,
-        -35
+        134,
+        146,
+        -18
       ],
       [
         220,
@@ -216,9 +216,9 @@ const humanScholarRegistration = {
         -45
       ],
       [
-        127,
-        83,
-        -125
+        216,
+        142,
+        -76
       ],
       [
         241,

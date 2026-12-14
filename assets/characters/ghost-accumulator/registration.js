@@ -208,7 +208,7 @@ const ghostAccumulatorRegistration = {
       [
         164,
         148,
-        -35
+        -18
       ],
       [
         229,
@@ -216,9 +216,9 @@ const ghostAccumulatorRegistration = {
         -35
       ],
       [
-        133,
-        82,
-        -125
+        220,
+        136,
+        -76
       ],
       [
         233,

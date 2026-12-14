@@ -208,7 +208,7 @@ const robotHealerRegistration = {
       [
         153,
         156,
-        -35
+        -18
       ],
       [
         220,

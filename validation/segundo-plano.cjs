@@ -1,13 +1,15 @@
 "use strict";
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
-const {setup}=require("./harness.cjs");
+const {setup}=require("./catalogo-idiomas.cjs");
 async function main(){
   const {run,window,document,elements,inventory,bag,clickWorld,equipAbility,backgroundClock:clock}=await setup();
   const near=(a,b)=>assert(Math.abs(a-b)<1e-7,`${a} != ${b}`);
   run("drawRoom=()=>{};drawMinimap=()=>{};drawHudPortrait=()=>{};drawInventoryFigure=()=>{}");
+  // Finish the initial header paint before counting active game frames.
+  clock.flushFrame(0);
   function fresh(){
     document.hidden=false;clock.set(0);
-    run(`gameWindowFocused=true;startRun();inventory.close();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];floor.chests=[];
+    run(`gameWindowFocused=true;beginPreparedRun();inventory.close();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];floor.chests=[];
       floor.stairs={left:800,right:832,top:800,bottom:832};
       Object.assign(player,{x:160,y:160,health:20,maxHealth:100,energy:10,maxEnergy:100,strength:1,armor:0,stamina:10,willpower:10,finished:false});
       gameTime=0;previous=null;simulationDebtMs=0;regenerationElapsedMs=0;updateCamera();frame(0);`);
@@ -56,7 +58,7 @@ async function main(){
 
   // Both selection and aiming leave existing orders running.
   fresh();equipAbility("fire");inventory.close();clickWorld(300,160);
-  elements.get("ability-slots").children[0].dispatch("click");assert(run("abilities.isPicking()"));
+  elements.get("ability-slots").children[0].dispatch("pointerdown",{button:2});assert(run("abilities.isPicking()"));
   at(500);assert(run("player.x>160"));assert(run("playerOrder"));
   run("abilities.cancel();abilities.assign(0,'fire');player.energy=100;abilities.activate(0)");assert(run("abilities.isAiming()"));
   const aimingOrder=run("playerOrder");hide();clock.advance(1000);assert.equal(run("playerOrder"),aimingOrder);assert(run("abilities.isAiming()"));
@@ -80,7 +82,7 @@ async function main(){
   fresh();hide();assert(clock.next(180000));near(run("gameTime"),60000);near(run("simulationDebtMs"),120000);
   clock.advance(180000);near(run("gameTime"),180000);near(run("simulationDebtMs"),0);
   show();at(180000);near(run("gameTime"),180000);assert.equal(clock.pending(),0);
-  fresh();hide();const stale=clock.callback();run("startRun();floor.enemies=[]");const restarted=run("gameTime");stale();near(run("gameTime"),restarted);
+  fresh();hide();const stale=clock.callback();await run("startRun()");run("floor.enemies=[]");const restarted=run("gameTime");stale();near(run("gameTime"),restarted);
   assert.equal(clock.pending(),1,"Restart replaces the prior background timer");
   show();assert(clock.frames()<=1,"One RAF chain per active run");run("showMenu()");assert.equal(clock.pending(),0);assert.equal(clock.frames(),0);
 

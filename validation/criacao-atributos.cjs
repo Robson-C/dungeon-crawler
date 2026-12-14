@@ -4,7 +4,7 @@ const path = require("node:path");
 const {setup} = require("./harness.cjs");
 
 async function main() {
-  const {run,elements,races,classes,stats,inventory} = await setup();
+  const {run,elements,races,classes,stats,inventory,backgroundClock} = await setup();
   const keys=["strength","power","stamina","willpower","armor"];
   const racial={human:[10,10,10,10,10],draconic:[11,14,8,8,7],skeleton:[10,9,8,14,6],vampire:[10,10,10,9,5],
     goblin:[10,9,9,10,7],ghost:[9,9,10,10,6],demon:[10,10,9,9,7],robot:[11,8,10,8,11],anomaly:[10,10,10,10,8],snowman:[8,10,11,9,8]};
@@ -93,6 +93,7 @@ async function main() {
     for (const roll of Array.from({length:list.length},(_,index)=>[index/list.length,(index+1)/list.length-.000001]).flat()) {
       run(`Math.random=()=>${roll}`);
       elements.get(type+"-random").dispatch("click");
+      backgroundClock.flushFrame(backgroundClock.now()+1400);
       assert.equal(selected(list),list[Math.floor(roll*list.length)].value,"Dice uses every equal interval");
       assert.equal(selected(other),otherBefore,"Dice changes only its own row");
       assert.equal(elements.get(type+"-current").textContent,names[selected(list)]);
@@ -100,15 +101,16 @@ async function main() {
     run("Math.random=savedCreationRandom");
   }
 
-  // Entry rolls exactly once for each selector, even after returning from a run.
+  // Entry draws the two options first, then the two durations.
   for (const [a,b] of [[0,.999999],[.5,.25],[.75,0]]) {
     inventory.close();
-    run(`showMenu();globalThis.entryRolls=[${a},${b}];globalThis.entryRollCount=0;
+    run(`showMenu();globalThis.entryRolls=[${a},${b},.1,.9];globalThis.entryRollCount=0;
       Math.random=()=>{entryRollCount++;return entryRolls.shift();};`);
     elements.get("play").dispatch("click");
+    backgroundClock.flushFrame(backgroundClock.now()+1400);
     assert.equal(selected(races),races[Math.floor(a*races.length)].value);
     assert.equal(selected(classes),classes[Math.floor(b*classes.length)].value);
-    assert.equal(run("entryRollCount"),2);
+    assert.equal(run("entryRollCount"),4);
     assert.equal(elements.get("menu").hidden,true);
     assert.equal(elements.get("character-create").hidden,false);
     assert.equal(elements.get("game").hidden,true);

@@ -61,4 +61,12 @@
 #ability-tooltip[data-ability="chain"] #ability-tooltip-power { white-space: normal; overflow-wrap: anywhere; }
 .ability-tooltip-note,
 #ability-tooltip-note { margin: 10px 0 0; color: #a6b3aa; font-size: 10px; line-height: 1.4; text-align: center; }
+/* Localized live skills only. Keep shared ranking/inventory geometry intact. */
+#ability-panel[lang="zh-CN"], #ability-tooltip[lang="zh-CN"] {
+  font-family: "Lora", "Ranking Tooltip Noto Serif SC", "Catalog Noto Serif SC", "Menu Noto Serif SC", Georgia, serif;
+}
+#ability-tooltip-name, #ability-tooltip-description, #ability-tooltip-evolution,
+#ability-tooltip-note, #ability-tooltip-power-label, #ability-picker-title,
+#ability-choices :is(strong, small) { overflow-wrap: anywhere; }
+#ability-tooltip .ability-tooltip-resources > div { min-width: 0; }
 @container (max-width:700px) { .ability-slot { border-width: 3px; } }

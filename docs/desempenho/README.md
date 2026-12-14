@@ -21,9 +21,9 @@ Arquivos: `performance-monitor.js`, `performance-monitor.css`, dois imports no f
 ## Uso simples
 
 1. Abra o [index.html desta Principal](../../index.html) no navegador interno para esta cópia. Recarregue se já estava aberto.
-2. Aperte **F8**. A primeira abertura inicia a coleta. Dê um nome, como `Antes — PC de casa — teste1`.
-3. **F8** ou **Ocultar** esconde o painel, mantendo a coleta. Jogue normalmente.
-4. Ao terminar, abra com F8, clique **Parar** e depois **ExportarJSON**. O navegador baixa um arquivo local. Envie esse arquivo neste chat para análise.
+2. Desde 12/12/2026, abra o painel com `chaosPerformance.toggle()` no console de desenvolvimento. A primeira abertura inicia a coleta. Dê um nome, como `Antes — PC de casa — teste1`.
+3. **Ocultar** esconde o painel, mantendo a coleta. Jogue normalmente.
+4. Ao terminar, abra com `chaosPerformance.toggle()`, clique **Parar** e depois **ExportarJSON**. O navegador baixa um arquivo local. Envie esse arquivo neste chat para análise.
 5. **Nova coleta** descarta os dados anteriores e inicia outra. Exporte antes. Recarregar/fechar a página também perde a coleta não exportada.
 
 Para identificar uma situação, preencha **Trecho**, como `Combate com veneno`, e clique **Marcar trecho**. Isso acrescenta uma marca, sem mexer na partida. O relatório também separa automaticamente menu, criação, instruções, catálogo, partida, inventário, pausa de nível e fim.

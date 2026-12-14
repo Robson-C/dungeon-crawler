@@ -1,6 +1,30 @@
-## Melhorias futuras — 07/12/2026
+## Apresentação da venda — 12/12/2026
 
-Ativos: arrasto, restrição/troca de slots, tooltip, venda e reforja. Planejados: comparação com equipado, proteção contra venda/sacrifício, indicação de habilidade nova/repetida e botão Organizar cíclico categoria→nível→nome. Uma fila contínua, sem separadores ou lacunas entre categorias. [Regras e casos de borda](../planejamento/PROXIMOS_FLUXOS_20261207.md#3-inventário-comparação-proteção-e-organização). Não implementados; preservar item reservado/arrasto, Goblin e combate contínuo.
+[Placas e área de venda](../inventario/placas-venda-20261212/README.md). A área de venda do PC ganha fundo rebaixado e bolsa decorativa. O preço usa o mesmo evento de arrasto e as regras de proteção permanecem.
+
+## Organização da mochila — 12/12/2026
+
+As setas abrem a escolha do modo. Geral alterna categoria, nível e nome. Cada modo específico ordena ao ser escolhido e permite inverter a ordem. A configuração dura a partida. Arrasto e reforja bloqueiam o controle. [Comportamento e testes](../inventario/organizacao-20261212/README.md).
+
+## Proteção individual — 12/12/2026
+
+Botão direito alterna a proteção de uma cópia na mochila ou equipada. Bloqueia venda e sacrifício, inclusive de peça já reservada. Permite reforjar o item protegido. [Regras e testes](../inventario/protecao-20261212/README.md).
+
+## Dicas dos espaços — 12/12/2026
+
+Espaços da mochila e de equipamento mantêm aria-label e dispensam title em todos os idiomas. Os itens ocupados conservam os cartões de inspeção e comparação. [Teclado](11-interface-e-controles.md).
+
+## Comparativo de equipamentos — 12/12/2026
+
+Inspecionar a mochila compara os atributos diretos dos itens e indica habilidades novas, repetidas, mantidas ou perdidas. Todas as peças equipadas da categoria aparecem juntas, inclusive o acessório extra do Goblin quando corresponde. Cada troca recebe sua própria comparação. [Regras, arquivos e verificações](../inventario/controles-comparativo-20261212/README.md). Substitui o estado planejado de comparação e sinalização de habilidades indicado nas entradas anteriores.
+
+## Inventário em sete idiomas — 12/12/2026
+
+O idioma escolhido no menu atualiza a ficha, os espaços, as descrições dos itens, os avisos de coleta, a venda e a reforja. A apresentação consulta os identificadores sem modificar os itens ou os dados salvos. Mudar de idioma mantém arrasto, seleção e reserva do sacrifício. [Implementação e limites](../inventario/idiomas-20261212/README.md).
+
+## Melhorias de inventário — atualização de 12/12/2026
+
+Ativos: arrasto, restrição/troca de slots, tooltip, venda e reforja. Também ativos em 12/12, comparação com equipado, proteção contra venda e sacrifício e indicação de habilidade nova ou repetida. Organizar preserva itens protegidos e usa uma fila contínua.
 
 # Inventário, venda e reforja
 

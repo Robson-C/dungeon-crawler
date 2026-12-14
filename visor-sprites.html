@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chaos Crawl · Visor de sprites</title>
+  <link rel="stylesheet" href="tools/visor-sprites.css">
+  <script src="items.js" defer></script>
+  <script src="character-rules.js" defer></script>
+  <script src="character-resolution-data.js" defer></script>
+  <script src="character-resolution.js" defer></script>
+  <script src="gameplay-art.js" defer></script>
+  <script src="tools/visor-sprites.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div><small>Chaos Crawl · Revisão de sprites</small><h1 id="hero">Humano / Aventureiro</h1></div>
+    <div class="group">
+      <label>Raça<select id="race"></select></label>
+      <label>Classe<select id="job"></select></label>
+    </div>
+  </header>
+  <div id="loading" role="status">Carregando personagem…</div>
+  <fieldset id="panel" disabled aria-label="Revisão da animação">
+    <div class="toolbar">
+      <div id="directions" class="group" role="group" aria-label="Direção"></div>
+      <div id="actions" class="group" role="group" aria-label="Movimento">
+        <button id="idle">Parado</button>
+        <button id="run">Correr</button>
+        <button id="attack" title="Iniciar o golpe da pose atual (A)">Atacar</button>
+      </div>
+    </div>
+    <div id="pair">
+      <figure>
+        <figcaption><strong id="comparison">Anterior</strong> <span id="prev-label"></span></figcaption>
+        <canvas width="544" height="448" id="previous" aria-label="Quadro anterior"></canvas>
+        <div class="measure" id="prev-info"></div>
+      </figure>
+      <figure>
+        <figcaption><strong id="focus">Atual</strong> <span id="now-label"></span></figcaption>
+        <canvas width="544" height="448" id="current" aria-label="Quadro atual"></canvas>
+        <div class="measure" id="now-info"></div>
+      </figure>
+    </div>
+    <div class="toolbar">
+      <div class="group">
+        <button id="play">Pausar</button>
+        <button id="back" aria-label="Voltar um quadro" title="Voltar um quadro (←)">◀</button>
+        <button id="forward" aria-label="Avançar um quadro" title="Avançar um quadro (→)">▶</button>
+        <select id="speed" aria-label="Velocidade">
+          <option value="1">1×</option><option value="0.5">½×</option><option value="0.25">¼×</option>
+        </select>
+      </div>
+      <div class="group checks">
+        <label><input type="checkbox" id="armed" checked> Espada</label>
+        <label><input type="checkbox" id="marker"> Marcar mão</label>
+      </div>
+      <output id="position" aria-live="off"></output>
+    </div>
+    <div id="strip" role="group" aria-label="Escolha um quadro para pausar"></div>
+    <div class="toolbar analysis">
+      <div class="group checks">
+        <label><input type="checkbox" id="opposite"> Comparar meio ciclo</label>
+        <label><input type="checkbox" id="overlay"> Sobrepor poses</label>
+        <label><input type="checkbox" id="guides"> Eixo e chão</label>
+      </div>
+      <button id="resumePair" aria-pressed="false">Ver retomada</button>
+    </div>
+    <output id="inspection"></output>
+    <p id="hint"></p>
+  </fieldset>
+  <footer><span><kbd>←</kbd> <kbd>→</kbd> Quadro a quadro</span><span><kbd>Espaço</kbd> Reproduzir ou pausar</span><span><kbd>A</kbd> Atacar</span><span>Pose = linha e coluna do sprite, a partir de zero.</span></footer>
+</main>
+</body>
+</html>

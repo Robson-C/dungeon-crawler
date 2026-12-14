@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Create two new full-body poses of the LEFT adventurer in the reference. Leave his face, torso, palette and especially his arms the same: foreground gloved fist in front of his waist on top of his belt buckle, olive sleeve crossing in front of his chest. Keep rear arm BEHIND under cape with trailing fist, both elbows visible, far trailing arm now slightly more bent, pulling the fist about one hand width closer to pouch. Brown outfit with the same russet cape. Retain his exact right profile, both facing right. Preserve the original paint and color values. Two separate complete figures in a wide 2:1 strip. Change the legs only:\n1. Left figure stands on a vertical supporting foreground light brown leg, boot flat directly underneath his hip. His other knee is lifted high to the front, its boot close to the supporting shin with the heel tucked BACK and toes pointed DOWN. This is a passing phase of a run. Narrow horizontal spread, knee forward and up.\n2. Right figure is landing on his far leg with supporting boot slightly in front of the hips, standing knee bent a little. Near leg from pouch sweeps backwards, heel off the ground clearly lifted behind him, shin tilted up behind but not all the way parallel to the ground. Same arm positions as left figure. \nStrong continuity, appearance like one frame to the next of the same animation. No weapon, no background, no floor shadow, identical warm soft light, no halo. Leave margin around both.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png"
+  ],
+  "transparent_background": true,
+  "sha256": "49aed49a426c12697928bc2d47437ecf3bde0b6745f9861d7f97f2594702cb6e"
+}

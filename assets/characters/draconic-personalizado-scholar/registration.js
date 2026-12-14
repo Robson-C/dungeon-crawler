@@ -124,7 +124,7 @@ const draconicPersonalizedScholarRegistration = {
       [
         227,
         100,
-        -150
+        -73
       ],
       [
         246,
@@ -159,8 +159,8 @@ const draconicPersonalizedScholarRegistration = {
         -50
       ],
       [
-        103,
-        160,
+        217,
+        140,
         -50
       ],
       [
@@ -206,9 +206,9 @@ const draconicPersonalizedScholarRegistration = {
         -50
       ],
       [
-        226,
-        114,
-        -40
+        139,
+        155,
+        -18
       ],
       [
         224,
@@ -216,9 +216,9 @@ const draconicPersonalizedScholarRegistration = {
         -55
       ],
       [
-        128,
-        85,
-        -145
+        242,
+        142,
+        -76
       ],
       [
         249,
@@ -259,8 +259,8 @@ const draconicPersonalizedScholarRegistration = {
       158
     ],
     [
-      114,
-      179
+      108,
+      158
     ],
     [
       108,

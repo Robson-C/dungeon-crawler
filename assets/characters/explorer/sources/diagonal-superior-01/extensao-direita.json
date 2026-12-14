@@ -1,0 +1,14 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "Single complete 2D game sprite. Modify only the LEGS of this running character. Keep this exact back three-quarter camera angle and head size, costume, right fist out in front at screen right, both arms exactly as supplied. Keep the exact upper body. Change the lower half so that the leg immediately under the leather belt pouch (his RIGHT leg) is now the one trailing BACK behind. Show the RIGHT hip beside the pouch, and the right thigh going DIAGONALLY down-left ACROSS the other thigh clearly in the foreground. The right heel is kicking back, BIG visible sole near bottom just left of center, below the cape. His OTHER leg, the far LEFT leg, is passing FORWARD to the right side, with knee bent ahead and boot hanging below the knee, toe pointing to screen right, foreshortened as it's further away. More vertical, moderate stride, not a split. Bend both knees a bit more for natural running weight. The NEAR LEG must be visibly in FRONT of the distant leg at their crossing with no gap between the thighs. The distant thigh starts behind the near thigh and then appears to its right. Maintain original size, stance, aura of movement and lighting, 2D soft painted details and actual transparency. Single whole figure uncropped with margin. Empty hands. No weapons, labels, shadow or ground.",
+  "refs": [
+    {
+      "file": "tres.png",
+      "sha256": "57a43fa026edf237b6d868263392939fb41605164cfa18b207b422d5717659d6"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "c5609fea2ba536af0af1dad91d73dd9c9b705a6c1c25409d95c738987a90a388"
+}

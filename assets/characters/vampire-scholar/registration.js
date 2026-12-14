@@ -206,9 +206,9 @@ const vampireScholarRegistration = {
         -45
       ],
       [
-        214,
-        102,
-        -35
+        135,
+        149,
+        -18
       ],
       [
         224,
@@ -216,9 +216,9 @@ const vampireScholarRegistration = {
         -45
       ],
       [
-        126,
-        77,
-        -125
+        240,
+        139,
+        -76
       ],
       [
         244,

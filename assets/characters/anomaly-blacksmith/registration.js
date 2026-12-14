@@ -206,9 +206,9 @@ const anomalyBlacksmithRegistration = {
         -45
       ],
       [
-        213,
-        111,
-        -35
+        127,
+        153,
+        -18
       ],
       [
         220,
@@ -216,9 +216,9 @@ const anomalyBlacksmithRegistration = {
         -45
       ],
       [
-        136,
-        69,
-        -125
+        230,
+        124,
+        -76
       ],
       [
         243,

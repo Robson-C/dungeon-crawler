@@ -125,7 +125,7 @@ const goblinPersonalizadoMonkRegistration = {
       [
         227,
         83,
-        -150
+        -73
       ],
       [
         237,
@@ -207,9 +207,9 @@ const goblinPersonalizadoMonkRegistration = {
         -50
       ],
       [
-        222,
-        109,
-        -40
+        154,
+        155,
+        -18
       ],
       [
         228,
@@ -217,9 +217,9 @@ const goblinPersonalizadoMonkRegistration = {
         -55
       ],
       [
-        127,
-        77,
-        -145
+        220,
+        138,
+        -76
       ],
       [
         252,
@@ -248,12 +248,12 @@ const goblinPersonalizadoMonkRegistration = {
       122
     ],
     [
-      207,
-      121
+      99,
+      151
     ],
     [
-      208,
-      120
+      82,
+      141
     ],
     [
       99,

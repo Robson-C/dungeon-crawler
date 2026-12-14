@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 84" width="88" height="84">
+  <defs>
+    <linearGradient id="leather" x2=".75" y2="1">
+      <stop stop-color="#ffce78"/><stop offset=".38" stop-color="#bf6a28"/>
+      <stop offset=".72" stop-color="#813910"/><stop offset="1" stop-color="#431b11"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".28" y2="1">
+      <stop stop-color="#fffaca"/><stop offset=".35" stop-color="#ffda65"/>
+      <stop offset=".72" stop-color="#e28a1e"/><stop offset="1" stop-color="#914207"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="44" cy="73" rx="41" ry="8" fill="#090402" opacity=".8"/>
+  <g stroke="#261309" stroke-width="3" stroke-linejoin="round">
+    <path d="M27 24 14 9l11 1 5-7 10 5 12-3-6 18Z" fill="url(#leather)"/>
+    <path d="M24 25C19 34 2 43 5 61c2 12 16 16 35 14 19-1 30-7 28-22-2-11-15-21-23-28Z" fill="url(#leather)"/>
+  </g>
+  <path fill="#63280e" d="m24 10 9 10-2-14 6 14 11-11-5 13-15 1ZM16 41l14-14-8 18 5-5-5 15-4-7-9 12ZM37 27l12 24-1-11 13 12-18-24Z"/>
+  <path fill="#eda655" d="M9 53q4-13 16-21l-5 8 2-1Zm17-11 6-14 2 18-3 15-6-6Zm9-12 7 12-1-6Z"/>
+  <path d="M9 62q5 11 29 9" fill="none" stroke="#c67836" stroke-width="2"/>
+  <path d="M22 22q12-4 25-1l-1 7q-12-3-23 1Z" stroke="#49220c" stroke-width="2" fill="url(#brass)"/>
+  <path d="m29 20-3 7m10-8-3 7m10-6-3 6" fill="none" stroke="#844216" stroke-width="2"/>
+  <path d="M43 23q23-5 12 8-4 3-12-8m1 1q14 16 12 25" fill="none" stroke="#ffcc59" stroke-width="3"/>
+  <g stroke="#63300a" stroke-width="2.2">
+    <path d="M53 53h29v16q-2 8-29 3Z" fill="#cd7620"/>
+    <path d="M53 59q14 6 29-1m-29 7q15 6 29-1" fill="none"/>
+    <ellipse cx="67.5" cy="52" rx="14.5" ry="6.5" fill="url(#brass)"/>
+    <circle cx="45" cy="63" r="15" fill="url(#brass)"/>
+    <circle cx="45" cy="63" r="10.5" fill="#e8981d" stroke="#ffe788"/>
+  </g>
+  <path d="m45 55 6 8-6 8-6-8Z" fill="#934308"/>
+  <path d="M45 55v12l-6-4Zm10-4 11-4 10 2-10 1Z" fill="#fff0a0"/>
+  <path d="m65 38 1.8 5.2L72 45l-5.2 1.8L65 52l-1.8-5.2L58 45l5.2-1.8Z" fill="#fff6c4"/>
+</svg>

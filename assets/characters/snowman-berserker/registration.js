@@ -208,7 +208,7 @@ const snowmanBerserkerRegistration = {
       [
         154,
         151,
-        -35
+        -18
       ],
       [
         231,

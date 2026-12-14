@@ -185,9 +185,9 @@ async function main(){
   assert.equal(state().skillPage,skillPages-1);assert(get("catalog-skills-next").disabled);click("catalog-skills-next");assert.equal(state().skillPage,skillPages-1);
   for(let i=1;i<skillPages;i++)click("catalog-skills-previous");assert.equal(get("catalog-skills-page").textContent,`1 / ${skillPages}`);
   for(const button of get("catalog-skill-filters").children){button.dispatch("click");assert.equal(state().skillPage,0);assert(get("catalog-skill-grid").children.length);}
-  get("catalog-tab-skills").dispatch("keydown",{key:"ArrowRight"});assert.equal(state().view,"items");
-  get("catalog-tab-items").dispatch("keydown",{key:"End"});assert.equal(state().view,"skills");
-  get("catalog-tab-skills").dispatch("keydown",{key:"Home"});assert.equal(state().view,"items");
+  get("catalog-tab-skills").dispatch("keydown",{key:"ArrowRight"});assert.equal(state().view,"skills");view("items");
+  get("catalog-tab-items").dispatch("keydown",{key:"End"});assert.equal(state().view,"items");view("skills");
+  get("catalog-tab-skills").dispatch("keydown",{key:"Home"});assert.equal(state().view,"skills");view("items");
   for(const id of tabs){view(id);for(const other of tabs)assert.equal(get("catalog-tab-"+other).attrs["aria-selected"],String(other===id));}
   document.dispatch("keydown",{code:"Escape"});assert(get("game-catalog").hidden&&!get("menu").hidden);assert.equal(document.activeElement,get("open-game-catalog"));
   click("open-game-catalog");click("catalog-back");assert(get("game-catalog").hidden&&!get("menu").hidden);

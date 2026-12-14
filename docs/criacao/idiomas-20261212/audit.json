@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "protectedFiles": [
+    {
+      "file": "character-rules.js",
+      "sha256": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa"
+    },
+    {
+      "file": "titles.js",
+      "sha256": "7116d7a91093c5dceb31d60f9ae3acf3bfd951ec03e95885c08fc3b7301f175c"
+    },
+    {
+      "file": "items.js",
+      "sha256": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28"
+    },
+    {
+      "file": "abilities.js",
+      "sha256": "94ac2b4c090b30a37ed3f16f5b107369c90199b9fbb7639d5f0a3a21943c87d8"
+    },
+    {
+      "file": "ranking.js",
+      "sha256": "afe6d9429f18f8c609dac0eb3537efa8e318b90eebf3252ff94e8c18907e85d8"
+    },
+    {
+      "file": "character-loading.js",
+      "sha256": "eb9c86e4d4ad0d9345f31ff8dbcee67a0023f4d588422e050af43eb0184facac"
+    },
+    {
+      "file": "assets/chaos-crawl-creation-floor.png",
+      "sha256": "a8ef0d0431c5198a990b36c6bdea25dccae25ceb0ad517126a721726ac54512c"
+    },
+    {
+      "file": "assets/chaos-crawl-creation.png",
+      "sha256": "f969b93294a463e08a858bdd6f9947b85ae416cd923e3ccc6df3b2ef56009ab2"
+    }
+  ],
+  "syntax": 10,
+  "importsPresent": 298,
+  "uniqueIDs": 278,
+  "packageFiles": 941,
+  "packageBytes": 171952708,
+  "localCSSFontsPresent": true,
+  "base": "14391601ef4660b36f1690a2feef7977e83def13",
+  "publication": false,
+  "synchronization": false,
+  "nativeBrowser": false
+}

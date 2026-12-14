@@ -208,7 +208,7 @@ const robotAdventurerRegistration = {
       [
         151,
         150,
-        -35
+        -18
       ],
       [
         230,
@@ -216,9 +216,9 @@ const robotAdventurerRegistration = {
         -35
       ],
       [
-        133,
-        71,
-        -125
+        232,
+        136,
+        -76
       ],
       [
         239,

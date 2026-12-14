@@ -107,24 +107,24 @@ const demonElementalistRegistration = {
         -35
       ],
       [
-        132,
-        134,
-        -40
+        220,
+        119,
+        -39
       ],
       [
-        126,
-        143,
-        -35
+        220,
+        120,
+        -39
       ],
       [
-        127,
-        137,
-        -35
+        216,
+        119,
+        -39
       ],
       [
         223,
         94,
-        -125
+        -73
       ],
       [
         235,
@@ -206,9 +206,9 @@ const demonElementalistRegistration = {
         -45
       ],
       [
-        234,
-        114,
-        -35
+        144,
+        159,
+        -18
       ],
       [
         237,
@@ -216,9 +216,9 @@ const demonElementalistRegistration = {
         -45
       ],
       [
-        115,
-        80,
-        -125
+        238,
+        140,
+        -76
       ],
       [
         245,
@@ -231,7 +231,7 @@ const demonElementalistRegistration = {
         35
       ],
       [
-        241,
+        234,
         159,
         15
       ]

@@ -1,5 +1,13 @@
 # Correção da corrida lateral — Aventureiro e Guardião
 
+## Aventureiro humano em 12/12/2026
+
+O piloto lateral-04 da Frente 2 calibra as cores da lateral do Humano/Aventureiro. [Antes e depois](../../../docs/arte/revisao-sprites/lateral-04/human-adventurer/comparar.html). As referências de 02/12 abaixo permanecem históricas para o Aventureiro. O Guardião conserva o desenho anterior.
+
+Sobre as poses de lateral-03, o empacotador usa a paleta material-key.png (cabelo, couro, manga, capa na ordem de leitura) e as amostras de materials-adventurer.json para ajustar os tons das figuras antes de exportar. Os pesos suaves levam em conta posição e cor nas duas escalas. Nenhuma leitura de pixels adicional na partida. A opção do módulo build({original:true}) reproduz a versão anterior para a validação. A sombra pertence ao desenho do chão em gameplay-art.js, fora do atlas.
+
+O empacotador atual é `node tools/pack-explorer-lateral.cjs`. Por padrão verifica o estado e com `--apply` recompõe o atlas, redução, registros e metadados, exigindo a conservação dos encaixes e ângulos. Não usar o preparador histórico para reconstruir o piloto. Em sources/run-v2, as poses ativas vêm de return-v3 (7 e 0), land (1), passing-v3 (2 e 6), rise-v3 (3), matched-v3 (4) e reach (5). contact-v3 foi descartada por variação de luz. As figuras completas recebem apenas recorte e escala proporcional. O ângulo de cada punho está em graus.
+
 Escopo confirmado em 02/12/2026: corrigir somente a corrida lateral do Humano/Aventureiro e do Humano/Guardião, com oito quadros e apoio alternado, preservando roupas/rostos aprovados, armas, repousos, golpes e demais direções. O usuário relatou perna arrastada; a inspeção confirmou que o ciclo anterior repetia praticamente a mesma perna levantada. Os testes anteriores de integração/empunhadura não comprovavam qualidade anatômica.
 
 ## Arte e ciclo

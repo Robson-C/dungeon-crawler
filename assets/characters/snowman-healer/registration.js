@@ -208,7 +208,7 @@ const snowmanHealerRegistration = {
       [
         151,
         155,
-        -35
+        -18
       ],
       [
         223,
@@ -216,9 +216,9 @@ const snowmanHealerRegistration = {
         -35
       ],
       [
-        124,
-        78,
-        -125
+        232,
+        138,
+        -76
       ],
       [
         244,

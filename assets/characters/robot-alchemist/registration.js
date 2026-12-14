@@ -208,7 +208,7 @@ const robotAlchemistRegistration = {
       [
         153,
         156,
-        -35
+        -18
       ],
       [
         226,
@@ -216,9 +216,9 @@ const robotAlchemistRegistration = {
         -35
       ],
       [
-        127,
-        81,
-        -125
+        222,
+        139,
+        -76
       ],
       [
         236,

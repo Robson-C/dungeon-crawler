@@ -206,9 +206,9 @@ const humanMonkRegistration = {
         -45
       ],
       [
-        208,
-        113,
-        -35
+        141,
+        155,
+        -18
       ],
       [
         202,
@@ -216,9 +216,9 @@ const humanMonkRegistration = {
         -45
       ],
       [
-        119,
-        80,
-        -125
+        222,
+        139,
+        -76
       ],
       [
         249,

@@ -124,7 +124,7 @@ const skeletonScholarRegistration = {
       [
         215,
         83,
-        -150
+        -73
       ],
       [
         224,
@@ -159,8 +159,8 @@ const skeletonScholarRegistration = {
         -50
       ],
       [
-        106,
-        162,
+        207,
+        134,
         -50
       ],
       [
@@ -208,7 +208,7 @@ const skeletonScholarRegistration = {
       [
         135,
         153,
-        -40
+        -18
       ],
       [
         219,
@@ -216,9 +216,9 @@ const skeletonScholarRegistration = {
         -55
       ],
       [
-        131,
-        86,
-        -145
+        234,
+        140,
+        -76
       ],
       [
         238,
@@ -239,20 +239,20 @@ const skeletonScholarRegistration = {
   ],
   "lateralHands": [
     [
-      197,
-      126
+      99,
+      145
     ],
     [
-      189,
-      134
+      111,
+      150
     ],
     [
-      196,
-      121
+      112,
+      149
     ],
     [
-      197,
-      130
+      96,
+      144
     ],
     [
       102,

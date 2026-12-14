@@ -1,0 +1,624 @@
+{
+  "passed": true,
+  "worstGapPx": 2.358047016274856,
+  "margins": [
+    {
+      "locale": "pt-BR",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 4.370102471368295,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "pt-BR",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 5.570102471368294,
+      "below": 4.328149487643152
+    },
+    {
+      "locale": "pt-BR",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 4.870102471368295,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 6.953586497890296,
+      "below": 5.485232067510552
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 6.553586497890295,
+      "below": 5.6852320675105545
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 5.453586497890296,
+      "below": 4.985232067510552
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 7.867389993972273,
+      "below": 8.100663050030136
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 8.267389993972271,
+      "below": 7.300663050030138
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 8.867389993972273,
+      "below": 8.100663050030136
+    },
+    {
+      "locale": "en",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 7.370102471368295,
+      "below": 9.728149487643151
+    },
+    {
+      "locale": "en",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 8.770102471368295,
+      "below": 7.528149487643148
+    },
+    {
+      "locale": "en",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 8.370102471368295,
+      "below": 8.228149487643151
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 10.953586497890296,
+      "below": 9.485232067510552
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 11.353586497890294,
+      "below": 10.485232067510552
+    },
+    {
+      "locale": "en",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 10.453586497890296,
+      "below": 9.985232067510552
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 14.867389993972273,
+      "below": 14.100663050030136
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 13.867389993972273,
+      "below": 14.500663050030141
+    },
+    {
+      "locale": "en",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 14.367389993972273,
+      "below": 14.100663050030136
+    },
+    {
+      "locale": "es",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 3.3701024713682948,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "es",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 4.770102471368295,
+      "below": 3.528149487643148
+    },
+    {
+      "locale": "es",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 4.370102471368295,
+      "below": 3.728149487643151
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 5.953586497890296,
+      "below": 4.485232067510552
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 5.753586497890296,
+      "below": 5.6852320675105545
+    },
+    {
+      "locale": "es",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 5.453586497890296,
+      "below": 4.985232067510552
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 6.867389993972273,
+      "below": 7.1006630500301355
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 6.667389993972273,
+      "below": 7.300663050030138
+    },
+    {
+      "locale": "es",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 7.867389993972273,
+      "below": 6.6006630500301355
+    },
+    {
+      "locale": "ru",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 4.370102471368295,
+      "below": 5.728149487643151
+    },
+    {
+      "locale": "ru",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 4.770102471368295,
+      "below": 4.328149487643152
+    },
+    {
+      "locale": "ru",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 4.870102471368295,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 5.953586497890296,
+      "below": 5.485232067510552
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 6.553586497890295,
+      "below": 6.485232067510552
+    },
+    {
+      "locale": "ru",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 5.953586497890296,
+      "below": 5.485232067510552
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 8.867389993972273,
+      "below": 8.100663050030136
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 9.067389993972272,
+      "below": 8.900663050030133
+    },
+    {
+      "locale": "ru",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 9.367389993972273,
+      "below": 8.100663050030136
+    },
+    {
+      "locale": "zh-CN",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 5.370102471368295,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "zh-CN",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 5.570102471368294,
+      "below": 4.328149487643152
+    },
+    {
+      "locale": "zh-CN",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 4.370102471368295,
+      "below": 4.728149487643151
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 6.953586497890296,
+      "below": 5.485232067510552
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 6.553586497890295,
+      "below": 5.6852320675105545
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 5.953586497890296,
+      "below": 5.985232067510552
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 7.867389993972273,
+      "below": 9.100663050030136
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 9.067389993972272,
+      "below": 8.900663050030133
+    },
+    {
+      "locale": "zh-CN",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 9.367389993972273,
+      "below": 8.100663050030136
+    },
+    {
+      "locale": "de",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 8.370102471368295,
+      "below": 9.728149487643151
+    },
+    {
+      "locale": "de",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 9.570102471368294,
+      "below": 9.928149487643154
+    },
+    {
+      "locale": "de",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 9.370102471368295,
+      "below": 9.228149487643151
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 11.953586497890296,
+      "below": 12.485232067510552
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 12.953586497890296,
+      "below": 11.285232067510549
+    },
+    {
+      "locale": "de",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 10.953586497890296,
+      "below": 11.985232067510552
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 16.867389993972274,
+      "below": 17.100663050030136
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 16.267389993972273,
+      "below": 17.70066305003013
+    },
+    {
+      "locale": "de",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 17.367389993972274,
+      "below": 16.600663050030136
+    },
+    {
+      "locale": "fr",
+      "width": 925,
+      "density": 1,
+      "pixelWidth": 318,
+      "pixelHeight": 38,
+      "above": 5.370102471368295,
+      "below": 6.728149487643151
+    },
+    {
+      "locale": "fr",
+      "width": 925,
+      "density": 1.25,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 6.370102471368295,
+      "below": 5.928149487643154
+    },
+    {
+      "locale": "fr",
+      "width": 925,
+      "density": 2,
+      "pixelWidth": 635,
+      "pixelHeight": 76,
+      "above": 6.870102471368295,
+      "below": 6.728149487643151
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "density": 1,
+      "pixelWidth": 393,
+      "pixelHeight": 47,
+      "above": 7.953586497890296,
+      "below": 7.485232067510552
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "density": 1.25,
+      "pixelWidth": 493,
+      "pixelHeight": 59,
+      "above": 8.153586497890295,
+      "below": 7.285232067510549
+    },
+    {
+      "locale": "fr",
+      "width": 1160,
+      "density": 2,
+      "pixelWidth": 794,
+      "pixelHeight": 95,
+      "above": 7.953586497890296,
+      "below": 7.985232067510552
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "density": 1,
+      "pixelWidth": 568,
+      "pixelHeight": 68,
+      "above": 11.867389993972273,
+      "below": 12.100663050030136
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "density": 1.25,
+      "pixelWidth": 711,
+      "pixelHeight": 85,
+      "above": 12.267389993972271,
+      "below": 12.100663050030136
+    },
+    {
+      "locale": "fr",
+      "width": 1672,
+      "density": 2,
+      "pixelWidth": 1137,
+      "pixelHeight": 136,
+      "above": 12.867389993972273,
+      "below": 11.600663050030136
+    }
+  ],
+  "checks": 63,
+  "locales": 7,
+  "widths": [
+    925,
+    1160,
+    1672
+  ],
+  "densities": [
+    1,
+    1.25,
+    2
+  ],
+  "physicalSizing": true,
+  "hiddenShowResize": true,
+  "densityChange": true,
+  "unchangedSizeCached": true,
+  "observersDisposed": true,
+  "preservedOtherHeaders": 21,
+  "protectedPixels": 1559012,
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "header-pt-BR.png"
+    },
+    {
+      "locale": "en",
+      "file": "header-en.png"
+    },
+    {
+      "locale": "es",
+      "file": "header-es.png"
+    },
+    {
+      "locale": "ru",
+      "file": "header-ru.png"
+    },
+    {
+      "locale": "zh-CN",
+      "file": "header-zh-CN.png"
+    },
+    {
+      "locale": "de",
+      "file": "header-de.png"
+    },
+    {
+      "locale": "fr",
+      "file": "header-fr.png"
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "Injected viewport/density with real Canvas/font rendering; native CSS measurement and visual acceptance remain pending."
+}

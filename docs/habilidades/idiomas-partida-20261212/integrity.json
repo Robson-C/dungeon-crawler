@@ -1,0 +1,19 @@
+{
+  "protectedHashes": {
+    "game.js": true,
+    "inventory.js": true,
+    "inventory-desktop.css": true,
+    "style.css": true,
+    "items.js": true,
+    "character-rules.js": true,
+    "ranking-tooltip-locales.js": true,
+    "ranking-content-locales.js": true,
+    "menu-i18n.js": true
+  },
+  "numericPresentationModelUnchanged": true,
+  "inventoryMarkupUnchanged": true,
+  "uniqueIds": 261,
+  "validScriptImports": 269,
+  "base": "14391601ef4660b36f1690a2feef7977e83def13",
+  "nativeBrowser": false
+}

@@ -28,9 +28,9 @@ async function main(){
   assert.equal(seen.size,17);assert.equal(snapshot(),before);assert.equal(profileStorage.getItem("chaos-crawl.profile"),profileBefore);
   document.dispatch("keydown",{code:"Escape"});assert(get("instructions").hidden&&!get("menu").hidden);assert.equal(document.activeElement,get("help"));
   click("help");assert.equal(run("instructionsView.state().topic"),0);assert.equal(run("instructionsView.state().page"),0);
-  document.dispatch("keydown",{code:"ArrowDown",target:buttons[0]});assert.equal(document.activeElement,buttons[1]);assert.equal(run("instructionsView.state().topic"),1);
-  document.dispatch("keydown",{code:"ArrowRight"});assert.equal(run("instructionsView.state().page"),1);
-  document.dispatch("keydown",{code:"ArrowLeft"});assert.equal(run("instructionsView.state().page"),0);
+  document.dispatch("keydown",{code:"ArrowDown",target:buttons[0]});assert.equal(run("instructionsView.state().topic"),0);buttons[1].dispatch("click");assert.equal(run("instructionsView.state().topic"),1);
+  document.dispatch("keydown",{code:"ArrowRight"});assert.equal(run("instructionsView.state().page"),0);click("instructions-next");assert.equal(run("instructionsView.state().page"),1);
+  document.dispatch("keydown",{code:"ArrowLeft"});assert.equal(run("instructionsView.state().page"),1);click("instructions-previous");assert.equal(run("instructionsView.state().page"),0);
   click("instructions-back");assert(get("instructions").hidden&&!get("menu").hidden);
   click("open-game-catalog");assert(!get("game-catalog").hidden);click("help");assert(get("instructions").hidden);click("catalog-back");
   // Use source data rather than a second fixed set of percentages in the view.

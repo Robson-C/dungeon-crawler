@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisão de sprites · Chaos Crawl</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f4f0df;background:#0b1318;font:15px system-ui,sans-serif;color-scheme:dark}
+main{max-width:1080px;margin:auto;padding:26px}header,nav,.controls,.strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:20px}h1{font: bold 30px Georgia;margin:5px 0 0;color:#fff0c8}
+small,.tag{color:#d7b47b;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+p{color:#b7c6cb;line-height:1.55;margin:8px 0}button,select{border-radius:6px;border:1px solid #42565b;color:inherit;background:#15242c;font:inherit;padding:8px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#e5c48d}button[aria-pressed=true],#play{background:#f4cf88;color:#1c1711;border-color:#f4cf88}
+#dirs{margin-right:auto;display:flex;gap:4px;flex-wrap:wrap}#dirs button{min-width:40px;padding:8px}
+section{margin-top:16px;padding:16px;background:#101e26;border:1px solid #2e434a;border-radius:10px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(210px,.75fr);gap:14px}
+figure{margin:0;background:radial-gradient(#34454b,#152329);border-radius:6px;overflow:hidden}
+figcaption{padding:11px 14px;background:#192931;display:flex;justify-content:space-between;color:#ebd3a6;font-weight:600}
+canvas{display:block;width:100%}output{display:block;font-size:20px;color:#ffda92;font-weight:bold}
+aside{padding:10px}#alert{color:#ffbe86;font-weight:600}#metrics{font-variant-numeric:tabular-nums;white-space:pre-line}
+.controls{margin:16px 0}#play{min-width:108px}label{display:flex;align-items:center;gap:5px}input{accent-color:#f1c885}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:5px}.strip button{padding:0 0 6px;font-size:13px;position:relative}
+.strip .flag:before{content:"";position:absolute;right:6px;top:6px;background:#ff9051;border:1px solid #66371e;width:7px;height:7px;border-radius:50%}
+details{margin-top:18px}summary{cursor:pointer;color:#eacb90}#cases{display:grid;gap:5px;margin-top:10px}#cases button{text-align:left;font-size:14px}
+@media(max-width:800px){main{padding:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}aside{grid-column:1/-1;padding:2px}#metrics{white-space:normal;font-size:14px}}
+</style>
+<main><header><div><small>Chaos Crawl &nbsp; / &nbsp; Revisão de sprites</small><h1 id="name"></h1></div><div id="total"></div></header>
+<nav aria-label="Sequência"><div id="dirs"></div><select id="kind" aria-label="Ciclo"><option value="corrida">Corrida</option><option value="ataque">Ataque e retorno</option></select><button id="nextFlag">Próximo alerta ↓</button></nav>
+<section><div class="grid">
+<figure><figcaption>Anterior <span id="before"></span></figcaption><canvas id="prev"></canvas></figure>
+<figure><figcaption>Atual <span id="now"></span></figcaption><canvas id="current"></canvas></figure>
+<aside><small id="where"></small><output id="pair"></output><p id="metrics"></p><div id="alert"></div></aside>
+</div>
+<div class="controls"><button id="play">Reproduzir</button><button id="back" aria-label="Quadro anterior">←</button><button id="forward" aria-label="Próximo quadro">→</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1× normal</option><option value=".5">½× lenta</option><option value=".25" selected>¼× lenta</option></select>
+<label><input type="checkbox" id="armed" checked>Espada</label><label><input type="checkbox" id="point" checked>Marcar mão</label></div>
+<div class="strip" id="strip"></div></section>
+<p id="hint" role="status">Carregando as pranchas…</p>
+<details><summary>Todos os alertas da combinação</summary><div id="cases"></div></details>
+<p>O ponto verde indica o encaixe registrado. Siga o ombro e o cotovelo para identificar a mão. A porcentagem estima quanto da espada continua visível. O corpo pode escondê-la naturalmente.</p>
+<p>Use ← e → para avançar quadro a quadro. Espaço inicia ou pausa. O ataque inclui uma pausa de referência em repouso. As imagens estão ampliadas e usam os atlas da partida.</p>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const images=[new Image(),new Image()];
+const names={L:"Leste",SE:"Sudeste",S:"Sul",SO:"Sudoeste",O:"Oeste",NO:"Noroeste",N:"Norte",NE:"Nordeste"};
+const directions=Object.keys(names),arrows=["→","↘","↓","↙","←","↖","↑","↗"];
+let dir="L",kind="corrida",pos=0,playing=false,then=0,elapsed=0;
+const seq=()=>data.sequences[dir][kind];
+const frame=i=>data.frames[seq()[(i+seq().length)%seq().length][0]];
+const flag=i=>data.alerts.find(x=>x.dir===dir&&x.kind===kind&&x.at===i);
+function draw(canvas,f,mark){
+  canvas.width=data.W;canvas.height=data.H;
+  const g=canvas.getContext("2d"), w=data.W,h=data.H;
+  g.drawImage(images[el("armed").checked?0:1],(f.index%12)*w,Math.floor(f.index/12)*h,w,h,0,0,w,h);
+  if(mark&&el("point").checked){
+    const [x,y]=f.marker;
+    g.strokeStyle="#092623";g.lineWidth=4;g.beginPath();g.arc(x,y,7,0,2*Math.PI);g.moveTo(x-11,y);g.lineTo(x+11,y);g.moveTo(x,y-11);g.lineTo(x,y+11);g.stroke();g.lineWidth=2;g.strokeStyle="#6cffe1";g.stroke();
+  }
+}
+function show(){
+  const a=frame(pos-1),b=frame(pos);
+  draw(el("prev"),a,true);draw(el("current"),b,true);
+  el("before").textContent=a.pose;el("now").textContent=b.pose;
+  el("where").textContent=names[dir]+" · "+kind;el("pair").textContent=a.pose+" → "+b.pose;
+  el("metrics").textContent="Encaixe "+a.grip.join(", ")+" → "+b.grip.join(", ")+"\nGiro "+a.angle+"° → "+b.angle+"°\nEspada visível "+a.visible+"% → "+b.visible+"%\nCamada "+(b.behind?"atrás do corpo":"à frente");
+  el("alert").textContent=flag(pos)?.flags.join(" · ")||"";
+  if(kind==="corrida" && data.motion){
+    const cycle=data.motion.directions[dir];
+    if(cycle.stride)el("metrics").textContent+="\nOrdem "+cycle.stride.order.join(" → ")+" · "+cycle.stride.status;
+    const pair=cycle.opposite.find(p=>p.pair.includes(b.pose));
+    const link=data.motion.links.find(l=>l.dir===dir&&l.start.from===b.pose);
+    if(pair)el("metrics").textContent+="\nBase "+pair.pair.join(" ↔ ")+" · Δx "+pair.dx+" px";
+    el("metrics").textContent+="\nMão no ciclo · amplitude "+cycle.spread+" px"+
+      "\nAté preparar · "+link.start.delta+" px\nDo retorno até esta pose · "+link.return.delta+" px";
+  }
+  [...el("strip").children].forEach((btn,i)=>btn.setAttribute("aria-pressed",String(pos===i)));
+}
+function play(on){
+  if(playing===on)return;
+  playing=on;el("play").textContent=on?"Pausar":"Reproduzir";
+  if(on){then=performance.now();elapsed=0;raf=requestAnimationFrame(tick);}
+  else cancelAnimationFrame(raf);
+}
+let raf=0;
+function tick(t){
+  if(!playing)return;
+  elapsed+=Math.min(250,t-then)*Number(el("speed").value);then=t;
+  let moved=false;
+  while(elapsed>=seq()[pos][1]){elapsed-=seq()[pos][1];pos=(pos+1)%seq().length;moved=true;}
+  if(moved)show();raf=requestAnimationFrame(tick);
+}
+function jump(i){play(false);pos=(i+seq().length)%seq().length;show();}
+function choose(d,k,i=0){
+  play(false);dir=d;kind=k;pos=i;el("kind").value=k;
+  [...el("dirs").children].forEach((btn,j)=>btn.setAttribute("aria-pressed",String(directions[j]===d)));
+  el("strip").replaceChildren();
+  seq().forEach((_,j)=>{
+    const btn=document.createElement("button"),cv=document.createElement("canvas");
+    draw(cv,frame(j),false);btn.append(cv,frame(j).pose);btn.onclick=()=>jump(j);
+    if(flag(j)){btn.className="flag";btn.title=flag(j).flags.join(", ");}
+    el("strip").append(btn);
+  });
+  show();
+}
+function setup(){
+  el("name").textContent=data.title;
+  el("total").textContent=data.alerts.length+" transições para conferir";
+  directions.forEach((d,i)=>{
+    const btn=document.createElement("button");btn.textContent=arrows[i];btn.title=names[d];btn.setAttribute("aria-label",names[d]);
+    btn.onclick=()=>choose(d,kind);el("dirs").append(btn);
+  });
+  el("play").onclick=()=>play(!playing);el("forward").onclick=()=>jump(pos+1);el("back").onclick=()=>jump(pos-1);
+  el("speed").onchange=()=>{elapsed=0;};el("kind").onchange=()=>choose(dir,el("kind").value);
+  el("armed").onchange=()=>choose(dir,kind,pos);el("point").onchange=show;
+  document.addEventListener("keydown",e=>{
+    if(e.target.tagName==="SELECT"||e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();jump(pos+(e.key==="ArrowLeft"?-1:1));}
+    if(e.code==="Space"&&!e.repeat&&e.target.tagName!=="INPUT"){e.preventDefault();play(!playing);}
+  });
+  data.alerts.forEach(a=>{
+    const btn=document.createElement("button");btn.textContent=names[a.dir]+" · "+a.kind+" · "+a.from+" → "+a.to+" · "+a.flags.join(", ");
+    btn.onclick=()=>choose(a.dir,a.kind,a.at);el("cases").append(btn);
+  });
+  el("nextFlag").disabled=!data.alerts.length;
+  el("nextFlag").onclick=()=>{const a=data.alerts[(data.alerts.indexOf(flag(pos))+1)%data.alerts.length];choose(a.dir,a.kind,a.at);};
+  el("hint").textContent="Pontos laranja indicam transições para conferir. Nenhum alerta confirma sozinho uma troca de mão.";
+  choose(dir,kind);
+}
+images[0].src="__FULL__";images[1].src="__BARE__";
+Promise.all(images.map(im=>im.decode())).then(setup).catch(e=>{el("hint").textContent="Falha ao abrir a prancha. "+e;});
+</script></html>

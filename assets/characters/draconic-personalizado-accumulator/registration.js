@@ -124,7 +124,7 @@ const draconicPersonalizedAccumulatorRegistration = {
       [
         237,
         91,
-        -150
+        -73
       ],
       [
         254,
@@ -206,9 +206,9 @@ const draconicPersonalizedAccumulatorRegistration = {
         -50
       ],
       [
-        223,
-        116,
-        -40
+        122,
+        157,
+        -18
       ],
       [
         233,

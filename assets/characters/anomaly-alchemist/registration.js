@@ -206,9 +206,9 @@ const anomalyAlchemistRegistration = {
         -45
       ],
       [
-        228,
-        115,
-        -35
+        157,
+        149,
+        -18
       ],
       [
         219,
@@ -216,9 +216,9 @@ const anomalyAlchemistRegistration = {
         -45
       ],
       [
-        120,
-        77,
-        -125
+        226,
+        137,
+        -76
       ],
       [
         240,

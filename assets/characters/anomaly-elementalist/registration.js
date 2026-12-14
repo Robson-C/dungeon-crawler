@@ -206,9 +206,9 @@ const anomalyElementalistRegistration = {
         -45
       ],
       [
-        228,
-        114,
-        -35
+        154,
+        156,
+        -18
       ],
       [
         232,
@@ -216,9 +216,9 @@ const anomalyElementalistRegistration = {
         -45
       ],
       [
-        119,
-        70,
-        -125
+        232,
+        140,
+        -76
       ],
       [
         246,

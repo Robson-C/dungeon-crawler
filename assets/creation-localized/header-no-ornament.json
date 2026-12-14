@@ -1,0 +1,22 @@
+{
+  "task": "P-CRIACAO-ORNAMENTO-RESOLUCAO-20261212",
+  "mode": "built-in image_gen edit; localized lossless composite",
+  "source": "assets/creation-localized/background.webp",
+  "generated": "header-no-ornament-source.png",
+  "target": "assets/creation-localized/background-v2.webp",
+  "region": {
+    "left": 640,
+    "top": 64,
+    "width": 392,
+    "height": 35
+  },
+  "width": 1659,
+  "height": 948,
+  "protectedPixels": 1559012,
+  "hashes": {
+    "source": "cdd563057569727037dba4b328babc7418921e18afc6199371c6a7704a145611",
+    "generated": "7fc80fef3d1638e24db58bad8a2cdaa52083ec5a92e54e97b393fff4d98ad6d5",
+    "target": "c903339b658ac44a4fdc0b36c362395d7b523f970229232b89ca9fa6e2c384ce"
+  },
+  "prompt": "Remove only the horizontal gold flourish and diamond below the empty creation title. Restore crisp matching basalt and simple lower rim, matching cave where the diamond protruded. Retain plaque silhouette, borders, scene, altar, attributes; no lettering or blur."
+}

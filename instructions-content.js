@@ -6,7 +6,7 @@ const instructionLabels = Object.freeze({
   title:"Como jogar",back:"Voltar ao menu",previous:"Anterior",next:"Próxima",
   topics:"Temas do guia",flow:"Ordem do fluxo",page:"Página",of:"de",
   navigation:"Escolha um tema",reference:"Consulte o Catálogo para conhecer cada item, inimigo e habilidade.",
-  keyboard:"Esc volta ao menu · Setas trocam a página"
+  keyboard:"Esc volta ao menu"
 });
 
 function createInstructionContent(rules) {
@@ -43,10 +43,10 @@ function createInstructionContent(rules) {
     ]},
     {id:"abilities",label:"Habilidades e mira",pages:[
       {id:"slots",title:"Equipe para ter acesso",lead:"Um item na mochila não concede a habilidade. Ele precisa estar equipado.",
-        flow:[step("Encontre","Um equipamento com habilidade"),step("Equipe","A habilidade entra nas opções"),step("Escolha","Clique em um slot editável")],
-        blocks:[block("Slots e atalhos","Use 1–5 para lançar as habilidades escolhidas. O Estudioso tem um sexto slot, ativado por 6. Slots fixos da origem não podem ser trocados."),block("Energia e recarga","É preciso ter Energia e aguardar a recarga. Vontade reduz a recarga; a descrição ao passar o mouse mostra os valores do seu herói.")],
+        flow:[step("Encontre","Um equipamento com habilidade"),step("Equipe","A habilidade entra nas opções"),step("Escolha","Botão direito para trocar")],
+        blocks:[block("Slots e atalhos","Clique esquerdo ou 1–5 para usar. O Estudioso também usa 6. Clique em um espaço vazio para escolher. Habilidades fixas não podem ser trocadas."),block("Energia e recarga","É preciso ter Energia e aguardar a recarga. Vontade reduz a recarga; a descrição ao passar o mouse mostra os valores do seu herói.")],
         note:"Dragão começa com Sopro de Fogo; Alquimista, com Frasco Venenoso. Retirar o equipamento pode remover o acesso à habilidade dele."},
-      {id:"aim",title:"Alvo indica onde aplicar",lead:"Algumas habilidades agem ao apertar a tecla. Outras abrem uma mira e aguardam o clique esquerdo.",
+      {id:"aim",title:"Alvo indica onde aplicar",lead:"Algumas habilidades agem imediatamente. Outras abrem uma mira e aguardam o clique esquerdo.",
         blocks:[rows("Sem escolher um ponto",[["Próprio","Aplica em você, como Cura ou Aura de Fogo."],["Ao redor","Atinge a área em volta do herói, como Ataque Circular."]]),rows("Com mira",[["Direção","Aponte e clique para orientar o golpe ou projétil."],["Inimigo","Clique em um inimigo válido."],["Local","Clique no ponto do chão onde quer o efeito."]])],
         note:"Botão direito ou Esc cancela a mira. Abrir a mira não pausa os inimigos."},
       {id:"evolution",title:"Poder também pode evoluir",lead:"Ao atingir o requisito de Poder, habilidades com evolução ativa ganham a melhoria descrita em laranja.",

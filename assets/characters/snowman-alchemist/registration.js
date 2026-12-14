@@ -208,7 +208,7 @@ const snowmanAlchemistRegistration = {
       [
         151,
         152,
-        -35
+        -18
       ],
       [
         217,
@@ -216,9 +216,9 @@ const snowmanAlchemistRegistration = {
         -35
       ],
       [
-        116,
-        77,
-        -125
+        228,
+        136,
+        -76
       ],
       [
         239,

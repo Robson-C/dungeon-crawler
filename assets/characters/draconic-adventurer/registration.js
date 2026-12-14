@@ -124,7 +124,7 @@ const draconicAdventurerRegistration = {
       [
         225,
         64,
-        -150
+        -73
       ],
       [
         238,
@@ -206,9 +206,9 @@ const draconicAdventurerRegistration = {
         -50
       ],
       [
-        224,
-        111,
-        -40
+        143,
+        152,
+        -18
       ],
       [
         229,
@@ -216,9 +216,9 @@ const draconicAdventurerRegistration = {
         -55
       ],
       [
-        126,
-        68,
-        -145
+        236,
+        136,
+        -76
       ],
       [
         243,

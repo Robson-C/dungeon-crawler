@@ -1,0 +1,152 @@
+/* Frame coordinates follow the 1672 × 941 blank plate. Text, hero and
+   interactive regions are live. The frame itself follows the room canvas. */
+#game:has(#end:not([hidden])) > header .run-status { visibility: hidden; }
+#end {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  container-type: inline-size;
+  isolation: isolate;
+  background: #091617 url("assets/end/hall.webp") center / 100% 100% no-repeat;
+  color: #ffedcb;
+  font-family: "Lora", Georgia, serif;
+  font-weight: 700;
+  line-height: 1.08;
+  text-shadow: 0 1px 2px #080501, 0 2px 4px #080501;
+  text-align: center;
+}
+#end:lang(zh-CN) {
+  font-family: "Creation Noto Serif SC", "Ranking Noto Serif SC", "Catalog Noto Serif SC", "Ranking Tooltip Noto Serif SC", "Instructions Noto Serif SC", "Menu Noto Serif SC", "Lora", "Microsoft YaHei", serif;
+}
+#end > * {
+  --u: calc(100cqw / 1672);
+  position: absolute;
+  margin: 0;
+  white-space: nowrap;
+}
+#end-title, #end-origin, #end-equipped-title, #end-level, #end button,
+#end-title-save, #end-records p, #end-title-name, #end-title-label {
+  display: flex;
+  justify-content: safe center;
+  align-items: center;
+}
+#end #end-title {
+  left: 30%; top: 1%; width: 40%; height: 10%;
+  font: inherit;
+  font-size: calc(67 * var(--u));
+  letter-spacing: -.025em;
+}
+#end-hero {
+  left: 24%; bottom: 33.4%;
+  height: 58.4%;
+  aspect-ratio: 10 / 9;
+  transform: translateX(-50%);
+  background: right center / 200% 100% no-repeat;
+  filter: drop-shadow(0 calc(6 * var(--u)) calc(4 * var(--u)) #0807078c);
+  pointer-events: none;
+}
+#end-origin {
+  left: 6%; top: 69.2%; width: 36%; height: 5.9%;
+  font-size: calc(47 * var(--u));
+}
+#end-equipped-title {
+  left: 14%; top: 75.7%; width: 20%; height: 5.7%;
+  padding-inline: 1.25%;
+  clip-path: polygon(6% 0,94% 0,100% 48%,94% 100%,6% 100%,0 48%);
+  font-size: calc(33 * var(--u));
+  background: url("assets/menu/help-blank.png") center / 100% 100% no-repeat;
+}
+#end-level {
+  left: 9%; top: 81.6%; width: 30%; height: 4.2%;
+  font-size: calc(33 * var(--u)); gap: 4%;
+}
+#end-level::before, #end-level::after {
+  content: ""; width: 16%; height: max(1px,calc(3 * var(--u)));
+  background: linear-gradient(90deg,transparent,#f5b34f);
+}
+#end-level::after { transform: rotate(180deg); }
+
+#end-total, #end-records, #end .run-summary {
+  left: 45.25%; width: 44.7%;
+}
+#end-total {
+  top: 16.25%; height: 9.2%;
+  display: grid; align-items: center;
+  grid-template-columns: 56% 44%;
+}
+#end-total-label, #end-score {
+  min-width: 0; display: block;
+  font-size: calc(44 * var(--u));
+}
+#end-score {
+  color: #ffd469;
+  font-weight: 700;
+  font-size: calc(90 * var(--u));
+  line-height: 1;
+  border-left: max(1px,calc(2 * var(--u))) solid #ac773d;
+  text-shadow: 0 1px 0 #9f5e13, 0 2px 4px #000;
+}
+#end:has(#end-records[hidden]) #end-total { height: 14.6%; }
+#end-records {
+  top: 25%; height: 5.9%;
+  display: flex; flex-direction: column; justify-content: center;
+  font-size: calc(34 * var(--u)); color: #ffda78;
+}
+#end-records p { margin: 0; line-height: 1.05; }
+#end-records .end-best::before {
+  content: ""; flex: none; width: 1.6em; height: 1.4em; margin-right: .4em;
+  background: url("assets/end/cup.svg") center / contain no-repeat;
+}
+#end-records .end-notice { color: #ffe7c3; font-size: min(1em,calc(27 * var(--u))); }
+#end-records:not([data-lines="1"]) { top: 24%; height: 7%; font-size: calc(25 * var(--u)); }
+#end-records:not([data-lines="1"]) .end-best::before { height: 1em; }
+#end-records[data-lines="3"] { font-size: calc(21 * var(--u)); }
+#end:has(#end-records:not([hidden],[data-lines="1"])) #end-total {
+  top: 15.55%; height: 8%;
+}
+#end:has(#end-records:not([hidden],[data-lines="1"])) #end-score { font-size: calc(74 * var(--u)); }
+
+#end .run-summary {
+  top: 31.3%; height: 29.1%;
+  display: grid; grid-template-rows: 20% 22% 20% 18% 20%;
+  font-size: calc(33 * var(--u));
+}
+#end .run-summary > div {
+  display: grid; align-items: center; grid-template-columns: minmax(0,1fr) auto;
+  gap: 3%; padding-inline: 4.4%; position: relative;
+  border-bottom: 1px solid #b9976069;
+}
+#end .run-summary dt { text-align: left; }
+#end .run-summary dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+#end .run-summary > div:is(:first-child,:nth-child(3))::before {
+  content: ""; position: absolute; inset: -9% -1% auto; height: 18%;
+  background: url("assets/catalog/skills/divider.png") center / 100% 100% no-repeat;
+}
+#end-title-reward {
+  left: 58%; width: 31%; top: 62.7%; height: 16.6%;
+  display: flex; flex-direction: column; justify-content: center; gap: 1.5%;
+}
+#end-title-label { font-size: calc(32 * var(--u)); }
+#end-title-name { font-size: calc(54 * var(--u)); font-weight: 700; }
+#end-title-effect {
+  min-height: 0;
+  white-space: normal; text-wrap: balance;
+  font-size: calc(29 * var(--u)); max-height: 39%; line-height: 1.04;
+}
+#end-title-reward:has([hidden]) { gap: 6%; }
+#end-title-reward:has([hidden]) #end-title-effect { max-height: 58%; }
+#end-title-save {
+  left: 42%; width: 51%; top: 84%; height: 4%;
+  font-size: calc(22 * var(--u)); color: #ffdb8e;
+}
+#end button {
+  top: 88.4%; height: 9%;
+  padding: 0 3.1%; color: inherit; font-family: inherit;
+  text-shadow: inherit; font-size: calc(44 * var(--u)); font-weight: 700;
+  background: transparent;
+  clip-path: polygon(6% 0,94% 0,100% 50%,94% 100%,6% 100%,0 50%);
+}
+#end #back-menu { left: 10.8%; width: 33%; }
+#end #reset { left: 47.5%; width: 42%; }
+#end button:hover { background: #ffdc831c; color: #fff7dd; }
+#end button:active { background: #09040047; }

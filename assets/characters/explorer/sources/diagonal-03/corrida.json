@@ -1,0 +1,18 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "Create ONE square transparent 2D game sprite sheet of OUR supplied Chaos Crawl human adventurer. EXACTLY FOUR full body animation frames, equally sized, spaced evenly in a 2x2 grid. The FIRST image defines the character, camera and facing angle. Use the second only for his costume and running weight. All four poses are a three-quarter FRONT view running diagonally TOWARDS the camera and screen RIGHT, southeast. See his chest, far eye, round gold cloak clasp, front of vest, belt buckle and both legs. Never profile. Head, focused determined young face, warm chestnut windswept hair, compact athletic build and color palette identical in EVERY cell. Maintain a slight forward lean at constant angle. Same painted game art detailing and shading as image 1, cute heroic adult about four and a half heads tall. Russet half cape drifting to screen left, olive rolled sleeves, leather laced waistcoat, square small brown pouch attached to waist on viewer LEFT, dark trousers, cuffed worn leather boots. Closed empty fingerless gloved fists. His right hand (visible on SCREEN LEFT side of his body) is carrying an invisible grip, held at belt height just in front of his pouch in all four poses with subtle motion. Far arm swings in opposition.\nThis is one continuous NATURAL brisk grounded run. Absolutely essential to switch legs. The NEAR leg belongs to the hip by the pouch, on the viewer's LEFT. The far leg belongs to the opposite hip. Maintain same size, no caricature stretches, moderate stride length and LOW knees. Each boot clearly separate.\nTOP LEFT: first stride, FAR leg extends forward diagonally towards bottom-right revealing some boot sole, NEAR leg curls back to left behind. Like running reference 1.\nTOP RIGHT: weight bearing, FAR boot flat directly UNDER the pelvis on a softly flexed support leg, NEAR knee just beginning to pass ahead, near ankle behind it. Chest stays pitched forward, no leap or kick.\nBOTTOM LEFT: OPPOSITE stride. The NEAR leg coming from under the belt pouch crosses in front of the other leg and extends towards bottom-right showing a little boot sole. FAR boot kicks back to the left behind it. Far fist forward. Match top-left stride length.\nBOTTOM RIGHT: NEAR boot planted directly under near hip, knee gently bent supporting the weight, FAR knee comes through ahead with far boot off ground. No jumping.\nSame head shape, costume, brown pouch and clasp in every quadrant. No swords, no weapons. Full hair and boots within each quadrant, generous clear transparent margins. True transparent background, no shadows or ground, no grids, numbers, text, borders or effects.",
+  "refs": [
+    {
+      "file": "repouso.png",
+      "sha256": "fcb6fdb9658bacb7d9fc013d2165efd35b7e688801768450778da478b00d97b1"
+    },
+    {
+      "file": "lateral.png",
+      "sha256": "8579058864b217c0b3d775d80fbaa702755a7d1d1b07e3553828c0df13719c90"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "656303cf84a9864c23c8670787ea8a6b16a9d8c81197f44c9271b2a722518881"
+}

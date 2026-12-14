@@ -124,7 +124,7 @@ const draconicPersonalizedGuardianRegistration = {
       [
         242,
         87,
-        -150
+        -73
       ],
       [
         257,
@@ -206,9 +206,9 @@ const draconicPersonalizedGuardianRegistration = {
         -50
       ],
       [
-        223,
-        115,
-        -40
+        145,
+        158,
+        -18
       ],
       [
         224,
@@ -255,20 +255,20 @@ const draconicPersonalizedGuardianRegistration = {
       135
     ],
     [
-      211,
-      136
+      99,
+      151
     ],
     [
-      213,
-      137
+      110,
+      157
     ],
     [
-      221,
-      123
+      206,
+      133
     ],
     [
-      232,
-      123
+      222,
+      126
     ]
   ]
 };

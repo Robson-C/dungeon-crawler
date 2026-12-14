@@ -206,9 +206,9 @@ const vampireAdventurerRegistration = {
         -45
       ],
       [
-        230,
-        117,
-        -35
+        144,
+        153,
+        -18
       ],
       [
         236,
@@ -216,9 +216,9 @@ const vampireAdventurerRegistration = {
         -45
       ],
       [
-        116,
-        77,
-        -125
+        240,
+        135,
+        -76
       ],
       [
         239,

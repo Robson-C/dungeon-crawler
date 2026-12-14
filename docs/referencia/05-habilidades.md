@@ -1,3 +1,11 @@
+## Controles integrados em 13/12/2026
+
+Clique esquerdo usa a habilidade ou abre a escolha no espaço vazio. Botão direito abre a troca nos espaços editáveis. Habilidades de origem permanecem fixas. A interface traduzida segue esse padrão nos sete idiomas. [Entrega e testes](../publicacoes/20261213/README.md). Os registros anteriores documentam as etapas de cada frente.
+
+## Tradução da apresentação durante a partida — Frente 2 local,12/12/2026
+
+[Fontes de texto e evidências](../habilidades/idiomas-partida-20261212/README.md):15habilidades nossete idiomas existentes, incluindo notas/evoluções/controles/avisos. Modelo numérico e regras intactos; Cura evoluída segue planejada. Reutiliza traduções doRanking sem modificá-las. Sem integração/publicação; conferênciaCSS nativa e revisão linguística pendentes.
+
 ## Cura: estado conferido em07/12/2026
 
 Ativa: cura imediata no ramo `skill.healing` de `abilities.js`, seguida apenas de efeito visual600ms. `catalog.js` marca sua evolução como Planejada. Plano conhecido: aos50Poder, além da cura, +50%regeneração natural de Vida por5s; reutilização renova sem acumular. Cura continua Potência, superando a categoria antiga do snapshot. Não há timer/buff dessa evolução naPrincipal atual. [Decisão, fonte e interações pendentes](../planejamento/PROXIMOS_FLUXOS_20261207.md#6-cura-evoluída--plano-confirmado-execução-pendente). As outras14evoluções estão ativas; nenhum código alterado nesta conferência.
@@ -19,7 +27,7 @@ Fontes e símbolos desta página foram lidos; a execução de testes é discrimi
 
 ## Uso e disponibilidade
 
-Habilidades fixas vêm de raça/classe; outras vêm de equipamentos, não de itens na mochila. Há cinco slots, seis para Estudioso. Clique no slot editável abre escolha; teclas numéricas ativam. Fixas não são substituíveis. Recarga é por ID de habilidade, compartilhada entre slots/fontes; trocar o item não deve limpar o mapa de recargas.
+Habilidades fixas vêm de raça/classe; outras vêm de equipamentos, não de itens na mochila. Há cinco slots, seis para Estudioso. Clique esquerdo no ícone ou tecla numérica ativa. Clique esquerdo no espaço vazio ou direito no editável abre a escolha. Fixas não são substituíveis. Recarga é por ID de habilidade, compartilhada entre slots/fontes; trocar o item não deve limpar o mapa de recargas.
 
 A ativação checa jogo ativo, recarga e Energia livre antes de abrir mira. Lançamento revalida, verifica alvo/local e gasta custo; então grava recarga, chama `api.stop()` e executa o efeito. Esse comando cancela a ordem atual de movimento/ataque, o golpe básico em andamento e o golpe pendente (`clearPlayerOrder`/`clearSwings`). Abrir a mira não equivale a lançar; o cancelamento descrito ocorre no lançamento bem-sucedido, não em toda tentativa. Mira pode ser cancelada por clique inválido, direito ou Esc. O custo do Fantasma preserva ao menos 1 livre.
 

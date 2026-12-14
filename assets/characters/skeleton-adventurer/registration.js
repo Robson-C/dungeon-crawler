@@ -124,7 +124,7 @@ const skeletonAdventurerRegistration = {
       [
         215,
         72,
-        -150
+        -73
       ],
       [
         238,
@@ -208,7 +208,7 @@ const skeletonAdventurerRegistration = {
       [
         152,
         150,
-        -40
+        -18
       ],
       [
         218,
@@ -216,9 +216,9 @@ const skeletonAdventurerRegistration = {
         -55
       ],
       [
-        128,
-        76,
-        -145
+        224,
+        137,
+        -76
       ],
       [
         239,
@@ -239,20 +239,20 @@ const skeletonAdventurerRegistration = {
   ],
   "lateralHands": [
     [
-      193,
-      125
+      88,
+      155
     ],
     [
-      197,
-      122
+      105,
+      151
     ],
     [
-      194,
-      115
+      112,
+      151
     ],
     [
-      192,
-      119
+      100,
+      147
     ],
     [
       87,

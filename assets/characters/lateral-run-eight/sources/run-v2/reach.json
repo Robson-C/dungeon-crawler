@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen",
+  "prompt": "Make a very faithful edit of the pair of original adventurer sprites from the first image. Both full figures on the same wide transparent canvas. Preserve everything exactly as in FIRST image, both leg and boot positions, cape, head, face, belt, bright details, lighting and muted warm brown palette. Maintain the FOREGROUND arm in FRONT across the chest, olive short sleeve, elbow visible closest to us over pouch and forearm bent toward RIGHT in BOTH figures, closed glove in front of belt buckle unchanged. Only the BACKGROUND arm is to be modified, on BOTH figures. The trailing fist that hangs in shadow beneath the red cape should sit moderately further back to our left, one entire glove width further LEFT of its position in reference 1. Use SECOND image's left figure as a reference for that trailing arm: a bare forearm trailing back underneath his cape, tucked behind the upper body and visible in the gap between cape and belt pouch. Split the difference, not reaching quite so far back as second picture. His trailing arm and shoulder are BEHIND the front arm as in both references. Legs must remain as FIRST reference: LEFT figure near leg straight down, right knee up, RIGHT figure near leg bent and kicked back, right boot forward planted. Right-facing exact profile, identical clothes, heads and boots, no labels or borders. Keep both full figures sharp and uncut with alpha margin on all sides. No added shadows.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/passing-near.png",
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png"
+  ],
+  "transparent_background": true,
+  "sha256": "e5f0f875624f99fcdf242a19c8d081c081e9eb5ced785f3a2dce1a28a80f29d6"
+}

@@ -208,7 +208,7 @@ const snowmanAdventurerRegistration = {
       [
         151,
         151,
-        -35
+        -18
       ],
       [
         236,
@@ -216,9 +216,9 @@ const snowmanAdventurerRegistration = {
         -35
       ],
       [
-        117,
-        70,
-        -125
+        240,
+        133,
+        -76
       ],
       [
         236,

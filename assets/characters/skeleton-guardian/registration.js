@@ -124,7 +124,7 @@ const skeletonGuardianRegistration = {
       [
         222,
         81,
-        -150
+        -73
       ],
       [
         251,
@@ -208,7 +208,7 @@ const skeletonGuardianRegistration = {
       [
         144,
         163,
-        -40
+        -18
       ],
       [
         222,
@@ -247,12 +247,12 @@ const skeletonGuardianRegistration = {
       138
     ],
     [
-      157,
-      149
+      182,
+      131
     ],
     [
-      174,
-      142
+      197,
+      132
     ],
     [
       90,

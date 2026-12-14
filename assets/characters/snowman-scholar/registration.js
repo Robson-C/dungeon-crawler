@@ -208,7 +208,7 @@ const snowmanScholarRegistration = {
       [
         114,
         155,
-        -35
+        -18
       ],
       [
         225,
@@ -216,9 +216,9 @@ const snowmanScholarRegistration = {
         -35
       ],
       [
-        127,
-        80,
-        -125
+        226,
+        138,
+        -76
       ],
       [
         239,

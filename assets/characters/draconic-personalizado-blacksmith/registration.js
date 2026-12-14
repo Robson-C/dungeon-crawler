@@ -124,7 +124,7 @@ const draconicPersonalizedBlacksmithRegistration = {
       [
         227,
         98,
-        -150
+        -73
       ],
       [
         247,
@@ -159,8 +159,8 @@ const draconicPersonalizedBlacksmithRegistration = {
         -50
       ],
       [
-        111,
-        139,
+        229,
+        134,
         -50
       ],
       [
@@ -206,9 +206,9 @@ const draconicPersonalizedBlacksmithRegistration = {
         -50
       ],
       [
-        225,
-        113,
-        -40
+        139,
+        161,
+        -18
       ],
       [
         228,
@@ -216,9 +216,9 @@ const draconicPersonalizedBlacksmithRegistration = {
         -55
       ],
       [
-        132,
-        76,
-        -145
+        244,
+        137,
+        -76
       ],
       [
         247,

@@ -1,0 +1,14 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "Single full-body sprite. Edit this exact attached illustration only below the belt to SWAP which leg is supporting his weight in his run. Same camera looking at his BACK as he runs away to upper right. KEEP head, chest, hair, ear, glove, arms, waist, pouch, belt, red cape and upper half EXACTLY. Change ONLY the pose of the two legs. IMPORTANT: at the BOTTOM CENTER-LEFT of the picture, his LEFT boot is the ONLY foot touching the ground. Draw the LEFT leg going mostly straight DOWN to that grounded boot directly under the left hip, with knee slightly soft, shin tipped very slightly back. The LEFT boot's toe points right. At screen RIGHT under the belt pouch, his RIGHT thigh and knee come forward toward the RIGHT edge of the picture. His bent RIGHT knee is lifted just a bit forward, calf folded under it, his right heel is off the ground and tucked behind to the right of his left leg, the SOLE of this lifted boot facing us on the RIGHT half. Show a distinct air gap between boots. Keep natural compact human jogging pose, weight on LEFT foot. Not a leap. No foot in the lower RIGHT corner. Same proportions, exposure, exact costume and warm painterly RPG sprite fidelity. Single figure, full body uncropped, transparent background, no shadows, empty fists, no weapon, no text or effects.",
+  "refs": [
+    {
+      "file": "quatro.png",
+      "sha256": "a99aeb2a595aa644bdf5065bf5a9a6bc6595711e62b24dc54dea598d1f2053aa"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "d76df707924356b3a908f24cdc1bd8dc70e21c1957e7fea3601c51c0548d278d"
+}

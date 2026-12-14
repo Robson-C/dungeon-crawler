@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "rows": 11,
+  "languages": 7,
+  "widths": [
+    925,
+    1160,
+    1672
+  ],
+  "checks": 231,
+  "maxCenterErrorPx": 0,
+  "minimumVerticalClearancePx": 3.171,
+  "artRows": [
+    [
+      326,
+      363
+    ],
+    [
+      363,
+      399
+    ],
+    [
+      399,
+      436
+    ],
+    [
+      436,
+      473
+    ],
+    [
+      473,
+      510
+    ],
+    [
+      510,
+      547
+    ],
+    [
+      547,
+      585
+    ],
+    [
+      598,
+      634
+    ],
+    [
+      640,
+      676
+    ],
+    [
+      682,
+      720
+    ],
+    [
+      726,
+      764
+    ]
+  ],
+  "artworkUnchanged": true,
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "attributes-pt-BR.png"
+    },
+    {
+      "locale": "en",
+      "file": "attributes-en.png"
+    },
+    {
+      "locale": "es",
+      "file": "attributes-es.png"
+    },
+    {
+      "locale": "ru",
+      "file": "attributes-ru.png"
+    },
+    {
+      "locale": "zh-CN",
+      "file": "attributes-zh-CN.png"
+    },
+    {
+      "locale": "de",
+      "file": "attributes-de.png"
+    },
+    {
+      "locale": "fr",
+      "file": "attributes-fr.png"
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "CSS arithmetic, font metrics and Canvas composition; native CSS and visual acceptance remain pending."
+}

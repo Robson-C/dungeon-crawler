@@ -1,0 +1,1441 @@
+{
+  "passed": true,
+  "nativeBrowser": false,
+  "method": "Canvas font measurements and conservative box-height estimate from current CSS, not browser layout or visual approval",
+  "tooltipWidth": 308,
+  "viewportHeightConsidered": 540,
+  "cards": 210,
+  "maxEstimatedHeight": 356,
+  "controls": [
+    {
+      "locale": "pt-BR",
+      "key": "energy",
+      "used": 49,
+      "available": 105
+    },
+    {
+      "locale": "pt-BR",
+      "key": "cooldown",
+      "used": 51,
+      "available": 105
+    },
+    {
+      "locale": "pt-BR",
+      "key": "picker",
+      "used": 188,
+      "available": 392
+    },
+    {
+      "locale": "pt-BR",
+      "key": "floor",
+      "used": 79,
+      "available": 132
+    },
+    {
+      "locale": "en",
+      "key": "energy",
+      "used": 45,
+      "available": 105
+    },
+    {
+      "locale": "en",
+      "key": "cooldown",
+      "used": 67,
+      "available": 105
+    },
+    {
+      "locale": "en",
+      "key": "picker",
+      "used": 151,
+      "available": 392
+    },
+    {
+      "locale": "en",
+      "key": "floor",
+      "used": 79,
+      "available": 132
+    },
+    {
+      "locale": "es",
+      "key": "energy",
+      "used": 49,
+      "available": 105
+    },
+    {
+      "locale": "es",
+      "key": "cooldown",
+      "used": 51,
+      "available": 105
+    },
+    {
+      "locale": "es",
+      "key": "picker",
+      "used": 179,
+      "available": 392
+    },
+    {
+      "locale": "es",
+      "key": "floor",
+      "used": 71,
+      "available": 132
+    },
+    {
+      "locale": "ru",
+      "key": "energy",
+      "used": 52,
+      "available": 105
+    },
+    {
+      "locale": "ru",
+      "key": "cooldown",
+      "used": 80,
+      "available": 105
+    },
+    {
+      "locale": "ru",
+      "key": "picker",
+      "used": 195,
+      "available": 392
+    },
+    {
+      "locale": "ru",
+      "key": "floor",
+      "used": 71,
+      "available": 132
+    },
+    {
+      "locale": "zh-CN",
+      "key": "energy",
+      "used": 21,
+      "available": 105
+    },
+    {
+      "locale": "zh-CN",
+      "key": "cooldown",
+      "used": 21,
+      "available": 105
+    },
+    {
+      "locale": "zh-CN",
+      "key": "picker",
+      "used": 115,
+      "available": 392
+    },
+    {
+      "locale": "zh-CN",
+      "key": "floor",
+      "used": 55,
+      "available": 132
+    },
+    {
+      "locale": "de",
+      "key": "energy",
+      "used": 49,
+      "available": 105
+    },
+    {
+      "locale": "de",
+      "key": "cooldown",
+      "used": 74,
+      "available": 105
+    },
+    {
+      "locale": "de",
+      "key": "picker",
+      "used": 176,
+      "available": 392
+    },
+    {
+      "locale": "de",
+      "key": "floor",
+      "used": 79,
+      "available": 132
+    },
+    {
+      "locale": "fr",
+      "key": "energy",
+      "used": 49,
+      "available": 105
+    },
+    {
+      "locale": "fr",
+      "key": "cooldown",
+      "used": 60,
+      "available": 105
+    },
+    {
+      "locale": "fr",
+      "key": "picker",
+      "used": 291,
+      "available": 392
+    },
+    {
+      "locale": "fr",
+      "key": "floor",
+      "used": 79,
+      "available": 132
+    }
+  ],
+  "report": [
+    {
+      "locale": "pt-BR",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "zh-CN",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "fr",
+      "id": "double",
+      "power": "10 × 2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "pt-BR",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "en",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "es",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "ru",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "zh-CN",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "fr",
+      "id": "double",
+      "power": "50 × 3",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "pt-BR",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "zh-CN",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "fr",
+      "id": "hook",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "pt-BR",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "en",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "es",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "ru",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "zh-CN",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "fr",
+      "id": "hook",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "pt-BR",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "zh-CN",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "fr",
+      "id": "circle",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "pt-BR",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "en",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "es",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "ru",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "zh-CN",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "fr",
+      "id": "circle",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "pt-BR",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "zh-CN",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "fr",
+      "id": "iron",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "en",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "es",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "ru",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "zh-CN",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "fr",
+      "id": "iron",
+      "power": "20",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "pt-BR",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "zh-CN",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "fr",
+      "id": "fire",
+      "power": "15",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "en",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "es",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "ru",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "zh-CN",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "fr",
+      "id": "fire",
+      "power": "90",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "pt-BR",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "en",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "es",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "ru",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "zh-CN",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "fr",
+      "id": "poison",
+      "power": "3",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "pt-BR",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "en",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "es",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "ru",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "zh-CN",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "fr",
+      "id": "poison",
+      "power": "15",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "pt-BR",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "en",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "es",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "ru",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "zh-CN",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "de",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "fr",
+      "id": "ice",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "en",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "es",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "ru",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "zh-CN",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 328
+    },
+    {
+      "locale": "fr",
+      "id": "ice",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "pt-BR",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 310
+    },
+    {
+      "locale": "en",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 310
+    },
+    {
+      "locale": "es",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 310
+    },
+    {
+      "locale": "ru",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 310
+    },
+    {
+      "locale": "zh-CN",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 310
+    },
+    {
+      "locale": "de",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 329
+    },
+    {
+      "locale": "fr",
+      "id": "chain",
+      "power": "20 → 15 → 10 → 5",
+      "estimatedHeight": 329
+    },
+    {
+      "locale": "pt-BR",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 337
+    },
+    {
+      "locale": "en",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 337
+    },
+    {
+      "locale": "es",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 337
+    },
+    {
+      "locale": "ru",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 337
+    },
+    {
+      "locale": "zh-CN",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 337
+    },
+    {
+      "locale": "de",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 356
+    },
+    {
+      "locale": "fr",
+      "id": "chain",
+      "power": "125 → 100 → 75 → 50",
+      "estimatedHeight": 356
+    },
+    {
+      "locale": "pt-BR",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "en",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "es",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "ru",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "zh-CN",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "fr",
+      "id": "snowball",
+      "power": "10 → 30",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "pt-BR",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "en",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "es",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "ru",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "zh-CN",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "fr",
+      "id": "snowball",
+      "power": "50 → 200",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "pt-BR",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "en",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "es",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "ru",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "zh-CN",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "fr",
+      "id": "aura",
+      "power": "2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "pt-BR",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "en",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "es",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "ru",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "zh-CN",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "fr",
+      "id": "aura",
+      "power": "12",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "pt-BR",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "en",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "es",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "ru",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "zh-CN",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "fr",
+      "id": "weakness",
+      "power": "10",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "en",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "es",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "ru",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "zh-CN",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 352
+    },
+    {
+      "locale": "fr",
+      "id": "weakness",
+      "power": "50",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "pt-BR",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "en",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "es",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "ru",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "zh-CN",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "de",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "fr",
+      "id": "rage",
+      "power": "+2",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "pt-BR",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "en",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "es",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "ru",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "zh-CN",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "de",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "fr",
+      "id": "rage",
+      "power": "+25",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "pt-BR",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "en",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "es",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "ru",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "zh-CN",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 320
+    },
+    {
+      "locale": "fr",
+      "id": "mind",
+      "power": "4 s",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "en",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "es",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "ru",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "zh-CN",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 347
+    },
+    {
+      "locale": "fr",
+      "id": "mind",
+      "power": "6 s",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "pt-BR",
+      "id": "decoy",
+      "power": "2 golpes",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "en",
+      "id": "decoy",
+      "power": "2 hits",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "es",
+      "id": "decoy",
+      "power": "2 golpes",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "ru",
+      "id": "decoy",
+      "power": "2 удара",
+      "estimatedHeight": 311
+    },
+    {
+      "locale": "zh-CN",
+      "id": "decoy",
+      "power": "2次攻击",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "decoy",
+      "power": "2 Treffer",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "fr",
+      "id": "decoy",
+      "power": "2 coups",
+      "estimatedHeight": 306
+    },
+    {
+      "locale": "pt-BR",
+      "id": "decoy",
+      "power": "4 golpes",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "en",
+      "id": "decoy",
+      "power": "4 hits",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "es",
+      "id": "decoy",
+      "power": "4 golpes",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "ru",
+      "id": "decoy",
+      "power": "4 удара",
+      "estimatedHeight": 338
+    },
+    {
+      "locale": "zh-CN",
+      "id": "decoy",
+      "power": "4次攻击",
+      "estimatedHeight": 314
+    },
+    {
+      "locale": "de",
+      "id": "decoy",
+      "power": "4 Treffer",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "fr",
+      "id": "decoy",
+      "power": "4 coups",
+      "estimatedHeight": 333
+    },
+    {
+      "locale": "pt-BR",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "zh-CN",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "fr",
+      "id": "heal",
+      "power": "10",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "pt-BR",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "en",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "es",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "ru",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "zh-CN",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 288
+    },
+    {
+      "locale": "de",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 302
+    },
+    {
+      "locale": "fr",
+      "id": "heal",
+      "power": "50",
+      "estimatedHeight": 302
+    }
+  ]
+}

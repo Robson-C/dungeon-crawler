@@ -2094,18 +2094,18 @@
       "factor": 0.5,
       "width": 2880,
       "height": 1440,
-      "sourceHash": "7a621041cd3040d54e591e6d2ab4f17fd60645b8c90d7d1d8669a091c3b64869",
-      "bytes": 526216,
-      "originalBytes": 1936918
+      "sourceHash": "d8699c41bbba1752a5a1b7915ef13d6098a46f30cdee84eac2335c90f42ef153",
+      "bytes": 527168,
+      "originalBytes": 1899682
     },
     "assets/characters/demon-scholar/scholar.webp": {
       "file": "assets/characters/runtime-50/demon-scholar-lateral.webp",
       "factor": 0.5,
       "width": 2560,
       "height": 288,
-      "sourceHash": "e5b33908e69910917b3fffffc87c97ae78e9b7269dc199dddcafef893561077d",
-      "bytes": 92970,
-      "originalBytes": 349112
+      "sourceHash": "2d64d751d1d05b5664c35c5a7645642e76ab9a2163cdb67d451d1ddc46ab610f",
+      "bytes": 93584,
+      "originalBytes": 336492
     },
     "assets/characters/demon-monk/demon-monk.webp": {
       "file": "assets/characters/runtime-50/demon-monk-main.webp",
@@ -2796,18 +2796,18 @@
       "factor": 0.5,
       "width": 2880,
       "height": 1440,
-      "sourceHash": "9528dff3aca1556d54a8c9db2d05d8e1491bd6aa95340b464b054bc50fafbbca",
-      "bytes": 467742,
-      "originalBytes": 1710740
+      "sourceHash": "07d3e630ffac3a0f5348d05918402146d1140c2efde70901f762a6d93d0bf813",
+      "bytes": 450062,
+      "originalBytes": 1610138
     },
     "assets/characters/lateral-run-eight/adventurer.webp": {
       "file": "assets/characters/runtime-50/human-adventurer-lateral.webp",
       "factor": 0.5,
       "width": 2560,
       "height": 288,
-      "sourceHash": "62e474c5ec1c6e33e395e0c36f0e00b97909171a8b6ffcb8a044ea679dd63c4e",
-      "bytes": 78914,
-      "originalBytes": 292360
+      "sourceHash": "831a3ad2e20eb0301205fd997624e55c14036de0aa656f2071a7cdf638f2699f",
+      "bytes": 82312,
+      "originalBytes": 293224
     }
   }
 }

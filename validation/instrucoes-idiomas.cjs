@@ -34,9 +34,9 @@ async function main(){
  assert.equal(visits.length,119);assert.equal(run("JSON.stringify(instructionTopics)"),base);
  assert.equal(run("JSON.stringify({player,floor,runStats,runSeed,itemCatalog,abilityCatalog,profile:titleProgress.getProfile()})"),before);
  // Switching live does not reset the current topic/page or keyboard focus.
- run("gameLanguage.set('pt-BR')");click("help");const bs=get("instructions-topics").children;bs[1].dispatch("click");document.dispatch("keydown",{code:"ArrowRight"});
+ run("gameLanguage.set('pt-BR')");click("help");const bs=get("instructions-topics").children;bs[1].dispatch("click");document.dispatch("keydown",{code:"ArrowRight"});assert.equal(run("instructionsView.state().page"),0);click("instructions-next");
  const old=JSON.stringify(run("instructionsView.state()"));bs[1].focus();run("gameLanguage.set('fr')");assert.equal(JSON.stringify(run("instructionsView.state()")),old);assert.equal(document.activeElement,bs[1]);assert.equal(get("instructions-heading").textContent,"Lisez ce qui vous entoure");
- document.dispatch("keydown",{code:"ArrowLeft"});assert.equal(run("instructionsView.state().page"),0);document.dispatch("keydown",{code:"ArrowDown",target:bs[1]});assert.equal(run("instructionsView.state().topic"),2);click("instructions-back");
+ document.dispatch("keydown",{code:"ArrowLeft"});assert.equal(run("instructionsView.state().page"),1);click("instructions-previous");assert.equal(run("instructionsView.state().page"),0);document.dispatch("keydown",{code:"ArrowDown",target:bs[1]});assert.equal(run("instructionsView.state().topic"),1);bs[2].dispatch("click");assert.equal(run("instructionsView.state().topic"),2);click("instructions-back");
  run("Math.random=savedGuideRandom");
  // Values come from changed input rules, not frozen translated numbers.
  for(const locale of ["en","es","ru","zh-CN","de","fr"]){

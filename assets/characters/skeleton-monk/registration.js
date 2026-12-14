@@ -124,7 +124,7 @@ const skeletonMonkRegistration = {
       [
         220,
         80,
-        -150
+        -73
       ],
       [
         244,
@@ -196,8 +196,8 @@ const skeletonMonkRegistration = {
         20
       ],
       [
-        108,
-        146,
+        220,
+        104,
         -50
       ],
       [
@@ -208,7 +208,7 @@ const skeletonMonkRegistration = {
       [
         160,
         145,
-        -40
+        -18
       ],
       [
         218,
@@ -216,9 +216,9 @@ const skeletonMonkRegistration = {
         -55
       ],
       [
-        127,
-        94,
-        -145
+        234,
+        128,
+        -76
       ],
       [
         247,
@@ -239,20 +239,20 @@ const skeletonMonkRegistration = {
   ],
   "lateralHands": [
     [
-      192,
-      127
+      98,
+      146
     ],
     [
-      184,
-      141
+      103,
+      152
     ],
     [
-      191,
-      129
+      108,
+      146
     ],
     [
-      197,
-      122
+      101,
+      142
     ],
     [
       93,

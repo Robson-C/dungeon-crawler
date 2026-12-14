@@ -1,3 +1,7 @@
+## Atualização de 13/12/2026
+
+[Entrega consolidada](../publicacoes/20261213/README.md) · [Próximo estudo de balanceamento](../planejamento/BALANCEAMENTO_20261213.md) · [Revisão de sprites](../arte/revisao-sprites/RETOMADA.md). O redutor de regeneração e o novo cálculo de Poder continuam em planejamento.
+
 ## Tipografia A dos três cabeçalhos — Principal local, 11/12/2026
 
 [Contrato e evidências](../interface/tipografia-cabecalhos-a-20261211/README.md): opção A aplicada aos títulos de Catálogo, Ranking e Como jogar, com textoHTML traduzível nos sete idiomas e canvas decorativo. EB Garamond800 latino/cirílico e Noto Serif SC800; fundos do Catálogo sem a palavra pintada, originais preservados. Validado localmente; CSS nativo/aceite da aplicação pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push.
@@ -110,7 +114,7 @@ Implementado e testado localmente na Principal: lista contínua até5.000, sem p
 ## Novas pendências planejadas — 07/12/2026
 
 - P15: tela prioritária e fila serial após30s/cache de sprites implementados na Principal local em10/12. Pendentes offline integral do site, teste nativo e publicação. [Entrega](../desempenho/carregamento-20261210/README.md).
-- P16: comparação de itens, proteção contra venda/sacrifício, indicação de habilidade nova/repetida e botão cíclico categoria/nível/nome.
+- P16. Comparação, estado de habilidades, proteção e [organização](../inventario/organizacao-20261212/README.md) aplicados na Principal local em 12/12. Conferência visual nativa pendente.
 - P17: cache do fundo do minimapa e da figura de inventário; agrupamento de scripts, ganhos a medir.
 - P18: áudio após balanceamento e antes de conteúdo novo.
 

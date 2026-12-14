@@ -7,6 +7,12 @@ for (const type of ["contextmenu", "selectstart", "dragstart"]) {
 }
 document.addEventListener("keydown", event => {
   if ((event.ctrlKey || event.metaKey) && !event.altKey && event.code === "KeyA") event.preventDefault();
+  if (event.ctrlKey || event.altKey || event.metaKey) return;
+  // Stop native focus traversal, button activation and radio/selection changes on every screen.
+  const key = event.key || event.code;
+  if (["Tab","Enter","NumpadEnter"," ","Space","Home","End","PageUp","PageDown","ContextMenu"].includes(key) ||
+      key?.startsWith("Arrow") || (event.shiftKey && key === "F10") ||
+      (event.target?.tagName === "SELECT" && key?.length === 1)) event.preventDefault();
 }, { capture: true });
 
 const world = { width: 896, height: 896 };
@@ -605,12 +611,12 @@ const menu = document.getElementById("menu");
 const characterCreate = document.getElementById("character-create");
 const game = document.getElementById("game");
 const levelUpDialog = document.getElementById("level-up");
-const levelUpPrompt = document.getElementById("level-up-prompt");
 const levelUpStats = ["strength", "stamina", "willpower", "power"];
 const levelUpOptions = levelUpStats.map(stat =>
   document.getElementById("level-up-" + stat));
 const levelUpValues = levelUpStats.map(stat => document.getElementById("level-up-" + stat + "-value"));
 const levelUpPoints = document.getElementById("level-up-points");
+const levelUpView = createLevelUpView(levelUpDialog, levelUpStats);
 const play = document.getElementById("play");
 const canvas = document.getElementById("room");
 const ctx = canvas.getContext("2d");
@@ -908,6 +914,7 @@ const runStats = { maxDepth: 1, defeated: 0, enemyPoints: 0, result: null, title
 // change an existing hero; the title is copied into the next run only.
 function selectHeroTitle(id) {
   if (player && !game.hidden && !player.finished) return false;
+  stopCharacterRoll("title");
   return titleProgress.selectTitle(id);
 }
 const titleView = createTitleView({ progress: titleProgress, select: selectHeroTitle,
@@ -941,14 +948,13 @@ function resetLevelUpChoice() {
 function openLevelUpChoice() {
   if (!levelUpPending || player.finished) return;
   resetLevelUpChoice();
-  levelUpPrompt.textContent = "A partida está pausada. Use os pontos como quiser.";
-  document.getElementById("level-up-title").textContent = `Nível ${formatResource(player.level)} alcançado`;
+  levelUpView.update(formatResource(player.level), player.race);
   if (levelUpDialog.open) return;
   previous = null;
   levelUpDialog.showModal();
   simulationDebtMs = 0;
   scheduleBackgroundTick();
-  levelUpOptions[0]?.focus();
+  levelUpView.fit();
 }
 
 function chooseLevelUpAttribute(stat) {
@@ -966,6 +972,7 @@ function chooseLevelUpAttribute(stat) {
   }
   levelUpPending -= 1;
   resetLevelUpChoice();
+  if (levelUpPending) levelUpView.fit();
   showHealth();
   showCharacterSheet();
   if (!levelUpPending) {
@@ -1288,11 +1295,160 @@ function characterSelection() {
   };
 }
 
+const selectorPositions = [
+  ["far-previous", -2], ["neighbor-previous", -1], ["current", 0],
+  ["neighbor-next", 1], ["far-next", 2]
+];
+const traitPanel = document.getElementById("creation-traits");
+
+// Try the roomy setting first. A long translated combination can use inline
+// headings before reducing the body text. The outer panel never changes size.
+function fitCreationTraits() {
+  if (characterCreate.hidden || !traitPanel.clientHeight) return;
+  for (const fit of ["regular", "inline", "compact", "dense"]) {
+    traitPanel.dataset.fit = fit;
+    if (traitPanel.scrollHeight <= traitPanel.clientHeight) break;
+  }
+}
+if (typeof ResizeObserver !== "undefined") new ResizeObserver(fitCreationTraits).observe(traitPanel);
+// Changing the language can load a different font after the panel was measured.
+document.fonts?.addEventListener?.("loadingdone", fitCreationTraits);
+
 function characterOptions(type) {
   return Array.from(characterCreate.querySelectorAll(`[name="${type}"]`));
 }
 
+// Moving labels and title highlights are previews. Only settled results
+// can change the portrait, attributes and equipment.
+const characterRolls = new Map();
+
+function showSelectorNames(type, options, index) {
+  const definitions = type === "race" ? raceDefinitions : classDefinitions;
+  for (const [suffix, offset] of selectorPositions) {
+    const optionIndex = (index + offset + options.length) % options.length;
+    const button = document.getElementById(`${type}-${suffix}`);
+    const id = options[optionIndex].value;
+    button.textContent = creationText.origin(type, id, definitions[id]).name;
+    button.dataset.optionIndex = optionIndex;
+    button.setAttribute("aria-pressed", String(offset === 0));
+  }
+}
+
+// A group keeps its results pending until the last die stops. Individual
+// rolls started outside a group still settle independently.
+let drawingHero = false;
+const heroDie = document.getElementById("hero-random");
+
+function stopCharacterRoll(type) {
+  const roll = characterRolls.get(type);
+  if (!roll) return;
+  cancelAnimationFrame(roll.frame);
+  roll.die.style.setProperty("--die-motion", "");
+  if (type === "title") titleView.highlightRoll(null);
+  characterRolls.delete(type);
+}
+
+function finishDraw(apply) {
+  for (const [type, roll] of characterRolls) {
+    stopCharacterRoll(type);
+    if (!apply) continue;
+    if (type === "title") {
+      if (roll.ids.length) titleProgress.selectTitle(roll.ids[roll.target]);
+    } else {
+      setCharacterOption(type, roll.target);
+    }
+  }
+  drawingHero = false;
+  characterCreate.classList.remove("drawing-hero");
+}
+
+function settleCharacterRolls() {
+  if (!characterRolls.size) return;
+  finishDraw(true);
+  updateCharacter();
+}
+
+function rollProgress(type, roll, index) {
+  roll.index = index;
+  if (type === "title") titleView.highlightRoll(roll.ids[index] ?? null);
+  else showSelectorNames(type, roll.options, index);
+}
+
+function animateRoll(type, target, duration, ids = null) {
+  const options = ids ? null : characterOptions(type);
+  const count = ids ? ids.length : options.length;
+  const start = characterRolls.get(type)?.index ?? (ids
+    ? Math.max(0, ids.indexOf(titleProgress.getProfile().selectedTitle))
+    : options.findIndex(option => option.checked));
+  stopCharacterRoll(type);
+  const die = ids ? heroDie : document.getElementById(`${type}-random`);
+  const roll = { target, index: start, die, options, ids, frame: 0, done: !duration };
+  characterRolls.set(type, roll);
+  if (!duration) return;
+  rollProgress(type, roll, start);
+  const began = performance.now();
+  // Travel forward, including a full lap for a repeat. Zero or one available
+  // title keeps a steady highlight while the general die spins.
+  const distance = count > 1 ? (target - start + count) % count : 0;
+  const steps = count < 2 ? 0 : distance + Math.max(0, Math.ceil((7 - distance) / count)) * count;
+  function advance(now) {
+    if (characterRolls.get(type) !== roll) return;
+    const t = Math.max(0, (now - began) / duration);
+    if (t >= 1) {
+      die.style.setProperty("--die-motion", "");
+      roll.done = true;
+      if (drawingHero) {
+        rollProgress(type, roll, target);
+        if ([...characterRolls.values()].some(item => !item.done)) return;
+      } else {
+        setCharacterOption(type, target);
+      }
+      updateCharacter();
+      return;
+    }
+    const progress = 1 - (1 - t) ** 1.75;
+    const index = count ? (start + Math.floor(progress * steps)) % count : 0;
+    if (index !== roll.index) rollProgress(type, roll, index);
+    const x = Math.sin(progress * 2 * Math.PI) * (ids ? 2 : 23) * (1 - t);
+    const lift = Math.abs(Math.sin(progress * 3 * Math.PI)) * 14 * (1 - t);
+    die.style.setProperty("--die-motion", `translate(${x}%, ${-lift}%) rotate(${progress * 2}turn)`);
+    roll.frame = requestAnimationFrame(advance);
+  }
+  roll.frame = requestAnimationFrame(advance);
+}
+
+function rollDuration() {
+  return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? 0 : 800 + Math.random() * 600;
+}
+
+function rollCharacter(type) {
+  const target = Math.floor(Math.random() * characterOptions(type).length);
+  const duration = rollDuration();
+  if (duration) animateRoll(type, target, duration);
+  else {
+    setCharacterOption(type, target);
+    updateCharacter();
+  }
+}
+
+function drawHero(includeTitle) {
+  finishDraw(false);
+  drawingHero = true;
+  characterCreate.classList.add("drawing-hero");
+  titleView.refresh();
+  const race = Math.floor(Math.random() * characterOptions("race").length);
+  const job = Math.floor(Math.random() * characterOptions("class").length);
+  const ids = includeTitle ? titleProgress.listTitles().filter(t => t.unlocked).map(t => t.id) : [];
+  const title = ids.length > 1 ? Math.floor(Math.random() * ids.length) : 0;
+  const raceTime = rollDuration(), classTime = rollDuration();
+  animateRoll("race", race, raceTime);
+  animateRoll("class", job, classTime);
+  if (includeTitle) animateRoll("title", title, Math.max(raceTime, classTime), ids);
+  if (!raceTime && !classTime) settleCharacterRolls();
+}
+
 function setCharacterOption(type, index) {
+  stopCharacterRoll(type);
   const options = characterOptions(type);
   const selected = (index + options.length) % options.length;
   options.forEach((option, i) => { option.checked = i === selected; });
@@ -1300,18 +1456,25 @@ function setCharacterOption(type, index) {
 
 function changeCharacterOption(type, direction) {
   const options = characterOptions(type);
-  setCharacterOption(type, options.findIndex(option => option.checked) + direction);
-  updateCharacter();
-}
-
-function randomizeCharacter(type) {
-  for (const selector of type ? [type] : ["race", "class"]) {
-    setCharacterOption(selector, Math.floor(Math.random() * characterOptions(selector).length));
-  }
+  const index = characterRolls.get(type)?.index ?? options.findIndex(option => option.checked);
+  setCharacterOption(type, index + direction);
   updateCharacter();
 }
 
 function updateCharacter() {
+  if (drawingHero) {
+    if ([...characterRolls.values()].some(roll => !roll.done)) {
+      // Manual selections and locale changes can repaint the controls,
+      // but must not resolve a sprite for an intermediate combination.
+      for (const type of ["race", "class"]) {
+        const options = characterOptions(type);
+        showSelectorNames(type, options, characterRolls.get(type)?.index ?? options.findIndex(o => o.checked));
+      }
+      titleView.refresh();
+      return;
+    }
+    finishDraw(true);
+  }
   const { race, characterClass } = characterSelection();
   const rows = (race.value === "human" ? humanHead : goblinHead)
     .concat(characterClass.value === "adventurer" ? cloakedBody : armoredBody);
@@ -1347,18 +1510,22 @@ function updateCharacter() {
     const options = characterOptions(type);
     const index = options.findIndex(option => option.checked);
     const definition = definitions[options[index].value];
-    for (const [suffix,offset] of [["neighbor-previous",-1],["current",0],["neighbor-next",1]]) {
-      const optionIndex = (index + offset + options.length) % options.length;
-      const button = document.getElementById(`${type}-${suffix}`);
-      button.textContent = definitions[options[optionIndex].value].name;
-      button.dataset.optionIndex = optionIndex;
-      button.setAttribute("aria-pressed", offset === 0 ? "true" : "false");
-    }
-    document.getElementById(`${type}-trait-name`).textContent = definition.name;
-    document.getElementById(`${type}-trait-description`).textContent = definition.description;
+    showSelectorNames(type, options, characterRolls.get(type)?.index ?? index);
+    const display = creationText.origin(type, options[index].value, definition);
+    document.getElementById(`${type}-trait-name`).textContent = display.name;
+    document.getElementById(`${type}-trait-description`).textContent = display.description;
+    const icon = document.getElementById(`${type}-trait-icon`);
+    icon.hidden = !definition.fixedAbility;
+    if (definition.fixedAbility) icon.src = "assets/abilities/" + definition.fixedAbility + ".webp";
+    else icon.removeAttribute("src");
   }
   titleView.refresh();
-  const accessibleAppearance = `Raça ${raceDefinitions[race.value].name}, classe ${classDefinitions[characterClass.value].name}`;
+  document.getElementById("creation-title-row").hidden = document.getElementById("title-trait-name").hidden;
+  fitCreationTraits();
+  const accessibleAppearance = creationText.text('appearance', {
+    race: creationText.origin('race', race.value, raceDefinitions[race.value]).name,
+    class: creationText.origin('class', characterClass.value, classDefinitions[characterClass.value]).name
+  });
   inventoryPortrait.setAttribute("aria-label", accessibleAppearance);
   preview.setAttribute("aria-label", accessibleAppearance);
   hudPortrait.setAttribute("aria-label", accessibleAppearance);
@@ -2094,7 +2261,8 @@ function worldPoint(event) {
     y: camera.top + (event.clientY - bounds.top) / bounds.height * view.height };
 }
 
-function tellPlayer(message) {
+function tellPlayer(message, language = "pt-BR") {
+  gameFeedback.setAttribute("lang", language);
   gameFeedback.textContent = message;
   gameFeedback.hidden = false;
   feedbackUntil = gameTime + 2200;
@@ -2321,7 +2489,7 @@ function collectGroundDrop(drop, now) {
   // Keep the same item instance on the floor unless the bag accepts it.
   if (!inventoryView.addItem(drop.item)) return false;
   floor.drops.splice(index, 1);
-  tellPlayer(`${drop.item.name} recolhido.`);
+  tellPlayer(inventoryText.t("picked", {item:inventoryText.item(drop.item)}), gameLanguage.get());
   return true;
 }
 
@@ -2353,7 +2521,7 @@ function updatePlayerOrder(now, dt) {
       clearPlayerOrder();
     } else if (order.type === "pickup") {
       if (dropPose(order.target, now).airborne) return;
-      if (!collectGroundDrop(order.target, now)) tellPlayer("Mochila cheia.");
+      if (!collectGroundDrop(order.target, now)) tellPlayer(inventoryText.t("full"), gameLanguage.get());
       clearPlayerOrder();
     } else clearPlayerOrder();
     return;
@@ -2743,14 +2911,19 @@ function showCharacterSheet() {
       : field.dataset.stat === "xp" ? `${formatResource(player.xp)}/${experiencePerLevel}`
       : typeof value === "number" ? formatResource(value) : value;
   }
+  showInventorySpells();
+  drawInventoryFigure();
+}
+
+function showInventorySpells() {
   const spells = document.getElementById("inventory-spells");
   spells.hidden = player.spells.length === 0;
   spells.replaceChildren(...player.spells.map(name => {
     const skill = abilityCatalog.find(skill => skill.name === name);
     const entry = document.createElement("li");
     const icon = document.createElement("img");
-    entry.title = name;
-    entry.setAttribute("aria-label", name);
+    entry.title = inventoryText.skill(skill);
+    entry.setAttribute("aria-label", entry.title);
     icon.className = "inventory-spell-icon";
     icon.src = `assets/abilities/${skill.id}.webp`;
     icon.alt = "";
@@ -2760,8 +2933,16 @@ function showCharacterSheet() {
     return entry;
   }));
   document.getElementById("no-spells").hidden = player.spells.length > 0;
-  drawInventoryFigure();
 }
+
+gameLanguage.subscribe(() => {
+  if (game.hidden || !player) return;
+  inventoryFigure.setAttribute("aria-label", creationText.text("appearance", {
+    race: creationText.origin("race", player.race, raceDefinitions[player.race]).name,
+    class: creationText.origin("class", player.characterClass, classDefinitions[player.characterClass]).name
+  }));
+  if (inventory.open) showInventorySpells();
+});
 
 function snapshotRankingRun(result) {
   const title=activeTitle(player.titleId);
@@ -2808,14 +2989,8 @@ function finishRun() {
   abilities.clearFloor();
   abilities.cancel();
   if (inventory.open) inventory.close();
-  document.getElementById("end-subtitle").textContent = `A morte no andar ${result.maxDepth} encerrou esta partida.`;
-  document.getElementById("end-depth").textContent = String(result.maxDepth).padStart(2, "0");
-  document.getElementById("end-defeated").textContent = formatResource(result.defeated);
-  document.getElementById("end-floor-score").textContent = formatResource(result.floorPoints);
-  document.getElementById("end-enemy-score").textContent = formatResource(result.enemyPoints);
-  document.getElementById("end-sale-score").textContent = formatResource(result.salePoints);
-  document.getElementById("end-score").textContent = formatResource(result.total);
   end.hidden = false;
+  endScreen.show(result, player);
   reset.focus();
 }
 
@@ -2852,7 +3027,13 @@ sellDropzone.addEventListener("dragover", event => event.preventDefault());
 sellDropzone.addEventListener("drop", event => event.preventDefault());
 
 window.addEventListener("keydown", event => {
-  if (game.hidden || !gameHasFocus() || player.finished || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (!gameHasFocus() || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+  if (!characterCreate.hidden && event.code === "Escape") {
+    event.preventDefault();
+    showMenu();
+    return;
+  }
+  if (game.hidden || player.finished) return;
   if (event.code === "KeyI") {
     event.preventDefault();
     if (!event.repeat) toggleInventory();
@@ -2860,7 +3041,7 @@ window.addEventListener("keydown", event => {
   }
   const skillKey = /^(?:Digit|Numpad)([1-6])$/.exec(event.code);
   if (skillKey) {
-    if (inventory.open) return;
+    if (inventory.open || (skillKey[1] === "6" && player.characterClass !== "scholar")) return;
     event.preventDefault(); if (!event.repeat) abilities.activate(Number(skillKey[1]) - 1);
     return;
   }
@@ -2878,7 +3059,6 @@ window.addEventListener("keydown", event => {
     clearSwings();
     return;
   }
-  if (event.target === canvas && ["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.code)) event.preventDefault();
 });
 window.addEventListener("blur", () => {
   gameWindowFocused = false;
@@ -2920,6 +3100,7 @@ let loadingRequest=0, loadingPending=false, loadingFlameTimer;
 let startRunPending=Promise.resolve();
 function startRun(){
   if(loadingPending)return startRunPending;
+  settleCharacterRolls();
   loadingPending=true;
   const request=++loadingRequest;
   stopGameClock();characterLoading.stop();
@@ -2947,7 +3128,6 @@ document.getElementById("character-loading-retry").addEventListener("click",star
 document.getElementById("character-loading-back").addEventListener("click",()=>{
   loadingRequest++;loadingPending=false;clearTimeout(loadingFlameTimer);characterLoading.stop();
   loadingScreen.hidden=true;characterCreate.hidden=false;
-  document.getElementById("character-title").focus();
 });
 function beginPreparedRun() {
   stopGameClock();
@@ -2998,6 +3178,8 @@ function beginPreparedRun() {
 }
 
 function showMenu() {
+  end.hidden = true;
+  finishDraw(false);
   loadingRequest++;loadingPending=false;clearTimeout(loadingFlameTimer);
   loadingScreen.hidden=true;characterLoading.stop();
   stopGameClock();
@@ -3017,17 +3199,17 @@ function showMenu() {
 
 play.addEventListener("click", () => {
   document.getElementById("skill-test-mode").checked=false;
-  randomizeCharacter();
+  drawHero(false);
   menu.hidden = true;
   characterCreate.hidden = false;
-  document.getElementById("character-title").focus();
 });
+heroDie.addEventListener("click", () => drawHero(true));
 characterCreate.addEventListener("change", updateCharacter);
 for (const type of ["race", "class"]) {
   document.getElementById(`${type}-previous`).addEventListener("click", () => changeCharacterOption(type, -1));
   document.getElementById(`${type}-next`).addEventListener("click", () => changeCharacterOption(type, 1));
-  document.getElementById(`${type}-random`).addEventListener("click", () => randomizeCharacter(type));
-  for (const suffix of ["neighbor-previous", "current", "neighbor-next"]) {
+  document.getElementById(`${type}-random`).addEventListener("click", () => rollCharacter(type));
+  for (const [suffix] of selectorPositions) {
     const button = document.getElementById(`${type}-${suffix}`);
     button.addEventListener("click", () => {
       setCharacterOption(type, Number(button.dataset.optionIndex));
@@ -3040,4 +3222,3 @@ document.getElementById("start").addEventListener("click", startRun);
 reset.addEventListener("click", startRun);
 document.getElementById("back-menu").addEventListener("click", showMenu);
 document.getElementById("help").addEventListener("click", () => instructionsView.open());
-updateCharacter();

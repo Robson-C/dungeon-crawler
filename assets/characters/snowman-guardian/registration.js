@@ -208,7 +208,7 @@ const snowmanGuardianRegistration = {
       [
         150,
         158,
-        -35
+        -18
       ],
       [
         220,

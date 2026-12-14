@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "locales": 7,
+  "widths": [
+    925,
+    1160,
+    1672
+  ],
+  "checks": 21,
+  "preservedHeaders": 21,
+  "centerPixelsUnchanged": 360759,
+  "borderPixelsChanged": 148393,
+  "editableStrings": true,
+  "creationOnlySmoothing": true,
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "header": "header-pt-BR.png",
+      "enter": "enter-pt-BR.png"
+    },
+    {
+      "locale": "en",
+      "header": "header-en.png",
+      "enter": "enter-en.png"
+    },
+    {
+      "locale": "es",
+      "header": "header-es.png",
+      "enter": "enter-es.png"
+    },
+    {
+      "locale": "ru",
+      "header": "header-ru.png",
+      "enter": "enter-ru.png"
+    },
+    {
+      "locale": "zh-CN",
+      "header": "header-zh-CN.png",
+      "enter": "enter-zh-CN.png"
+    },
+    {
+      "locale": "de",
+      "header": "header-de.png",
+      "enter": "enter-de.png"
+    },
+    {
+      "locale": "fr",
+      "header": "header-fr.png",
+      "enter": "enter-fr.png"
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "Real assets/fonts and Canvas compositions. Native CSS sampling and visual acceptance remain pending."
+}

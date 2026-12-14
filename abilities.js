@@ -191,13 +191,13 @@ function describeAbilityTooltip(skill,p,{items=[],time=0,key=""}={}) {
 
 function createAbilitySystem(api) {
   const summaries=abilityTooltipSummaries;
+  const tr=liveAbilityText;
   const bar=document.getElementById("ability-slots"), picker=document.getElementById("ability-picker");
   const choices=document.getElementById("ability-choices");
   const tooltip=document.getElementById("ability-tooltip");
   const tip=Object.fromEntries(["icon","type","name","key","description","evolution","cost","cooldown","power-label","power","note"]
     .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
   let tooltipSource=null,tooltipSignature="";
-  const modes={instant:"Imediata",direction:"Direção",ground:"Local",target:"Alvo"};
   let slots=[], aiming=null, editing=null, cooldowns=new Map(), effects=[], missiles=[], scheduled=[];
   let fixedSlots = [];
   let equipmentSkills = [];
@@ -216,7 +216,11 @@ function createAbilitySystem(api) {
   const bodyOffset=10;
   const bodyOrigin=()=>({x:api.player().x,y:api.player().y-bodyOffset});
   function directionAngle(point){const origin=bodyOrigin();return Math.atan2(point.y-origin.y,point.x-origin.x);}
-  const say=text=>api.notice?.(text);
+  let lastNotice=null;
+  const say=(key,params={})=>{
+    const text=tr.text(key,params);
+    lastNotice={key,params,text};api.notice?.(text);
+  };
   const lookup=id=>abilityCatalog.find(skill=>skill.id===id);
   const isFixed = index => index >= 0 && index < fixedSlots.length;
   const living=()=>api.enemies().filter(enemy=>enemy.health>0);
@@ -240,10 +244,10 @@ function createAbilitySystem(api) {
     if(!tooltipSource)return;
     const skill=tooltipSource.skill(),p=api.player();
     if(!skill||!p||p.finished||tooltipSource.button.hidden){hideTooltip();return;}
-    const signature=[skill.id,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
+    const signature=[tr.locale(),skill.id,p.race,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
     if(signature===tooltipSignature)return;
     tooltipSignature=signature;
-    const view=describeAbilityTooltip(skill,p,{items:api.equippedItems?.()||[],time:now(),key:tooltipSource.key});
+    const view=tr.model(skill,describeAbilityTooltip(skill,p,{items:api.equippedItems?.()||[],time:now(),key:tooltipSource.key}));
     tooltip.dataset.ability=skill.id;
     tip.icon.src=view.icon;
     for(const name of ["type","name","key","description","evolution","cost","cooldown","power-label","power","note"])tip[name].textContent=view[name];
@@ -291,7 +295,7 @@ function createAbilitySystem(api) {
   }
   function render(){
     bar.style.gridTemplateColumns=`repeat(${slotCount()}, var(--ability-size))`;
-    bar.setAttribute("aria-label",`Habilidades, teclas de 1 a ${slotCount()}`);
+    bar.setAttribute("aria-label",tr.text("bar",{count:slotCount()}));
     buttons.forEach((button,index)=>{
       button.hidden=index>=slotCount();
       const skill=lookup(slots[index]),remaining=cooldownRemaining(skill);
@@ -304,8 +308,8 @@ function createAbilitySystem(api) {
       button.setAttribute("aria-haspopup", String(!fixed));
       if (fixed) button.removeAttribute("aria-controls");
       else button.setAttribute("aria-controls", "ability-picker");
-      const instruction = fixed ? "Habilidade fixa. Use a tecla " + (index + 1) + "." : equipmentSkills.length ? "Clique para trocar." : "Equipe um item com habilidade.";
-      button.setAttribute("aria-label",`${index+1}. ${skill?.name||"Escolher habilidade"}. ${instruction}`);
+      const instruction = tr.text(fixed ? "fixedInstruction" : skill ? "swap" : equipmentSkills.length ? "chooseEmpty" : "equip",{key:index+1});
+      button.setAttribute("aria-label",tr.text("slot",{key:index+1,name:skill?tr.name(skill):tr.text("choose"),instruction}));
       button.removeAttribute("title");
       button.children[1].textContent=remaining>0?Math.ceil(remaining/1000):"";
     });
@@ -314,12 +318,24 @@ function createAbilitySystem(api) {
   function assign(index,id){
     if(!lookup(id)||index<0||index>=slotCount())return;
     if (isFixed(index)) {
-      say(lookup(slots[index]).name + " é uma habilidade fixa.");
+      say("fixed",{skillId:slots[index]});
       return;
     }
-    if(!equipmentSkills.includes(id)){say("Esta habilidade não está nos equipamentos atuais.");return;}
+    if(!equipmentSkills.includes(id)){say("notEquipped");return;}
     slots[index]=id;aiming=null;closePicker();render();
-    say(`${index+1}: ${lookup(id).name}. Use a tecla ${index+1}.`);
+    say("assigned",{key:index+1,skillId:id});
+  }
+  function chooseSlot(i) {
+    hideTooltip();
+    if (!usable() || i >= slotCount() || isFixed(i)) return;
+    if (!equipmentSkills.length) { say("equipSlot"); return; }
+    if (editing === i && !picker.hidden) { closePicker(); return; }
+    aiming = null;
+    editing = i;
+    picker.hidden = false;
+    buttons.forEach((button,index)=>button.setAttribute("aria-expanded",String(index===i)));
+    document.getElementById("ability-picker-title").textContent = tr.text("picker",{key:i+1});
+    render();
   }
   for(let i=0;i<6;i++){
     const button=document.createElement("button"),key=document.createElement("b"),timer=document.createElement("small");
@@ -327,32 +343,48 @@ function createAbilitySystem(api) {
     button.setAttribute("aria-haspopup","true");button.setAttribute("aria-controls","ability-picker");
     button.append(key,timer);bar.append(button);buttons.push(button);
     bindTooltip(button,()=>lookup(slots[i]),String(i+1));
-    button.addEventListener("click",()=>{
+    button.addEventListener("click",event=>{
+      if (event.button != null && event.button !== 0) return;
       hideTooltip();
-      if(!usable())return;
-      if (isFixed(i)) {
-        say(lookup(slots[i]).name + " é uma habilidade fixa. Use a tecla " + (i + 1) + ".");
-        return;
-      }
-      if(!equipmentSkills.length){say("Equipe um item com habilidade para usar este slot.");return;}
-      if(editing===i&&!picker.hidden){closePicker();return;}
-      aiming=null;editing=i;picker.hidden=false;
-      buttons.forEach((b,j)=>b.setAttribute("aria-expanded",j===i?"true":"false"));
-      document.getElementById("ability-picker-title").textContent=`Escolher habilidade · Slot ${i+1}`;
-      choiceButtons.find(choice=>!choice.hidden)?.focus();render();
+      if (slots[i]) activate(i);
+      else chooseSlot(i);
+    });
+    button.addEventListener("pointerdown",event=>{
+      if (event.button !== 2) return;
+      event.preventDefault();
+      chooseSlot(i);
     });
   }
   for(const skill of abilityCatalog){
     const choice=document.createElement("button"),icon=document.createElement("img"),text=document.createElement("span"),name=document.createElement("strong"),description=document.createElement("small");
     choice.type="button";choice.className="ability-choice";choice.dataset.ability=skill.id;
-    icon.src=`assets/abilities/${skill.id}.webp`;icon.alt="";name.textContent=skill.name;
-    description.textContent=summaries[skill.id];
+    icon.src=`assets/abilities/${skill.id}.webp`;icon.alt="";name.textContent=tr.name(skill);
+    description.textContent=tr.body(summaries[skill.id]);
     text.append(name,description);choice.append(icon,text);choices.append(choice);
     choiceButtons.push(choice);
     bindTooltip(choice,()=>skill);
-    choice.addEventListener("click",()=>{if(editing!==null){assign(editing,skill.id);api.focus();}});
+    choice.addEventListener("click",()=>{if(editing!==null && usable()){assign(editing,skill.id);api.focus();}});
   }
   document.getElementById("ability-picker-close").addEventListener("click",()=>{closePicker();api.focus();});
+  function refreshLanguage(){
+    for(const node of [document.getElementById("ability-panel"),tooltip])node.setAttribute("lang",tr.locale());
+    document.getElementById("ability-picker-close").setAttribute("aria-label",tr.text("close"));
+    document.getElementById("ability-picker-title").textContent=tr.text(editing===null?"choose":"picker",{key:editing+1});
+    document.getElementById("ability-tooltip-cost-label").textContent=tr.text("energy");
+    document.getElementById("ability-tooltip-cooldown-label").textContent=tr.text("cooldown");
+    for(const choice of choiceButtons){
+      const skill=lookup(choice.dataset.ability);
+      choice.children[1].children[0].textContent=tr.name(skill);
+      choice.children[1].children[1].textContent=tr.body(summaries[skill.id]);
+    }
+    const feedback=document.getElementById("game-feedback");
+    if(lastNotice&&feedback.textContent===lastNotice.text){
+      // Preserve visibility and expiry; never replay a notice or an ability.
+      lastNotice.text=tr.text(lastNotice.key,lastNotice.params);feedback.textContent=lastNotice.text;
+    }
+    tooltipSignature="";render();
+  }
+  gameLanguage.subscribe(refreshLanguage);refreshLanguage();
   function flash(x,y,r,color,kind="ring",angle=0){effects.push({x,y,r,color,kind,angle,start:now(),end:now()+350});}
   function amount(skill,target,factor=skill.factor){
     const raw=Math.max(0,api.player()[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(api.player(),now());
@@ -470,11 +502,11 @@ function createAbilitySystem(api) {
   function cast(skill,point){
     if(!usable())return false;
     const p=api.player();
-    if(cooldownRemaining(skill)>0){aiming=null;say("Habilidade em recarga.");render();return false;}
-    if(!valid(skill,point)){cancel();say("Mira cancelada.");return false;}
-    if(!canSpendEnergy(p,skill.cost)){say("Energia insuficiente.");return false;}
+    if(cooldownRemaining(skill)>0){aiming=null;say("cooling");render();return false;}
+    if(!valid(skill,point)){cancel();say("cancelled");return false;}
+    if(!canSpendEnergy(p,skill.cost)){say("insufficient");return false;}
     if(skill.healing&&p.race!=="ghost"&&(!actorAlive(p)||freeResource(p,"health")>=p.maxHealth)){
-      say(p.health<=0?"Não é possível curar após a morte.":"Vida já está cheia.");render();return false;
+      say(p.health<=0?"cannotHealDead":"fullHealth");render();return false;
     }
     if(!spendEnergy(p,skill.cost,now()))return false;
     cooldowns.set(skill.id,now()+cooldown(skill)*1000);aiming=null;api.stop();
@@ -528,17 +560,17 @@ function createAbilitySystem(api) {
     }else if(skill.id==="mind")dominate(targetAt(point),snapshot(skill));
     else if(skill.id==="decoy")decoy={x:point.x,y:point.y,health:decoyHitCount(p),end:now()+6000,
       direction:api.heading(),moving:false,stride:0,order:null,appearance:api.decoyAppearance()};
-    say(`${skill.name} utilizada.`);api.refresh();render();return true;
+    say("used",{skillId:skill.id});api.refresh();render();return true;
   }
   function activate(index){
-    if(!usable())return;
+    if(!usable() || index<0 || index>=slotCount())return;
     syncEquipment();
     const skill=lookup(slots[index]);if(!skill)return;
     closePicker();aiming=null;
-    if(cooldownRemaining(skill)>0){say("Habilidade em recarga.");render();return;}
-    if(!canSpendEnergy(api.player(),skill.cost)){say("Energia insuficiente.");render();return;}
+    if(cooldownRemaining(skill)>0){say("cooling");render();return;}
+    if(!canSpendEnergy(api.player(),skill.cost)){say("insufficient");render();return;}
     if(skill.mode==="instant")cast(skill,api.player());
-    else{aiming=skill;say(`${skill.name} — ${modes[skill.mode]}. Clique para usar. Clique inválido, botão direito ou Esc cancelam.`);render();}
+    else{aiming=skill;say("aim",{skillId:skill.id,modeId:skill.mode});render();}
   }
   function reset(){
     endRage();releaseMind();aura=null;

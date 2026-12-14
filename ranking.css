@@ -76,12 +76,6 @@
 #personal-ranking .ranking-list-panel::-webkit-scrollbar-button{display:none;width:0;height:0;}
 @media(prefers-reduced-motion:no-preference){#ranking-list tr{transition:background-color .12s ease-out;}}
 @container ranking (max-width:700px){#ranking-table{font-size:calc(27 * var(--ru));}.ranking-row-select>span:last-child{white-space:nowrap;line-height:1.1;}#ranking-table .ranking-date{white-space:nowrap;font-size:calc(23 * var(--ru));}#ranking-detail h3{font-size:calc(25 * var(--ru));}.ranking-overview-identity{grid-template-columns:1fr;}.ranking-overview-identity .ranking-portrait{display:none;}.ranking-overview-stats{font-size:calc(23 * var(--ru));}.ranking-overview-equipment{gap:calc(5 * var(--ru));}.ranking-tile-name{display:none;}}
-#end-records { max-width:440px;margin:10px auto;font-family:"Lora",Georgia,serif; }
-#end .card { max-height:100%;overflow-y:auto; }
-#end-records p { margin:4px 0;font-size:clamp(11px,1.3cqw,15px); }
-.ranking-record { color:#f4c676; }
-.ranking-save-warning { color:#d7b8a0; }
-
 .ranking-overview-equipment:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr));}
 .ranking-overview-skills:has(>:nth-child(6)){grid-template-columns:repeat(6,minmax(0,1fr));}
 #personal-ranking[lang="es"] .ranking-overview-resists{font-size:calc(21 * var(--ru));}

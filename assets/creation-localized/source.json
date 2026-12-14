@@ -1,0 +1,30 @@
+{
+  "task": "P-CRIACAO-IDIOMAS-20261212",
+  "mode": "built-in image_gen edit",
+  "source": "assets/chaos-crawl-creation-floor.png",
+  "generated": "textless-source.png",
+  "prompt": "Remove all painted words/numbers only from the top header and left attributes panel; blank crisp basalt plaques, retain borders/rows/colored resistance bands; no blur or new text; preserve dungeon and altar.",
+  "regions": [
+    {
+      "left": 477,
+      "top": 0,
+      "width": 710,
+      "height": 99
+    },
+    {
+      "left": 152,
+      "top": 251,
+      "width": 341,
+      "height": 548
+    }
+  ],
+  "protectedPixels": 1315574,
+  "width": 1659,
+  "height": 948,
+  "hashes": {
+    "original": "a8ef0d0431c5198a990b36c6bdea25dccae25ceb0ad517126a721726ac54512c",
+    "generated": "6cd5bbfaca991f079c77b656365421b7133127454d81342aea1bc465e6c44fda",
+    "background": "cdd563057569727037dba4b328babc7418921e18afc6199371c6a7704a145611"
+  },
+  "note": "No sprite or original file changed; exact original pixels outside the two panels, lossless WebP."
+}

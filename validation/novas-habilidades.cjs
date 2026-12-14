@@ -25,7 +25,7 @@ async function main(){
   fresh(50,"human","adventurer",false);assert.equal(run("player.skillTestMode"),false);run("abilities.assign(4,'aura')");assert.equal(state().slots[4],null);
   elements.get("play").dispatch("click");assert.equal(elements.get("skill-test-mode").checked,false);
   fresh();assert.equal(state().equipmentSkills.length,15);assert.equal(run("inventoryView.getEquippedItems().filter(i=>i.grantedAbility).length"),0);
-  for(const skill of run("abilityCatalog")){elements.get("ability-slots").children[4].dispatch("click");const choice=elements.get("ability-choices").children.find(b=>b.dataset.ability===skill.id);assert(!choice.hidden);choice.dispatch("click");assert.equal(state().slots[4],skill.id);}
+  for(const skill of run("abilityCatalog")){elements.get("ability-slots").children[4].dispatch("pointerdown",{button:2});const choice=elements.get("ability-choices").children.find(b=>b.dataset.ability===skill.id);assert(!choice.hidden);choice.dispatch("click");assert.equal(state().slots[4],skill.id);}
   // Snowball speed, growth, collision and captured potency; targets intercept its actual swept body.
   for(const power of [0,49,49.999,50,100]){
     fresh(power);enemies([{x:400,y:160}]);assert(cast("snowball"));near(run("player.energy"),980);near(state().cooldowns.get("snowball"),6000);

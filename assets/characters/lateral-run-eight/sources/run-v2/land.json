@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Edit the attached pair of right facing adventurer sprites. Same two whole figures exactly as the original, in two separate cells of a wide 2:1 transparent canvas. This is the impact absorption phase of a running stride. Change BOTH full figures to show one boot landing beneath them on the ground with toes slightly forward of the torso and the other boot lifted up BEHIND with the knee bent at 90 degrees and the heel kicked up toward the cape, shin trailing horizontally to screen LEFT. Do NOT draw long extended split strides. Weight-bearing knee bent just slightly under his weight; hips slightly lower. In LEFT figure the leg next to us under the pouch is the one bent and raised backwards, with heel kicked up. The darker far leg is planted. In RIGHT figure the leg next to us is the planted leg, and the far leg is bent backward with heel up in shadow. Keep the furthest arm under the cape, for the LEFT figure trailing two fist widths behind his leather pouch, RIGHT figure trailing one fist width behind his leather pouch. Arm nearest us crosses the shirt in both, at waist height with fist clenched, in front of the buckle, just a bit lower than in reference. Keep elbow bent and visible over the vest. Preserve the two faces, hair style, red autumn cape, gloves, clothing, palette, proportions and same paint treatment. No halo, no shadows cast, dark muted original warm shading, keep brightness and color exactly as in source. Two cleanly separated complete characters with padding on all four sides and transparent background. No labels, no grid lines, no weapon.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/contact.png"
+  ],
+  "transparent_background": true,
+  "sha256": "0c6879604136bd51abfebd1539cb0d663fded9047b065eee48682bff7f01f910"
+}

@@ -24,40 +24,25 @@
 #character-create .character-actions button:hover { filter: brightness(1.12); }
 #title-trait-name { color: #ffdc91; }
 .creation-titles {
-  --title-art-unit: calc(64.5cqw / 972);
-  position: absolute;
-  left: 30.5%;
-  top: 50.9%;
-  width: 64.5%;
-  height: 38.6%;
-  display: grid;
-  grid-template-rows: calc(56 * var(--title-art-unit) + 1.1cqw) minmax(0, 1fr);
-  padding: 0 calc(26 * var(--title-art-unit)) calc(24 * var(--title-art-unit));
-  border: 0;
-  /* One coherent painted panel: no mismatched interior or stretched side strips. */
-  background: url("assets/creation-title-panel.png") 51.8519% 42.2222% / 101.2808% 106.5029% no-repeat;
-  box-shadow: none;
-  overflow: hidden;
+  position:absolute;left:calc(56 / 1659 * 100%);top:calc(470 / 948 * 100%);
+  width:calc(1547 / 1659 * 100%);height:calc(391 / 948 * 100%);
+  border:0 solid transparent;
+  border-image:url("assets/creation-title-panel.png") 148 136 fill stretch;
+  border-image-width:calc(69 * var(--creation-unit)) calc(53 * var(--creation-unit));
 }
 .creation-titles h3 {
-  height: calc(56 * var(--title-art-unit));
-  align-self: start;
-  display: grid;
-  place-items: center;
-  margin: 0;
-  margin-inline: calc(-26 * var(--title-art-unit));
-  color: #f4e5c2;
-  font: 600 clamp(15px, 2.45cqw, 28px)/1 "Lora", Georgia, serif;
-  text-shadow: 0 1px 3px #030707;
+  position:absolute;top:3%;height:14%;width:100%;display:grid;place-items:center;margin:0;
+  color:#f4e5c2;text-shadow:0 1px 3px #030707;
+  font:700 calc(33 * var(--creation-unit))/1 var(--creation-font);
 }
 #title-slots {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  grid-template-rows: repeat(6, minmax(0, 1fr));
-  gap: .15cqw .35cqw;
-  min-width: 0;
-  min-height: 0;
+  position:absolute;inset:calc(75 / 391 * 100%) calc(39 / 1547 * 100%) calc(37 / 391 * 100%);
+  display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));
+  gap:calc(6 / 279 * 100%) calc(8 / 1469 * 100%);
 }
+/* Fill the old left ornament last. Existing titles stay in columns 2–3. */
+#title-slots .title-slot:nth-child(35) { grid-column:1;grid-row:5; }
+.title-slot[data-state="vacant"] { color:#baad94;font-style:italic; }
 .title-slot {
   min-width: 0;
   min-height: 0;
@@ -88,7 +73,8 @@
 .title-slot[data-state="unknown"] { font-size: clamp(11px, 1.5cqw, 18px); }
 .title-slot[data-unlocked="true"]:hover, .title-slot:focus-visible { color: #fff0ce; filter: brightness(1.18); }
 .title-slot:focus-visible { outline: 1px solid #f2c87d; outline-offset: -2px; }
-.title-slot[aria-pressed="true"] {
+#title-slots:not(.rolling-titles) .title-slot[aria-pressed="true"],
+#title-slots .title-slot.rolling-title {
   color: #fff0bd;
   outline: 1px solid #ffd27b;
   outline-offset: -1px;
@@ -111,22 +97,3 @@
   box-shadow: 0 4px 12px #0009;
   pointer-events: none;
 }
-#end .card { position: relative; width: min(480px, 100%); padding: 12px 20px 14px; }
-#end .dialog-rune { position: absolute; top: 13px; left: 20px; font-size: 20px; }
-#end .dialog-kicker { margin: 2px 0; font-size: 9px; }
-#end .card h2 { margin: 4px 0 2px; font-size: 25px; }
-#end-subtitle { margin-bottom: 8px; font-size: 12px; }
-#end .run-summary { margin-bottom: 8px; }
-#end .run-summary div { padding: 5px 5px 4px; }
-#end .run-summary dd { margin-top: 3px; font-size: 20px; }
-#end .run-score-details { margin-bottom: 8px; }
-#end .run-score-details > div { padding-block: 2px; }
-#end .run-score-details > .run-score-total { padding-top: 6px; }
-#end .run-score-total dd { font-size: 25px; }
-#end .card button { padding-block: 6px; }
-#end-title-reward { margin: 0 0 8px; padding: 6px 10px; border: 1px solid #9c7c485e; background: #b17b2b0f; text-align: left; }
-#end-title-reward > header { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; padding: 0; }
-#end-title-label { color: #bba785; font: 500 10px/1.2 "Lora", Georgia, serif; }
-#end-title-name { color: #f2ca77; font: 600 14px/1.2 "Lora", Georgia, serif; }
-#end-title-effect, #end-title-save { margin: 4px 0 0; color: #e2d3b5; font: 500 11px/1.25 "Lora", Georgia, serif; }
-#end-title-save { color: #e9b36c; }

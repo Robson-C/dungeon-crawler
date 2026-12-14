@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen",
+  "prompt": "Produce ONLY the RIGHT-HAND sprite from each of these two reference sheets, as a new pair of side-by-side full-length figures on a transparent wide 2:1 sheet with equal halves, generous safe margins all around each. L EFT half of output: precisely copy the SECOND sprite from the first reference, with light brown near leg bent up forward, boot hanging forward, dark brown rear leg extended back. RIGHT half: precisely copy SECOND sprite from the second reference, near light tan pant leg striding fully forward to ground heel first, dark rear leg fully extended backwards toe down. In both figures the light trouser leg goes forward and the BACK trouser leg is very dark chocolate in shadow. Both face right. Preserve original head, face, wavy hair, long flying red cape, brown pouch, green shirt, near bent arm with fist just above belt buckle exactly, youthful build and proportions, subdued color and shading. Make one local change on BOTH figures: the far arm barely glimpsed behind the waist, inside the cape, with curled back wrist, needs a straight wrist. Keep the forearm of that rear arm angled down and a little toward the left, natural small brown leather clenched glove extended in a straight line with the forearm. Position rear fist very close to side pouch just behind it and at belt height, a little more than vertically below the rear shoulder. Do NOT extend that arm far behind him. Compact easy arm motion. Keep original painterly clean detailed finish in all areas. No shadows on floor or background, props, extra elements or labels.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png",
+    "assets/characters/lateral-run-eight/sources/run-v2/contact.png"
+  ],
+  "transparent_background": true,
+  "sha256": "06942d69db5da3c3ba4829b4c346b156ddf4a07244acb218a7a83666619b17ea"
+}

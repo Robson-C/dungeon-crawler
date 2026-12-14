@@ -208,7 +208,7 @@ const robotAccumulatorRegistration = {
       [
         156,
         156,
-        -35
+        -18
       ],
       [
         225,
@@ -216,9 +216,9 @@ const robotAccumulatorRegistration = {
         -35
       ],
       [
-        126,
-        75,
-        -125
+        228,
+        136,
+        -76
       ],
       [
         236,
@@ -239,12 +239,12 @@ const robotAccumulatorRegistration = {
   ],
   "lateralHands": [
     [
-      202,
-      128
+      94,
+      160
     ],
     [
-      194,
-      123
+      95,
+      166
     ],
     [
       96,

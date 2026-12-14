@@ -157,6 +157,14 @@ const backgroundClock = {
   now: () => clockNow,
   pending: () => clockTimers.size,
   frames: () => queuedFrames.size,
+  flushFrame(timestamp) {
+    for (const id of [...queuedFrames.keys()]) {
+      const callback = queuedFrames.get(id);
+      if (!callback) continue;
+      queuedFrames.delete(id);
+      callback(timestamp);
+    }
+  },
   next(value) {
     clockNow=value;
     const next=[...clockTimers].filter(([,timer])=>timer.due<=clockNow).sort((a,b)=>a[1].due-b[1].due)[0];
@@ -208,7 +216,7 @@ async function setup({ profile = null } = {}) {
     if(file === "game.js")run("rankingDevelopmentSamples.enabled=false");
     run(fs.readFileSync(path.join(root,file === "ranking-store.js" ? "validation/ranking-memory-store.js" : file),"utf8"));
   }
-  elements.get("play").dispatch("click");
+  elements.get("play").dispatch("click");run("settleCharacterRolls()");
   assert.equal(elements.get("character-create").hidden, false);
   // General combat fixtures use origins with five editable slots.
   // Origin-specific tests select each race and class explicitly before starting.

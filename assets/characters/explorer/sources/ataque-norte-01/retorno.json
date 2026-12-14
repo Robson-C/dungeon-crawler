@@ -1,0 +1,11 @@
+{
+  "tool": "imagegen",
+  "prompt": "Generate ONE single full-body sprite in a square on true alpha transparency. Use the first reference image for the exact warm painterly RPG style, proportions, colors, hair, and character. This is the recovery pose BETWEEN the second reference single crouched sprite and the last figure on the first sheet. Paint exactly one character, no collage, no shadows or floor. Full body from head to toes, 5 percent safety margin on all sides.\nStrict rear view, he faces away from us looking straight up the screen. No visible face. Same back of tousled brown hair, burnt-red short cape flowing diagonally down his back and fluttering out to the left side of the screen. Olive rolled sleeves, short brown leather gloves, tan leather tunic, small pouch on his SCREEN RIGHT HIP, brown trousers and cuffed boots as in the references. Slightly crouching with knees gently bent, weight still on the left leg, feet planted a little more than shoulder width apart. Torso mostly upright but still with a subtle tilt to viewer LEFT and slightly lowered right shoulder. Move his RIGHT arm DOWN beside him to the right in a relaxed bent elbow pose: his upper arm descends out and to screen right from the shoulder, the forearm bends back up, small CLOSED gripping fist on viewer RIGHT just outside silhouette at the height of his mid ribs, about 1 head-width away from his shoulder. The fist must be clearly visible against transparent background. His LEFT arm is low, slightly extended away at his left side. Anatomical hands. No objects in his hands, no prop, no weapon, no lettering. Exactly one illustration, centered. Keep original size of head relative to body, match the FIRST sheet's adventurer.",
+  "reference": "golpe.png",
+  "referenceHash": "d0a2200cbdf6e0e4d4842dc056e48c03c1e2dc00ffd6e65aa010a477a82a8ac2",
+  "sha256": "ff662e70e01f9ed6b46c070b700f5ecbdb64bb4bcb089a087f84fa06ad0be43c",
+  "width": 1254,
+  "height": 1254,
+  "secondReference": "saida.png",
+  "secondReferenceHash": "61668308be2da83108909c4e9ee070633eff767ff5c1470648828b9a3a5190e7"
+}

@@ -124,7 +124,7 @@ const skeletonHealerRegistration = {
       [
         219,
         80,
-        -150
+        -73
       ],
       [
         240,
@@ -196,8 +196,8 @@ const skeletonHealerRegistration = {
         20
       ],
       [
-        110,
-        140,
+        222,
+        106,
         -50
       ],
       [
@@ -208,7 +208,7 @@ const skeletonHealerRegistration = {
       [
         156,
         149,
-        -40
+        -18
       ],
       [
         214,
@@ -239,20 +239,20 @@ const skeletonHealerRegistration = {
   ],
   "lateralHands": [
     [
-      201,
-      134
+      94,
+      151
     ],
     [
-      193,
-      138
+      104,
+      155
     ],
     [
-      193,
-      127
+      109,
+      150
     ],
     [
-      193,
-      131
+      98,
+      146
     ],
     [
       99,

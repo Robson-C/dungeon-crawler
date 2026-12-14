@@ -1,0 +1,131 @@
+/* The four targets follow the coordinates of the unlabelled 1671 × 941 plate.
+   Keep all dimensions relative to the same container, including the tooltip. */
+#level-up {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  --panel-width: min(100cqw, 176dvh);
+  width: var(--panel-width);
+  max-width: 100vw;
+  height: calc(var(--panel-width) * 941 / 1671);
+  max-height: none;
+  container-type: inline-size;
+  padding: 0;
+  border: none;
+  background: transparent url("assets/level-up/panel.webp") center / contain no-repeat;
+  color: #ffedc9;
+  font: 700 1rem/1 "Lora", Georgia, serif;
+  text-shadow: 0 2px 3px #000, 0 1px #000;
+  overflow: hidden;
+  white-space: nowrap;
+}
+#level-up[lang="zh-CN"] {
+  font-family: "Creation Noto Serif SC", "Ranking Noto Serif SC", "Catalog Noto Serif SC",
+    "Ranking Tooltip Noto Serif SC", "Instructions Noto Serif SC", "Menu Noto Serif SC",
+    "Lora", "Microsoft YaHei", serif;
+}
+#level-up > * { --u: calc(100cqw / 1671); position: absolute; margin: 0; }
+#level-up-title, .level-up-points, #level-up-prompt {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  line-height: 1.2;
+}
+#level-up-title {
+  top: 12.2%;
+  width: 48%;
+  font: inherit;
+  font-size: calc(67 * var(--u));
+}
+.level-up-points, #level-up-prompt { display: flex; align-items: center; }
+.level-up-points { top: 23.45%; gap: 1cqw; font-size: 2.7cqw; }
+#level-up-points { color: #ffc042; font-size: 4.45cqw; line-height: 1; }
+#level-up-prompt { top: 87%; gap: 1.65cqw; font-size: 2cqw; }
+#level-up-prompt::before, #level-up-prompt::after {
+  content: "";
+  width: 9.6cqw;
+  height: max(1px, .18cqw);
+  background: linear-gradient(90deg, transparent, #ca8523 30%, #ffe478);
+}
+#level-up-prompt::after { transform: scaleX(-1); }
+
+.level-up-options {
+  inset: calc(275 * var(--u)) auto auto calc(224 * var(--u));
+  display: grid;
+  grid-template-columns: repeat(2, calc(599 * var(--u)));
+  grid-template-rows: calc(204 * var(--u)) calc(211 * var(--u));
+  gap: calc(19 * var(--u)) calc(24 * var(--u));
+}
+.level-up-attribute { position: relative; }
+.level-up-attribute > :is(span, strong) {
+  position: absolute;
+  left: 41.4%;
+  width: 32.5%;
+  transform: translateY(-50%);
+  line-height: 1.25;
+}
+.level-up-attribute > span { top: 29%; font-size: 2.75cqw; }
+.level-up-attribute > strong { top: 62%; font-size: 4cqw; }
+.level-up-attribute button {
+  position: absolute;
+  left: 76%;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0;
+  width: 18.4%;
+  aspect-ratio: 1;
+  background: transparent;
+  filter: drop-shadow(0 2px 2px #200900);
+  clip-path: polygon(10% 0,90% 0,100% 10%,100% 90%,90% 100%,10% 100%,0 90%,0 10%);
+}
+.level-up-attribute button span {
+  display: block;
+  font-size: 0;
+  margin: auto;
+  width: 45%;
+  aspect-ratio: 1;
+  background: linear-gradient(#fff2c7,#ffda82);
+  clip-path: polygon(39% 0,61% 0,61% 39%,100% 39%,100% 61%,61% 61%,61% 100%,39% 100%,39% 61%,0 61%,0 39%,39% 39%);
+}
+.level-up-attribute button:hover { background: #ffc24b33; }
+.level-up-attribute button:active span { transform: scale(.91); }
+.level-up-attribute:hover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 599 210' preserveAspectRatio='none'%3E%3Cpath d='M28 4H571L595 28V182L571 206H28L4 182V28Z' fill='none' stroke='%23ffe992' stroke-width='5'/%3E%3C/svg%3E") center / 100% 100%;
+  filter: drop-shadow(0 0 2px #ff9f00) drop-shadow(0 0 5px #ff8b00);
+  pointer-events: none;
+}
+
+/* One reserved strip for both rows so a hint never obscures another +. */
+.level-up-tip {
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute;
+  top: calc(445 * var(--u));
+  left: 1%;
+  width: 98%;
+  height: calc(68 * var(--u));
+  display: flex;
+  justify-content: safe center;
+  align-items: center;
+  font-size: 1.78cqw;
+  font-weight: 600;
+  filter: drop-shadow(0 2px 2px #000);
+}
+.level-up-attribute:nth-child(n+3) .level-up-tip { top: calc(222 * var(--u)); }
+.level-up-attribute:hover .level-up-tip { visibility: visible; }
+.level-up-tip::before, .level-up-tip::after {
+  content: "";
+  position: absolute;
+  inset: calc(-13 * var(--u)) -4% 0;
+  clip-path: polygon(0 32%,2% 16%,47.9% 16%,50% 0,52.1% 16%,98% 16%,100% 32%,100% 84%,98% 100%,2% 100%,0 84%);
+  background: linear-gradient(#ffe28a, #a26324 50%, #ffc65a);
+  z-index: -2;
+}
+.level-up-tip::after {
+  inset: calc(-9 * var(--u)) calc(-4% + 2px) 2px;
+  background: linear-gradient(120deg, #2d251c, #161311, #292217);
+  z-index: -1;
+}

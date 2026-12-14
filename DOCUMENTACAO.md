@@ -1,3 +1,107 @@
+## Entrega integrada de 13/12/2026
+
+[Retomar em outro PC](CONTINUAR_EM_OUTRO_PC.md) · [Integração e testes](docs/publicacoes/20261213/README.md) · [Plano de Vigor e Poder](docs/planejamento/BALANCEAMENTO_20261213.md) · [Retomada dos sprites](docs/arte/revisao-sprites/RETOMADA.md). Os registros locais abaixo descrevem etapas anteriores.
+
+## Revisão dos sprites dos heróis — Frente 2 local, 13/12/2026
+
+[Retomada em outro PC e quadro de aprovações do Humano/Aventureiro](docs/arte/revisao-sprites/RETOMADA.md). Último aceite do usuário em 13/12, ataque norte 02.
+
+Antes de qualquer correção de sprite de herói, consultar a [skill de revisão do projeto](.agents/skills/chaos-crawl-revisao-sprites/SKILL.md). Reproduzir o caso, registrar a lacuna e melhorar o teste ou procedimento visual que deixou o defeito passar antes de alterar a arte. [Critérios e regressões](.agents/skills/chaos-crawl-revisao-sprites/references/movimento.md).
+
+[Visor universal das 100 combinações](visor-sprites.html) · [Como revisar a transição de corrida para ataque](docs/arte/revisao-sprites/REGISTRO.md). A página abre em Humano/Aventureiro e usa os arquivos atuais da própria cópia.
+
+Atualização local após o diagnóstico e a correção geral de empunhadura. [Comparação de corrida do Demônio/Estudioso](docs/arte/revisao-sprites/corrida-01/demon-scholar/comparar.html) com oito poses redesenhadas. Os pilotos do diagnóstico inicial permanecem como histórico.
+
+[Registro das 100 combinações e dois pilotos](docs/arte/revisao-sprites/REGISTRO.md) · [Skill exclusiva de revisão](.agents/skills/chaos-crawl-revisao-sprites/SKILL.md). Inspeção de ciclos, encaixe e visibilidade da espada. Diagnóstico sem mudanças de arte ou da partida.
+
+## Habilidades e andar traduzidos — Frente 2 local, 12/12/2026
+
+[Contrato, fontes e testes](docs/habilidades/idiomas-partida-20261212/README.md):15habilidades/tooltip/seletor/mensagens/andar emsete idiomas, troca ao vivo preservando mira, recargas e partida. Traduções existentes reutilizadas porID, inventário exclusivamentePrincipal/intacto.210fichas e regressões dirigidas aprovadas; visualCSS nativo/revisão linguística pendentes. Sem integração/publicação.
+
+## Painel para portais — Frente 2 local, 12/12/2026
+
+[Contrato e evidências](docs/interface/painel-portais-20261212/README.md): sem título/fundo externo da partida; andar abaixo do minimapa dentro do quadro. Enquadramento pela área disponível, ferramenta de idiomas mantida por decisão explícita. Testes dirigidos/estrutura aprovados; CSS nativo e portal real pendentes. Sem integração/publicação.
+
+> **13/12/2026 · Combate até o andar 50** — [Diagnóstico numérico das quatro distribuições de pontos](docs/balanceamento/diagnostico-20261213/README.md). Somente simulação, sem mudança de balanceamento.
+
+> **13/12/2026 · Subida de nível C** — Grade 2×2 com quatro botões +, dicas localizadas e pausa até o último ponto. [Implementação e limites dos testes](docs/progressao/nivel-c-20261213/README.md).
+
+## Fim da partida — 13/12/2026
+
+Tela final da proposta A com textos nos sete idiomas. [Entrega e validação](docs/fim-partida/placar-20261213/README.md).
+
+## Criação do herói — dicas dos controles em 12/12/2026
+
+Sete controles da criação com dicas traduzidas. [Entrega e validação](docs/criacao/dicas-20261212/README.md).
+
+## Criação do herói — abertura animada e dado geral em 12/12/2026
+
+[Sorteio ao abrir a criação e dado para raça, classe e título](docs/criacao/sorteio-geral-20261212/README.md). Aplicado na Principal local.
+
+## Criação do herói — sorteio animado em 12/12/2026
+
+[Dados e nomes com rolagem na criação do herói](docs/criacao/rolagem-20261212/README.md). Aplicado na Principal local.
+
+## Criação do herói — faixa contínua e cinco vagas em 12/12/2026
+
+[Faixa contínua, descrição do título e grade com 35 posições](docs/criacao/faixa-continua-20261212/README.md). Aplicado na Principal local.
+
+## Criação do herói — faixas e dados em 12/12/2026
+
+[Faixas, setas e dados da seleção de personagem](docs/criacao/faixas-dados-20261212/README.md). Aplicado na Principal local.
+
+## Criação do herói — descrições e seletores em 12/12/2026
+
+[Seletores de raça e classe e painel de descrições](docs/criacao/tracos-seletores-20261212/README.md). Aplicado na Principal local.
+
+## Inventário e área de venda — 12/12/2026
+
+[Placas, amostras e validação](docs/inventario/placas-venda-20261212/README.md). Aplicado na Principal local.
+
+## Organização da mochila — 12/12/2026
+
+[Modos de ordenação, prévia e evidências](docs/inventario/organizacao-20261212/README.md). Aplicação local na Principal.
+
+## Proteção de equipamentos — 12/12/2026
+
+[Controles, sacrifício e venda](docs/inventario/protecao-20261212/README.md). Implementada na Principal local.
+
+## Controles por mouse e comparativo simultâneo — 12/12/2026
+
+[Entrega local, testes e limites](docs/inventario/controles-comparativo-20261212/README.md). Substitui as instruções anteriores de Shift, F8 e navegação por teclado.
+
+## Comparativo de equipamentos — 12/12/2026
+
+[Comparativo de equipamentos](docs/inventario/comparativo-20261212/README.md). Implementado localmente após a tradução do inventário.
+
+## Inventário em sete idiomas — 12/12/2026
+
+[Inventário, venda e reforja](docs/inventario/idiomas-20261212/README.md). A etapa local cobre a moldura e a tradução dos textos. O comparativo de itens continua planejado.
+
+## Criação do herói — painel e grade de títulos em 12/12/2026
+
+[Referência aplicada e validação](docs/criacao/grade-7x5-20261212/README.md). A grade de cinco colunas e seis linhas foi substituída por quatro linhas de sete e uma de cinco, com três reservas visuais. Atributos e resistências ficam lado a lado. Comparação em Canvas, aceite nativo pendente.
+
+## Criação do herói — encaixe de Entrar e do título em 12/12/2026
+
+[Contrato e evidências](docs/criacao/encaixe-20261212/README.md). Esta revisão substitui a sobreposição das duas placas e a posição anterior do cabeçalho. Conferência nativa pendente.
+
+## Criação: ornamento removido e resolução adaptada — 12/12/2026
+
+[Contrato atual](docs/criacao/ornamento-resolucao-20261212/README.md): detalhe inferior removido em pequena região da arte; texto renderiza pelo tamanho real/DPR com atualização ao abrir/redimensionar. Fonte/posição/texto editável, atributos e Entrar dourado preservados.63 casos de resolução, layout e seleção passaram; nitidez/resize/DPR nativos e aceite pendentes. Somente Principal local, sem sync/publicação.
+
+## Criação: nitidez e Entrar dourado — 12/12/2026
+
+[Contrato vigente](docs/criacao/nitidez-dourado-20261212/README.md): cabeçalho com amostragem normal/relevo mais leve e Entrar com contorno dourado permanente, centro de pedra/textos editáveis preservados. Sete idiomas/três larguras, regressões e preservação de 21 outros cabeçalhos passaram; CSS nativo/aceite pendentes. Apenas Principal, sem sincronização/publicação.
+
+## Correção do alinhamento dos atributos — 12/12/2026
+
+[Contrato atual](docs/criacao/alinhamento-20261212/README.md): nomes/valores das onze linhas centralizados pelas divisões reais da arte, corrigindo o desvio acumulado mostrado pelo usuário. Fonte/arte/regras/restante da tela preservados.231verificações dirigidas e1.449medidas passaram; composições inspecionadas, CSS nativo/aceite pendentes. Só Principal local, sem sync/publicação.
+
+## Seleção do herói em sete idiomas — Principal local, 12/12/2026
+
+[Contrato e evidências](docs/criacao/idiomas-20261212/README.md): nomes/efeitos editáveis separados da arte, criação e carregamento em pt-BR/en/es/ru/zh-CN/de/fr. Lettering A na placa existente, atributos e ações legíveis para PC; 30 títulos/20 origens e regras preservados. Testes funcionais, fontes, 1.449 medidas e regressões dirigidas passaram; conferência CSS nativa e aceite visual pendentes pelo bloqueio do navegador interno. Somente Principal, sem sincronização/commit/publicação. Supera o aviso histórico abaixo de criação ainda não implementada.
+
 ## Publicação consolidada para continuar emcasa — 11/12/2026
 
 [Recibo publicado](docs/publicacoes/20261211/README.md): conjunto completo na master 4e0c1c4, push eSHAremoto conferidos; Frentes2/3preservadas,16verificações/279scripts aprovados. Avisos locais anteriores de publicação pendente desses recursos são históricos. Próxima etapa escolhida: criação de personagem emseteidiomas, ainda pendente deproposta/implementação. Skillportátil versionada em.agents/skills/chaos-crawl-desenvolvimento.

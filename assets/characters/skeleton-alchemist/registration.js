@@ -124,7 +124,7 @@ const skeletonAlchemistRegistration = {
       [
         219,
         83,
-        -150
+        -73
       ],
       [
         234,
@@ -208,7 +208,7 @@ const skeletonAlchemistRegistration = {
       [
         136,
         166,
-        -40
+        -18
       ],
       [
         217,
@@ -216,9 +216,9 @@ const skeletonAlchemistRegistration = {
         -55
       ],
       [
-        136,
-        91,
-        -145
+        228,
+        141,
+        -76
       ],
       [
         239,
@@ -239,20 +239,20 @@ const skeletonAlchemistRegistration = {
   ],
   "lateralHands": [
     [
-      195,
-      125
+      101,
+      154
     ],
     [
-      189,
-      134
+      104,
+      157
     ],
     [
-      194,
-      127
+      103,
+      154
     ],
     [
-      192,
-      131
+      92,
+      149
     ],
     [
       94,

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chaos Crawl · Revisão de sprites"
+  short_description: "Revisar passadas, postura, mãos, armas e ataques de Chaos Crawl"
+  default_prompt: "Use $chaos-crawl-revisao-sprites para reproduzir o problema, descobrir o que a revisão deixou passar e testar a melhoria antes da correção."

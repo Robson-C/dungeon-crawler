@@ -1,0 +1,71 @@
+{
+  "checks": 1449,
+  "failures": [],
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-pt-BR.png",
+      "worst": [
+        "robot",
+        "berserker",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "en",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-en.png",
+      "worst": [
+        "skeleton",
+        "blacksmith",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "es",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-es.png",
+      "worst": [
+        "skeleton",
+        "berserker",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "ru",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-ru.png",
+      "worst": [
+        "snowman",
+        "berserker",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-zh-CN.png",
+      "worst": [
+        "snowman",
+        "accumulator",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "de",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-de.png",
+      "worst": [
+        "draconic",
+        "berserker",
+        "quebra-ossos"
+      ]
+    },
+    {
+      "locale": "fr",
+      "file": "docs\\criacao\\alinhamento-20261212\\creation-fr.png",
+      "worst": [
+        "draconic",
+        "berserker",
+        "quebra-ossos"
+      ]
+    }
+  ],
+  "nativeBrowser": false,
+  "limits": "Measured font metrics and Canvas reconstruction of CSS regions; not native CSS rendering."
+}

@@ -124,7 +124,7 @@ const skeletonElementalistRegistration = {
       [
         212,
         85,
-        -150
+        -73
       ],
       [
         244,
@@ -208,7 +208,7 @@ const skeletonElementalistRegistration = {
       [
         144,
         161,
-        -40
+        -18
       ],
       [
         212,
@@ -216,9 +216,9 @@ const skeletonElementalistRegistration = {
         -55
       ],
       [
-        127,
-        77,
-        -145
+        222,
+        141,
+        -76
       ],
       [
         234,
@@ -239,20 +239,20 @@ const skeletonElementalistRegistration = {
   ],
   "lateralHands": [
     [
-      193,
-      130
+      105,
+      148
     ],
     [
-      188,
-      133
+      110,
+      154
     ],
     [
-      193,
-      130
+      116,
+      149
     ],
     [
-      188,
-      128
+      90,
+      149
     ],
     [
       101,

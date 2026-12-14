@@ -1,0 +1,9 @@
+{
+  "tool": "imagegen",
+  "prompt": "Output ONE whole-body sprite with transparent background in a square image. Use BOTTOM LEFT figure from the sheet as the reference for everything except one correction to the swinging pose. Keep exactly that character, subtle detailed 2D painted sprite shading, size of head, tousled chestnut hair, dark olive rolled sleeves, brown fingerless gloves, short rust red cape trailing and flaring toward viewer left, pouch on right hip and brown leather tunic and boots. Bare empty fists. Keep strict back view facing away, no visible face, exactly one character visible head to toes with margins all around. \nCorrect the bottom left pose: express the end of a forceful sweeping swing to the LEFT with his RIGHT arm, twisting shoulders and leaning forward AND LEFT at the waist, bending both knees and pushing off with his right foot in a wide stance like the second quadrant. The RIGHT elbow is raised OUT to viewer RIGHT, his bent right forearm leads diagonally INWARD towards his head. His empty brown-gloved tight RIGHT fist must be just to the RIGHT of his hair at the level of the upper part of the hair, close to it but clearly visible OUTSIDE his silhouette, a tiny sliver of daylight between his fist and his head. His head ducks to the LEFT onto his left shoulder, looking straight ahead away from the camera. His LEFT arm hangs low and extended slightly outward as counterweight. Dynamic but compact, maintain anatomy. Cape flies out a bit due to torque, pouch stays on viewer RIGHT. Keep wide stance with knees slightly bent. Exactly one full-body pose with at least 5 percent empty margins, no props, no blade, no background or shadows or letters, true alpha.",
+  "reference": "golpe.png",
+  "referenceHash": "d0a2200cbdf6e0e4d4842dc056e48c03c1e2dc00ffd6e65aa010a477a82a8ac2",
+  "sha256": "61668308be2da83108909c4e9ee070633eff767ff5c1470648828b9a3a5190e7",
+  "width": 1254,
+  "height": 1254
+}

@@ -30,7 +30,7 @@ async function main() {
   }
   function creation() {
     elements.get("back-menu").dispatch("click");assert(!elements.get("menu").hidden);
-    elements.get("play").dispatch("click");assert(!elements.get("character-create").hidden);
+    elements.get("play").dispatch("click");run("settleCharacterRolls()");assert(!elements.get("character-create").hidden);
     races.forEach(option=>option.checked=option.value==="human");
     classes.forEach(option=>option.checked=option.value==="adventurer");run("updateCharacter()");
   }
@@ -60,7 +60,7 @@ async function main() {
       assert.equal(button.disabled,false);assert.equal(button.textContent,run(`getTitleDefinition('${previousReward}').name`));
       button.dispatch("pointerenter");assert.equal(elements.get("title-tooltip").textContent,run(`getTitleDefinition('${previousReward}').description`));
       button.dispatch("click");assert.equal(run("titleProgress.getProfile().selectedTitle"),previousReward);
-      const before=writes;elements.get("start").dispatch("click");assert.equal(writes,before,"Starting/choosing cannot save an unfinished attempt");
+      const before=writes;elements.get("start").dispatch("click");await run("startRunPending");assert.equal(writes,before,"Starting/choosing cannot save an unfinished attempt");
       assert.equal(run("player.titleId"),previousReward);checkFresh();
     }
     const before=run("titleProgress.getProfile().unlockedTitles.length");
@@ -71,7 +71,7 @@ async function main() {
     assert(Object.isFrozen(result));assert.equal(result.total,scenario.total);assert.equal(receipt.band,scenario.band);assert.equal(receipt.status,"unlocked");
     assert(receipt.saved);assert.equal(run("titleProgress.getProfile().unlockedTitles.length"),before+1);
     assert(!awards.includes(receipt.titleId));awards.push(receipt.titleId);
-    assert.equal(elements.get("end-score").textContent,String(scenario.total));
+    assert.equal(elements.get("end-score").textContent,scenario.total.toLocaleString("pt-BR"));
     assert.equal(elements.get("end-title-name").textContent,run(`getTitleDefinition('${receipt.titleId}').name`));
     assert(!elements.get("end-title-reward").hidden);assert(elements.get("end-title-save").hidden);
     assert.equal(run("titleProgress.getProfile().selectedTitle"),previousReward,"Unlocking never changes the previous selection");
@@ -82,10 +82,10 @@ async function main() {
     previousReward=receipt.titleId;
   }
   const completedProfile=profileStorage.getItem("chaos-crawl.profile"),selected=run("titleProgress.getProfile().selectedTitle");
-  elements.get("reset").dispatch("click");checkFresh();
+  elements.get("reset").dispatch("click");await run("startRunPending");checkFresh();
   assert.equal(run("player.titleId"),selected);assert.equal(writes,scenarios.length);
   assert.equal(profileStorage.getItem("chaos-crawl.profile"),completedProfile,"Direct restart keeps the completed permanent profile");
-  creation();titleButton(previousReward).dispatch("click");elements.get("start").dispatch("click");checkFresh();
+  creation();titleButton(previousReward).dispatch("click");elements.get("start").dispatch("click");await run("startRunPending");checkFresh();
   assert.equal(run("player.titleId"),previousReward);assert.equal(profileStorage.getItem("chaos-crawl.profile"),completedProfile);
   sell("epic");kill();descend(2);assert(run("calculateRunScore().total")>0);
   // Simulate discarding an unfinished session; there is no in-game exit menu.

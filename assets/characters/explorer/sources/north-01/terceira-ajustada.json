@@ -1,0 +1,18 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "Edit the FIRST image, a full body 2D running sprite seen directly from behind. Return a single sprite exactly as in FIRST image with exactly one localized adjustment: the missing RIGHT glove must be visible beside the belt pouch at the right of the picture. Show his full right arm with bent elbow and foreshortened forearm going slightly out to the right of his body, closed right fist clearly visible level with the TOP edge of the pouch, separated laterally from the waist by a tiny gap. Empty hand ready for a prop. See second image ONLY for the brown leather glove design. Keep the original first pose of the legs absolutely unchanged, long leg trailing to the bottom RIGHT of image, visible large sole on lower RIGHT. The other leg is short and raised on image left. The left arm is extended back. Keep identity, hair, pose, shading, colours, proportions, tiny square leather pouch and red cape exactly as first image. Empty hands, no weapon or prop. Exact same size, scale, margins, orientation, soft painterly details. True transparent background, no shadows or ground, full body with boots inside the image.",
+  "refs": [
+    {
+      "file": "terceira.png",
+      "sha256": "f3433d2c866d8340aa10a675141b00856059ac7d5567a0bc3c50fb17bc853e31"
+    },
+    {
+      "file": "primeira.png",
+      "sha256": "a20f5cadc3586bd7cca3334872f100074478d60573686c3f24e8538d01554bb9"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "408b8544c762873945b2e30e51a33f22f5d8fb2ea37b6846ecc2ddaaedfd253a"
+}

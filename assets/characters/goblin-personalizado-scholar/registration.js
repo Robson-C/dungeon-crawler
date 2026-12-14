@@ -125,7 +125,7 @@ const goblinPersonalizadoScholarRegistration = {
       [
         227,
         87,
-        -150
+        -73
       ],
       [
         246,
@@ -207,9 +207,9 @@ const goblinPersonalizadoScholarRegistration = {
         -50
       ],
       [
-        224,
-        112,
-        -40
+        141,
+        154,
+        -18
       ],
       [
         231,
@@ -217,9 +217,9 @@ const goblinPersonalizadoScholarRegistration = {
         -55
       ],
       [
-        127,
-        85,
-        -145
+        232,
+        142,
+        -76
       ],
       [
         252,
@@ -248,12 +248,12 @@ const goblinPersonalizadoScholarRegistration = {
       130
     ],
     [
-      201,
-      117
+      102,
+      152
     ],
     [
-      201,
-      117
+      95,
+      150
     ],
     [
       94,

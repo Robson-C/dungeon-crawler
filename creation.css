@@ -1,0 +1,224 @@
+/* Creation-only localization. Shared artwork uses the 1659 x 948 creation coordinate system. */
+#character-create { --creation-font:"Lora","Creation Noto Serif SC",Georgia,serif; --creation-unit:calc(100cqw / 1659); overflow:hidden; }
+#character-create:lang(zh-CN) { --creation-font:"Creation Noto Serif SC","Lora",serif; }
+#character-create #character-title {
+ /* The inner stone spans y=10..83 on the 948px backdrop. The lettering
+    renderer centers the visible glyphs at 47% of its canvas (above shadow). */
+ position:absolute;left:29%;top:1.6%;width:42%;height:7.1%;margin:0;padding:0;
+ clip-path:none;overflow:visible;display:flex;align-items:center;justify-content:center;
+ color:#f4e6cb;font:800 calc(65 * var(--creation-unit))/1 CarvedTitleLatin,serif;white-space:nowrap;text-shadow:0 1px 0 #3b2919,0 1px 1px #100e0a;
+}
+#character-create:lang(zh-CN) #character-title { font-family:"Creation Noto Serif SC",serif; }
+#character-create #character-title.carved-heading-ready { color:transparent;text-shadow:none; }
+#character-title .carved-heading-art {
+ position:absolute;inset:0;margin:auto;width:var(--ink-width,100%);height:var(--ink-height,100%);
+ object-fit:contain;image-rendering:auto;
+}
+/* Coordinates match the 1659 x 948 creation art. The original vertical
+   stat plate is painted into the scene, including the gaps between rows. */
+#character-create { isolation:isolate; }
+#character-create .creation-art { z-index:-2; }
+#character-create::before {
+ content:"";position:absolute;pointer-events:none;z-index:-1;
+ left:6.4%;width:26%;top:33%;height:24%;
+ background:linear-gradient(90deg,transparent,#131c1c 9%,#091819 91%,transparent);
+}
+#character-create .creation-stat-panel {
+ left:calc(58 / 1659 * 100%);top:calc(94 / 948 * 100%);
+ width:calc(592 / 1659 * 100%);height:calc(271 / 948 * 100%);
+ display:block;padding:0;background:none;
+ border:0 solid transparent;border-image:url("assets/creation-title-panel.png") 148 136 fill stretch;
+ border-image-width:calc(46 * var(--creation-unit)) calc(30 * var(--creation-unit));
+ font:600 calc(21 * var(--creation-unit))/1.08 var(--creation-font);
+}
+#character-create .creation-stat-panel::after {
+ content:"";position:absolute;left:50%;top:5%;bottom:10%;width:1px;background:#99713d99;
+}
+#character-create .creation-stat-panel h3 {
+ position:absolute;top:2%;width:50%;height:15%;display:grid;place-items:center;margin:0;
+ color:#f2dfb6;font:700 calc(26 * var(--creation-unit))/1 var(--creation-font);
+}
+#creation-stats-title { left:0; }
+#creation-resistance-title { right:0; }
+#character-create:lang(ru) .creation-stat-panel h3 { font-size:calc(24 * var(--creation-unit)); }
+#character-create .creation-stat-panel dl { position:absolute; }
+#character-create .creation-primary-stats {
+ left:4%;width:44%;top:calc(47 / 271 * 100%);height:calc(203 / 271 * 100%);
+ grid-template-rows:repeat(7,1fr);gap:0;
+}
+#character-create .creation-primary-stats > div {
+ padding-inline:calc(12 * var(--creation-unit));border:none;
+ background:linear-gradient(90deg,transparent,#786850 20% 80%,transparent) bottom/100% 1px no-repeat;
+}
+#character-create .creation-primary-stats > div:last-child { background:none; }
+#character-create .creation-resistances {
+ left:calc(313 / 592 * 100%);width:calc(249 / 592 * 100%);
+ top:calc(55 / 271 * 100%);height:calc(187 / 271 * 100%);
+ grid-template-rows:repeat(4,1fr);row-gap:calc(9 / 187 * 100%);
+}
+#character-create .creation-resistances > div {
+ /* A window onto each existing band, so the colored stone moves with its label. */
+ padding-inline:calc(18 * var(--creation-unit));border:0;clip-path:none;
+ background:url("assets/creation-localized/background-v2.webp") calc(176 / (1659 - 294) * 100%) calc(var(--band) / (948 - 37) * 100%) / calc(1659 / 294 * 100%) calc(948 / 37 * 100%) no-repeat;
+}
+.creation-resistances .fire { --band:598; }
+.creation-resistances .ice { --band:640; }
+.creation-resistances .poison { --band:682; }
+.creation-resistances .lightning { --band:726; }
+#character-create .creation-stat-panel dt { white-space:nowrap; }
+#character-create .creation-stat-panel dd { flex:none;font-weight:700; }
+#character-create #preview { left:49.4%; }
+/* The pedestal stays empty until every pending result is ready. The frames
+   stay in place so the selection controls never change position. */
+#character-create.drawing-hero #preview { display:none; }
+#character-create.drawing-hero .creation-stat-panel dd,
+#character-create.drawing-hero .trait-row { visibility:hidden; }
+#hero-random {
+ position:absolute;z-index:1;left:58.85%;top:15.2%;transform:translate(-50%,-50%);
+ width:calc(54 * var(--creation-unit));aspect-ratio:1;
+ --selector-icon-size:42;
+ border-radius:50%;
+ background:radial-gradient(circle,#110d0acf 34%,#14100e66 53%,transparent 71%);
+}
+#hero-random:hover {
+ background:radial-gradient(circle,#e1923680,transparent 71%);
+}
+
+/* Keep the original text area. The outer edges match the stat frame across the hero. */
+#character-create .creation-traits {
+ --u:var(--creation-unit);
+ left:61%;top:11.08%;width:35%;height:26.16%;transform:none;
+ display:flex;flex-direction:column;gap:calc(14 * var(--u));
+ padding:calc(11 * var(--u)) calc(22 * var(--u));
+ border:0;background:none;isolation:isolate;
+ font:500 calc(20 * var(--u))/1.15 var(--creation-font);
+ color:#f5e7ca;text-shadow:0 1px 2px #080604;
+}
+#character-create .creation-traits::before {
+ content:"";position:absolute;inset:-4.6% -1%;pointer-events:none;z-index:-1;
+ border:0 solid transparent;border-image:url("assets/creation-title-panel.png") 148 136 fill stretch;
+ border-image-width:calc(18 * var(--u)) calc(30 * var(--u)) calc(36 * var(--u));
+}
+.creation-traits .trait-row {
+ position:relative;display:flex;align-items:center;flex:1 0 auto;
+ gap:calc(12 * var(--u));min-width:0;
+}
+.creation-traits .trait-row + .trait-row::before {
+ content:"";position:absolute;left:0;right:0;top:calc(-13 * var(--u));
+ height:calc(12 * var(--u));background:url("assets/catalog/skills/divider.png") center / 95% 100% no-repeat;
+ opacity:.76;pointer-events:none;
+}
+.creation-traits .trait-row img {
+ flex:none;box-sizing:border-box;width:calc(54 * var(--u));height:calc(54 * var(--u));
+ border:calc(2 * var(--u)) solid #b88442;border-radius:calc(8 * var(--u));
+ box-shadow:0 1px 3px #070503;object-fit:cover;
+}
+#character-create .creation-traits h3 {
+ color:#ffd383;font:700 1.17em/1.12 var(--creation-font);margin:0 0 calc(2 * var(--u));
+}
+#character-create .creation-traits p { margin:0; }
+#character-create .trait-title { flex-grow:.42;justify-content:flex-start;text-align:left; }
+#character-create .trait-title h3, #character-create .trait-title p,
+#character-create .creation-traits:not([data-fit="regular"]) :is(h3,p) { display:inline; }
+#character-create .trait-title h3, #character-create .creation-traits:not([data-fit="regular"]) h3 {
+ font-size:1.06em;margin:0;
+}
+#character-create .trait-title h3::after, #character-create .creation-traits:not([data-fit="regular"]) h3::after {
+ content:" · ";color:#d9a65c;
+}
+#character-create .creation-traits[data-fit="compact"] { font-size:calc(19 * var(--u)); }
+#character-create .creation-traits[data-fit="dense"] { font-size:calc(18 * var(--u));line-height:1.12; }
+
+#character-create .customize fieldset { left:3.68%;width:92.64%;height:calc(43 / 948 * 100%); }
+/* One full-width stone face for both rows. The clean top of the title
+   panel has no labels. A single uniform scale preserves the grain. */
+#character-create .customize fieldset::before {
+ content:"";position:absolute;inset:-12.79% 0;pointer-events:none;
+ background:
+  url("assets/creation-localized/selector-rim.svg") center / 100% 100% no-repeat,
+  url("assets/creation-title-panel.png") 50% 7.6% / 124.49% auto no-repeat;
+ clip-path:polygon(1.1% 0,98.9% 0,100% 31%,100% 69%,98.9% 100%,1.1% 100%,0 69%,0 31%);
+}
+#character-create .creation-race { top:calc(367 / 948 * 100%); }
+#character-create .creation-class { top:calc(426 / 948 * 100%); }
+/* Equal sides pin the active choice to the center. Each pair shares its
+   space, lending width to long names without changing the arrow positions. */
+#character-create .selector-row { padding:.25cqw 0;grid-template-columns:12% 4% 68% 4% 2% 6% 4%;gap:0; }
+#character-create .selector-label { font-size:calc(25 * var(--creation-unit)); }
+#character-create .selector-names {
+ grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
+ font-size:calc(23 * var(--creation-unit));line-height:1.1;
+}
+/* Leave room for Искатель приключений beside Накопитель. */
+#character-create:lang(ru) .creation-class .selector-names {
+ --choice-width:170;font-size:calc(22 * var(--creation-unit));
+}
+#character-create .selector-side { display:flex;min-width:0; }
+#character-create .selector-side button { flex:1 1 50%;min-width:max-content; }
+#character-create .selector-dice { grid-column:6; }
+/* Bronze controls use a square drawing area, independent of the hit area. */
+.customize :is(.selector-arrow,.selector-dice,.hero-die)::before {
+ content:"";display:block;pointer-events:none;
+ width:calc(var(--selector-icon-size) * var(--creation-unit));aspect-ratio:1;
+ background:var(--selector-icon) center / contain no-repeat;
+ filter:drop-shadow(0 1px 1px #060300);
+}
+.selector-arrow { --selector-icon:url("assets/creation-localized/selector-point.svg");--selector-icon-size:29; }
+.selector-arrow:first-of-type::before { transform:scaleX(-1); }
+.selector-dice, .hero-die { --selector-icon:url("assets/creation-localized/selector-die.svg");--selector-icon-size:35; }
+#character-create .selector-row button:hover,
+#character-create .selector-row .selector-option:focus-visible {
+ background:radial-gradient(ellipse,#ecac502e,transparent 72%);
+ color:#fff0bc;text-shadow:0 1px 2px #180900,0 0 .4cqw #f5ac45;
+}
+#character-create .selector-row button:not(.selector-dice):active {
+ background:radial-gradient(ellipse,#0f0806ba,transparent 75%);color:#ffce76;
+}
+.customize :is(.selector-arrow,.selector-dice,.hero-die):hover::before {
+ filter:brightness(1.22) drop-shadow(0 0 calc(4 * var(--creation-unit)) #ef9229bf);
+}
+.customize :is(.selector-dice,.hero-die)::before {
+ transform:var(--die-motion,none);
+ transform-origin:center;
+}
+.selector-row .selector-arrow:active::before {
+ filter:brightness(.91) drop-shadow(0 1px 1px #060300);
+ position:relative;top:calc(1.5 * var(--creation-unit));
+}
+
+#character-create .customize .selector-option {
+ overflow:visible;text-overflow:clip;white-space:nowrap;clip-path:none;padding:0 calc(10 * var(--creation-unit));
+}
+#character-create .customize .selector-option[aria-pressed="true"] {
+ min-width:calc(var(--choice-width,209) * var(--creation-unit));font-size:1.08em;font-weight:700;
+ color:#ffe4a2;text-shadow:0 1px 2px #180900,0 0 .38cqw #dc872773;
+ background:none;
+}
+#character-create .title-slot { font-family:var(--creation-font);font-size:calc(20 * var(--creation-unit));font-weight:600;line-height:1.1;white-space:normal;overflow-wrap:normal;hyphens:none;padding:0 .45cqw; }
+#character-create .character-actions #back-character,#character-create .character-actions #start {
+ --creation-action-shape:polygon(0 49%,calc(7.2 * var(--creation-unit)) 31%,calc(14.4 * var(--creation-unit)) 20%,calc(21.6 * var(--creation-unit)) 1%,50% 0,calc(100% - 21.6 * var(--creation-unit)) 1%,calc(100% - 14.4 * var(--creation-unit)) 21%,calc(100% - 7.2 * var(--creation-unit)) 28%,100% 49%,calc(100% - 7.2 * var(--creation-unit)) 64%,calc(100% - 14.4 * var(--creation-unit)) 74%,calc(100% - 21.6 * var(--creation-unit)) 98%,50% 100%,calc(21.6 * var(--creation-unit)) 98%,calc(14.4 * var(--creation-unit)) 77%,calc(7.2 * var(--creation-unit)) 69%);
+ top:91%;height:7%;background:none;clip-path:none;isolation:isolate;
+ color:#f1dfb9;display:grid;place-items:center;padding:0 1.8cqw;font:700 calc(26 * var(--creation-unit))/1.05 var(--creation-font);text-align:center;text-shadow:0 1px 2px #090b0a;
+}
+#character-create .character-actions #back-character { left:13.5%;width:19%; }
+#character-create .character-actions #start { left:37%;width:39%; }
+#character-create .character-actions #back-character::before {
+ content:"";position:absolute;inset:0;z-index:-1;border:0 solid transparent;
+ border-image:url("assets/menu/help-blank.png") 0 48 0 48 fill stretch;border-image-width:0 calc(38 * var(--creation-unit));pointer-events:none;
+ clip-path:var(--creation-action-shape);
+}
+#character-create .character-actions #start::before {
+ /* One 456×94 plaque. Keep each 80px end at the scale of its height.
+    Only the uninterrupted stone between the end caps stretches. */
+ --tip:calc(17.5 * var(--creation-unit));
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border:0 solid transparent;
+ border-image:url("assets/menu/play-blank.png") 0 80 fill stretch;
+ border-image-width:0 calc(56.5 * var(--creation-unit));
+ clip-path:polygon(0 49%,var(--tip) 0,calc(100% - var(--tip)) 0,
+   100% 49%,calc(100% - var(--tip)) 100%,var(--tip) 100%);
+}
+#character-create .character-actions :is(#back-character,#start):hover { background:none;filter:none; }
+#character-create .character-actions :is(#back-character,#start):hover::before,#character-create .character-actions :is(#back-character,#start):focus-visible::before { filter:brightness(1.2); }
+#character-create .character-actions :is(#back-character,#start):focus-visible { background:none;outline:none;text-decoration:underline;text-underline-offset:.2em; }
+#character-create .skill-test-option { top:91%;left:79%;width:17%;padding:.25cqw .35cqw;font:500 calc(16.5 * var(--creation-unit))/1.15 var(--creation-font);border:0;background:#07191c99; }
+#title-tooltip:lang(zh-CN) { font-family:"Creation Noto Serif SC",serif; }

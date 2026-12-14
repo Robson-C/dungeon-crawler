@@ -208,7 +208,7 @@ const robotBlacksmithRegistration = {
       [
         154,
         154,
-        -35
+        -18
       ],
       [
         216,
@@ -216,9 +216,9 @@ const robotBlacksmithRegistration = {
         -35
       ],
       [
-        126,
-        78,
-        -125
+        222,
+        137,
+        -76
       ],
       [
         237,

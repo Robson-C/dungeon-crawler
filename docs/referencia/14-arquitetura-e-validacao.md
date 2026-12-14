@@ -82,7 +82,7 @@ Testes relacionados (execuções da integração atual discriminadas no parecer)
 
 ## Medidores opcionais — Frente2,06/12/2026
 
-performance-monitor.js/css instalados após os scripts do jogo; F8, coleta local eJSON manual. Sem alteração dos módulos de regras, relógio, arte, gameplay ou perfil. Tempos por função são inclusivos; FPS é cadência de chamadas, não apresentaçãoGPU; heapJS opcional não é RAMtotal. Roteiro, APIs, testes reais executados e limites em [docs/desempenho](../desempenho/README.md). Três verificações aprovadas (sintaxe, correção determinística e integração com estado idêntico em9quadros reais de código/DOMsimulado). Navegador interno indisponível; não chamar debenchmark ou medição de economia. Entrega pronta paraimportar seletivamente naPrincipal, sem publicação.
+performance-monitor.js/css instalados após os scripts do jogo; coleta local e JSON manual. Desde 12/12, usar `chaosPerformance.toggle()` para abrir o painel. Sem alteração dos módulos de regras, relógio, arte, gameplay ou perfil. Tempos por função são inclusivos; FPS é cadência de chamadas, não apresentaçãoGPU; heapJS opcional não é RAMtotal. Roteiro, APIs, testes reais executados e limites em [docs/desempenho](../desempenho/README.md). Três verificações aprovadas (sintaxe, correção determinística e integração com estado idêntico em9quadros reais de código/DOMsimulado). Navegador interno indisponível; não chamar debenchmark ou medição de economia. Entrega pronta paraimportar seletivamente naPrincipal, sem publicação.
 
 ## Carregamento por combinação — 10/12/2026
 

@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "A precise leg-only edit of BOTH original sprites from this wide illustration. Render the same two full figures on transparent background. Preserve everything from belt upwards, pixel-faithful, including the ENTIRE poses of both arms: closest arm crosses OVER chest horizontally in front of the vest, with closed near fist at stomach height just ahead of the brass belt buckle, elbow protruding out, OVER the side pouch. Keep their trailing arms BEHIND THEM and underneath their cape, the first clenched fist further back than the second. The characters keep facing to screen right. Strictly change ONLY the leg poses. Stretch into a long running stride as both characters thrust their leading boot heel diagonally forward, near the ground at right, and stretch the opposite leg behind to the left, toes by the ground, heel lifted. Legs apart like an inverted V. First figure: light brown pant leg on the near side extends BACK from belt pouch all the way diagonally down LEFT and the dark pant leg extends forward right. Second figure: light brown near leg extends FORWARD to right and far dark pant leg goes backward. Maintain realistic proportions, medium stride width (75% of body height), natural knees slightly bent. Same subdued colors, dark warm shading identical across the two figures. Preserve the original hairstyle and face. Two figures, uniform cell size. No shadow, no glow, no weapon. Do NOT change either arm. Wide landscape format 2:1, transparent padding all around both complete characters.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png"
+  ],
+  "transparent_background": true,
+  "sha256": "9ce0e7994f92871c3ade66cf8c657a169a17d826eead8e115801bb3171b2c156"
+}

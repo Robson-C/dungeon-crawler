@@ -1,5 +1,6 @@
 const assert = require("node:assert/strict");
-const { setup, itemName } = require("./harness.cjs");
+const { setup } = require("./catalogo-idiomas.cjs");
+const { itemName } = require("./harness.cjs");
 
 async function main() {
   const { run, inventory, bag, equipment, weaponSlot, drag, elements, document, window, stats } = await setup();
@@ -9,8 +10,9 @@ async function main() {
   const wallet = () => run("player.manaPearls");
   const held = () => document.documentElement.classList.contains("holding-item");
   const highlighted = () => sellArea.classList.contains("inventory-drop-target");
-  function fresh() {
-    inventory.close();run("startRun();floor.enemies=[];floor.drops=[]");
+  async function fresh() {
+    inventory.close();await run("startRun()");
+    run("stopGameClock();characterLoading.stop();floor.enemies=[];floor.drops=[]");
     elements.get("open-inventory").dispatch("click");
     assert(inventory.open);assert.equal(wallet(), 0);
   }
@@ -30,7 +32,7 @@ async function main() {
     assert(!held());assert(!highlighted());assert.equal(hint.textContent, "Arraste aqui");
   }
 
-  fresh();let slot = add();begin(slot, hint);
+  await fresh();let slot = add();begin(slot, hint);
   assert(highlighted(), "The entire sell area, including its text, accepts the item");
   assert.equal(hint.textContent, "1 Pérola de Mana");
   assert.equal(wallet(), 0, "Hovering cannot sell an item");
@@ -71,7 +73,7 @@ async function main() {
   drag(duplicates[1], sellArea);assert.equal(wallet(), before + 2);
 
   // The six new slots store real items and support sale, equipment, movement and focus.
-  fresh();assert.equal(bag.length, 30);
+  await fresh();assert.equal(bag.length, 30);
   run(`for(let i=0;i<${bag.length};i++)inventoryView.addItem(gameItems.curvedSabre)`);
   assert.equal(run("inventoryView.addItem(gameItems.curvedSabre)"), false, "The 31st item cannot enter a full bag");
   const firstRows = bag.slice(0, 24).map(itemName);
@@ -92,9 +94,11 @@ async function main() {
   // Equipment can be sold directly even with no empty bag space.
   let equippedSales = 0;
   for (const target of equipment) {
-    fresh();
+    await fresh();
     if (target !== weaponSlot) {
-      const id = run(`itemCatalog.find(item=>item.category===${JSON.stringify(target.dataset.equipment)}).id`);
+      const extra = target.dataset.equipment === "accessory";
+      if (extra) run("inventoryView.setExtraAccessory(true)");
+      const id = run(`itemCatalog.find(item=>item.category===${JSON.stringify(extra ? "ring" : target.dataset.equipment)}).id`);
       slot = add(id);drag(slot, target);
     }
     const sold = itemName(target);
@@ -106,7 +110,7 @@ async function main() {
     if (target === weaponSlot) assert.equal(run("inventoryView.getEquipped('weapon')"), null);
     equippedSales++;
   }
-  fresh();run("inventoryView.addItem({...itemCatalog.find(item=>item.category==='head'),rarity:'epic',level:99})");
+  await fresh();run("inventoryView.addItem({...itemCatalog.find(item=>item.category==='head'),rarity:'epic',level:99})");
   const epicHelmet=bag.find(button=>itemName(button)!=="vazio"),head=equipment.find(button=>button.dataset.equipment==="head");
   drag(epicHelmet,head);run(`for(let index=0;index<${bag.length};index++)inventoryView.addItem(gameItems.curvedSabre)`);
   assert(bag.every(slot=>itemName(slot)!=="vazio"));begin(head);assert.equal(hint.textContent,"3 Pérolas de Mana");release();
@@ -115,7 +119,7 @@ async function main() {
   // Canceled or incomplete gestures keep their item and never credit pearls.
   let cancelCases = 0;
   for (const end of ["outside", "pointercancel", "lostpointercapture", "blur", "close", "escape", "right-release"]) {
-    fresh();slot = add();begin(slot);assert(highlighted());
+    await fresh();slot = add();begin(slot);assert(highlighted());
     if (end === "outside") { document.hit = undefined;release(); }
     else if (end === "blur") (window.dispatch("blur"),window.dispatch("focus"));
     else if (end === "close") inventory.close();
@@ -124,7 +128,7 @@ async function main() {
     else inventory.dispatch(end, { pointerId: 7 });
     release();assert.equal(wallet(), 0);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();cancelCases++;
   }
-  fresh();slot = add();
+  await fresh();slot = add();
   slot.dispatch("pointerdown", { pointerId: 7, isPrimary: true, button: 0, clientX: 0, clientY: 0 });
   document.hit = sellArea;release();assert.equal(wallet(), 0);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();
   begin(slot);document.hit = bag[1];inventory.dispatch("pointermove", { pointerId: 7, clientX: 35, clientY: 35 });
@@ -132,16 +136,16 @@ async function main() {
   assert.equal(wallet(), 0);assert.equal(itemName(bag[1]), "Sabre de lâmina curva", "Leaving the sell area can still move the item normally");
 
   // A late rejection restores the item rather than discarding it.
-  fresh();slot = add();run("player.manaPearls=Number.MAX_SAFE_INTEGER");begin(slot);release();
+  await fresh();slot = add();run("player.manaPearls=Number.MAX_SAFE_INTEGER");begin(slot);release();
   assert.equal(wallet(), Number.MAX_SAFE_INTEGER);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();
-  fresh();slot = add();begin(slot);run("finishRun()");release();
+  await fresh();slot = add();begin(slot);run("finishRun()");release();
   assert.equal(wallet(), 0);assert.equal(itemName(slot), "Sabre de lâmina curva");clean();
-  fresh();slot = add();run("gainExperience(experiencePerLevel)");begin(slot);assert(!highlighted());release();assert.equal(wallet(), 0);
+  await fresh();slot = add();run("gainExperience(experiencePerLevel)");begin(slot);assert(!highlighted());release();assert.equal(wallet(), 0);
 
   // Currency persists inside the run and resets with the next run, including after a death.
-  fresh();slot = add();drag(slot, sellArea);run("enterFloor(depth+1)");assert.equal(wallet(), 1);
+  await fresh();slot = add();drag(slot, sellArea);run("enterFloor(depth+1)");assert.equal(wallet(), 1);
   inventory.close();elements.get("open-inventory").dispatch("click");assert.equal(wealth.textContent, "1");
-  run("finishRun()");elements.get("reset").dispatch("click");assert.equal(wallet(), 0);
+  run("finishRun()");elements.get("reset").dispatch("click");await run("startRunPending");run("stopGameClock();characterLoading.stop()");assert.equal(wallet(), 0);
   run("showCharacterSheet()");assert.equal(wealth.textContent, "0");
   assert(bag.every(slot => itemName(slot) === "vazio"));assert.equal(itemName(weaponSlot), "Espada de guarda reta");
 

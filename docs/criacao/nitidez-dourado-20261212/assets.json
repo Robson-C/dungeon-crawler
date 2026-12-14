@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "coverage": [
+    {
+      "locale": "pt-BR",
+      "uniqueCharacters": 65,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "en",
+      "uniqueCharacters": 58,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "es",
+      "uniqueCharacters": 61,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "ru",
+      "uniqueCharacters": 72,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "zh-CN",
+      "uniqueCharacters": 325,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "de",
+      "uniqueCharacters": 65,
+      "headers": 4,
+      "missing": []
+    },
+    {
+      "locale": "fr",
+      "uniqueCharacters": 67,
+      "headers": 4,
+      "missing": []
+    }
+  ],
+  "headersRendered": 28,
+  "unchangedHeadingsCached": true,
+  "fallbackWithoutFonts": true,
+  "embeddedLocalFonts": 4,
+  "protectedPixels": 1315574,
+  "nativeBrowser": false
+}

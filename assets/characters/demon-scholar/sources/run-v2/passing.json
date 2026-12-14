@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Make ONE single full-body 2D sprite only. Same exact character as top middle on the attached reference sheet. Transparent background. Running toward viewer, facing diagonally to screen RIGHT in a 3/4 front view, chest, front vest buttons and belt buckle visible. The subject is the same slightly big-headed stocky short-legged demon scholar. Preserve the exact upper body of the upper middle pose: bent forward, determined scowl, swept black hair with shaved temple stripes, oversized charcoal ram horns, little brass monocle with fine chain, large pointed ears, red scaled skin, tusks. Beige buttoned vest over burgundy short sleeves, satchel with red and green books, brown pants and boots with cuffs. The gloved fist on the LEFT SIDE OF IMAGE hangs low just to the left of the satchel at belt level, with the fist on the right side raised in front. Empty fists.\nSPECIFIC LOWER BODY CHANGE for the running passing pose: The boot on the RIGHT SIDE OF THE IMAGE is planted flat on ground beneath the belt buckle, toe pointing to screen right, with its supporting knee slightly bent. The leg directly below the book pouch on the LEFT side of the image bends sharply, heel kicked up toward his back. That bent airborne boot sticks out to the LEFT behind him, higher than the planted foot. Legs clearly separate. Exactly one raised foot, on the left half of the image, the other boot firmly planted. Compact dynamic running step. Match original crisp hand-painted RPG game coloring, proportions and fantasy detail, both horns and boots fully in frame, with transparent margins. No grid, no scene, no floor, no shadow, no weapons or words, only ONE character in entire image.",
+  "referenced_image_paths": [
+    "assets/characters/demon-scholar/sources/southeast.png"
+  ],
+  "transparent_background": true,
+  "sha256": "ddb86b09974d09f022964c5f4cec73905ca80145c50e5a4ab149e16a2797811a"
+}

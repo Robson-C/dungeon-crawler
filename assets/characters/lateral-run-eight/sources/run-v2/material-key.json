@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Create a production color key for a game engine's palette-matching pass on the supplied running sprite strip. Output ONE SQUARE flat palette texture divided into a precise two-by-two grid with four equal squares touching, no outlines or gutters or lettering, no characters or illustrations. Choose a single consistent uniform painted MIDTONE sRGB color per material from across this sprite strip: top left medium chestnut adventurer hair (target #8e4f32), top right rich brown leather vest (#704329), bottom left muted olive green shirt sleeve (#8c7547), bottom right rusty red cape (#a44e35). Sample average colors, NOT shadow or highlight colors. Keep very close to target RGB values. Flat uniform solid color covering each quadrant, no gradients, no lighting, no labels or border. This is the material palette file, not the sprites. Full bleed, opaque.",
+  "referenced_image_paths": [
+    "assets/characters/runtime-50/human-adventurer-lateral.webp"
+  ],
+  "transparent_background": false,
+  "sha256": "84921f0e2943f066ac30b6b047377b8e2578060fdec4f699f933f2ba7357d247"
+}

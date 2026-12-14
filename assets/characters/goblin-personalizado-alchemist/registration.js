@@ -207,9 +207,9 @@ const goblinPersonalizadoAlchemistRegistration = {
         -50
       ],
       [
-        222,
-        118,
-        -40
+        164,
+        156,
+        -18
       ],
       [
         216,
@@ -217,9 +217,9 @@ const goblinPersonalizadoAlchemistRegistration = {
         -55
       ],
       [
-        125,
-        75,
-        -145
+        226,
+        141,
+        -76
       ],
       [
         240,
@@ -232,8 +232,8 @@ const goblinPersonalizadoAlchemistRegistration = {
         10
       ],
       [
-        227,
-        170,
+        222,
+        169,
         20
       ]
     ]
@@ -244,16 +244,16 @@ const goblinPersonalizadoAlchemistRegistration = {
       126
     ],
     [
-      201,
-      131
+      100,
+      153
     ],
     [
-      199,
-      118
+      109,
+      154
     ],
     [
-      202,
-      123
+      106,
+      151
     ],
     [
       90,

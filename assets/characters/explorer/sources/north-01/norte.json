@@ -1,0 +1,14 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "Game art sprite sheet for our own Chaos Crawl game. Use the reference to match EXACT character design from the rear. Create ONE square transparent PNG, exactly FOUR full body animation frames arranged evenly TWO columns TWO rows, one centered in each quadrant. Equal height, identical dark warm chestnut tousled short hair, same small adult proportions, soft detailed hand-painted 2D RPG game illustration matched to source. Fixed straight REAR camera facing away running straight NORTH up the screen. No face. Same light and exposure in every quadrant. Short brick red cloak always swept to VIEWER'S LEFT, ending mid thigh, never covering legs; brown leather vest, olive rolled sleeves, matching gauntlets and closed gloved fists visibly out each side, brown trousers, boots. Keep little square pouch ALWAYS attached to belt at viewer RIGHT. Right fist always visible at right waist beside pouch, ready for a separately attached sword. Empty hands. NO WEAPONS.\nMost important: four different phases of one NATURAL alternating run, opposite legs in each row. Viewer left = character left. See both legs clearly in every frame, separate the boots.\nTOP LEFT: LEFT leg extends long BEHIND towards bottom LEFT showing LEFT boot sole, RIGHT leg reaches forward shortened knee and boot higher. Left arm forward, right fist swings a little back.\nTOP RIGHT: LEFT leg folds back at knee, LEFT heel lifts high under left buttock showing LEFT sole, RIGHT leg is STRAIGHT DOWN weight-bearing on RIGHT, right boot at bottom right. Arms passing waist.\nBOTTOM LEFT: opposite of top left. RIGHT leg extended long BEHIND towards BOTTOM RIGHT showing RIGHT boot sole, LEFT knee reaches forward with boot higher. Left fist behind. Right fist slightly forward but still projecting just outside waist on right.\nBOTTOM RIGHT: opposite of top right. RIGHT heel lifted high behind under right buttock showing RIGHT sole, LEFT leg is STRAIGHT DOWN weight-bearing on LEFT, left boot at bottom left. Arms passing waist.\nCrucial: the bottommost boots must land LEFT, RIGHT, RIGHT, LEFT in reading order. Alternate legs, keep outfit asymmetry unchanged. Maintain EXACT same head size, scale, proportions, palette and lighting. No floor, no shadows, no labels, no numbers, no frame lines or effects, clean actual alpha transparency. Generous even transparent separation and margins, four complete silhouettes.",
+  "refs": [
+    {
+      "file": "referencia.png",
+      "sha256": "d9eaea38594b21b0032c4d9041fbeca8e452d8978d29a6e3f7d36e36a8091ad1"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "7969587d76246a95fa93646f0fdc32c90f09ec2c7fa0613d6b4e97a1af7dc009"
+}

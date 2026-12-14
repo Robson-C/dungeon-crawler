@@ -277,7 +277,21 @@
   <script src="ranking-tooltip-locales.js" defer></script>
   <script src="ranking-tooltips.js" defer></script>
   <script src="ranking-view.js" defer></script>
+  <script src="ability-locales.js" defer></script>
+  <script src="ability-translation.js" defer></script>
+  <script src="creation-locales.js" defer></script>
+  <script src="creation-translation.js" defer></script>
+  <script src="inventory-locales.js" defer></script>
+  <script src="inventory-comparison.js" defer></script>
+  <script src="end-locales.js" defer></script>
+  <script src="end-screen.js" defer></script>
+  <script src="level-up.js" defer></script>
   <script src="game.js" defer></script>
+  <script src="creation-i18n.js" defer></script>
+  <link rel="stylesheet" href="assets/creation-localized/font.css">
+  <link rel="stylesheet" href="creation.css">
+  <link rel="stylesheet" href="end-screen.css">
+  <link rel="stylesheet" href="level-up.css">
   <script src="catalog-locales.js" defer></script>
   <script src="catalog-typography.js" defer></script>
   <script src="catalog.js" defer></script>
@@ -290,6 +304,7 @@
   <script src="performance-monitor.js" defer></script>
 </head>
 <body>
+  <div id="game-viewport">
   <main>
     <section id="menu" aria-labelledby="menu-title">
       <div class="menu-cover">
@@ -338,7 +353,7 @@
     <section id="character-loading" aria-labelledby="character-loading-title" hidden>
       <div class="loading-shade">
         <div id="loading-flame" aria-hidden="true" hidden></div>
-        <h2 id="character-loading-title" tabindex="-1">Carregando<span class="loading-dots" aria-hidden="true"></span></h2>
+        <h2 id="character-loading-title" tabindex="-1"><span id="character-loading-label">Carregando</span><span class="loading-dots" aria-hidden="true"></span></h2>
         <p id="character-loading-error" role="alert" hidden>Não foi possível carregar. Confira sua conexão e tente novamente.</p>
         <div id="character-loading-actions" hidden>
           <button type="button" id="character-loading-retry">Tentar novamente</button>
@@ -422,53 +437,65 @@
       </section>
     </section>
     <section id="character-create" aria-labelledby="character-title" hidden>
-      <img class="creation-art" src="assets/chaos-crawl-creation-floor.png" width="1659" height="948" alt="" draggable="false">
+      <img class="creation-art" src="assets/creation-localized/background-v2.webp" width="1659" height="948" alt="" draggable="false">
       <h2 id="character-title" class="creation-accessible" tabindex="-1">Criar personagem</h2>
-      <section class="creation-stat-panel" aria-label="Atributos iniciais">
-        <dl class="creation-primary-stats">
-          <div><dt>Vida</dt><dd id="creation-health"></dd></div>
-          <div><dt>Energia</dt><dd id="creation-energy"></dd></div>
-          <div><dt>Armadura</dt><dd id="creation-armor"></dd></div>
-          <div><dt>Força</dt><dd id="creation-strength"></dd></div>
-          <div><dt>Vigor</dt><dd id="creation-stamina"></dd></div>
-          <div><dt>Vontade</dt><dd id="creation-willpower"></dd></div>
-          <div><dt>Poder</dt><dd id="creation-power"></dd></div>
+      <section id="creation-stat-panel" class="creation-stat-panel" aria-label="Atributos iniciais">
+        <h3 id="creation-stats-title">Atributos</h3>
+        <dl class="creation-primary-stats" aria-labelledby="creation-stats-title">
+          <div><dt id="creation-label-health">Vida</dt><dd id="creation-health"></dd></div>
+          <div><dt id="creation-label-energy">Energia</dt><dd id="creation-energy"></dd></div>
+          <div><dt id="creation-label-armor">Armadura</dt><dd id="creation-armor"></dd></div>
+          <div><dt id="creation-label-strength">Força</dt><dd id="creation-strength"></dd></div>
+          <div><dt id="creation-label-stamina">Vigor</dt><dd id="creation-stamina"></dd></div>
+          <div><dt id="creation-label-willpower">Vontade</dt><dd id="creation-willpower"></dd></div>
+          <div><dt id="creation-label-power">Poder</dt><dd id="creation-power"></dd></div>
         </dl>
-        <dl class="creation-resistances" aria-label="Resistências elementais">
-          <div class="fire"><dt>Fogo</dt><dd id="creation-fireResistance"></dd></div>
-          <div class="ice"><dt>Gelo</dt><dd id="creation-iceResistance"></dd></div>
-          <div class="poison"><dt>Veneno</dt><dd id="creation-poisonResistance"></dd></div>
-          <div class="lightning"><dt>Elétrica</dt><dd id="creation-lightningResistance"></dd></div>
+        <h3 id="creation-resistance-title">Resistências</h3>
+        <dl id="creation-resistances" class="creation-resistances" aria-label="Resistências elementais">
+          <div class="fire"><dt id="creation-label-fireResistance">Fogo</dt><dd id="creation-fireResistance"></dd></div>
+          <div class="ice"><dt id="creation-label-iceResistance">Gelo</dt><dd id="creation-iceResistance"></dd></div>
+          <div class="poison"><dt id="creation-label-poisonResistance">Veneno</dt><dd id="creation-poisonResistance"></dd></div>
+          <div class="lightning"><dt id="creation-label-lightningResistance">Elétrica</dt><dd id="creation-lightningResistance"></dd></div>
         </dl>
       </section>
-      <aside class="creation-traits" aria-label="Vantagens da raça, título e classe" aria-live="polite" aria-atomic="true">
-        <h3 id="race-trait-name"></h3>
-        <p id="race-trait-description"></p>
-        <h3 id="title-trait-name" hidden></h3>
-        <p id="title-trait-description" hidden></p>
-        <h3 id="class-trait-name"></h3>
-        <p id="class-trait-description"></p>
+      <aside id="creation-traits" class="creation-traits" aria-label="Vantagens da raça, título e classe" aria-live="polite" aria-atomic="true">
+        <div class="trait-row">
+          <img id="race-trait-icon" alt="" hidden>
+          <div><h3 id="race-trait-name"></h3><p id="race-trait-description"></p></div>
+        </div>
+        <div class="trait-row trait-title" id="creation-title-row" hidden>
+          <div><h3 id="title-trait-name" hidden></h3><p id="title-trait-description" hidden></p></div>
+        </div>
+        <div class="trait-row">
+          <img id="class-trait-icon" alt="" hidden>
+          <div><h3 id="class-trait-name"></h3><p id="class-trait-description"></p></div>
+        </div>
       </aside>
       <section class="creation-titles" aria-labelledby="titles-heading">
         <h3 id="titles-heading">Títulos</h3>
         <div id="title-slots" role="group" aria-label="Escolha um título. Clique no selecionado para jogar sem título."></div>
       </section>
       <div class="customize">
-        <div id="preview" class="character-art" data-appearance="human-adventurer" role="img" aria-label="Prévia do personagem"></div>
+        <button type="button" id="hero-random" class="hero-die" tabindex="-1" aria-label="Sorteia Tudo"></button>
+        <div id="preview" class="character-art" role="img" aria-label="Prévia do personagem"></div>
         <fieldset class="creation-race">
-          <legend>Raça</legend>
+          <legend id="creation-race-legend">Raça</legend>
           <div class="selector-row">
-            <span class="selector-label" aria-hidden="true">Raça</span>
-            <button type="button" id="race-previous" class="selector-arrow" aria-label="Raça anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+            <span id="creation-race-label" class="selector-label" aria-hidden="true">Raça</span>
+            <button type="button" id="race-previous" class="selector-arrow" tabindex="-1" aria-label="Raça anterior"></button>
             <div class="selector-names">
-              <button type="button" id="race-neighbor-previous" class="selector-option" aria-pressed="false"></button>
+              <div class="selector-side">
+                <button type="button" id="race-far-previous" class="selector-option" aria-pressed="false"></button>
+                <button type="button" id="race-neighbor-previous" class="selector-option" aria-pressed="false"></button>
+              </div>
               <button type="button" id="race-current" class="selector-option" aria-pressed="true"></button>
-              <button type="button" id="race-neighbor-next" class="selector-option" aria-pressed="false"></button>
+              <div class="selector-side">
+                <button type="button" id="race-neighbor-next" class="selector-option" aria-pressed="false"></button>
+                <button type="button" id="race-far-next" class="selector-option" aria-pressed="false"></button>
+              </div>
             </div>
-            <button type="button" id="race-next" class="selector-arrow" aria-label="Próxima raça"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-            <button type="button" id="race-random" class="selector-dice" aria-label="Sortear raça" title="Sortear raça">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="7.5" cy="7.5" r="1.5"/><circle cx="16.5" cy="7.5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg>
-            </button>
+            <button type="button" id="race-next" class="selector-arrow" tabindex="-1" aria-label="Próxima raça"></button>
+            <button type="button" id="race-random" class="selector-dice" tabindex="-1" aria-label="Sortear raça"></button>
           </div>
           <div hidden>
             <label><input type="radio" name="race" value="human" checked>Humano</label>
@@ -485,19 +512,23 @@
           </div>
         </fieldset>
         <fieldset class="creation-class">
-          <legend>Classe</legend>
+          <legend id="creation-class-legend">Classe</legend>
           <div class="selector-row">
-            <span class="selector-label" aria-hidden="true">Classe</span>
-            <button type="button" id="class-previous" class="selector-arrow" aria-label="Classe anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+            <span id="creation-class-label" class="selector-label" aria-hidden="true">Classe</span>
+            <button type="button" id="class-previous" class="selector-arrow" tabindex="-1" aria-label="Classe anterior"></button>
             <div class="selector-names">
-              <button type="button" id="class-neighbor-previous" class="selector-option" aria-pressed="false"></button>
+              <div class="selector-side">
+                <button type="button" id="class-far-previous" class="selector-option" aria-pressed="false"></button>
+                <button type="button" id="class-neighbor-previous" class="selector-option" aria-pressed="false"></button>
+              </div>
               <button type="button" id="class-current" class="selector-option" aria-pressed="true"></button>
-              <button type="button" id="class-neighbor-next" class="selector-option" aria-pressed="false"></button>
+              <div class="selector-side">
+                <button type="button" id="class-neighbor-next" class="selector-option" aria-pressed="false"></button>
+                <button type="button" id="class-far-next" class="selector-option" aria-pressed="false"></button>
+              </div>
             </div>
-            <button type="button" id="class-next" class="selector-arrow" aria-label="Próxima classe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-            <button type="button" id="class-random" class="selector-dice" aria-label="Sortear classe" title="Sortear classe">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="7.5" cy="7.5" r="1.5"/><circle cx="16.5" cy="7.5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg>
-            </button>
+            <button type="button" id="class-next" class="selector-arrow" tabindex="-1" aria-label="Próxima classe"></button>
+            <button type="button" id="class-random" class="selector-dice" tabindex="-1" aria-label="Sortear classe"></button>
           </div>
           <div hidden>
             <label><input type="radio" name="class" value="adventurer" checked>Aventureiro</label>
@@ -515,7 +546,7 @@
         </fieldset>
       </div>
       <div class="character-actions">
-        <label class="skill-test-option"><input type="checkbox" id="skill-test-mode"> Testar todas as habilidades</label>
+        <label class="skill-test-option"><input type="checkbox" id="skill-test-mode"> <span id="creation-test-label">Testar todas as habilidades</span></label>
         <button type="button" id="back-character">Voltar</button>
         <button type="button" id="start">Entrar na masmorra</button>
       </div>
@@ -544,56 +575,65 @@
       </div>
       <p id="instructions-keyboard"></p>
     </section>
-    <dialog id="level-up" aria-labelledby="level-up-title">
-      <div class="dialog-rune" aria-hidden="true">✦</div>
-      <p class="dialog-kicker">PROGRESSÃO</p>
-      <h2 id="level-up-title">Novo nível</h2>
-      <p id="level-up-prompt">A partida está pausada. Use os pontos como quiser.</p>
-      <p class="level-up-points" role="status">Pontos disponíveis: <strong id="level-up-points">0</strong></p>
+    <dialog id="level-up" aria-labelledby="level-up-title" aria-describedby="level-up-prompt">
+      <h2 id="level-up-title" tabindex="-1" autofocus>Novo nível</h2>
+      <p class="level-up-points" role="status"><span id="level-up-counter">Pontos disponíveis:</span> <strong id="level-up-points">0</strong></p>
       <div class="level-up-options">
-        <div class="level-up-attribute"><span>Força</span><strong id="level-up-strength-value">0</strong><button type="button" id="level-up-strength" aria-label="Aumentar Força"><span aria-hidden="true">+</span></button></div>
-        <div class="level-up-attribute"><span>Vigor</span><strong id="level-up-stamina-value">0</strong><button type="button" id="level-up-stamina" aria-label="Aumentar Vigor"><span aria-hidden="true">+</span></button></div>
-        <div class="level-up-attribute"><span>Vontade</span><strong id="level-up-willpower-value">0</strong><button type="button" id="level-up-willpower" aria-label="Aumentar Vontade"><span aria-hidden="true">+</span></button></div>
-        <div class="level-up-attribute"><span>Poder</span><strong id="level-up-power-value">0</strong><button type="button" id="level-up-power" aria-label="Aumentar Poder"><span aria-hidden="true">+</span></button></div>
-      </div>
-    </dialog>
-    <div id="game" hidden>
-    <header>
-      <h1>Chaos Crawl</h1>
-      <div class="run-status">
-        <span class="depth" role="status"><i aria-hidden="true">↓</i> Andar <span id="floor-number">01</span></span>
-      </div>
-    </header>
-    <section class="frame" aria-label="Sala da masmorra">
-      <canvas id="room" tabindex="-1" width="1792" height="1024" aria-label="Masmorra vista de cima. Explore as salas conectadas e encontre a escada para o próximo andar.">Este jogo precisa de um navegador com suporte a Canvas.</canvas>
-      <div id="end" hidden>
-        <div class="card">
-          <div class="dialog-rune" aria-hidden="true">✦</div>
-          <p class="dialog-kicker">A JORNADA TERMINOU</p>
-          <h2 id="end-title">Fim da partida</h2>
-          <p id="end-subtitle">A morte é permanente.</p>
-          <dl class="run-summary" aria-label="Resumo da partida">
-            <div><dt>Andar alcançado</dt><dd id="end-depth">01</dd></div>
-            <div><dt>Inimigos derrotados</dt><dd id="end-defeated">0</dd></div>
-          </dl>
-          <dl class="run-score-details" aria-label="Pontuação da partida">
-            <div><dt>Pontos por andares</dt><dd id="end-floor-score">0</dd></div>
-            <div><dt>Pontos por inimigos</dt><dd id="end-enemy-score">0</dd></div>
-            <div><dt>Pontos por vendas</dt><dd id="end-sale-score">0</dd></div>
-            <div class="run-score-total"><dt>Pontuação total</dt><dd id="end-score">0</dd></div>
-          </dl>
-          <section id="end-title-reward" aria-label="Desbloqueio da partida" hidden>
-            <header><span id="end-title-label"></span><strong id="end-title-name"></strong></header>
-            <p id="end-title-effect"></p>
-            <p id="end-title-save" hidden></p>
-          </section>
-          <section id="end-records" aria-label="Recordes pessoais" aria-live="polite" hidden></section>
-          <div class="run-end-actions">
-            <button type="button" id="reset">Jogar novamente</button>
-            <button type="button" id="back-menu">Menu principal</button>
-          </div>
+        <div class="level-up-attribute">
+          <span id="level-up-strength-name">Força</span>
+          <strong id="level-up-strength-value">0</strong>
+          <button type="button" id="level-up-strength" tabindex="-1" aria-describedby="level-up-strength-tip"><span aria-hidden="true">+</span></button>
+          <div class="level-up-tip" id="level-up-strength-tip" role="tooltip"></div>
+        </div>
+        <div class="level-up-attribute">
+          <span id="level-up-stamina-name">Vigor</span>
+          <strong id="level-up-stamina-value">0</strong>
+          <button type="button" id="level-up-stamina" tabindex="-1" aria-describedby="level-up-stamina-tip"><span aria-hidden="true">+</span></button>
+          <div class="level-up-tip" id="level-up-stamina-tip" role="tooltip"></div>
+        </div>
+        <div class="level-up-attribute">
+          <span id="level-up-willpower-name">Vontade</span>
+          <strong id="level-up-willpower-value">0</strong>
+          <button type="button" id="level-up-willpower" tabindex="-1" aria-describedby="level-up-willpower-tip"><span aria-hidden="true">+</span></button>
+          <div class="level-up-tip" id="level-up-willpower-tip" role="tooltip"></div>
+        </div>
+        <div class="level-up-attribute">
+          <span id="level-up-power-name">Poder</span>
+          <strong id="level-up-power-value">0</strong>
+          <button type="button" id="level-up-power" tabindex="-1" aria-describedby="level-up-power-tip"><span aria-hidden="true">+</span></button>
+          <div class="level-up-tip" id="level-up-power-tip" role="tooltip"></div>
         </div>
       </div>
+      <p id="level-up-prompt">Partida pausada</p>
+    </dialog>
+    <div id="game" hidden>
+    <section class="frame" aria-label="Sala da masmorra">
+      <canvas id="room" tabindex="-1" width="1792" height="1024" aria-label="Masmorra vista de cima. Explore as salas conectadas e encontre a escada para o próximo andar.">Este jogo precisa de um navegador com suporte a Canvas.</canvas>
+      <section id="end" aria-labelledby="end-title" hidden>
+        <h2 id="end-title">Fim da partida</h2>
+        <div id="end-hero" aria-hidden="true"></div>
+        <div id="end-origin"></div>
+        <div id="end-equipped-title"></div>
+        <div id="end-level"></div>
+
+        <div id="end-total"><span id="end-total-label"></span><strong id="end-score"></strong></div>
+        <div id="end-records" aria-live="polite" hidden></div>
+        <dl class="run-summary">
+          <div><dt id="end-depth-label"></dt><dd id="end-depth"></dd></div>
+          <div><dt id="end-defeated-label"></dt><dd id="end-defeated"></dd></div>
+          <div><dt id="end-floor-label"></dt><dd id="end-floor-score"></dd></div>
+          <div><dt id="end-enemy-label"></dt><dd id="end-enemy-score"></dd></div>
+          <div><dt id="end-sale-label"></dt><dd id="end-sale-score"></dd></div>
+        </dl>
+        <section id="end-title-reward" aria-labelledby="end-title-label">
+          <div id="end-title-label"></div>
+          <strong id="end-title-name"></strong>
+          <div id="end-title-effect"></div>
+        </section>
+        <p id="end-title-save" role="status" hidden></p>
+        <button type="button" id="back-menu">Menu principal</button>
+        <button type="button" id="reset">Jogar novamente</button>
+      </section>
     <dialog id="inventory" aria-label="Inventário">
       <p class="inventory-feedback" id="inventory-feedback" role="status"></p>
       <div class="inventory-content" tabindex="-1" autofocus>
@@ -616,24 +656,24 @@
           </section>
           <div class="character-status">
             <dl class="progression">
-              <div><dt>Nível</dt><dd data-stat="level"></dd></div>
-              <div><dt>XP</dt><dd data-stat="xp"></dd></div>
+              <div><dt id="inventory-label-level">Nível</dt><dd data-stat="level"></dd></div>
+              <div><dt id="inventory-label-xp">XP</dt><dd data-stat="xp"></dd></div>
             </dl>
             <dl class="stat-list">
-              <div><dt>Vida</dt><dd id="inventory-health"></dd></div>
-              <div><dt>Energia</dt><dd data-stat="energy"></dd></div>
-              <div><dt>Armadura</dt><dd data-stat="armor"></dd></div>
-              <div><dt>Força</dt><dd data-stat="strength"></dd></div>
-              <div><dt>Vigor</dt><dd data-stat="stamina"></dd></div>
-              <div><dt>Força de vontade</dt><dd data-stat="willpower"></dd></div>
-              <div><dt>Poder</dt><dd data-stat="power"></dd></div>
-              <div class="fire"><dt><span class="resistance-long">Resistência a fogo</span><abbr title="Resistência a fogo">Res. fogo</abbr></dt><dd data-stat="fireResistance"></dd></div>
-              <div class="ice"><dt><span class="resistance-long">Resistência a gelo</span><abbr title="Resistência a gelo">Res. gelo</abbr></dt><dd data-stat="iceResistance"></dd></div>
-              <div class="poison"><dt><span class="resistance-long">Resistência a veneno</span><abbr title="Resistência a veneno">Res. veneno</abbr></dt><dd data-stat="poisonResistance"></dd></div>
-              <div class="lightning"><dt><span class="resistance-long">Resistência elétrica</span><abbr title="Resistência elétrica">Res. elétrica</abbr></dt><dd data-stat="lightningResistance"></dd></div>
+              <div><dt id="inventory-label-health">Vida</dt><dd id="inventory-health"></dd></div>
+              <div><dt id="inventory-label-energy">Energia</dt><dd data-stat="energy"></dd></div>
+              <div><dt id="inventory-label-armor">Armadura</dt><dd data-stat="armor"></dd></div>
+              <div><dt id="inventory-label-strength">Força</dt><dd data-stat="strength"></dd></div>
+              <div><dt id="inventory-label-stamina">Vigor</dt><dd data-stat="stamina"></dd></div>
+              <div><dt id="inventory-label-willpower">Força de vontade</dt><dd data-stat="willpower"></dd></div>
+              <div><dt id="inventory-label-power">Poder</dt><dd data-stat="power"></dd></div>
+              <div class="fire"><dt><span id="inventory-label-fireResistance" class="resistance-long">Resistência a fogo</span><abbr id="inventory-abbr-fireResistance" title="Resistência a fogo">Res. fogo</abbr></dt><dd data-stat="fireResistance"></dd></div>
+              <div class="ice"><dt><span id="inventory-label-iceResistance" class="resistance-long">Resistência a gelo</span><abbr id="inventory-abbr-iceResistance" title="Resistência a gelo">Res. gelo</abbr></dt><dd data-stat="iceResistance"></dd></div>
+              <div class="poison"><dt><span id="inventory-label-poisonResistance" class="resistance-long">Resistência a veneno</span><abbr id="inventory-abbr-poisonResistance" title="Resistência a veneno">Res. veneno</abbr></dt><dd data-stat="poisonResistance"></dd></div>
+              <div class="lightning"><dt><span id="inventory-label-lightningResistance" class="resistance-long">Resistência elétrica</span><abbr id="inventory-abbr-lightningResistance" title="Resistência elétrica">Res. elétrica</abbr></dt><dd data-stat="lightningResistance"></dd></div>
             </dl>
             <div class="character-spells">
-              <h3>Feitiços</h3>
+              <h3 id="inventory-label-spells">Feitiços</h3>
               <ul id="inventory-spells"></ul>
               <p id="no-spells">0</p>
             </div>
@@ -641,14 +681,28 @@
         </div>
         <div class="inventory-storage">
           <div class="inventory-trade">
-            <p class="wealth"><strong data-stat="manaPearls"></strong> Pérolas de Mana</p>
+            <p class="wealth"><strong data-stat="manaPearls"></strong> <span id="inventory-pearls">Pérolas de Mana</span></p>
             <div class="sell-area" id="sell-dropzone">
-              <strong>Vender itens</strong>
+              <strong id="inventory-sell">Vender itens</strong>
               <span id="sell-hint">Arraste aqui</span>
             </div>
           </div>
           <section class="inventory-bag" aria-labelledby="bag-title">
             <h3 id="bag-title">Mochila</h3>
+            <div id="bag-sort">
+              <button id="bag-sort-toggle" type="button" aria-controls="bag-sort-options" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                  <path d="M7 21V3L2.5 8M7 3l4.5 5M17 3v18l4.5-5M17 21l-4.5-5"/>
+                </svg>
+              </button>
+              <button id="bag-sort-apply" type="button">Organizar</button>
+              <div id="bag-sort-options" role="group" hidden>
+                <button id="bag-sort-general" type="button">Geral</button>
+                <button id="bag-sort-category" type="button">Categoria</button>
+                <button id="bag-sort-level" type="button">Nível</button>
+                <button id="bag-sort-name" type="button">Nome</button>
+              </div>
+            </div>
             <div id="bag-slots" role="group" aria-labelledby="bag-title"></div>
           </section>
         </div>
@@ -665,6 +719,7 @@
       </div>
       <div id="minimap" aria-label="Mapa do andar">
         <canvas id="minimap-canvas" width="224" height="128" aria-label="Mapa completo do andar"></canvas>
+        <span class="depth" role="status"><i aria-hidden="true">↓</i> <span id="floor-label">Andar</span> <span id="floor-number">01</span></span>
       </div>
       <div class="game-hud">
         <div id="experience" role="progressbar" aria-label="Experiência até o próximo nível" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0">
@@ -673,7 +728,7 @@
         </div>
         <button type="button" id="open-inventory" aria-label="Inventário (I)" aria-keyshortcuts="I" aria-controls="inventory" aria-expanded="false">
           <img class="inventory-button-icon" src="assets/inventory-backpack.png" alt="" aria-hidden="true">
-          <span class="inventory-button-label">Inventário</span>
+          <span id="inventory-button-label" class="inventory-button-label">Inventário</span>
           <span class="inventory-shortcut" aria-hidden="true">I</span>
         </button>
         <div id="ability-panel" class="ability-panel">
@@ -687,6 +742,8 @@
       <p id="game-feedback" role="status" aria-live="polite" hidden></p>
     </section>
     </div>
+  </main>
+  </div>
     <!-- Temporary developer controls: outside every game screen. -->
     <aside id="language-test-controls" aria-label="Teste de idiomas">
       <label for="language-test-select">Idioma · teste</label>
@@ -699,11 +756,12 @@
             <option value="de" lang="de">Deutsch</option>
             <option value="fr" lang="fr">Français</option>
       </select>
-      <span>Troca o idioma da tela aberta. Tradução ativa: menu, ranking, instruções e catálogo.</span>
+      <span>Troca o idioma da tela aberta. Tradução ativa: menu, ranking, instruções, catálogo, habilidades e andar.</span>
       <span id="language-test-warning" role="status" hidden></span>
     </aside>
-  </main>
+  <div id="equipped-tooltip" class="game-item-tooltip equipped-tooltip" role="tooltip" hidden></div>
   <div id="item-tooltip" role="tooltip" aria-labelledby="item-tooltip-name" hidden>
+    <div id="item-comparison-heading" class="comparison-heading" hidden></div>
     <div id="item-tooltip-meta">
       <span id="item-tooltip-level"></span>
       <span class="item-tooltip-divider" aria-hidden="true"></span>
@@ -713,6 +771,7 @@
     <strong id="item-tooltip-name"></strong>
     <p id="item-tooltip-stats"></p>
     <div id="item-tooltip-status-list"></div>
+    <div id="item-comparison-losses" hidden></div>
     <section id="item-reforge" aria-label="Reforjar atributo extra" hidden>
       <strong id="reforge-title">Reforjar</strong>
       <p id="reforge-extra"></p>
@@ -720,13 +779,14 @@
       <span id="reforge-sacrifice-name">Arraste um equipamento</span>
       <p id="reforge-hint" role="status" aria-live="polite">Mesma categoria e raridade igual ou superior.</p>
       <button type="button" id="reforge-confirm" disabled>Reforjar</button>
-      <span class="reforge-cancel-hint">Clique fora para cancelar.</span>
+      <span id="reforge-cancel-hint" class="reforge-cancel-hint">Clique fora para cancelar.</span>
     </section>
     <div id="item-tooltip-bottom" class="item-tooltip-divider" aria-hidden="true"></div>
     <div id="item-tooltip-ability" hidden>
       <img id="item-tooltip-ability-icon" alt="" aria-hidden="true" width="28" height="28">
       <span id="item-tooltip-ability-name"></span>
     </div>
+    <div id="item-comparison-skill" class="comparison-skill" hidden></div>
   </div>
   <div id="ability-tooltip" role="tooltip" hidden>
     <div class="ability-tooltip-heading">
@@ -737,8 +797,8 @@
     <p id="ability-tooltip-description"></p>
     <p id="ability-tooltip-evolution" hidden></p>
     <dl class="ability-tooltip-resources">
-      <div><dt>Energia</dt><dd id="ability-tooltip-cost"></dd></div>
-      <div><dt>Recarga</dt><dd id="ability-tooltip-cooldown"></dd></div>
+      <div><dt id="ability-tooltip-cost-label">Energia</dt><dd id="ability-tooltip-cost"></dd></div>
+      <div><dt id="ability-tooltip-cooldown-label">Recarga</dt><dd id="ability-tooltip-cooldown"></dd></div>
     </dl>
     <div class="ability-tooltip-power"><span id="ability-tooltip-power-label"></span><strong id="ability-tooltip-power"></strong></div>
     <p id="ability-tooltip-note"></p>

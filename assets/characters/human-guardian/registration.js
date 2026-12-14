@@ -124,7 +124,7 @@ const humanGuardianRegistration = {
       [
         205,
         101,
-        -125
+        -73
       ],
       [
         253,
@@ -206,9 +206,9 @@ const humanGuardianRegistration = {
         -45
       ],
       [
-        226,
-        113,
-        -35
+        149,
+        153,
+        -18
       ],
       [
         216,

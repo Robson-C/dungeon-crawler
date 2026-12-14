@@ -206,9 +206,9 @@ const humanBlacksmithRegistration = {
         -45
       ],
       [
-        217,
-        112,
-        -35
+        152,
+        148,
+        -18
       ],
       [
         212,

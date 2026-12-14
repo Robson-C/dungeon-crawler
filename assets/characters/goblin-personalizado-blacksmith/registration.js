@@ -125,7 +125,7 @@ const goblinPersonalizadoBlacksmithRegistration = {
       [
         218,
         89,
-        -150
+        -73
       ],
       [
         241,
@@ -207,9 +207,9 @@ const goblinPersonalizadoBlacksmithRegistration = {
         -50
       ],
       [
-        220,
-        104,
-        -40
+        165,
+        155,
+        -18
       ],
       [
         227,
@@ -217,9 +217,9 @@ const goblinPersonalizadoBlacksmithRegistration = {
         -55
       ],
       [
-        138,
-        81,
-        -145
+        232,
+        139,
+        -76
       ],
       [
         236,
@@ -240,20 +240,20 @@ const goblinPersonalizadoBlacksmithRegistration = {
   ],
   "lateralHands": [
     [
-      204,
-      122
+      99,
+      154
     ],
     [
-      206,
-      124
+      109,
+      154
     ],
     [
-      200,
-      115
+      103,
+      155
     ],
     [
-      200,
-      120
+      94,
+      144
     ],
     [
       99,

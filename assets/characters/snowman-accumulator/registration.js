@@ -208,7 +208,7 @@ const snowmanAccumulatorRegistration = {
       [
         152,
         156,
-        -35
+        -18
       ],
       [
         219,
@@ -239,12 +239,12 @@ const snowmanAccumulatorRegistration = {
   ],
   "lateralHands": [
     [
-      208,
-      120
+      83,
+      156
     ],
     [
-      204,
-      121
+      107,
+      161
     ],
     [
       99,

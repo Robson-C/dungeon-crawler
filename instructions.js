@@ -49,11 +49,6 @@ function createInstructionsView(api) {
   doc.addEventListener("keydown",event=>{
     if(screen.hidden||event.altKey||event.ctrlKey||event.metaKey)return;
     if(event.code==="Escape"){event.preventDefault();close();}
-    if(event.code==="ArrowLeft"||event.code==="ArrowRight"){event.preventDefault();turn(event.code==="ArrowRight"?1:-1);}
-    const current=buttons.indexOf(event.target);
-    if(current>=0&&(event.code==="ArrowDown"||event.code==="ArrowUp")){
-      event.preventDefault();const next=Math.max(0,Math.min(topics.length-1,current+(event.code==="ArrowDown"?1:-1)));selectTopic(next);buttons[next].focus();
-    }
   });
   render();return{open,close,refresh:render,state:()=>({...state}),get topics(){return topics;}};
 }

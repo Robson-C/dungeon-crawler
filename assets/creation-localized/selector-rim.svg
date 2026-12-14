@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1537" height="54" preserveAspectRatio="none" viewBox="0 0 1537 54">
+  <!-- Full-width bezel for both selectors. The open face lets the stone show through. -->
+  <defs>
+    <linearGradient id="bronze">
+      <stop stop-color="#744329"/><stop offset=".013" stop-color="#edc082"/>
+      <stop offset=".054" stop-color="#845839"/><stop offset=".107" stop-color="#dfab6b"/>
+      <stop offset=".16" stop-color="#946744"/><stop offset=".22" stop-color="#cfa371"/>
+      <stop offset=".31" stop-color="#7f5135"/><stop offset=".4" stop-color="#c19967"/>
+      <stop offset=".48" stop-color="#dfb370"/><stop offset=".5" stop-color="#fbd187"/>
+      <stop offset=".56" stop-color="#b2875a"/><stop offset=".65" stop-color="#795235"/>
+      <stop offset=".702" stop-color="#c2945e"/><stop offset=".76" stop-color="#91633d"/>
+      <stop offset=".84" stop-color="#d8af78"/><stop offset=".912" stop-color="#916747"/>
+      <stop offset=".987" stop-color="#e7b976"/><stop offset="1" stop-color="#7d4a27"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#efb565" stop-opacity=".2"/>
+      <stop offset=".22" stop-color="#0f0904" stop-opacity=".08"/>
+      <stop offset=".63" stop-color="#050302" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#050302" stop-opacity=".68"/>
+    </linearGradient>
+    <path id="edge" d="M17 2H1520L1535 17V37L1520 52H17L2 37V17Z"/>
+    <g id="cap">
+      <path fill="#5e3923" d="M1 17 17 1 21 6 6 21V34L1 37Z"/>
+      <path fill="#dcac69" d="M1 17 17 1 18 4 4 18Z"/>
+      <path fill="#ffe2a4" d="M2 17 17 1 17 3Z"/>
+      <path fill="#a3784e" d="M2 18 4 19 4 36 2 37Z"/>
+      <path fill="#cf9556" d="M2 37 6 34 20 49 17 51Z"/>
+      <path fill="#5c3825" d="M6 34 21 48 19 50Z"/>
+      <path fill="#ffdf9c" d="M3 37 5 36 14 48Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#edge" fill="url(#shade)" stroke="#100a05" stroke-width="4"/>
+  <use xlink:href="#edge" fill="none" stroke="url(#bronze)" stroke-width="2.8"/>
+  <path d="M17 1H1520M2 17V37M1535 17V37" stroke="#ffdda1" stroke-opacity=".58"/>
+  <path d="M18 5H1519L1532 18V36L1519 49H18L5 36V18Z" fill="none" stroke="#0e0905" stroke-width="2.8"/>
+  <path d="M5 36 18 49H1519L1532 36" fill="none" stroke="#a57a4b" stroke-width="1.1"/>
+  <use xlink:href="#cap"/><use xlink:href="#cap" transform="translate(1537 0) scale(-1 1)"/>
+</svg>

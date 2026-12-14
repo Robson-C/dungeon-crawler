@@ -125,7 +125,7 @@ const goblinPersonalizadoBerserkerRegistration = {
       [
         237,
         72,
-        -150
+        -73
       ],
       [
         246,
@@ -207,9 +207,9 @@ const goblinPersonalizadoBerserkerRegistration = {
         -50
       ],
       [
-        219,
-        117,
-        -40
+        130,
+        153,
+        -18
       ],
       [
         224,
@@ -240,20 +240,20 @@ const goblinPersonalizadoBerserkerRegistration = {
   ],
   "lateralHands": [
     [
-      219,
-      119
+      100,
+      156
     ],
     [
-      219,
-      121
+      106,
+      161
     ],
     [
-      210,
-      121
+      119,
+      159
     ],
     [
-      216,
-      125
+      115,
+      160
     ],
     [
       102,

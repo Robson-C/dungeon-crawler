@@ -124,7 +124,7 @@ const draconicPersonalizedElementalistRegistration = {
       [
         222,
         81,
-        -150
+        -73
       ],
       [
         254,
@@ -206,9 +206,9 @@ const draconicPersonalizedElementalistRegistration = {
         -50
       ],
       [
-        225,
-        113,
-        -40
+        143,
+        156,
+        -18
       ],
       [
         218,
@@ -216,9 +216,9 @@ const draconicPersonalizedElementalistRegistration = {
         -55
       ],
       [
-        112,
-        78,
-        -145
+        230,
+        144,
+        -76
       ],
       [
         247,
@@ -231,8 +231,8 @@ const draconicPersonalizedElementalistRegistration = {
         10
       ],
       [
-        229,
-        159,
+        224,
+        160,
         20
       ]
     ]
@@ -255,20 +255,20 @@ const draconicPersonalizedElementalistRegistration = {
       130
     ],
     [
-      217,
-      123
+      106,
+      154
     ],
     [
-      217,
-      121
+      106,
+      159
     ],
     [
-      216,
-      122
+      114,
+      151
     ],
     [
-      213,
-      122
+      110,
+      147
     ]
   ]
 };

@@ -307,13 +307,6 @@ function createGameCatalog(api) {
   }));
   for(const view of views) {
     const tab=el(`catalog-tab-${view}`);tab.addEventListener("click",()=>showView(view));
-    tab.addEventListener("keydown",event=>{
-      let index=views.indexOf(view);
-      if(event.key==="ArrowRight")index=(index+1)%views.length;
-      else if(event.key==="ArrowLeft")index=(index+views.length-1)%views.length;
-      else if(event.key==="Home")index=0;else if(event.key==="End")index=views.length-1;else return;
-      event.preventDefault();showView(views[index]);el(`catalog-tab-${views[index]}`).focus();
-    });
   }
   for(const kind of ["items","skills"]) for(const [suffix,direction]of [["previous",-1],["next",1]]) {
     el(`catalog-${kind}-${suffix}`).addEventListener("click",()=>{

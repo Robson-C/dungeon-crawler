@@ -206,9 +206,9 @@ const humanHealerRegistration = {
         -45
       ],
       [
-        212,
-        110,
-        -35
+        150,
+        153,
+        -18
       ],
       [
         212,

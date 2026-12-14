@@ -1,3 +1,14 @@
+/* The two headings and the split sort control share the same text-free plaque. */
+#inventory {
+  --inventory-plaque: url("assets/ranking/score.png");
+}
+#inventory :is(#equipment-title, #bag-title) {
+  background: var(--inventory-plaque) center / 100% 100% no-repeat;
+  color: var(--ivory);
+  font-family: "Lora", Georgia, serif;
+  text-align: center;
+  text-shadow: 0 1px 2px #100c07;
+}
 @container (min-width: 701px) {
   #inventory {
     /* Fit the illustrated panel above the real ability bar inside the room. */
@@ -13,8 +24,7 @@
     margin: auto;
     padding: 0;
     border: 0;
-    background: url("assets/inventory-carved-stone.png") right top / 200% 200% no-repeat, #172324;
-    background-clip: padding-box;
+    background: transparent;
     overflow: clip;
     font: calc(24 * var(--art-unit))/1.15 Georgia, serif;
   }
@@ -37,6 +47,24 @@
     background: none;
   }
 
+  /* Terminate the stone inside the opaque band of the nine-slice frame.
+     Keep the complete frame and all pointer targets outside the mask. */
+  #inventory .inventory-content::before {
+    --edge: calc(20 * var(--art-unit));
+    --cut: calc(34 * var(--art-unit));
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: url("assets/inventory-carved-stone.png") right top / 200% 200% no-repeat, #172324;
+    clip-path: polygon(
+      var(--cut) var(--edge), calc(100% - var(--cut)) var(--edge),
+      calc(100% - var(--edge)) var(--cut), calc(100% - var(--edge)) calc(100% - var(--cut)),
+      calc(100% - var(--cut)) calc(100% - var(--edge)), var(--cut) calc(100% - var(--edge)),
+      var(--edge) calc(100% - var(--cut)), var(--edge) var(--cut)
+    );
+  }
+
   #inventory :is(.inventory-character, .character-equipment, .equipment-layout,
     .inventory-storage, .inventory-trade, .inventory-bag) { display: contents; }
 
@@ -55,14 +83,13 @@
   #inventory :is(#equipment-title, #bag-title) {
     display: grid;
     align-items: center;
-    padding: 0 calc(38 * var(--art-unit));
+    padding: 0 calc(30 * var(--art-unit));
     max-width: none;
-    color: var(--ivory);
-    font: 600 calc(36 * var(--art-unit))/1 Georgia, serif;
-    text-shadow: 0 2px 3px #090c0c;
+    font: 600 calc(30 * var(--art-unit))/1 "Lora", Georgia, serif;
+    white-space: nowrap;
   }
-  #equipment-title { --x: 48; --y: 42; --w: 363; --h: 53; }
-  #bag-title { --x: 521; --y: 184; --w: 294; --h: 58; }
+  #equipment-title { --x: 111.5; --y: 42; --w: 319; --h: 61; }
+  #bag-title { --x: 533; --y: 182.5; --w: 319; --h: 61; }
 
   #inventory .equipment-slot {
     --x: 52; --w: 118; --h: 102;
@@ -104,6 +131,7 @@
   }
   #inventory .progression {
     align-items: center;
+    justify-content: center;
     gap: calc(30 * var(--art-unit));
     padding: 0;
     border-bottom: 1px solid #95774888;
@@ -111,6 +139,10 @@
     font: inherit;
   }
   #inventory .progression div { gap: calc(10 * var(--art-unit)); }
+  #inventory:lang(ru) .progression {
+    gap: calc(16 * var(--art-unit));
+    font-size: calc(23 * var(--art-unit));
+  }
   #inventory .stat-list {
     display: grid;
     grid-template-rows: repeat(11, minmax(0, 1fr));
@@ -121,20 +153,23 @@
     border-radius: 0;
     background: none;
     box-shadow: none;
-    font-size: calc(28 * var(--art-unit));
+    font-size: calc(24 * var(--art-unit));
     line-height: 1;
   }
+  #inventory:lang(ru) .stat-list { font-size: calc(23 * var(--art-unit)); }
   #inventory .stat-list > div {
     align-items: center;
-    padding: 0 calc(9 * var(--art-unit));
-    border-bottom: 1px solid #96886b44;
+    gap: calc(5 * var(--art-unit));
+    padding: 0 calc(17 * var(--art-unit));
+    border-bottom: 0;
+    box-shadow: inset 0 -1px #96886b44;
   }
   #inventory .stat-list dt { white-space: nowrap; }
   #inventory .stat-list dd { font-weight: 600; }
   #inventory .stat-list abbr { display: none; }
   #inventory .stat-list .resistance-long { display: inline; }
   #inventory .stat-list :is(.fire, .ice, .poison, .lightning) {
-    border: 1px solid #97754577;
+    box-shadow: inset 0 0 0 1px #97754577;
     clip-path: polygon(2% 0, 98% 0, 100% 50%, 98% 100%, 2% 100%, 0 50%);
   }
   #inventory .character-spells {
@@ -151,10 +186,11 @@
     background: none;
     color: var(--ivory);
     font: inherit;
+    font-size: calc(22 * var(--art-unit));
   }
   #inventory #no-spells { color: var(--ivory); }
   #inventory #inventory-spells { gap: calc(4 * var(--art-unit)); }
-  #inventory .inventory-spell-icon { width: calc(28 * var(--art-unit)); height: calc(28 * var(--art-unit)); }
+  #inventory .inventory-spell-icon { width: calc(26 * var(--art-unit)); height: calc(26 * var(--art-unit)); }
 
   #inventory .wealth {
     --x: 531; --y: 54; --w: 280; --h: 110;
@@ -164,16 +200,61 @@
     font: calc(29 * var(--art-unit))/1.1 Georgia, serif;
   }
   #inventory .wealth strong { font: 600 calc(40 * var(--art-unit))/1 Georgia, serif; }
-  #inventory .sell-area {
+  /* Keep the full 421 × 113 drop zone, including the beveled corners. */
+  #inventory #sell-dropzone {
     --x: 821; --y: 53; --w: 421; --h: 113;
+    --rim: var(--inventory-plaque);
+    --light: transparent;
+    isolation: isolate;
     min-block-size: 0;
     gap: calc(7 * var(--art-unit));
-    padding: calc(8 * var(--art-unit));
-    border-width: calc(12 * var(--art-unit));
-    color: var(--ivory);
-    font: calc(27 * var(--art-unit))/1 Georgia, serif;
+    padding: 0 calc(24 * var(--art-unit)) 0 calc(105 * var(--art-unit));
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    color: var(--muted);
+    font: 500 calc(27 * var(--art-unit))/1 "Lora", Georgia, serif;
+    text-shadow: 0 1px 2px #060403;
+    white-space: nowrap;
   }
-  #inventory .sell-area strong { font: 600 calc(34 * var(--art-unit))/1 Georgia, serif; }
+  #inventory #sell-dropzone strong {
+    color: var(--gold);
+    font: 600 calc(32 * var(--art-unit))/1 "Lora", Georgia, serif;
+  }
+  #sell-dropzone::before, #sell-dropzone::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    z-index: -1;
+  }
+  #sell-dropzone::before {
+    inset: 0;
+    border: calc(35 * var(--art-unit)) solid transparent;
+    border-image: var(--rim) 45 fill stretch;
+    filter: drop-shadow(0 1px 2px #060502aa);
+  }
+  #sell-dropzone::after {
+    --cut: calc(25 * var(--art-unit));
+    inset: calc(9 * var(--art-unit));
+    clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut),
+      100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%,
+      0 calc(100% - var(--cut)), 0 var(--cut));
+    background:
+      url("assets/inventory-coin-pouch.svg") left calc(17 * var(--art-unit)) center / calc(80 * var(--art-unit)) auto no-repeat,
+      radial-gradient(ellipse at 48% 90%, var(--light), transparent 80%),
+      linear-gradient(#040709aa, #0c101063),
+      url("assets/inventory-carved-stone.png") 90% 18% / 230% auto no-repeat, #0f1110;
+    box-shadow: inset 0 calc(5 * var(--art-unit)) calc(15 * var(--art-unit)) #030302e6;
+  }
+  #inventory #sell-dropzone.inventory-drop-target {
+    --rim: url("assets/ranking/score-selected.png");
+    --light: #d4832099;
+    color: #fff2c8;
+  }
+  #sell-dropzone.inventory-drop-target::before {
+    filter: drop-shadow(0 0 calc(6 * var(--art-unit)) #ffb436a6);
+  }
 
   #inventory #bag-slots {
     --x: 533; --y: 254; --w: 711; --h: 596.5;
@@ -203,9 +284,202 @@
   }
 }
 
+/* Split control on the same line as the bag plaque. Keep the 608:116 bevel. */
+#bag-sort {
+  --sort-unit: var(--art-unit, .42px);
+  position: absolute;
+  z-index: 3;
+  left: calc(925 * var(--sort-unit));
+  top: calc(182.5 * var(--sort-unit));
+  width: calc(319 * var(--sort-unit));
+  height: calc(61 * var(--sort-unit));
+  display: grid;
+  grid-template-columns: 25% 75%;
+  background: var(--inventory-plaque) center / 100% 100% no-repeat;
+  font: 600 calc(30 * var(--sort-unit))/1 "Lora", Georgia, serif;
+  color: var(--ivory);
+}
+#bag-sort:lang(zh-CN) {
+  font-family: "Ranking Noto Serif SC", "Ranking Tooltip Noto Serif SC", "Creation Noto Serif SC",
+    "Instructions Noto Serif SC", "Catalog Noto Serif SC", "Menu Noto Serif SC", serif;
+}
+#bag-sort button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-shadow: 0 1px 2px #100c07;
+  white-space: nowrap;
+}
+#bag-sort button:disabled { opacity: .48; cursor: inherit; }
+#bag-sort button:enabled:hover,
+#bag-sort button[aria-expanded="true"],
+#bag-sort button[aria-pressed="true"] { color: #ffda88; text-shadow: 0 1px 1px #000, 0 0 5px #d8853777; }
+#bag-sort #bag-sort-toggle { padding-left: 14%; color: var(--gold); }
+#bag-sort #bag-sort-toggle:hover { color: #fff0c7; }
+#bag-sort-toggle svg { width: 1.13em; height: 1.13em; pointer-events: none; filter: drop-shadow(0 1px 1px #070403); }
+#bag-sort-toggle::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  height: 68%;
+  width: max(1px, calc(2 * var(--sort-unit)));
+  background: linear-gradient(transparent, #b89155 30% 70%, transparent);
+}
+#bag-sort #bag-sort-apply { padding-right: 8%; gap: .32em; }
+#bag-sort-apply:lang(ru) { font-size: .9em; }
+#bag-sort-apply:is([data-direction="up"], [data-direction="down"])::after {
+  content: "";
+  width: .62em;
+  height: .74em;
+  background: var(--gold);
+  clip-path: polygon(50% 0, 100% 54%, 65% 54%, 65% 100%, 35% 100%, 35% 54%, 0 54%);
+}
+#bag-sort-apply[data-direction="down"]::after { transform: rotate(180deg); }
+#bag-sort-options {
+  position: absolute;
+  top: 106%;
+  left: 0;
+  width: 100%;
+  display: grid;
+  padding: calc(4 * var(--sort-unit));
+  background: #0c1517 url("assets/inventory-carved-stone.png") right top / 200% 200% no-repeat;
+  border: max(4px, calc(10 * var(--sort-unit))) solid var(--stone-edge);
+  border-image: url("assets/inventory-frame.png") 96 103 stretch;
+  box-shadow: 0 4px 9px #000c;
+}
+#bag-sort-options button { height: calc(55 * var(--sort-unit)); }
+#bag-sort-options button + button { border-top: 1px solid #96714177; }
+#bag-sort-options button[aria-pressed="true"] { background: radial-gradient(ellipse, #da9f4729, transparent 77%); }
+#bag-sort-options button[aria-pressed="true"]::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  width: .32em;
+  height: .32em;
+  transform: rotate(45deg);
+  background: #ffe2a0;
+  box-shadow: 0 0 4px #fc9c22;
+}
+@container (max-width: 700px) {
+  .inventory-bag { position: relative; }
+  #bag-sort {
+    --sort-unit: min(.32px, .049cqw);
+    inset: 0 0 auto auto;
+    font-size: max(8px, calc(30 * var(--sort-unit)));
+  }
+}
+
 /* Goblin's seventh slot is a normal accessory between the boots and ring. */
 @media (min-width: 701px) {
   #inventory .equipment-slot[data-equipment="accessory"] { --x: 212; --y: 316; --equipment-placeholder-row: 60%; }
   #inventory[data-extra-accessory="true"] .equipment-preview { --y: 108; --h: 200; }
 }
 #inventory .equipment-slot[hidden] { display: none; }
+
+/* Same shackle and plate as locked titles, with a solid gold face over item art. */
+:where(#inventory .bag-slot, #inventory .equipment-slot) { position: relative; }
+#inventory :is(.equipment-slot, .bag-slot)[data-protected]::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 9%;
+  right: 8%;
+  width: 24%;
+  height: 27%;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #100900);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 20 24'%3E%3Cdefs%3E%3ClinearGradient id='gold' x2='0' y2='1'%3E%3Cstop stop-color='%23fff3b1'/%3E%3Cstop offset='.46' stop-color='%23ffca57'/%3E%3Cstop offset='1' stop-color='%23b86c1a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg stroke='%23231409' stroke-width='2'%3E%3Cpath d='M7 11V8a5 5 0 0 1 10 0v3' fill='none' stroke-width='6'/%3E%3Cpath d='M7 11V8a5 5 0 0 1 10 0v3' fill='none' stroke='%23ffe38a' stroke-width='3'/%3E%3Crect x='4' y='10' width='16' height='13' rx='2' fill='url(%23gold)'/%3E%3Cpath d='M12 15v4' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+#item-tooltip:lang(ru) { width: min(280px, calc(100vw - 16px)); }
+#inventory:lang(zh-CN), #inventory:lang(zh-CN) :is(#equipment-title, #bag-title, .progression, .wealth, #sell-dropzone, strong),
+#item-tooltip:lang(zh-CN), #item-tooltip:lang(zh-CN) :is(#item-tooltip-name, #item-tooltip-meta, #reforge-confirm),
+.equipped-tooltip:lang(zh-CN), .equipped-tooltip:lang(zh-CN) :is(.item-tooltip-name, .item-tooltip-meta),
+#open-inventory:lang(zh-CN), #game-feedback:lang(zh-CN) {
+  font-family: "Ranking Noto Serif SC", "Ranking Tooltip Noto Serif SC", "Creation Noto Serif SC",
+    "Instructions Noto Serif SC", "Catalog Noto Serif SC", "Menu Noto Serif SC", serif;
+}
+
+/* Only inventory cards share this compact layout. The equipment
+   reference never catches pointers or offers the blacksmith's actions. */
+#item-tooltip[data-comparing], .equipped-tooltip {
+  width: min(272px, (100vw - 24px) / 2);
+  max-height: none;
+  transform-origin: top left;
+  padding: 9px 13px 12px;
+  font-variant-numeric: tabular-nums;
+}
+.equipped-tooltip { pointer-events: none; }
+.comparison-summary {
+  border-top: 1px solid #95774880;
+  margin-top: 8px;
+  padding-top: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.comparison-summary strong { display: block; margin-bottom: 3px; color: #f1cf95; }
+.comparison-difference { display: flex; justify-content: space-between; gap: 8px; text-align: left; }
+.comparison-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 6px;
+  margin: 0 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #95774880;
+  color: #f1cf95;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.equipped-tooltip .comparison-heading { color: #cae0df; }
+#item-tooltip[data-comparing] #item-tooltip-art, .equipped-tooltip .item-tooltip-art {
+  height: 76px;
+  margin: 3px 0 5px;
+}
+:is(#item-tooltip[data-comparing], .equipped-tooltip) .item-tooltip-icon { height: 74px; }
+#item-tooltip[data-comparing] #item-tooltip-status-list, .equipped-tooltip .item-tooltip-status-list {
+  margin-top: 10px;
+  padding-top: 6px;
+}
+#item-comparison-losses { border-top: 1px solid #ab836b55; margin-top: 4px; padding-top: 4px; }
+#item-tooltip[data-comparing] .item-tooltip-stat-row {
+  grid-template-columns: 23px minmax(0,1fr) auto;
+  column-gap: 6px;
+}
+#item-tooltip[data-comparing] .item-tooltip-stat-row.reforgable {
+  grid-template-columns: 23px minmax(0,1fr) auto 28px;
+}
+#item-tooltip[data-comparing] .reforge-die { grid-area: 1 / 4; }
+.comparison-change { grid-area: 1 / 3; }
+.comparison-delta { font-weight: 700; white-space: nowrap; color: #afa998; }
+.comparison-delta .gain, .comparison-skill.newSkill { color: #95e498; }
+.comparison-delta .loss, .comparison-skill.lostSkill { color: #ff9383; }
+.comparison-removed { color: #d8cbc0; }
+.comparison-skill { margin: 3px 0 0; font-size: 13px; line-height: 1.3; color: #b2cecd; }
+.comparison-skill.repeatSkill { color: #efc679; }
+:is(#item-tooltip, .equipped-tooltip)[data-compact] {
+  font-size: 13px;
+  padding-block: 5px;
+}
+#item-tooltip[data-compact] #item-tooltip-art, .equipped-tooltip[data-compact] .item-tooltip-art {
+  height: 42px;
+  margin: 2px 0;
+}
+:is(#item-tooltip, .equipped-tooltip)[data-compact] .item-tooltip-icon { height: 42px; }
+:is(#item-tooltip, .equipped-tooltip)[data-compact] .item-tooltip-stat-row { min-height: 23px; padding-block: 0; }
+#item-tooltip[data-compact] #item-tooltip-name, .equipped-tooltip[data-compact] .item-tooltip-name { font-size: 16px; }
+@media (max-height: 620px) {
+  #item-tooltip[data-comparing], .equipped-tooltip { padding-block: 5px 7px; }
+  #item-tooltip[data-comparing] #item-tooltip-art, .equipped-tooltip .item-tooltip-art { height: 50px; }
+  :is(#item-tooltip[data-comparing], .equipped-tooltip) .item-tooltip-icon { height: 50px; }
+  :is(#item-tooltip[data-comparing], .equipped-tooltip) .item-tooltip-stat-row { padding-block: 1px; min-height: 25px; }
+}

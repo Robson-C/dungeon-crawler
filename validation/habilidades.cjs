@@ -22,7 +22,7 @@ async function main(){
 
  // All dropdown choices are selectable through real handlers.
  fresh();for(let slot=0;slot<5;slot++)for(const choice of choices.children){
-  equipAbility(choice.dataset.ability);bar.children[slot].dispatch("click");assert.equal(elements.get("ability-picker").hidden,false);
+  equipAbility(choice.dataset.ability);bar.children[slot].dispatch("pointerdown",{button:2});assert.equal(elements.get("ability-picker").hidden,false);
   choice.dispatch("click");assert.equal(run(`abilities.inspect().slots[${slot}]`),choice.dataset.ability);
   assert.equal(elements.get("ability-picker").hidden,true);
  }
@@ -159,7 +159,7 @@ async function main(){
  assert.equal(run("playerOrder"),null,"Invalid aiming click is consumed instead of moving");key();assert(run("abilities.isAiming()"));
  pointer({x:200,y:160},2);assert(!run("abilities.isAiming()"));assert.equal(run("player.energy"),100);
  fresh();equip("fire");key();window.dispatch("keydown",{code:"Escape"});assert(!run("abilities.isAiming()"));
- bar.children[0].dispatch("click");window.dispatch("keydown",{code:"Escape"});assert.equal(elements.get("ability-picker").hidden,true);
+ bar.children[0].dispatch("pointerdown",{button:2});window.dispatch("keydown",{code:"Escape"});assert.equal(elements.get("ability-picker").hidden,true);
  fresh();run("player.energy=0");window.dispatch("keydown",{code:"KeyR"});assert.equal(run("player.energy"),0,"R cannot refill energy");
  // Natural expiration shatters once even without an incoming hit.
  fresh();enemies([{x:180,y:160}]);selectCast("ice");run("gameTime=3000;abilities.tick(.05)");assert(!run("abilities.frozen(floor.enemies[0])"));assert.equal(hp(0),90);

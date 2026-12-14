@@ -4055,3 +4055,261 @@ Candidata completa pronta:16testes pertinentes passaram, 279scripts comsintaxe a
 ## Fechamento P-PUBLICACAO-20261211 — PUBLICADO
 
 Commitfuncional 4e0c1c4d216e4d0134b4b10e8ed85a8529390f35 enviado origin/master poravanço normal b91ced1→4e0c1c4 eSHAconferido via gitls-remote.16testes/279scripts aprovados; candidato completo, semexclusões/forcepush/limpeza. 964arquivos doconjunto inicial, incluindo material histórico inativo e skillportátil. Gitindex usa normalização padrão core.autocrlftrue semmodificar arquivos dahost; diffcheck dasfontes ativas aprovado. Fontes/bases dasFrentes2/3 intactas; nenhuma sincronização reversa. Recibo/SHA/retomada atualizados nestecommit documental posterior. Nenhuma mudança funcional apóstestes. CSSnativo/playtest/Pages não conferidos; limitações não equivalem a falha funcional conhecida pendente. Reservaencerrada; usuáriopode Fetch/Pullmaster emcasa. Próximaetapa: criação de personagem emseteidiomas, semimplementar automaticamente.
+
+
+## P-ATUALIZACAO-GIT-20261211 — início/recebimento emcasa
+
+Autorização: usuário confirmou atualizar somente estaPrincipal e trazer/conferir a skill do projeto. Fetch e avanço direto de2fd9537 para14391601ef4660b36f1690a2feef7977e83def13, quatrocommits publicados, sem conflito/alteração local prévia. Branch codex/corrige-recarga-corte-duplo-e-inventario preservada. Cópia portátil em.agents/skills/chaos-crawl-desenvolvimento/SKILL.md presente e consultada; instalação global nestePC ausente, sem instalar automaticamente. Referência destehost:C:/Users/Robson/Documents/ChatGPT/Hack Slash. Status/documentos importados doPCdo serviço abaixo descrevem aquela origem, não mudança de caminhos/branches destePC. Frente2decasa permanece2fd9537, apenas consultada; sem atualização, publicação ou alteração de base comum. Testes dirigidos/integidade em andamento; sem modificação funcional nem nova geração.
+
+Skill consultada em sua cópia portátil; validação proporcional aos módulos recebidos, sem instalar dependências e sem regravar fixtures/evidências históricas. Relatório e logs novos noGitprivado codex-evidence/atualizacao-git-20261211. Fontes anteriores preservadas nohistóricoGit, sembackupduplicado/stash.
+
+
+## P-ATUALIZACAO-GIT-20261211 — concluída emcasa
+
+Principal de casa atualizada por avanço direto de2fd9537 para14391601ef4660b36f1690a2feef7977e83def13 (quatrocommits), sem conflito e mantendo a branch codex/corrige-recarga-corte-duplo-e-inventario. Código/artes/skill recebidos exatamente do origin/master, sem implementação adicional. Skill portátil .agents/skills/chaos-crawl-desenvolvimento/SKILL.md presente, lida e texto idêntico ao publicado; instalação global destePC ausente, nenhuma instalação feita. Passaram menu-idiomas, character-loading, ranking, ranking-idiomas e catalogo-idiomas;279scripts com sintaxe válida,284imports e936recursos do pacote presentes. Evidências novas noGitprivado codex-evidence/atualizacao-git-20261211; catálogo redirecionado para saída separada, sem regravar históricos. Testes com Node/DOM/Canvas e APIs simuladas, sem playtest nativo ou benchmark. FontFaceSet indisponível no harness acionou o fallback de texto já documentado; isso não é certificação visual das fontes.
+
+Origem do pedido: usuário pediu puxar as atualizações doGit e conferir a skill; confirmou oescopo emseguida. Principalanterior limpa, alvo eancestralidade conferidos; fetch/merge--ff-only semtrocar branch. Não foram alteradas outrasworktrees, base comum, perfil/banco/cache do jogador ou configuração global. Frente2decasa continua2fd9537b7205015abacf3ef3f5671ef4d34bf413. FrentesdoPCdo serviço são apenas registros históricos; não foram recriadas. Apenas STATUS/REVISAO locais atualizados além do conjunto publicado recebido. Reversão futura exigiria conciliar dependências emnovoescopo; nenhum reset/limpeza/stash oubackupduplicado aplicado. Registros anteriores permanecem noGit.
+
+
+## P-SINCRONIZACAO-FRENTE2-20261211 — início confirmado11/12/2026
+
+Usuário confirmou sincronizar estaFrente2 com aPrincipal1439160, incluindo código/artes/documentação/skill portátil. Auditoria integral das8.551entradas daFrente2 coincide com a base comum de06/12; nenhum trabalho novo exclusivo ou exclusão. Preservar a branch própria e os históricos deSTATUS/REVISAO; comparar hashes, testar na própriaFrente2 e renovar a base efetiva. Sem publicação, nova funcionalidade, geração, instalação global, reescrita/reset ou backup de código duplicado.
+
+
+## P-SINCRONIZACAO-FRENTE2-20261211 — concluída11/12/2026
+
+As duas cópias de casa estão no commit14391601ef4660b36f1690a2feef7977e83def13, com o mesmo código, artes, documentação compartilhada e skill portátil. Auditoria de8.551arquivos daFrente2 contra a base de06/12 não encontrou mudança exclusiva; atualizados1416arquivos e avançada somente a branch própria dela. STATUS/REVISAO de cadachat conservaram seus históricos. Cinco testes dirigidos executados nestaFrente2 e aprovados:menu-idiomas, character-loading, ranking, ranking-idiomas e catalogo-idiomas. Sem refazer implementação ou executar indiscriminadamente todas as animações. A cópiaPrincipal já tinha passado esses cinco testes e279checagens de sintaxe na atualização anterior; não contar como novas execuções nesta sincronização. DOM/Canvas eAPIs simuladas; sem playtest nativo ou benchmark, FontFaceSet usa fallback jádocumentado.
+
+Autorização e auditoria registradas; cópia/index/branch atualizados sem reset, troca de branch ou stash. Evidências de validação novas, com saída doCatálogo redirecionada paraGitprivado; fixtures/relatórios históricos e dados do jogador não alterados. Relatório:docs/integracoes/sincronizacao-frente2-20261211/README.md. Sem publicação ou instalação global. Base comum guarda hashes próprios de cada cópia, incluindo mudanças locais documentais; apenas STATUS/REVISAO diferem. As ressalvas de validação e sincronização/publicação de etapas anteriores são históricas.
+
+
+## P-CRIACAO-IDIOMAS-20261212 — inicio confirmado
+
+Escopo confirmado em12/12: traduzir/revisar a selecao do heroi nos sete idiomas, incluindo nomes/descricoes/efeitos/rotulos/dicas/carregamento; texto separado das imagens, cabecalho entalhado e placas sem letras segundo referencias atuais, legibilidade paraPC. Preservar cenario/altar/sprites, IDs, calculos, desbloqueios e selecoes. Usuario reforcou nomes/efeitos como texto editavel, sem redesenhar card. Reserva: componentes da criacao emindex/game/title-view/CSS, novos dicionarios/apresentacao e derivados apenas da tela; testes dirigidos e documentacao. Fora: novas origens/sprites/balanceamento/regras, Frente2 e publicacao. Base1439160mais registros locais; fontes anteriores noGit, hashes privados.
+Skill do projeto consultada; historicos/fixtures preservados, saidas novas separadas.
+
+
+## P-CRIACAO-IDIOMAS-20261212 — CONCLUÍDA NA PRINCIPAL / VISUAL NATIVO PENDENTE
+
+Escopo confirmado em12/12 aplicado: seleção do herói/carregamento nos sete idiomas, textos editáveis separados da arte, nomes/efeitos dos títulos ligados aos mesmos IDs e bônus reais, lettering A, ações com placa sem letras e encaixe paraPC. Preservados regras, 30títulos, 20origens, escolhas, desbloqueios, cenário fora de duas regiões e todos os sprites. Novos helpers de tradução/apresentação, CSS isolado, fundo lossless e subconjunto chinês local com licença. [Contrato/evidências](docs/criacao/idiomas-20261212/README.md).
+
+Passaram criação-idiomas, criação-layout (1.449 medidas/7composições/3larguras), criação-assets (28cabeçalhos/glifos/1.315.574pixels protegidos), menu-idiomas, character-loading, titulos e integração de idioma externo com saída nova. Oito fontes protegidas porhash; dez scripts/sintaxe,298imports,278IDs e941entradas do pacote conferidos. Canvas/DOM não substituem CSS real: navegador interno bloqueou file:, sem contorno; visual nativo, aceite e revisão linguística pendentes. Nenhum playtest ou benchmark.
+
+Reserva encerrada. Somente estaPrincipal, base1439160mais registros locais. Sem sync/commit/push ou mudança debranch; Frente2 e base comum privada intactas, portanto cópias divergem por esta entrega. Fontes antigas e evidências históricas preservadas noGit; sem limpeza/reset/stash/instalação global. Próximo: avaliação da aplicação local pelo usuário, sem nova tarefa automaticamente atribuída.
+
+Arquivos: index.html, trecho de apresentação de updateCharacter emgame.js, title-view.js, screen-headers.js, creation-{locales,translation,i18n}.js, creation.css, assets/creation-localized, ferramenta de preparo, três testes novos e documentação dona. Nenhuma fórmula foi reimplementada; preview usa cálculo de produção. Fontes incorporadas evitam rede no jogo. Pacote auditado com ferramenta existente emmemória e saída nova, sem regravar manifesto histórico. Hashes prévios em.git/codex-evidence/criacao-idiomas-20261212/before.json; fonte/mestra/derivado/licença versionáveis. Reversão seletiva deve conciliar imports/helpers/CSS/arte conjuntamente, preservando trabalho preexistente.
+
+
+## P-CRIACAO-ALINHAMENTO-20261212 — EM ANDAMENTO
+
+Usuário confirmou corrigir somente o alinhamento vertical dos onze nomes/valores nas faixas pintadas, preservando arte, fontes, números e restante da tela. Reserva: creation.css no quadro de atributos; validação dirigida em sete idiomas/três larguras e documentação. Sem integração, regras, imagens novas, publicação ou mudança emFrente2. Skill do projeto consultada; base1439160mais entrega local deidiomas.
+
+
+
+## P-CRIACAO-ALINHAMENTO-20261212 — CONCLUÍDA LOCALMENTE / ACEITE VISUAL PENDENTE
+
+Escopo confirmado aplicado somente no quadro de atributos decreation.css: alturas/intervalos relativos às faixas reais da arte, centralizando os onze nomes/valores, sem mudar fonte, imagem, valores ou outras regiões. [Contrato/evidências](docs/criacao/alinhamento-20261212/README.md). Captura do usuário revelou desvio que as medidas antigas de largura não verificavam; acrescentada comparação dos centros com a arte.
+
+Passaram231verificações (11linhas/7idiomas/3larguras) e1.449medidas do layout; composiçõesPT/RU/ZH inspecionadas. Arte/style.css/game.js/index.html intactos porhash. Teste de composição acompanha a geometria e grava novas saídas, preservando evidências anteriores. CSS nativo/aceite pendentes pelo bloqueio local já documentado. Reserva encerrada; sem sync/commit/publicação, Frente2 e base comum intactas. Próximo: conferir a aplicação real.
+
+Autorização: usuário respondeu “pode” ao escopo de centralização das onze faixas. Arquivos desta correção: creation.css, validation/criacao-alinhamento.cjs, compositor de estatísticas/saída devalidation/criacao-layout.cjs e documentação. Nenhuma edição/importação daFrente2 ou da sua entrega de painel. Fonte anterior preservada no histórico/registros da tarefa; arte não foi gerada nem redesenhada. Reversão deve restaurar só este bloco CSS/compositor, preservando a tradução local.
+
+
+## P-CRIACAO-NITIDEZ-DOURADO-20261212 — EM ANDAMENTO
+
+Usuário confirmou corrigir a nitidez do cabeçalho traduzível e aplicar borda dourada permanente noEntrar, mantendo texto editável/miolo de pedra. Reserva: criação emcreation.css, tratamento opcional delettering aplicado só aocharacter-title emscreen-headers.js/carved-lettering.js, testes/composições e documentação. Preservar outras telas/cabeçalhos, alinhamento deatributos, regras, menu e Frente2; sem integração/publicação. Skill consultada. Base1439160mais entregas locais anteriores; Frente2 emhabilidades/andar, somente consultada.
+
+
+
+## P-CRIACAO-NITIDEZ-DOURADO-20261212 — CONCLUÍDA LOCALMENTE / ACEITE VISUAL PENDENTE
+
+Escopo confirmado aplicado: cabeçalho da criação com amostragem normal e relevo/textura/sombra mais leves, mantendo fonte/placa/texto editável; Entrar recebe somente a borda dourada da arte do Jogar, preservando o centro de pedra. Apenas criação em creation.css e parâmetros opcionais em screen-headers.js/carved-lettering.js; defaults das outras telas mantidos. [Contrato e evidências](docs/criacao/nitidez-dourado-20261212/README.md).
+
+Passaram apresentação em sete idiomas/três larguras, 1.449 medidas, glifos/28 cabeçalhos e seleção/estado por entrada real simulada. Outros 21 cabeçalhos idênticos por hash, dez arquivos protegidos e 33 centros de atributos preservados. PT/EN e composição geral PT inspecionadas em Canvas; visual CSS nativo/aceite pendentes pelo bloqueio local conhecido. Compositor usa parâmetros atuais, borda sem preenchimento e baseline de medição correta; relatórios antigos preservados.
+
+Reserva encerrada. Somente Principal, base1439160mais entregas locais anteriores. Sem sync/commit/publicação, imagens novas, regra ou edição/importação da Frente2, que está em habilidades/Andar. Próximo: avaliação visual na aplicação.
+
+Autorização: “pode” ao escopo de nitidez do cabeçalho e contorno dourado no Entrar. Fonte anterior referenciada por hashes privados; 21 renders anteriores capturados antes da edição para comparação. Nenhum asset de origem modificado. O teste novo verifica estado compacto/cache, margem do texto e conservação do centro da pedra; testes existentes de idiomas/assets foram executados com saídas novas em memória. Reversão deve preservar os trabalhos anteriores de criação e as outras telas.
+
+
+## P-CRIACAO-ORNAMENTO-RESOLUCAO-20261212 — EM ANDAMENTO
+
+Usuário confirmou remover o ornamento abaixo de Criar personagem e adequar a resolução do texto ao tamanho/densidade exibidos. Reserva: derivado localizado da arte do cabeçalho, referência no index.html, renderização responsiva apenas de character-title em screen-headers.js, testes e documentação. Preservar fonte/posição/texto editável, atributos, Entrar dourado, demais cabeçalhos e Frente2. Skills de projeto/imagens consultadas. Base1439160mais entregas locais anteriores; sem integração/publicação.
+
+
+
+## P-CRIACAO-ORNAMENTO-RESOLUCAO-20261212 — CONCLUÍDA LOCALMENTE / ACEITE VISUAL PENDENTE
+
+Escopo confirmado aplicado: ornamento inferior removido por edição integrada e composição localizada de 392×35 no fundo-v2; 1.559.012 pixels externos idênticos. Texto de character-title renderiza conforme tamanho medido/DPR, atualizando ao abrir/redimensionar/mudar densidade e reutilizando raster sem mudança. Fonte/posição/texto editável preservados. [Contrato/evidências](docs/criacao/ornamento-resolucao-20261212/README.md).
+
+Passaram 63 casos de resolução (7 idiomas/3 larguras/3 densidades), ocultar/reabrir/resize/DPR/cache/encerramento; 21 outros cabeçalhos exatos por hash. Layout 1.449 medidas e seleção/estado em sete idiomas aprovados. Oito arquivos protegidos, CSS/dourado/atributos intactos; HTML mudou só a imagem. Composições PT/EN/arte inspecionadas. Eventos/tamanho injetados: nitidez/resize/DPR CSS nativos e aceite continuam pendentes pelo bloqueio da página local.
+
+Reserva encerrada. Apenas Principal, base1439160mais entregas locais. Sem sync/commit/publicação, integração ou edição da Frente2. Mestras/fontes/recibos anteriores preservados; próximo: avaliação da aplicação real.
+
+Autorização: “pode” ao escopo de remover detalhe incorporado e adequar resolução do título. Skills projeto/imagens consultadas. Arquivos: derivado/mestra/recibo de arte, tools/prepare-creation-header.cjs, referência no index.html, screen-headers.js, teste de resolução e compositor/documentação. Nenhuma mudança de fonte, lettering padrão, CSS ou regras. Hashes privados anteriores em.git/codex-evidence/criacao-ornamento-resolucao-20261212. Reversão deve preservar trabalhos locais anteriores e conciliar observadores/referência do asset; sem reset/limpeza/instalação global.
+
+## P-CRIACAO-ENCAIXE-20261212 - EM ANDAMENTO
+
+Principal, base 1439160 e trabalho local. Autorizado por "pode". Corrigir apenas a placa de Entrar e o alinhamento do texto de Criar personagem. Capturas do jogador rejeitam o contorno duplo e a altura anterior. Conferir pontas e folgas nos idiomas, sem tocar na Frente 2 ou publicar.
+
+## P-CRIACAO-ENCAIXE-20261212 — APLICADO NA PRINCIPAL / ACEITE VISUAL PENDENTE
+
+[Relatório e comparação](docs/criacao/encaixe-20261212/README.md). A captura rejeitou a sobreposição anterior. Entrar usa a placa completa de Jogar e o texto do cabeçalho foi centralizado na pedra. Passaram os testes de controles, resolução e layout. Verificação em Canvas, página local bloqueada no navegador interno. Reserva encerrada, sem integração, sincronização ou publicação.
+
+Skill chaos-crawl-desenvolvimento consultada. Arquivos alterados nesta etapa entre os acompanhados por hash em .git/codex-evidence/criacao-encaixe-20261212/before.json — creation.css, screen-headers.js, validation/criacao-layout.cjs, validation/criacao-resolucao.cjs, validation/criacao-nitidez-dourado.cjs. Preservados index, game, renderer de letras, cenário e placas originais. Para reverter, desfazer apenas o tratamento de dimensões e densidade do Canvas da criação e as regras de título e Entrar desta etapa, mantendo a localização anterior. Próxima conferência no jogo real.
+
+## P-CRIACAO-GRADE-7X5-20261212 — EM ANDAMENTO
+
+Principal, base 1439160 e alterações locais. Usuário confirmou “pode” para aplicar a prévia com painel em duas colunas, seletores largos e grade de 33 posições, cinco centralizadas na última fila, três Livre. Escopo de apresentação, traduções e testes. Sem alteração da Frente 2 ou publicação.
+
+## P-CRIACAO-GRADE-7X5-20261212 — APLICADA NA PRINCIPAL / ACEITE VISUAL PENDENTE
+
+[Contrato e evidências](docs/criacao/grade-7x5-20261212/README.md). Sete atributos ao lado de quatro resistências, seletores largos e 33 posições com cinco centralizadas na última linha. Três reservas “Livre” sem efeito ou seleção. Testes locais em sete idiomas e quatro larguras passaram. Comparação em Canvas, navegador interno bloqueado para página local. Reserva encerrada, sem edição da Frente 2, integração ou publicação.
+
+Autorização “pode” para a prévia e as três vagas. Base 1439160 com alterações locais. Skill chaos-crawl-desenvolvimento. Hashes em .git/codex-evidence/criacao-grade-7x5-20261212/before.json. Mudanças em index.html, creation.css, titles.css, creation-i18n.js, creation-locales.js, title-view.js, validações criacao-alinhamento, criacao-layout, criacao-idiomas e titulos-visuais. Conferidos por hash game.js, titles.js, character-rules.js, screen-headers.js e fundo-v2 sem alteração. Para reverter, restaurar apenas a disposição anterior e remover as reservas e os novos rótulos, preservando os demais ajustes locais e os 30 títulos reais. Próximo passo de revisão visual no jogo.
+
+## P-INVENTARIO-IDIOMAS-20261212 — EM ANDAMENTO
+
+Principal 1439160 com seleção local preservada. Usuário confirmou a primeira etapa com “pode”. Moldura, textos do inventário e de itens, venda e reforja nos sete idiomas. Reserva em index.html, inventory-desktop.css, inventory.js, recursos de tradução, textos do inventário em game.js, testes e documentação. Comparativo, outras telas, Frente 2 e publicação fora desta etapa.
+
+## P-INVENTARIO-IDIOMAS-20261212 — APLICADA NA PRINCIPAL / ACEITE VISUAL PENDENTE
+
+[Escopo, evidências e reversão](docs/inventario/idiomas-20261212/README.md). Reserva encerrada em 12/12. Contorno do inventário e sete idiomas, incluindo itens, reforja e venda. Passaram testes locais de eventos e medidas em Canvas. Navegador interno bloqueado para página local. Comparativo pendente. Sem integração, publicação ou mudanças na Frente 2.
+
+## P-INVENTARIO-COMPARATIVO-20261212 — EM ANDAMENTO
+
+Principal local 1439160 sobre as alterações de criação e inventário em sete idiomas. Usuário autorizou com “pode” os dois cartões, diferenças de atributos, danos e habilidades, alternância do Goblin e validações relacionadas. Reserva de index.html, inventory.js, traduções, apresentação, módulo de comparação, testes e registros. Sem organização, proteção, balanceamento, publicação ou alteração da Frente 2.
+
+## P-INVENTARIO-COMPARATIVO-20261212 — APLICADO NA PRINCIPAL / ACEITE VISUAL PENDENTE
+
+[Comportamento, amostra, testes e reversão](docs/inventario/comparativo-20261212/README.md). Reserva encerrada. Dois cartões, diferenças de bônus, estados das habilidades e alternância do Goblin por Shift nos sete idiomas. Testes locais de eventos e Canvas passaram. Navegador interno bloqueado para a página local. Proteção e organização continuam planejadas. Sem integração, publicação ou mudanças na Frente 2.
+
+## P-INVENTARIO-PLACAS-20261212 — início
+
+“PODE” autoriza centralizar os dois títulos das placas do inventário na Principal 1439160 com alterações locais preservadas. SHA-256 prévio de inventory-desktop.css em 3801d1d1037818c63fd518266f2aadba2f9584221790b81cac38ae1e6388125f.
+
+Conclusão local. A única alteração de execução foi text-align: center no seletor conjunto de #equipment-title e #bag-title. Remover essa declaração restaura o hash anterior, conferido em memória. Passaram validation/inventario-moldura.cjs e 42 medidas adicionais com Georgia Bold e Noto Serif SC em 632, 910 e 1298 px de painel. Inspecionadas as 14 placas em Canvas a 632 px com a textura real. Navegador interno bloqueado para a página local, sem aceite visual nativo. Sem edição da Frente 2, integração ou publicação.
+
+## P-INVENTARIO-MARGENS-20261212 — início
+
+Principal 1439160, “pode” confirma centro da progressão e margens laterais da ficha sem mudança de fonte ou arte. SHA-256 inicial de inventory-desktop.css em 011f66c1081d5dbc8b18bc925a2d1e986786b1197812cf362ee94bc552c58e48.
+
+Conclusão local. inventory-desktop.css centraliza o grupo Nível e XP em .progression e amplia o recuo de .stat-list > div de 9 para 17 unidades de arte por lado. A remoção de justify-content: center nessa regra e o retorno ao recuo anterior reproduziram em memória o hash de entrada. Ajustada a medida das duas margens em validation/inventario-moldura.cjs, que passou com 161 verificações. Em Canvas, 252 medidas complementares de Nível/XP e 11 linhas nos sete idiomas a 632, 910 e 1298 px de painel, incluindo nível 999, 999/1000 XP e −100. Inspecionada a composição das linhas a 632 px com Georgia e Noto Serif SC. O bloqueio anterior da página local no navegador interno deixa a inspeção nativa pendente. Sem integração ou publicação.
+
+## P-INVENTARIO-TAB-20261212 — início
+
+“pode” confirma remover dicas nativas dos espaços e impedir a navegação por Tab na criação e durante a partida. Principal local 1439160. SHA-256 antes da edição em inventory.js e3c95f206e3003cc00de7835a25c88e06b698985f65264a00b1ad5fb1942c2b9 e game.js c9db1d65d2ab0ed2139032646300bae7b5df7c112d4b247335516fdf171490f3.
+
+Fechamento local. inventory.js remove title ao atualizar o rótulo de cada espaço. game.js cancela a ação padrão do Tab conforme a tela em keydown. Para reverter, restaurar a atribuição de title nos vazios e retirar a condição do Tab. A reversão em memória confirmou os dois hashes de entrada. Passaram sintaxe, inventario-tab (70 combinações de eventos e 37 espaços em sete idiomas), inventario-comparativo, inventario-idiomas e venda-itens. Ferreiro-reforja passou com preparação leve em memória sem pré-carga de atlas (324 regras, 558 sorteios). DOM simulado sem FontFaceSet, sem conferência nativa por bloqueio anterior da página local no navegador interno. Sem integração, edição da Frente 2 ou publicação.
+
+## P-CONTROLES-COMPARATIVO-20261212 — EM ANDAMENTO
+
+Principal 1439160 com alterações locais preservadas. “pode” autoriza controles via mouse, apenas I, Esc e 1 a 5 ou 6, retirada de F8 e das bordas de foco automático, revisão de instruções e comparação automática por categoria. Reserva dos controles do jogo, menus, habilidades, inventário, traduções, testes e registros. Sem integração ou publicação.
+
+## P-CONTROLES-COMPARATIVO-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA VISUAL PENDENTE
+
+Reserva encerrada na base 1439160 com alterações locais preservadas. Aprovado por “pode”. Controles por mouse, atalhos limitados a I, Esc e 1 a 5 ou 6, comparativo automático da categoria e instruções nos sete idiomas. [Arquivos, testes, limites e reversão](docs/inventario/controles-comparativo-20261212/README.md). Testes funcionais locais passaram. A comparação histórica do monitor diverge da base de 06/12 e o navegador interno bloqueou o arquivo local. Sem sincronização, commit ou publicação.
+
+## P-INVENTARIO-PROTECAO-20261212 — EM ANDAMENTO
+
+Principal 1439160. “pode” autoriza proteção individual no botão direito e cadeado dourado, bloqueio da venda e do sacrifício, troca e melhoria permitidas, sete idiomas. Reserva de inventory.js, inventory-locales.js, inventory-desktop.css, validação e documentação. Sem organização, balanceamento, integração ou publicação.
+
+## P-INVENTARIO-PROTECAO-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” autorizou a proteção individual de itens sobre 1439160 com alterações locais preservadas. [Escopo, implementação, evidências e reversão](docs/inventario/protecao-20261212/README.md). Testes de comportamento e medidas em Canvas passaram. Organização pendente. Sem integração ou publicação.
+
+## P-INVENTARIO-ORGANIZAR-20261212 — EM ANDAMENTO
+
+Principal 1439160, “pode” confirma botão dividido, modos Geral, Categoria, Nível e Nome, inversão, conservação na partida e sete idiomas. Reserva de index.html, inventory.js, inventory-desktop.css, inventory-locales.js, validação e documentação. Sem integração ou publicação.
+
+## P-INVENTARIO-ORGANIZAR-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada em 12/12. “pode” autorizou o botão dividido e os quatro modos sobre a base 1439160 e alterações anteriores. [Aplicação, amostra, testes e reversão](docs/inventario/organizacao-20261212/README.md). Testes locais e medidas em Canvas passaram. Sem edição da Frente 2, integração, commit ou publicação.
+
+## P-INVENTARIO-PLACAS-VENDA-20261212 — EM ANDAMENTO
+
+Principal 1439160, “pode” confirma a padronização de Equipamento e Mochila com Organizar e o acabamento da área de venda. Reserva de inventory-desktop.css, ícone da bolsa, testes e documentação. Sem mudança das regras, publicação ou integração.
+
+## P-INVENTARIO-PLACAS-VENDA-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” autorizou o acabamento visual de Equipamento, Mochila e venda na base 1439160 com trabalho anterior preservado. [Arquivos, amostras, testes e reversão](docs/inventario/placas-venda-20261212/README.md). Seis testes passaram. Sem alteração da Frente 2, integração, commit ou publicação.
+
+## P-CRIACAO-TRACOS-SELETORES-20261212 — EM ANDAMENTO
+
+Principal 1439160, “pode” confirma revisão do painel de raça, título e classe e cinco opções em cada seletor. Reserva de creation.css, criação em index.html e game.js, validação e documentação. Preservar alterações locais, sete idiomas e regras. Sem importação ou publicação.
+
+## P-CRIACAO-TRACOS-SELETORES-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” autorizou o painel de descrições e os dois seletores com cinco opções na base 1439160, preservando o trabalho local anterior. [Arquivos, evidências e reversão](docs/criacao/tracos-seletores-20261212/README.md). Sete idiomas, 700 cliques simulados e 3.388 medidas. Sem sincronização, commit ou publicação.
+
+## P-CRIACAO-FAIXAS-DADOS-20261212 — EM ANDAMENTO
+
+“pode” autoriza refazer as faixas, dados e setas da criação na Principal 1439160 com mudanças locais. Reserva de estilo, marcação, artes de interface, testes e registros. Preservar posições, cinco opções, idiomas e ações. Sem intervenção na Frente 2 ou publicação.
+
+## P-CRIACAO-FAIXAS-DADOS-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” autorizou as faixas, dados e setas da criação. Base 1439160 com alterações locais preservadas. [Arquivos, validação e reversão](docs/criacao/faixas-dados-20261212/README.md). Sete idiomas, 700 cliques simulados e 3.444 verificações de layout. Sem integração, commit ou publicação.
+
+## P-CRIACAO-FAIXA-CONTINUA-20261212 — EM ANDAMENTO
+
+“pode” autoriza na Principal 1439160 uma faixa única repetida, título à esquerda e duas vagas nas pontas da grade. Reserva da criação em index.html, creation.css, arte da faixa, title-view.js, titles.css, testes e registros. Preservar trabalho local, demais fluxos e Frente 2.
+
+## P-CRIACAO-FAIXA-CONTINUA-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” confirmou as faixas contínuas, o alinhamento do título e a grade com 35 posições. Base 1439160 com alterações locais preservadas. [Arquivos, testes, limites e reversão](docs/criacao/faixa-continua-20261212/README.md). Sete idiomas e cinco vagas verificadas. Sem integração, commit ou publicação.
+
+## P-CRIACAO-ROLAGEM-20261212 — EM ANDAMENTO
+
+“pode” confirma a animação dos dados e a sequência de opções, com desaceleração e sorteio uniforme na Principal 1439160. Reserva dos seletores em game.js e creation.css, validação e registros. Preservar arte, alterações locais e Frente 2.
+
+## P-CRIACAO-ROLAGEM-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” confirmou a rolagem dos dados e dos nomes com velocidade variável. Base 1439160 com trabalho local preservado. [Prévia, arquivos, testes e reversão](docs/criacao/rolagem-20261212/README.md). Sem integração, commit ou publicação.
+
+## P-CRIACAO-SORTEIO-GERAL-20261212 — EM ANDAMENTO
+
+“PODE” confirma na Principal 1439160 dois dados na abertura com pedestal vazio e um terceiro controle para raça, classe e título desbloqueado. Reserva da criação em game.js, index.html, creation.css, titles.css, title-view.js, traduções, testes e registros. Preservar trabalho anterior, perfil e Frente 2.
+
+## P-CRIACAO-SORTEIO-GERAL-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “PODE” confirmou a abertura animada e o dado geral para raça, classe e título liberado. Base 1439160 com trabalho local preservado. [Prévia, arquivos, testes e reversão](docs/criacao/sorteio-geral-20261212/README.md). Sem integração, commit ou publicação.
+
+## P-CRIACAO-DICAS-20261212 — EM ANDAMENTO NA PRINCIPAL
+
+“pode, e as setas de seleção tbm” autoriza as dicas dos três dados e das quatro setas, a legenda Sorteia Tudo e a correção do realce por teclado. Base local 1439160 com alterações anteriores preservadas. Reserva da criação, localização, tooltip, estilos e testes. Sem alterações no sorteio ou na Frente 2. Verificações pendentes.
+
+## P-CRIACAO-DICAS-20261212 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. Três dados e quatro setas usam as dicas dos títulos. “Sorteia Tudo” e realce só ao passar o ponteiro nos ícones. Seis testes passaram com 49 combinações de controle e idioma no teste dirigido. [Arquivos, amostra, limites e reversão](docs/criacao/dicas-20261212/README.md). Base local 1439160 preservada. Sem integração, commit ou publicação.
+
+## P-FIM-PARTIDA-20261213 — EM ANDAMENTO NA PRINCIPAL
+
+“pode” confirmou a proposta A de fim de partida. Reserva da interface final, arte sem textos, renderização do resultado, localização e validação. Base 1439160 com alterações locais preservadas. Sem mudança nas regras, no armazenamento ou nos sprites da Frente 2. Testes pendentes.
+
+## P-FIM-PARTIDA-20261213 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Reserva encerrada. “pode” confirmou a proposta A. Placar localizado com herói da partida, recordes agrupados e recompensa. Seis verificações passaram, duas com pré-carga reduzida em memória. [Contrato, arquivos, prévias e limitações](docs/fim-partida/placar-20261213/README.md). Base 1439160 com alterações locais anteriores preservadas. Sem sincronização, commit ou publicação.
+
+## P-NIVEL-C-20261213 — EM ANDAMENTO NA PRINCIPAL
+
+“vamos com a C, pode aplicar” autoriza a grade 2×2 da subida de nível, arte, dicas, realce e localização nos sete idiomas. Reserva da interface de progressão e dos testes correspondentes. Base 1439160 com as edições locais anteriores. Preservar as regras de pausa, pontos, atributos e os sprites da Frente 2. Validação pendente.
+
+### Fechamento de P-NIVEL-C-20261213 — APLICADO NA PRINCIPAL / CONFERÊNCIA NATIVA PENDENTE
+
+Opção C da subida de nível concluída localmente. Grade 2×2, dicas nos sete idiomas e indicação própria do Fantasma. Quatro ensaios passaram em ambiente simulado. A abertura local foi bloqueada pelo navegador interno. Sem sincronização ou publicação. [Arquivos, testes, prévia e reversão](docs/progressao/nivel-c-20261213/README.md).
+
+## P-DIAGNOSTICO-50-20261213 — EM ANDAMENTO NA PRINCIPAL
+
+“pode” autorizou o diagnóstico numérico dos andares 1 a 50 para Força, Poder, Vigor e distribuição equilibrada, com variação de origens, itens e ritmo de exploração. Base local 1439160 com edições anteriores. Reservados o ensaio e seu relatório. Sem alteração de regras, integração ou publicação.
+
+### Fechamento de P-DIAGNOSTICO-50-20261213 — DIAGNÓSTICO CONCLUÍDO NA PRINCIPAL
+
+Base 1439160 mais o trabalho local. [Relatório, método e limites](docs/balanceamento/diagnostico-20261213/README.md). O ensaio `validation/diagnostico-50.cjs` calculou 448 progressões condicionais, 39.424 duelos e 1.792 séries. A regeneração com foco total em Vigor merece o próximo teste. A hipótese não foi aplicada. Sem alteração do jogo, integração da Frente 2 ou publicação.
+
+## P-INTEGRACAO-PUBLICACAO-20261213 — EM ANDAMENTO NA PRINCIPAL
+
+Usuário autorizou documentar o plano sem ativação, integrar a entrega da Frente 2 e publicar o conjunto completo revisado em origin/master. Base comum 1439160 e manifesto da sincronização de 11/12. Preservar as duas histórias, importar pela Principal e isolar decisões ainda pendentes. Frente 3 ausente neste PC. Sem sincronização reversa.
+
+## P-INTEGRACAO-PUBLICACAO-20261213 — INTEGRADA E VALIDADA NA PRINCIPAL
+
+Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O envio a origin/master depende de confirmação do SHA no remoto.

@@ -125,7 +125,7 @@ const goblinExplorerRegistration = {
       [
         227,
         79,
-        -150
+        -73
       ],
       [
         244,
@@ -209,7 +209,7 @@ const goblinExplorerRegistration = {
       [
         135,
         157,
-        -40
+        -18
       ],
       [
         229,
@@ -217,9 +217,9 @@ const goblinExplorerRegistration = {
         -55
       ],
       [
-        123,
-        69,
-        -145
+        232,
+        137,
+        -76
       ],
       [
         253,

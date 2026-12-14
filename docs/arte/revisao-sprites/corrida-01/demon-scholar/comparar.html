@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demônio · Estudioso — Comparação da corrida</title>
+<style>
+*{box-sizing:border-box}body{background:#081217;color:#eef4ed;font:16px system-ui;margin:0}
+main{max-width:950px;margin:auto;padding:32px 20px}h1{font: bold clamp(26px,4vw,40px) Georgia;color:#ffe2ad;margin:8px 0 24px}
+small{color:#cead76;font-weight:700;letter-spacing:.17em}nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+button,select{cursor:pointer;font:inherit;border-radius:6px;background:#152832;color:#e9eeed;border:1px solid #40555f;padding:9px 14px}
+button:hover,select:hover{border-color:#eec37e}button[aria-pressed=true],#play{background:#ffda96;color:#182025;border-color:#ffda96}
+section{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+figure{margin:0;overflow:hidden;background:#112128;border:1px solid #354f56;border-radius:8px}
+figcaption{padding:12px 15px;background:#1b3139;font-weight:bold}figure+figure figcaption{color:#84ebc5}
+canvas{width:100%;display:block}output{color:#ffda96;font-weight:bold;margin-left:auto}p,a{color:#afc3cb}a:hover{color:white}
+</style>
+<main><small>CHAOS CRAWL · CORRIDA</small><h1>Demônio / Estudioso</h1>
+<nav aria-label="Direção">
+<button data-pose="5">→ Lateral</button><button data-pose="4">↗ Diagonal superior</button><button data-pose="3">↘ Diagonal inferior</button>
+<label><input id="flip" type="checkbox"> Espelhar</label></nav>
+<section><figure><figcaption>Antes</figcaption><canvas width="272" height="224"></canvas></figure>
+<figure><figcaption>Depois</figcaption><canvas width="272" height="224"></canvas></figure></section>
+<footer><button id="play">Pausar</button><button id="prev" aria-label="Quadro anterior">◀</button><button id="next" aria-label="Próximo quadro">▶</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
+<output id="status">Carregando…</output></footer>
+<p>Use as setas para comparar as passadas. A barra de espaço pausa e retoma os dois ciclos.</p>
+<p><a href="../../empunhadura-01/demon-scholar/revisao.html">Revisão anterior</a> · <a href="revisao.html">Revisão atual com marcadores</a></p></main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), buttons=[...document.querySelectorAll("[data-pose]")];
+const canvases=[...document.querySelectorAll("canvas")], sheets=["../../empunhadura-01/demon-scholar/espada.png","espada.png"].map(src=>{
+  const img=new Image();img.src=src;return img;
+});
+let row=5, frame=0, elapsed=0, last=0, playing=false;
+const count=()=>row===5?8:4;
+function draw(){
+  const col=row===5?frame:frame+1;
+  canvases.forEach((cv,i)=>{
+    const ctx=cv.getContext("2d");
+    ctx.save();
+    if(el("flip").checked){ctx.translate(272,0);ctx.scale(-1,1);}
+    ctx.drawImage(sheets[i],col*272,row*252,272,224,0,0,272,224);
+    ctx.restore();
+  });
+  el("status").textContent="Quadro "+(frame+1)+" / "+count()+" · "+row+":"+col;
+}
+function play(state){playing=state;last=performance.now();el("play").textContent=playing?"Pausar":"Reproduzir";}
+function step(n){play(false);elapsed=0;frame=(frame+count()+n)%count();draw();}
+function tick(now){
+  if(playing){
+    elapsed+=Math.max(0,Math.min(250,now-last))*Number(el("speed").value);
+    const duration=500/count();
+    if(elapsed>=duration){frame=(frame+Math.floor(elapsed/duration))%count();elapsed%=duration;draw();}
+  }
+  last=now;requestAnimationFrame(tick);
+}
+function start(){
+  buttons.forEach(b=>b.onclick=()=>{
+    row=Number(b.dataset.pose);frame=0;elapsed=0;
+    for(const a of buttons)a.setAttribute("aria-pressed",String(a===b));
+    draw();
+  });
+  el("flip").onchange=draw;el("play").onclick=()=>play(!playing);
+  el("next").onclick=()=>step(1);el("prev").onclick=()=>step(-1);
+  document.addEventListener("keydown",e=>{
+    if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT")return;
+    if(e.code==="Space"){e.preventDefault();if(!e.repeat)play(!playing);}
+    if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();step(e.key==="ArrowLeft"?-1:1);}
+  });
+  buttons[0].onclick();play(!matchMedia("(prefers-reduced-motion: reduce)").matches);requestAnimationFrame(tick);
+}
+Promise.all(sheets.map(im=>im.decode())).then(start).catch(()=>{
+  el("status").textContent="Falha ao carregar as pranchas. Abra este arquivo na pasta original.";
+});
+</script></html>

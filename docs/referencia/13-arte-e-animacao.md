@@ -1,3 +1,19 @@
+## Revisão de personagens — Frente 2 local, 12/12/2026
+
+13/12/2026 · [Ataque norte 02 do Humano/Aventureiro](../arte/revisao-sprites/REGISTRO.md). Em todas as direções o ataque básico avança à frente do peito. Aplicação visual desta etapa restrita a 2:5–8. Na vista de costas conferir o braço e a arma passando atrás da silhueta. O registro de mão em 6 e 7 é projetado. Validar com `node validation/ataque-norte.cjs` contra a revisão 01. O golpe sul e a corrida norte continuam cobertos pelos testes próprios.
+
+13/12/2026 · [Ataque sul 02 do Humano/Aventureiro](../arte/revisao-sprites/REGISTRO.md). Arco visual centrado no ombro que conduz a mão armada, com deslocamento do tronco e recuperação. A direção orienta o gesto e a colisão é independente. Apenas 1:5–8 receberam nova arte. Usar `node validation/ataque-sul.cjs` para comparar com ataque-sul-01. Verificar mão, ombro e sentido após espelhamento em cada futura revisão.
+
+[Visor universal](../../visor-sprites.html) · [Controles e ordem de avaliação](../arte/revisao-sprites/REGISTRO.md). Ferramenta local independente da página de jogo. O primeiro quadro da sequência de ataque preserva a pose que estava sendo vista. Usar `node --expose-gc validation/visor-sprites.cjs` para conferir a correspondência entre a página e os recursos da partida.
+
+**Exceções posteriores à revisão geral.** O [piloto do Demônio/Estudioso](../arte/revisao-sprites/corrida-01/demon-scholar/comparar.html) mudou o desenho de 4:3. O [Humano/Aventureiro](../arte/revisao-sprites/diagonal-superior-01/human-adventurer/comparar.html) recebeu novos desenhos em 4:1–4. Nessas duas origens a arma fica atrás durante toda a linha 4. Fontes e reprodução em [Demônio/Estudioso](../../assets/characters/demon-scholar/README.md) e [Humano/Aventureiro](../../assets/characters/explorer/README.md).
+
+Para revisar animações dos heróis, consulte a [skill de revisão](../../.agents/skills/chaos-crawl-revisao-sprites/SKILL.md) e o [registro de evidências por origem](../arte/revisao-sprites/REGISTRO.md). O piloto preserva a falha original. A revisão empunhadura-01 ajustou registros, ângulos e composição, preservando as figuras, as oito passadas laterais e a duração dos ciclos.
+
+Na corrida norte dos dez Demônios, acompanhar o braço direito nas poses 2:1 a 2:4. Quando o punho fica encoberto, a posição é estimada. Nas origens sem as exceções acima, a diagonal para cima desenha a arma na frente com cobertura dos dedos apenas em 4:3. As demais poses dessa linha e toda a linha 2 continuam atrás. Conferir 4:5 por classe, pois algumas preparações mostram as costas enquanto outras giram o peito. A regra vale para os dois espelhos.
+
+Executar `node validation/empunhadura.cjs` para as 100 origens com as 25 armas. O teste confere a composição, transformações e espelhamentos nos 80 estados direcionais. O diagnóstico com a espada inicial mede visibilidade e contato com a silhueta. Ainda há movimentos amplos do braço, sobretudo nas diagonais. Usar os visores para julgar continuidade antes de aprovar a fluidez.
+
 ## Estado vigente das artes — 07/12/2026
 
 100combinações completas, incluindo todas as roupas Goblin e corpos próprios Robô/Anomalia/Boneco de Neve; fontes consolidadas/publicadas06/12. Derivados50%em200atlas e estáticos em alta estão ativos naPrincipal local desde07/12, não publicados/sincronizados. [Contrato, consumidores e evidências](../desempenho/resolucao-20261207/README.md). Menções antigas a fallback/roupas incompletas abaixo descrevem fotografias anteriores. Arte definitiva das cinco habilidades novas ainda futura; visual nativo da redução pendente.

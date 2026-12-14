@@ -1,0 +1,22 @@
+{
+  "tool": "imagegen integrado",
+  "prompt": "One square transparent 2D game sprite sheet for our supplied original adventurer. Exactly 4 equally large full body figures in a 2x2 grid, one figure centered in each quadrant, separated by generous clear margins. Use the FIRST image as the EXACT character and camera reference. Four consecutive frames of the same man running diagonally UP and RIGHT away from the viewer, rear three quarter view from behind, running northeast. You see his BACK and a sliver of his right cheek and ear as in reference one. All four face exactly that SAME direction. The other images only show the approved running style, never copy their camera angles. Identical in all frames: compact athletic young man proportions about four heads tall, warm swept chestnut hair, russet short red cloak with folds floating behind to viewer's left at hip height, olive rolled sleeves, leather gauntlets ending in tight fists, brown waistcoat, small square leather pouch on visible RIGHT hip, cuffed brown boots. Identical light and scale. Soft detailed warm hand painted cartoon 2D RPG illustration, exactly match first image. \nVery important: near arm is his RIGHT arm. His right elbow stays bent, forearm pointed toward screen RIGHT. Keep his EMPTY gloved right fist visible just OUTSIDE the torso on the right in ALL four drawings, just above belt level ready to carry a separately composited item. Slight subtle upward and downward motion, never swing that hand behind him. NO items, NO weapons. His far left arm swings naturally in opposition to left leg. \nFour different natural running phases, moderate strides, alternate the feet. Near leg is the leg attached to the pouch hip. \nTOP LEFT: extension, near right thigh leads forward to screen right, far left boot trails diagonally BACK toward lower left showing its sole. Left arm forward mostly hidden. \nTOP RIGHT: weight passes over planted RIGHT boot slightly bent directly below right hip, LEFT heel tucked up back showing small sole behind. Low knees. \nBOTTOM LEFT: opposite extension, NEAR RIGHT leg clearly stretches BACK toward lower left from under pouch across in front of other thigh, show large right boot SOLE at lower left. Far left leg goes forward to screen right, slightly foreshortened. Left elbow and glove swing back under cloak on left. Near right arm still bent forward with right fist visible out in front. \nBOTTOM RIGHT: weight on LEFT foot below left hip, RIGHT heel lifted behind with big sole, the right knee beginning to come through. \nSteady slight forward lean and constant cloak length through all four poses. Natural human gait, no leaps. Full body from hair to boots within each quadrant, no cropping. True transparent background without shadows or floor, no text, numbers, frames, gridlines or effects.",
+  "refs": [
+    {
+      "file": "diagonal.png",
+      "sha256": "522a0eaf5d84b464b43ee0b16244431700f994299e4aa446f9e712464d10f683"
+    },
+    {
+      "file": "norte.png",
+      "sha256": "61c77592ced176fc859983f75e2a0b42a052453d424dc06ac2b27c253e300378"
+    },
+    {
+      "file": "lateral.png",
+      "sha256": "8579058864b217c0b3d775d80fbaa702755a7d1d1b07e3553828c0df13719c90"
+    }
+  ],
+  "width": 1254,
+  "height": 1254,
+  "channels": 4,
+  "sha256": "254465f14cf4b051d786e1a2455e824e25ff3c171459da1e2154f14fb050da48"
+}

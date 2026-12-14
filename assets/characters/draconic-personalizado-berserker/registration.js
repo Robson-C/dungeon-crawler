@@ -124,7 +124,7 @@ const draconicPersonalizedBerserkerRegistration = {
       [
         233,
         88,
-        -150
+        -73
       ],
       [
         251,
@@ -159,8 +159,8 @@ const draconicPersonalizedBerserkerRegistration = {
         -50
       ],
       [
-        110,
-        170,
+        221,
+        141,
         -50
       ],
       [
@@ -206,9 +206,9 @@ const draconicPersonalizedBerserkerRegistration = {
         -50
       ],
       [
-        216,
-        113,
-        -40
+        134,
+        159,
+        -18
       ],
       [
         230,

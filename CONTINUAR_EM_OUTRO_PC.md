@@ -1,5 +1,18 @@
 # Chaos Crawl — continuar em outro computador
 
+## Começar aqui · 13/12/2026
+
+Esta entrega reúne as duas frentes de casa. [Conferir versão e verificações](docs/publicacoes/20261213/README.md). As datas e caminhos mais antigos abaixo são históricos. A criação de personagem, o inventário, as habilidades, a subida de nível e o placar final já receberam as alterações desta rodada.
+
+1. No computador do serviço, conferir `git rev-parse --show-toplevel`, `git status -sb`, `git worktree list` e `git remote -v`. Usar a Principal real do repositório `Robson-C/dungeon-crawler`. Preservar trabalho local ou divergente antes de integrar. Não copiar por cima de outra frente.
+2. Em uma Principal limpa na branch `master`, executar `git fetch origin` e conferir `git log -3 --oneline origin/master`. Atualizar com `git merge --ff-only origin/master`. Se não for avanço direto, comparar as alterações e pedir decisão sobre intenções incompatíveis. Conferir `git rev-parse HEAD` e `git rev-parse origin/master`.
+3. Ler [AGENTS](AGENTS.md), [documentação](DOCUMENTACAO.md), [planejamento](PLANEJAMENTO_COMPARTILHADO.md), [status](STATUS_FRENTE.md), [revisão operacional](REVISAO_OPERACIONAL.md) e a [skill portátil](.agents/skills/chaos-crawl-desenvolvimento/SKILL.md). Conferir quais frentes existem nesse PC. Não recriar as de casa. Abrir o [jogo](index.html) no clone correto. As preferências e pontuações pessoais ficam no navegador original.
+4. Para balanceamento, começar pelo [plano de Vigor e Poder](docs/planejamento/BALANCEAMENTO_20261213.md). Nenhuma das mudanças simuladas está ativa. Comparar Força com itens de Força ou dano elemental, Poder e híbrido. Para arte, seguir o [guia de sprites](docs/arte/revisao-sprites/RETOMADA.md) e a [skill de revisão](.agents/skills/chaos-crawl-revisao-sprites/SKILL.md). Apresentar escopo antes de novas alterações.
+
+## Revisão dos sprites · Frente 2 · 13/12/2026
+
+[Retomar pelo Humano/Aventureiro](docs/arte/revisao-sprites/RETOMADA.md). O usuário aprovou o ataque de costas 02. O guia separa os aceites das próximas análises, aponta as skills locais e explica como conferir a versão recebida. Para publicação e base Git, vale o recibo mais recente da Principal.
+
 ## Retomada preparada em11/12/2026
 
 Versão funcional publicada emmaster 4e0c1c4, comSHA remoto conferido; o commit documental seguinte apenas registra orecibo. Consultar primeiro o [recibo da publicação11/12](docs/publicacoes/20261211/README.md). Esta entrega inclui carregamento sob demanda/fila30s, rankingIndexedDB5.000 e menu/Ranking/Como jogar/Catálogo nos seteidiomas. Os15registros falsos do ranking continuam ativos por autorização para testes. Dados reais do navegador não viajam porGit. Próximo trabalho escolhido: criação de personagem (tradução/revisão), ainda não implementado.

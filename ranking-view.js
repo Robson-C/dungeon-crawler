@@ -92,12 +92,6 @@ function createRankingView(ranking){
       button.append(portrait(record,"ranking-row-portrait"),make("span",origin(record)));hero.append(button);
       row.addEventListener("click",()=>select(record));button.addEventListener("click",event=>{event.stopPropagation?.();select(record);});
       // Keyboard traversal must reach rows outside the current DOM window too.
-      button.addEventListener("keydown",event=>{
-        const next=event.key==="ArrowDown"?index+1:event.key==="ArrowUp"?index-1:event.key==="Home"?0:event.key==="End"?rows.length-1:null;
-        if(next===null||next<0||next>=rows.length)return;
-        event.preventDefault();scroller.scrollTop=next*rowHeight();renderRows(true);select(rows[next]);
-        Array.from(list.children).find(node=>node.dataset.recordId===rows[next].id)?.children[1].children[0].focus();
-      });
       row.append(place,hero,make("td",number(record.score.maxDepth),"ranking-depth"),make("td",number(record.score.total),"ranking-points"),make("td",tr.date(record.endedAt),"ranking-date"));list.append(row);
     }
     spacer(rows.length-end);
@@ -129,15 +123,7 @@ function createRankingView(ranking){
   window.addEventListener("resize",()=>{if(!page.hidden){tooltips.hide();renderRows(true);}});
   function showResult(result,id){
     lastResultId=id||null;
-    const target=el("end-records");target.replaceChildren();target.hidden=false;
-    if(result.excluded){target.append(make("p","Partida de testes: resultado fora do ranking pessoal."));return;}
-    const lines=[];
-    if(result.newScore)lines.push("Novo recorde de pontuação!");if(result.newDepth)lines.push("Novo recorde de profundidade!");
-    if(result.newCombinationScore)lines.push("Novo recorde de pontuação desta combinação!");if(result.newCombinationDepth)lines.push("Novo recorde de profundidade desta combinação!");
-    for(const line of lines)target.append(make("p",line,"ranking-record"));
-    if(result.pending)target.append(make("p",t("savingRecords"),"ranking-save-pending"));
-    else if(!result.saved)target.append(make("p","Ranking apenas nesta sessão: não foi possível salvar no navegador.","ranking-save-warning"));
-    if(!lines.length&&result.saved)target.hidden=true;
+    endScreen.records(result);
   }
   return {render,showResult};
 }

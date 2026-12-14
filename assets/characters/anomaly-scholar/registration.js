@@ -124,7 +124,7 @@ const anomalyScholarRegistration = {
       [
         214,
         95,
-        -125
+        -73
       ],
       [
         239,
@@ -206,9 +206,9 @@ const anomalyScholarRegistration = {
         -45
       ],
       [
-        221,
-        109,
-        -35
+        135,
+        151,
+        -18
       ],
       [
         221,
@@ -216,9 +216,9 @@ const anomalyScholarRegistration = {
         -45
       ],
       [
-        121,
-        78,
-        -125
+        248,
+        138,
+        -76
       ],
       [
         244,

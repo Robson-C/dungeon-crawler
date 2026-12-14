@@ -11,9 +11,10 @@ async function main(){
   assert(elements.get("end-depth")&&elements.get("end-defeated"));
   assert(elements.has("end-score"),"The completed run includes its final score");
   const style=fs.readFileSync(path.join(__dirname,"..","style.css"),"utf8");
-  assert(style.includes("#level-up")&&style.includes("#end .card"));
+  const finalStyle=fs.readFileSync(path.join(__dirname,"..","end-screen.css"),"utf8");
+  assert(style.includes("#level-up")&&finalStyle.includes("assets/end/hall.webp"));
   assert(style.includes('url("assets/inventory-frame.png")'));
-  assert(style.includes(".run-summary"));
+  assert(finalStyle.includes(".run-summary"));
 
   run("gainExperience(experiencePerLevel)");
   assert(level.open,"Level-up panel opens at the threshold");
@@ -29,14 +30,14 @@ async function main(){
   assert.equal(elements.get("end-depth").textContent,"07");
   assert.equal(elements.get("end-defeated").textContent,"23");
   assert.equal(elements.get("end-score").textContent,"990");
-  assert(elements.get("end-subtitle").textContent.includes("andar 7"));
+  assert.equal(elements.get("end-depth-label").textContent,"Andar alcançado");
   const html=fs.readFileSync(path.join(__dirname,"..","index.html"),"utf8");
   assert(!html.includes("Desbloqueios permanentes são preservados"),"No claim of a persistence system that does not exist");
   assert(html.includes('id="reset">Jogar novamente'));
   assert(html.includes('id="back-menu">Menu principal'));
   assert(elements.get("open-inventory").disabled,"Inventory is disabled after death");
 
-  elements.get("reset").dispatch("click");
+  elements.get("reset").dispatch("click");await run("startRunPending");
   assert.equal(end.hidden,true,"Restart closes the death screen");
   assert.equal(run("runStats.maxDepth"),1);assert.equal(run("runStats.defeated"),0);
   assert.equal(run("runStats.enemyPoints"),0);assert.equal(run("runStats.result"),null);
@@ -57,6 +58,6 @@ async function main(){
   const root=path.resolve(__dirname,"..");
   const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/telas-progresso-20261128"],{cwd:root,encoding:"utf8"}).trim();
   fs.mkdirSync(evidence,{recursive:true});
-  console.log(JSON.stringify({result:"passed",cases:"Level-up art with free + points, floor/kills summary and final score, unique counters, no persistence claim, reset/menu actions, button lock and shared frame styling",evidence,limitation:"DOM/CSS local validation; native browser layout remains unverified"},null,2));
+  console.log(JSON.stringify({result:"passed",cases:"Level-up art with free + points, floor/kills summary and final score, unique counters, no persistence claim, reset/menu actions, button lock and results screen styling",evidence,limitation:"DOM/CSS local validation; native browser layout remains unverified"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1});

@@ -124,7 +124,7 @@ const humanAlchemistRegistration = {
       [
         220,
         81,
-        -125
+        -73
       ],
       [
         249,
@@ -206,9 +206,9 @@ const humanAlchemistRegistration = {
         -45
       ],
       [
-        204,
-        112,
-        -35
+        158,
+        143,
+        -18
       ],
       [
         218,
@@ -216,9 +216,9 @@ const humanAlchemistRegistration = {
         -45
       ],
       [
-        124,
-        80,
-        -125
+        224,
+        142,
+        -76
       ],
       [
         234,

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="rim" x2=".55" y2="1">
+      <stop stop-color="#fff0ad"/><stop offset=".32" stop-color="#f8bd64"/>
+      <stop offset=".55" stop-color="#b9732d"/><stop offset=".83" stop-color="#75411f"/><stop offset="1" stop-color="#b77632"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".25" y2="1">
+      <stop stop-color="#ae632d"/><stop offset=".15" stop-color="#78411f"/><stop offset="1" stop-color="#341a10"/>
+    </linearGradient>
+    <linearGradient id="top" x2="1" y2=".2">
+      <stop stop-color="#d18c43"/><stop offset=".5" stop-color="#955021"/><stop offset="1" stop-color="#703416"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".35" cy=".18" r=".8">
+      <stop stop-color="#fffce1"/><stop offset=".6" stop-color="#ffe398"/><stop offset="1" stop-color="#e09842"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#rim)" stroke="#1b0b04" stroke-width="2" stroke-linejoin="round" d="M3 13 15 3Q17 1 21 2L41 6Q45 7 45 11L44 31Q44 34 42 36L31 45Q29 47 25 46L6 42Q2 41 2 37L2 17Q2 14 3 13Z"/>
+  <path fill="url(#top)" d="M7 13 18 4 41 9 30 17Z"/>
+  <path fill="#37170d" d="M32 19 43 11 42 32 32 41Z"/>
+  <path fill="url(#face)" stroke="#ffcb70" stroke-width="1.1" d="M5 17Q5 15 7 15L27 19Q29 19.3 29 22L29 41Q29 44 26 43L7 39Q5 39 5 37Z"/>
+  <path stroke="#ffeb9f" stroke-width="1.6" fill="none" d="M4 14 16 4 20 3 34 6M5 14 30 18 42 9M30 18V29"/>
+  <g stroke="#2c1309" stroke-width="1.25" fill="url(#pearl)">
+    <ellipse cx="24" cy="10" rx="5.3" ry="2.65" transform="rotate(10 24 10)"/>
+    <circle cx="10.5" cy="21" r="3.3"/><circle cx="23.5" cy="23.6" r="3.3"/>
+    <circle cx="17" cy="29" r="3.35"/>
+    <circle cx="10.5" cy="34.4" r="3.3"/><circle cx="23.5" cy="37" r="3.3"/>
+  </g>
+  <g fill="#ecae55" transform="skewY(-27)">
+    <ellipse cx="39.7" cy="39" rx="1.8" ry="2.9"/>
+    <ellipse cx="37.4" cy="45.3" rx="1.8" ry="2.9"/>
+    <ellipse cx="35.1" cy="51.6" rx="1.8" ry="2.9"/>
+  </g>
+</svg>

@@ -208,7 +208,7 @@ const robotElementalistRegistration = {
       [
         155,
         157,
-        -35
+        -18
       ],
       [
         219,
@@ -216,9 +216,9 @@ const robotElementalistRegistration = {
         -35
       ],
       [
-        130,
-        80,
-        -125
+        228,
+        134,
+        -76
       ],
       [
         239,

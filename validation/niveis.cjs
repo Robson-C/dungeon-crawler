@@ -14,9 +14,11 @@ async function main() {
   inventory.close();
   run("Math.random=()=>0.99;nextExperienceRoll=()=>.5"); // Stable 100-XP fixture; real randomness is covered in xp-relativo.cjs.
 
-  function fresh() {
-    if (elements.get("reset").disabled) elements.get("reset").dispatch("click");
-    else run("startRun()");
+  async function fresh() {
+    if (elements.get("reset").disabled) {
+      elements.get("reset").dispatch("click");
+      await run("startRunPending");
+    } else await run("startRun()");
     inventory.close();
     run("floor.drops=[];gameTime=0;previous=null;levelUpPending=0;resetLevelUpChoice();if(levelUpDialog.open)levelUpDialog.close();");
   }
@@ -27,7 +29,7 @@ async function main() {
     }
   }
 
-  fresh();
+  await fresh();
   const initialStrength = run("player.strength");
   const initialIntellect = run("player.power");
   assert.equal(run("player.level"), 1);
@@ -57,7 +59,7 @@ async function main() {
   assert.equal(run("levelUpDialog.open"), false);
   assert.equal(elements.get("level-up-strength").disabled, true);
 
-  fresh();const repeatedStrength=run("player.strength");defeat(10);
+  await fresh();const repeatedStrength=run("player.strength");defeat(10);
   elements.get("level-up-strength").dispatch("click");
   elements.get("level-up-strength").dispatch("click");
   assert.equal(run("player.strength"),repeatedStrength+2);
@@ -66,14 +68,14 @@ async function main() {
   assert.equal(run("player.strength"),repeatedStrength+2,"A late click cannot overspend");
 
   for(const [stat,resource,maximum]of [["stamina","health","maxHealth"],["willpower","energy","maxEnergy"]]) {
-    fresh();const before=run(`({stat:player.${stat},current:player.${resource},maximum:player.${maximum}})`);defeat(10);
+    await fresh();const before=run(`({stat:player.${stat},current:player.${resource},maximum:player.${maximum}})`);defeat(10);
     elements.get("level-up-"+stat).dispatch("click");elements.get("level-up-"+stat).dispatch("click");
     assert.equal(run(`player.${stat}`),before.stat+2);
     assert.equal(run(`player.${resource}`),before.current+20);
     assert.equal(run(`player.${maximum}`),before.maximum+20);
   }
 
-  fresh();
+  await fresh();
   const initialStamina = run("player.stamina");
   const initialWillpower = run("player.willpower");
   const initialHealth = run("player.health");
@@ -95,7 +97,7 @@ async function main() {
   assert.equal(run("player.energy"), initialEnergy + 10);
   assert.equal(run("player.maxEnergy"), initialMaxEnergy + 10);
 
-  fresh();
+  await fresh();
   const multipleInitialStrength = run("player.strength");
   const multipleInitialIntellect = run("player.power");
   run("player.xp=950");
@@ -113,14 +115,14 @@ async function main() {
   assert.equal(run("player.strength"), multipleInitialStrength + 3);
   assert.equal(run("player.power"), multipleInitialIntellect + 3);
 
-  fresh();const pooledIntellect=run("player.power");defeat(30);
+  await fresh();const pooledIntellect=run("player.power");defeat(30);
   assert.equal(run("levelUpPending"),6);
   for(let point=0;point<6;point++)elements.get("level-up-power").dispatch("click");
   assert.equal(run("player.power"),pooledIntellect+6);
   assert.equal(run("levelUpDialog.open"),false);
 
   // Apply the bonuses while injured and below full energy, without a frame tick.
-  fresh();
+  await fresh();
   run(`Object.assign(player, {
     health:61.25, maxHealth:100, energy:47.75, maxEnergy:100,
     stamina:10, willpower:10
@@ -153,12 +155,13 @@ async function main() {
   assert(Math.abs(run("player.health") - (81.25+110*.05*.11**.2*.5)) < 1e-8);
   assert(Math.abs(run("player.energy") - (67.75+110*.05*.11**.2*.5)) < 1e-8);
   elements.get("reset").dispatch("click");
+  await run("startRunPending");
   assert.equal(run("player.stamina"), run("initialCharacterStats(player.race,player.characterClass).stamina"));
   assert.equal(run("player.willpower"), run("initialCharacterStats(player.race,player.characterClass).willpower"));
   assert.equal(run("player.maxHealth"), run("initialCharacterStats(player.race,player.characterClass).maxHealth"));
   assert.equal(run("player.maxEnergy"), run("initialCharacterStats(player.race,player.characterClass).maxEnergy"));
 
-  fresh();
+  await fresh();
   run("globalThis.levelTestTarget={health:1,x:160,y:160,dropRolled:false}");
   run("dropEnemyItem(levelTestTarget,gameTime)");
   assert.equal(run("player.xp"), 0);
@@ -166,23 +169,26 @@ async function main() {
   assert.equal(run("player.xp"), 100);
   expectBar(100);
   elements.get("reset").dispatch("click");
+  await run("startRunPending");
   assert.equal(run("player.level"), 1);
   assert.equal(run("player.xp"), 0);
   expectBar(0);
 
   // The HUD updates without opening the inventory or waiting for an animation
   // frame, keeps integer XP progress, and carries it across a floor change.
-  fresh();run("gainExperience(325.5)");expectBar(325);
+  await fresh();run("gainExperience(325.5)");expectBar(325);
   assert(!inventory.open);assert.equal(run("player.xp"),325);
   run("enterFloor(depth+1)");expectBar(325);
   run("gainExperience(800)");expectBar(125);
   assert.equal(run("player.level"),2);assert.equal(run("player.xp"),125);
-  elements.get("reset").dispatch("click");expectBar(0);
+  elements.get("reset").dispatch("click");
+  await run("startRunPending");
+  expectBar(0);
 
   // Level allocation keeps a stable intrinsic reference while actual gear
   // and the inventory sheet continue using their full effective attributes.
   run("showMenu();titleProgress.completeRun(Object.freeze({total:0}));titleProgress.completeRun(Object.freeze({total:0}));selectHeroTitle('tenaz')");
-  fresh();assert.equal(run("player.titleId"),"tenaz");
+  await fresh();assert.equal(run("player.titleId"),"tenaz");
   const own=run("Object.fromEntries(levelUpStats.map(stat=>[stat,player[stat]]))");
   assert.equal(own.stamina,run("initialCharacterStats(player.race,player.characterClass).stamina+1"),"The title stays in intrinsic attributes");
   const slot=category=>equipment.find(button=>button.dataset.equipment===category);

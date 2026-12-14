@@ -22,7 +22,8 @@
   }
   function lettering(createCanvas, text, options = {}) {
     const {width=836,height=100,scale=2,fontSize=90,maxTextWidth=width-168,family='CarvedTitleLatin'}=options;
-    const variant={id:'a',family,embolden:0.3,bevel:2.8};
+    // The compact creation plaque uses a lighter finish; defaults retain variant A.
+    const variant={id:'a',family,embolden:0.3,bevel:options.bevel??2.8,depth:options.depth??3,texture:options.texture??1,shadow:options.shadow??4};
     if (!text.trim()) text = ' ';
     const canvas = createCanvas(width * scale, height * scale), ctx = canvas.getContext('2d');
     const mask = createCanvas(canvas.width, canvas.height), m = mask.getContext('2d');
@@ -40,9 +41,9 @@
     // Sombra e profundidade curtas: silhueta exata dos glifos, sem halo esfumaçado.
     const silhouette = createCanvas(canvas.width, canvas.height), s = silhouette.getContext('2d');
     s.drawImage(mask, 0, 0); s.globalCompositeOperation = 'source-in'; s.fillStyle = '#0a0906'; s.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.drawImage(silhouette, 2 * scale, 4 * scale);
+    ctx.drawImage(silhouette, 2 * scale, variant.shadow * scale);
     s.fillStyle = '#5d4024'; s.fillRect(0, 0, canvas.width, canvas.height);
-    for (let z = 3 * scale; z >= 1; z--) ctx.drawImage(silhouette, z * 0.32, z);
+    for (let z = variant.depth * scale; z >= 1; z--) ctx.drawImage(silhouette, z * 0.32, z);
     const original = m.getImageData(0, 0, canvas.width, canvas.height), face = m.createImageData(canvas.width, canvas.height);
     const dist = maskDistance(original.data, canvas.width, canvas.height);
     const bevel = variant.bevel * scale;
@@ -56,8 +57,8 @@
       const strata = Math.sin(x * 0.022 + y * 0.091 + Math.sin(x * 0.008) * 2) * 2;
       const heightFactor = Math.max(0, Math.min(1, (y - baseline + box.actualBoundingBoxAscent) / Math.max(1, box.actualBoundingBoxAscent + box.actualBoundingBoxDescent)));
       const facet = (noise(Math.floor((x + y * 0.32) / (13 * scale)), Math.floor(y / (11 * scale))) - 0.5) * 7;
-      const shade = edge * (light > 0 ? light * 28 : light * 105) + grain + strata + facet;
-      const fleck = noise(Math.floor(x / 2), Math.floor(y / 2)) > 0.995 ? -21 : 0;
+      const shade = edge * (light > 0 ? light * 28 : light * 105) + grain * variant.texture + strata * variant.texture + facet * variant.texture;
+      const fleck = noise(Math.floor(x / 2), Math.floor(y / 2)) > 0.995 ? -21 * variant.texture : 0;
       face.data[k] = 251 - heightFactor * 27 + shade + fleck;
       face.data[k + 1] = 226 - heightFactor * 38 + shade + fleck;
       face.data[k + 2] = 175 - heightFactor * 45 + shade + fleck;
@@ -69,7 +70,7 @@
     for (let n = 0; n < 48; n++) {
       const x = noise(n, 37) * canvas.width, y = noise(n, 53) * canvas.height;
       const length = (4 + noise(n, 61) * 10) * scale;
-      m.strokeStyle = variant.id === 'b' ? 'rgba(67,46,28,0.38)' : 'rgba(67,46,28,0.26)';
+      m.strokeStyle = `rgba(67,46,28,${(variant.id === 'b' ? 0.38 : 0.26) * variant.texture})`;
       m.lineWidth = 0.52 * scale; m.beginPath(); m.moveTo(x, y);
       m.lineTo(x - length * 0.28, y + length * 0.34);
       m.lineTo(x + length * 0.1, y + length * 0.61);

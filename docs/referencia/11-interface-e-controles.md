@@ -1,3 +1,73 @@
+## Controles integrados em 13/12/2026
+
+Clique esquerdo usa a habilidade ou abre a escolha no espaço vazio. Botão direito abre a troca nos espaços editáveis. Habilidades de origem permanecem fixas. A interface traduzida segue esse padrão nos sete idiomas. [Entrega e testes](../publicacoes/20261213/README.md). Os registros anteriores documentam as etapas de cada frente.
+
+## Habilidades e andar: sete idiomas — Frente 2 local, 12/12/2026
+
+[Contrato e limites](../habilidades/idiomas-partida-20261212/README.md):tooltip, seletor, acessibilidade e mensagens das habilidades acompanham a escolha deidioma inclusive abertos; Andar traduzido sem mudar o contador. Inventário reservado àPrincipal e preservado. Testes dirigidos/medidas passaram, visualCSS nativo/revisão linguística pendentes; sem integração/publicação.
+
+## Painel para portais — Frente 2 local, 12/12/2026
+
+[Contrato e limites](../interface/painel-portais-20261212/README.md): apresentação externa transparente, sem título da partida; andar dentro do quadro, abaixo do minimapa. Ferramenta de idiomas permanece temporariamente, fora do painel, com espaço reservado. IDs/regras/artes preservados; testes dirigidos aprovados, visual nativo pendente. Sem integração/publicação.
+
+> **13/12/2026 · Subida de nível C** — Grade 2×2 com quatro botões +, dicas localizadas e pausa até o último ponto. [Implementação e limites dos testes](../progressao/nivel-c-20261213/README.md).
+
+## Fim da partida — 13/12/2026
+
+Ao morrer, o placar ocupa a área do mapa e apresenta o herói, a pontuação, os recordes e a recompensa. Jogar novamente reinicia com a escolha atual. Menu principal volta ao início. [Entrega e validação](../fim-partida/placar-20261213/README.md).
+
+## Criação do herói — dicas dos controles em 12/12/2026
+
+Dicas dos três dados e quatro setas só ao passar o ponteiro. O dado geral usa “Sorteia Tudo”. [Entrega e validação](../criacao/dicas-20261212/README.md).
+
+## Criação do herói — abertura animada e dado geral em 12/12/2026
+
+[Sorteio inicial e dado geral](../docs/criacao/sorteio-geral-20261212/README.md). Jogar sorteia raça e classe e mantém o título. O dado maior também sorteia um título desbloqueado, quando houver. A prévia e os efeitos são revelados juntos.
+
+## Criação do herói — sorteio animado em 12/12/2026
+
+[Rolagem dos seletores](../docs/criacao/rolagem-20261212/README.md). Um novo sorteio substitui o anterior na mesma linha. Setas e nomes assumem a seleção manual. Entrar aplica os resultados pendentes e voltar ao menu cancela a animação.
+
+## Criação do herói — faixa contínua e cinco vagas em 12/12/2026
+
+[Seletores e grade completa](../docs/criacao/faixa-continua-20261212/README.md). Raça e classe repetem a mesma faixa. A grade tem 35 células, com 30 títulos e cinco vagas desativadas. As duas novas reservas ocupam as extremidades da última linha.
+
+## Criação do herói — faixas e dados em 12/12/2026
+
+[Acabamento das faixas e controles de seleção](../docs/criacao/faixas-dados-20261212/README.md). Os símbolos têm realce ao passar o mouse e resposta visual ao pressionar. As áreas de clique foram preservadas.
+
+## Criação do herói — descrições e seletores em 12/12/2026
+
+[Seleção e painel de descrições](../docs/criacao/tracos-seletores-20261212/README.md). Cada faixa permite clicar em qualquer um dos cinco nomes visíveis. As setas avançam uma opção e o dado sorteia entre as dez. O painel redistribui o espaço entre raça e classe ao remover o título.
+
+## Controles por mouse — 12/12/2026
+
+Tab e Shift + Tab ficam bloqueados em todas as telas. A criação não transfere o foco para o título. Os atalhos do jogo são I, Esc e 1 a 5, com 6 para Estudioso. Clique esquerdo usa a habilidade ou abre o espaço vazio. Clique direito abre a lista nos espaços editáveis. No inventário, clique direito alterna a [proteção do item](07-inventario-e-reforja.md). A comparação é automática por categoria. [Organizar](../inventario/organizacao-20261212/README.md) separa as setas de escolha e a ação por clique, sem novos atalhos. [Detalhes e limites](../inventario/controles-comparativo-20261212/README.md).
+
+## Criação do herói — painel e grade de títulos em 12/12/2026
+
+[Referência aplicada e validação](../../docs/criacao/grade-7x5-20261212/README.md). A grade de cinco colunas e seis linhas foi substituída por quatro linhas de sete e uma de cinco, com três reservas visuais. Atributos e resistências ficam lado a lado. Comparação em Canvas, aceite nativo pendente.
+
+## Criação do herói — encaixe de Entrar e do título em 12/12/2026
+
+[Contrato e evidências](../../docs/criacao/encaixe-20261212/README.md). Esta revisão substitui a sobreposição das duas placas e a posição anterior do cabeçalho. Conferência nativa pendente.
+
+## Criação: ornamento e raster do cabeçalho — 12/12/2026
+
+[Contrato vigente](../criacao/ornamento-resolucao-20261212/README.md): fundo-v2 sem linha/losango decorativos; fonte/posição preservadas e Canvas ajustado ao tamanho medido/DPR, com atualização e cache. Texto editável e outros componentes mantidos.63 casos e regressões passaram; aplicação CSS nativa/aceite pendentes. Somente Principal local.
+
+## Criação: cabeçalho e ação principal — 12/12/2026
+
+[Contrato atual](../criacao/nitidez-dourado-20261212/README.md): texto do cabeçalho com amostragem normal e acabamento compacto; Entrar recebe apenas a borda dourada do Jogar. Mesma fonte/placa/textos editáveis, centro de pedra e atributos preservados. Outras três telas mantêm lettering idêntico nos sete idiomas. Testes/Canvas aprovados; CSS nativo/aceite pendentes, só Principal local.
+
+## Criação: alinhamento vertical corrigido — 12/12/2026
+
+[Contrato vigente](../criacao/alinhamento-20261212/README.md): alturas e intervalos das onze linhas acompanham as divisões da arte, sem alterar fonte, valores, imagem ou outras regiões. Captura do usuário expôs o desvio anterior;231checagens de centros e1.449medidas passaram. Composições atuais emalinhamento-20261212; CSS nativo/aceite pendentes. Só Principal, sem sync/publicação.
+
+## Seleção do herói traduzível — Principal local, 12/12/2026
+
+[Contrato dono](../criacao/idiomas-20261212/README.md): criação e carregamento completos em sete idiomas, nomes/efeitos fora das imagens e efeitos traduzidos derivados dos bônus reais. Grade5×6, escolhas, números, regras e sprites preservados. Cenário original preservado fora das duas placas editadas. Tipografia A e ações com placa sem letras; nomes longos sem corte/scroll. Testes locais passaram; CSS nativo/aceite pendentes. Apenas Principal, sem sync/publicação.
+
 ## Catálogo: tradução integral — 11/12/2026
 
 Catálogo completo em pt-BR/en/es/ru/zh-CN/de/fr: retorno, abas, filtros, famílias, 75 itens, 24 inimigos, 15 habilidades e evoluções. Texto HTML separado das placas; estado/foco e regras preservados. Testes locais passaram; CSS nativo/aceite pendentes pelo bloqueio do navegador interno. Somente Principal local, sem sync/commit/push. [Fonte dona](../catalogo/idiomas-20261211/README.md).

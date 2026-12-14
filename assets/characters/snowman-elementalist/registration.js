@@ -208,7 +208,7 @@ const snowmanElementalistRegistration = {
       [
         157,
         154,
-        -35
+        -18
       ],
       [
         226,
@@ -216,9 +216,9 @@ const snowmanElementalistRegistration = {
         -35
       ],
       [
-        129,
-        76,
-        -125
+        230,
+        137,
+        -76
       ],
       [
         244,

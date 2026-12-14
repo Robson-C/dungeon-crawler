@@ -18,18 +18,23 @@ async function main() {
     classes.forEach(option => option.checked = option === characterClass);
     run("updateCharacter()");
     elements.get("start").dispatch("click");
+    await run("startRunPending");
+    run("stopGameClock(); characterLoading.stop()");
 
     const expectedFixed = [];
     if (race.value === "draconic") expectedFixed.push("fire");
-    if (race.value === "demon") expectedFixed.push("iron");
-    if (race.value === "ghost") expectedFixed.push("decoy");
+    if (race.value === "snowman") expectedFixed.push("ice");
     if (characterClass.value === "alchemist") expectedFixed.push("poison");
     if (characterClass.value === "healer") expectedFixed.push("heal");
     const expectedNames = expectedFixed.map(id =>
-      ({fire:"Sopro de Fogo",poison:"Frasco Venenoso",iron:"Pele de Ferro",decoy:"Isca Ilusória",heal:"Cura"})[id]);
-    assert.equal(bar.children.length, 5);
+      ({fire:"Sopro de Fogo",poison:"Frasco Venenoso",ice:"Prisão de Gelo",heal:"Cura"})[id]);
+    const count = characterClass.value === "scholar" ? 6 : 5;
+    assert.equal(run("player.race"), race.value);
+    assert.equal(run("player.characterClass"), characterClass.value);
+    assert.equal(bar.children.length, 6);
+    assert.equal(bar.children.filter(button=>!button.hidden).length, count);
     assert.equal(json("abilities.inspect().slots"),
-      JSON.stringify(Array.from({length:5},(_,index)=>expectedFixed[index]||null)));
+      JSON.stringify(Array.from({length:count},(_,index)=>expectedFixed[index]||null)));
     assert.equal(json("abilities.inspect().fixedSlots"), JSON.stringify(expectedFixed));
     assert.equal(json("player.spells"), JSON.stringify(expectedNames));
     run("showCharacterSheet()");
@@ -38,7 +43,7 @@ async function main() {
     assert.deepEqual(elements.get("inventory-spells").children.map(item => item.children[0].src),
       expectedFixed.map(id => `assets/abilities/${id}.webp`));
 
-    for (let slot = 0; slot < 5; slot++) {
+    for (let slot = 0; slot < count; slot++) {
       const fixed = slot < expectedFixed.length;
       const button = bar.children[slot];
       assert.equal(button.dataset.fixed, String(fixed));
@@ -47,9 +52,9 @@ async function main() {
       assert(!button.title,"Ability details use the game tooltip instead of a browser title");
       assert(button.getAttribute("aria-label").includes("Habilidade fixa"));
       assert.equal(button.getAttribute("aria-controls"), undefined);
-      button.dispatch("click");
+      button.dispatch("pointerdown",{button:2});
       assert(picker.hidden, "A fixed slot cannot open the picker");
-      assert(!run("abilities.isAiming()"), "Clicking the icon retains the numeric activation controls");
+      assert(!run("abilities.isAiming()"), "Right click cannot cast a fixed skill");
       for (const id of ["double", "hook", "iron", "fire", "poison"]) {
         run("abilities.assign(" + slot + ",'" + id + "')");
         assert.equal(run("abilities.inspect().slots[" + slot + "]"), expectedFixed[slot]);
@@ -61,7 +66,7 @@ async function main() {
     // A free slot still changes through the same picker handlers.
     equipAbility("hook");
     const freeSlot = expectedFixed.length;
-    bar.children[freeSlot].dispatch("click");
+    bar.children[freeSlot].dispatch("pointerdown",{button:2});
     assert(!picker.hidden);
     hookChoice.dispatch("click");
     assert(picker.hidden);
@@ -71,38 +76,30 @@ async function main() {
 
     run(`floor.tiles.fill(1);floor.drops=[];
       floor.enemies=[{...enemySpawn,type:'skeleton',x:180,y:160,health:200,armor:0,
-        fireResistance:0,poisonResistance:0,state:'recovery',remaining:1000}];
+        fireResistance:0,iceResistance:0,poisonResistance:0,state:'recovery',remaining:1000}];
       floor.stairs={left:800,right:832,top:400,bottom:432};
-      Object.assign(player,{x:160,y:160,health:player.maxHealth,energy:player.maxEnergy,intellect:10,
+      Object.assign(player,{x:160,y:160,health:player.maxHealth,energy:player.maxEnergy,power:10,
         stamina:0,willpower:0,finished:false});
       gameTime=0;previous=null;regenerationElapsedMs=0;updateCamera();`);
     let expectedEnergy = run("player.energy");
     for (let slot = 0; slot < expectedFixed.length; slot++) {
       const id = expectedFixed[slot];
-      const cost = ({fire:18,poison:22,iron:15,decoy:16,heal:20})[id];
-      const deadline = ({fire:4000,poison:6000,iron:8000,decoy:7000,heal:6000})[id];
-      if (id === "heal") run("player.health=player.maxHealth-30");
+      const cost = ({fire:18,poison:22,ice:20,heal:20})[id];
+      const deadline = ({fire:4000,poison:6000,ice:7000,heal:6000})[id] * (race.value === "skeleton" ? .9 : 1);
+      if (id === "heal" && race.value !== "ghost") run("player.health=player.maxHealth-30");
       const beforeHealth = run("player.health");
-      const beforeArmor = run("player.armor");
       const target = { x: 180, y: 150 };
       // Both number rows activate the appropriate fixed slot.
       window.dispatch("keydown", { code: (slot === 0 ? "Digit" : "Numpad") + (slot + 1) });
-      if (id === "iron") {
+      if (id === "heal") {
         assert(!run("abilities.isAiming()"));
-        assert.equal(run("player.armor"),beforeArmor+run("player.strength")*.5);
-      } else if (id === "heal") {
-        assert(!run("abilities.isAiming()"));
-        assert.equal(run("player.health"),beforeHealth+20);
+        assert.equal(run("player.health"),beforeHealth+(race.value === "ghost" ? 0 : 20));
       } else {
         assert.equal(run("abilities.inspect().aiming"), id);
         clickWorld(target.x, target.y);
       }
       assert(!run("abilities.isAiming()"));
-      if (id === "decoy") {
-        assert.equal(run("abilities.getDecoy().appearance.race"), "ghost");
-        assert.equal(run("abilities.getDecoy().appearance.characterClass"),characterClass.value);
-        assert.equal(run("abilities.getDecoy().health"),2);
-      }
+      if (id === "ice") assert.equal(run("floor.enemies[0].prison.until"),3000);
       expectedEnergy -= cost;
       assert.equal(run("player.energy"), expectedEnergy);
       assert.equal(run("abilities.inspect().cooldowns.get('" + id + "')"), deadline);
@@ -123,7 +120,7 @@ async function main() {
     if (expectedFixed.includes("fire")) assert.equal(run("floor.enemies[0].health"), 185);
     if (expectedFixed.includes("poison")) {
       run("gameTime=1350;abilities.tick(0)");
-      assert.equal(run("floor.enemies[0].health"), expectedFixed.includes("fire") ? 179 : 194);
+      assert.equal(run("floor.enemies[0].health"), expectedFixed.includes("fire") ? 179 : expectedFixed.includes("ice") ? 184 : 194);
     }
 
     const expectedAvailable = json("player.spells");
@@ -131,7 +128,7 @@ async function main() {
     const cooldowns = json("[...abilities.inspect().cooldowns]");
     run("gainExperience(experiencePerLevel)");
     elements.get("level-up-strength").dispatch("click");
-    elements.get("level-up-intellect").dispatch("click");
+    elements.get("level-up-power").dispatch("click");
     assert.equal(run("player.level"), 2);
     assert.equal(json("abilities.inspect().slots"), beforeFloor);
     assert.equal(json("[...abilities.inspect().cooldowns]"), cooldowns);
@@ -145,12 +142,14 @@ async function main() {
     // Death/restart restores both origins and removes cooldowns and test choices.
     run("finishRun()");
     elements.get("reset").dispatch("click");
+    await run("startRunPending");
+    run("stopGameClock(); characterLoading.stop()");
     assert.equal(run("player.race"), race.value);
     assert.equal(run("player.characterClass"), characterClass.value);
     assert.equal(run("abilities.inspect().cooldowns.size"), 0);
     assert.equal(json("abilities.inspect().fixedSlots"), JSON.stringify(expectedFixed));
     assert.equal(json("abilities.inspect().slots"),
-      JSON.stringify(Array.from({length:5},(_,index)=>expectedFixed[index]||null)));
+      JSON.stringify(Array.from({length:count},(_,index)=>expectedFixed[index]||null)));
     combinations++;
   }
 
@@ -159,6 +158,8 @@ async function main() {
   classes.forEach(option => option.checked = option.value === "adventurer");
   run("showMenu()");
   elements.get("start").dispatch("click");
+  await run("startRunPending");
+  run("stopGameClock(); characterLoading.stop()");
   assert.equal(json("abilities.inspect().fixedSlots"), "[]");
   assert.equal(json("player.spells"), "[]");
   for (const button of bar.children) {
@@ -166,6 +167,8 @@ async function main() {
     assert.equal(button.getAttribute("aria-controls"), "ability-picker");
   }
 
+  assert.equal(combinations,100);
+  assert.equal(casts,40);
   console.log(JSON.stringify({
     result: "passed", combinations, lockedAttempts, casts,
     cases: "Fixed race/class slots, both origins, numeric shortcuts, real cost/effect, shared cooldown, picker/direct assignment guards, inventory, level-up, floor, death/restart and release after origin change",

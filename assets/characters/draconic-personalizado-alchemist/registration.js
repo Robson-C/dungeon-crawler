@@ -124,7 +124,7 @@ const draconicPersonalizedAlchemistRegistration = {
       [
         229,
         106,
-        -150
+        -73
       ],
       [
         238,
@@ -206,9 +206,9 @@ const draconicPersonalizedAlchemistRegistration = {
         -50
       ],
       [
-        220,
-        119,
-        -40
+        138,
+        153,
+        -18
       ],
       [
         225,
@@ -216,9 +216,9 @@ const draconicPersonalizedAlchemistRegistration = {
         -55
       ],
       [
-        127,
-        85,
-        -145
+        228,
+        142,
+        -76
       ],
       [
         255,

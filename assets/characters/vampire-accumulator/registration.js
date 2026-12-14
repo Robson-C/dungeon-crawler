@@ -206,9 +206,9 @@ const vampireAccumulatorRegistration = {
         -45
       ],
       [
-        215,
-        109,
-        -35
+        127,
+        151,
+        -18
       ],
       [
         212,
@@ -239,20 +239,20 @@ const vampireAccumulatorRegistration = {
   ],
   "lateralHands": [
     [
-      200,
-      129
+      92,
+      150
     ],
     [
-      221,
-      128
+      87,
+      148
     ],
     [
-      213,
-      118
+      90,
+      144
     ],
     [
-      198,
-      124
+      85,
+      144
     ],
     [
       98,

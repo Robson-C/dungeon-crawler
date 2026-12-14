@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Paint a precise in-between for the provided two-character right-running sprite sheet, with the same characters and their matching poses on a 2:1 transparent wide sheet in two equal cells. Same illustration, exact head and body size, expression eyes, hair and silhouette, same autumn red cape, green sleeves, brown gloves, pouch, dark pants and brown boots, same soft muted lighting. Change only what is necessary to show the instant BEFORE the reference drawing: the passing pose. Both figures are in strict right-facing profile. Legs are CLOSE TOGETHER. Supporting leg is now nearly vertical, boot flat directly under pouch, foot slightly behind hip. The other leg is lifting a bent knee level with the hem of the tunic, boot TUCKED UNDER that knee, toes pointing down towards ground, heel back and near supporting knee. Keep both boots separate, one is planted and the other lifted high with its toe hovering to the right of the shin. First figure shows the light near leg straight and planted, dark far knee high. Second figure shows the light near thigh and knee lifted in front, dark far leg straight and planted. Keep arms the same as source except bring the trailing free fist on the first figure a little closer to his hip, about midpoint between the original positions of first and second figures. Both figures hold the near closed fist just in front of belt, arm crossing in front over the vest. No extra object. Transparent padding around all figures, no shadows below feet, no labels, no frame. Do not change light or saturation.",
+  "referenced_image_paths": [
+    "assets/characters/lateral-run-eight/sources/run-v2/rise.png"
+  ],
+  "transparent_background": true,
+  "sha256": "1b4b97d2d6caaf78fecb9a4c30f67f6b83efa5dd6d5c74f161f1e52616ba1818"
+}

@@ -1,3 +1,95 @@
+## Visor local de sprites — Frente 2, 12/12/2026
+
+`node --expose-gc validation/visor-sprites.cjs` executa o [visor](../visor-sprites.html) com DOM simulado e Canvas real. Carrega apenas arquivos locais e não grava imagens, perfis ou fixtures. Confere 100 combinações, oito direções, troca de origem, marcadores, reprodução, duração e entrada no ataque a partir de repouso e corrida. No Humano/Aventureiro verifica todas as passadas. Nas demais combinações usa uma passada por direção. Ver [instruções](../docs/arte/revisao-sprites/REGISTRO.md).
+
+## Habilidades da partida e andar — 12/12/2026
+
+`node validation/habilidades-idiomas.cjs` percorre210fichas/7idiomas e testaCura doFantasma, habilidadefixa, slotvazio/Estudioso, seletor/foco/mira, recarga/custo real, mensagens e contador. Entrada real/DOM-Canvas simulado sem atlas alheios; saída emdocs/habilidades/idiomas-partida-20261212. [Contrato e limites](../docs/habilidades/idiomas-partida-20261212/README.md). Inventário/regras não alterados.
+
+> **13/12/2026 · Diagnóstico de combate** — `node validation/diagnostico-50.cjs`, depois `node validation/diagnostico-50.cjs --series` e `node validation/diagnostico-50.cjs --report`. Os dois primeiros comandos gravam evidências privadas. O último atualiza os dados agregados do [relatório](../docs/balanceamento/diagnostico-20261213/README.md).
+
+> **13/12/2026 · Subida de nível C** — Grade 2×2 com quatro botões +, dicas localizadas e pausa até o último ponto. [Implementação e limites dos testes](../docs/progressao/nivel-c-20261213/README.md).
+
+## Fim da partida — 13/12/2026
+
+`node validation/fim-tela.cjs` confere os textos das 210 combinações de título e idioma, os quadros de 100 heróis, recordes, avisos, perfil, retorno e reinício. [Entrega e validação](../docs/fim-partida/placar-20261213/README.md).
+
+## Criação do herói — dicas dos controles em 12/12/2026
+
+`node validation/criacao-dicas.cjs` verifica as 49 combinações de idioma e controle no DOM simulado e mede as dicas em Canvas. [Entrega e validação](../docs/criacao/dicas-20261212/README.md).
+
+## Criação do herói — abertura animada e dado geral em 12/12/2026
+
+`node validation/criacao-sorteio-geral.cjs` verifica seleção conjunta com 0, 1, 5 e 30 títulos liberados. Os relatórios de criação e idiomas estão na [pasta do sorteio geral](../docs/criacao/sorteio-geral-20261212/README.md).
+
+## Criação do herói — sorteio animado em 12/12/2026
+
+`node validation/criacao-rolagem.cjs` usa o relógio simulado para exercitar sorteios, duração e interrupções. O relatório de `criacao-idiomas.cjs` está na [pasta da rolagem](../docs/criacao/rolagem-20261212/README.md).
+
+## Criação do herói — faixa contínua e cinco vagas em 12/12/2026
+
+Os testes `criacao-layout.cjs`, `criacao-idiomas.cjs` e `criacao-alinhamento.cjs` gravam na [pasta da faixa contínua](../docs/criacao/faixa-continua-20261212/README.md). O teste `titulos-visuais.cjs` cobre cinco posições livres e reabre a criação após Esc.
+
+## Criação do herói — faixas e dados em 12/12/2026
+
+Os testes `criacao-layout.cjs` e `criacao-idiomas.cjs` gravam agora na [pasta das faixas](../docs/criacao/faixas-dados-20261212/README.md). O primeiro confere também os encaixes e as dimensões dos símbolos.
+
+## Criação do herói — descrições e seletores em 12/12/2026
+
+`node validation/criacao-idiomas.cjs` exercita as cinco posições por seletor. `node validation/criacao-layout.cjs` mede o encaixe das opções e descrições em sete idiomas. [Resultados e limites](../docs/criacao/tracos-seletores-20261212/README.md).
+
+## Inventário e venda — 12/12/2026
+
+`node validation/inventario-moldura.cjs` confere também as posições dos títulos, a placa comum, a área de venda, os três preços e o aviso de proteção. [Amostras e limites](../docs/inventario/placas-venda-20261212/README.md).
+
+## Organização da mochila — 12/12/2026
+
+Rodar `node validation/inventario-organizar.cjs` para modos, inversões, preservação das cópias e bloqueios. `node validation/inventario-moldura.cjs` mede as legendas e testa a cobertura de glifos. [Evidências](../docs/inventario/organizacao-20261212/README.md).
+
+## Proteção de equipamentos — 12/12/2026
+
+Rodar `node validation/inventario-protecao.cjs` para a proteção por cópia e sua interação com venda, reforja e reinício. `node validation/inventario-moldura.cjs` inclui o aviso na área de venda nos sete idiomas. [Evidências](../docs/inventario/protecao-20261212/README.md).
+
+## Controles por mouse e comparação simultânea — 12/12/2026
+
+Rodar `node validation/controles-icones.cjs`, `node validation/inventario-tab.cjs`, `node validation/inventario-comparativo.cjs` e `node validation/segundo-plano.cjs`. Para conferir a operação do monitor sem comparar o código atual com a integração de 06/12, usar `node validation/performance-monitor.cjs --functional`. O comando sem opção mantém a comparação histórica. [Resultados e limites](../docs/inventario/controles-comparativo-20261212/README.md).
+
+## Teclado e dicas dos espaços — 12/12/2026
+
+`node validation/inventario-tab.cjs` verifica o cancelamento dos eventos de Tab na criação e na partida, as exceções do navegador e os rótulos dos espaços no DOM simulado.
+
+## Comparativo de equipamentos — 12/12/2026
+
+Execute `node validation/inventario-comparativo.cjs` e `node validation/inventario-comparativo-visual.cjs` a partir da raiz. [Evidências, regressões adicionais e limites](../docs/inventario/comparativo-20261212/README.md).
+
+## Inventário em sete idiomas — 12/12/2026
+
+Execute `node validation/inventario-idiomas.cjs`, `node validation/inventario-moldura.cjs` e `node validation/venda-itens.cjs` a partir da raiz. [Evidências, regressões adicionais e limites](../docs/inventario/idiomas-20261212/README.md).
+
+## Criação do herói — painel e grade de títulos em 12/12/2026
+
+[Referência aplicada e validação](../docs/criacao/grade-7x5-20261212/README.md). A grade de cinco colunas e seis linhas foi substituída por quatro linhas de sete e uma de cinco, com três reservas visuais. Atributos e resistências ficam lado a lado. Comparação em Canvas, aceite nativo pendente.
+
+## Criação do herói — encaixe de Entrar e do título em 12/12/2026
+
+[Contrato e evidências](../docs/criacao/encaixe-20261212/README.md). Os testes criacao-nitidez-dourado.cjs, criacao-resolucao.cjs e criacao-layout.cjs gravam agora na pasta desta revisão. O teste antigo de preservação do centro sob uma segunda borda foi substituído após a rejeição da montagem.
+
+# Criação: resolução e ornamento — 12/12/2026
+
+`node validation/criacao-resolucao.cjs` testa 63 casos em sete idiomas/três larguras/três densidades: raster físico, resize, reabertura, mudança de DPR, cache, encerramento e 21 cabeçalhos não afetados por hash. Confere o asset ativo e pixels fora da edição. `criacao-layout.cjs` agora acompanha fundo do HTML/resolução atual; saídas em [ornamento-resolucao-20261212](../docs/criacao/ornamento-resolucao-20261212/README.md), sem regravar históricos. Tamanho/eventos injetados com fontes/Canvas reais; não certifica CSS nativo/aceite.
+
+# Criação: nitidez e contorno dourado — 12/12/2026
+
+`node validation/criacao-nitidez-dourado.cjs` compara 21 cabeçalhos não afetados com renders prévios, confere sete idiomas/três larguras, cache, recorte e centro da pedra intacto sob a borda dourada. `node validation/criacao-layout.cjs` acompanha o acabamento de produção e grava as composições atuais em [nitidez-dourado-20261212](../docs/criacao/nitidez-dourado-20261212/README.md). Ambos passaram. Regressões assets/idiomas executadas com saída redirecionada em memória; evidências anteriores preservadas. Métricas/Canvas não certificam nitidez CSS nativa ou aceite visual.
+
+# Criação: centros das faixas — 12/12/2026
+
+`node validation/criacao-alinhamento.cjs` verifica onze centros/altura de texto contra a arte em sete idiomas/três larguras (231casos), conferindo hash e gerando composições do quadro. `node validation/criacao-layout.cjs` agora usa a geometria atual nos atributos e grava a saída em [alinhamento-20261212](../docs/criacao/alinhamento-20261212/README.md), preservando os relatórios anteriores. Ambos passaram; métricas/Canvas não certificam CSS nativo ou aceite visual.
+
+# Criação: textos editáveis e sete idiomas — 12/12/2026
+
+`node validation/criacao-idiomas.cjs` exercita seleção, tradução, títulos, carregamento e estado preservado. `node validation/criacao-layout.cjs` mede 1.449 casos em três larguras de PC e gera composições atuais. `node validation/criacao-assets.cjs` confere glifos/fontes, quatro cabeçalhos e pixels do cenário preservados. Saídas somente em [idiomas-20261212](../docs/criacao/idiomas-20261212/README.md); usam Node/DOM/Canvas, sem certificar CSS nativo. Regressões relacionadas: menu-idiomas, character-loading e titulos; idioma-externo-integracao executado com saída redirecionada para esta entrega. Não executar testes de snapshots históricos para regravar suas expectativas como se fossem atuais.
+
 ## Catálogo: filtros emuma linha — 11/12/2026
 
 `node validation/catalogo-filtros-linha.cjs` confere77rótulos em925/1160/1672px, nomes completos, largura útil flex/padding e fallback oculto versus geometria simulada visível. Executa também798fichas com saída separada. Depois executar `catalogo-idiomas-layout.cjs` com CATALOG_EVIDENCE_DIR=docs/catalogo/filtros-linha-20261211. [Evidências e limites](../docs/catalogo/filtros-linha-20261211/README.md). Filtros agora exigem uma linha; a validação antiga aceitava quebra e foi contradita pelas capturas do usuário.
@@ -410,7 +502,7 @@ harness.cjs carrega os scripts e imagens reais da worktree usando DOM simulado e
 
 Títulos: `titulos.cjs` valida 30 definições de pontuação sem reservas de missão, faixas inclusivas 0–1000/1001–3000/3001+, chances iguais entre faltantes, esgotamento sem migração, efeito separado do requisito e imutabilidade. Exercita perfil versionado, gravação apenas ao concluir, seleção sem gravar tentativa, recarga, campos futuros de raça/classe, IDs inválidos/repetidos e falhas de leitura, quota e versão futura sem sobrescrita. Confere 270 valores de atributos, máximos vinculados ao Vigor/Vontade e multiplicadores fracionários. Verifica que os antigos IDs de missão foram removidos e continuam rejeitados, e que um perfil version=1 existente conserva seus títulos de pontuação e seleção válidos sem gravação ao carregar. `titulos-integracao.cjs` cobre 480 combinações de origem/título, os 30 títulos em heróis iniciados, seleção bloqueada em partida, efeito fixo entre andares, equipamentos/níveis/regeneração, 44 verificações dos caminhos de habilidades e a arma física/elemental, dano recebido intacto, troca de título e perfil recarregado. `harness.cjs` carrega titles.js e title-view.js antes do jogo e oferece profileStorage em memória, sem acessar o perfil real do usuário. Catálogo e contrato da interface estão em TITULOS_E_PERFIL.md.
 
-`titulos-visuais.cjs` cobre os 30 espaços em cinco colunas por seis linhas, cadeado para não liberados e ausência de reservas de missão, marcas ? ou nome/efeito/tooltip ou rótulo acessível que revele os bloqueados. Confere estados desabilitados, transição de cadeado para nome ao desbloquear, consulta por mouse/foco apenas dos liberados, limites e fechamento do tooltip, seleção única e remoção, 16 prévias de raça/classe com título, herói iniciado e bloqueio de mudanças durante a partida. Confere recompensa real no encerramento, faixa completa/falha de gravação, preservação da escolha e atualização dos botões após a morte sem recriar as reservas removidas. Usa a fonte Lora real para conferir nomes em uma linha nas larguras 800/925/1160, posições dos seletores, 1.440 encaixes de raça/título/classe centralizados no conjunto herói/altar e reserva do resumo final incluindo aviso de persistência. Confere ainda os textos simples +1 Vigor/+1 Vontade, ausência das antigas faixas de moldura, faixa exclusiva do cabeçalho, altura preservada dos títulos, separação das ações e ações inteiramente dentro da tela. Gera estados.png e layout.json em git rev-parse --git-path codex-evidence/titulos-30-sem-missoes-20261129. O navegador interno segue indisponível conforme a tentativa da etapa anterior, sem alternativa externa ou controle do PC.
+O teste titulos-visuais.cjs cobre a grade atual, três reservas, cadeados, foco, seleção, 100 prévias de origem, 9.000 combinações de descrições e o fluxo de recompensa. Saída privada em codex-evidence/criacao-grade-7x5-20261212. O relatório de 12/12 acima registra a execução com pré-carga reduzida e os limites.
 
 `previa-criacao.cjs` é uma ferramenta auxiliar de composição, não uma suíte de layout nativo. Usa o cenário com piso livre, o painel contínuo, o sprite da prévia, a placa de slot, textos reais do DOM e medidas dos estilos para gerar criacao-925.png/criacao-1160.png na mesma pasta, com desbloqueios parciais/completos. Desenha as placas originais de Voltar/Entrar nas novas caixas dos próprios botões, preservando sua arte e alinhamento. Não modifica o perfil real, o catálogo do jogo ou assets; seus dados são somente fixtures em memória. Permite conferir herói/altar elevados, bônus centralizados, cabeçalho separado da grade, 30 estados de títulos na grade 5×6 e descrições curtas. Essas imagens não substituem uma captura de navegador.
 

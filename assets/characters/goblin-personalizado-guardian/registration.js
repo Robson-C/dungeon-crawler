@@ -125,7 +125,7 @@ const goblinPersonalizadoGuardianRegistration = {
       [
         221,
         68,
-        -150
+        -73
       ],
       [
         248,
@@ -207,9 +207,9 @@ const goblinPersonalizadoGuardianRegistration = {
         -50
       ],
       [
-        222,
-        112,
-        -40
+        158,
+        155,
+        -18
       ],
       [
         224,
@@ -244,16 +244,16 @@ const goblinPersonalizadoGuardianRegistration = {
       113
     ],
     [
-      208,
-      118
+      96,
+      157
     ],
     [
-      200,
-      108
+      98,
+      152
     ],
     [
-      199,
-      112
+      96,
+      151
     ],
     [
       90,

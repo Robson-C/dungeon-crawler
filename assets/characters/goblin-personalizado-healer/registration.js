@@ -125,7 +125,7 @@ const goblinPersonalizadoHealerRegistration = {
       [
         231,
         79,
-        -150
+        -73
       ],
       [
         238,
@@ -207,9 +207,9 @@ const goblinPersonalizadoHealerRegistration = {
         -50
       ],
       [
-        221,
-        117,
-        -40
+        160,
+        153,
+        -18
       ],
       [
         234,
@@ -217,9 +217,9 @@ const goblinPersonalizadoHealerRegistration = {
         -55
       ],
       [
-        140,
-        78,
-        -145
+        230,
+        139,
+        -76
       ],
       [
         251,
@@ -240,20 +240,20 @@ const goblinPersonalizadoHealerRegistration = {
   ],
   "lateralHands": [
     [
-      208,
-      122
+      78,
+      154
     ],
     [
-      207,
-      126
+      115,
+      158
     ],
     [
-      209,
-      115
+      116,
+      153
     ],
     [
-      207,
-      118
+      100,
+      151
     ],
     [
       97,

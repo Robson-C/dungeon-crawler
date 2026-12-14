@@ -208,7 +208,7 @@ const robotBerserkerRegistration = {
       [
         149,
         155,
-        -35
+        -18
       ],
       [
         216,

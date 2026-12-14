@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "protectedFiles": [
+    {
+      "file": "index.html",
+      "sha256": "765a714722aa78673887a258e1993f7f3c82aa4f88e27516b222e448d065da98"
+    },
+    {
+      "file": "game.js",
+      "sha256": "2b9c442f2a70fbcaf5376ef14cc8dcd2fd7fca53aff896ea8f75c12d84e9e0fa"
+    },
+    {
+      "file": "menu-buttons.css",
+      "sha256": "e8cac1297f384e049ad3c39eb660782c1f954993ca19e7b2edf4c5c8a7ce8dd8"
+    },
+    {
+      "file": "assets/menu/play-blank.png",
+      "sha256": "4fee07dce935eddde2b71ee41a9a968f4eef0e545546eb1576fe393291064ff9"
+    },
+    {
+      "file": "assets/menu/help-blank.png",
+      "sha256": "53a924a9c35abf5926d31f8604bdbf72521864b96fc693309a79d65abb698c7e"
+    },
+    {
+      "file": "assets/creation-localized/background.webp",
+      "sha256": "cdd563057569727037dba4b328babc7418921e18afc6199371c6a7704a145611"
+    },
+    {
+      "file": "character-rules.js",
+      "sha256": "15c1f9677e33a5cbb312e5cc21c941f7a485c2d1812a7135cabb6897e9af69fa"
+    },
+    {
+      "file": "titles.js",
+      "sha256": "7116d7a91093c5dceb31d60f9ae3acf3bfd951ec03e95885c08fc3b7301f175c"
+    },
+    {
+      "file": "creation-locales.js",
+      "sha256": "ca8b9e4f3b9ff500f5f8a481a35e8380d831396491fa8072e093d40aadbae701"
+    },
+    {
+      "file": "creation-translation.js",
+      "sha256": "63e9ec8b43267b932b18cf101660ee40c3b7a4f5cee163b0cdf64b26ebe3a573"
+    }
+  ],
+  "statCentersPreserved": 33,
+  "syntax": 3,
+  "base": "14391601ef4660b36f1690a2feef7977e83def13",
+  "sourceAssetsUnmodified": true,
+  "publication": false,
+  "synchronization": false,
+  "nativeBrowser": false
+}

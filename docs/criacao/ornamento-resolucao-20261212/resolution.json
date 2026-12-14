@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "checks": 63,
+  "locales": 7,
+  "widths": [
+    925,
+    1160,
+    1672
+  ],
+  "densities": [
+    1,
+    1.25,
+    2
+  ],
+  "physicalSizing": true,
+  "hiddenShowResize": true,
+  "densityChange": true,
+  "unchangedSizeCached": true,
+  "observersDisposed": true,
+  "preservedOtherHeaders": 21,
+  "protectedPixels": 1559012,
+  "compositions": [
+    {
+      "locale": "pt-BR",
+      "file": "header-pt-BR.png"
+    },
+    {
+      "locale": "en",
+      "file": "header-en.png"
+    },
+    {
+      "locale": "es",
+      "file": "header-es.png"
+    },
+    {
+      "locale": "ru",
+      "file": "header-ru.png"
+    },
+    {
+      "locale": "zh-CN",
+      "file": "header-zh-CN.png"
+    },
+    {
+      "locale": "de",
+      "file": "header-de.png"
+    },
+    {
+      "locale": "fr",
+      "file": "header-fr.png"
+    }
+  ],
+  "nativeBrowser": false,
+  "limitation": "Injected viewport/density with real Canvas/font rendering; native CSS measurement and visual acceptance remain pending."
+}

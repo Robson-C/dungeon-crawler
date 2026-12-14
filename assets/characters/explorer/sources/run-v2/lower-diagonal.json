@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Precisely edit the LEFT running animation sprite of my attached game artwork. Output ONLY the ONE left adventurer, as a whole full-length isolated figure on transparent background (empty margin all around). Keep the exact existing face and expression, direction facing down-right in three-quarter view, dark tousled brown hair, equipment, leather bracers and fingerless gloves, flowing russet cape, gold clasp, brown vest, olive sleeves, belt pouch, same finely inked 2D painted RPG style. Preserve the LEFT sprite's entire silhouette and stride, especially the very same outstretched legs in midair, near knee bent back with boot pointing behind him to viewer left, far leg extended far forward with sole visible at lower right. Do not change the pose except for the arm correction. The important change: lower the nearest arm (HIS RIGHT ARM, on viewer left). Bring his right fist DOWN and BACK close to his hip. His nearest elbow trails behind his waist under the cape, bare forearm slopes down-right, fist positioned directly over his leather belt POUCH on the LEFT of his waist. It must sit low, immediately at belt level and LEFT of the buckle, never raised over his stomach or chest. The other arm is further from us and can stay hidden behind his torso. Empty clenched fist for later weapon placement. Preserve the original precise proportions, leg/boot angles and the exact left sprite's framing and action. No extra figures, no weapon, no scenery, no shadow on floor. Full uncut head to toes. Alpha transparency.",
+  "referenced_image_paths": [
+    "assets/characters/explorer/sources/southeast-opposite.png"
+  ],
+  "transparent_background": true,
+  "sha256": "d2368a2c2609922698087bd0b1b19630b1c0e8b6996c7a653dbdbe03c9c964bb"
+}

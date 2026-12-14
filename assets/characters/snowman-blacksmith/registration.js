@@ -208,7 +208,7 @@ const snowmanBlacksmithRegistration = {
       [
         151,
         151,
-        -35
+        -18
       ],
       [
         223,
@@ -216,9 +216,9 @@ const snowmanBlacksmithRegistration = {
         -35
       ],
       [
-        133,
-        79,
-        -125
+        228,
+        138,
+        -76
       ],
       [
         232,
@@ -239,8 +239,8 @@ const snowmanBlacksmithRegistration = {
   ],
   "lateralHands": [
     [
-      216,
-      121
+      89,
+      152
     ],
     [
       194,

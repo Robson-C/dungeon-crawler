@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen",
+  "prompt": "Edit only the RIGHT character from this original sprite strip. Output ONE isolated full-body game sprite, the right hand figure only, preserving his exact head, tousled brown hair, expression, leaning posture, russet cape with round gold brooch, olive rolled sleeves, brown vest, belt pouch, brown fingerless gloves, both empty fists and boots from that RIGHT figure. Preserve the exact original right figure's empty near fist trailing low on the left alongside the pouch, and other fist out front. Running down-right, facing slightly towards the viewer, three-quarter view as before. The ONLY change needed is a clearer passing pose for the legs. His NEAR anatomical right leg on the viewer's LEFT bears his weight. Show that supporting leg bright, clearly extending down from his belt pouch, its knee slightly bent, brown boot planted FLAT under his hip on viewer LEFT below his low fist. His FAR anatomical left leg on viewer RIGHT is BENT and raised forward, its knee high and visibly protruding on viewer right, with its dark, foreshortened boot suspended off the ground under the bent knee on the right. Show daylight between the raised boot and planted shin. Raised boot must be in shadow, distinctly further away, with sole near the HEIGHT of the standing knee. Visually emphasize the supporting leg in front, opposite knee high to his right in image. Preserve proportions, do not lengthen legs or head, detailed 2D painted game illustration exactly like the reference. Single whole figure, no weapon, no text, no shadow on the ground and no ground plane. Fully transparent background, small margin all sides to prevent any clipping.",
+  "referenced_image_paths": [
+    "assets/characters/explorer/sources/southeast-opposite.png"
+  ],
+  "transparent_background": true,
+  "sha256": "135f1a775b0688d88d2127439d49f47fcfafc22ff6fbdcc15073e3d4a47fa632"
+}

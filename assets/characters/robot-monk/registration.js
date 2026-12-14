@@ -208,7 +208,7 @@ const robotMonkRegistration = {
       [
         147,
         163,
-        -35
+        -18
       ],
       [
         220,
@@ -216,9 +216,9 @@ const robotMonkRegistration = {
         -35
       ],
       [
-        126,
-        75,
-        -125
+        218,
+        138,
+        -76
       ],
       [
         234,

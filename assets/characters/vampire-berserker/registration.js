@@ -206,9 +206,9 @@ const vampireBerserkerRegistration = {
         -45
       ],
       [
-        222,
-        112,
-        -35
+        127,
+        153,
+        -18
       ],
       [
         220,
