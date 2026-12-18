@@ -1,6 +1,6 @@
-## P-SYNC-20261218 · Versão consolidada em 18/12/2026
+## P-SYNC-20261218 · Sincronização local concluída em 18/12/2026
 
-Principal na master e Frente 2 em codex/chaos-frente-2. [Conteúdo e verificações](docs/publicacoes/20261218/README.md). Revisão da Frente 2 sem conflito de intenção. Os oito golpes do Humano Aventureiro e a Cura estão integrados. Concluídas 21 verificações locais na Principal. O recibo de publicação e a conferência do site são posteriores à preparação desta versão.
+Versão funcional bf18df1 integrada à Principal e à Frente 2. Conferidos os 963 arquivos de execução. Passaram 21 verificações na Principal e seis na Frente 2. [Entrega e limites](docs/publicacoes/20261218/README.md). A referência de produção é a master do GitHub. O recibo do envio e da implantação fica separado em codex-evidence/P-SYNC-20261218 no Git privado da Principal. Reserva de integração liberada.
 
 ## P-SKILL-BALANCEAMENTO-20261218 · Concluído na Principal e no perfil local
 
