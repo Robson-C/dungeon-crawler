@@ -5,7 +5,7 @@ Base de partida no GitHub e nas duas frentes em 061b568. A Principal mantém o p
 ## Conteúdo
 
 - [Especializações](../../planejamento/ESPECIALIZACOES.md) e [indicador](../../interface/especializacoes-20261216/README.md), recursos, combate, Cura e Maestria.
-- [Visor de sprites](../../visor-sprites.html) e [prévias das nove classes humanas](../../arte/revisao-sprites/humanos-golpes-01/README.md) foram importados para avaliação. As prévias não alteram a produção ativa.
+- A [galeria das nove classes humanas](../../arte/revisao-sprites/humanos-golpes-01/README.md) entrou em be192c7 para avaliação. O [visor de sprites](../../../visor-sprites.html) já estava na versão anterior e exibe as animações ativas.
 - [Cura e oito golpes do Humano Aventureiro](../../integracoes/cura-humano-20261215/README.md). As 120 entradas da entrega da Frente 2 coincidiram com o manifesto de origem. A espera assíncrona da regeneração já estava na Principal. [Histórico da origem](../../frentes/20261218-historico/frente2/REVISAO_OPERACIONAL.md).
 - [Esqueleto e Fantasma](../../balanceamento/racas-20261217/README.md), [saque perto da escada](../../referencia/06-itens-e-equipamentos.md) e [fichas dos inimigos](../../referencia/08-inimigos-e-chefes.md). A skill do projeto agora orienta a conferência das bases e do crescimento entre andares.
 

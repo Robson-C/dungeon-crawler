@@ -4561,3 +4561,15 @@ Preservados os registros próprios da Frente 2. Os 120 arquivos da entrega de 15
 Versão funcional bf18df1 integrada à Principal e à Frente 2. Conferidos os 963 arquivos de execução. Passaram 21 verificações na Principal e seis na Frente 2. [Entrega e limites](docs/publicacoes/20261218/README.md). A referência de produção é a master do GitHub. O recibo do envio e da implantação fica separado em codex-evidence/P-SYNC-20261218 no Git privado da Principal. Reserva de integração liberada.
 
 Na Frente 2 foram validados a primeira cena com o Humano Aventureiro, especializações, Maestria, indicador, regras de Esqueleto e Fantasma e pouso de itens. Os dois registros da Frente 2 permanecem locais por identidade de trabalho. A revisão final desta entrega altera somente documentação. Para confirmar a publicação, conferir HEAD e refs/heads/master no origin e o estado do deployment github-pages correspondente ao commit. Próximo trabalho sugerido é o balanceamento manual dos andares 2–5.
+
+## P-F2-VISOR-PREVIAS-20261218 · Retomada de 18/12/2026
+
+O pedido de integrar a Frente 2 e publicar no GitHub resultou no envio de be192c7 sobre b309c41. A conferência encontrou o link do visor com um nível a menos no registro da publicação e a atualização de status no fim do histórico. Revisão desses registros e validação do visor em lotes na Principal. Backup dos documentos em codex-backups/P-F2-VISOR-PREVIAS-20261218 no Git privado.
+
+## P-F2-VISOR-PREVIAS-20261218 · Integração e validação
+
+A master remota recebeu be192c7 antes da conclusão do ensaio local do visor. Os quatro arquivos do visor já coincidiam entre as frentes. A Frente 2 mantém b309c41 e os registros próprios. Na importação, os 24 arquivos coincidiam com a origem. Conferidos os hashes das nove folhas e dos 41 arquivos ativos do registro anterior. A galeria permanece sob avaliação, sem alteração nas animações em uso. Corrigidos o caminho do visor, a distinção entre galeria e visor e a posição do status. A aplicação dos golpes depende de aprovação visual.
+
+As execuções contínuas na Principal saíram com código 1 após o marcador de 90, sem diagnóstico conclusivo. A retomada usou o teste visor-sprites em memória, dividido em dez processos sequenciais de dez origens, 45 s por processo. Mantidas as verificações por origem e ajustadas as contagens a cada lote. Passaram 100 combinações, oito direções, 832 transições de corrida, 800 de repouso e troca rápida. Pico observado de 2.874 MiB. O resultado não certifica uma sessão contínua com todos os personagens nem a aparência das prévias. Sem partida manual. O reinício do Windows consta como atualização planejada.
+
+Evidências e recibos no Git privado em codex-evidence/P-F2-VISOR-PREVIAS-20261218. Para reversão, comparar os documentos com o arquivo docs.zip do backup e com b309c41. Retirar apenas as mudanças desta integração se necessário, preservando trabalho posterior e a origem da Frente 2.

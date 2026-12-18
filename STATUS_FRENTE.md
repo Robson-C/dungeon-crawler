@@ -1,3 +1,7 @@
+## P-F2-VISOR-PREVIAS-20261218 · Integrado para avaliação
+
+A [galeria das nove classes humanas](docs/arte/revisao-sprites/humanos-golpes-01/README.md) está na master em be192c7. O visor já existia nas duas frentes e passou nas 100 combinações em dez lotes na Principal. Os golpes novos aguardam avaliação visual.
+
 ## P-SYNC-20261218 · Sincronização local concluída em 18/12/2026
 
 Versão funcional bf18df1 integrada à Principal e à Frente 2. Conferidos os 963 arquivos de execução. Passaram 21 verificações na Principal e seis na Frente 2. [Entrega e limites](docs/publicacoes/20261218/README.md). A referência de produção é a master do GitHub. O recibo do envio e da implantação fica separado em codex-evidence/P-SYNC-20261218 no Git privado da Principal. Reserva de integração liberada.
@@ -619,7 +623,3 @@ Frente3 concluiu a aplicação na própria cópia7×7 do mesmo Goblin já ligado
 Reservas da [Frente 2](C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md) e da [Frente 3](C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/STATUS_FRENTE.md) são atualizadas apenas por suas conversas. Não duplicar aqui seus relatórios de avanço. Entregas por cópia estão na [matriz dos sistemas](docs/referencia/ESTADO_DOS_SISTEMAS.md).
 
 O status anterior foi preservado integralmente na [revisão operacional](REVISAO_OPERACIONAL.md#arquivo-do-status-anterior-a-p-doc-evol-20261204), como histórico. Esta página mostra somente o estado vigente. Durante execução/interrupção, atualizar a reserva com etapa, arquivos, dependências, pendências, evidências e próximo passo; ao concluir, substituir por registro curto com localização e limites, mantendo os detalhes na revisão.
-## P-F2-VISOR-PREVIAS-20261218 · INTEGRADO PARA AVALIAÇÃO
-
-O visor de sprites da Frente 2 já tinha conteúdo idêntico na Principal e foi conferido por hash. As prévias das nove classes humanas foram importadas em `docs/arte/revisao-sprites/humanos-golpes-01/` como documentação e galeria. Nenhum atlas, registro, manifesto ou código de produção foi alterado. A aplicação das classes continua pendente de aprovação visual, uma classe por vez. A validação do visor cobriu 100 origens, oito direções, 832 transições de corrida, 800 repousos, ataques, marcadores, velocidades e troca rápida.
-

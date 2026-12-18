@@ -2,9 +2,9 @@
 
 O usuário autorizou preparar as outras nove classes humanas usando o Humano/Aventureiro como referência de movimento e avaliar pelas pranchas. Esta etapa produz **pré-visualizações**, sem aplicar atlas, trocar registros do jogo ou alterar o Aventureiro aprovado.
 
-[Galeria das nove classes](previews/galeria.png) · [Manifesto e hashes](previews/manifest.json) · [Referência dos 20 poses do Aventureiro](referencias/aventureiro-20-poses.png).
+[Galeria das nove classes](previews/galeria.png) · [Manifesto e hashes](previews/manifest.json) · [Referência das 20 poses do Aventureiro](referencias/aventureiro-20-poses.png).
 
-[Abrir o visor de sprites desta Frente 2](../../../../visor-sprites.html). O visor agora faz parte do checkout parcial desta frente e pode ser atualizado junto das prévias.
+O [visor de sprites](../../../../visor-sprites.html) mostra os golpes em uso no jogo. Para avaliar os novos desenhos, abra a galeria acima.
 
 ## Classes e fases
 
@@ -30,4 +30,4 @@ Os desenhos foram gerados como prévias de identidade e movimento. A galeria per
 
 Rascunhos laterais anteriores de algumas classes permanecem como estudos históricos fora desta galeria; a entrega atual usa folhas completas de quatro fases. O Aventureiro aprovado não foi regenerado nem alterado.
 
-Próximo passo: o usuário avaliar a galeria. Após a aprovação, aplicar uma classe por vez, validar os oito sentidos e aguardar novo aceite antes da próxima. Sem integração, commit ou publicação nesta frente.
+A Principal integrou as pranchas como documentação em be192c7. Após a aprovação da galeria, a aplicação seguirá uma classe por vez, com validação das oito direções e novo aceite antes da próxima classe.
