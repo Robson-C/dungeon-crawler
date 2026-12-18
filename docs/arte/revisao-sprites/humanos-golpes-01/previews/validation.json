@@ -1,0 +1,63 @@
+{
+  "previewOnly": true,
+  "classes": 9,
+  "phasesPerClass": 4,
+  "transparentSheets": true,
+  "images": {
+    "accumulator.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "alchemist.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "berserker.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "blacksmith.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "elementalist.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "guardian.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "healer.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "monk.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    },
+    "scholar.png": {
+      "width": 1254,
+      "height": 1254,
+      "channels": 4,
+      "alpha": true
+    }
+  },
+  "activeProductionChanged": false
+}

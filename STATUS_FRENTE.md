@@ -619,3 +619,7 @@ Frente3 concluiu a aplicação na própria cópia7×7 do mesmo Goblin já ligado
 Reservas da [Frente 2](C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md) e da [Frente 3](C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/STATUS_FRENTE.md) são atualizadas apenas por suas conversas. Não duplicar aqui seus relatórios de avanço. Entregas por cópia estão na [matriz dos sistemas](docs/referencia/ESTADO_DOS_SISTEMAS.md).
 
 O status anterior foi preservado integralmente na [revisão operacional](REVISAO_OPERACIONAL.md#arquivo-do-status-anterior-a-p-doc-evol-20261204), como histórico. Esta página mostra somente o estado vigente. Durante execução/interrupção, atualizar a reserva com etapa, arquivos, dependências, pendências, evidências e próximo passo; ao concluir, substituir por registro curto com localização e limites, mantendo os detalhes na revisão.
+## P-F2-VISOR-PREVIAS-20261218 · INTEGRADO PARA AVALIAÇÃO
+
+O visor de sprites da Frente 2 já tinha conteúdo idêntico na Principal e foi conferido por hash. As prévias das nove classes humanas foram importadas em `docs/arte/revisao-sprites/humanos-golpes-01/` como documentação e galeria. Nenhum atlas, registro, manifesto ou código de produção foi alterado. A aplicação das classes continua pendente de aprovação visual, uma classe por vez. A validação do visor cobriu 100 origens, oito direções, 832 transições de corrida, 800 repousos, ataques, marcadores, velocidades e troca rápida.
+

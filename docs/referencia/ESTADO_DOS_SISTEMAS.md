@@ -2,6 +2,10 @@
 
 [Conteúdo, testes e sincronização](../publicacoes/20261218/README.md). As indicações locais ou de publicação pendente dos registros anteriores referem-se às respectivas datas.
 
+## Atualização de 18/12/2026 · Visor e prévias de classes humanas
+
+O visor de sprites está ativo na Principal e na Frente 2, com teste das 100 origens, oito direções, transições de corrida, repousos, ataques e troca rápida. As prévias das nove classes humanas foram importadas como material de avaliação em [humanos-golpes-01](../arte/revisao-sprites/humanos-golpes-01/README.md). Elas ainda não fazem parte da produção. Atlas, registros e manifestos ativos permanecem inalterados até a aprovação visual e a aplicação individual.
+
 ## Atualização de 17/12/2026 · Bases dos inimigos
 
 [Rato e Slime azul](../balanceamento/inimigos-20261217/README.md) ativos na Principal local. Todos os andares usam uma [ficha por tipo](08-inimigos-e-chefes.md). Rato parte de 26 de Força. Slime azul parte de 5 de Vigor e 50 de Vida, com resistência a veneno fixa em 0. Curva e fatores do chefe preservados. Sem publicação.
