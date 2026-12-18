@@ -8,6 +8,7 @@ async function main(){
  const h=await m.exports.setup();const run=h.run,el=id=>h.elements.get(id);
  run('stopGameClock();characterLoading.stop();player.power=50.9;player.fireResistance=-10;runStats.maxDepth=3;runStats.enemyPoints=70;runStats.defeated=2;player.manaPearls=4;player.health=0;finishRun();stopGameClock()');
  assert.equal(run('personalRanking.list().length'),1);assert.equal(run('personalRanking.list()[0].score.total'),274);
+ assert.equal(run('personalRanking.list()[0].mastery'),run('hasMastery(player)'));
  assert.equal(run('personalRanking.list()[0].stats.power'),50);assert.equal(run('personalRanking.list()[0].equipment[0].name'),'Espada de guarda reta');
  assert(el('end-records').children.some(node=>node.textContent.includes('Novo recorde')));
  const stored=run('personalRanking.exportText()');run('finishRun();stopGameClock()');assert.equal(run('personalRanking.exportText()'),stored,'repeated finish cannot save twice');

@@ -5,13 +5,17 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 
-function simulate(seeds, seriesOnly) {
+function simulate(seeds, seriesOnly, restMs, waitForCooldown) {
   const origins = [
     ["human","adventurer"], ["draconic","elementalist"], ["vampire","guardian"],
     ["robot","berserker"], ["demon","alchemist"], ["goblin","accumulator"], ["ghost","scholar"]
   ];
   const cycles = {strength:["strength"], power:["power"], stamina:["stamina"],
     balanced:["strength","stamina","power","willpower"]};
+  if (seriesOnly) Object.assign(cycles,{
+    willpower:["willpower"], power75:["power","power","power","willpower"],
+    power50:["power","willpower"], power25:["willpower","willpower","willpower","power"]
+  });
   const checks = [1,5,10,15,20,25,30,35,40,45,50];
   const priority = ["fire","chain","circle","double","ice","snowball","poison","aura"];
   const series = [], rows = [], progress = [], casts = {};
@@ -42,14 +46,7 @@ function simulate(seeds, seriesOnly) {
     const p = {...initialCharacterStats(race, job), race, characterClass:job, level,
       titleId:null, finished:false, x:160, y:160, overload:0, resourceDebt:[]};
     for (let i=0; i<2*(level-1); i++) {
-      const stat = cycle[i%cycle.length];
-      p[stat]++;
-      if (stat==="stamina") {
-        p.armor+=1/5;
-        if (race==="ghost") { p.theoreticalMaxHealth+=resourcesPerAttribute; p.maxEnergy+=resourcesPerAttribute; }
-        else p.maxHealth+=resourcesPerAttribute;
-      }
-      if (stat==="willpower") p.maxEnergy+=resourcesPerAttribute;
+      grantHeroAttribute(p,cycle[i%cycle.length]);
     }
     player=p;
     inventoryView.getEquipped = slot => gear[slot] || null;
@@ -70,10 +67,10 @@ function simulate(seeds, seriesOnly) {
     let hits=0;
     for(let t=step; t<=60000; t+=step) {
       if ((t-first)%interval===0) {
-        receiveCharacterDamage(p,hit,t); hits++;
+        receiveEnemyHit(p,hit,t); hits++;
         if (!actorAlive(p)) return {taken:hits, survival:t/1000, capped:0, hit};
       }
-      if (t%attributeTiming.tickMs===0) regenerateActorResources(p,pulse);
+      if (t%attributeTiming.tickMs===0) regenerateActorResources(p,pulse,t);
     }
     return {taken:hits, survival:60, capped:1, hit};
   }
@@ -86,7 +83,7 @@ function simulate(seeds, seriesOnly) {
     const e={...source,x:176,y:160};
     floor.enemies=[e];
     if (!continuation) {
-      gameTime=0; doubleUntil=0; swing=null;
+      gameTime=0; doubleUntil=0; doubleAnimationUntil=0; swing=null;
       abilities.reset();
     }
     const start=gameTime;
@@ -94,58 +91,67 @@ function simulate(seeds, seriesOnly) {
     const rotation=priority.filter(id=>slots.includes(id)).map(id=>({
       skill:abilityCatalog.find(s=>s.id===id), slot:slots.indexOf(id)
     }));
-    let hits=0, nextBasic=start+150, nextSkill=start, used=0, received=0;
+    let hits=0, nextBasic=start+150, nextSkill=start, used=0, received=0, damageTaken=0;
+    let spent=0, advances=0;
+    const result = won => ({won,seconds:(gameTime-start)/1000,hits,used,received,damageTaken,
+      left:life(player)/life(base),spent,advances,damage:source.health-Math.max(0,e.health)});
     for (;gameTime-start<=30000;gameTime+=step) {
       tickCharacterPassives(player,gameTime);
       tickAlchemistPoison(gameTime);
       if (e.health>0 && useSkills && gameTime>=nextSkill && gameTime>=doubleUntil) {
-        for (const {skill,slot} of rotation) {
-          if ((cooldowns.get(skill.id)||0)>gameTime || !canSpendEnergy(player,skill.cost)) continue;
+        // Prefer a ready skill. Only advance direct attacks, never refresh a field or buff in a loop.
+        const ready=rotation.find(({skill})=>(cooldowns.get(skill.id)||0)<=gameTime && abilities.castStatus(skill).available);
+        const choice=ready || (!waitForCooldown && player.specialization==="overcharge" && rotation.find(({skill})=>
+          ["fire","chain","circle","double","snowball"].includes(skill.id) &&
+          abilities.castStatus(skill).available));
+        if (choice) {
+          const {skill,slot}=choice;
           const energy=player.energy;
           abilities.activate(slot);
           if (abilities.isAiming() && !abilities.confirm({x:e.x,y:e.y-10})) throw Error(skill.id);
           if (player.energy>=energy) throw Error("Cast failed: "+skill.id);
+          spent+=energy-player.energy;
+          if(!ready)advances++;
           used++;
           casts[skill.id]=(casts[skill.id]||0)+1;
           nextSkill=gameTime+250;
           nextBasic=Math.max(nextBasic,gameTime+150,doubleUntil+150);
-          break;
         }
       }
       if (e.health>0 && gameTime>=nextBasic) {
         hits++;
-        const strikes=rollBasicAttackHits(e,gameTime);
+        const strikes=confirmedBasicAttackHits(e,gameTime);
         applyAlchemistPoison(e,gameTime);
         abilities.breakIce(e);
         for (const strike of strikes) applyEnemyDamage(e,strike.damage,gameTime);
         nextBasic=gameTime+basicAttackIntervalMs;
       }
       if (e.health>0 && useSkills) abilities.tick(step/1000);
-      if (e.health<=0) return {won:1,seconds:(gameTime-start)/1000,hits,used,received,left:life(player)/life(base)};
+      if (e.health<=0) return result(1);
       if ((gameTime-start-first)%interval===0 && !abilities.frozen(e)) {
-        receiveCharacterDamage(player,calculateDamage(e.strength,e.weapon,player.armor,e),gameTime);
+        damageTaken+=receiveEnemyHit(player,calculateDamage(e.strength,e.weapon,player.armor,e),gameTime);
         received++;
-        if (!actorAlive(player)) return {won:0,seconds:(gameTime-start)/1000,hits,used,received,left:0};
+        if (!actorAlive(player)) return result(0);
       }
       if (gameTime && gameTime%attributeTiming.tickMs===0) {
         regenerateActorResources(e,pulse);
         regenerateActorResources(player,pulse);
       }
     }
-    return {won:0,seconds:30,hits,used,received,left:life(player)/life(base),timeout:true};
+    return {...result(0),seconds:30,timeout:true};
   }
   function sequence(p,targets,seed) {
-    let kills=0, seconds=0, used=0, hits=0;
+    let kills=0, seconds=0, used=0, hits=0, damageTaken=0, spent=0, advances=0, damage=0;
     for (const target of targets) {
       if (kills) {
         // Another room, no old projectiles or ground pools. Keep cooldowns,
         // ongoing aura, all resource levels, overload and regeneration cadence.
         abilities.clearFloor();
         floor.enemies=[];
-        for (let i=step;i<=1000;i+=step) {
+        for (let i=step;i<=restMs;i+=step) {
           gameTime+=step;
           tickCharacterPassives(player,gameTime);
-          if (i<1000) {
+          if (i<restMs) {
             abilities.tick(step/1000);
             if (gameTime%attributeTiming.tickMs===0) regenerateActorResources(player,pulse);
           }
@@ -153,12 +159,15 @@ function simulate(seeds, seriesOnly) {
       }
       const result=duel(p,target,seed+kills*7349,true,kills>0);
       seconds+=result.seconds;
+      spent+=result.spent; advances+=result.advances; damage+=result.damage;
+      damageTaken+=result.damageTaken;
       used+=result.used;
       hits+=result.hits;
       if (!result.won) break;
       kills++;
     }
-    return {kills,seconds,used,hits,left:life(player)/life(p),energy:player.energy/p.maxEnergy};
+    return {kills,seconds,used,hits,damageTaken,left:life(player)/life(p),energy:player.energy/p.maxEnergy,
+      maxEnergy:p.maxEnergy,spent,advances,damage};
   }
   // Exercise damage without unlocking anything or awarding a second copy of loot.
   dropEnemyItem=()=>{}; showHealth=()=>{}; tellPlayer=()=>{}; addDamageNumber=()=>{};
@@ -194,11 +203,12 @@ function simulate(seeds, seriesOnly) {
             if (seriesOnly) {
               if(map.sequence.length!==5) throw Error("Five enemies required");
               const outcome=sequence(p,map.sequence,seed+Math.imul(d,113));
-              series.push({seed,route,race,job,build,d,level,...outcome});
+              series.push({seed,route,race,job,build,d,level,specialization:p.specialization,...outcome});
               continue;
             }
             const recovered={...p,health:0.1*p.maxHealth, energy:0.1*p.maxEnergy};
-            regenerateActorResources(recovered,pulse);
+            registerHeroCombat(recovered,0);
+            regenerateActorResources(recovered,pulse,attributeTiming.tickMs);
             const regen=(life(recovered)-.1*life(p))*1000/attributeTiming.tickMs;
             for (const [k,e] of map.samples.entries()) {
               const combatSeed=seed+Math.imul(d,113)+k*7349;
@@ -231,7 +241,7 @@ function simulate(seeds, seriesOnly) {
       }
     }
   }
-  return {series,rows,progress,casts,checks,origins,seeds};
+  return {series,rows,progress,casts,checks,origins,seeds,restMs};
 }
 
 function summarise(raw, chain) {
@@ -253,13 +263,12 @@ function summarise(raw, chain) {
       enemyHP:mean(a,r=>r.enemyHP),enemyArmor:mean(a,r=>r.enemyArmor),incoming:mean(a,r=>r.hit),
       survival60:mean(a,r=>r.survival),aliveAt60Pct:pct(a,r=>r.capped),
       regenCoversPct:pct(a,r=>r.regen*1.2>=r.hit),
-      coversAt60PctLifeOnly:pct(a,r=>r.regen*1.2*(r.race==="ghost"?1:.6)>=r.hit),
       basic:stats("basic"),mixed:stats("mixed")};
   }
   function five(a) {
     const wins=a.filter(r=>r.kills===5);
     return {n:a.length,completed:wins.length,percent:pct(a,r=>r.kills===5),
-      kills:mean(a,r=>r.kills),combatSecondsWon:mean(wins,r=>r.seconds),
+      kills:mean(a,r=>r.kills),combatSecondsWon:mean(wins,r=>r.seconds),damageTakenWon:mean(wins,r=>r.damageTaken),
       remainingPctWon:pct(wins,r=>r.left),energyPctWon:pct(wins,r=>r.energy)};
   }
   const groups=[], routes=[], perOrigin=[];
@@ -292,26 +301,31 @@ function summarise(raw, chain) {
 }
 
 async function main() {
+  const control=process.argv.includes("--control");
+  const wait=process.argv.includes("--wait");
+  if(wait && (control || !process.argv.includes("--series")))throw Error("--wait requires --series without --control");
   const out=require("node:child_process").execFileSync("git",
-    ["rev-parse","--path-format=absolute","--git-path","codex-evidence/P-DIAGNOSTICO-50-20261213"],
+    ["rev-parse","--path-format=absolute","--git-path","codex-evidence/P-MAESTRIA-20261215/"+(control?"no-combat-reduction":wait?"wait":"after")],
     {cwd:__dirname,encoding:"utf8"}).trim();
   if(process.argv.includes("--report")) {
     const read=name=>JSON.parse(fs.readFileSync(path.join(out,name+".json"),"utf8"));
     const summary=summarise(read("raw"),read("series"));
-    const dest=path.resolve(__dirname,"../docs/balanceamento/diagnostico-20261213");
-    fs.mkdirSync(dest,{recursive:true});
-    fs.writeFileSync(path.join(dest,"dados.json"),JSON.stringify(summary,null,2)+"\n");
+    fs.writeFileSync(path.join(out,"dados.json"),JSON.stringify(summary,null,2)+"\n");
     console.log({duels:summary.duels,series:summary.series,progression:summary.progression});
     return;
   }
   const h=await setup();
   h.inventory.close();
   h.run("stopGameClock();characterLoading.stop()");
+  // Disable only the new multiplier in the disposable VM for the paired control.
+  if (control) h.run("combatHealthMultiplier=()=>1");
   const seeds=[42,701,19061,90001,13017,27182,50021,31337];
   if(process.argv.includes("--smoke"))seeds.length=1;
   const seriesOnly=process.argv.includes("--series");
-  const result=h.run("("+simulate.toString()+")("+JSON.stringify(seeds)+","+seriesOnly+")");
-  if (seriesOnly) assert.equal(result.series.length,seeds.length*2*result.origins.length*4*4);
+  const restMs=process.argv.includes("--rest10")?10000:1000;
+  if(restMs===10000 && !seriesOnly)throw Error("--rest10 requires --series");
+  const result=h.run("("+simulate.toString()+")("+JSON.stringify(seeds)+","+seriesOnly+","+restMs+","+wait+")");
+  if (seriesOnly) assert.equal(result.series.length,seeds.length*2*result.origins.length*8*4);
   else assert.equal(result.rows.length,seeds.length*2*result.origins.length*4*result.checks.length*4);
   assert.equal(result.progress.length,seeds.length*100);
   for (const r of result.rows) {
@@ -320,7 +334,7 @@ async function main() {
     if(!r.skills)assert.deepEqual(r.basic,r.mixed);
   }
   fs.mkdirSync(out,{recursive:true});
-  fs.writeFileSync(path.join(out,seeds.length===1?"smoke.json":seriesOnly?"series.json":"raw.json"),JSON.stringify(result));
+  fs.writeFileSync(path.join(out,seeds.length===1?"smoke.json":!seriesOnly?"raw.json":restMs===10000?"series10.json":"series.json"),JSON.stringify(result));
   console.log({seeds:seeds.length,rows:result.rows.length,series:result.series.length,casts:result.casts});
 }
 main().catch(err=>{console.error(err);process.exitCode=1;});

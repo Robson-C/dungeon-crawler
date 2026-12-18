@@ -31,8 +31,9 @@ async function main() {
     const modifiers=run(`getTitleDefinition('${title}').effects.stats??{}`);
     const expected=run(`initialCharacterStats('${race}','${job}')`);
     for(const [stat,value]of Object.entries(modifiers))if(stat!=="maxHealth"&&stat!=="maxEnergy")expected[stat]+=value;
-    const health=(modifiers.maxHealth??0)+(modifiers.stamina??0)*10,energy=(modifiers.maxEnergy??0)+(modifiers.willpower??0)*10;
-    expected.armor+=(modifiers.stamina??0)/5;
+    const hp=v=>v<=10?10*v:100+(v-10)*5;
+    const health=(modifiers.maxHealth??0)+hp(expected.stamina)-hp(expected.stamina-(modifiers.stamina??0));
+    const energy=(modifiers.maxEnergy??0)+hp(expected.willpower)-hp(expected.willpower-(modifiers.willpower??0));
     if(race==='ghost'){expected.energy+=energy+health;expected.maxEnergy+=energy+health;}
     else {expected.health+=health;expected.maxHealth+=health;expected.energy+=energy;expected.maxEnergy+=energy;}
     const actual=run(`initialCharacterStats('${race}','${job}','${title}')`);

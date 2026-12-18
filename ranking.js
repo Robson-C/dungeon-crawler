@@ -55,7 +55,7 @@ function createPersonalRanking({repository=createRankingStore(),initialSamples=n
     return {id,endedAt,race:origin(value.race,raceDefinitions),characterClass:origin(value.characterClass,classDefinitions),
       title:value.title===null?null:{id:text(value.title?.id,80),name:text(value.title?.name)},
       level:integer(value.level,1),seed:integer(value.seed,0,4294967295),rules:text(value.rules),testMode:false,
-      score:cleanScore,stats,equipment,skills};
+      score:cleanScore,stats,equipment,skills,...(typeof value.mastery==="boolean"?{mastery:value.mastery}:{})};
   }
   function ordered(source,mode){
     // Stable sort: exact competitive ties keep the first registered result.

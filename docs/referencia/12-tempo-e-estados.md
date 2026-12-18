@@ -8,6 +8,8 @@ Fontes e símbolos desta página foram lidos; a execução de testes é discrimi
 
 ## Regra do relógio
 
+**14/12/2026 · Principal local.** A janela de [regeneração em combate](02-atributos-e-recursos.md) usa o relógio da simulação. O prazo acompanha o herói entre andares. A escolha de atributos congela o tempo restante. O inventário e a perda de foco mantêm a contagem. A nova partida começa com `combatUntil = 0`.
+
 Unidade de efeitos periódicos: **1 pulso = 0,5 s (500 ms)**. Nas descrições, dano por pulso é o aplicado a cada intervalo, não dano por segundo. A padronização textual da Frente2 não muda o relógio da simulação nem seus passos internos; os identificadores pcMs/durationPC continuam internos.
 
 Na partida viva a única pausa deliberada é a distribuição de pontos ao subir de nível. Inventário, escolha de habilidade, mira, blur e aba oculta não interrompem mundo. Menu fora da partida e morte encerram/param relógio da run.

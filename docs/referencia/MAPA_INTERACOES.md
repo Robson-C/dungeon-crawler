@@ -4,6 +4,11 @@
 
 # Mapa de dependências e interações
 
+## Vontade · Principal local · 15/12/2026
+
+- Raça, classe, título e pontos de nível determinam a liderança. [Vontade efetiva](02-atributos-e-recursos.md), incluindo itens, determina capacidade de Energia, regeneração usual e duração de novas recargas. O Fantasma soma Vida teórica e usa sua própria curva de regeneração.
+- [Sobrecarga](05-habilidades.md#sobrecarga) liga liderança e tempo restante ao custo, à mira, ao tooltip e ao gasto real. Compartilha prazos por habilidade, protege o Golpe Duplo e respeita a reserva vital do Fantasma e a dívida do Monge. [Comparação por estratégia](../balanceamento/sobrecarga-20261215/README.md).
+
 **CONSOLIDADO — 03/12/2026.** Rotas abaixo são do código ativo da Principal local. [Estado por cópia](ESTADO_DOS_SISTEMAS.md) é responsável por integração/publicação; não transportar este mapa como prova de que as frentes executam as mesmas regras. Fontes rastreadas por leitura; testes novos e históricos separados no [parecer](REVISAO_FINAL.md).
 
 [Índice](../../DOCUMENTACAO.md) · [Pendências](PENDENCIAS.md)
@@ -14,7 +19,7 @@
 | --- | --- | --- | --- |
 | Criação | raça/classe/título | preview e jogador inicial | game.js: updateCharacter, initialCharacterStats |
 | Equipamento | instâncias/slots | atributos, capacidades, habilidades | refreshEquipmentBonuses, syncEquipment |
-| Básico | Força/arma/fontes raciais e itens | dano, veneno, morte/XP/drop | rollBasicAttackHits, checkSwordHit |
+| Básico | Força, arma, fontes raciais, itens e nível de Ímpeto | dano, próximo nível de Ímpeto, veneno, morte/XP/drop | checkSwordHit, confirmedBasicAttackHits, rollBasicAttackHits |
 | Habilidades | fontes/slots, Poder, recursos, tempo | custo, recarga, efeitos, dano/cura | abilities.js: activate, cast, tick |
 | Equipes/Controle Mental | equipe e janela de controle, visibilidade, estados anteriores | seleção/clique, colisão, IA aliada/hostil, dano e morte única | isControlledAlly, isHostileTarget, enemyVictim, applyEnemyDamage |
 | Cinco novas habilidades | Poder/potência/máximo vital capturados; Fúria/defesa atuais | Bola crescente, pulsos de Aura, Fraqueza, Força/autoveneno de Raiva e aliado | abilities.js: snapshot, prepare, tickAura, syncControl; [05](05-habilidades.md) |
@@ -31,7 +36,7 @@
 
 Criação: Jogar sorteia raça/classe → jogador escolhe título/origem → combina raça/classe → deriva recursos com ajustes do título e Armadura → converte Vida do Fantasma se aplicável → resolve aparência → startRun zera run/inventário → enterFloor(1).
 
-Combate básico: clique seleciona inimigo → caminho/aproximação → cadência → varredura do golpe → sorteia físico e fontes → passivas de origem → conversão Anomalia se houver → Fúria → defesa → título → aplica veneno/renova → quebra eventual Gelo → retirada dos componentes enquanto alvo vivo → morte única → XP/pontuação/drop. Veneno passivo é aplicado no acerto e segue tick separado.
+Combate básico: clique seleciona inimigo → caminho/aproximação → cadência → varredura do golpe → sorteia físico e fontes → passivas de origem → conversão Anomalia se houver → Fúria e Ímpeto → defesa → título → registra Ímpeto para o próximo ataque → aplica veneno/renova → quebra eventual Gelo → retirada dos componentes enquanto alvo vivo → morte única → XP/pontuação/drop. Veneno passivo é aplicado no acerto e segue tick separado.
 
 Habilidade: tecla → fonte/slot válido → Energia/recarga → mira se necessária → revalidar destino e custo → gasto/compromisso → gravar recarga → cancelar ordem de movimento/ataque e golpes básico/pendente → efeito imediato/agendado → dano ou recuperação. Escolha de slot não lança habilidade.
 
@@ -46,29 +51,34 @@ Segundo plano: timestamp acumulado → passos limitados → mesmas regras de dan
 | Caso | Resultado observado no código | Referência |
 | --- | --- | --- |
 | Fantasma + Monge | Energia total inclui verde; habilidade exige livre e compromete custo em 4 s; regen cancela dívida primeiro | character-rules.js: spendEnergy, commitResource |
+| [Esqueleto](05-habilidades.md#modificadores-e-amostragem) + Sobrecarga, Monge, Cura e Berserker | Desconto após antecipação, conforme Vida já perdida antes de curar. Fúria mantém teto próprio. | abilityEnergyCost, castStatus, spendEnergy |
+| Fantasma + elementos | −20 nos quatro elementos. Alquimista começa com +10 de veneno. Elementalista evita negativos. Raiva usa a resistência efetiva. | initialCharacterStats, effectiveResistance, prepare |
 | Fantasma + Berserker | proporção de Energia perdida alimenta Fúria até 50% | abilities.js: outgoingDamageMultiplier |
 | Fantasma + Cura | permite animação/custo/recarga; recuperação de Vida é zero, sem cancelar dívida de Energia | cast, recoverResource |
 | Monge + recuperação | cancela dívida mais antiga, depois recupera total faltante | removeResourceDebt, recoverResource |
 | Boneco + Monge | capa perde imediatamente; só restante vira dívida; dívida impede condição de Vida cheia para recompor | receiveCharacterDamage, tickCharacterPassives |
-| Vampiro + teto | ×1,5 só na regen de Vida, depois da taxa comum limitada | regenerateActorResources |
+| [Vitalidade](02-atributos-e-recursos.md#regeneração) + recursos | Liderança de Vigor escolhe a curva de Vida. No Fantasma, troca Vontade por Vigor na Energia, mantendo o limite racial. Equipamento altera o valor efetivo | resourceRegenerationPerSecond |
+| Vampiro + teto | ×1,5 só na regeneração de Vida, depois da curva ativa e antes da redução em combate | regenerateActorResources |
+| Dano hostil do herói ou contra ele | [Vida natural ×0,5 por 3 s](02-atributos-e-recursos.md) na Principal local desde 14/12. Mantém cura ativa e Energia. Capa e dívida contam no impacto | registerHeroCombat, receiveEnemyHit, applyEnemyDamage |
 | Elementalista + raça/item/debuff | negativos iniciais zerados; resistências de equipamento dobradas; efetiva final entre 0–75 | initialCharacterStats, refreshEquipmentBonuses, effectiveResistance |
 | Anomalia + múltiplas fontes | sorteia fontes cruas, soma e converte para um tipo, aplica uma defesa | rollBasicAttackHits |
 | Robô + alvo/inatividade | cargas globais por acerto; terceiro descarrega; cada 1 s sem acerto perde 1 | rollBasicAttackHits, tickCharacterPassives |
-| Frasco + Poder/equipamento | 50 Poder escolhe 6 s/residual no lançamento; normal4s. Dano cheio30%/residual15% usa Poder/modificadores por pulso, independente da versão já lançada | poisonFlaskValues, cast, tickPoison |
+| [Maestria](05-habilidades.md#maestria-de-poder) + habilidades | Liderança própria ao lançar escolhe a versão. Poder com itens define potência e marcos de Isca e Controle. Registro atual salva a Maestria separada | hasMastery, skillPower, controlBonus, ranking-tooltips.js |
+| Frasco + Poder/equipamento | Maestria escolhe 6 s/residual no lançamento; normal4s. Dano cheio30%/residual15% usa Poder/modificadores por pulso, independente da versão já lançada | poisonFlaskValues, cast, tickPoison |
 | Frasco + sobreposição/alvos | Um relógio por inimigo; cheio prevalece dentro da área, residual fora por até2s limitado a poças evoluídas que o expuseram. Sem soma/pulsos extras; poça distante não prolonga | poisonTargets, tickPoison, clearFloor/reset |
 | Alquimista + Frasco | veneno passivo de três níveis independente da poça/residual; último acerto atualiza potência sem reiniciar tick | applyAlchemistPoison, tickAlchemistPoison, tickPoison |
 | Goblin + repetição | acessório extra entra nos itens equipados normalmente | getEquippedItems, abilityDuplicates |
 | Acumulador + categoria | conta extras repetidos equipados; Potência multiplica efeito; Utilidade recarga com piso 0,5 s | abilityPotency, abilityCooldown |
-| Corrente + Poder/alvos/resistência | Normal200/150/100/50%P; com50P,250/200/150/100%. Primeiro alvo clicado, três saltos para vivo mais próximo sem repetir/atravessar parede; cada um aplica resistência elétrica, não Armadura. Versão ao lançar, tooltip em ordem | chainLightningValues, cast, hurt, drawLightning |
-| Sopro + Poder/equipamento/mira | Com 50 Poder, alcance 5,28125 unidades/fator1,8; abaixo,4,0625unidades/fator1,5. Mira acompanha Poder até confirmar; chamas guardam alcance ao lançar. Mesmo cone/parede/corpo; dano de fogo aplica resistência, não Armadura | fireBreathValues, cast, cone, draw, drawFire |
-| Circular + Poder/equipamento | Com 50 Poder, raio 2,8125 unidades e fator 1,8 por alvo; abaixo, raio 1,875 unidades/fator 1,5. Parede/corpo preservados; rastro guarda raio ao lançar; não multiplica por quantidade | circularAttackValues, cast, circularPose |
-| Golpe Duplo + Poder/equipamento | 50 Poder efetivo escolhe três cortes ao lançar; troca posterior só altera o dano dinâmico dos impactos e o tooltip do próximo uso, não a quantidade já agendada | doubleAttackCuts, cast, beginDouble |
+| Corrente + Poder/alvos/resistência | Normal200/150/100/50% da potência; com Maestria,250/200/150/100%. Primeiro alvo clicado, três saltos para vivo mais próximo sem repetir/atravessar parede; cada um aplica resistência elétrica, não Armadura. Versão ao lançar, tooltip em ordem | chainLightningValues, cast, hurt, drawLightning |
+| Sopro + Poder/equipamento/mira | Com Maestria, alcance 5,28125 unidades/fator1,8; sem Maestria,4,0625unidades/fator1,5. Mira acompanha a Maestria até confirmar; chamas guardam alcance ao lançar. Mesmo cone/parede/corpo; dano de fogo aplica resistência, não Armadura | fireBreathValues, cast, cone, draw, drawFire |
+| Circular + Poder/equipamento | Com Maestria, raio 2,8125 unidades e fator 1,8 por alvo; sem Maestria, raio 1,875 unidades/fator 1,5. Parede/corpo preservados; rastro guarda raio ao lançar; não multiplica por quantidade | circularAttackValues, cast, circularPose |
+| Golpe Duplo + Poder/equipamento | Maestria escolhe três cortes ao lançar; troca posterior só altera o dano dinâmico dos impactos e o tooltip do próximo uso, não a quantidade já agendada | doubleAttackCuts, cast, beginDouble |
 | Estudioso + slots | sexto slot/tecla, mesma recarga por ID | slotCount, cooldowns, keydown |
 | Equipamento durante efeito | capacidades não curam; Pele guarda redução/prazo ao lançar, independente da recomposição de Armadura; vários danos leem atributo no impacto | refreshEquipmentBonuses, amount |
 | Morte + XP no mesmo passo | dívida/morte precede veneno e nível | updateSimulation |
-| Gancho + inimigo/mapa/herói | Dano físico no primeiro alvo, destino no herói do impacto; arraste até1s com varredura/corpos/baús. Bloqueia IA, aceita dano; com50P ao lançar, stun1s após terminar/incluir bloqueio | beginHookPull, tickHooks, hookControlled, updateEnemy |
+| Gancho + inimigo/mapa/herói | Dano físico no primeiro alvo, destino no herói do impacto; arraste até1s com varredura/corpos/baús. Bloqueia IA, aceita dano; com Maestria ao lançar, stun1s após terminar/incluir bloqueio | beginHookPull, tickHooks, hookControlled, updateEnemy |
 | Gelo + impactos/venenos | Básico multicomponente conta uma vez; cada corte/pulso positivo retira1s do denso ou quebra normal. Inclui Frasco e passivo Alquimista; P11 resolvida | checkSwordHit, tickAlchemistPoison, hurt, breakIce |
-| Gelo + término/reaplicação/morte | Remove prisão antes de estilhaçar100%P; reaplicar prende novamente só sobrevivente; ordem preservada e XP/loot únicos | cast, shatterIce, dealDamage, dropEnemyItem |
+| Gelo + término/reaplicação/morte | Remove prisão antes de estilhaçar100% da potência; reaplicar prende novamente só sobrevivente; ordem preservada e XP/loot únicos | cast, shatterIce, dealDamage, dropEnemyItem |
 | Básico + vários inimigos | primeiro contato válido marca swing.hit e retorna; máximo um alvo por golpe | checkSwordHit |
 | Pele + sobrevida/Monge/Fantasma | Reduz só físico após Armadura, podendo zerar; só o restante alcança sobrevida/recurso/compromisso. Elementos e custo não são reduzidos. [Regra](05-habilidades.md#pele-de-ferro--proteção-física-e-evolução-ativa-04122026) | reducePhysicalDamage, receiveCharacterDamage |
 | Isca + Poder/equipamento/impactos | Dois/quatro impactos conforme Poder ao criar; mudar fonte/Poder não modifica a Isca ativa. Cada golpe conectado conta; utilidade altera só recarga, mesma duração/atração/controle. [Regra](05-habilidades.md#isca-ilusória--evolução-ativa-04122026) | decoyHitCount, cast, hitDecoy, updateEnemy |
@@ -91,7 +101,8 @@ Raiva concede Força aditiva, capturada e removida sem apagar bônus do equipame
 | Fronteira | Entrada | Saída/efeito | O que não atravessa automaticamente |
 | --- | --- | --- | --- |
 | Instância → equipado | Objeto e slot compatíveis | Bônus/capacidade, habilidade e aparência da arma | Itens na mochila não contribuem; desenhar o item não concede status |
-| Equipado → atributos | Remove contribuição antiga e soma atual | Vigor/Armadura, capacidades, resistências, fontes elementais | Aumento de máximo por item não cura; capa não é Vida atual |
+| Origem, título e nível → [especialização](02-atributos-e-recursos.md#especialização-do-herói) | Composição inicial e cada ponto distribuído | Atributos próprios do painel de nível e identificação do líder | Empate no topo desativa. Equipamentos e Raiva não alteram a liderança. Perder a liderança em Força zera [Ímpeto](03-combate-e-efeitos.md#ímpeto) |
+| Equipado → atributos | Troca bônus e calcula a diferença na [curva do Vigor total](02-atributos-e-recursos.md) | Vida, conversão do Fantasma, Armadura direta, resistências e fontes elementais | Aumento de máximo por item não cura. A capa é independente da Vida atual |
 | Habilidade → combate | Custo livre, ID, alvo e modificadores | Recarga, efeito/dano/recuperação | Dano elemental do equipamento não é acrescentado automaticamente à habilidade |
 | Dano → recurso vital | Componente após mitigação | Capa imediata → Vida/Energia ou dívida → possível morte | Cura de Vida não vira Energia nem cura a capa |
 | Derrota → recompensa | Saúde 0, dropRolled falso | XP/pontos/drop uma vez | Recolher item não reabre o sorteio de morte |
@@ -104,7 +115,7 @@ Para mudanças futuras, seguir a cadeia até o consumidor final e reconferir mor
 
 ## Fronteiras futuras — planejamento07/12/2026
 
-[Plano canônico](../planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking liga resultado imutável, perfil e fim/reinício; comparação/proteção/ordenação liga instância de item, slots, venda, sacrifício e concessão de habilidades; fila de assets liga seleção, pré-início, armazenamento/versionamento e offline, sem pausar simulação; Cura evoluída ligará regeneração natural, Vampiro, Monge, Fantasma e teto, mas ainda não existe no código. Cache de minimapa/retrato precisa invalidar em mudanças e restauração de contexto. Todas essas conexões adicionais são planejadas, não ativas.
+[Plano canônico](../planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking liga resultado imutável, perfil e fim/reinício; comparação/proteção/ordenação liga instância de item, slots, venda, sacrifício e concessão de habilidades; fila de assets liga seleção, pré-início, armazenamento/versionamento e offline, sem pausar simulação; [Cura evoluída](05-habilidades.md#cura-evoluída) está ativa desde a integração de 15/12 e interage com Vitalidade, Vampiro, Monge, combate e Sobrecarga. Não bonifica Energia do Fantasma nem a capa de neve. Cache de minimapa/retrato precisa invalidar em mudanças e restauração de contexto. Consultar o estado vigente de cada fluxo na matriz de sistemas.
 
 ## Ranking IndexedDB — interações atuais
 

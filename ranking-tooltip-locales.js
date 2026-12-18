@@ -4,6 +4,7 @@
 // numbers verbatim first; translating text must never change combat values.
 const rankingTooltipLocales = {
   "en": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "Natural Health regeneration +{0}% for {1} s. Reuse refreshes without stacking.",
     "Recarga": "Cooldown",
     "Físico": "Physical",
     "Fogo": "Fire",
@@ -73,6 +74,7 @@ const rankingTooltipLocales = {
     "Controle mais duradouro.": "Longer control."
   },
   "es": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "Regeneración natural de Vida +{0}% durante {1} s. Reutilizar renueva sin acumular.",
     "Recarga": "Recarga",
     "Físico": "Físico",
     "Fogo": "Fuego",
@@ -142,6 +144,7 @@ const rankingTooltipLocales = {
     "Controle mais duradouro.": "Control más duradero."
   },
   "ru": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "Естественная регенерация Здоровья +{0}% на {1} с. Повторное применение обновляет время без суммирования.",
     "Recarga": "Перезарядка",
     "Físico": "Физический",
     "Fogo": "Огонь",
@@ -168,7 +171,7 @@ const rankingTooltipLocales = {
     "Causa um impacto de veneno e enfraquece um inimigo por {0} s.": "Наносит разовый урон ядом и ослабляет врага на {0} с.",
     "Ganha Força por {0} s e sofre autoveneno contínuo, que pode matar.": "Даёт Силу на {0} с, но отравляет вас. Яд может убить.",
     "Um inimigo vira aliado, segue você e combate outros inimigos.": "Враг становится союзником, следует за вами и сражается с врагами.",
-    "Distrai inimigos por até {0} s e resiste a {1} golpes.": "Отвлекает врагов до {0} с и выдерживает {1} удара.",
+    "Distrai inimigos por até {0} s e resiste a {1} golpes.": "Отвлекает врагов до {0} с. Число ударов — {1}.",
     "Recupera sua Vida imediatamente.": "Мгновенно восстанавливает Здоровье.",
     "Dano · {0} cortes": "Урон · {0} удара",
     "Dano": "Урон",
@@ -182,7 +185,7 @@ const rankingTooltipLocales = {
     "Duração": "Длительность",
     "Resistência da isca": "Прочность приманки",
     "Cura": "Лечение",
-    "{0} golpes": "{0} удара",
+    "{0} golpes": "Ударов — {0}",
     "Dano base, antes da defesa do alvo.": "Базовый урон до защиты цели.",
     "Após a Armadura. Não acumula.": "После Брони. Не складывается.",
     "{0} pulso = {1} s. Até {2} pulsos; mínimo de {3} após a resistência.": "{0} импульс = {1} с. До {2} импульсов; минимум {3} после сопротивления.",
@@ -203,7 +206,7 @@ const rankingTooltipLocales = {
     "Gelo denso: golpes reduzem sua duração.": "Плотный лёд: удары сокращают длительность.",
     "Atordoa por {0}s após puxar.": "Оглушает на {0}с после притягивания.",
     "Proteção mais forte e duradoura.": "Более сильная и долгая защита.",
-    "Resiste a {0} golpes.": "Выдерживает {0} удара.",
+    "Resiste a {0} golpes.": "Число ударов — {0}.",
     "Acumula mais dano ao crescer.": "Накапливает больше урона при росте.",
     "Chamas mais amplas e intensas.": "Более широкое и сильное пламя.",
     "Reduz ainda mais o dano do inimigo.": "Ещё сильнее снижает урон врага.",
@@ -211,6 +214,7 @@ const rankingTooltipLocales = {
     "Controle mais duradouro.": "Более долгий контроль."
   },
   "zh-CN": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "自然生命回复提高{0}%，持续{1}秒。再次使用刷新时间，不叠加。",
     "Recarga": "冷却",
     "Físico": "物理",
     "Fogo": "火焰",
@@ -280,6 +284,7 @@ const rankingTooltipLocales = {
     "Controle mais duradouro.": "控制持续更久。"
   },
   "de": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "Natürliche Lebensregeneration +{0}% für {1} s. Erneutes Wirken erneuert die Dauer ohne Stapelung.",
     "Recarga": "Abklingzeit",
     "Físico": "Physisch",
     "Fogo": "Feuer",
@@ -349,6 +354,7 @@ const rankingTooltipLocales = {
     "Controle mais duradouro.": "Längere Kontrolle."
   },
   "fr": {
+    "Regeneração natural de Vida +{0}% por {1} s. Reutilizar renova, sem acumular.": "Régénération naturelle de Vie +{0}% pendant {1} s. Réutiliser renouvelle la durée sans cumul.",
     "Recarga": "Recharge",
     "Físico": "Physique",
     "Fogo": "Feu",

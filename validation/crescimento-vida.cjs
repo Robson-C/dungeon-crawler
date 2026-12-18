@@ -24,7 +24,7 @@ async function main(){
   // These are isolated offensive duels, not a claim that a hero survives a full run.
   const report=run(`(()=>{
     const oldStats=(type,level)=>{const stats={...enemyBaseAttributes[type],level};
-      for(const stat of enemyGrowthStats)stats[stat]+=level-1;return withFullResources(stats);};
+      for(const stat of enemyGrowthStats)stats[stat]+=level-1;return withFullResources(stats,enemyHealthFromStamina);};
     const checkpoints=[1,5,15,30,50],rows=[],snapshots=[];
     const avg=range=>range?(range.min+range.max)/2:0;
     function gearValue(item,power){

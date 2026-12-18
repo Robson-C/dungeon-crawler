@@ -44,6 +44,8 @@ Exemplo: arma nível 11 tem s=3 e dano 3–11; extra Força+3. Em categorias com
 
 ## Drop, baús e coleta
 
+**Principal local · 16/12/2026.** `launchGroundItem` reserva uma célula (16 unidades do mapa) além dos limites da área de descida para itens de chefe, inimigo comum e baú. Se o lançamento puder atingir essa margem, considera o destino original e os centros do anel externo do piso 5 × 5 ao redor da saída. Prioriza o lado em que o jogador está no momento do lançamento, com caminho direto sem parede nem baú. Entre opções equivalentes, prefere células sem outro item. Se esse lado estiver bloqueado, permite outro pouso seguro. A escolha de destino não consome sorteios. Se nenhum ponto servir, o baú mantém os itens pendentes e o andar preserva as instâncias dos drops de inimigos para nova tentativa enquanto o jogador estiver nele. [Teste de regressão](../../validation/drop-escada.cjs).
+
 Comum morto sorteia uma vez: 50% de um item. Chefe gera 1–3 garantidos. Salto 420 ms, quique 180 ms; figura morta desvanece 180 ms. launchGroundItem tenta pousos sem parede/baú. Auto-coleta exige vivo, mesma célula, linha livre, item no chão e vaga. Mochila cheia conserva item.
 
 Baú sólido: sorteio 0/1/2 em 50/40/10%, sujeito a locais disponíveis; dois itens após 240 ms, animação 360 ms. Sem pouso válido conserva objetos pendentes e tenta depois. Desde a correção de 03/12/2026, openChest/updateChests usam actorAlive: Fantasma vivo por Energia abre e recebe itens normalmente; morte ou encerramento bloqueiam. P01 resolvido, com regressão das dez classes e coleta.

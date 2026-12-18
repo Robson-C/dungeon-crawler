@@ -1,3 +1,41 @@
+## Versão consolidada · 18/12/2026
+
+[Conteúdo, testes e sincronização](docs/publicacoes/20261218/README.md). As indicações locais ou de publicação pendente dos registros anteriores referem-se às respectivas datas.
+
+## Inimigos · bases fixas e progressão · 17/12/2026 · Principal local
+
+Regra de balanceamento para todos os andares e tipos de inimigo. Cada tipo usa [uma única ficha base](docs/referencia/08-inimigos-e-chefes.md). Calcular o bônus de andar pela fórmula de crescimento, sem criar versões do tipo por andar. Rato parte de 26 de Força e Slime azul de 5 de Vigor, 50 de Vida e 0 de resistência a veneno. Chefe opcional mantido com Vida ×2 e tamanho ×1,5. [Simulações e decisão](docs/balanceamento/inimigos-20261217/README.md). Sem publicação.
+
+A curva atual, os itens e os títulos já funcionam. O próximo trabalho é equilibrar manualmente os andares 2–5, medir a transição de dificuldade e usar os resultados para revisar o crescimento dos inimigos. Depois vêm o balanceamento dos itens e, por último, dos títulos. Preservar a liberdade de aceitar riscos ou jogar com cautela. As taxas de sobrevivência desses estilos podem diferir.
+
+## Esqueleto e Fantasma · 17/12/2026
+
+[Regras raciais](docs/referencia/04-racas-classes-e-titulos.md) aplicadas na Principal local. [Comparação do primeiro andar](docs/balanceamento/racas-20261217/README.md). Sem publicação.
+
+## Cura e Humano Aventureiro · 15/12/2026 · Principal local
+
+[Integração da Frente 2](docs/integracoes/cura-humano-20261215/README.md). [Cura evoluída](docs/referencia/05-habilidades.md#cura-evoluída) ativa com Maestria. [Oito golpes básicos do Humano Aventureiro](docs/referencia/13-arte-e-animacao.md#humano-aventureiro) aprovados na Frente 2 e integrados na Principal. Sem publicação.
+
+## P-SOBRECARGA-20261215 · identificação, Ímpeto, Vitalidade e Sobrecarga ativos na Principal local
+
+[Plano vivo das quatro especializações](docs/planejamento/ESPECIALIZACOES.md). Liderança única desde a criação, sem itens nem efeitos temporários. [Ímpeto](docs/referencia/03-combate-e-efeitos.md#ímpeto) implementado e testado. [Vitalidade](docs/referencia/02-atributos-e-recursos.md#regeneração) implementada e testada. [Comparação com a versão anterior](docs/balanceamento/vitalidade-20261215/README.md). [Sobrecarga](docs/referencia/05-habilidades.md#sobrecarga) e curva de Energia implementadas e testadas. [Simulações](docs/balanceamento/sobrecarga-20261215/README.md). A integração posterior da Cura está registrada acima. [Maestria de Poder](docs/referencia/05-habilidades.md#maestria-de-poder) ativa na Principal local em 15/12, com as 15 habilidades e [simulações comparativas](docs/balanceamento/maestria-20261215/README.md). [Indicador da partida](docs/interface/especializacoes-20261216/README.md) ativo na Principal local em 16/12. Testes em partidas pendentes. Sem publicação. O ajuste fino do Vigor fica para a comparação conjunta. Sem integração ou publicação.
+
+## P-VIGOR-20261215 · aplicado na Principal local
+
+[Vigor total](docs/referencia/02-atributos-e-recursos.md) implementado e [comparado com o ensaio anterior](docs/balanceamento/vigor-20261215/README.md). Revisar a sobrevivência com intervalos curtos antes de considerar o balanceamento encerrado. Força, Poder, Vontade e inimigos preservados nesta etapa. P-CURA-50 concluída na Frente 2, ainda sem integração na Principal.
+
+## P-REGEN-20261214 · concluída na Principal local
+
+[Vida natural pela metade em combate](docs/referencia/02-atributos-e-recursos.md) aplicada e [simulações repetidas](docs/balanceamento/regen-20261214/README.md) sobre `061b568`. Sem integração na Frente 2 ou publicação. [Poder ofensivo](docs/planejamento/BALANCEAMENTO_20261213.md) segue para decisão, inclusive a curva abaixo de 10. Os registros anteriores descrevem o estado nas datas das entregas.
+
+## Duas frentes ativas no PC do serviço · 14/12/2026
+
+A [Principal coordena a Frente 2](COORDENACAO.md), que trabalha com uma cópia jogável reduzida. A Frente 3 foi encerrada. A fonte viva dos planos está na Principal. Esta mudança não atribui tarefas de jogo nem altera o balanceamento ou a revisão de arte.
+
+## Coordenação pela Principal · 14/12/2026
+
+Base comum neste PC em `061b568`. A Principal organiza as entregas, inclusive as solicitadas diretamente nas Frentes 2 e 3. Consultar o [protocolo e os três status vivos](COORDENACAO.md) antes de distribuir tarefas. A sincronização não atribuiu novas funcionalidades. O [balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md) segue planejado e a [revisão de sprites](docs/arte/revisao-sprites/RETOMADA.md) aguarda escolha da próxima direção.
+
 ## P-INTEGRACAO-PUBLICACAO-20261213 — PUBLICADA EM ORIGIN/MASTER
 
 Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O GitHub confirmou o commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f) em HEAD e master. O commit seguinte registra somente este recibo.
@@ -185,7 +223,7 @@ Catálogo completo em pt-BR/en/es/ru/zh-CN/de/fr: retorno, abas, filtros, famíl
 
 ## Decisões vigentes de próximos fluxos — 07/12/2026
 
-[Plano canônico](docs/planejamento/PROXIMOS_FLUXOS_20261207.md): ranking/recordes, carregamento do escolhido e fila automática lenta após30s, comparação/proteção/organização cíclica categoria→nível→nome, indicação de habilidades, otimizações de minimapa/retrato/scripts. Ordem definida: balanceamento→sons→novos inimigos/conteúdo. Cura evoluída+50%regen natural/5s aos50Poder é planejada, não ativa. [Estado real](docs/referencia/ESTADO_DOS_SISTEMAS.md). Este pedido autoriza documentação, não implementação dos novos fluxos nem envio às frentes. Históricos abaixo não sobrepõem essas decisões.
+[Plano e situação dos fluxos](docs/planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking pessoal, carregamento prioritário, fila de sprites, organização do inventário e Cura com Maestria já estão ativos. Balanceamento precede áudio e novo conteúdo. A exigência original de 50 de Poder foi substituída pela liderança em Poder.
 
 > **P-RESOLUCAO-PRODUCAO-20261207 — APLICADO/VALIDADO LOCALMENTE:** [Entrega e evidências](docs/desempenho/resolucao-20261207/README.md); [plano de origem](docs/planejamento/RESOLUCAO_PERSONAGENS_20261207.md). 100 combinações, 200 atlas a 50%, estáticos originais, pacote 157,41 MiB. Visual nativo/rede pendentes; outras frentes não sincronizadas; sem publicação.
 
@@ -353,7 +391,7 @@ Teto planejado de redução: 75% para físico por Armadura e 75% por resistênci
 
 **Armadura por Vigor confirmada:** 1 ponto de Armadura a cada 5 de Vigor, com frações internas e exibição arredondada para baixo. Os valores raciais de Armadura abaixo são totais iniciais e já incluem a contribuição inicial; nunca somar `Vigor/5` novamente sobre a tabela. Recalcular por componentes/variação conforme orientação de implementação abaixo. A expressão anterior `(Vigor−10)/5` com piso zero não é mais a regra genérica.
 
-**Recarga por Vontade — fórmula aprovada na Frente 2:** `base × 100 / (100 + max(0, Vontade efetiva − 10))`, nas duas categorias. Abaixo de 10 não há penalidade adicional de recarga. A antiga tabela de exemplos foi superada. O benefício racial de 10% do Esqueleto permanece separado; piso, ordem com Acumulador e fixação do relógio ainda têm conciliação técnica pendente, conforme seção de habilidades abaixo.
+**Recarga por Vontade — fórmula aprovada na Frente 2:** `base × 100 / (100 + max(0, Vontade efetiva − 10))`, nas duas categorias. Abaixo de 10 não há penalidade adicional de recarga. A antiga tabela de exemplos foi superada. A regra racial atual do Esqueleto está no capítulo 05.
 
 Detalhes e histórico em [ATRIBUTOS_E_TEMPO.md](ATRIBUTOS_E_TEMPO.md). Esta consolidação prevalece quando corrigir as propostas anteriores.
 
@@ -365,7 +403,7 @@ O usuário aceitou esta rodada como boa base inicial. Não houve simulação com
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Humano | 10 | 10 | 10 | 10 | 10 | 50 | 100 | 100 |
 | Dragão | 11 | 14 | 8 | 8 | 7 | 48 | 80 | 80 |
-| Esqueleto | 10 | 9 | 8 | 14 | 6 | 47 | 80 | 140 |
+| Esqueleto | 10 | 9 | 9 | 13 | 8 | 49 | 90 | 115 |
 | Vampiro | 10 | 10 | 10 | 9 | 5 | 44 | 100 | 90 |
 | Goblin | 10 | 9 | 9 | 10 | 7 | 45 | 90 | 100 |
 | Fantasma | 9 | 9 | 10 | 10 | 6 | 44 | — | 200 |
@@ -381,7 +419,7 @@ O usuário aceitou esta rodada como boa base inicial. Não houve simulação com
 | Esqueleto | −15 | 0 | 20 | 0 |
 | Vampiro | 0 | 0 | 0 | 0 |
 | Goblin | 0 | 0 | 0 | 0 |
-| Fantasma | 0 | 0 | 0 | 0 |
+| Fantasma | −20 | −20 | −20 | −20 |
 | Demônio | 30 | −25 | 0 | 0 |
 | Robô | −20 | 0 | 0 | 25 |
 | Anomalia | 0 | 0 | 0 | 0 |
@@ -393,10 +431,10 @@ Resistências são pontos percentuais, mostrados sem símbolo de porcentagem no 
 
 - **Humano:** neutro; sem bônus, penalidade ou passiva especial.
 - **Dragão:** +1 Força e +4 Poder; paga −2 Vigor, −2 Vontade e −3 Armadura; Sopro inicial. Não somar outro multiplicador racial de potência sem nova decisão.
-- **Esqueleto:** +4 Vontade, resistência a veneno 20 e recargas raciais 10% menores; paga −1 Poder, −2 Vigor, −4 Armadura e fogo −15. Proposta de composição: multiplicar por 0,90 a recarga restante depois de Vontade, sem subtrair dez pontos percentuais. Conferir com fórmula final.
+- **Esqueleto** tem Vontade Inabalável. [Custo e recarga vigentes](docs/referencia/05-habilidades.md#modificadores-e-amostragem).
 - **Vampiro:** +50% regeneração natural de Vida, podendo ultrapassar o teto normal; paga −1 Vontade e −5 Armadura. Não multiplica Cura nem Energia.
 - **Goblin:** sétimo slot aceitando um anel ou colar adicional, abaixo do personagem entre botas e anel, conforme referência do usuário. É slot normal: concede atributos, participa de trocas/restrições e disponibiliza habilidade seguindo as mesmas regras de qualquer slot, sem fluxo especial ou slot de habilidade extra. Paga −1 Poder, −1 Vigor e −3 Armadura. Sugestões anteriores de velocidade de ataque/aprender habilidades por sacrifício foram superadas.
-- **Fantasma:** converte toda a Vida máxima que teria em Energia. Reserva = máximo de Vida derivado de Vigor e bônus + máximo normal de Energia. Exemplo 10 Vigor/10 Vontade = 200 Energia; não é bônus fixo de 100 nem Vontade × 20. Vigor continua valendo para reserva e Armadura, mas não há regeneração de Vida. Só regenera Energia pela Vontade, sobre a reserva unificada; dano pós-defesa e custos de habilidades consomem a mesma reserva, zero causa morte. Paga −1 Força, −1 Poder e −4 Armadura. Vida atual/máxima funcional bloqueada em zero, barra cinza/inativa e Energia dourada. Se adquirir Cura, pode lançá-la: paga custo/recarga normais e mostra animação, sem recuperar recurso. Não converter Cura para Energia. Exigir `Energia − custo >= 1` antes de mirar/lançar; não dar Energia de brinde nem baratear custo. Berserker usa proporção de Energia perdida com bônus máximo de 50%, incluindo perdas por habilidades e por dano. Demais detalhes de implementação abaixo.
+- **Fantasma** soma Vida e Energia em uma reserva de Energia. Resistências raciais de −20 nos quatro elementos. [Valores e interações](docs/referencia/04-racas-classes-e-titulos.md#esqueleto-e-fantasma--17122026).
 - **Demônio:** cada básico conectado acrescenta fogo bruto `(Força + Poder) × 0,20 × aleatório entre 0,70 e 1,30`, usando atributos efetivos. Com 10/10, média 4 e intervalo 2,8–5,2; frações internas preservadas e números visíveis para baixo. Independe do dano da arma; soma ao fogo dos itens antes da resistência, sem recursão. Paga −1 Vigor, −1 Vontade e −3 Armadura; fogo 30 e gelo −25, elétrica zero. Não penalizar Força/Poder para financiar essa passiva. A fórmula antiga de porcentagem do dano físico foi substituída.
 - **Robô:** a cada três ataques básicos acertados, o terceiro acrescenta raio de 45% da parcela física bruta daquele ataque e descarrega o contador. Conta ataques, não componentes elementais; habilidades e descarga não carregam contador. Cargas pertencem ao personagem, mantidas ao trocar alvo ou andar. Cada segundo consecutivo sem acertar um básico remove uma carga, até zero; um novo acerto reinicia o intervalo de inatividade. +1 Força/+1 Armadura; paga −2 Poder/−2 Vontade; elétrica 25 e fogo −20.
 - **Anomalia:** primeiro sorteia normalmente o dano físico bruto (Força + arma) e todas as fontes de dano elemental imediato dos itens. Soma tudo sem Armadura, resistência, arredondamento visível ou mínimos pós-defesa; depois sorteia um entre físico/fogo/gelo/veneno/elétrico, chances iguais. O alvo recebe um único evento, valor e tipo, e aplica somente a defesa correspondente uma vez. Exemplo 15 físico + 4 fogo sorteado = 19 antes da defesa final. Duas fontes de fogo e outras fontes de raio/gelo entram na mesma soma; não conservar os eventos separados. Não adiciona dano por converter. Paga −2 Armadura e imprevisibilidade de enfrentar a resistência errada. Dano periódico independente, como o futuro veneno do Alquimista, não é convertido automaticamente.
@@ -410,10 +448,10 @@ Não repetir os modificadores de atributos/resistências, pois já aparecem no p
 | --- | --- |
 | Humano | Sem bônus ou penalidades raciais. |
 | Dragão | Destrutivo, porém um pouco frágil. Começa com Sopro de Fogo. |
-| Esqueleto | Sustentado pela Vontade, possui Energia abundante e recargas 10% menores. |
+| Esqueleto | Cada 1% de Vida perdida reduz o custo das habilidades em 1%, até 99%. Mínimo de 1 Energia. |
 | Vampiro | Regenera Vida 50% mais rápido, podendo ultrapassar o limite de regeneração. |
 | Goblin | Ganancioso e frágil. Pode equipar um anel ou colar adicional. |
-| Fantasma | Sua Vida é convertida em Energia, usada para sobreviver e lançar habilidades. Morre ao zerá-la. |
+| Fantasma | Vida vira Energia. Dano e habilidades a consomem. Morre ao zerá-la. −20 em todas as resistências. |
 | Demônio | Seus ataques básicos causam dano de fogo adicional baseado na soma de Força e Poder. |
 | Robô | Acumula sobrecarga ao atacar. A cada terceiro acerto básico, descarrega essa energia no inimigo como dano elétrico adicional. |
 | Anomalia | Um ser caótico cujos ataques básicos convertem todo o dano em físico ou qualquer elemento, aleatoriamente. |
@@ -434,7 +472,7 @@ O usuário confirmou as regras acima e pediu seu registro para a Frente 3, que c
 
 - Usar a tabela racial aceita sem reabrir números nesta revisão. Força/Poder/Vigor/Vontade e Armadura são valores totais do início antes de classe/título/itens. Resistências, bônus raciais e habilidade inicial são exatamente os listados.
 - Armadura por Vigor = `Vigor efetivo / 5`. Para não duplicar o valor já incluído na tabela, uma decomposição equivalente é `Armadura = Armadura racial inicial − Vigor racial inicial/5 + Vigor efetivo/5 + modificadores diretos de Armadura`. Vigor efetivo inclui classe, título, itens e pontos; modificadores diretos não devem conter novamente a contribuição de Vigor. Preservar frações internas, aplicar limites de redução só no cálculo do dano, mostrar inteiros para baixo. Exemplo Humano: 10 Vigor/10 Armadura; subir a 15 Vigor sem outro bônus produz 11 Armadura, não 13. Recalcular derivadas ao mudar equipamento, não acumular incrementos duplicados.
-- A fórmula de recarga por Vontade foi definida na entrega posterior da Frente 2 registrada abaixo; não usar a tabela antiga de exemplos. Esqueleto mantém fator racial 0,90 separado; confirmar ordem/piso e evitar reaplicar a redução em refreshes sucessivos.
+- A fórmula de recarga por Vontade foi definida na entrega posterior da Frente 2 registrada abaixo; não usar a tabela antiga de exemplos. A revisão racial de 17/12 removeu o fator de recarga do Esqueleto.
 - Somar atributos e modificadores de classe/título/itens antes de calcular máximos. Troca de equipamento não recupera recursos atuais: conserva o valor corrente e limita ao novo máximo ao diminuir. Essa regra inclui a reserva do Fantasma e a capa de neve; aumentar a capacidade não preenche gratuitamente. Preservar o comportamento atual dos pontos de nível: Vigor/Vontade aumentam máximo e corrente em 10 por ponto, convertidos para a reserva única no Fantasma.
 - No Fantasma, manter o máximo de Vida teórico derivado para conversão, mas Vida funcional atual/máxima em zero e barra cinza. Auditar verificações de vivo/morto, regeneração, habilidade, alvo do inimigo, loja/reforja e fim da run: Vida zero não representa morte dele; Energia zero representa. Não usar Vida fictícia positiva como correção visual ou duplicar regenerações.
 - Cura adquirida por item ou classe funciona no Fantasma como lançamento sem recuperação: animação, custo e recarga normais, sem Vida/Energia recuperada. A disponibilidade de Cura segue as regras normais de fonte/slot; não barrar só por Vida cheia/zero se o Fantasma está vivo. Exigir Energia restante de pelo menos 1 tanto antes de abrir mira quanto na confirmação de qualquer habilidade, sem descontar/cooldown em lançamento rejeitado. Para outras raças, zerar Energia continua permitido.
@@ -516,7 +554,7 @@ Esta seção consolida as decisões posteriores da conversa Principal por pedido
 - Equipamentos equipados com a mesma habilidade aumentam o benefício a partir da segunda ocorrência. Um item = normal; dois = uma repetição adicional; três = duas. Não contar mochila ou atributo Poder como cópias. Slot extra de Goblin segue as mesmas regras comuns.
 - Potência: `coeficiente original × (1 + 0,20 × repetições adicionais)`. Habilidade de 100% Poder passa a 120%/140%; de 200% passa a 240%/280%. Não aumenta Poder real nem libera evolução 50 por bônus virtual.
 - Utilidade: **−20 pontos percentuais de recarga por repetição adicional**, aditivos, não a fórmula anterior de divisão por `1+0,20n`. Com duas/três/seis ocorrências: 20%/40%/100% de redução. Mesma habilidade continua com recarga compartilhada entre slots/fontes.
-- Sugestão de recarga mínima de **0,5s por habilidade** para evitar chamadas quase simultâneas permanece parâmetro a fechar na Frente 2; não foi confirmado separadamente como número final. Interação com Vontade/fator racial de Esqueleto e efeitos em andamento será consolidada junto da classificação, sem assumir que 100% cria chamadas ilimitadas no mesmo instante.
+- A recarga mínima e a antecipação seguem o [capítulo 05](docs/referencia/05-habilidades.md#modificadores-e-amostragem).
 
 ### Elementalista — ordem confirmada
 

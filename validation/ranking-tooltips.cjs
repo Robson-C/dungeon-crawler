@@ -7,7 +7,7 @@ const templateKey=value=>{let i=0;return value.replace(/\d+(?:,\d+)?/g,()=>`{${i
 const cls=(node,name)=>all(node,n=>(n.className||"").split(" ").includes(name));
 async function main(){
  const h=setup(),{run,el,document}=h;await run("ranking.ready");run(read("validation/ranking-fixture.js"));
- run('globalThis.fixture=rankingFixtureRecord("hover",{race:"goblin",job:"accumulator"});fixture.stats.power=50;fixture.stats.willpower=30;fixture.skills=abilityCatalog.slice(0,5).map(s=>({id:s.id,name:s.name,fixed:false}));fixture.equipment.forEach(i=>i.details.push("Habilidade: Golpe Duplo"));');
+ run('globalThis.fixture=rankingFixtureRecord("hover",{race:"goblin",job:"accumulator"});fixture.mastery=true;fixture.stats.power=30;fixture.stats.willpower=30;fixture.skills=[...abilityCatalog.slice(0,4),abilityCatalog.find(s=>s.id==="heal")].map(s=>({id:s.id,name:s.name,fixed:false}));fixture.equipment.forEach(i=>i.details.push("Habilidade: Golpe Duplo"));');
  // A single recorded skill per equipment item; do not count the weapon's Heal
  // and Double twice. Repeated actual grants test the Accumulator multiplier.
  run('fixture.equipment[0].details=fixture.equipment[0].details.filter(s=>s!=="Habilidade: Cura");ranking.record(fixture)');await run("ranking.flush()");
@@ -30,10 +30,10 @@ async function main(){
    }
    const recorded=run("fixture"),catalog=run("abilityCatalog");
    for(const [index,button]of skills.entries()){
-     const definition=catalog[index];assert(!button.title);await button.fire("focus");assert(!skill().hidden);assert(item().hidden);
+     const definition=catalog.find(s=>s.id===recorded.skills[index].id);assert(!button.title);await button.fire("focus");assert(!skill().hidden);assert(item().hidden);
      assert.equal(cls(skill(),"ability-tooltip-name")[0].textContent,run(`rankingContentLocales[${JSON.stringify(locale)}].skill.${definition.id}`));
-     const actor={...recorded.stats,race:recorded.race.id,characterClass:recorded.characterClass.id};
-     const model=run(`describeAbilityTooltip(abilityCatalog[${index}],${JSON.stringify(actor)},{items:fixture.equipment.map(item=>({grantedAbility:tr.savedAbility(item)})),key:'${index+1}'})`);
+     const actor={...recorded.stats,specialization:"mastery",race:recorded.race.id,characterClass:recorded.characterClass.id};
+     const model=run(`describeAbilityTooltip(abilityCatalog.find(s=>s.id===${JSON.stringify(definition.id)}),${JSON.stringify(actor)},{items:fixture.equipment.map(item=>({grantedAbility:tr.savedAbility(item)})),key:'${index+1}'})`);
      assert.equal(cls(skill(),"ability-tooltip-cost")[0].textContent,model.cost);
      assert.equal(cls(skill(),"ability-tooltip-cooldown")[0].textContent,model.cooldown);
      for(const [field,css]of [["description","description"],["evolution","evolution"],["power-label","power-label"],["power","value"],["note","note"],["type","type"]]){
@@ -67,20 +67,20 @@ async function main(){
  const selected=cls(el("ranking-detail"),"ranking-equipment-tile")[0];await selected.fire("pointerenter");run("gameLanguage.set('en')");assert(item().hidden&&skill().hidden,"Language render dismisses stale localized cards");
  assert.equal(run("ranking.exportText()"),snapshot,"Tooltip inspection never edits snapshots or storage");
  // Exact game model cases for both evolution levels, including Healer/Ghost.
- assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:17.8,willpower:10}).power'),"17 × 2");
- assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:50,willpower:10}).power'),"50 × 3");
- assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="heal"),{power:20,characterClass:"healer"}).power'),"40");
+ assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:17.8,willpower:10}).power'),"25 × 2");
+ assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:50,willpower:10,legacySkillRules:true}).power'),"50 × 3");
+ assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="heal"),{power:20,characterClass:"healer"}).power'),"60");
  assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="heal"),{power:20,race:"ghost",characterClass:"healer"}).power'),"0");
- assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:50,characterClass:"accumulator"},{items:[{grantedAbility:"double"},{grantedAbility:"double"}]}).power'),"60 × 3");
+ assert.equal(run('describeAbilityTooltip(abilityCatalog.find(s=>s.id==="double"),{power:30,specialization:"mastery",characterClass:"accumulator"},{items:[{grantedAbility:"double"},{grantedAbility:"double"}]}).power'),"60 × 3");
  // Base and evolved copy must be translated even on skills absent from fixture.
  for(const power of [10,50])for(const ghost of [false,true])for(const def of run("abilityCatalog")){
-   const model=run(`describeAbilityTooltip(abilityCatalog.find(s=>s.id==='${def.id}'),{power:${power},race:'${ghost?'ghost':'human'}',willpower:10})`);
+   const model=run(`describeAbilityTooltip(abilityCatalog.find(s=>s.id==='${def.id}'),{power:${power},specialization:${power===50?"'mastery'":"null"},race:'${ghost?'ghost':'human'}',willpower:10})`);
    for(const locale of locales.slice(1))for(const field of ["type","description","evolution","power-label","note","power"]){
      const value=model[field];if(!value||/^[+\d ×→s.,]+$/.test(value))continue;
      assert(Object.hasOwn(run(`rankingTooltipLocales[${JSON.stringify(locale)}]`),templateKey(value)),locale+" / "+def.id+" / "+field);
    }
  }
  const result={passed:true,immediateCards:cards,languages:7,skills:15,fullSheetRemoved:true,immutableSnapshots:true,sharedGameModel:true,recordedAccumulatorGrants:true,healerAndGhost:true,baseAndEvolvedTranslations:true,edgesResizeDismissal:true,nativeBrowser:false};
- const out=path.join(root,"docs/ranking/rolagem-20261211");fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"validation.json"),JSON.stringify(result,null,2)+"\n");console.log(JSON.stringify(result));
+ const out=process.env.CHAOS_VALIDATION_OUT||path.join(root,"docs/ranking/rolagem-20261211");fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"validation.json"),JSON.stringify(result,null,2)+"\n");console.log(JSON.stringify(result));
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

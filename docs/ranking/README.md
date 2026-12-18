@@ -2,6 +2,8 @@
 
 # Ranking pessoal — regras vigentes
 
+**15/12/2026 · Principal local.** Novas partidas gravam o booleano `mastery` em `score-100-10-1/balance-20261215`. A ficha usa a [potência das habilidades](../referencia/05-habilidades.md#maestria-de-poder) com os atributos finais e a Maestria registrada. Valores de atributos salvos continuam arredondados para baixo. Sem esse campo, inclusive nas amostras antigas, a ficha usa a regra histórica de 50 de Poder com potência linear. A leitura dispensa migração e mantém os registros originais. A pontuação e a ordenação continuam iguais.
+
 **Principal local,11/12/2026:** histórico com rolagem contínua, cabeçalhos clicáveis, resumo inferior com fileiras fixas de itens/habilidades e tooltips imediatos. **Sem paginação, sem scroll nos itens/habilidades e sem ficha completa.** Até5.000registros no IndexedDB;15amostras temporárias misturadas por autorização. [Interface vigente, testes e limitações](rolagem-20261211/README.md). [Amostras/limpeza futura](amostra-testes-20261210/README.md). Ativo/testado localmente, sem sincronização, commit ou publicação; visual nativo atual pendente. As entregas anteriores são históricas nos pontos substituídos: [tabela/IndexedDB original](indexeddb-5000-20261210/README.md), [tooltips](tooltips-20261211/README.md), [até as placas antigas](historico-ate-placas-20261210.md).
 
 ## Botão Voltar e tamanho — 11/12/2026

@@ -1,5 +1,17 @@
 # Como revisar movimento no Chaos Crawl
 
+## Orientação visual é uma aprovação separada · 15/12/2026
+
+Falha confirmada pelo jogador: a recuperação inferior01 (3:8, espelhada) foi identificada pelo assistente como SO pelo rótulo do código, mas lê visualmente como esquerda. As verificações anatômicas acima já eram obrigatórias; não foram executadas de forma suficiente. Ângulo do corte, marcador no punho, pixels preservados ou nome SE/SO não certificam orientação do corpo.
+
+Antes de qualquer próxima aplicação diagonal, colocar frente aprovada, lateral aprovada e candidata na mesma escala, sem arma, sem setas e sem os nomes das direções. Conferir a projeção da linha dos ombros, largura frontal do peito, linha do cinto/quadril, profundidade entre botas e direção dos dedos dos pés. A cabeça deve concordar com o tronco. Uma vista inferior precisa expor a frente do corpo e ter profundidade em direção ao observador; um perfil lateral com espada girada é reprovado. A posição dos olhos é um indício adicional, sem exigir simetria de face. Se o conjunto for ambíguo, marcar REPROVADO/INCONCLUSIVO e refazer a prévia. Conferir todas as fases, incluindo recuperação, e os dois espelhos. O usuário deve ver a prévia antes de alterar a arte ativa. Lateral aprovada é controle correto de lateral, não deve ser condenada por não parecer diagonal.
+
+## Diagonal inferior · Humano/Aventureiro · diagnóstico de 15/12/2026
+
+O usuário reprovou as quatro diagonais e aprovou os quatro golpes retos. Começar por SE/SO, poses 3:5–8, sem estender o aceite da corrida ao ataque. A base tem punho de preparo em (117,89), junto à cabeça, seguido de extensão quase horizontal em (238,99), ângulo −5°; a direção do chão é +45°. A análise de arco já sinaliza contato fora da direção nos dois espelhos, mas não diferencia sozinha soco, corte e troca de braço.
+
+Antes de aceitar, ver sem arma se o ombro conduz uma varredura à frente do peito, acompanhar o MESMO braço desde o preparo e conferir a volta ao repouso e a cada passada. Um arco amplo é permitido; não impor pontas limitadas às direções vizinhas do mapa. Não girar apenas a arma para satisfazer o ângulo: os dedos, punho, cotovelo e tronco precisam sustentar o gesto. Comparar quadro a quadro e na duração real. Usar o sul/norte aprovados como controles de projeção e de oclusão; o golpe lateral aprovado pode legitimamente estender o braço para a direita. A anatomia exige leitura visual, além dos limites numéricos.
+
 ## Arco do ataque básico por mão
 
 ### Vista dorsal

@@ -1,3 +1,21 @@
+## Bases dos inimigos · 17/12/2026
+
+A Principal local usa as mesmas bases em todos os andares. Rato parte de 26 de Força e Slime azul de 5 de Vigor, 50 de Vida e 0 de resistência a veneno. [Resultados nas 100 combinações](../balanceamento/inimigos-20261217/README.md). O chefe opcional mantém Vida ×2 e tamanho ×1,5. A decisão do andar 1 está fechada para esta rodada.
+
+- Testar manualmente os andares 2–5 com as bases únicas e observar a dificuldade dos encontros.
+- Usar esses dados para revisar a curva já ativa e avaliar os chefes posteriores. O pool 1–50 existe. Acima de 50 vigora a seleção antiga.
+- Depois dos inimigos, balancear itens e por último títulos. Ataques elementais, habilidades e ataques à distância dos inimigos continuam como possibilidades futuras.
+
+## Equilíbrio racial · 17/12/2026
+
+[Primeiro andar](../balanceamento/racas-20261217/README.md) simulado. Conferir em partida o Esqueleto com pouca Vida e habilidades disponíveis. Medir a vulnerabilidade do Fantasma quando inimigos causarem dano elemental. Equilíbrio dos andares seguintes segue em aberto.
+
+## Atualização de 15/12/2026
+
+Identificação, Ímpeto, Vitalidade e [Sobrecarga](05-habilidades.md#sobrecarga) concluídos na Principal local. Acompanhar o gasto de Energia vital pelo Fantasma nas [simulações](../balanceamento/sobrecarga-20261215/README.md). [Etapas das especializações](../planejamento/ESPECIALIZACOES.md). Cura evoluída e os oito golpes do Humano Aventureiro [integrados em 15/12](../integracoes/cura-humano-20261215/README.md). [Maestria](05-habilidades.md#maestria-de-poder) aplicada e [simulada](../balanceamento/maestria-20261215/README.md). [Indicador da partida](../interface/especializacoes-20261216/README.md) ativo na Principal local. Restam partidas com movimento e grupos e revisão de equilíbrio.
+
+O redutor de regeneração em combate e a curva de Vigor estão ativos na Principal local. Acompanhar a [diferença de sobrevivência entre os intervalos de 1 e 10 segundos](../balanceamento/vitalidade-20261215/README.md). As referências de 13/12 e anteriores descrevem o estado daquela data.
+
 ## Atualização de 13/12/2026
 
 [Entrega consolidada](../publicacoes/20261213/README.md) · [Próximo estudo de balanceamento](../planejamento/BALANCEAMENTO_20261213.md) · [Revisão de sprites](../arte/revisao-sprites/RETOMADA.md). O redutor de regeneração e o novo cálculo de Poder continuam em planejamento.
@@ -97,9 +115,9 @@ Implementado e testado localmente na Principal: lista contínua até5.000, sem p
 | ID | Tipo / sistema | Observado | Intenção ou falta de confirmação | Próximo passo / responsabilidade |
 | --- | --- | --- | --- | --- |
 | P01 | RESOLVIDO / baús — 03/12/2026 | openChest e updateChests agora usam actorAlive(player) | Fantasma vivo abre baús pela Energia; demais regras preservadas | fantasma-baus: dez classes, tempo/liberação única/coleta e quatro bloqueios; baus e coleta-automatica também aprovados. Sem publicação |
-| P02 | PLANEJADA / Cura evoluída | 15habilidades/14evoluções ativas; Cura só imediata | Aos50Poder, regen natural+50%/5s, renova sem acumular; categoria Potência | [Decisão e bordas](../planejamento/PROXIMOS_FLUXOS_20261207.md#6-cura-evoluída--plano-confirmado-execução-pendente) |
-| P03 | Decisão / amostragem e efeitos | Cinco novas capturam Poder/potência/máximo vital ao lançar e consultam Fúria/defesa no impacto/pulso; Gelo/Frasco/Gancho anteriores têm contratos próprios | amostragem do novo lote resolvida em04/12; detalhes de Cura evoluída permanecem no plano futuro | não uniformizar retroativamente habilidades antigas sem escopo aprovado |
-| P04 | ATIVO / perfis e curva | 24tipos,1–50, crescimento12/6/2 publicados06/12 | Balanceamento em partidas pendente;51+legado aceito temporariamente | Conteúdo novo após balanceamento e sons |
+| P02 | RESOLVIDA na Principal local em 15/12 | 15 habilidades e 15 evoluções ativas | Cura preserva a categoria Potência | [Regra e testes](05-habilidades.md#cura-evoluída) |
+| P03 | Decisão / amostragem e efeitos | Cinco novas capturam Poder/potência/máximo vital ao lançar e consultam Fúria/defesa no impacto/pulso; Gelo/Frasco/Gancho anteriores têm contratos próprios | amostragem do novo lote resolvida em04/12; Cura verifica a Maestria no lançamento | não uniformizar retroativamente habilidades antigas sem escopo aprovado |
+| P04 | ATIVO / perfis e curva | 24 tipos, andares 1–50, crescimento 12/6/2. [Bases únicas por tipo](08-inimigos-e-chefes.md) | Balanceamento em partidas pendente;51+legado aceito temporariamente | Conteúdo novo após balanceamento e sons |
 | P05 | Apresentação / recarga | Tooltip usa Math.floor da recarga efetiva; contador sobre o botão usa Math.ceil do tempo restante e fica vazio ao terminar. Com 0,5 s, mostram 0 s e 1, respectivamente | usuário pediu inteiros para baixo; o contador atual é uma exceção a essa preferência. Limite real continua 0,5 s | exceção documentada; eventual alteração do contador exige escopo próprio. Nenhuma mudança funcional neste ajuste |
 | P06 | Validação / interface e arte | preenchimento por leitura e revisão com diagnósticos locais dirigidos; navegador nativo não usado | responsividade, hover/gestos, anatomia e fluidez não comprovados | revisão visual própria quando navegador interno disponível, sem alternativa externa |
 | P07 | ATIVO /100aparências | Todas as100combinações completas naPrincipal; fontes publicadas06/12 | Resolução50%local07/12; avaliação visual nativa pendente | Não há nove trajesGoblin ou três corpos raciais faltando nesta cópia |
@@ -107,7 +125,7 @@ Implementado e testado localmente na Principal: lista contínua até5.000, sem p
 | P09 | PESSOAL ATIVO LOCALMENTE10/12 | Perfil de títulos preservado; IndexedDBv2 independente | Tabela/5.000snapshots,15amostras temporárias,recordes/11stats/ficha/7idiomas | Testes locais passaram; nova escala/upgrade sem conferência nativa. Limpar lote antes da versão definitiva. Sync/publicação/online/favoritos/repetir pendentes. [Regras](../ranking/README.md) |
 | P10 | RESOLVIDO DOCUMENTALMENTE / avisos históricos | avisos de precedência e matriz atual separam regra ativa do histórico; Cura=Potência e origens implementadas na Principal | snapshots antigos preservados como histórico | não reabrir decisão nem tratá-los como versão do código; reconferir após novas implementações |
 | P11 | RESOLVIDA / rotas de dano e Gelo | Desde04/12, básico multicomponente conta uma vez; cada corte/pulso positivo, incluindo passivo do Alquimista, quebra normal ou retira1s da prisão densa | Normal expira/reaplica com estilhaçamento100%P; sem recursão ou recompensa duplicada | Implementado na Principal após confirmação; testes específicos e Frasco atualizados, histórico anterior preservado |
-| P12 | PUBLICAÇÃO DISTINTA DO LOCAL | Último recibo06/12: código359183c/documentação2fd9537 | Resolução50%07/12 e novos planos ainda locais; remoto não consultado nesta revisão | Publicação/sincronização exigem pedido próprio |
+| P12 | Publicação e sincronização | [Corte de 18/12](../publicacoes/20261218/README.md) | Conferir versões locais, remoto e site separadamente | Usar o recibo vigente da Principal |
 | P13 | ABERTA / títulos e famílias | titleDamage consulta família e fallback de tipo, mas catálogo usa chaves skeleton/rat/beetle/slime/armor; famílias reais são undead/slimes/monsters/ghosts/constructs/naturals | Bônus continua atingindo tipos legados, não todas as variantes descritas | Corrigir interpretação anterior; decidir grupos/texto/bônus antes de alterar regras |
 | P14 | RESOLVIDA / catálogo de crescimento | index.html/catalog-enemy-growth descreve12%Força/Poder,6%Vigor/Vontade,2%Armadura | Alinhado com curva atual publicada06/12 | Não reabrir antigo texto+1como pendência |
 
@@ -118,7 +136,7 @@ Implementado e testado localmente na Principal: lista contínua até5.000, sem p
 - P17: cache do fundo do minimapa e da figura de inventário; agrupamento de scripts, ganhos a medir.
 - P18: áudio após balanceamento e antes de conteúdo novo.
 
-Essas tarefas são planejadas; não são bugs implementados/corrigidos nesta documentação. [Detalhes e critérios](../planejamento/PROXIMOS_FLUXOS_20261207.md).
+P15 e P16 têm entregas registradas acima. P17 e P18 são planos. [Detalhes e critérios](../planejamento/PROXIMOS_FLUXOS_20261207.md).
 
 ## Decisões já resolvidas que não devem ser reabertas por cópia antiga
 
@@ -126,7 +144,7 @@ Cura é Potência na Principal, incluindo Acumulador, por decisão posterior reg
 
 ## Ordem vigente — decisão de 07/12/2026
 
-Ranking pessoal está ativo localmente em10/12; ranking online, inventário e otimizações continuam planejados. Carregamento prioritário/fila30s estão ativos localmente em10/12; preparação offline integral permanece futura. Balanceamento vem antes de sons; sons antes de novos inimigos/conteúdo. Repetição após50 não é prioridade neste momento. [Fluxos canônicos](../planejamento/PROXIMOS_FLUXOS_20261207.md). Cura evoluída tem regra planejada conhecida, implementação pendente.
+Ranking pessoal e organização do inventário estão ativos. Ranking online e otimizações adicionais continuam planejados. Carregamento prioritário/fila30s estão ativos localmente em10/12; preparação offline integral permanece futura. Balanceamento vem antes de sons; sons antes de novos inimigos/conteúdo. Repetição após50 não é prioridade neste momento. [Fluxos canônicos](../planejamento/PROXIMOS_FLUXOS_20261207.md). A evolução da Cura foi integrada em 15/12.
 
 ## Limitações
 
@@ -150,8 +168,8 @@ Validação da correção: render-recuperacao/HUD/segundo plano/Goblin-Guardião
 
 ## Carregamento — atualização de 10/12/2026
 
-P15 concluída parcialmente na Principal local: tela do herói escolhido e fila após30s/cache de sprites implementados. [Entrega e limites](../desempenho/carregamento-20261210/README.md). Offline integral do site, validação nativa e publicação ainda pendentes; parâmetros vigentes são serial/intervalo1,5s/abortar secundário ao trocar/tempo real. Ranking e inventário são os próximos serviços solicitados, ainda sem implementação nesta etapa.
+P15 concluída parcialmente na Principal local: tela do herói escolhido e fila após30s/cache de sprites implementados. [Entrega e limites](../desempenho/carregamento-20261210/README.md). Offline integral do site, validação nativa e publicação ainda pendentes; parâmetros vigentes são serial/intervalo1,5s/abortar secundário ao trocar/tempo real. O ranking e o inventário avançaram depois desta etapa. Ver P09 e P16.
 
 ## Ranking pessoal — atualização de10/12/2026
 
-P09/parte pessoal vigente na Principal: tabela única ordenável,5.000snapshots em IndexedDB, builds/ficha/recordes por combinação e7idiomas. [Entrega e limites](../ranking/README.md). Validado também no navegador interno, sem sync/publicação; online/servidor/favoritos/repetir seguem futuros. Inventário aguarda escopo. Sem migração do protótipo por decisão explícita.
+P09/parte pessoal vigente na Principal: tabela única ordenável,5.000snapshots em IndexedDB, builds/ficha/recordes por combinação e7idiomas. [Entrega e limites](../ranking/README.md). Validado também no navegador interno, sem sync/publicação; online/servidor/favoritos/repetir seguem futuros. O inventário recebeu as melhorias de P16 em 12/12. Sem migração do protótipo por decisão explícita.

@@ -1,0 +1,12 @@
+{
+  "tool": "imagegen",
+  "prompt": "Use case: identity-preserve. Production sprite ORIENTATION STUDY ONLY, a single full-body Human Adventurer, on true transparent background, with clear margins. Use reference 1 (front-facing approved sprite) to preserve EXACT character identity, youthful face and proportions. Reference 2 is the approved SIDE view: use it ONLY for costume details, do NOT copy its orientation. Detailed painterly 2D RPG game art, same brown tousled hair, rust-red short cape, gold round clasp, olive rolled sleeves, leather laced tunic, bracers/fingerless gloves, belt/pouch, brown trousers and boots. Same age and body proportions, no chibi.\nCRITICAL orientation: three-quarter FRONT view facing diagonally TOWARD THE VIEWER and screen RIGHT (southeast/bottom-right in an overhead dungeon). This must be visibly midway between facing directly at camera and facing right in profile. Turn only about 30–35 degrees to the viewer's right from a fully FRONT-facing body, so the FRONT of chest and both shoulders remain broad and visible. Both eyes and both cheeks visible, nose displaced moderately toward screen-right, not a profile nose. Head, chest, belt buckle, hips, knees and toes all agree on this direction. Camera views from a little above: show crown of hair and tops of both boots. Do NOT merely turn the head.\nStand naturally relaxed, two feet on the same flat floor. One boot is closer to camera, lower in the picture and slightly larger, the far boot above/right with a clearly visible depth stagger. Both boot toes point diagonally DOWN and RIGHT toward the viewer, with foreshortened toe boxes, NOT stretched horizontal profile boots pointing right. Near shoulder and near hip slightly larger than far. Sternum, lacing and belt buckle all visible on the FRONT plane angled toward bottom-right. Cape hangs predominantly behind the left side of silhouette. Arms relaxed at sides, anatomical right gloved fist loosely closed near hip ready to hold a sword later; far left hand relaxed. No weapon, no prop, no arrow, no label, no border, no FX, no ground shadow.\nDo not reproduce the side-on silhouette of reference 2. The useful result is a clear bottom-right/front diagonal orientation even without any weapon or label. Maintain fine painted detail and exact familiar costume.",
+  "previewOnly": true,
+  "reference": [
+    "frente-aprovada.png",
+    "lateral-aprovada.png"
+  ],
+  "sha256": "d23e4073dba367111743cd6a374ba61aecaf7318811d4a4d19ea8a3abdb55327",
+  "width": 1141,
+  "height": 1379
+}

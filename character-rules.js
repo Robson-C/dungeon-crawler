@@ -9,10 +9,10 @@ function originDefinition(name, values, description, extra = {}) {
 const raceDefinitions = {
   human: originDefinition("Humano", [10,10,10,10,10], "Sem bônus ou penalidades raciais."),
   draconic: originDefinition("Dragão", [11,14,8,8,7], "Destrutivo, porém um pouco frágil. Começa com Sopro de Fogo.", {fixedAbility:"fire"}),
-  skeleton: originDefinition("Esqueleto", [10,9,8,14,6], "Sustentado pela Vontade, possui Energia abundante e recargas 10% menores.", {resists:[-15,0,20,0]}),
+  skeleton: originDefinition("Esqueleto", [10,9,9,13,8], "Cada 1% de Vida perdida reduz o custo das habilidades em 1%, até 99%. Mínimo de 1 Energia.", {resists:[-15,0,20,0]}),
   vampire: originDefinition("Vampiro", [10,10,10,9,5], "Regenera Vida 50% mais rápido, podendo ultrapassar o limite de regeneração.", {healthRegenerationMultiplier:1.5}),
   goblin: originDefinition("Goblin", [10,9,9,10,7], "Ganancioso e frágil. Pode equipar um anel ou colar adicional."),
-  ghost: originDefinition("Fantasma", [9,9,10,10,6], "Sua Vida é convertida em Energia, usada para sobreviver e lançar habilidades. Morre ao zerá-la."),
+  ghost: originDefinition("Fantasma", [9,9,10,10,6], "Vida vira Energia. Dano e habilidades a consomem. Morre ao zerá-la. −20 em todas as resistências.", {resists:[-20,-20,-20,-20]}),
   demon: originDefinition("Demônio", [10,10,9,9,7], "Seus ataques básicos causam dano de fogo adicional baseado na soma de Força e Poder.", {resists:[30,-25,0,0]}),
   robot: originDefinition("Robô", [11,8,10,8,11], "Acumula sobrecarga ao atacar. A cada terceiro acerto básico, descarrega essa energia no inimigo como dano elétrico adicional.", {resists:[-20,0,0,25]}),
   anomaly: originDefinition("Anomalia", [10,10,10,10,8], "Um ser caótico cujos ataques básicos convertem todo o dano em físico ou qualquer elemento, aleatoriamente."),
@@ -32,6 +32,56 @@ const classDefinitions = {
 };
 const resistanceKeys = ["fireResistance","iceResistance","poisonResistance","lightningResistance"];
 const utilityAbilities = new Set(["hook","iron","decoy","weakness","mind"]);
+
+// The Robot's overload counter is a separate racial passive.
+const specializationByAttribute = Object.freeze({
+  strength: "momentum",
+  stamina: "vitality",
+  willpower: "overcharge",
+  power: "mastery"
+});
+const specializationAttributes = Object.freeze(Object.keys(specializationByAttribute));
+
+function specializationFor(attributes) {
+  const highest = Math.max(...specializationAttributes.map(key => attributes[key]));
+  const leaders = specializationAttributes.filter(key => attributes[key] === highest);
+  return leaders.length === 1 ? specializationByAttribute[leaders[0]] : null;
+}
+
+// Take the initial values after the title, before any gear or temporary effects.
+// Replace the snapshot on each point so a copied hero cannot mutate its source.
+function setIntrinsicAttributes(hero, attributes = hero) {
+  hero.intrinsicAttributes = Object.freeze(Object.fromEntries(
+    specializationAttributes.map(key => [key, attributes[key]])
+  ));
+  const next = specializationFor(hero.intrinsicAttributes);
+  if (hero.specialization !== next) hero.momentum = null;
+  hero.specialization = next;
+}
+
+const momentumRules = Object.freeze({ maxLevel: 3, bonusPerLevel: .1, durationMs: 5000 });
+
+function momentumLevel(hero, now) {
+  return hero.specialization === specializationByAttribute.strength && hero.momentum?.until > now
+    ? hero.momentum.level : 0;
+}
+
+function registerMomentumHit(hero, now) {
+  if (hero.specialization !== specializationByAttribute.strength) return;
+  hero.momentum = {
+    level: Math.min(momentumRules.maxLevel, momentumLevel(hero, now) + 1),
+    until: now + momentumRules.durationMs
+  };
+}
+
+// Apply once to total Vigor or Will, including titles and gear. Flat bonuses are separate.
+function heroResourceCapacity(attribute = 0) {
+  const points = Math.max(0, attribute);
+  return 10 * Math.min(points, 10) + 5 * Math.max(0, points - 10);
+}
+const heroHealthFromStamina = heroResourceCapacity;
+const heroEnergyFromWillpower = heroResourceCapacity;
+
 function livingResource(actor) { return actor?.race === "ghost" ? "energy" : "health"; }
 function actorAlive(actor) { return !!actor && !actor.finished && actor[livingResource(actor)] > 0; }
 function committedResource(actor, resource = livingResource(actor)) {
@@ -105,6 +155,7 @@ function clampCharacterResources(actor) {
   actor.overlife = Math.min(actor.overlife || 0, actor.race === "snowman" ? actor.maxHealth * .1 : 0);
 }
 function tickCharacterPassives(actor, time) {
+  if (actor.momentum && time >= actor.momentum.until) actor.momentum = null;
   if (!actorAlive(actor)) return;
   actor.passiveTime = time;
   for (const part of actor.resourceDebt || []) {
@@ -132,10 +183,16 @@ function abilityDuplicates(actor, skill, items) {
 function abilityPotency(actor, skill, items = []) {
   return utilityAbilities.has(skill.id) ? 1 : 1 + .2 * abilityDuplicates(actor, skill, items);
 }
+// Apply once after Overcharge. Only actual Life lost counts, never pending Monk damage.
+function abilityEnergyCost(actor, cost) {
+  if (actor?.race !== "skeleton" || !(actor.maxHealth > 0) || !Number.isFinite(actor.health)) return cost;
+  const fraction = Math.max(.01, Math.min(1, actor.health / actor.maxHealth));
+  return Math.max(1, cost * fraction);
+}
 function abilityCooldown(actor, skill, items = []) {
   const duplicates = utilityAbilities.has(skill.id) ? abilityDuplicates(actor, skill, items) : 0;
   return Math.max(.5, skill.cooldown * 100 / (100 + Math.max(0, (actor.willpower || 0) - 10)) *
-    Math.max(0, 1 - .2 * duplicates) * (actor.race === "skeleton" ? .9 : 1));
+    Math.max(0, 1 - .2 * duplicates));
 }
 function effectiveResistance(actor, key, characterClass = actor?.characterClass) {
   return Math.max(characterClass === "elementalist" ? 0 : -Infinity, Math.min(75, actor[key] || 0));

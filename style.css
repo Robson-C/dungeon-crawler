@@ -743,17 +743,84 @@ html.holding-item, html.holding-item * { cursor: var(--cursor-closed) !important
   --player-portrait-size: clamp(56px, 8cqw, 82px);
   --player-resource-width: calc(var(--player-portrait-size) * 2.42);
   position: absolute;
-  z-index: 2;
+  z-index: 3; /* Above the minimap on narrow screens, below inventory. */
   top: var(--hud-inset);
   left: var(--hud-inset);
   display: grid;
-  grid-template-columns: var(--player-portrait-size) var(--player-resource-width);
+  --badge-x: 100%;
+  --ability-color: #b5b4ac;
+  grid-template-columns: var(--player-portrait-size) var(--player-resource-width) calc(var(--player-portrait-size) * 72 / 82);
   align-items: center;
   gap: clamp(8px, 1.2cqw, 14px);
   padding: 0;
   border: 0;
   background: transparent;
   pointer-events: none;
+}
+/* Approved at 82px portrait / 64px emblem. Scale all marks with the portrait. */
+#specialization-badge {
+  position: relative;
+  justify-self: center;
+  width: calc(var(--player-portrait-size) * 64 / 82);
+  height: var(--player-portrait-size);
+}
+#specialization-badge::before {
+  content: "";
+  position: absolute;
+  top: calc(50% - var(--player-portrait-size) * 32 / 82);
+  width: 100%;
+  aspect-ratio: 1;
+  background: url("assets/hud-specializations.webp") var(--badge-x) center / 500% 100% no-repeat;
+  filter: drop-shadow(0 2px 2px #000d);
+}
+#player-hud[data-specialization="momentum"] { --badge-x: 0%; --ability-color: #ff8667; }
+#player-hud[data-specialization="vitality"] { --badge-x: 25%; --ability-color: #98dd72; }
+#player-hud[data-specialization="overcharge"] { --badge-x: 50%; --ability-color: #7bdeff; }
+#player-hud[data-specialization="mastery"] { --badge-x: 75%; --ability-color: #d6a3ff; }
+#player-hud[data-specialization="momentum"] #specialization-badge::before { top: calc(var(--player-portrait-size) * 4 / 82); }
+.momentum-marks {
+  display: none;
+  position: absolute;
+  bottom: 0;
+  inset-inline: 12.5%;
+  height: calc(var(--player-portrait-size) * 12 / 82);
+  align-items: center;
+  justify-content: space-around;
+}
+[data-specialization="momentum"] .momentum-marks { display: flex; }
+.momentum-marks i {
+  width: 16.6667%;
+  aspect-ratio: 1;
+  transform: rotate(45deg);
+  background: #191614;
+  border: 1px solid #97774b;
+  box-shadow: 0 0 0 1px #100c08;
+}
+[data-level="1"] .momentum-marks i:first-child,
+[data-level="2"] .momentum-marks i:nth-child(-n+2),
+[data-level="3"] .momentum-marks i {
+  background: radial-gradient(circle at 28% 28%, #ffedd2 12%, #ff4823 40%);
+  border-color: #ffd88c;
+  box-shadow: 0 0 0 1px #100c08, 0 0 5px #ff392888;
+}
+#specialization-tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(308px, calc(100cqw - 16px));
+  overflow-wrap: anywhere;
+}
+#specialization-tooltip[lang="zh-CN"] { font-family: "Lora", "Ranking Tooltip Noto Serif SC", "Catalog Noto Serif SC", serif; }
+#specialization-effect { margin: 9px 0 0; padding-top: 8px; }
+#specialization-bonus { display: block; margin-top: 8px; color: var(--ability-color); }
+@container (max-width: 920px) {
+  #specialization-tooltip { left: 0; right: auto; padding: 8px; }
+}
+@container (max-width: 500px) {
+  #specialization-tooltip { padding: 5px; border-width: 6px; font-size: 12px; line-height: 1.25; }
+  #specialization-name { font-size: 14px; }
+  #specialization-effect { margin-top: 4px; padding-top: 4px; }
+  #specialization-bonus { margin-top: 3px; }
 }
 .hud-player-portrait {
   --portrait-art-unit: calc(var(--player-portrait-size) / 172);

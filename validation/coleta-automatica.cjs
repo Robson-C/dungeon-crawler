@@ -1,5 +1,6 @@
 const assert = require("node:assert/strict");
-const { setup, itemName } = require("./harness.cjs");
+const { setup } = require("./catalogo-idiomas.cjs");
+const { itemName } = require("./harness.cjs");
 
 async function main() {
   const { run, bag, inventory, elements, clickWorld, drag, window, document } = await setup();
@@ -7,9 +8,10 @@ async function main() {
   run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};drawHudPortrait=()=>{};drawInventoryFigure=()=>{}");
   let elapsed = 0;
   const count = () => bag.filter(slot => itemName(slot) !== "vazio").length;
-  function fresh(x = 168, y = 168) {
+  async function fresh(x = 168, y = 168) {
     document.hidden = false;window.dispatch("focus");
-    run(`startRun();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];
+    await run("startRun()");
+    run(`characterLoading.stop();floor.tiles.fill(1);floor.enemies=[];floor.drops=[];
       floor.stairs={left:800,right:832,top:800,bottom:832};
       Object.assign(player,{x:${x},y:${y},health:100,maxHealth:100,energy:100,maxEnergy:100,
         stamina:0,willpower:0,finished:false});
@@ -17,7 +19,8 @@ async function main() {
     inventory.close();elapsed = 0;
   }
   function drop(x, y, name = "Item de coleta", startedAt = -1000) {
-    run(`floor.drops.push({item:{...gameItems.curvedSabre,name:${JSON.stringify(name)}},
+    // A real catalog id would override the fixture label with the translated item name.
+    run(`floor.drops.push({item:{...gameItems.curvedSabre,id:"test-pickup",name:${JSON.stringify(name)}},
       x:${x},y:${y},originX:${x},originY:${y},startedAt:${startedAt}})`);
   }
   function step(count = 1) {
@@ -32,16 +35,16 @@ async function main() {
   let boundaryCases = 0;
   for (const [x, y] of [[175.999,168],[176,168],[159.999,168],
     [168,176],[168,159.999],[176,176],[159.999,159.999],[160,160]]) {
-    fresh();drop(x,y);step();
+    await fresh();drop(x,y);step();
     const sameCell = Math.floor(x/16) === 10 && Math.floor(y/16) === 10;
     assert.equal(count(), sameCell ? 1 : 0, `Cell boundary ${x},${y}`);
     assert.equal(run("floor.drops.length"), sameCell ? 0 : 1);boundaryCases++;
   }
-  fresh(161,161);drop(175.5,175.5);step();
+  await fresh(161,161);drop(175.5,175.5);step();
   assert.equal(count(),1,"Same-cell collection is not limited by the old radius of ten");
 
   // An ordinary movement order collects intermediate cells without a new click or a stop.
-  fresh(136,168);drop(168,168,"Primeiro");drop(184,168,"Segundo");drop(200,168,"Terceiro");
+  await fresh(136,168);drop(168,168,"Primeiro");drop(184,168,"Segundo");drop(200,168,"Terceiro");
   clickWorld(248,168);const route = run("playerOrder");
   while (count() < 3 && elapsed < 3000) {
     step();assert.equal(run("playerOrder"),route,"Automatic pickup preserves the movement order");
@@ -50,7 +53,7 @@ async function main() {
   assert(Math.abs(run("player.x")-248)<=.35);step(5);assert.equal(count(),3);
 
   // Clicking does not collect from the adjacent cell, even at distance two.
-  fresh(159,168);drop(161,168);clickWorld(161,166);
+  await fresh(159,168);drop(161,168);clickWorld(161,166);
   assert.equal(run("playerOrder.type"),"pickup");
   run("updatePlayerOrder(gameTime,0)");assert.equal(count(),0);
   assert.equal(run("floor.drops.length"),1);step();
@@ -58,22 +61,22 @@ async function main() {
   assert.equal(count(),1);assert.equal(run("playerOrder"),null);
 
   // Centering the route makes a wall-adjacent landing reachable without entering the wall.
-  fresh(216,168);run("for(let row=0;row<rows;row++)floor.tiles[row*columns+9]=0");
+  await fresh(216,168);run("for(let row=0;row<rows;row++)floor.tiles[row*columns+9]=0");
   drop(161,168);clickWorld(161,166);arrive();assert.equal(count(),1);
   assert(run("canStand(player.x,player.y)"));
-  fresh(136,168);run("for(let row=0;row<rows;row++)floor.tiles[row*columns+9]=0");
+  await fresh(136,168);run("for(let row=0;row<rows;row++)floor.tiles[row*columns+9]=0");
   drop(168,168);clickWorld(168,166);step(20);
   assert.equal(count(),0);assert.equal(run("floor.drops.length"),1);
   assert.equal(run("player.x"),136);assert.equal(run("playerOrder"),null);
 
   // Do not steal a flying item from its future landing cell.
-  fresh();drop(168,168,"Queda",0);step(11);
+  await fresh();drop(168,168,"Queda",0);step(11);
   assert.equal(count(),0);assert.equal(run("floor.drops.length"),1);
   step();assert.equal(run("gameTime"),600);assert.equal(count(),1);
   step(10);assert.equal(count(),1);
 
   // Full bags keep exact instances and do not spam warnings or block movement.
-  fresh();drop(168,168,"Restante A");drop(168,168,"Restante B");
+  await fresh();drop(168,168,"Restante A");drop(168,168,"Restante B");
   run(`globalThis.keptDrop=floor.drops[0];globalThis.keptItem=keptDrop.item;
     for(let index=0;index<30;index++)inventoryView.addItem(gameItems.shortSword);
     tellPlayer('Aviso anterior');`);
@@ -89,7 +92,7 @@ async function main() {
   assert(Math.abs(run("player.x")-248)<=.35);assert.equal(run("floor.drops.length"),1);
 
   // Pickup leaves a live attack and an open inventory intact.
-  fresh();inventory.show();drop(168,168);
+  await fresh();inventory.show();drop(168,168);
   run(`floor.enemies=[{...enemySpawn,x:184,y:168,health:1000,maxHealth:1000,
     state:'recovery',remaining:1000}];playerOrder={type:'attack',target:floor.enemies[0]};`);
   const attack = run("playerOrder");step();assert.equal(count(),1);
@@ -97,7 +100,7 @@ async function main() {
 
   // Pauses, death and a hidden game cannot collect; resuming can.
   for (const pause of ["level","death","finished","hidden"]) {
-    fresh();drop(168,168);
+    await fresh();drop(168,168);
     if (pause === "level") run("gainExperience(experiencePerLevel)");
     if (pause === "death") run("player.health=0");
     if (pause === "finished") run("player.finished=true");
@@ -112,10 +115,10 @@ async function main() {
     if (pause === "hidden") run("game.hidden=false");
     step();assert.equal(count(),1,"Resume "+pause);
   }
-  fresh();drop(168,168);window.dispatch("blur");step();assert.equal(count(),1,"Collection continues without focus");window.dispatch("focus");
+  await fresh();drop(168,168);window.dispatch("blur");step();assert.equal(count(),1,"Collection continues without focus");window.dispatch("focus");
 
   // Collect in the old floor before stairs transition, once, keeping the bag.
-  fresh();drop(168,168,"Na escada");
+  await fresh();drop(168,168,"Na escada");
   const initialDepth = run("depth");
   run("floor.stairs={left:160,right:175,top:160,bottom:175}");step();
   assert.equal(run("depth"),initialDepth+1);assert.equal(count(),1);

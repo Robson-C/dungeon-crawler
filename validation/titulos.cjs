@@ -1,6 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs"), path = require("node:path"), vm = require("node:vm");
 const context = vm.createContext({ crypto: globalThis.crypto });
+vm.runInContext(fs.readFileSync(path.join(__dirname,"..","character-rules.js"),"utf8"),context);
 vm.runInContext(fs.readFileSync(path.join(__dirname,"..","titles.js"),"utf8"),context);
 const api = vm.runInContext("({titleCatalog,titleScoreBands,titleBandForScore,getTitleDefinition,statsWithTitle,titleDamage,createTitleProgress,titleProfileKey})",context);
 const plain = value => JSON.parse(JSON.stringify(value));
@@ -104,8 +105,9 @@ for(const title of api.titleCatalog) {
   for(const stat of ["armor","strength","stamina","willpower","intellect","fireResistance","iceResistance","poisonResistance","lightningResistance"]) {
     assert.equal(hero[stat],base[stat]+(mods[stat]??0));statChecks++;
   }
-  assert.equal(hero.maxHealth,100+(mods.maxHealth??0)+(mods.stamina??0)*10);assert.equal(hero.health,hero.maxHealth);
-  assert.equal(hero.maxEnergy,100+(mods.maxEnergy??0)+(mods.willpower??0)*10);assert.equal(hero.energy,hero.maxEnergy);
+  const vigor = mods.stamina ?? 0;
+  assert.equal(hero.maxHealth,100+(mods.maxHealth??0)+vigor*(vigor>0?5:10));assert.equal(hero.health,hero.maxHealth);
+  assert.equal(hero.maxEnergy,100+(mods.maxEnergy??0)+(mods.willpower??0)*(mods.willpower>0?5:10));assert.equal(hero.energy,hero.maxEnergy);
   assert.equal(JSON.stringify(base),baseBefore,"Stat calculation cannot modify the base or prior hero");
 }
 approx(api.titleDamage({titleId:"quebra-ossos"},{type:"skeleton"},7.5,{kind:"physical"}),9.75);

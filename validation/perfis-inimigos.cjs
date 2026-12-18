@@ -6,13 +6,13 @@ async function main() {
   inventory.close();
   run("drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{}");
   const profiles={
-    rat:{health:30,armor:1,strength:23,fireResistance:0,iceResistance:0,poisonResistance:25,lightningResistance:0,firstFloor:1,duelLevel:3},
+    rat:{health:30,armor:1,strength:26,fireResistance:0,iceResistance:0,poisonResistance:25,lightningResistance:0,firstFloor:1,duelLevel:3},
     beetle:{health:50,armor:6,strength:24,fireResistance:0,iceResistance:25,poisonResistance:0,lightningResistance:25,firstFloor:4,duelLevel:5},
     armor:{health:70,armor:7,strength:30,fireResistance:25,iceResistance:25,poisonResistance:0,lightningResistance:50,firstFloor:24,duelLevel:7}
   };
   const duels=[];
   for(const [type,profile]of Object.entries(profiles))for(const roll of [0,.5,.999999]) {
-    elements.get("reset").dispatch("click");inventory.close();
+    elements.get("reset").dispatch("click");await run("startRunPending");inventory.close();
     for(const key of ["health","armor","strength"])assert.equal(run(`enemyBaseStats.${type}.${key}`),profile[key]);
     // Verify the new debut, then retain the original levels for this isolated duel regression.
     // This is not a claim that an ungeared level-1 hero can survive the new floor-24 debut.

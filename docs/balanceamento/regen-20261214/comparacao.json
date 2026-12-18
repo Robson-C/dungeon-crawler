@@ -1,0 +1,1627 @@
+{
+  "seeds": [
+    42,
+    701,
+    19061,
+    90001,
+    13017,
+    27182,
+    50021,
+    31337
+  ],
+  "origins": [
+    [
+      "human",
+      "adventurer"
+    ],
+    [
+      "draconic",
+      "elementalist"
+    ],
+    [
+      "vampire",
+      "guardian"
+    ],
+    [
+      "robot",
+      "berserker"
+    ],
+    [
+      "demon",
+      "alchemist"
+    ],
+    [
+      "goblin",
+      "accumulator"
+    ],
+    [
+      "ghost",
+      "scholar"
+    ]
+  ],
+  "duels": 39424,
+  "pressure": 19712,
+  "series": 1792,
+  "before": {
+    "basicWins": 17125,
+    "mixedWins": 19002,
+    "alive60": 2591,
+    "seriesWins": 1005
+  },
+  "after": {
+    "basicWins": 16728,
+    "mixedWins": 18877,
+    "alive60": 989,
+    "seriesWins": 806
+  },
+  "groups": [
+    {
+      "route": "full",
+      "d": 1,
+      "build": "strength",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "power",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "strength",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 8.2,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 40,
+          "percent": 71.429,
+          "kills": 4.464,
+          "combatSecondsWon": 5.013,
+          "damageTakenWon": 178.077,
+          "remainingPctWon": 39.642,
+          "energyPctWon": 41.982
+        },
+        "sameWinningSeries": {
+          "n": 35,
+          "seconds": 5.114,
+          "damage": 174.668,
+          "remainingPct": 43.921
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 7.2,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 35,
+          "percent": 62.5,
+          "kills": 4.357,
+          "combatSecondsWon": 5.114,
+          "damageTakenWon": 174.668,
+          "remainingPctWon": 30.865,
+          "energyPctWon": 40.677
+        },
+        "sameWinningSeries": {
+          "n": 35,
+          "seconds": 5.114,
+          "damage": 174.668,
+          "remainingPct": 30.865
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "power",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 8.2,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 30,
+          "percent": 53.571,
+          "kills": 4.268,
+          "combatSecondsWon": 5.438,
+          "damageTakenWon": 174.49,
+          "remainingPctWon": 41.103,
+          "energyPctWon": 37.49
+        },
+        "sameWinningSeries": {
+          "n": 26,
+          "seconds": 4.8,
+          "damage": 152.251,
+          "remainingPct": 45.152
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 7.2,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 26,
+          "percent": 46.429,
+          "kills": 4.125,
+          "combatSecondsWon": 4.792,
+          "damageTakenWon": 154.05,
+          "remainingPctWon": 32.984,
+          "energyPctWon": 38.454
+        },
+        "sameWinningSeries": {
+          "n": 26,
+          "seconds": 4.792,
+          "damage": 154.05,
+          "remainingPct": 32.984
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 47.807,
+        "commonCoveragePct": 14.881,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 11.039,
+          "damageTakenWon": 342.825,
+          "remainingPctWon": 78.904,
+          "energyPctWon": 31.758
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 11.039,
+          "damage": 342.825,
+          "remainingPct": 78.904
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 32.157,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 10.96,
+          "damageTakenWon": 339.243,
+          "remainingPctWon": 59.217,
+          "energyPctWon": 32.345
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 10.96,
+          "damage": 339.243,
+          "remainingPct": 59.217
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 16.586,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 52,
+          "percent": 92.857,
+          "kills": 4.893,
+          "combatSecondsWon": 6.287,
+          "damageTakenWon": 213.479,
+          "remainingPctWon": 55.898,
+          "energyPctWon": 55.385
+        },
+        "sameWinningSeries": {
+          "n": 50,
+          "seconds": 6.312,
+          "damage": 211.66,
+          "remainingPct": 57.679
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 13.05,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 50,
+          "percent": 89.286,
+          "kills": 4.857,
+          "combatSecondsWon": 6.244,
+          "damageTakenWon": 210.638,
+          "remainingPctWon": 42.875,
+          "energyPctWon": 55.959
+        },
+        "sameWinningSeries": {
+          "n": 50,
+          "seconds": 6.244,
+          "damage": 210.638,
+          "remainingPct": 42.875
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "strength",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 8.414,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 34,
+          "percent": 60.714,
+          "kills": 4.375,
+          "combatSecondsWon": 5.993,
+          "damageTakenWon": 331.306,
+          "remainingPctWon": 38.144,
+          "energyPctWon": 67.165
+        },
+        "sameWinningSeries": {
+          "n": 28,
+          "seconds": 5.33,
+          "damage": 303.148,
+          "remainingPct": 43.67
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 54,
+        "commonSurvivalSecondsCapped60": 7.179,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 28,
+          "percent": 50,
+          "kills": 4.071,
+          "combatSecondsWon": 5.302,
+          "damageTakenWon": 298.504,
+          "remainingPctWon": 32.176,
+          "energyPctWon": 69.926
+        },
+        "sameWinningSeries": {
+          "n": 28,
+          "seconds": 5.302,
+          "damage": 298.504,
+          "remainingPct": 32.176
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "power",
+      "before": {
+        "commonWins": 166,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 8.414,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 34,
+          "percent": 60.714,
+          "kills": 4.357,
+          "combatSecondsWon": 7.703,
+          "damageTakenWon": 375.67,
+          "remainingPctWon": 34.773,
+          "energyPctWon": 58.178
+        },
+        "sameWinningSeries": {
+          "n": 21,
+          "seconds": 5.283,
+          "damage": 263.428,
+          "remainingPct": 45.606
+        }
+      },
+      "after": {
+        "commonWins": 164,
+        "bossWins": 55,
+        "commonSurvivalSecondsCapped60": 7.179,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 21,
+          "percent": 37.5,
+          "kills": 3.964,
+          "combatSecondsWon": 5.283,
+          "damageTakenWon": 263.428,
+          "remainingPctWon": 36.992,
+          "energyPctWon": 51.998
+        },
+        "sameWinningSeries": {
+          "n": 21,
+          "seconds": 5.283,
+          "damage": 263.428,
+          "remainingPct": 36.992
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 60,
+        "commonCoveragePct": 47.619,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 17.309,
+          "damageTakenWon": 758.214,
+          "remainingPctWon": 93.927,
+          "energyPctWon": 55.543
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 17.309,
+          "damage": 758.214,
+          "remainingPct": 93.927
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 46.167,
+        "commonCoveragePct": 1.786,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 17.023,
+          "damageTakenWon": 745.452,
+          "remainingPctWon": 73.077,
+          "energyPctWon": 55.838
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 17.023,
+          "damage": 745.452,
+          "remainingPct": 73.077
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 19.736,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 55,
+          "percent": 98.214,
+          "kills": 4.982,
+          "combatSecondsWon": 9.495,
+          "damageTakenWon": 485.311,
+          "remainingPctWon": 53.708,
+          "energyPctWon": 83.413
+        },
+        "sameWinningSeries": {
+          "n": 46,
+          "seconds": 8.992,
+          "damage": 454.039,
+          "remainingPct": 60.061
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 14.9,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 46,
+          "percent": 82.143,
+          "kills": 4.804,
+          "combatSecondsWon": 8.93,
+          "damageTakenWon": 450.348,
+          "remainingPctWon": 39.765,
+          "energyPctWon": 83.42
+        },
+        "sameWinningSeries": {
+          "n": 46,
+          "seconds": 8.93,
+          "damage": 450.348,
+          "remainingPct": 39.765
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "strength",
+      "before": {
+        "commonWins": 166,
+        "bossWins": 42,
+        "commonSurvivalSecondsCapped60": 6.414,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 25,
+          "percent": 44.643,
+          "kills": 3.554,
+          "combatSecondsWon": 8.032,
+          "damageTakenWon": 552.707,
+          "remainingPctWon": 37.094,
+          "energyPctWon": 54.077
+        },
+        "sameWinningSeries": {
+          "n": 19,
+          "seconds": 7.639,
+          "damage": 522.047,
+          "remainingPct": 42.326
+        }
+      },
+      "after": {
+        "commonWins": 166,
+        "bossWins": 41,
+        "commonSurvivalSecondsCapped60": 5.6,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 19,
+          "percent": 33.929,
+          "kills": 3.357,
+          "combatSecondsWon": 7.553,
+          "damageTakenWon": 522.047,
+          "remainingPctWon": 20.638,
+          "energyPctWon": 54.482
+        },
+        "sameWinningSeries": {
+          "n": 19,
+          "seconds": 7.553,
+          "damage": 522.047,
+          "remainingPct": 20.638
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "power",
+      "before": {
+        "commonWins": 167,
+        "bossWins": 38,
+        "commonSurvivalSecondsCapped60": 6.414,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 13,
+          "percent": 23.214,
+          "kills": 3.071,
+          "combatSecondsWon": 6.892,
+          "damageTakenWon": 492.238,
+          "remainingPctWon": 34.207,
+          "energyPctWon": 58.501
+        },
+        "sameWinningSeries": {
+          "n": 10,
+          "seconds": 5.87,
+          "damage": 396.414,
+          "remainingPct": 39.103
+        }
+      },
+      "after": {
+        "commonWins": 167,
+        "bossWins": 34,
+        "commonSurvivalSecondsCapped60": 5.6,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 10,
+          "percent": 17.857,
+          "kills": 2.821,
+          "combatSecondsWon": 5.8,
+          "damageTakenWon": 386.33,
+          "remainingPctWon": 26.526,
+          "energyPctWon": 55.944
+        },
+        "sameWinningSeries": {
+          "n": 10,
+          "seconds": 5.8,
+          "damage": 386.33,
+          "remainingPct": 26.526
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 59.757,
+        "commonCoveragePct": 65.476,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 19.824,
+          "damageTakenWon": 1243.413,
+          "remainingPctWon": 94.321,
+          "energyPctWon": 41.348
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 19.824,
+          "damage": 1243.413,
+          "remainingPct": 94.321
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 50.029,
+        "commonCoveragePct": 4.762,
+        "series": {
+          "n": 56,
+          "completed": 56,
+          "percent": 100,
+          "kills": 5,
+          "combatSecondsWon": 19.419,
+          "damageTakenWon": 1223.293,
+          "remainingPctWon": 74.11,
+          "energyPctWon": 40.983
+        },
+        "sameWinningSeries": {
+          "n": 56,
+          "seconds": 19.419,
+          "damage": 1223.293,
+          "remainingPct": 74.11
+        }
+      }
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 19.069,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 42,
+          "percent": 75,
+          "kills": 4.679,
+          "combatSecondsWon": 10.868,
+          "damageTakenWon": 824.542,
+          "remainingPctWon": 52.008,
+          "energyPctWon": 87.029
+        },
+        "sameWinningSeries": {
+          "n": 35,
+          "seconds": 10.619,
+          "damage": 790.638,
+          "remainingPct": 58.998
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 13.786,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 35,
+          "percent": 62.5,
+          "kills": 4.339,
+          "combatSecondsWon": 10.427,
+          "damageTakenWon": 776.963,
+          "remainingPctWon": 35.131,
+          "energyPctWon": 85.223
+        },
+        "sameWinningSeries": {
+          "n": 35,
+          "seconds": 10.427,
+          "damage": 776.963,
+          "remainingPct": 35.131
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "strength",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "power",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 11.971,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 33,
+          "percent": 58.929,
+          "kills": 4.054,
+          "combatSecondsWon": 11.373,
+          "damageTakenWon": 145.942,
+          "remainingPctWon": 42.019,
+          "energyPctWon": 85.645
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.38,
+          "damage": 147.821,
+          "remainingPct": 47.168
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 10.257,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 27,
+          "percent": 48.214,
+          "kills": 3.786,
+          "combatSecondsWon": 11.354,
+          "damageTakenWon": 147.295,
+          "remainingPctWon": 29.284,
+          "energyPctWon": 85.011
+        },
+        "sameWinningSeries": {
+          "n": 27,
+          "seconds": 11.354,
+          "damage": 147.295,
+          "remainingPct": 29.284
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "strength",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 52,
+        "commonSurvivalSecondsCapped60": 7.721,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 20,
+          "percent": 35.714,
+          "kills": 3.554,
+          "combatSecondsWon": 8,
+          "damageTakenWon": 255.142,
+          "remainingPctWon": 32.5,
+          "energyPctWon": 40.854
+        },
+        "sameWinningSeries": {
+          "n": 15,
+          "seconds": 7.687,
+          "damage": 247.705,
+          "remainingPct": 36.718
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 6.779,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 15,
+          "percent": 26.786,
+          "kills": 3.339,
+          "combatSecondsWon": 7.593,
+          "damageTakenWon": 247.705,
+          "remainingPctWon": 18.803,
+          "energyPctWon": 43.944
+        },
+        "sameWinningSeries": {
+          "n": 15,
+          "seconds": 7.593,
+          "damage": 247.705,
+          "remainingPct": 18.803
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "power",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 49,
+        "commonSurvivalSecondsCapped60": 7.721,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 7,
+          "percent": 12.5,
+          "kills": 2.964,
+          "combatSecondsWon": 7.8,
+          "damageTakenWon": 251.535,
+          "remainingPctWon": 15.282,
+          "energyPctWon": 22.198
+        },
+        "sameWinningSeries": {
+          "n": 3,
+          "seconds": 8.567,
+          "damage": 272.912,
+          "remainingPct": 16.035
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 48,
+        "commonSurvivalSecondsCapped60": 6.779,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 3,
+          "percent": 5.357,
+          "kills": 2.625,
+          "combatSecondsWon": 8.517,
+          "damageTakenWon": 263.156,
+          "remainingPctWon": 7.346,
+          "energyPctWon": 21.263
+        },
+        "sameWinningSeries": {
+          "n": 3,
+          "seconds": 8.517,
+          "damage": 263.156,
+          "remainingPct": 7.346
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 25.46,
+        "commonCoveragePct": 2.381,
+        "series": {
+          "n": 56,
+          "completed": 46,
+          "percent": 82.143,
+          "kills": 4.696,
+          "combatSecondsWon": 14.463,
+          "damageTakenWon": 482.884,
+          "remainingPctWon": 39.153,
+          "energyPctWon": 34.196
+        },
+        "sameWinningSeries": {
+          "n": 29,
+          "seconds": 13.922,
+          "damage": 451.413,
+          "remainingPct": 49.722
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 56,
+        "commonSurvivalSecondsCapped60": 17.279,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 29,
+          "percent": 51.786,
+          "kills": 4.232,
+          "combatSecondsWon": 13.783,
+          "damageTakenWon": 443.242,
+          "remainingPctWon": 23.097,
+          "energyPctWon": 31.249
+        },
+        "sameWinningSeries": {
+          "n": 29,
+          "seconds": 13.783,
+          "damage": 443.242,
+          "remainingPct": 23.097
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 55,
+        "commonSurvivalSecondsCapped60": 11.307,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 22,
+          "percent": 39.286,
+          "kills": 3.946,
+          "combatSecondsWon": 11.205,
+          "damageTakenWon": 364.685,
+          "remainingPctWon": 27.799,
+          "energyPctWon": 52.818
+        },
+        "sameWinningSeries": {
+          "n": 14,
+          "seconds": 11.471,
+          "damage": 383.743,
+          "remainingPct": 32.493
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 54,
+        "commonSurvivalSecondsCapped60": 9.393,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 14,
+          "percent": 25,
+          "kills": 3.518,
+          "combatSecondsWon": 11.471,
+          "damageTakenWon": 383.743,
+          "remainingPctWon": 14.723,
+          "energyPctWon": 40.771
+        },
+        "sameWinningSeries": {
+          "n": 14,
+          "seconds": 11.471,
+          "damage": 383.743,
+          "remainingPct": 14.723
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "strength",
+      "before": {
+        "commonWins": 163,
+        "bossWins": 43,
+        "commonSurvivalSecondsCapped60": 6.093,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 10,
+          "percent": 17.857,
+          "kills": 2.518,
+          "combatSecondsWon": 10.86,
+          "damageTakenWon": 608.332,
+          "remainingPctWon": 26.539,
+          "energyPctWon": 45.267
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 11.03,
+          "damage": 614.655,
+          "remainingPct": 34.423
+        }
+      },
+      "after": {
+        "commonWins": 163,
+        "bossWins": 39,
+        "commonSurvivalSecondsCapped60": 5.336,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 5,
+          "percent": 8.929,
+          "kills": 2.179,
+          "combatSecondsWon": 11.03,
+          "damageTakenWon": 614.655,
+          "remainingPctWon": 17.284,
+          "energyPctWon": 32.097
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 11.03,
+          "damage": 614.655,
+          "remainingPct": 17.284
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "power",
+      "before": {
+        "commonWins": 165,
+        "bossWins": 35,
+        "commonSurvivalSecondsCapped60": 6.093,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 1,
+          "percent": 1.786,
+          "kills": 2.054,
+          "combatSecondsWon": 8.4,
+          "damageTakenWon": 483.333,
+          "remainingPctWon": 22.43,
+          "energyPctWon": 6.635
+        },
+        "sameWinningSeries": {
+          "n": 0,
+          "seconds": null,
+          "damage": null,
+          "remainingPct": null
+        }
+      },
+      "after": {
+        "commonWins": 161,
+        "bossWins": 35,
+        "commonSurvivalSecondsCapped60": 5.336,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 0,
+          "percent": 0,
+          "kills": 1.946,
+          "combatSecondsWon": null,
+          "damageTakenWon": null,
+          "remainingPctWon": null,
+          "energyPctWon": null
+        },
+        "sameWinningSeries": {
+          "n": 0,
+          "seconds": null,
+          "damage": null,
+          "remainingPct": null
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 52,
+        "commonSurvivalSecondsCapped60": 40.121,
+        "commonCoveragePct": 7.143,
+        "series": {
+          "n": 56,
+          "completed": 50,
+          "percent": 89.286,
+          "kills": 4.732,
+          "combatSecondsWon": 24.776,
+          "damageTakenWon": 1226.085,
+          "remainingPctWon": 61.64,
+          "energyPctWon": 44.242
+        },
+        "sameWinningSeries": {
+          "n": 36,
+          "seconds": 21.892,
+          "damage": 1065.053,
+          "remainingPct": 67.23
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 51,
+        "commonSurvivalSecondsCapped60": 24.864,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 36,
+          "percent": 64.286,
+          "kills": 4.214,
+          "combatSecondsWon": 21.339,
+          "damageTakenWon": 1037.217,
+          "remainingPctWon": 28.352,
+          "energyPctWon": 46.557
+        },
+        "sameWinningSeries": {
+          "n": 36,
+          "seconds": 21.339,
+          "damage": 1037.217,
+          "remainingPct": 28.352
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 45,
+        "commonSurvivalSecondsCapped60": 11.7,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 14,
+          "percent": 25,
+          "kills": 3.286,
+          "combatSecondsWon": 17.246,
+          "damageTakenWon": 895.255,
+          "remainingPctWon": 30.888,
+          "energyPctWon": 63.497
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 17.92,
+          "damage": 956.195,
+          "remainingPct": 30.651
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 40,
+        "commonSurvivalSecondsCapped60": 9.364,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 5,
+          "percent": 8.929,
+          "kills": 2.643,
+          "combatSecondsWon": 17.89,
+          "damageTakenWon": 943.506,
+          "remainingPctWon": 26.713,
+          "energyPctWon": 40.449
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 17.89,
+          "damage": 943.506,
+          "remainingPct": 26.713
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "strength",
+      "before": {
+        "commonWins": 148,
+        "bossWins": 23,
+        "commonSurvivalSecondsCapped60": 5.264,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 7,
+          "percent": 12.5,
+          "kills": 1.982,
+          "combatSecondsWon": 10.707,
+          "damageTakenWon": 749.691,
+          "remainingPctWon": 20.392,
+          "energyPctWon": 21.772
+        },
+        "sameWinningSeries": {
+          "n": 2,
+          "seconds": 8.25,
+          "damage": 542.091,
+          "remainingPct": 32.713
+        }
+      },
+      "after": {
+        "commonWins": 148,
+        "bossWins": 22,
+        "commonSurvivalSecondsCapped60": 4.671,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 2,
+          "percent": 3.571,
+          "kills": 1.679,
+          "combatSecondsWon": 7.775,
+          "damageTakenWon": 459.633,
+          "remainingPctWon": 23.554,
+          "energyPctWon": 19.423
+        },
+        "sameWinningSeries": {
+          "n": 2,
+          "seconds": 7.775,
+          "damage": 459.633,
+          "remainingPct": 23.554
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "power",
+      "before": {
+        "commonWins": 152,
+        "bossWins": 30,
+        "commonSurvivalSecondsCapped60": 5.264,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 1,
+          "percent": 1.786,
+          "kills": 1.893,
+          "combatSecondsWon": 16,
+          "damageTakenWon": 1028.39,
+          "remainingPctWon": 9.108,
+          "energyPctWon": 56.786
+        },
+        "sameWinningSeries": {
+          "n": 0,
+          "seconds": null,
+          "damage": null,
+          "remainingPct": null
+        }
+      },
+      "after": {
+        "commonWins": 152,
+        "bossWins": 29,
+        "commonSurvivalSecondsCapped60": 4.671,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 0,
+          "percent": 0,
+          "kills": 1.679,
+          "combatSecondsWon": null,
+          "damageTakenWon": null,
+          "remainingPctWon": null,
+          "energyPctWon": null
+        },
+        "sameWinningSeries": {
+          "n": 0,
+          "seconds": null,
+          "damage": null,
+          "remainingPct": null
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "stamina",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 55,
+        "commonSurvivalSecondsCapped60": 52.602,
+        "commonCoveragePct": 32.143,
+        "series": {
+          "n": 56,
+          "completed": 55,
+          "percent": 98.214,
+          "kills": 4.982,
+          "combatSecondsWon": 29.071,
+          "damageTakenWon": 2000.043,
+          "remainingPctWon": 72.698,
+          "energyPctWon": 34.33
+        },
+        "sameWinningSeries": {
+          "n": 38,
+          "seconds": 29.864,
+          "damage": 1977.739,
+          "remainingPct": 77.851
+        }
+      },
+      "after": {
+        "commonWins": 168,
+        "bossWins": 54,
+        "commonSurvivalSecondsCapped60": 35.355,
+        "commonCoveragePct": 1.786,
+        "series": {
+          "n": 56,
+          "completed": 38,
+          "percent": 67.857,
+          "kills": 4.607,
+          "combatSecondsWon": 28.828,
+          "damageTakenWon": 1908.592,
+          "remainingPctWon": 34.802,
+          "energyPctWon": 31.263
+        },
+        "sameWinningSeries": {
+          "n": 38,
+          "seconds": 28.828,
+          "damage": 1908.592,
+          "remainingPct": 34.802
+        }
+      }
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "balanced",
+      "before": {
+        "commonWins": 168,
+        "bossWins": 39,
+        "commonSurvivalSecondsCapped60": 13.25,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 15,
+          "percent": 26.786,
+          "kills": 3.125,
+          "combatSecondsWon": 16.213,
+          "damageTakenWon": 1157.276,
+          "remainingPctWon": 33.6,
+          "energyPctWon": 81.557
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 15.77,
+          "damage": 1129.41,
+          "remainingPct": 36.939
+        }
+      },
+      "after": {
+        "commonWins": 167,
+        "bossWins": 35,
+        "commonSurvivalSecondsCapped60": 10.121,
+        "commonCoveragePct": 0,
+        "series": {
+          "n": 56,
+          "completed": 5,
+          "percent": 8.929,
+          "kills": 2.589,
+          "combatSecondsWon": 15.66,
+          "damageTakenWon": 1126.367,
+          "remainingPctWon": 14.524,
+          "energyPctWon": 63.309
+        },
+        "sameWinningSeries": {
+          "n": 5,
+          "seconds": 15.66,
+          "damage": 1126.367,
+          "remainingPct": 14.524
+        }
+      }
+    }
+  ]
+}

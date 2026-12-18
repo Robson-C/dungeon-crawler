@@ -1,6 +1,12 @@
 # Chaos Crawl — continuar em outro computador
 
-## Começar aqui · 13/12/2026
+## Começar aqui · 18/12/2026
+
+Atualize a cópia de trabalho a partir da master do GitHub, preservando alterações locais. Confira a [versão de 18/12](docs/publicacoes/20261218/README.md) e siga a [coordenação](COORDENACAO.md) da máquina em uso. Os registros anteriores descrevem a situação nas respectivas datas.
+
+As [especializações](docs/planejamento/ESPECIALIZACOES.md), a Cura com Maestria, os oito golpes do Humano Aventureiro e os ajustes de Esqueleto e Fantasma estão ativos. Rato e Slime Límpido usam [bases fixas em todos os andares](docs/referencia/08-inimigos-e-chefes.md). Próxima avaliação sugerida nos andares 2–5. Para arte, consulte a [retomada](docs/arte/revisao-sprites/RETOMADA.md) antes de iniciar outra classe.
+
+## Histórico · 13/12/2026
 
 O GitHub recebeu as duas frentes de casa no commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f). O commit seguinte acrescenta o recibo. Depois de atualizar, `git merge-base --is-ancestor 2791f3f HEAD` deve terminar com código 0. [Conferir versão e verificações](docs/publicacoes/20261213/README.md). As datas e caminhos mais antigos abaixo são históricos. A criação de personagem, o inventário, as habilidades, a subida de nível e o placar final já receberam as alterações desta rodada.
 

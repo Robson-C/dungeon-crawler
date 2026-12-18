@@ -1,3 +1,75 @@
+## P-SYNC-20261218 · Versão consolidada em 18/12/2026
+
+Principal na master e Frente 2 em codex/chaos-frente-2. [Conteúdo e verificações](docs/publicacoes/20261218/README.md). Revisão da Frente 2 sem conflito de intenção. Os oito golpes do Humano Aventureiro e a Cura estão integrados. Concluídas 21 verificações locais na Principal. O recibo de publicação e a conferência do site são posteriores à preparação desta versão.
+
+## P-SKILL-BALANCEAMENTO-20261218 · Concluído na Principal e no perfil local
+
+18/12/2026, master 061b568 com alterações locais. Skill de desenvolvimento atualizada nas duas cópias. Conferidos paridade, referências e escopo. Sem alterações de jogo, sincronização com a Frente 2, commit ou publicação. Reserva liberada.
+
+## P-BASE-INIMIGOS-20261217 · Concluído na Principal local
+
+17/12/2026, master 061b568 com alterações locais. A [ficha base por tipo](docs/referencia/08-inimigos-e-chefes.md) vale em todos os andares. Esta correção substitui o escopo restrito do registro anterior. Mantidos o crescimento e os fatores do chefe. Passaram seis testes e uma simulação numérica de 96 trajetórias, além de conferências em 128 mapas e no Catálogo. [Relatório](docs/balanceamento/inimigos-20261217/README.md). Backup e evidências no Git privado em P-BASE-INIMIGOS-20261217. Sem partida manual, sincronização, commit ou publicação. Reserva liberada. Próxima avaliação sugerida nos andares 2–5.
+
+## P-INIMIGOS-PRIMEIRO-ANDAR-20261217 · Registro anterior, restrição ao andar 1 superada
+
+Em 17/12/2026, master 061b568 mais alterações locais. Aplicado em game.js somente no andar 1. Rato com Força 26, Slime Límpido com Vida 50 e resistência a veneno 0. Vida do chefe ×2 e tamanho ×1,5 preservados. [Regras](docs/referencia/08-inimigos-e-chefes.md) · [Simulações](docs/balanceamento/inimigos-20261217/README.md) · [Pendências](docs/referencia/PENDENCIAS.md).
+
+Passaram oito testes locais, comparação em 128 mapas e repetição dos 12.800 confrontos diretos com chefe. Sem partida manual, sincronização, commit ou publicação. Backup e evidências no Git privado em P-INIMIGOS-20261217. Reserva liberada. Próximo passo sugerido é testar a transição 1→2 e os andares até o 5.
+
+## P-RACAS-20261217 · Concluído na Principal local
+
+Em 17/12/2026, master 061b568 com trabalho local. Esqueleto com novos atributos e Vontade Inabalável, Fantasma com −20 nas quatro resistências. Regras, textos em sete idiomas e documentação atualizados. [Comparação do primeiro andar](docs/balanceamento/racas-20261217/README.md) com 113.280 cenários. Testes locais passaram. Sem partida manual, integração com a Frente 2, commit ou publicação. Reserva liberada.
+
+## P-DROP-ESCADA-20261216 · Aplicado e testado na Principal local
+
+Chefe, inimigos comuns e baús usam a [margem de pouso](docs/referencia/06-itens-e-equipamentos.md#drop-baús-e-coleta) de uma célula e priorizam o lado do jogador. Em mapas gerados, 3.000 pousos e 150 coletas simuladas sem descida involuntária. Testes de escada e coleta automática passaram. Sem partida manual, integração, commit ou publicação. Reserva encerrada.
+
+## P-HUD-ESPECIALIZACAO-20261216 · Aplicado na Principal local
+
+Emblema aprovado de 64 px à direita das barras, dicas nos sete idiomas e três marcadores de Ímpeto. Sem alterar regras, outras telas ou a Frente 2. [Entrega e verificação](docs/interface/especializacoes-20261216/README.md). Passaram hud-especializacao, especializacoes, impeto, vitalidade, sobrecarga e maestria. Conferência visual no navegador interno pendente. Base 061b568 com alterações locais preservadas. Sem commit ou publicação.
+
+## P-MAESTRIA-20261215 · concluída na Principal local
+
+Reserva liberada em 15/12. [Maestria de Poder](docs/referencia/05-habilidades.md#maestria-de-poder) ativa nas 15 habilidades. [Resultados pareados e limites](docs/balanceamento/maestria-20261215/README.md). Treze suítes locais passaram, com testes funcionais nos sete idiomas. Sem partida manual, sincronização, commit ou publicação. Restam indicador visual e avaliação de equilíbrio em partidas.
+
+## INT-CURA-HUMANO-20261215 · concluída na Principal local
+
+Reserva liberada. [Cura evoluída e oito golpes do Humano Aventureiro](docs/integracoes/cura-humano-20261215/README.md) integrados de codex/chaos-frente-2 sobre 061b568 com Sobrecarga na master local. Passaram 12 suítes, 28 cenários da Cura, sete idiomas, visor nas oito direções e 500 composições com 25 armas. Permanecem cinco alertas históricos de corrida. Sem partida manual, alteração na Frente 2, commit ou publicação. Próxima etapa planejada é Maestria, mediante autorização.
+
+## P-SOBRECARGA-20261215 · Principal local concluída
+
+Robson autorizou a curva de Energia e Sobrecarga, intervalo de 250 ms e proteção do Golpe Duplo. Aplicada em character-rules.js, game.js, titles.js e abilities.js sobre 061b568 com Vitalidade. Reserva liberada. Passaram 14 testes de regras e a rotação de 30 s. [Comparação de 7.168 cenários em três condições](docs/balanceamento/sobrecarga-20261215/README.md). [Regras de lançamento](docs/referencia/05-habilidades.md#sobrecarga). Evidências em codex-evidence/P-SOBRECARGA-20261215. Sem partida manual. Próximo passo previsto é integrar Cura após autorização e então trabalhar em Maestria. Backup conferido em codex-backups/P-SOBRECARGA-20261215. Sem Maestria, nova interface, integração ou publicação.
+
+## P-VITALIDADE-20261215 · Principal local concluída
+
+Reserva liberada. [Vitalidade](docs/referencia/02-atributos-e-recursos.md#regeneração) aplicada em game.js sobre 061b568 com Ímpeto local. Onze validações de regras passaram. [Simulações e limites](docs/balanceamento/vitalidade-20261215/README.md). Backup e evidências privados em P-VITALIDADE-20261215. Próxima etapa prevista é Sobrecarga. Sem mudança de capacidade, interface, integração ou publicação.
+
+## P-IMPETO-20261215 · Principal local concluída
+
+Reserva liberada. [Ímpeto](docs/referencia/03-combate-e-efeitos.md#ímpeto) aplicado em character-rules.js e game.js sobre 061b568 com especializações locais. Quatro testes passaram. [Comparação de 1.792 séries e próximas etapas](docs/planejamento/ESPECIALIZACOES.md). Backup e evidências privados em P-IMPETO-20261215. Vitalidade segue planejada. Sem novo indicador, integração ou publicação.
+
+## P-ESPECIALIZACOES-BASE-20261215 · Principal local concluída
+
+Reserva liberada. Identificação por atributos próprios desde a criação e a cada ponto de nível sobre 061b568 com Vigor e regeneração locais. [Plano e andamento](docs/planejamento/ESPECIALIZACOES.md). Cinco testes passaram. Sem bônus novos, indicador visual, integração ou publicação. Backup e evidências privados em P-ESPECIALIZACOES-BASE-20261215. Próxima etapa proposta é Ímpeto.
+
+## P-VIGOR-20261215 · Principal local concluída
+
+Reserva liberada. Em 061b568 com P-REGEN local, [curva de Vigor](docs/referencia/02-atributos-e-recursos.md) e [comparação](docs/balanceamento/vigor-20261215/README.md) concluídas. Sete testes dirigidos passaram. Ver impacto nas especializações ofensivas antes de fechar o equilíbrio. Sem partida manual, sincronização, commit ou publicação. Backup privado em codex-backups/P-VIGOR-20261215. P-CURA-50 entregue separadamente pela Frente 2, ainda sem integração.
+
+## P-REGEN-20261214 — concluída na Principal local
+
+Redução autorizada e aplicada em `game.js` sobre 061b568. [Regra](docs/referencia/02-atributos-e-recursos.md) e [resultados até o andar 50](docs/balanceamento/regen-20261214/README.md). Controle, nova simulação e quatro verificações locais aprovados. Sem partida manual, integração ou publicação. Backup em codex-backups/P-REGEN-20261214 no Git local. Reserva liberada. Próxima decisão sobre Poder abaixo de 10.
+
+## P-DUAS-20261214 — Principal · concluído
+
+Principal completa e Frente 2 com checkout parcial em `061b568`. [Coordenação](COORDENACAO.md) confirmada pela Frente 2. Frente 3 encerrada, branch preservada. Sete testes por cópia e uma sala na Frente 2 em ambiente simulado. Reserva liberada. Sem publicação.
+
+## P-SYNC-20261214 — Principal sincronizada · reserva encerrada
+
+Branch `master` em `061b568`. Jogo alinhado ao GitHub nas três cópias. Cinco testes locais passaram nesta cópia. [Coordenação pela Principal](COORDENACAO.md) confirmada nas duas conversas. Documentação de coordenação apenas local. Sem nova tarefa atribuída.
+
+## Histórico anterior a 14/12/2026
+
 ## P-INTEGRACAO-PUBLICACAO-20261213 — PUBLICADA EM ORIGIN/MASTER
 
 Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O GitHub confirmou o commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f) em HEAD e master. O commit seguinte registra somente este recibo.

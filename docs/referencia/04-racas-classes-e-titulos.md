@@ -38,7 +38,7 @@ Fontes e símbolos desta página foram lidos; a execução de testes é discrimi
 
 Dez raças e dez classes estão selecionáveis na Principal. IDs visuais e mecânicos são separados; `draconic` continua o ID de Dragão. Todas as opções atuais estão acessíveis: os campos de desbloqueio de raça/classe no perfil estão reservados, sem progressão ativa de acesso.
 
-As tabelas seguintes são os valores de definição do código: raça isolada e classe sobre Humano. Para combinar, soma-se `raça + classe − 10` por coluna. Recursos e Armadura derivada seguem a [base comum](02-atributos-e-recursos.md).
+As tabelas mostram raça isolada e classe sobre Humano. Para combinar, soma-se `raça + classe − 10` por coluna. A Armadura é independente do Vigor. Os recursos seguem a [base comum](02-atributos-e-recursos.md).
 
 ## Raças — valores e descrição exibida
 
@@ -46,18 +46,26 @@ As tabelas seguintes são os valores de definição do código: raça isolada e 
 | --- | --- | --- | --- | --- | --- | --- |
 | human / Humano | 10 | 10 | 10 | 10 | 10 | Sem bônus ou penalidades raciais. |
 | draconic / Dragão | 11 | 14 | 8 | 8 | 7 | Destrutivo, porém um pouco frágil. Começa com Sopro de Fogo. |
-| skeleton / Esqueleto | 10 | 9 | 8 | 14 | 6 | Sustentado pela Vontade, possui Energia abundante e recargas 10% menores. |
+| skeleton / Esqueleto | 10 | 9 | 9 | 13 | 8 | Cada 1% de Vida perdida reduz o custo das habilidades em 1%, até 99%. Mínimo de 1 Energia. |
 | vampire / Vampiro | 10 | 10 | 10 | 9 | 5 | Regenera Vida 50% mais rápido, podendo ultrapassar o limite de regeneração. |
 | goblin / Goblin | 10 | 9 | 9 | 10 | 7 | Ganancioso e frágil. Pode equipar um anel ou colar adicional. |
-| ghost / Fantasma | 9 | 9 | 10 | 10 | 6 | Sua Vida é convertida em Energia, usada para sobreviver e lançar habilidades. Morre ao zerá-la. |
+| ghost / Fantasma | 9 | 9 | 10 | 10 | 6 | Vida vira Energia. Dano e habilidades a consomem. Morre ao zerá-la. −20 em todas as resistências. |
 | demon / Demônio | 10 | 10 | 9 | 9 | 7 | Seus ataques básicos causam dano de fogo adicional baseado na soma de Força e Poder. |
 | robot / Robô | 11 | 8 | 10 | 8 | 11 | Acumula sobrecarga ao atacar. A cada terceiro acerto básico, descarrega essa energia no inimigo como dano elétrico adicional. |
 | anomaly / Anomalia | 10 | 10 | 10 | 10 | 8 | Um ser caótico cujos ataques básicos convertem todo o dano em físico ou qualquer elemento, aleatoriamente. |
 | snowman / Boneco de Neve | 8 | 10 | 11 | 9 | 8 | Possui uma camada de gelo igual a 10% da Vida máxima, recomposta após 3 s com Vida cheia. Começa com Prisão de Gelo. |
 
-Resistências raciais na ordem fogo/gelo/veneno/raio: Esqueleto −15/0/20/0; Demônio 30/−25/0/0; Robô −20/0/0/25; Boneco de Neve −30/30/0/0; demais zero. Dragão começa com Sopro; Boneco de Neve com Prisão de Gelo. Não confundir essas vantagens iniciais com acesso exclusivo à habilidade.
+Resistências raciais na ordem fogo/gelo/veneno/raio: Esqueleto −15/0/20/0, Fantasma −20/−20/−20/−20, Demônio 30/−25/0/0; Robô −20/0/0/25; Boneco de Neve −30/30/0/0; demais zero. Dragão começa com Sopro; Boneco de Neve com Prisão de Gelo. Não confundir essas vantagens iniciais com acesso exclusivo à habilidade.
 
 Demônio: fogo extra `(Força+Poder)×0,2`, sorteado em 70–130%. Robô: terceiro acerto básico acrescenta 45% do físico cru como raio, zera carga, não depende de alvo; cada segundo sem acerto perde uma carga. Fantasma unifica recursos; Vampiro ultrapassa o teto comum de regen de Vida. Goblin recebe equipamento adicional de anel/colar. Ver combate/recursos para ordem e limites.
+
+### Esqueleto e Fantasma · 17/12/2026
+
+O Esqueleto parte de 90 de Vida e 115 de Energia antes de classe, título e itens. **Vontade Inabalável** reduz o [custo do lançamento](05-habilidades.md#modificadores-e-amostragem) em qualquer especialização. A antiga redução racial de recarga de 10% foi retirada.
+
+O Fantasma continua com 200 de Energia na base e Vida zero. A penalidade racial entra na soma de cada resistência. O Alquimista chega a +10 de veneno antes dos itens. O Elementalista aplica o piso zero na criação e na resistência efetiva. Com 100 de dano elemental bruto e −20 no elemento, recebe 120. O efeito alcança o autoveneno de Raiva. Ataques físicos continuam passando apenas pela defesa física.
+
+[Comparação do primeiro andar](../balanceamento/racas-20261217/README.md)
 
 ## Classes — valores e descrição exibida
 

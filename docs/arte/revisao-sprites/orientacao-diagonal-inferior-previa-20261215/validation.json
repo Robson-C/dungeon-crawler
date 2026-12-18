@@ -1,0 +1,17 @@
+{
+  "previewOnly": true,
+  "activeProductionFilesUnchanged": [
+    "gameplay-art.js",
+    "assets/characters/explorer/human-adventurer.webp",
+    "assets/characters/explorer/placements.json",
+    "assets/characters/runtime-50/human-adventurer-main.webp",
+    "assets/characters/runtime-50/manifest.json",
+    "character-resolution-data.js"
+  ],
+  "sourceHasAlpha": true,
+  "assistantInspectedUnlabeledControls": true,
+  "assistantInspectedAllFourPhasesAndMirrors": true,
+  "anatomyNotAutomaticallyCertified": true,
+  "userApproval": "pending",
+  "gameplayTests": "not needed: no production change"
+}

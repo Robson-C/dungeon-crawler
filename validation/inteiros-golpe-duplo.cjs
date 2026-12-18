@@ -1,5 +1,5 @@
 const assert=require("node:assert/strict");
-const {setup}=require("./harness.cjs");
+const {setup}=require("./catalogo-idiomas.cjs");
 
 async function main(){
   const {run,elements,stats,inventory,window,clickWorld,races,classes,equipAbility}=await setup();
@@ -12,7 +12,7 @@ async function main(){
     run(`abilities.reset();inventoryView.reset();clearPlayerOrder();clearSwings();
       regenerationElapsedMs=0;gameTime=0;basicAttackReadyAt=0;previous=null;doubleUntil=0;stride=0;
       Object.assign(player,{x:160,y:160,health:100,maxHealth:100,energy:100,maxEnergy:100,
-        strength:20,power:20,stamina:0,willpower:0,armor:10,finished:false});
+        strength:20,power:15,specialization:null,stamina:0,willpower:0,armor:10,finished:false});
       floor.tiles.fill(1);floor.drops=[];
       floor.enemies=[{...enemySpawn,x:178,y:160,health:100,state:'recovery',remaining:1000}];
       floor.stairs={left:800,right:832,top:400,bottom:432};updateCamera();`);
@@ -74,7 +74,7 @@ async function main(){
   fresh();confirmDouble();const animationEnd=run("doubleAnimationUntil");
   (window.dispatch("blur"),window.dispatch("focus"));assert.equal(run("doubleAnimationUntil"),animationEnd,"Focus changes preserve a confirmed attack");
   fresh();confirmDouble();run("enterFloor(depth+1)");assert.equal(run("doubleAnimationUntil"),0);
-  fresh();confirmDouble();elements.get("reset").dispatch("click");assert.equal(run("doubleAnimationUntil"),0);
+  fresh();confirmDouble();elements.get("reset").dispatch("click");await run("startRunPending");assert.equal(run("doubleAnimationUntil"),0);
 
   for(const [value,expected]of [[7.75,"7"],[.9999,"0"],[100.9999,"100"],[-1.2,"-2"],[120,"120"]]){
     assert.equal(run(`formatResource(${value})`),expected);
@@ -97,7 +97,7 @@ async function main(){
   assert.equal(run("calculateDamage(player.strength,{damage:{min:1,max:1}},0)"),11.75,
     "The display formatter does not floor combat calculations");
   run("regenerateResources(500)");
-  assert(Math.abs(run("player.health") - (73.75+120.9*.05*.155**.2*.5)) < 1e-9);
+  assert(Math.abs(run("player.health") - (73.75+120.9*.03*.155**.2*.5)) < 1e-9);
   assert(Math.abs(run("player.energy") - (7.75+100.9*.05*(5.5/100)**.2*.5)) < 1e-9);
   run("showCharacterSheet()");assert.equal(elements.get("inventory-health").textContent,"120");
   assert.equal(stats.find(field=>field.dataset.stat==="energy").textContent,"100");
@@ -114,8 +114,9 @@ async function main(){
   }
   assert.equal(run("initialCharacterStats('human','adventurer').power%1"),.75);
   run("raceDefinitions.human.values=savedHumanValues;updateCharacter();Math.random=savedIntegerRandom");
+  run("characterLoading.stop();stopGameClock()");
   console.log(JSON.stringify({result:"passed",doubleClickCases,
     cases:"Repeated confirmation independent of click count or pointer jitter, delayed clicks, all slots, one cost/cooldown and two cuts, normal attack/move accepted, cleanup, floored sheet/creation, precise regeneration and combat retained",
-    limitation:"Local DOM/event and Canvas; scenery skipped in logical checks, actors/effects retained; no real browser interaction"},null,2));
+    limitation:"Local DOM/event and Canvas with image loading skipped. No real browser interaction"},null,2));
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

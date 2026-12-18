@@ -1,13 +1,14 @@
 const assert = require("node:assert/strict");
-const {setup} = require("./harness.cjs");
+const {setup} = require("./catalogo-idiomas.cjs");
 
 async function main() {
   const {run,elements,window,inventory,stats, equipAbility} = await setup();
-  run("drawRoom=()=>{};drawMinimap=()=>{}");
+  run("characterLoading.stop();drawRoom=()=>{};drawMinimap=()=>{}");
   const near=(value,expected,message)=>assert(Math.abs(value-expected)<1e-8,message||`${value} expected ${expected}`);
   const hp=(vigor,seconds=0.5,max=100)=>max*.05*(Math.min(100,Math.max(0,vigor))/100)**.2*seconds;
   function fresh(vigor=10,vontade=10) {
-    run(`abilities.reset();Object.assign(player,{health:20,energy:30,maxHealth:100,maxEnergy:100,
+    // Keep Vitalidade active while testing the shared 5% curve and pulse timing.
+    run(`abilities.reset();Object.assign(player,{specialization:"vitality",health:20,energy:30,maxHealth:100,maxEnergy:100,
       stamina:${vigor},willpower:${vontade},finished:false});game.hidden=false;gameTime=0;
       previous=null;regenerationElapsedMs=0;floor.enemies=[];clearPlayerOrder();clearSwings();`);
   }
@@ -72,7 +73,8 @@ async function main() {
   window.dispatch("focus");run("frame(1000)");near(run("player.health"),20+2*hp(10));
   run("frame(1500)");near(run("player.health"),20+3*hp(10));
   // New run clears the remainder and starts with the selected full resources.
-  fresh();run("regenerateResources(499);startRun();floor.enemies=[];");near(run("regenerationElapsedMs"),0);
+  fresh();await run("regenerateResources(499);startRun()");
+  run("characterLoading.stop();floor.enemies=[]");near(run("regenerationElapsedMs"),0);
   near(run("player.health"),run("player.maxHealth"));near(run("player.energy"),run("player.maxEnergy"));
   run("player.health=50;regenerateResources(1)");near(run("player.health"),50);
   // Lethal damage cannot be healed by the tick later in the same frame.

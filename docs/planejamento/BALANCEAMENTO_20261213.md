@@ -1,8 +1,12 @@
 # Próxima etapa de balanceamento · 13/12/2026
 
-**Planejado pelo jogador. A implementação fica para outro momento.** O código desta entrega mantém a regeneração e os coeficientes de dano anteriores. A próxima conversa deve apresentar o escopo antes de editar. Nos próximos comparativos, mudar uma variável por vez e usar o estado em combate como referência.
+**15/12/2026 · Revisão do plano.** O [plano de especializações](ESPECIALIZACOES.md) prevalece sobre a proposta histórica da seção 2. [Maestria](../referencia/05-habilidades.md#maestria-de-poder) ativa na Principal local. Liderança em Poder substituiu o limiar fixo nas 15 habilidades. [Resultados pareados](../balanceamento/maestria-20261215/README.md). As etapas abaixo documentam a situação nas datas dos ensaios.
 
-## 1. Estado oculto de combate
+**15/12/2026 · Vigor aplicado na Principal local.** A [comparação entre Vigor total e pontos de nível](../balanceamento/vigor-20261215/README.md) passa a ser a referência dos próximos ensaios. [Regras atuais](../referencia/02-atributos-e-recursos.md). Poder e Vontade permanecem sem alteração.
+
+**14/12/2026 · Etapa 1 aplicada e testada na Principal local.** [Comparação de regeneração](../balanceamento/regen-20261214/README.md) e [regra ativa](../referencia/02-atributos-e-recursos.md). Sem propagação à Frente 2 ou publicação. Poder segue planejado. Os ensaios da seção 3 são históricos. Nos próximos comparativos, mudar uma variável por vez e usar o estado em combate como referência.
+
+## 1. Estado oculto de combate · concluído localmente
 
 Guardar no herói um prazo no relógio da simulação. Causar ou sofrer dano positivo em uma interação com inimigo inicia ou renova a janela de 3.000 ms. Cada pulso de dano contínuo válido também renova. Após 3 s sem nenhuma dessas interações, termina a janela. Preservar o tempo restante durante pausas. Começar nova partida sem o estado. O estado deve poder servir a outros sistemas e não ocupa lugar na interface.
 

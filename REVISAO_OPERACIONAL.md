@@ -4317,3 +4317,241 @@ Por autorização do usuário, o plano foi registrado sem alterar regras e a Fre
 ## P-INTEGRACAO-PUBLICACAO-20261213 — PUBLICADA EM ORIGIN/MASTER
 
 Por autorização do usuário, o plano foi registrado sem alterar regras e a Frente 2 foi integrada à Principal sobre 1439160. [Entrega, arquivos, validações e limites](docs/publicacoes/20261213/README.md) · [Retomada no serviço](CONTINUAR_EM_OUTRO_PC.md) · [Próximo balanceamento](docs/planejamento/BALANCEAMENTO_20261213.md). Sem divergência pendente de integração. A cópia de origem permanece no corte anterior. Conferência nativa pendente. O GitHub confirmou o commit [2791f3f](https://github.com/Robson-C/dungeon-crawler/commit/2791f3f08555db5e72800f3986c792486f63703f) em HEAD e master. O commit seguinte registra somente este recibo.
+
+## P-SYNC-20261214 — Principal em andamento
+
+Em 14/12/2026 o usuário confirmou a atualização das três cópias para a master do GitHub e a coordenação pela Principal. Bases locais 1439160 e 6ecff3d. Destino 061b568 por avanço direto nas branches existentes. Escopo documental em AGENTS, COORDENACAO, planejamento, status e revisões. Sem funcionalidade, publicação ou alteração do checkout de referência. As cópias antigas das frentes coincidem com a auditoria de 11/12. Backups privados em codex-backups/sync-20261214. Próximo passo é validar os arquivos, os testes por cópia e os avisos entre conversas.
+
+## P-SYNC-20261214 — fechamento da Principal
+
+O usuário confirmou a atualização pelo GitHub e a coordenação das Frentes 2 e 3 pela Principal. Em 14/12/2026, avanço direto até `061b5682bdc7ccabf778c04c41097d893aeca72c`, mantendo `master`. Principal partiu de 1439160 e Frentes 2 e 3 de 6ecff3d. Os 1.049 e 1.724 arquivos das origens coincidiram com a auditoria de 11/12. Preservados os 283 e 915 caminhos locais em ZIP verificado e stashes históricos 754ac32 e 6791506. Checkout de referência intacto.
+
+Conferidos 10.368 arquivos fora dos cinco documentos da coordenação. 9.500 idênticos byte a byte e 868 com diferenças só de fim de linha. Passaram nesta cópia menu-idiomas, criacao-idiomas, inventario-organizar, habilidades-idiomas e nivel-interface, em Node com simulação de DOM e uso de Canvas. Saídas redirecionadas para evidência privada. Sem referências locais ausentes em index.html e visor-sprites.html. Sem partida ou inspeção visual nativa nesta sincronização.
+
+AGENTS.md, COORDENACAO.md e PLANEJAMENTO_COMPARTILHADO.md compartilhados localmente. STATUS_FRENTE.md e REVISAO_OPERACIONAL.md conservam a identidade de cada origem. As duas conversas confirmaram a base e o protocolo. Avisos entre as três conversas, sem monitor contínuo. Aguardar solicitação de trabalho. Sem novo commit ou push.
+
+Evidências e backups no diretório Git privado da Principal, em codex-evidence/sync-20261214 e codex-backups/sync-20261214. O arquivo codex-integration-baselines.json referencia os manifestos individuais. Para reverter, comparar os documentos com as cópias anteriores e recuperar seletivamente após conferir trabalho posterior. Para reconstruir estados anteriores, usar a base de cada origem em cópia isolada e o ZIP correspondente. Não aplicar stashes antigos sobre o jogo atualizado.
+
+## P-DUAS-20261214 — em andamento, coordenação da Principal
+
+Escopo confirmado em 14/12/2026. Manter a Principal completa e a Frente 2 jogável em checkout parcial. Preservar a branch da Frente 3 e encerrar sua worktree. Remover somente backups e imagens de evidência redundantes com recuperação comprovada. Base 061b568. Conferir manifestos, testes e espaço. Sem edição funcional ou push. Backup privado da Principal em codex-backups/duas-frentes-20261214.
+
+## P-DUAS-20261214 — fechamento na Principal
+
+O usuário aprovou a estrutura com duas frentes e a limpeza local. Principal completa, Frente 2 com 966 arquivos em checkout parcial. O pacote de jogo de 958 arquivos recebeu os dois CSS de fontes importados pelo style.css, o manifesto dos personagens e cinco documentos de coordenação. As fontes de produção, prévias, testes e documentação completa ficam na Principal. A Frente 2 confirmou o novo fluxo. A worktree da Frente 3 saiu por git worktree remove sem força após cópia dos documentos locais e preservação dos registros privados. Branch codex/chaos-frente-3 mantida em 061b568. O checkout de referência permanece como sede do Git comum.
+
+7 testes por cópia em Node com DOM simulado e Canvas. Passaram menu, criação, organização do inventário, idiomas das habilidades, nível, carregamento e catálogo. Na Frente 2, a primeira execução de criação bloqueou a gravação do relatório fora da saída privada. A repetição com redirecionamento corrigido passou. Uma sala foi carregada e desenhada em Canvas com Humano/Aventureiro, sem decodificar os atlas de outras combinações. Conferidos 100 retratos e 200 atlas por caminhos, tamanho e hash. O teste usa fontes auxiliares da Principal e apresenta texto alternativo quando FontFaceSet está indisponível. Sem inspeção nativa ou partida manual.
+
+Limpeza de 8.331 arquivos, 1.287.636.171 bytes. São 6.816 backups redundantes, 1.061 imagens de testes e 454 cópias de recuperação com conteúdo no histórico da master publicada. Testadas 1.936 recuperações distintas. Sete destinos foram preservados inicialmente porque a origem de recuperação estava fora das pastas de remoção. Após validar essas origens apenas para leitura, os sete passaram na repetição. As 498 referências da limpeza de 08/12 têm mapa atualizado. Backups de sincronização de hoje e stashes preservados. Git fsck de conectividade aprovado. Comparação das referências duráveis e stashes aprovada após separar as referências temporárias de captura do Codex, que mudaram entre os turnos.
+
+No Git privado da Principal, consultar codex-evidence/duas-frentes-20261214/README.md para a recuperação, os diários, os testes e a lista sparse.txt. O backup em codex-backups/duas-frentes-20261214 contém documentos e a base de coordenação anterior. A pasta f3-20261214 mantém materiais privados da Frente 3. Para desfazer a redução, conferir espaço e alterações antes de desativar o checkout parcial. Recuperar documentos de forma seletiva. Os caminhos omitidos do checkout parcial nunca devem ser tratados como exclusões na integração. O próximo trabalho depende de pedido do usuário. Sem alteração funcional, commit ou push.
+
+## P-REGEN-20261214 — em andamento na Principal
+
+Autorizada a redução de 50% da regeneração natural de Vida por 3 s de combate e a repetição do diagnóstico até o andar 50. Base 061b568, reserva de game.js, regras de dano, testes e documentação relacionados. Backup em codex-backups/P-REGEN-20261214 no Git local. Poder e Frente 2 fora do escopo. Validação pendente.
+
+## P-REGEN-20261214 — fechamento na Principal
+
+Aplicado em game.js. A interação hostil do herói renova 3 s de taxa reduzida para Vida natural. Dano direto, pulsos e capa contam. Autoveneno, parcelas do Monge, iscas e combates autônomos entre criaturas ficam fora. Preservados Cura, Energia, inimigos, Poder e o relógio entre andares. Atualizados índice, mapa de interações, capítulos 02 e 12, estado, planos, status, guia de testes e [relatório](docs/balanceamento/regen-20261214/README.md).
+
+Executados os dois ciclos de diagnostico-50.cjs com controle e redução. Por ciclo, 39.424 duelos, 19.712 testes de pressão e 1.792 séries. comparar-regen.cjs validou o controle histórico, pareamento, Fantasma e taxas. Série de Vigor na rota completa do andar 50 manteve 56 vitórias e passou de 94,3% para 74,1% do recurso vital. Também passaram regen-combate.cjs, regeneracao.cjs e balanceamento-curvas.cjs.
+
+O carregamento inicial dos atlas do teste antigo foi interrompido ao pressionar a memória. Os testes de regras passaram a usar o ambiente leve já usado no diagnóstico. As primeiras tentativas revelaram reinício assíncrono consultado antes da conclusão e expectativas antigas de Armadura, Energia e duelos do nível 9. Ajustados os testes aos cálculos vigentes, sem mudar essas regras. O ambiente simulado avisa sobre FontFaceSet ausente. Sem navegador ou partida manual.
+
+Evidências no Git privado em codex-evidence/P-REGEN-20261214. Para reverter, restaurar seletivamente os trechos dos arquivos preexistentes de codex-backups/P-REGEN-20261214 e retirar apenas os novos testes regen-combate.cjs, comparar-regen.cjs e o novo relatório com seus dados. Sem publicação, commit ou edição na Frente 2. Próxima decisão do usuário sobre o comportamento de Poder abaixo de 10 antes da etapa ofensiva.
+
+## P-VIGOR-20261215 · Principal em andamento
+
+Robson confirmou apenas Vigor sobre 061b568 com P-REGEN local. Reservados máximos iniciais, títulos, equipamento e nível do herói, dicas de nível, simulação, regressões e referências. Curva 10 até o décimo ponto e 5 depois, sem Armadura derivada. Preservar Fantasma, atributos diretos, monstros e fator de combate. A Frente 2 cuida separadamente da Cura. Backup privado codex-backups/P-VIGOR-20261215. Pendente validar e comparar com P-REGEN. Sem integração ou publicação.
+
+### Fechamento P-VIGOR-20261215 · Principal local
+
+Concluído o Vigor autorizado. `character-rules.js` define a curva. `game.js` distingue a Vida dos inimigos e aplica a diferença de capacidade do herói em níveis e equipamentos. `titles.js` considera a faixa atravessada pelo título e `level-up.js` remove a Armadura das dicas em sete idiomas. Referências, planejamento, simuladores e expectativas vinculadas atualizados. Força, Vontade, Poder, regeneração e perfis dos inimigos preservados.
+
+Passaram vigor, niveis, nivel-interface, titulos, balanceamento-curvas, regeneracao e regen-combate em Node. Conferidos isoladamente os blocos de composição de origens e títulos dos testes antigos, além de quatro prévias comparadas ao início da partida. Os scripts antigos de criação, origens, títulos integrados e simulações históricas receberam ajustes nas fórmulas afetadas, sem execução integral. DOM simulado, Canvas com aviso de FontFaceSet, sem navegador ou playtest.
+
+[Relatório e valores](docs/balanceamento/vigor-20261215/README.md). Pareamento conferido entre os dois intervalos e o controle. A repetição do modelo limitado ao nível recuperou 18/56 de Vigor e 19/56 de Força. A regra efetiva deu 7/56 e 1/56 na rota completa com 1 s. Pendente avaliar com Robson o efeito do Vigor de itens e origens antes de outra mudança. O equilíbrio não foi declarado encerrado.
+
+Para reverter seletivamente, comparar os arquivos alterados com o backup privado `codex-backups/P-VIGOR-20261215`, preservando P-REGEN e edições posteriores. Arquivos novos desta etapa em `validation/vigor.cjs` e `docs/balanceamento/vigor-20261215/`. Evidências em `codex-evidence/P-VIGOR-20261215`. Sem commit ou publicação. P-CURA-50 concluída apenas na Frente 2, conferida pelo status e Git local dela. Em eventual integração, compor o bônus temporário com o fator de combate na regeneração de Vida e testar o conjunto.
+
+## P-ESPECIALIZACOES-BASE-20261215 · início na Principal
+
+Robson confirmou a liderança única desde o nível 1, a exclusão dos equipamentos, a neutralidade em empates e as transições dos bônus futuros. Autorizou implementar a base comum e atualizar a documentação. Base 061b568 com Vigor e regeneração locais. Backup verificado em codex-backups/P-ESPECIALIZACOES-BASE-20261215. Reservados composição após título, distribuição de pontos, atributo próprio, teste e referências. Sem alteração de combate, integração da Frente 2 ou publicação.
+
+### Fechamento da identificação · Principal local
+
+Em `character-rules.js` e `game.js`, a prévia e a partida guardam os quatro atributos próprios e uma especialização ou ausência de líder. A cada ponto o painel de nível e a identificação usam os mesmos valores, excluindo equipamento e bônus temporário de Raiva. Sem mudança dos totais efetivos, da recarga, do dano ou do requisito atual dos aprimoramentos. Atualizados índice, plano compartilhado, referências e guia de testes. [Plano por etapa](docs/planejamento/ESPECIALIZACOES.md). Próxima etapa proposta é Ímpeto, ainda sem implementação.
+
+Passaram especializacoes, niveis, nivel-interface, vigor e titulos em Node. O teste novo cobre 15 conjuntos de líderes, 7 composições iniciais, equipar e desequipar, Raiva durante subida, troca e empate por ponto, andar, reinício e título. Verificadas sintaxe dos três scripts e referências dos links novos. Aviso esperado de FontFaceSet no ambiente de teste. Sem navegador, teste manual, simulação nova de equilíbrio, integração ou publicação.
+
+Evidências em codex-evidence/P-ESPECIALIZACOES-BASE-20261215. Para reverter, comparar seletivamente com os 12 arquivos do backup privado de mesmo ID e retirar só os novos `validation/especializacoes.cjs` e `docs/planejamento/ESPECIALIZACOES.md` desta entrega. Manter Vigor, regeneração e trabalho alheio. A Frente 2 mantém a Cura separada e informou nova prévia de arte em andamento. Nenhuma arte foi importada.
+
+## P-IMPETO-20261215 · início na Principal
+
+Robson autorizou a etapa de Força conforme o plano das especializações. Base 061b568 com alterações locais preservadas, backup verificado em codex-backups/P-IMPETO-20261215. Reservados liderança, relógio de passivas, composição e acerto do básico, simuladores diretamente relacionados, validação e documentação. Sem indicador visual, outras especializações, integração ou publicação.
+
+## P-IMPETO-20261215 · conclusão local na Principal
+
+Reserva liberada sobre `master` em `061b568` com os ajustes anteriores preservados. Em character-rules.js e game.js, [Ímpeto](docs/referencia/03-combate-e-efeitos.md#ímpeto) usa a liderança de Força e o relógio da simulação. Ataque básico e simuladores compartilham a confirmação do acerto. Atualizados plano, referências e guia de testes. [Resultados e limites das 1.792 séries](docs/planejamento/ESPECIALIZACOES.md). Controle anterior preservado em P-VIGOR-20261215.
+
+Passaram impeto, especializacoes, regen-combate e niveis em Node. O primeiro ensaio de Ímpeto exigiu corrigir a preparação do teste do Ataque Circular para usar o slot efetivamente equipado. Sintaxe verificada nos dois arquivos do jogo e em impeto, diagnostico-50 e simular-balanceamento-inimigos. Executado diagnostico-50 com --series. O simulador histórico simular-balanceamento-inimigos recebeu apenas conferência de sintaxe. DOM e Canvas simulados com aviso de FontFaceSet indisponível. Sem navegador ou partida manual.
+
+Evidências privadas em codex-evidence/P-IMPETO-20261215. Para reverter, comparar os 15 arquivos com codex-backups/P-IMPETO-20261215 e desfazer somente os trechos desta entrega e o novo validation/impeto.cjs, preservando as mudanças anteriores. Próxima etapa prevista é Vitalidade. Indicação visual pendente. Sem integração da Frente 2, commit ou publicação.
+
+## P-VITALIDADE-20261215 · início na Principal
+
+Escopo aprovado de Vitalidade em game.js, testes, comparação com Ímpeto a 1 s e 10 s e documentação. Base 061b568 mais alterações locais. Preservados 24 arquivos com hashes conferidos em codex-backups/P-VITALIDADE-20261215. Sem alterar a capacidade dos recursos, habilidades, inimigos ou a Frente 2.
+
+## P-VITALIDADE-20261215 · conclusão local na Principal
+
+Reserva liberada. Aplicada a [curva proporcional](docs/referencia/02-atributos-e-recursos.md#regeneração) em game.js. Mantidos o relógio, os máximos, a regeneração inimiga e a redução em combate. Atualizados testes, diagnóstico, referências, estado e plano. [Resultados com 1 e 10 segundos](docs/balanceamento/vitalidade-20261215/README.md). Foram comparados 3.584 pares antes e depois. A saída anterior de 1 s reproduziu Ímpeto e os 128 valores das tabelas por rota conferem com os dados. O diagnóstico recebeu um seletor temporário de pasta para o controle, removido após a coleta. Evidências em codex-evidence/P-VITALIDADE-20261215.
+
+Passaram vitalidade, regen-combate, regeneracao, balanceamento-curvas, niveis, vigor, especializacoes, impeto, inteiros-golpe-duplo, criacao-atributos e origens-dez em modo de regras. A primeira tentativa de niveis ainda previa a taxa antiga na segunda leitura e a de vitalidade concedeu um ponto a menos para empatar Força no Fantasma. Corrigidas as duas preparações de teste. A carga de imagens do ensaio de inteiros ultrapassou 8 GB e a bateria foi interrompida por pressão de memória. Retomada com o ambiente leve. Dois processos de teste concluíram as asserções, mas mantiveram temporizadores ativos. Encerrados apenas esses testes, adicionado o fechamento do relógio e do carregamento e repetidos com saída normal. Sem validação de sprites, navegador ou partida manual. Aviso esperado de FontFaceSet indisponível no simulador.
+
+Para reverter, comparar os trechos alterados com o backup privado de 24 arquivos em codex-backups/P-VITALIDADE-20261215 e retirar somente as novas adições validation/vitalidade.cjs e docs/balanceamento/vitalidade-20261215/README.md desta etapa. Preservar Ímpeto, Vigor, demais mudanças locais e arquivos de outras frentes. A Cura da Frente 2 não foi integrada. Sem commit ou publicação. Próxima etapa prevista é Sobrecarga. Rever a vantagem de Vigor depois de Sobrecarga e Maestria.
+
+## P-SOBRECARGA-20261215 · início na Principal
+
+Escopo aprovado. Base 061b568 com especializações locais até Vitalidade. Reserva de cálculos de Energia, lançamento e mira, proteção do Duplo, simulações e testes relacionados. Backup verificado de 30 arquivos no Git privado em codex-backups/P-SOBRECARGA-20261215. Sem alterar as frentes, a arte ou a versão publicada.
+
+## P-SOBRECARGA-20261215 · concluída na Principal local
+
+Reserva liberada. Implementadas a [capacidade por Vontade](docs/referencia/02-atributos-e-recursos.md#composição-e-máximos) e a [Sobrecarga](docs/referencia/05-habilidades.md#sobrecarga) em character-rules.js, titles.js, game.js e abilities.js sobre 061b568 com as alterações locais até Vitalidade. Atualizados testes, referências, mapa, estado, pendências, documentação e planejamento. O indicador próprio e a migração para Maestria seguem pendentes.
+
+Passaram 14 scripts em validation com Node e DOM simulado. Foram sobrecarga, titulos, vigor, niveis, nivel-interface, criacao-atributos, origens-dez em modo de regras, especializacoes, vitalidade, impeto, regeneracao, regen-combate, inteiros-golpe-duplo e balanceamento-curvas. A primeira execução de origens-dez esperava 190 após a Cura do Fantasma, corrigida para 185 conforme a nova capacidade de 205. A cobertura de 3.000 origens com título está em sobrecarga.cjs. A expectativa correspondente em titulos-integracao.cjs foi atualizada e sua sintaxe verificada, sem executar essa suíte histórica de imagens. Aviso de FontFaceSet ausente no simulador. Sem navegador ou partida manual.
+
+[Relatório e limites](docs/balanceamento/sobrecarga-20261215/README.md). Rotação isolada em sobrecarga-30s.cjs e 21.504 séries em diagnostico-50.cjs, com comparação integral de identificação, progressão e ausência de antecipações fora da liderança. A estratégia de espera foi adicionada ao diagnóstico após as medições iniciais para isolar o efeito da reserva, sem mudar o jogo. Evidências privadas em codex-evidence/P-SOBRECARGA-20261215. Acompanhar principalmente a reserva vital do Fantasma e o ritmo com Vontade alta.
+
+Para reverter, comparar seletivamente com os 30 arquivos preservados em codex-backups/P-SOBRECARGA-20261215 e retirar apenas as adições desta etapa em validation/sobrecarga.cjs, validation/sobrecarga-30s.cjs e docs/balanceamento/sobrecarga-20261215/README.md. Preservar as mudanças anteriores e posteriores. Sem integração, commit ou publicação. Próximo passo proposto é integrar a Cura da Frente 2 com autorização própria antes de implementar Maestria.
+
+## INT-CURA-HUMANO-20261215 · integração em andamento
+
+Robson solicitou integrar P-CURA-50 e os oito golpes aprovados do Humano Aventureiro da Frente 2. Base comum 061b568 com Sobrecarga na Principal. Reserva de abilities.js, game.js, catálogo, traduções, atlas, registros, ferramentas, validações e documentação relacionada. Backup conferido de 34 arquivos em codex-backups/INT-CURA-HUMANO-20261215. Sem Maestria ou publicação.
+
+## INT-CURA-HUMANO-20261215 · concluída na Principal local
+
+Reserva liberada. [Cura evoluída e oito golpes do Humano Aventureiro](docs/integracoes/cura-humano-20261215/README.md) integrados de codex/chaos-frente-2 sobre 061b568 com Sobrecarga na master local. Passaram 12 suítes, 28 cenários da Cura, sete idiomas, visor nas oito direções e 500 composições com 25 armas. Permanecem cinco alertas históricos de corrida. Sem partida manual, alteração na Frente 2, commit ou publicação. Próxima etapa planejada é Maestria, mediante autorização.
+
+A integração preservou as regras locais, combinou o multiplicador da Cura com Vitalidade e combate e corrigiu o pulso entre duas ativações separadas por menos de 500 ms. O primeiro teste adicional tinha deixado o foco simulado fora da janela após blur. Restaurado o foco, o teste de intervalo expôs recuperação 17,25 em vez de 21. Corrigido o cálculo e repetida a bateria final. Conferidos os dois atlas contra o estado anterior, registros restantes e pranchas. Aviso de FontFaceSet no ambiente simulado. Sintaxe de 26 scripts e diff com reconhecimento de CR em fim de linha devido às terminações mistas de gameplay-art.js. A suíte de capturas do catálogo não foi executada.
+
+Backup verificado de 34 arquivos e evidências em codex-backups/INT-CURA-HUMANO-20261215 e codex-evidence/INT-CURA-HUMANO-20261215 no Git privado. Usar before.json, source.json e result.json para reversão seletiva, preservando trabalho anterior e posterior. Não redefinir a base comum nem interpretar o checkout parcial como exclusões.
+
+## P-MAESTRIA-20261215 · concluída na Principal local
+
+Escopo confirmado por Robson. Base 061b568 com integração local da Cura e do Humano Aventureiro. Reserva de abilities.js, ranking, catálogo, instruções, traduções, testes, documentação e simulações. Backup em codex-backups/P-MAESTRIA-20261215. Sem integração adicional, arte ou publicação.
+
+[Maestria de Poder](docs/referencia/05-habilidades.md#maestria-de-poder) ativa nas 15 habilidades. [Resultados pareados e limites](docs/balanceamento/maestria-20261215/README.md). Autorização expressa nesta conversa. Trabalho na master local. Reserva liberada.
+
+Alterações em abilities.js para liderança própria ao lançar, escala com Poder efetivo, marcos da Isca e Controle. Em game.js, ranking.js e ranking-tooltips.js, separação entre liderança registrada e atributos finais, mantendo fichas anteriores. Textos de catálogo, instruções e dicas nos sete idiomas. Índice, plano, capítulos de referência, guia do Ranking e testes atualizados. Nenhuma alteração nas outras frentes.
+
+Validação local em Node, DOM e Canvas simulados com 13 suítes aprovadas. Arquivos em validation/ — maestria.cjs, cura-evolucao.cjs, sobrecarga.cjs, especializacoes.cjs, impeto.cjs, vitalidade.cjs, origens-dez.cjs, inteiros-golpe-duplo.cjs, ranking-integracao.cjs, ranking-tooltips.cjs, habilidades-idiomas.cjs, instrucoes-idiomas.cjs, catalogo-idiomas.cjs. Foram 30 lançamentos com e sem Maestria, duas trocas durante a mira, 28 cenários de Cura, 210 cartões de partida, 84 do Ranking, 119 páginas de instruções e 798 entradas do Catálogo, sem tradução ausente. Corrigidas expectativas antigas de dano, liderança e janela de repetição, isolamento do ator entre cenários e a localização dos marcos de controle. catalogo-menu.cjs teve expectativas atualizadas e sintaxe conferida, sem executar a suíte gráfica pesada. Testes históricos de limiar fixo não foram usados como evidência atual.
+
+diagnostico-50.cjs com --series e --rest10 em execuções separadas, mais sobrecarga-30s.cjs. 7.168 pares com progressão idêntica. A repetição da versão final produziu arquivos idênticos nas duas séries e na rotação. Testes usam fontes alternativas quando FontFaceSet está ausente. Sem navegador ou playtest, sem aprovação visual ou linguística nativa. Nenhum dado real do usuário modificado pelos cenários.
+
+Evidências no Git privado em codex-evidence/P-MAESTRIA-20261215, incluindo final-check/exit.txt, before, after, first-pass e reviewed-files.json. Backup com hashes em codex-backups/P-MAESTRIA-20261215. Para reverter, comparar o manifesto final com before.json e ranking-before.json, restaurar somente os trechos da etapa e retirar apenas os dois arquivos novos se continuarem inalterados. Preservar trabalhos posteriores. Sem commit, push ou sincronização.
+
+Próxima verificação sugerida em partidas com deslocamento, grupos e pausas distintas. Indicador de especialização segue planejado.
+
+## P-HUD-ESPECIALIZACAO-20261216 · Principal em andamento
+
+Robson aprovou a prévia de 64 px com dicas e três acúmulos de Ímpeto. Base 061b568 com Maestria local. Reserva de HUD da partida, arte aprovada, textos, testes e referências. Preservar cliques, especializações e demais telas. Validar estados, tempos, idiomas e encaixe. Backup no Git privado em codex-backups/P-HUD-ESPECIALIZACAO-20261216. Sem sincronização ou publicação.
+
+## P-HUD-ESPECIALIZACAO-20261216 · Aplicado na Principal local
+
+Emblema aprovado de 64 px à direita das barras, dicas nos sete idiomas e três marcadores de Ímpeto. Sem alterar regras, outras telas ou a Frente 2. [Entrega e verificação](docs/interface/especializacoes-20261216/README.md). Passaram hud-especializacao, especializacoes, impeto, vitalidade, sobrecarga e maestria. Conferência visual no navegador interno pendente. Base 061b568 com alterações locais preservadas. Sem commit ou publicação.
+
+Arquivos de jogo em index.html, style.css, game.js, specialization-hud.js e assets/hud-specializations.webp. Documentação central, plano, padrão de arte e teste dirigido atualizados. A primeira execução detectou o fechamento ausente de uma tag de script. Após corrigi-lo, o teste de alpha exigia opacidade total apesar da translucidez já presente na fonte. Comparação em 64 px refeita com o original aprovado e os cinco emblemas inspecionados. As seis suítes passaram na versão ajustada. Limite do DOM simulado registrado no relatório. Próximo passo de validação visual no navegador interno.
+
+Para reverter, comparar os arquivos anteriores em codex-backups/P-HUD-ESPECIALIZACAO-20261216 com o estado corrente, desfazer só os trechos deste lote e retirar os novos arquivos listados no manifesto se continuarem exclusivos desta entrega. Evidências privadas em codex-evidence/P-HUD-ESPECIALIZACAO-20261216 no diretório Git da Principal.
+
+## P-DROP-ESCADA-20261216 · Principal em andamento
+
+Autorizado o pouso seguro de itens de chefes, inimigos comuns e baús perto da escada, priorizando o lado do jogador. Base 061b568 com entregas locais preservadas. Reserva de launchGroundItem em game.js, teste de regressão e referências. Preservar sorteios, coleta, animação e passagem de andar. Backup privado em codex-backups/P-DROP-ESCADA-20261216. Sem integração ou publicação.
+
+## P-DROP-ESCADA-20261216 · Aplicado e testado na Principal local
+
+Chefe, inimigos comuns e baús usam a [margem de pouso](docs/referencia/06-itens-e-equipamentos.md#drop-baús-e-coleta) de uma célula e priorizam o lado do jogador. Em mapas gerados, 3.000 pousos e 150 coletas simuladas sem descida involuntária. Testes de escada e coleta automática passaram. Sem partida manual, integração, commit ou publicação. Reserva encerrada.
+
+A falha original foi reproduzida no teste novo antes da correção. Em game.js mudaram apenas a seleção do pouso e a nova tentativa para itens pendentes. As regras de geração, quantidade, sorteios, tempo da animação, auto-coleta e troca de andar ficaram intactas. Atualizados os capítulos 06 e 09 e o guia de testes.
+
+Passaram validation/drop-escada.cjs (24 cenários direcionais de chefe, canto, comuns, baú, colisão, retenção, mochila cheia e mapas de 1 a 50) e validation/coleta-automatica.cjs. O teste de coleta agora aguarda o carregamento, usa o ambiente leve e um identificador fictício para evitar o nome traduzido do sabre sobre o rótulo de teste. O teste de descida voluntária eleva o andar antes da série gerada. A asserção dessa série foi ajustada para comparar cada cenário ao seu próprio andar inicial. Também passaram verificações complementares de baus-colisao e fantasma-baus com inicialização síncrona da partida já preparada e sem pré-carga gráfica, adaptadas apenas em memória. Node com DOM simulado, sem navegador ou mudanças de layout. Conferidas sintaxe e preservação do restante de game.js.
+
+Evidências e manifesto em codex-evidence/P-DROP-ESCADA-20261216 do Git privado. Reversão seletiva pelos arquivos de codex-backups/P-DROP-ESCADA-20261216 e retirada de validation/drop-escada.cjs se ainda exclusivo deste lote. A prioridade é dada no lançamento. O jogador pode atravessar a saída por outro comando ou ao mudar de lado. Próximo passo opcional em partida normal com o chefe junto à escada.
+
+## P-RACAS-20261217 · Reserva da Principal
+
+Autorizado em 17/12/2026 na master 061b568 com edições locais. Fantasma e Esqueleto em character-rules.js, abilities.js, creation-locales.js, testes de origem e custo, comparação do primeiro andar e referência. Backup em codex-backups/P-RACAS-20261217 no Git privado. Sem integração ou publicação.
+
+## P-RACAS-20261217 · Fechamento em 17/12/2026
+
+Escopo confirmado pelo usuário e retomado após limite na Principal, master 061b568 com alterações locais anteriores preservadas. Em character-rules.js e abilities.js, novos atributos e desconto por Vida perdida do Esqueleto após Sobrecarga, sem bônus fixo de recarga. Fantasma com −20 nas quatro resistências. Descrições em creation-locales.js, verificação dos glifos chineses e do custo nos sete idiomas. Referências 04/05, mapa, estado, pendências, índices e planejamento atualizados. Frente 2 intacta. Sem commit ou publicação.
+
+[Resultados e reprodução](docs/balanceamento/racas-20261217/README.md). Retomadas as saídas concluídas dos oito lotes. Conferidos 113.280 cenários, mesmas 64 sementes, contagens e controle adicional do Esqueleto. Saídas cautelosas de 121 para 238 em 640 no Esqueleto, 230 com atributos novos e passiva anterior. Fantasma manteve 615. Ataques físicos e rotação sem Raiva não exercitam a vulnerabilidade. Conferida diretamente a perda de 2,4% de Energia máxima em um pulso de Raiva com −20 de veneno.
+
+Testes locais em validation/ passaram em Node 24. racas-desespero.cjs, criacao-atributos.cjs, origens-dez.cjs --rules, sobrecarga.cjs, maestria.cjs, habilidades-idiomas.cjs, habilidades-fixas.cjs, especializacoes.cjs, cura-evolucao.cjs e criacao-idiomas.cjs (saída deste último redirecionada em memória ao diretório privado). Além dos testes, primeiro-andar-racas.cjs nos modos map, arena e five. Verificadas sintaxe, ligações novas, integridade do backup, equivalência de dados do relatório e espaços no diff.
+
+A primeira chamada de origens-dez recebeu o argumento desmembrado pelo shell e iniciou carregamento de arte. Interrompida somente aquela execução e repetida com --rules literal. Em habilidades-fixas a preparação antiga ativava Maestria ao testar dano base. O teste passou com atributos intrínsecos empatados, mantendo o dano esperado. A descrição chinesa foi ajustada aos glifos disponíveis, sem mudança de combate. Ambiente simulado sem FontFaceSet, com texto alternativo e sem partida manual ou conferência visual.
+
+Backup e manifesto anteriores em codex-backups/P-RACAS-20261217 do Git privado. Logs, oito saídas e controle isolado em codex-evidence/P-RACAS-20261217. Para reverter, comparar o manifesto final com os arquivos em uso, restaurar somente os trechos desta tarefa nos caminhos existentes e retirar os testes racas-desespero.cjs, primeiro-andar-racas.cjs e a pasta do relatório apenas se ainda exclusivos deste lote. Próxima avaliação em partida com pouca Vida e várias habilidades no Esqueleto. Reavaliar o Fantasma quando houver ataques elementais inimigos. Reserva encerrada.
+
+
+## P-INIMIGOS-PRIMEIRO-ANDAR-20261217 · Diagnóstico concluído sem alteração do jogo
+
+O usuário autorizou testar a proposta do Rato com 26 de Força e do Slime azul com 50 de Vida, retirando sua resistência a veneno. A produção não foi editada. Foram usados os mesmos 100 perfis, 64 sementes e os modos de mapa e cinco encontros. Nos cinco encontros, Rato puro passou de 5.801 para 4.815 vitórias e Slime puro de 2.576 para 3.389. A diferença caiu de 50,3 para 22,3 pontos percentuais. No mapa completo, as saídas cautelosas do conjunto Humano passaram de 325 para 407 e as do Fantasma de 615 para 626, mantendo a variedade entre estilos. O Slime ainda preserva identidade de resistência e fraqueza elétrica. Relatório, JSON e CSV em docs/balanceamento/inimigos-20261217. Sem commit, push ou implementação. Próximo passo seguro é o aceite dos valores ou novo teste de outro grupo, sem alterar ainda os inimigos.
+
+
+## P-INIMIGOS-CHEFE-PRIMEIRO-ANDAR-20261217 · Diagnóstico concluído sem alteração
+
+Teste autorizado após o ajuste isolado dos comuns. Usando os mesmos 100 perfis e 64 sementes, a vitória contra o chefe subiu de 5.597/6.400 para 6.082/6.400 com habilidades, e de 4.900/6.400 para 5.738/6.400 apenas com ataques básicos. O chefe não foi editado. Resultados acrescentados a docs/balanceamento/inimigos-20261217/resultados.json e README.md. Próximo passo é definir o ajuste do chefe separadamente; não aplicar automaticamente os valores dos comuns. Sem commit ou publicação.
+
+## P-INIMIGOS-PRIMEIRO-ANDAR-20261217 · Aplicação em validação
+
+O usuário aprovou somente o andar 1 e manteve o chefe ×2. A primeira edição atingiu a base comum e o teste inimigos.cjs parou ao esperar Força 23. A indicação de testes concluídos era prematura. Retomada para isolar o ajuste, revisar os testes e conferir as referências de 17/12.
+
+## P-INIMIGOS-PRIMEIRO-ANDAR-20261217 · Concluído em 17/12/2026
+
+Autorização para aplicar os valores simulados de Rato e Slime azul no primeiro andar, manter o fator do chefe e conferir a documentação do dia. Principal, master 061b568 com alterações locais. Em game.js, firstFloorEnemyProfiles entra em enemyStatsAtLevel no nível 1. Força 26 para Rato e Vigor 5 (Vida 50), veneno 0 para Slime Límpido. O Catálogo recebe os mesmos perfis. A base compartilhada foi restaurada e floor-boss.js manteve o hash. Vida ×2 e escala ×1,5. Sem edição de outros sistemas de jogo, Frente 2, commit ou publicação.
+
+A primeira tentativa alterou também a curva posterior. Corrigida a seleção da base. Os testes antigos ainda esperavam os atributos anteriores, recursos de herói lineares e reinício síncrono. Ajustados inimigos, curva-inimigos, perfis-inimigos, progressao-inimigos e chefe-andar em validation/. As verificações atuais aguardam a partida nas rotinas de reinício envolvidas. Mantida a fixture de 06/12 como controle.
+
+Durante a tentativa pesada, foi usado Stop-Process por nome node com Force, amplo demais para interromper só o teste. A consulta anterior mostrava apenas o PID 19660. Não há evidência de outro processo encerrado, mas o comando não restringiu o alvo por PID. Em novas execuções, limitar ao processo do teste identificado. As tentativas interrompidas não contam como sucesso.
+
+Validação final em Node com DOM e Canvas simulados, imagens restritas às dos inimigos, sem pré-carga de cenário ou personagens. O ambiente não dispõe de FontFaceSet. Passaram os cinco testes citados, status-elementais-inimigos, drop-escada e racas-desespero. Curva de 24 perfis nos níveis 1–501 (12.024 verificações de perfil), 840 mapas de chefe e verificação dirigida dos andares 1 e 2 em mais 64 sementes por andar. No primeiro, 360 ratos e 386 slimes comuns, 29 chefes Rato e 35 Slime. Conferidos dano de veneno e tamanho/Vida dos chefes. A repetição de boss e bossBasic do simulador em memória (demais cenários pulados) reproduziu todos os vetores por combinação, 6.082 e 5.738 vitórias em 6.400 cada. Mapa e sequências foram auditados pelos dados salvos. Nenhuma partida manual ou prova de equilíbrio definitivo.
+
+Revisados o registro racial e os [resultados dos inimigos](docs/balanceamento/inimigos-20261217/README.md). Corrigidos denominador de 6.400, identificação do CSV por raça, metadados dos cenários e decisão de manter o chefe opcional. Índice, capítulos 01 e 08, catálogo ativo, matriz, pendências, planos e roteiro de validação atualizados. Conferidos sintaxe, links locais novos, totais de JSON e CSV, hashes dos backups e diff --check dos arquivos rastreados. A revisão cobre o trabalho do dia e referências relacionadas.
+
+Backup e reversão seletiva no Git privado em codex-backups/P-INIMIGOS-20261217. Para game.js usar apenas o original na raiz desse lote, nunca a cópia intermediária em retomada. Para os demais arquivos conferir os manifestos da raiz e de retomada, inclusive complemento.json, e restaurar somente os trechos da tarefa. Evidências em codex-evidence/P-INIMIGOS-20261217, incluindo validacao.json, curva.json, chefe/resultado.json, arena-direta.json, logs e fechamento.json.
+
+Próximo passo proposto é observar o Rato de 26 para 25 de Força e a volta do Slime a 60 de Vida e 25 de resistência a veneno no andar 2. Seguem os testes manuais até o 5, revisão da progressão, itens e títulos. P13 continua aberta para bônus por família. Nenhuma dessas etapas foi iniciada neste fechamento.
+
+## P-BASE-INIMIGOS-20261217 · Em execução na Principal local
+
+17/12/2026, master 061b568 com trabalho local. Autorizada a correção das fichas únicas do Rato e Slime Límpido, dos testes e da documentação. Preservar curva e fatores dos chefes. Backup verificado em codex-backups/P-BASE-INIMIGOS-20261217. Validar níveis 1–501 e consumidores, sem publicação.
+
+## P-BASE-INIMIGOS-20261217 · Concluído na Principal local
+
+Correção autorizada pelo usuário em 17/12, master 061b568 mais trabalho local. A regra vigente é uma ficha por tipo em qualquer andar. Em game.js retirei a exceção de nível e mudei somente as bases de Força do Rato (23 → 26), Vigor do Slime Límpido (6 → 5) e resistência dele a veneno (25 → 0). O nível 1 efetivo das 24 fichas permaneceu idêntico. Crescimento, bônus, distribuição, Catálogo e chefe sem mudança de regra. O chefe usa Vida ×2 e escala ×1,5. A previsão anterior de queda da Força no segundo andar está superada.
+
+Validação em Node com DOM e Canvas simulados e pré-carga limitada às imagens dos inimigos. Passaram curva-inimigos, progressao-inimigos, perfis-inimigos, inimigos, status-elementais-inimigos e chefe-andar. Conferidos 24 tipos até o nível 501 e 840 mapas de chefe. Teste dirigido em mais 128 mapas dos andares 1 e 2 e 16 consultas pelo Catálogo, com retorno ao nível 1. O simulador simular-balanceamento-inimigos concluiu 96 trajetórias numéricas usando os perfis ativos. Os testes usam a referência enemy-profiles.cjs sobre a fixture histórica intacta. Conferidos sintaxe, novos links, hashes, diferenças de perfis e git diff --check. Sem partida manual ou nova medição de sobrevivência. FontFaceSet indisponível no simulador, sem alteração visual.
+
+[Referência](docs/referencia/08-inimigos-e-chefes.md), [resultados](docs/balanceamento/inimigos-20261217/README.md), aviso no relatório de 06/12, índice, planos, matriz, catálogo, pendências e roteiro de validação atualizados. Backup anterior e manifesto em codex-backups/P-BASE-INIMIGOS-20261217 e logs, curva.json, simulacao.json, chefe/resultado.json, catalogo-mapas.json e conferencia.json em codex-evidence/P-BASE-INIMIGOS-20261217 do Git privado. Para reverter, comparar os hashes e restaurar apenas os trechos desta correção, retirando a nova referência de teste junto dos consumidores se não houver mudanças posteriores. Sem edição da Frente 2, commit ou publicação. Próxima etapa sugerida é testar os andares 2–5 manualmente.
+
+## P-SKILL-BALANCEAMENTO-20261218 · Em andamento na Principal local
+
+18/12/2026, master 061b568 com trabalho local. Autorizada a verificação de balanceamento nas duas cópias da skill de desenvolvimento, sem duplicar regras. Backup em codex-backups/P-SKILL-BALANCEAMENTO-20261218. Conferir paridade, referências e preservação do jogo. Sem publicação.
+
+## P-SKILL-BALANCEAMENTO-20261218 · Concluído na Principal e no perfil local
+
+18/12/2026, master 061b568 com alterações locais. Skill de desenvolvimento atualizada nas duas cópias. Conferidos paridade, referências e escopo. Sem alterações de jogo, sincronização com a Frente 2, commit ou publicação. Reserva liberada.
+
+O novo roteiro diferencia o andar do ensaio do alcance da alteração. Consulta o capítulo 08 para avaliar ficha, curva, distribuição, transição entre andares, arredondamentos, resistências e consumidores afetados. Os valores e as fórmulas ficam na [referência do jogo](docs/referencia/08-inimigos-e-chefes.md). Apenas uma linha da tabela foi acrescentada a cada SKILL.md. Verificados metadados intactos, identidade por SHA-256, referência, entradas do roteiro de testes e hashes inalterados do código relacionado. Sem execução de partida ou simulação nesta mudança de procedimento. Evidência em codex-evidence/P-SKILL-BALANCEAMENTO-20261218/validacao.json. Para reverter, conferir o manifesto do backup e retirar apenas a linha acrescentada nas duas cópias, preservando edições posteriores. Nenhuma pendência deste ajuste.
+
+## P-SYNC-20261218 · Em andamento na Principal
+
+18/12/2026, master 061b568 com trabalho local. Pedido de atualizar a Frente 2 e publicar a versão completa no GitHub. Conferidos os dois status, a origem remota e as diferenças contra os manifestos de sincronização e integração. Backup no Git privado em codex-backups/P-SYNC-20261218. Preservar histórico e checkout parcial da Frente 2. Validar antes do envio.
+
+## P-SYNC-20261218 · Versão consolidada em 18/12/2026
+
+Principal na master e Frente 2 em codex/chaos-frente-2. [Conteúdo e verificações](docs/publicacoes/20261218/README.md). Revisão da Frente 2 sem conflito de intenção. Os oito golpes do Humano Aventureiro e a Cura estão integrados. Concluídas 21 verificações locais na Principal. O recibo de publicação e a conferência do site são posteriores à preparação desta versão.
+
+Preservados os registros próprios da Frente 2. Os 120 arquivos da entrega de 15/12 coincidiram com os hashes registrados e a espera assíncrona adicional já estava incorporada. A lista parcial passa a incluir o módulo e a imagem do indicador de especialização. Os históricos de origem estão em docs/frentes/20261218-historico. Testes na Principal em Node com DOM e Canvas simulados, sem partida manual. Backup seletivo e manifestos privados em codex-backups/P-SYNC-20261218. Cópia adicional da Frente 2 no stash e2a45c7637ba0ca65865019d0564b63ec670d5f4. Reverter somente trechos necessários após comparar com trabalho posterior. Próxima verificação operacional é a paridade da cópia reduzida e da master do GitHub.

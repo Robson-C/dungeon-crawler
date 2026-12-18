@@ -133,17 +133,17 @@ async function main(){
       assert.equal(get("catalog-skill-name").textContent,expected.name);
       const body=run(`catalogSkillEvolutions[${JSON.stringify(id)}]`).trim();
       const hasEvolution=true,evolution=get("catalog-skill-evolution");
-      assert.equal(Boolean(body),hasEvolution,"Every active skill has evolution copy (Cura is planned)");
-      if(id==="heal")assert(body.startsWith("Planejada:"),"Pending mechanics must be identified");
+      assert.equal(Boolean(body),hasEvolution,"Every active skill has evolution copy");
+      if(id==="heal")assert(!body.startsWith("Planejada:"),"Heal evolution is now active");
       assert.equal(evolution.hidden,!hasEvolution);
-      assert.equal(evolution.textContent,hasEvolution?`Evolução — 50 Poder\n${body}`:"");
+      assert.equal(evolution.textContent,hasEvolution?`Maestria\n${body}`:"");
       assert.equal(get("catalog-skill-copy").dataset.hasEvolution,String(hasEvolution));
       // Filling only the text must enable the common block for every skill.
       const savedCopy=run(`catalogSkillEvolutions[${JSON.stringify(id)}]`);
       run(`catalogSkillEvolutions[${JSON.stringify(id)}]="Descrição de evolução para teste."`);
       button.dispatch("click");
       assert.equal(get("catalog-skill-evolution").hidden,false);
-      assert.equal(get("catalog-skill-evolution").textContent,"Evolução — 50 Poder\nDescrição de evolução para teste.");
+      assert.equal(get("catalog-skill-evolution").textContent,"Maestria\nDescrição de evolução para teste.");
       run(`catalogSkillEvolutions[${JSON.stringify(id)}]="   "`);
       button.dispatch("click");
       assert.equal(get("catalog-skill-evolution").hidden,true);
@@ -165,7 +165,7 @@ async function main(){
       assert.equal(button.children[0].className,"catalog-skill-picture");
       assert.equal(button.attrs["aria-label"],expected.name);
       assert.equal(get("catalog-skill-art").src,original);
-      if(id==="poison"){assert.equal(values["Dano por pulso"],"30% do Poder");assert(get("catalog-skill-description").textContent.includes("8 pulsos (4 s)"));}
+      if(id==="poison"){assert.equal(values["Dano por pulso"],"30% da potência");assert(get("catalog-skill-description").textContent.includes("8 pulsos (4 s)"));}
       if(id==="snowball"){
         assert(get("catalog-skill-description").textContent.includes("primeiras 5 unidades"));
         assert(button.title.includes("Velocidade 5 unidades/s, alcance 7,5 unidades"));
@@ -173,7 +173,7 @@ async function main(){
       if(id==="chain")assert(button.title.includes("saltos de até 3,125 unidades"));
       if(id==="decoy")assert(button.title.includes("até 5,625 unidades"));
       if(id==="aura"){
-        assert.equal(values["Dano por pulso"],"20% do Poder");
+        assert.equal(values["Dano por pulso"],"20% da potência");
         assert(get("catalog-skill-description").textContent.includes("raio de 1,375 unidade"));
         assert(get("catalog-skill-evolution").textContent.includes("raio de 1,875 unidade"));
       }

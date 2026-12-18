@@ -1,19 +1,19 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const {setup} = require("./harness.cjs");
+const {setup} = require("./catalogo-idiomas.cjs");
 
 async function main() {
   const {run,elements,races,classes,stats,inventory,backgroundClock} = await setup();
   const keys=["strength","power","stamina","willpower","armor"];
-  const racial={human:[10,10,10,10,10],draconic:[11,14,8,8,7],skeleton:[10,9,8,14,6],vampire:[10,10,10,9,5],
+  const racial={human:[10,10,10,10,10],draconic:[11,14,8,8,7],skeleton:[10,9,9,13,8],vampire:[10,10,10,9,5],
     goblin:[10,9,9,10,7],ghost:[9,9,10,10,6],demon:[10,10,9,9,7],robot:[11,8,10,8,11],anomaly:[10,10,10,10,8],snowman:[8,10,11,9,8]};
   const professional={adventurer:[11,11,11,11,11],guardian:[9,9,13,7,16],berserker:[12,12,8,8,7],healer:[9,11,10,11,6],
     blacksmith:[10,10,9,10,8],scholar:[9,10,9,12,7],monk:[9,9,12,8,6],accumulator:[8,11,9,10,7],elementalist:[9,11,10,10,5],alchemist:[6,12,10,10,8]};
   const names={human:"Humano",draconic:"Dragão",skeleton:"Esqueleto",vampire:"Vampiro",goblin:"Goblin",ghost:"Fantasma",demon:"Demônio",robot:"Robô",anomaly:"Anomalia",snowman:"Boneco de Neve",
     adventurer:"Aventureiro",guardian:"Guardião",berserker:"Berserker",healer:"Curandeiro",blacksmith:"Ferreiro",scholar:"Estudioso",monk:"Monge",accumulator:"Acumulador",elementalist:"Elementalista",alchemist:"Alquimista"};
   const resistKeys=["fireResistance","iceResistance","poisonResistance","lightningResistance"];
-  const racialResists={skeleton:[-15,0,20,0],demon:[30,-25,0,0],robot:[-20,0,0,25],snowman:[-30,30,0,0]};
+  const racialResists={ghost:[-20,-20,-20,-20],skeleton:[-15,0,20,0],demon:[30,-25,0,0],robot:[-20,0,0,25],snowman:[-30,30,0,0]};
   const near=(a,b)=>assert(Math.abs(a-b)<1e-8,`${a} != ${b}`);
   run("drawRoom=()=>{};drawMinimap=()=>{}");
   const selected = list => list.find(option=>option.checked).value;
@@ -24,8 +24,9 @@ async function main() {
     run("updateCharacter()");
     const expected=Object.fromEntries(keys.map((key,i)=>[key,racial[race][i]+professional[characterClass][i]-10]));
     for(const [i,key]of resistKeys.entries())expected[key]=Math.max(characterClass==="elementalist"?0:-Infinity,(racialResists[race]?.[i]||0)+(characterClass==="alchemist"&&i===2?30:0));
-    expected.health=race==="ghost"?0:expected.stamina*10;
-    expected.energy=expected.willpower*10+(race==="ghost"?expected.stamina*10:0);
+    const life=expected.stamina<=10?expected.stamina*10:100+(expected.stamina-10)*5;
+    expected.health=race==="ghost"?0:life;
+    expected.energy=(expected.willpower<=10?expected.willpower*10:100+(expected.willpower-10)*5)+(race==="ghost"?life:0);
     for (const [key,value] of Object.entries(expected)) {
       assert.equal(String(elements.get("creation-"+key).textContent),String(Math.floor(value)),`${race}/${characterClass} ${key}`);
     }
@@ -39,6 +40,7 @@ async function main() {
     assert(elements.get("race-trait-description").textContent.length>10);
     assert(elements.get("class-trait-description").textContent.length>10);
     elements.get("start").dispatch("click");
+    await run("startRunPending");
     const player = run("player");
     for (const [key,value] of Object.entries(expected)) near(player[key],value);
     assert.equal(player.maxHealth,expected.health);
@@ -67,10 +69,12 @@ async function main() {
     assert.equal(player.xp,0);
     assert.equal(run("calculateDamage(player.strength,{damage:{min:1,max:1}},0)"),expected.strength+1);
     run(`player.health=${race==="ghost"?0:20};player.energy=20;regenerationElapsedMs=0;regenerateResources(10000)`);
-    assert(Math.abs(run("player.health")-(race==="ghost"?0:(20+expected.health*.05*(expected.stamina/100)**.2*10*(race==="vampire"?1.5:1))))<1e-8,
+    const vitality=expected.stamina>Math.max(expected.strength,expected.power,expected.willpower);
+    const energyStat=race==="ghost" && vitality ? expected.stamina : expected.willpower;
+    assert(Math.abs(run("player.health")-(race==="ghost"?0:(20+expected.health*(vitality ? .05 : .03)*(expected.stamina/100)**.2*10*(race==="vampire"?1.5:1))))<1e-8,
       "Starting Vigor determines regeneration for "+race+"/"+characterClass);
-    assert(Math.abs(run("player.energy")-(20+expected.energy*.05*(expected.willpower/100)**.2*10))<1e-8,
-      "Starting Vontade determines regeneration for "+race+"/"+characterClass);
+    assert(Math.abs(run("player.energy")-(20+expected.energy*(race==="ghost" ? .03 : .05)*(energyStat/100)**.2*10))<1e-8,
+      "Starting Energy regeneration for "+race+"/"+characterClass);
     combinations++;
   }
 
@@ -118,11 +122,13 @@ async function main() {
   run("Math.random=savedCreationRandom");
   choose(races,"goblin");choose(classes,"guardian");run("updateCharacter()");
   elements.get("start").dispatch("click");
+  await run("startRunPending");
   run("player.health=1;player.energy=2;player.finished=true;showHealth()");
-  assert.equal(elements.get("health-fill").style.transform,`scaleX(${1/120})`);
+  assert.equal(elements.get("health-fill").style.transform,`scaleX(${1/110})`);
   assert.equal(elements.get("energy-fill").style.transform,`scaleX(${2/70})`);
   elements.get("reset").dispatch("click");
-  assert.equal(run("player.health"),120);
+  await run("startRunPending");
+  assert.equal(run("player.health"),110);
   assert.equal(run("player.energy"),70);
   assert.equal(run("player.race"),"goblin");
   assert.equal(run("player.characterClass"),"guardian");
@@ -140,6 +146,7 @@ async function main() {
   assert.equal([...html.matchAll(/class="selector-arrow"/g)].length,4);
   assert(css.includes(".creation-stat-panel"));
   assert(css.includes(".creation-traits"));
+  run("characterLoading.stop();stopGameClock()");
   console.log(JSON.stringify({result:"passed",combinations,
     cases:"All 100 approved race/class combinations, preview and sheet/run consistency, actual damage and regeneration, selectors, restart and combat regression",
     limitation:"No browser layout or pointer hit-area verification"},null,2));

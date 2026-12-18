@@ -1,5 +1,5 @@
 const assert = require("node:assert/strict");
-const { setup } = require("./harness.cjs");
+const { setup } = require("./catalogo-idiomas.cjs");
 
 async function main() {
   const { run, inventory, elements, stats, bag, equipment, drag } = await setup();
@@ -71,8 +71,8 @@ async function main() {
     await fresh();const before=run(`({stat:player.${stat},current:player.${resource},maximum:player.${maximum}})`);defeat(10);
     elements.get("level-up-"+stat).dispatch("click");elements.get("level-up-"+stat).dispatch("click");
     assert.equal(run(`player.${stat}`),before.stat+2);
-    assert.equal(run(`player.${resource}`),before.current+20);
-    assert.equal(run(`player.${maximum}`),before.maximum+20);
+    assert.equal(run(`player.${resource}`),before.current+10);
+    assert.equal(run(`player.${maximum}`),before.maximum+10);
   }
 
   await fresh();
@@ -92,10 +92,10 @@ async function main() {
   elements.get("level-up-willpower").dispatch("click");
   assert.equal(run("player.stamina"), initialStamina + 1);
   assert.equal(run("player.willpower"), initialWillpower + 1);
-  assert.equal(run("player.health"), initialHealth + 10);
-  assert.equal(run("player.maxHealth"), initialMaxHealth + 10);
-  assert.equal(run("player.energy"), initialEnergy + 10);
-  assert.equal(run("player.maxEnergy"), initialMaxEnergy + 10);
+  assert.equal(run("player.health"), initialHealth + 5);
+  assert.equal(run("player.maxHealth"), initialMaxHealth + 5);
+  assert.equal(run("player.energy"), initialEnergy + 5);
+  assert.equal(run("player.maxEnergy"), initialMaxEnergy + 5);
 
   await fresh();
   const multipleInitialStrength = run("player.strength");
@@ -132,28 +132,28 @@ async function main() {
   elements.get("level-up-willpower").dispatch("click");
   assert.equal(run("player.stamina"), 11);
   assert.equal(run("player.willpower"), 11);
-  assert.equal(run("player.health"), 71.25);
-  assert.equal(run("player.energy"), 57.75);
-  assert.equal(run("player.maxHealth"), 110);
-  assert.equal(run("player.maxEnergy"), 110);
-  assert.equal(elements.get("inventory-health").textContent, "110");
-  assert.equal(stats.find(field => field.dataset.stat === "energy").textContent, "110");
-  assert.equal(elements.get("health").getAttribute("aria-valuemax"), "110");
-  assert.equal(elements.get("energy").getAttribute("aria-valuemax"), "110");
-  assert.equal(elements.get("health-fill").style.transform, "scaleX(" + 71.25 / 110 + ")");
-  assert.equal(elements.get("energy-fill").style.transform, "scaleX(" + 57.75 / 110 + ")");
+  assert.equal(run("player.health"), 66.25);
+  assert.equal(run("player.energy"), 52.75);
+  assert.equal(run("player.maxHealth"), 105);
+  assert.equal(run("player.maxEnergy"), 105);
+  assert.equal(elements.get("inventory-health").textContent, "105");
+  assert.equal(stats.find(field => field.dataset.stat === "energy").textContent, "105");
+  assert.equal(elements.get("health").getAttribute("aria-valuemax"), "105");
+  assert.equal(elements.get("energy").getAttribute("aria-valuemax"), "105");
+  assert.equal(elements.get("health-fill").style.transform, "scaleX(" + 66.25 / 105 + ")");
+  assert.equal(elements.get("energy-fill").style.transform, "scaleX(" + 52.75 / 105 + ")");
   run("regenerateResources(500)");
-  assert(Math.abs(run("player.health") - (71.25+110*.05*.11**.2*.5)) < 1e-8);
-  assert(Math.abs(run("player.energy") - (57.75+110*.05*.11**.2*.5)) < 1e-8);
+  assert(Math.abs(run("player.health") - (66.25+105*.03*.11**.2*.5)) < 1e-8);
+  assert(Math.abs(run("player.energy") - (52.75+105*.05*.11**.2*.5)) < 1e-8);
   defeat(10);
   elements.get("level-up-stamina").dispatch("click");
   elements.get("level-up-willpower").dispatch("click");
   assert.equal(run("player.stamina"), 12);
   assert.equal(run("player.willpower"), 12);
-  assert.equal(run("player.maxHealth"), 120);
-  assert.equal(run("player.maxEnergy"), 120);
-  assert(Math.abs(run("player.health") - (81.25+110*.05*.11**.2*.5)) < 1e-8);
-  assert(Math.abs(run("player.energy") - (67.75+110*.05*.11**.2*.5)) < 1e-8);
+  assert.equal(run("player.maxHealth"), 110);
+  assert.equal(run("player.maxEnergy"), 110);
+  assert(Math.abs(run("player.health") - (71.25+105*.03*.11**.2*.5)) < 1e-8);
+  assert(Math.abs(run("player.energy") - (57.75+105*.05*.11**.2*.5)) < 1e-8);
   elements.get("reset").dispatch("click");
   await run("startRunPending");
   assert.equal(run("player.stamina"), run("initialCharacterStats(player.race,player.characterClass).stamina"));
@@ -227,11 +227,12 @@ async function main() {
   for(const [stat,value]of Object.entries(own))assert.equal(run(`player.${stat}`),value,"Removing items keeps the intrinsic allocation");
   elements.get("level-up-power").dispatch("click");elements.get("level-up-power").dispatch("click");
 
+  run("stopGameClock();characterLoading.stop()");
   console.log(JSON.stringify({
     result: "passed",
     xpPerEnemyFixture: 100,
     xpPerLevel: 1000,
-    cases: "Enemy death XP, no duplicate reward, overflow, pooled points, repeated allocation, immediate +1 attribute, +10 resources, no overspend, deficits, sheet/bars, regeneration, restart, intrinsic level display with repeated/multiple item bonuses, title preserved, weaker replacement/sale/removal and subsequent allocation",
+    cases: "Enemy death XP, no duplicate reward, overflow, pooled points, repeated allocation, immediate +1 attribute, Vigor and Will resource gains, no overspend, deficits, sheet/bars, regeneration, restart, intrinsic level display with repeated/multiple item bonuses, title preserved, weaker replacement/sale/removal and subsequent allocation",
     limitation: "Local DOM/event and Canvas validation"
   }, null, 2));
 }

@@ -1,3 +1,31 @@
+## Versão consolidada · 18/12/2026
+
+[Conteúdo, testes e sincronização](docs/publicacoes/20261218/README.md). As indicações locais ou de publicação pendente dos registros anteriores referem-se às respectivas datas.
+
+## Inimigos · bases e crescimento por andar · 17/12/2026
+
+[Regras do Rato, Slime Límpido e chefe](docs/referencia/08-inimigos-e-chefes.md) aplicadas em todos os andares na Principal local. [Resultados do primeiro andar e reprodução](docs/balanceamento/inimigos-20261217/README.md) · [Etapas em aberto](docs/referencia/PENDENCIAS.md).
+
+## Esqueleto e Fantasma · 17/12/2026
+
+[Regras raciais](docs/referencia/04-racas-classes-e-titulos.md) aplicadas na Principal local. [Comparação do primeiro andar](docs/balanceamento/racas-20261217/README.md). Sem publicação.
+
+## Cura e Humano Aventureiro · 15/12/2026 · Principal local
+
+[Integração da Frente 2](docs/integracoes/cura-humano-20261215/README.md). [Cura evoluída](docs/referencia/05-habilidades.md#cura-evoluída) ativa com Maestria. [Oito golpes básicos do Humano Aventureiro](docs/referencia/13-arte-e-animacao.md#humano-aventureiro) aprovados na Frente 2 e integrados na Principal. Sem publicação.
+
+## Especializações · 15/12/2026 · Principal local
+
+[Regra comum em execução](docs/referencia/02-atributos-e-recursos.md#especialização-do-herói) · [Etapas e pendências](docs/planejamento/ESPECIALIZACOES.md). A identificação, [Ímpeto](docs/referencia/03-combate-e-efeitos.md#ímpeto) e [Vitalidade](docs/referencia/02-atributos-e-recursos.md#regeneração) estão ativos. [Simulações de Vitalidade](docs/balanceamento/vitalidade-20261215/README.md). [Sobrecarga](docs/referencia/05-habilidades.md#sobrecarga) e nova capacidade de Energia ativas. [Comparação de Vontade e Poder](docs/balanceamento/sobrecarga-20261215/README.md). [Maestria de Poder](docs/referencia/05-habilidades.md#maestria-de-poder) ativa na Principal local em 15/12, com as 15 habilidades e [simulações comparativas](docs/balanceamento/maestria-20261215/README.md). [Indicador da partida](docs/interface/especializacoes-20261216/README.md) ativo na Principal local em 16/12. Testes em partidas pendentes. Sem publicação.
+
+## Vigor do herói · 15/12/2026 · Principal local
+
+[Regra de Vida por Vigor](docs/referencia/02-atributos-e-recursos.md) · [Comparação com a versão anterior e o ensaio limitado ao nível](docs/balanceamento/vigor-20261215/README.md). Resultado de equilíbrio ainda em avaliação. Etapa sem integração ou publicação.
+
+## Balanceamento de 14/12/2026 · Principal local
+
+[Regeneração de Vida em combate](docs/referencia/02-atributos-e-recursos.md) · [Comparação até o andar 50](docs/balanceamento/regen-20261214/README.md). Poder continua planejado. Frente 2 e GitHub permanecem com a taxa anterior.
+
 ## Entrega integrada de 13/12/2026
 
 [Retomar em outro PC](CONTINUAR_EM_OUTRO_PC.md) · [Integração e testes](docs/publicacoes/20261213/README.md) · [Plano de Vigor e Poder](docs/planejamento/BALANCEAMENTO_20261213.md) · [Retomada dos sprites](docs/arte/revisao-sprites/RETOMADA.md). Os registros locais abaixo descrevem etapas anteriores.
@@ -210,7 +238,7 @@ Instalada neste perfil: [chaos-crawl-desenvolvimento](C:/Users/robson.colaco/.co
 
 ## Guia vigente — atualização documental de 07/12/2026
 
-Consultar primeiro a [matriz atual](docs/referencia/ESTADO_DOS_SISTEMAS.md#matriz-funcional-vigente--conferida-em-07122026), as [pendências reconciliadas](docs/referencia/PENDENCIAS.md) e o [planejamento futuro aceito](docs/planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking pessoal e fila de sprites após30s estão ativos localmente em10/12. Melhorias de inventário, otimizações e áudio continuam planejadas. Cura+50%regen/5s está definida, mas não implementada. Resolução50%está ativa na Principal e publicada no GitHub. Os avisos datados mais antigos abaixo preservam histórico; não representam reservas ou pendências novas.
+Consultar primeiro a [matriz atual](docs/referencia/ESTADO_DOS_SISTEMAS.md#matriz-funcional-vigente--conferida-em-07122026), as [pendências reconciliadas](docs/referencia/PENDENCIAS.md) e o [planejamento futuro aceito](docs/planejamento/PROXIMOS_FLUXOS_20261207.md). Ranking pessoal e fila de sprites após30s estão ativos localmente em10/12. Melhorias de inventário, otimizações e áudio continuam planejadas. Cura evoluída integrada na Principal em 15/12/2026. Resolução50%está ativa na Principal e publicada no GitHub. Os avisos datados mais antigos abaixo preservam histórico; não representam reservas ou pendências novas.
 
 Regra de manutenção: cada implementação/integração deve atualizar o capítulo dono, matriz, pendências e status; arquivar estados substituídos, preservar decisões/recibos e não declarar efeito ativo apenas porque o catálogo o descreve. Local, frentes e publicado devem permanecer distintos.
 

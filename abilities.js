@@ -6,10 +6,35 @@ const mapDistanceUnitSize = 16;
 const formatMapDistance = distance => String(distance / mapDistanceUnitSize).replace(".", ",");
 
 const doubleCutDelayMs = 170;
-const doubleAttackCuts = actor => actor?.power >= 50 ? 3 : 2;
-const icePrisonEvolved = actor => actor?.power >= 50;
-const hookEvolved = actor => actor?.power >= 50;
-const decoyHitCount = actor => actor?.power >= 50 ? 4 : 2;
+const overchargeRetryMs = 250;
+// Only archived ranking entries use the old threshold and linear scale.
+const hasMastery = actor => actor?.legacySkillRules ? actor.power >= 50 : actor?.specialization === specializationByAttribute.power;
+function skillPower(actor) {
+  const power = Math.max(0, actor?.power || 0);
+  return actor?.legacySkillRules ? power : power + Math.max(0, power - 10);
+}
+function controlBonus(actor) {
+  if (actor?.legacySkillRules) return 0;
+  return Math.min(2, Math.floor(Math.max(0, (actor?.power || 0) - 10) / 30));
+}
+const doubleAttackCuts = actor => hasMastery(actor) ? 3 : 2;
+const icePrisonEvolved = actor => hasMastery(actor);
+const hookEvolved = actor => hasMastery(actor);
+const decoyHitCount = actor => (hasMastery(actor) ? 4 : 2) + controlBonus(actor);
+const healingEvolved = actor => hasMastery(actor);
+// Independent of racial/cap/combat factors. A pulse uses only the part of its
+// elapsed interval inside the buff, including the last pulse ending at expiry.
+function healingRegenerationMultiplier(actor, time, elapsedMs = 0) {
+  if (!actor || actor.race === "ghost") return 1;
+  const from = actor.healingRegenerationFrom, until = actor.healingRegenerationUntil;
+  if (!Number.isFinite(from) || !Number.isFinite(until)) return 1;
+  if (!(elapsedMs > 0)) return from <= time && time < until ? 1.5 : 1;
+  // A recast just after expiry may share a 500 ms pulse with the previous window.
+  const covered = (start, end) => Math.max(0, Math.min(time, end) - Math.max(time - elapsedMs, start));
+  const prior = actor.previousHealingWindow;
+  const overlap = covered(from, until) + (prior ? covered(prior.from, prior.until) : 0);
+  return 1 + .5 * Math.min(1, overlap / elapsedMs);
+}
 // A control window remains on the actor after expiry so delayed pulses can
 // still reject damage that belonged to the interval in which it was an ally.
 function isControlledAlly(actor, time) {
@@ -24,27 +49,29 @@ const newSkillVariants = Object.freeze({
   mind: [{duration:4000},{duration:6000}]
 });
 function newSkillValues(id, actor) {
-  const evolved = actor?.power >= 50;
-  return {...newSkillVariants[id][evolved ? 1 : 0], evolved};
+  const evolved = hasMastery(actor);
+  const values = {...newSkillVariants[id][evolved ? 1 : 0], evolved};
+  if (id === "mind") values.duration += controlBonus(actor) * 1000;
+  return values;
 }
 function ironSkinValues(actor) {
-  const evolved = actor?.power >= 50;
-  return { evolved, reduction: Math.max(0, actor?.power || 0) * (evolved ? .4 : .25), duration: evolved ? 6000 : 4000 };
+  const evolved = hasMastery(actor);
+  return { evolved, reduction: skillPower(actor) * (evolved ? .4 : .25), duration: evolved ? 6000 : 4000 };
 }
 function circularAttackValues(actor, skill) {
-  const evolved = actor?.power >= 50;
+  const evolved = hasMastery(actor);
   return { evolved, radius: skill.range * (evolved ? 1.5 : 1), factor: evolved ? 1.8 : skill.factor };
 }
 function fireBreathValues(actor, skill) {
-  const evolved = actor?.power >= 50;
+  const evolved = hasMastery(actor);
   return { evolved, range: skill.range * (evolved ? 1.3 : 1), factor: evolved ? 1.8 : skill.factor };
 }
 function chainLightningValues(actor, skill) {
-  const evolved = actor?.power >= 50;
+  const evolved = hasMastery(actor);
   return { evolved, factors: Array.from({length:4}, (_,i) => skill.factor + (evolved ? .5 : 0) - i * .5) };
 }
 function poisonFlaskValues(actor, skill) {
-  const evolved = actor?.power >= 50;
+  const evolved = hasMastery(actor);
   return { evolved, durationPC: evolved ? 12 : skill.durationPC };
 }
 const combatRules = Object.freeze({ pcMs: 500, armorScale: 30, minimumDamage: 1 });
@@ -82,21 +109,21 @@ function elementalDamageAfterResistance(raw, resistance = 0) {
 }
 
 const abilityCatalog = [
-  {id:"double",name:"Golpe Duplo",mode:"direction",cost:12,cooldown:3,range:25,stat:"power",physical:true,factor:1,color:"#ffe2a0",description:"Dois cortes à frente, cada um com 100% do Poder."},
-  {id:"hook",name:"Gancho de Guerra",mode:"direction",cost:15,cooldown:5,range:100,stat:"power",physical:true,factor:1,color:"#dfbb88",description:"Projétil atinge o primeiro inimigo e o puxa. Dano igual ao Poder."},
-  {id:"circle",name:"Ataque Circular",mode:"instant",cost:18,cooldown:4,range:30,stat:"power",physical:true,factor:1.5,color:"#ffdd89",description:"Atinge todos ao redor com 150% do Poder."},
-  {id:"iron",name:"Pele de Ferro",mode:"instant",cost:15,cooldown:8,range:0,color:"#bdccd0",description:"Reduz cada dano físico em 25% do Poder por 4s, após a Armadura. Não acumula."},
-  {id:"fire",name:"Sopro de Fogo",mode:"direction",cost:18,cooldown:4,range:65,stat:"power",factor:1.5,element:"fireResistance",color:"#ff8a32",description:"Cone de fogo causa 150% do Poder em cada inimigo."},
-  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"power",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 pulsos (4 s), causando 30% do Poder por pulso (0,5 s) dentro dela. Mínimo de 1 por pulso após a resistência."},
-  {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"power",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual ao Poder."},
-  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"power",factor:2,element:"lightningResistance",color:"#8dbeff",description:`200%, 150%, 100% e 50% do Poder em até 4 alvos, com saltos de até ${formatMapDistance(50)} unidades.`},
-  {id:"snowball",name:"Bola de Neve",mode:"direction",cost:20,cooldown:6,range:120,stat:"power",factor:1,element:"iceResistance",color:"#b9e9fa",description:`Projétil de gelo cresce nas primeiras ${formatMapDistance(80)} unidades: de 100% até 300% do Poder. Velocidade ${formatMapDistance(80)} unidades/s, alcance ${formatMapDistance(120)} unidades.`},
-  {id:"aura",name:"Aura de Fogo",mode:"instant",cost:25,cooldown:12,range:0,stat:"power",factor:.2,element:"fireResistance",color:"#ff9b43",description:`Aura móvel de raio ${formatMapDistance(22)} unidade por 4s. Causa 20% do Poder de fogo a cada 0,5s, em oito pulsos.`},
-  {id:"weakness",name:"Veneno de Fraqueza",mode:"target",cost:20,cooldown:10,range:100,stat:"power",factor:1,element:"poisonResistance",color:"#b2ce73",description:"Causa 100% do Poder de veneno uma vez. Reduz o dano causado pelo inimigo em 25% por 4s."},
-  {id:"rage",name:"Raiva",mode:"instant",cost:15,cooldown:12,range:0,color:"#e68169",description:"Força adicional igual a 25% do Poder por 4s. Autoveneno causa 2% do recurso vital máximo a cada 0,5s; pode matar."},
+  {id:"double",name:"Golpe Duplo",mode:"direction",cost:12,cooldown:3,range:25,stat:"power",physical:true,factor:1,color:"#ffe2a0",description:"Dois cortes à frente, cada um com 100% da potência."},
+  {id:"hook",name:"Gancho de Guerra",mode:"direction",cost:15,cooldown:5,range:100,stat:"power",physical:true,factor:1,color:"#dfbb88",description:"Projétil atinge o primeiro inimigo e o puxa. Dano igual à potência."},
+  {id:"circle",name:"Ataque Circular",mode:"instant",cost:18,cooldown:4,range:30,stat:"power",physical:true,factor:1.5,color:"#ffdd89",description:"Atinge todos ao redor com 150% da potência."},
+  {id:"iron",name:"Pele de Ferro",mode:"instant",cost:15,cooldown:8,range:0,color:"#bdccd0",description:"Reduz cada dano físico em 25% da potência por 4s, após a Armadura. Não acumula."},
+  {id:"fire",name:"Sopro de Fogo",mode:"direction",cost:18,cooldown:4,range:65,stat:"power",factor:1.5,element:"fireResistance",color:"#ff8a32",description:"Cone de fogo causa 150% da potência em cada inimigo."},
+  {id:"poison",name:"Frasco Venenoso",mode:"ground",cost:22,cooldown:6,range:null,radius:28,stat:"power",factor:.3,durationPC:8,element:"poisonResistance",color:"#96d852",description:"Sem limite de distância, exige visão direta. Poça de 8 pulsos (4 s), causando 30% da potência por pulso (0,5 s) dentro dela. Mínimo de 1 por pulso após a resistência."},
+  {id:"ice",name:"Prisão de Gelo",mode:"target",cost:20,cooldown:7,range:100,stat:"power",factor:1,element:"iceResistance",color:"#8cdefb",description:"Prende um alvo por 3s. Próximo dano quebra o gelo e acrescenta dano igual à potência."},
+  {id:"chain",name:"Corrente Elétrica",mode:"target",cost:20,cooldown:5,range:110,stat:"power",factor:2,element:"lightningResistance",color:"#8dbeff",description:`200%, 150%, 100% e 50% da potência em até 4 alvos, com saltos de até ${formatMapDistance(50)} unidades.`},
+  {id:"snowball",name:"Bola de Neve",mode:"direction",cost:20,cooldown:6,range:120,stat:"power",factor:1,element:"iceResistance",color:"#b9e9fa",description:`Projétil de gelo cresce nas primeiras ${formatMapDistance(80)} unidades: de 100% até 300% da potência. Velocidade ${formatMapDistance(80)} unidades/s, alcance ${formatMapDistance(120)} unidades.`},
+  {id:"aura",name:"Aura de Fogo",mode:"instant",cost:25,cooldown:12,range:0,stat:"power",factor:.2,element:"fireResistance",color:"#ff9b43",description:`Aura móvel de raio ${formatMapDistance(22)} unidade por 4s. Causa 20% da potência de fogo a cada 0,5s, em oito pulsos.`},
+  {id:"weakness",name:"Veneno de Fraqueza",mode:"target",cost:20,cooldown:10,range:100,stat:"power",factor:1,element:"poisonResistance",color:"#b2ce73",description:"Causa 100% da potência de veneno uma vez. Reduz o dano causado pelo inimigo em 25% por 4s."},
+  {id:"rage",name:"Raiva",mode:"instant",cost:15,cooldown:12,range:0,color:"#e68169",description:"Força adicional igual a 25% da potência por 4s. Autoveneno causa 2% do recurso vital máximo a cada 0,5s; pode matar."},
   {id:"mind",name:"Controle Mental",mode:"target",cost:30,cooldown:16,range:100,color:"#80d8c0",description:"Transforma um inimigo em aliado por 4s. Um controlado por vez; chefes imunes. Aliados não são alvos nem recebem fogo amigo."},
   {id:"decoy",name:"Isca Ilusória",mode:"ground",cost:16,cooldown:7,range:null,radius:9,color:"#78eadb",description:`Cópia do jogador com 50% de transparência por até 6s. Desaparece no segundo golpe. Clique direito move a isca. Atrai inimigos em até ${formatMapDistance(90)} unidades, sem causar dano.`},
-  {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"power",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual ao Poder, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
+  {id:"heal",name:"Cura",mode:"instant",cost:20,cooldown:6,range:0,stat:"power",factor:1,healing:true,color:"#8fe3b0",description:"Recupera imediatamente Vida igual à potência, sem ultrapassar o máximo. Curandeiro recebe o dobro da cura de habilidades."}
 ];
 
 const abilityTooltipSummaries={
@@ -136,12 +163,12 @@ function describeAbilityTooltip(skill,p,{items=[],time=0,key=""}={}) {
     const illusionHits=skill.id==="decoy"?decoyHitCount(p):0;
     const variant=newSkillVariants[skill.id]?newSkillValues(skill.id,p):null;
     const newEvolution={snowball:"Acumula mais dano ao crescer.",aura:"Chamas mais amplas e intensas.",weakness:"Reduz ainda mais o dano do inimigo.",rage:"Concede mais Força.",mind:"Controle mais duradouro."};
-    const evolution=variant?.evolved?newEvolution[skill.id]:cuts===3?"Um golpe adicional.":circle?.evolved?"Corte ampliado e mais poderoso.":fire?.evolved?"Chamas mais longas e poderosas.":chain?.evolved?"Descargas mais poderosas.":poison?.evolved?"Poça duradoura e veneno persistente.":ice?"Gelo denso: golpes reduzem sua duração.":hook?"Atordoa por 1s após puxar.":skin?.evolved?"Proteção mais forte e duradoura.":illusionHits===4?"Resiste a 4 golpes.":"";
+    const evolution=variant?.evolved?newEvolution[skill.id]:cuts===3?"Um golpe adicional.":circle?.evolved?"Corte ampliado e mais poderoso.":fire?.evolved?"Chamas mais longas e poderosas.":chain?.evolved?"Descargas mais poderosas.":poison?.evolved?"Poça duradoura e veneno persistente.":ice?"Gelo denso: golpes reduzem sua duração.":hook?"Atordoa por 1s após puxar.":skin?.evolved?"Proteção mais forte e duradoura.":illusionHits&&hasMastery(p)?"Resiste a "+illusionHits+" golpes.":"";
 
-    view.evolution=evolution;
-    view.cost=String(Math.floor(skill.cost));view.cooldown=`${Math.floor(abilityCooldown(p,skill,items))} s`;
+    view.evolution=skill.healing&&healingEvolved(p)?"Regeneração natural de Vida +50% por 5 s. Reutilizar renova, sem acumular.":evolution;
+    view.cost=String(Math.floor(abilityEnergyCost(p,skill.cost)));view.cooldown=`${Math.floor(abilityCooldown(p,skill,items))} s`;
     view.key=key||"";
-    const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,Math.max(0,p[skill.stat]||0)*factor*abilityPotency(p,skill,items)*outgoingDamageMultiplier(p,time)));
+    const damageFor=factor=>Math.floor(Math.max(combatRules.minimumDamage,skillPower(p)*factor*abilityPotency(p,skill,items)*outgoingDamageMultiplier(p,time)));
     const damage=damageFor(circle?.factor??fire?.factor??skill.factor??0);
     const labels={double:`Dano · ${cuts} cortes`,poison:"Dano por pulso",ice:"Dano ao quebrar gelo",chain:"Dano por salto",orbs:"Dano por orbe"};
     view["power-label"]=labels[skill.id]||"Dano";
@@ -157,7 +184,7 @@ function describeAbilityTooltip(skill,p,{items=[],time=0,key=""}={}) {
     }
     if(skill.healing){
       view.type="Recuperação";view["power-label"]="Cura";
-      view.power=String(p.race==="ghost"?0:Math.floor(abilityHealingPower(p,Math.max(0,p[skill.stat]||0)*skill.factor*abilityPotency(p,skill,items))));
+      view.power=String(p.race==="ghost"?0:Math.floor(abilityHealingPower(p,skillPower(p)*skill.factor*abilityPotency(p,skill,items))));
       view.note=p.race==="ghost"?"Fantasma não recupera Vida nem Energia com Cura.":"Limitada à Vida máxima. Curandeiro recebe o dobro.";
     }else if(skill.id==="iron"){
       view.type="Proteção";view["power-label"]="Redução física";
@@ -177,7 +204,7 @@ function describeAbilityTooltip(skill,p,{items=[],time=0,key=""}={}) {
         view["power-label"]="Dano único";view.note=`Reduz o dano do inimigo em ${Math.round(variant.reduction*100)}% por 4 s.`;
       }else if(skill.id==="rage"){
         view.type="Fortalecimento";
-        view["power-label"]="Força extra";view.power=`+${Math.floor(Math.max(0,p.power||0)*variant.factor*abilityPotency(p,skill,items))}`;
+        view["power-label"]="Força extra";view.power=`+${Math.floor(skillPower(p)*variant.factor*abilityPotency(p,skill,items))}`;
         view.note="Autoveneno: 2% do máximo vital por pulso. Pode matar.";
       }else if(skill.id==="mind"){
         view.type="Controle";
@@ -199,6 +226,7 @@ function createAbilitySystem(api) {
     .map(name=>[name,document.getElementById(`ability-tooltip-${name}`)]));
   let tooltipSource=null,tooltipSignature="";
   let slots=[], aiming=null, editing=null, cooldowns=new Map(), effects=[], missiles=[], scheduled=[];
+  const casts = new Map();
   let fixedSlots = [];
   let equipmentSkills = [];
   let iron=null, orbs=[], decoy=null;
@@ -211,7 +239,17 @@ function createAbilitySystem(api) {
   const slotCount=()=>api.player()?.characterClass==="scholar"?6:5;
   const potency=skill=>abilityPotency(api.player(),skill,api.equippedItems?.()||[]);
   const cooldown=skill=>abilityCooldown(api.player(),skill,api.equippedItems?.()||[]);
-  const cooldownRemaining=skill=>Math.max(0,(cooldowns.get(skill?.id)||0)-now());
+  // A cast owns its original duration even if Will, equipment or specialization changes.
+  function castStatus(skill) {
+    const player=api.player(), time=now(), last=casts.get(skill.id);
+    const remaining=Math.max(0,(cooldowns.get(skill.id)||0)-time);
+    const charging=remaining>0 && !!last && player?.specialization===specializationByAttribute.willpower;
+    const cost=abilityEnergyCost(player, charging ? skill.cost*(1+1.5*Math.min(1,remaining/last.duration)) : skill.cost);
+    const lock=Math.max(0,(last?.retryAt ?? 0)-time);
+    const blocked=lock>0 || (remaining>0 && !charging);
+    const enough=canSpendEnergy(player,cost);
+    return {cost,remaining:Math.max(lock,remaining),blocked,enough,available:!blocked && enough};
+  }
   // Project effects from the body while retaining foot coordinates for collision.
   const bodyOffset=10;
   const bodyOrigin=()=>({x:api.player().x,y:api.player().y-bodyOffset});
@@ -225,7 +263,7 @@ function createAbilitySystem(api) {
   const isFixed = index => index >= 0 && index < fixedSlots.length;
   const living=()=>api.enemies().filter(enemy=>enemy.health>0);
   const alive=()=>living().filter(enemy=>isHostileTarget(enemy,now()));
-  const snapshot=skill=>({power:Math.max(0,api.player().power||0)*potency(skill),...newSkillValues(skill.id,api.player())});
+  const snapshot=skill=>({power:skillPower(api.player())*potency(skill),...newSkillValues(skill.id,api.player())});
   function hideTooltip(){
     tooltipSource?.button.removeAttribute("aria-describedby");
     tooltipSource=null;tooltipSignature="";tooltip.hidden=true;
@@ -244,10 +282,12 @@ function createAbilitySystem(api) {
     if(!tooltipSource)return;
     const skill=tooltipSource.skill(),p=api.player();
     if(!skill||!p||p.finished||tooltipSource.button.hidden){hideTooltip();return;}
-    const signature=[tr.locale(),skill.id,p.race,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
+    const cost=Math.floor(castStatus(skill).cost);
+    const signature=[tr.locale(),skill.id,cost,p.specialization,p.race,p.strength,p.power,p.willpower,p.characterClass,p.health,p.maxHealth,p.energy,p.maxEnergy,api.equippedItems?.().map(i=>i.grantedAbility).join(","),tooltipSource.key].join("|");
     if(signature===tooltipSignature)return;
     tooltipSignature=signature;
     const view=tr.model(skill,describeAbilityTooltip(skill,p,{items:api.equippedItems?.()||[],time:now(),key:tooltipSource.key}));
+    view.cost=String(cost);
     tooltip.dataset.ability=skill.id;
     tip.icon.src=view.icon;
     for(const name of ["type","name","key","description","evolution","cost","cooldown","power-label","power","note"])tip[name].textContent=view[name];
@@ -298,12 +338,13 @@ function createAbilitySystem(api) {
     bar.setAttribute("aria-label",tr.text("bar",{count:slotCount()}));
     buttons.forEach((button,index)=>{
       button.hidden=index>=slotCount();
-      const skill=lookup(slots[index]),remaining=cooldownRemaining(skill);
+      const skill=lookup(slots[index]),status=skill && castStatus(skill);
+      const remaining=status?.remaining || 0;
       const fixed = isFixed(index);
       button.style.setProperty("--skill-image",skill?`url("assets/abilities/${skill.id}.webp")`:"none");
       button.dataset.aiming=String(!!aiming&&aiming.id===skill?.id);
       button.dataset.cooling=String(remaining>0);
-      button.dataset.energyInsufficient=String(!!skill&&!canSpendEnergy(api.player(),skill.cost));
+      button.dataset.energyInsufficient=String(!!skill&&!status.enough);
       button.dataset.fixed = String(fixed);
       button.setAttribute("aria-haspopup", String(!fixed));
       if (fixed) button.removeAttribute("aria-controls");
@@ -387,7 +428,7 @@ function createAbilitySystem(api) {
   gameLanguage.subscribe(refreshLanguage);refreshLanguage();
   function flash(x,y,r,color,kind="ring",angle=0){effects.push({x,y,r,color,kind,angle,start:now(),end:now()+350});}
   function amount(skill,target,factor=skill.factor){
-    const raw=Math.max(0,api.player()[skill.stat]||0)*factor*potency(skill)*outgoingDamageMultiplier(api.player(),now());
+    const raw=skillPower(api.player())*factor*potency(skill)*outgoingDamageMultiplier(api.player(),now());
     return skill.physical?physicalDamageAfterArmor(raw,target.armor||0):
       elementalDamageAfterResistance(raw,target[skill.element]||0);
   }
@@ -501,22 +542,32 @@ function createAbilitySystem(api) {
   function targetAt(point){const target=api.targetAt(point);return isHostileTarget(target,now())?target:null;}
   function cast(skill,point){
     if(!usable())return false;
-    const p=api.player();
-    if(cooldownRemaining(skill)>0){aiming=null;say("cooling");render();return false;}
+    const p=api.player(),status=castStatus(skill);
+    if(!status.available){aiming=null;say(status.blocked?"cooling":"insufficient");render();return false;}
     if(!valid(skill,point)){cancel();say("cancelled");return false;}
-    if(!canSpendEnergy(p,skill.cost)){say("insufficient");return false;}
     if(skill.healing&&p.race!=="ghost"&&(!actorAlive(p)||freeResource(p,"health")>=p.maxHealth)){
       say(p.health<=0?"cannotHealDead":"fullHealth");render();return false;
     }
-    if(!spendEnergy(p,skill.cost,now()))return false;
-    cooldowns.set(skill.id,now()+cooldown(skill)*1000);aiming=null;api.stop();
+    const start=now(),duration=cooldown(skill)*1000;
+    if(!spendEnergy(p,status.cost,start))return false;
+    const record={duration,retryAt:start+overchargeRetryMs};
+    casts.set(skill.id,record);
+    cooldowns.set(skill.id,start+duration);aiming=null;api.stop();
     const angle=skill.mode==="direction"?directionAngle(point):Math.atan2(point.y-p.y,point.x-p.x);if(skill.mode==="direction"||skill.mode==="target")api.face(angle);
     if(skill.healing){
-      receiveAbilityHealing(p,Math.max(0,p[skill.stat]||0)*skill.factor*potency(skill));
+      receiveAbilityHealing(p,skillPower(p)*skill.factor*potency(skill));
+      if(p.race!=="ghost"&&healingEvolved(p)){
+        if (!(p.healingRegenerationUntil >= start)) {
+          p.previousHealingWindow = start - p.healingRegenerationUntil < combatRules.pcMs
+            ? {from:p.healingRegenerationFrom, until:p.healingRegenerationUntil} : null;
+          p.healingRegenerationFrom=start;
+        }
+        p.healingRegenerationUntil=start+5000;
+      }
       effects.push({kind:"heal",start:now(),end:now()+600});
     }else if(skill.id==="double"){
       const cuts=doubleAttackCuts(p);
-      api.beginDouble(angle,cuts);
+      record.retryAt=Math.max(record.retryAt,api.beginDouble(angle,cuts));
       // Lock only the number of cuts at cast time; damage keeps its existing
       // per-impact attribute/modifier lookup, including gear changes and Fury.
       for(let cut=1;cut<cuts;cut++)scheduled.push({at:now()+doubleCutDelayMs*cut,id:"double",angle});
@@ -534,7 +585,7 @@ function createAbilitySystem(api) {
     }else if(skill.id==="hook")missiles.push({x:p.x,y:p.y,origin:{x:p.x,y:p.y},angle,traveled:0,skill,evolved:hookEvolved(p)});
     else if(skill.id==="poison")effects.push({x:p.x,y:p.y,to:{x:point.x,y:point.y},color:skill.color,kind:"flask",start:now(),end:now()+350,...poisonFlaskValues(p,skill)});
     else if(skill.id==="ice"){
-      const enemy=targetAt(point),prison={start:now(),until:now()+3000,power:p.power*potency(skill),evolved:icePrisonEvolved(p)};
+      const enemy=targetAt(point),prison={start:now(),until:now()+3000,power:skillPower(p)*potency(skill),evolved:icePrisonEvolved(p)};
       shatterIce(enemy);
       if(enemy.health>0){enemy.prison=prison;enemy.state="idle";enemy.remaining=0;}
     }else if(skill.id==="chain"){
@@ -567,14 +618,14 @@ function createAbilitySystem(api) {
     syncEquipment();
     const skill=lookup(slots[index]);if(!skill)return;
     closePicker();aiming=null;
-    if(cooldownRemaining(skill)>0){say("cooling");render();return;}
-    if(!canSpendEnergy(api.player(),skill.cost)){say("insufficient");render();return;}
+    const status=castStatus(skill);
+    if(!status.available){say(status.blocked?"cooling":"insufficient");render();return;}
     if(skill.mode==="instant")cast(skill,api.player());
     else{aiming=skill;say("aim",{skillId:skill.id,modeId:skill.mode});render();}
   }
   function reset(){
     endRage();releaseMind();aura=null;
-    iron=null;orbs=[];decoy=null;effects=[];missiles=[];scheduled=[];cooldowns.clear();aiming=null;closePicker();
+    iron=null;orbs=[];decoy=null;effects=[];missiles=[];scheduled=[];cooldowns.clear();casts.clear();aiming=null;closePicker();
     poisonTargets.clear();
     hookPulls.clear();hookStuns.clear();
     fixedSlots = api.fixedAbilities();
@@ -1070,7 +1121,7 @@ function createAbilitySystem(api) {
     ctx.globalAlpha=.65*fade;ctx.strokeStyle="#d9f8ff";ctx.lineWidth=.8;ctx.beginPath();ctx.arc(cx,cy,12,0,Math.PI*2);ctx.stroke();ctx.restore();
   }
   function getDecoy(){return decoy&&decoy.health>0&&decoy.end>now()?decoy:null;}
-  return {activate,assign,reset,cancel,clearFloor,tick,prepare,syncControl,drawGround,draw,breakIce,targetAt,ironTone,reducePhysicalDamage,circularPose,drawCircular,getDecoy,syncEquipment,hookControlled,
+  return {activate,assign,reset,cancel,clearFloor,tick,prepare,syncControl,drawGround,draw,breakIce,targetAt,ironTone,reducePhysicalDamage,circularPose,drawCircular,getDecoy,syncEquipment,hookControlled,castStatus,
     confirm(point){return aiming?cast(aiming,point):false;},
     isAiming:()=>!!aiming,isPicking:()=>!picker.hidden,
     frozen:enemy=>!!enemy.prison&&enemy.prison.until>now(),

@@ -653,23 +653,34 @@
       "row": 3,
       "pose": 0,
       "sourceCell": {
+        "file": "ataque-diagonal-inferior-02/repouso.png",
         "left": 0,
         "top": 0,
-        "width": 406,
-        "height": 430
+        "width": 1141,
+        "height": 1379
       },
       "bounds": {
-        "left": 91,
-        "top": 14,
-        "width": 201,
-        "height": 389
+        "left": 209,
+        "top": 46,
+        "width": 632,
+        "height": 1290
       },
-      "scale": 0.6066838046272494,
-      "left": 99,
+      "scale": 0.18294573643410852,
+      "left": 102,
       "top": 28,
-      "width": 122,
+      "width": 116,
       "height": 236,
-      "baseline": 264
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          445,
+          837
+        ],
+        "cell": [
+          145,
+          173
+        ]
+      }
     },
     {
       "view": "southeast",
@@ -772,92 +783,136 @@
       "row": 3,
       "pose": 5,
       "sourceCell": {
-        "left": 813,
-        "top": 430,
-        "width": 406,
-        "height": 430
+        "file": "ataque-diagonal-inferior-02/golpe.png",
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 27,
-        "top": 21,
-        "width": 303,
-        "height": 374
+        "left": 132,
+        "top": 5,
+        "width": 354,
+        "height": 599
       },
-      "scale": 0.6066838046272494,
-      "left": 63,
-      "top": 37,
-      "width": 184,
-      "height": 227,
-      "baseline": 264
+      "scale": 0.39398998330550916,
+      "left": 91,
+      "top": 28,
+      "width": 139,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          165,
+          239
+        ],
+        "cell": [
+          104,
+          120
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 6,
       "sourceCell": {
-        "left": 0,
-        "top": 860,
-        "width": 406,
-        "height": 430
+        "file": "ataque-diagonal-inferior-02/golpe.png",
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 51,
-        "top": 7,
-        "width": 300,
-        "height": 393
+        "left": 123,
+        "top": 4,
+        "width": 357,
+        "height": 606
       },
-      "scale": 0.6066838046272494,
-      "left": 69,
-      "top": 26,
-      "width": 182,
-      "height": 238,
-      "baseline": 264
+      "scale": 0.38943894389438943,
+      "left": 91,
+      "top": 28,
+      "width": 139,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          374,
+          274
+        ],
+        "cell": [
+          189,
+          133
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 7,
       "sourceCell": {
-        "left": 406,
-        "top": 860,
-        "width": 407,
-        "height": 430
+        "file": "ataque-diagonal-inferior-02/golpe.png",
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 46,
-        "top": 13,
-        "width": 284,
-        "height": 387
+        "left": 133,
+        "top": 7,
+        "width": 360,
+        "height": 606
       },
-      "scale": 0.6066838046272494,
-      "left": 64,
-      "top": 29,
-      "width": 172,
-      "height": 235,
-      "baseline": 264
+      "scale": 0.38943894389438943,
+      "left": 90,
+      "top": 28,
+      "width": 140,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          471,
+          170
+        ],
+        "cell": [
+          222,
+          91
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 8,
       "sourceCell": {
-        "left": 813,
-        "top": 860,
-        "width": 406,
-        "height": 430
+        "file": "ataque-diagonal-inferior-02/golpe.png",
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 83,
-        "top": 3,
-        "width": 210,
-        "height": 397
+        "left": 124,
+        "top": 7,
+        "width": 346,
+        "height": 605
       },
-      "scale": 0.6066838046272494,
-      "left": 97,
-      "top": 23,
-      "width": 127,
-      "height": 241,
-      "baseline": 264
+      "scale": 0.39008264462809916,
+      "left": 93,
+      "top": 28,
+      "width": 135,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          250,
+          347
+        ],
+        "cell": [
+          142,
+          161
+        ]
+      }
     },
     {
       "view": "northeast",
@@ -983,92 +1038,136 @@
       "row": 4,
       "pose": 5,
       "sourceCell": {
-        "left": 881,
-        "top": 397,
-        "width": 441,
-        "height": 396
+        "file": "ataque-diagonal-superior-01/golpe.png",
+        "left": 0,
+        "top": 0,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 75,
-        "top": 14,
-        "width": 266,
-        "height": 361
+        "left": 162,
+        "top": 29,
+        "width": 349,
+        "height": 540
       },
-      "scale": 0.6537396121883656,
-      "left": 68,
+      "scale": 0.43703703703703706,
+      "left": 84,
       "top": 28,
-      "width": 174,
+      "width": 153,
       "height": 236,
-      "baseline": 264
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          474,
+          274
+        ],
+        "cell": [
+          220,
+          135
+        ]
+      }
     },
     {
       "view": "northeast",
       "row": 4,
       "pose": 6,
       "sourceCell": {
-        "left": 0,
-        "top": 793,
-        "width": 441,
-        "height": 397
+        "file": "ataque-diagonal-superior-01/golpe.png",
+        "left": 627,
+        "top": 0,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 94,
-        "top": 13,
-        "width": 276,
-        "height": 364
+        "left": 126,
+        "top": 31,
+        "width": 369,
+        "height": 543
       },
-      "scale": 0.6537396121883656,
-      "left": 75,
-      "top": 26,
-      "width": 180,
-      "height": 238,
-      "baseline": 264
+      "scale": 0.43462246777163904,
+      "left": 80,
+      "top": 28,
+      "width": 160,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          476,
+          183
+        ],
+        "cell": [
+          232,
+          94
+        ]
+      }
     },
     {
       "view": "northeast",
       "row": 4,
       "pose": 7,
       "sourceCell": {
-        "left": 441,
-        "top": 793,
-        "width": 440,
-        "height": 397
+        "file": "ataque-diagonal-superior-01/golpe.png",
+        "left": 0,
+        "top": 627,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 82,
-        "top": 13,
-        "width": 283,
-        "height": 364
+        "left": 153,
+        "top": 23,
+        "width": 366,
+        "height": 566
       },
-      "scale": 0.6537396121883656,
-      "left": 69,
-      "top": 26,
-      "width": 185,
-      "height": 238,
-      "baseline": 264
+      "scale": 0.4169611307420495,
+      "left": 84,
+      "top": 28,
+      "width": 153,
+      "height": 236,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          255,
+          188
+        ],
+        "cell": [
+          127,
+          97
+        ]
+      }
     },
     {
       "view": "northeast",
       "row": 4,
       "pose": 8,
       "sourceCell": {
-        "left": 881,
-        "top": 793,
-        "width": 441,
-        "height": 397
+        "file": "ataque-diagonal-superior-01/golpe.png",
+        "left": 627,
+        "top": 627,
+        "width": 627,
+        "height": 627
       },
       "bounds": {
-        "left": 106,
-        "top": 11,
-        "width": 201,
-        "height": 361
+        "left": 168,
+        "top": 22,
+        "width": 285,
+        "height": 550
       },
-      "scale": 0.6537396121883656,
-      "left": 87,
+      "scale": 0.4290909090909091,
+      "left": 99,
       "top": 28,
-      "width": 131,
+      "width": 122,
       "height": 236,
-      "baseline": 264
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          433,
+          326
+        ],
+        "cell": [
+          213,
+          158
+        ]
+      }
     }
   ]
 }

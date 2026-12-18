@@ -1,5 +1,13 @@
 # Retomada da revisão de sprites · 13/12/2026
 
+> 15/12/2026 · Oito golpes básicos do Humano Aventureiro aprovados e [integrados na Principal](../../integracoes/cura-humano-20261215/README.md). Sem publicação. Os relatos anteriores da Frente 2 abaixo são históricos.
+
+> Atualização15/12/2026: prévia superior aprovada e [aplicada na Frente2](ataque-diagonal-superior-01/README.md), somente4:5–8. Seis golpes anteriores preservados. Conferir aplicação armada no visor atual antes de outro refinamento; não retomar revisões antigas como tarefas novas.
+
+> Atualização15/12/2026: prévia da nova orientação inferior aprovada e aplicada na Frente2 como [revisão02](ataque-diagonal-inferior-02/README.md). Quatro golpes retos preservados. Avaliar aplicação armada no visor desta cópia antes de iniciar superiores. Entradas antigas abaixo são históricas.
+
+> Atualização15/12/2026: quatro golpes retos do Humano/Aventureiro aprovados pelo usuário. Diagonais inferiores01 aplicadas somente na Frente2 e aguardam avaliação em [comparar](ataque-diagonal-inferior-01/comparar.html). Superiores ainda reprovadas, fora da primeira etapa. O roteiro anterior abaixo permanece histórico; não retomar a lateral aprovada como tarefa pendente.
+
 **Último aceite do jogador — Humano / Aventureiro, ataque de costas, versão 02.** O trabalho desta frente parou aqui. O próximo passo sugerido é inspecionar o ataque lateral nos dois sentidos e depois os dois pares de diagonais. Começar pelo diagnóstico no visor e apresentar as falhas por quadro. A escolha da próxima direção e qualquer edição nova dependem da confirmação do usuário.
 
 ## No PC do trabalho

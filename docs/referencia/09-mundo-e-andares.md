@@ -26,6 +26,8 @@ Seed reproduz geometria/composição sob a mesma versão, não loot, dano ou par
 
 Clique vira ordem de mover/atacar/recolher/abrir, com precedência na [interface](11-interface-e-controles.md). findPlayerPath encontra rota; validação/encurtamento considera piso, baús e ocupação. Alvo movido/bloqueio pode recalcular com intervalo limitado; inalcançável cancela e avisa. Destino válido não permite atravessar obstáculo no trajeto.
 
+O [pouso de itens](06-itens-e-equipamentos.md#drop-baús-e-coleta) mantém uma célula de margem em volta da área de descida. A preferência pelo lado do jogador vale no lançamento. O caminho do personagem continua livre para passar pela escada.
+
 Entrar no retângulo da escada executa enterFloor(depth+1), sem exigir mortes/missão/confirmação. Substitui floor, reposiciona no spawn, limpa mira/efeitos locais/ordens/golpes/números. Conserva personagem, atributos, recursos, inventário, XP, dívidas/passivas e recargas conforme regras de habilidade. Não conserva o andar anterior como destino de retorno.
 
 ## Câmera e minimapa

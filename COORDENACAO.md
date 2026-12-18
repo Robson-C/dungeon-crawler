@@ -1,3 +1,54 @@
+# Principal e Frente 2 · 14/12/2026
+
+Esta é a organização vigente no PC do serviço. Os registros anteriores com três frentes são históricos. A base inicial de 14/12 foi `061b568`. Para o corte de 18/12, consulte o [registro da sincronização](docs/publicacoes/20261218/README.md) e o manifesto privado vigente. O checkout de referência mantém o Git comum e não é uma frente ativa.
+
+| Responsável | Pasta em `C:/Users/robson.colaco/.codex/worktrees/` | Branch | Reserva |
+| --- | --- | --- | --- |
+| Principal | chaos-principal/dungeon-crawler | master | [Principal](C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/STATUS_FRENTE.md) |
+| Frente 2 | dc50/dungeon-crawler | codex/chaos-frente-2 | [Frente 2](C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md) |
+
+## Como trabalhar
+
+1. A Principal organiza a ordem e distribui as tarefas autorizadas. Conferir os dois status, reservar trechos concretos no próprio status e registrar início e fechamento na própria revisão. O pedido direto na Frente 2 permanece com ela. Avisar a Principal ao reservar, encontrar bloqueio relevante e concluir, inclusive nesses pedidos diretos.
+2. Usar somente as duas conversas locais autorizadas. Para enviar aviso, validar nome e pasta da conversa e conferir `ownerThreadId` no `codex-thread.json` do diretório Git privado da destinatária. Se o canal falhar, registrar o aviso pendente e informar ao usuário. Não criar conversas ou subagentes. Não acionar a Frente 3.
+3. Na entrega, incluir ID, base, trechos, mudanças locais, testes, limitações e situação da integração. A Principal compara a origem, concilia alterações compatíveis e leva ao usuário decisões de funcionamento incompatíveis. Integrar conforme escopo autorizado. Enviar ao GitHub somente por pedido específico, após revisar a Frente 2 e validar a versão completa.
+4. Usar a [documentação central](C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/DOCUMENTACAO.md), o [plano vivo](C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/PLANEJAMENTO_COMPARTILHADO.md) e o [guia de reservas](C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/docs/referencia/COORDENACAO_DE_TRABALHOS.md). O protocolo acima prevalece sobre contagens, nomes de frentes e caminhos anteriores.
+
+## Frente 2 com checkout parcial
+
+A Principal conserva fontes de arte, ferramentas, testes, prévias e documentação completa. A Frente 2 mantém localmente o jogo, os recursos carregados, o manifesto dos personagens e os cinco registros de trabalho. O jogo abre pelo index.html da própria frente. O Git compartilha o histórico entre as cópias. Arquivos editados na Frente 2 são independentes dos arquivos da Principal.
+
+- Conferir `git sparse-checkout list`, `git status` e `git diff HEAD` na Frente 2. Caminho ausente com marca S em `git ls-files -t` não representa remoção. Na integração, comparar as alterações reais, incluindo novos arquivos, com a base individual registrada em `codex-integration-baselines.json` no Git privado da Principal. Nunca espelhar a pasta parcial sobre a Principal.
+- Para leitura de materiais adicionais, consultar a Principal. Para editar ou testar com arquivos específicos na Frente 2, incluir somente os caminhos necessários pelo comando `git sparse-checkout add --stdin` na Frente 2, com um padrão por linha iniciado em /, por exemplo `/validation/harness.cjs`. Não editar arquivos da Principal a partir da Frente 2. Manter os arquivos novos no conjunto parcial enquanto necessários. Não usar links graváveis para fontes compartilhadas.
+- Quando mudar a versão ou a lista de recursos, revisar as dependências carregadas por index.html, CSS, caminhos dinâmicos e retratos. A lista inicial está em `codex-evidence/duas-frentes-20261214/sparse.txt` no Git privado da Principal. Incluir também fontes CSS importadas. Antes de restringir novamente a lista, conferir e preservar as alterações locais. Para recuperar o checkout completo, usar `git sparse-checkout disable` somente na Frente 2, com autorização e espaço suficiente.
+- Confirmar que os testes exercitam a cópia correta. Nesta entrega, o executor privado test-final.cjs usa os scripts de validação da Principal apontando para a pasta do jogo em teste e redireciona as saídas. Não presumir que todo teste aceita essa forma de execução.
+
+## Histórico anterior à redução
+
+# Coordenação das três conversas · 14/12/2026
+
+O usuário confirmou que a Principal organiza o trabalho das outras duas conversas, inclusive entregas pedidas diretamente nelas. Este protocolo prevalece sobre as distribuições e restrições de comunicação de datas anteriores neste PC. O escopo da comunicação é a coordenação do Chaos Crawl entre as três conversas existentes.
+
+| Conversa | Pasta em `C:/Users/robson.colaco/.codex/worktrees/` | Branch | Reserva atual |
+| --- | --- | --- | --- |
+| Chaos Crawl — Principal | chaos-principal/dungeon-crawler | master | [Principal](C:/Users/robson.colaco/.codex/worktrees/chaos-principal/dungeon-crawler/STATUS_FRENTE.md) |
+| Chaos Crawl — Frente 2 | dc50/dungeon-crawler | codex/chaos-frente-2 | [Frente 2](C:/Users/robson.colaco/.codex/worktrees/dc50/dungeon-crawler/STATUS_FRENTE.md) |
+| Chaos Crawl — Frente 3 | 329d/dungeon-crawler | codex/chaos-frente-3 | [Frente 3](C:/Users/robson.colaco/.codex/worktrees/329d/dungeon-crawler/STATUS_FRENTE.md) |
+
+### Como organizar o serviço
+
+1. **Pedido na Principal.** Conferir o plano central e as três reservas. Dividir o escopo autorizado por responsável, trechos, dependências e critérios de entrega. Para cada frente acionada, enviar o ID da tarefa, a base e o escopo aprovado. Uma tarefa sem aprovação fica em análise até a decisão do usuário.
+2. **Pedido direto em outra frente.** A conversa que recebeu o pedido mantém a responsabilidade. Após aprovação, registra sua reserva, avisa a Principal antes de editar e segue o escopo se livre. Em sobreposição, aguarda a coordenação dos trechos afetados. A Principal organiza a ordem e as dependências, evitando serviço duplicado.
+3. **Execução.** Cada conversa escreve na própria cópia e segue o [guia de reservas e revisão](docs/referencia/COORDENACAO_DE_TRABALHOS.md). Comunicar bloqueios que afetem outra entrega, manter a reserva se o trabalho for interrompido e conferir novamente os trechos antes de gravar. Decisões de funcionamento incompatíveis voltam ao usuário.
+4. **Entrega.** Frente 2 ou 3 atualiza seu status e revisão, depois envia à Principal um aviso com ID, branch, base, alterações locais ou commits, arquivos, comportamento, testes, limites e pendências. Indicar se está pronta para integrar. A Principal confere a origem, registra a situação e organiza a revisão e a integração pelo fluxo autorizado. Confirmar separadamente o que foi concluído na origem, integrado, testado e publicado. Um aviso não autoriza push.
+5. **Canal.** Usar a ferramenta de mensagens entre conversas do Codex. Identificar o destino pela worktree, conferir no diretório retornado por `git rev-parse --absolute-git-dir` o campo `ownerThreadId` de `codex-thread.json` e validar nome e pasta da conversa no host local. Nunca redirecionar para outra conversa por semelhança de nome. Não criar outras conversas ou subagentes. Se o canal estiver indisponível, registrar aviso pendente no status da origem e informar ao usuário. Conferir mensagens e reservas na retomada. Não há sincronização contínua de arquivos.
+
+### Base de comparação
+
+As três branches avançaram até `061b5682bdc7ccabf778c04c41097d893aeca72c`, incluindo a [entrega de 13/12](docs/publicacoes/20261213/README.md). As reservas antigas abaixo estão encerradas. A Principal mantém o plano central. Os arquivos de coordenação têm alterações locais e cada frente mantém o próprio histórico. Comparar com o manifesto de cada origem em `codex-integration-baselines.json` no diretório Git privado da Principal. As cópias de segurança de 04/12 são históricas. Não reaplicar stashes antigos por cima desta base.
+
+## Registros anteriores
+
 > **11/12/2026 — corte para publicação:** conferidas as duasworktrees históricas destePC emmodo leitura; sem nova entrega funcional desde04/12. Prévias/variantes exclusivas preservadas como material inativo. Nenhuma sincronização reversa/edição deorigem; [auditoria epublicação](docs/publicacoes/20261211/README.md). Principalmaster é a versão ativa; caminhos/estados abaixo deoutrohost são históricos.
 
 > **P-PUBLICACAO-SYNC-20261206 — PUBLICADO / DUAS CÓPIAS ATUALIZADAS:** Código consolidado publicado em origin/master no commit 359183c605eb00c64f9827bc3f0d7157084880ee. Três lotes de artes inativas e commit final enviados por avanço normal, com cada retorno conferido no remoto. Todas as fontes, mestras, animações, prévias, fixtures, ferramentas, testes, documentação e planejamento preservados no Git comum; semLFS, redução/exclusão de imagens ou reescrita. Frente2 recebeu a versão publicada, preservou branch/STATUS/REVISAO próprios e passou quatro verificações nesta cópia. Quatro verificações finais passaram naPrincipal; as11da integração e nove do balanceamento permanecem evidências anteriores da mesma versão funcional. Sem playtest nativo ou benchmark real. [Recibo e retomada](docs/publicacoes/20261206/README.md).

@@ -220,38 +220,38 @@ Faixa e desbloqueio estão em Progressão. Esta tabela descreve o efeito real na
 | sobrevivente / Sobrevivente | 3001–∞ | +2 Vigor e +2 Vontade; −2 Força e −2 Poder. | — |
 | equilibrado / Equilibrado | 3001–∞ | +1 Força, Vigor, Vontade e Poder. | — |
 
-Atributos do título entram na composição inicial; Vigor também afeta Armadura e recursos. Fantasma converte a Vida teórica, incluindo o bônus do título, em Energia. Modificadores de dano do título entram após a defesa; as parcelas aplicáveis do mesmo título são somadas em um único bônus. Anomalia é avaliada pelo tipo final convertido, não pelo elemento original de cada fonte. Escolher um título não muda o herói da run já iniciada.
+Atributos do título entram na composição inicial. Vigor segue a [curva de Vida do herói](02-atributos-e-recursos.md) e preserva a Armadura. Fantasma converte a Vida teórica, incluindo o bônus do título, em Energia. Modificadores de dano do título entram após a defesa. As parcelas aplicáveis do mesmo título são somadas em um único bônus. Anomalia é avaliada pelo tipo final convertido. Escolher um título não muda o herói da partida já iniciada.
 
-## 24 tipos de inimigos — registro não é disponibilidade
+## 24 tipos de inimigos ativos
 
-Os 24 tipos estão ativos na Principal após integração da Frente 2. Dezenove têm perfis base provisórios iguais a 1; os cinco anteriores conservam seus números. A tabela dos andares 1–50 está implementada, sem declarar equilíbrio definitivo. Acima de 50 usa o pool legado de cinco tipos. O catálogo permite consultar os24tipos nas seis famílias, sem alterar a disponibilidade nas partidas.
+Os 24 tipos estão ativos na Principal após integração da Frente 2. Todos têm perfis próprios. A consulta por nível aplica a [mesma fórmula de crescimento](08-inimigos-e-chefes.md) da partida sobre a ficha única de cada tipo, incluindo Rato e Slime Límpido. A tabela dos andares 1–50 está implementada, sem declarar equilíbrio definitivo. Acima de 50 usa o pool legado de cinco tipos. O catálogo permite consultar os 24 tipos nas seis famílias, sem alterar a disponibilidade nas partidas.
 
 | ID | Nome | Família | Principal |
 | --- | --- | --- | --- |
 | skeleton | Esqueleto Decapitado | Mortos-vivos | ATIVO |
-| skeleton-skull | Esqueleto Errante | Mortos-vivos | ATIVO — PERFIL PROVISÓRIO |
-| skeleton-worn-armor | Esqueleto Saqueador | Mortos-vivos | ATIVO — PERFIL PROVISÓRIO |
-| skeleton-full-armor | Esqueleto Legionário | Mortos-vivos | ATIVO — PERFIL PROVISÓRIO |
-| slime-blue | Slime Límpido | Slimes | ATIVO — PERFIL PROVISÓRIO |
+| skeleton-skull | Esqueleto Errante | Mortos-vivos | ATIVO |
+| skeleton-worn-armor | Esqueleto Saqueador | Mortos-vivos | ATIVO |
+| skeleton-full-armor | Esqueleto Legionário | Mortos-vivos | ATIVO |
+| slime-blue | Slime Límpido | Slimes | ATIVO |
 | slime | Slime Venenoso | Slimes | ATIVO |
-| slime-fire | Slime Incandescente | Slimes | ATIVO — PERFIL PROVISÓRIO |
-| slime-ice | Slime Glacial | Slimes | ATIVO — PERFIL PROVISÓRIO |
-| slime-lightning | Slime Relâmpago | Slimes | ATIVO — PERFIL PROVISÓRIO |
+| slime-fire | Slime Incandescente | Slimes | ATIVO |
+| slime-ice | Slime Glacial | Slimes | ATIVO |
+| slime-lightning | Slime Relâmpago | Slimes | ATIVO |
 | rat | Rato Voraz | Monstros | ATIVO |
 | beetle | Besouro Couraçado | Monstros | ATIVO |
-| scorpion | Escorpião Rubro | Monstros | ATIVO — PERFIL PROVISÓRIO |
-| ghost | Alma Penada | Fantasmas | ATIVO — PERFIL PROVISÓRIO |
-| ghost-sword | Espectro Duelista | Fantasmas | ATIVO — PERFIL PROVISÓRIO |
+| scorpion | Escorpião Rubro | Monstros | ATIVO |
+| ghost | Alma Penada | Fantasmas | ATIVO |
+| ghost-sword | Espectro Duelista | Fantasmas | ATIVO |
 | armor | Armadura Assombrada | Fantasmas | ATIVO |
-| ghost-knight | Cavaleiro Espectral | Fantasmas | ATIVO — PERFIL PROVISÓRIO |
-| golem-clay | Golem de Argila | Constructos | ATIVO — PERFIL PROVISÓRIO |
-| golem-rock | Colosso Rochoso | Constructos | ATIVO — PERFIL PROVISÓRIO |
-| golem-magma | Colosso de Magma | Constructos | ATIVO — PERFIL PROVISÓRIO |
-| golem-iron | Sentinela de Ferro | Constructos | ATIVO — PERFIL PROVISÓRIO |
-| gargoyle | Gárgula Vigilante | Constructos | ATIVO — PERFIL PROVISÓRIO |
-| mushroom | Cogumelo Errante | Naturais | ATIVO — PERFIL PROVISÓRIO |
-| carnivorous-plant | Planta Devoradora | Naturais | ATIVO — PERFIL PROVISÓRIO |
-| ent | Druida | Naturais | ATIVO — PERFIL PROVISÓRIO |
+| ghost-knight | Cavaleiro Espectral | Fantasmas | ATIVO |
+| golem-clay | Golem de Argila | Constructos | ATIVO |
+| golem-rock | Colosso Rochoso | Constructos | ATIVO |
+| golem-magma | Colosso de Magma | Constructos | ATIVO |
+| golem-iron | Sentinela de Ferro | Constructos | ATIVO |
+| gargoyle | Gárgula Vigilante | Constructos | ATIVO |
+| mushroom | Cogumelo Errante | Naturais | ATIVO |
+| carnivorous-plant | Planta Devoradora | Naturais | ATIVO |
+| ent | Druida | Naturais | ATIVO |
 
 Slime Venenoso, Slime Incandescente, Slime Glacial e Slime Relâmpago são identidades visuais; não inferir ataque elemental/passiva a partir do nome. Armadura possuída é tipo inimigo da família Fantasmas, não item de armadura. Fantasma como raça de herói e Fantasma simples como inimigo são entidades diferentes.
 

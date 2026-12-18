@@ -54,12 +54,12 @@ async function main() {
   assert.equal(Number(text("power-value")), power + 2);
   assert(!dialog.open);
 
-  run("player.race='ghost'; gainExperience(experiencePerLevel)");
+  run("player.race='ghost'; player.stamina=10; player.theoreticalMaxHealth=100; gainExperience(experiencePerLevel)");
   const energy = run("player.maxEnergy"), health = run("player.maxHealth");
   assert.match(text("stamina-tip"), /Energia/);
   assert.doesNotMatch(text("stamina-tip"), /Vida/);
   el("stamina").dispatch("click");
-  assert.equal(run("player.maxEnergy"), energy + 10);
+  assert.equal(run("player.maxEnergy"), energy + 5);
   assert.equal(run("player.maxHealth"), health);
   el("willpower").dispatch("click");
   assert(!dialog.open);

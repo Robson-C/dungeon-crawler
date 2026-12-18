@@ -17,18 +17,18 @@ const catalogSkillEvolutions = {
   double:"Um golpe adicional, com o mesmo dano por corte.",
   hook:"Atordoa por 1 segundo após terminar o puxão.",
   circle:"Raio 50% maior e dano 20% maior.",
-  iron:"Reduz o dano físico após a Armadura em 40% do Poder por 6 s.",
+  iron:"Reduz o dano físico após a Armadura em 40% da potência por 6 s.",
   fire:"Alcance 30% maior e dano 20% maior.",
   poison:"Poça por 6 s. Ao sair, metade do dano por até 2 s, limitada ao fim da poça que atingiu o alvo.",
   ice:"Os golpes causam dano normalmente e reduzem a prisão em 1 segundo, sem quebrá-la imediatamente.",
-  chain:"Dano por salto: 250%, 200%, 150% e 100% do Poder.",
-  snowball:"Acumula mais dano ao crescer: até 400% do Poder.",
-  aura:`Chamas mais amplas e intensas: raio de ${formatMapDistance(30)} unidade e 25% do Poder por pulso.`,
+  chain:"Dano por salto: 250%, 200%, 150% e 100% da potência.",
+  snowball:"Acumula mais dano ao crescer: até 400% da potência.",
+  aura:`Chamas mais amplas e intensas: raio de ${formatMapDistance(30)} unidade e 25% da potência por pulso.`,
   weakness:"Reduz ainda mais o dano do inimigo:40%.",
-  rage:"Concede mais Força:50% do Poder.",
-  mind:"Controle mais duradouro:6s.",
-  decoy:"A isca suporta quatro golpes antes de desaparecer.",
-  heal:"Planejada: regeneração natural de Vida +50% por 5 s após curar. Reutilizar renova, sem acumular."
+  rage:"Concede mais Força:50% da potência.",
+  mind:"O controle dura mais 2 s.",
+  decoy:"A isca resiste a mais 2 golpes.",
+  heal:"Regeneração natural de Vida +50% por 5 s após curar. Reutilizar renova, sem acumular."
 };
 
 // Read-only catalog: it never rolls loot, grants items, starts runs or mutates
@@ -157,17 +157,17 @@ function createGameCatalog(api) {
     el("catalog-skill-art").alt=t(skill.name);
     el("catalog-skill-element").textContent=t(skill.healing?"Cura":skillTypes[skill.element]||(skill.physical?"Físico":skill.stat?"Mágico":"Suporte"));
     el("catalog-skill-element").dataset.element=skill.element||"";
-    let damage=skill.factor?`${Math.floor(skill.factor*100)}% do Poder`:"";
+    let damage=skill.factor?`${Math.floor(skill.factor*100)}% da potência`:"";
     if(skill.id==="double")damage="2 × "+damage;
-    if(skill.id==="iron")damage="25% do Poder";
+    if(skill.id==="iron")damage="25% da potência";
     if(skill.id==="decoy")damage="2 golpes";
     const newer=typeof newSkillVariants!=="undefined"&&newSkillVariants[skill.id];
     const base=newer?newSkillValues(skill.id,{power:0}):null;
     let powerLabel=skill.healing?"Cura":skill.id==="iron"?"Redução física":skill.id==="decoy"?"Resiste":"Dano";
-    if(skill.id==="snowball")damage=`100–${base.maxFactor*100}% do Poder`;
-    if(skill.id==="aura")damage=`${base.factor*100}% do Poder`;
+    if(skill.id==="snowball")damage=`100–${base.maxFactor*100}% da potência`;
+    if(skill.id==="aura")damage=`${base.factor*100}% da potência`;
     if(skill.durationPC||skill.id==="aura")powerLabel="Dano por pulso";
-    if(skill.id==="rage"){powerLabel="Força extra";damage=`${base.factor*100}% do Poder`;}
+    if(skill.id==="rage"){powerLabel="Força extra";damage=`${base.factor*100}% da potência`;}
     if(skill.id==="mind"){powerLabel="Controle";damage=`${base.duration/1000} s`;}
     rows(el("catalog-skill-stats"),[
       ["Custo",`${Math.floor(skill.cost)} de Energia`],["Recarga",`${Math.floor(skill.cooldown)} s`],
@@ -179,22 +179,22 @@ function createGameCatalog(api) {
     const copy={
       fire:["Um cone de fogo atinge os inimigos à frente.","Causa o dano indicado em cada inimigo dentro do sopro."],
       ice:["Prende um inimigo no gelo.","Dura até 3 s. Estilhaça ao terminar, ao quebrar por dano ou ao reaplicar."],
-      chain:["Uma descarga salta entre os inimigos.","Até 4 alvos. Dano por salto: 200%, 150%, 100% e 50% do Poder."],
+      chain:["Uma descarga salta entre os inimigos.","Até 4 alvos. Dano por salto: 200%, 150%, 100% e 50% da potência."],
       poison:["Deixa uma poça de veneno no chão.",`Dura ${skill.durationPC||8} pulsos (${(skill.durationPC||8)*api.pcMs/1000} s). Dano a cada pulso (0,5 s), somente dentro da área.`],
       double:["Dois cortes atingem os inimigos à frente.","Cada corte causa o dano físico indicado."],
       circle:["Um golpe atinge todos os inimigos ao redor.","Causa o dano físico indicado em cada alvo na área."],
       hook:["Atinge um inimigo e o puxa para perto.","O projétil para no primeiro alvo. O puxão respeita obstáculos."],
-      iron:["Protege contra golpes físicos.","Por 4 s, reduz cada dano em 25% do Poder após a Armadura. Não acumula."],
-      decoy:["Cria uma cópia do herói que atrai os inimigos.","A isca suporta 2 golpes e dura até 6 s, com 50% de transparência. Use o botão direito para movê-la."],
+      iron:["Protege contra golpes físicos.","Por 4 s, reduz cada dano em 25% da potência após a Armadura. Não acumula."],
+      decoy:["Cria uma cópia do herói que atrai os inimigos.","Dura até 6 s. Mova com o botão direito. +1 golpe aos 40 e aos 70 de Poder."],
       heal:["Recupera Vida imediatamente.","Limitada à Vida máxima. Curandeiro recebe o dobro da cura de habilidades."]
     };
     if(newer){
       const descriptions={
-        snowball:["Um projétil de gelo cresce enquanto avança.",`O dano aumenta até ${base.maxFactor*100}% do Poder nas primeiras ${formatMapDistance(80)} unidades. Para no primeiro inimigo ou obstáculo.`],
+        snowball:["Um projétil de gelo cresce enquanto avança.",`O dano aumenta até ${base.maxFactor*100}% da potência nas primeiras ${formatMapDistance(80)} unidades. Para no primeiro inimigo ou obstáculo.`],
         aura:["Chamas acompanham o herói e queimam ao redor.",`Dura 4 s: 8 pulsos de fogo em raio de ${formatMapDistance(base.radius)} unidade, um a cada 0,5 s.`],
         weakness:["Envenena e enfraquece um inimigo.",`Causa o dano indicado uma vez. Reduz o dano causado pelo alvo em ${base.reduction*100}% por 4 s.`],
         rage:["Concede Força extra, mas envenena o herói.","Dura 4 s. O autoveneno causa 2% do máximo vital a cada 0,5 s e pode matar."],
-        mind:["Transforma um inimigo em aliado.",`Um aliado por ${base.duration/1000} s, sem fogo amigo. Chefes são imunes. Só um controlado por vez.`]
+        mind:["Transforma um inimigo em aliado.","Um aliado por vez, sem fogo amigo. Chefes imunes. +1 s aos 40 e aos 70 de Poder."]
       };
       Object.assign(copy,descriptions);
     }
@@ -206,7 +206,7 @@ function createGameCatalog(api) {
     desc.title=t(skill.description);
     const evolution=el("catalog-skill-evolution");
     evolution.hidden=!hasEvolution;
-    evolution.textContent=t(hasEvolution?`Evolução — 50 Poder\n${evolutionBody}`:"");
+    evolution.textContent=t(hasEvolution?`Maestria\n${evolutionBody}`:"");
     el("catalog-skill-copy").dataset.hasEvolution=String(hasEvolution);
     typography.refresh();
   }

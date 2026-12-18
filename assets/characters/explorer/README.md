@@ -1,3 +1,17 @@
+[Integração na Principal · 15/12/2026](../../../docs/integracoes/cura-humano-20261215/README.md). Oito direções aprovadas. Registros de origem abaixo.
+
+## Superiores01 · aplicada15/12/2026
+
+Prévia aprovada aplicada somente4:5–8, com os seis golpes anteriores, corridas e repousos preservados. [Entrega](../../../docs/arte/revisao-sprites/ataque-diagonal-superior-01/README.md), [fonte/prompt](sources/ataque-diagonal-superior-01/golpe.json) e [comparador](../../../docs/arte/revisao-sprites/ataque-diagonal-superior-01/comparar.html). Preparador tools/pack-explorer-ataque-diagonal-superior.cjs semescrita passou; --apply apenas para reconstrução autorizada. Teste atual validation/ataque-diagonal-superior.cjs. Sem integração/publicação ou aceite nativo da aplicação armada.
+
+## Diagonais inferiores02 · aplicada15/12/2026
+
+Orientação da prévia aprovada pelo jogador, aplicada em3:0/5–8 semgerar de novo. [Entrega](../../../docs/arte/revisao-sprites/ataque-diagonal-inferior-02/README.md), [fontes/prompt](sources/ataque-diagonal-inferior-02/) e [comparador](../../../docs/arte/revisao-sprites/ataque-diagonal-inferior-02/comparar.html). Preparador02 atual e teste validation/ataque-diagonal-inferior.cjs passaram. Preparador01 é histórico; não reaplicar. Quatro golpes retos/corridas/superiores preservados. Sem integração/publicação; aplicação armada aguarda avaliação nativa.
+
+## Ataque diagonal inferior01 · Frente2 ·15/12/2026
+
+Aplicado somente em3:5–8, com repouso/corrida e quatro golpes retos aprovados preservados. [Fonte](sources/ataque-diagonal-inferior-01/golpe.png), prompt/recibo adjacente e referência arquivada. Preparar por tools/pack-explorer-ataque-diagonal-inferior.cjs (somente --apply grava); validar por validation/ataque-diagonal-inferior.cjs. [Comparar antes/depois](../../../docs/arte/revisao-sprites/ataque-diagonal-inferior-01/comparar.html). Novo par aguarda aceite; diagonais superiores permanecem fora desta etapa.
+
 # Humano / Aventureiro — Explorador
 
 ### Ataque norte 02 · 13/12/2026

@@ -59,7 +59,8 @@ function createRankingTooltips(tr){
       // Only recorded final attributes and recorded equipment grants participate.
       // The snapshot has no current HP/buffs: show base potency, not an invented
       // missing-Life Berserker bonus or the state of a different live run.
-      const actor={...record.stats,race:record.race.id,characterClass:record.characterClass.id};
+      const actor={...record.stats,race:record.race.id,characterClass:record.characterClass.id,
+        legacySkillRules:typeof record.mastery!=="boolean",specialization:record.mastery?specializationByAttribute.power:null};
       const items=record.equipment.map(item=>({grantedAbility:tr.savedAbility(item)}));
       const model=describeAbilityTooltip(definition,actor,{items,key:String(index+1)});
       const local=text=>translateRankingTooltip(text,tr.locale());

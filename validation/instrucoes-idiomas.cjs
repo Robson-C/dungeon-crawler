@@ -1,6 +1,6 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict"),cp=require("node:child_process"),crypto=require("node:crypto"),Module=require("node:module");
-const root=path.resolve(__dirname,".."),out=path.join(root,"docs/interface/cabecalhos-ranking-20261211/instrucoes");
+const root=path.resolve(__dirname,".."),out=process.env.CHAOS_VALIDATION_OUT||path.join(root,"docs/interface/cabecalhos-ranking-20261211/instrucoes");
 const read=n=>fs.readFileSync(path.join(root,n),"utf8"),sha=n=>crypto.createHash("sha256").update(fs.readFileSync(n)).digest("hex");
 // Exercise real menu handlers without decoding unrelated animation atlases.
 const file=path.join(__dirname,"harness.cjs"),m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);

@@ -1,5 +1,25 @@
 # Revisão de sprites dos heróis
 
+> 15/12/2026 · Oito golpes básicos do Humano Aventureiro aprovados e [integrados na Principal](../../integracoes/cura-humano-20261215/README.md). Sem publicação. Os relatos anteriores da Frente 2 abaixo são históricos.
+
+## Superiores01 · aplicadas15/12/2026 · Humano/Aventureiro
+
+Prévia aprovada e aplicada por autorização do usuário nasduassuperiores, somente4:5–8. [Entrega/testes/limites](ataque-diagonal-superior-01/README.md) · [Comparador](ataque-diagonal-superior-01/comparar.html). Fonte aprovada exata, espada dorsal e arco165°. Seis golpes anteriores/corridas/repousos preservados em2resoluções. Teste dirigido, empacotador e conferidor passaram:25armas/250composições,8direções/40entradas-retornos de corrida/8repouso,3velocidades. Mesmos5alertas antigos de corrida. Sem conferência nativa, integração ou publicação; aplicação armada aguarda avaliação do jogador.
+
+
+## Inferiores02 aprovadas; superiores em prévia ·15/12/2026
+
+Usuário confirmou que as inferiores02 ficaram boas ao abrir visor correto. Quatro golpes retos+duas inferiores agora aprovados. [Prévia superior01](ataque-diagonal-superior-previa-01/README.md) preparada semaplicar, para aceite antes de alterar. Fontes novas mantém vista dorsal diagonal e braço direito; produção protegida porhash.
+
+## Diagonais inferiores02 · Humano/Aventureiro · aplicada15/12/2026
+
+Jogador aprovou orientação da prévia e autorizou aplicar nas2inferiores/validar, preservando golpes retos. [Entrega, validação e limites](ataque-diagonal-inferior-02/README.md) · [Comparação armada](ataque-diagonal-inferior-02/comparar.html). Fontes aprovadas utilizadas semnova geração. Apenas3:0 e3:5–8, mão/arma e derivados; corridas,4golpes retos e superiores intactos por comparação de pixels visíveis/estados em2resoluções. Passaram preparador semescrita, conferidor e teste dirigido, incluindo250desenhos/25armas/2lados,40entradas-retornos de corrida/8repouso e comparador em3velocidades. Cincoalertas antigos de corrida preservados. Pranchas inspecionadas com/semarma. Navegador interno indisponível; fluidez nativa/aceite da aplicação armada pendentes. Sem integração/publicação. Revisão01 reprovada por orientação;02 a substitui somente nesta frente.
+
+
+## Diagonais inferiores 01 · Humano/Aventureiro · 15/12/2026 · aguarda avaliação
+
+O usuário aprovou explicitamente os ataques direita/esquerda/baixo/cima e reprovou as diagonais. Autorizou um par por vez, começando por SE/SO. [Mapeamento, aplicação, testes e limites](ataque-diagonal-inferior-01/README.md) · [Comparar antes e depois](ataque-diagonal-inferior-01/comparar.html). Apenas3:5–8 receberam figuras completas e novas empunhaduras. Arco amplo195°, contato50° na SE, duração300ms preservada. Os quatro ataques retos, superiores, repouso e corridas permanecem iguais por pixels visíveis nas duas resoluções. Cinco alertas de corrida anteriores mantidos. Pranchas com arma/sem arma inspecionadas; teste do visor em DOM/Canvas passou40transições de corrida e8de repouso nesta origem. Navegador interno indisponível; visual nativo e aceite do jogador pendentes. Sem integração/publicação. Próxima etapa só após avaliar este par.
+
 [Retomada em outro PC, decisões e pendências por direção](RETOMADA.md)
 
 ## Ataque norte 02 · Humano/Aventureiro · aprovado em 13/12/2026

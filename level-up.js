@@ -7,8 +7,8 @@ function createLevelUpView(dialog, stats) {
     points: ["Pontos disponíveis:", "Available points:", "Puntos disponibles:", "Доступные очки:", "可用点数：", "Verfügbare Punkte:", "Points disponibles :"],
     paused: ["Partida pausada", "Game paused", "Partida en pausa", "Игра на паузе", "游戏暂停", "Spiel pausiert", "Partie en pause"],
     strength: ["Aumenta o dano dos ataques básicos.", "Increases basic attack damage.", "Aumenta el daño de los ataques básicos.", "Увеличивает урон обычных атак.", "提高普通攻击伤害。", "Erhöht den Schaden von Standardangriffen.", "Augmente les dégâts des attaques de base."],
-    stamina: ["Aumenta Vida, regeneração e Armadura.", "Raises Health, regeneration and Armor.", "Aumenta Vida, regeneración y Armadura.", "Повышает здоровье, регенерацию и броню.", "提高生命值、生命恢复和护甲。", "Erhöht Leben, Regeneration und Rüstung.", "Améliore la vie, la régénération et l’armure."],
-    ghost: ["Aumenta Energia e Armadura.", "Raises Energy and Armor.", "Aumenta Energía y Armadura.", "Повышает энергию и броню.", "提高能量和护甲。", "Erhöht Energie und Rüstung.", "Augmente l’énergie et l’armure."],
+    stamina: ["Aumenta a Vida e sua regeneração.", "Raises Health and its regeneration.", "Aumenta la Vida y su regeneración.", "Повышает здоровье и его восстановление.", "提高生命值和生命恢复速度。", "Erhöht Leben und Lebensregeneration.", "Augmente la vie et sa régénération."],
+    ghost: ["Aumenta a Energia máxima.", "Raises maximum Energy.", "Aumenta la Energía máxima.", "Повышает максимум энергии.", "提高能量上限。", "Erhöht die maximale Energie.", "Augmente l’énergie maximale."],
     willpower: ["Aumenta a Energia e sua regeneração.", "Raises Energy and its regeneration.", "Aumenta la Energía y su regeneración.", "Повышает энергию и её восстановление.", "提高能量和能量恢复。", "Erhöht Energie und Energieregeneration.", "Augmente l’énergie et sa régénération."],
     power: ["Aumenta o dano das habilidades.", "Increases skill damage.", "Aumenta el daño de las habilidades.", "Увеличивает урон умений.", "提高技能伤害。", "Erhöht den Schaden von Fähigkeiten.", "Augmente les dégâts des compétences."]
   };

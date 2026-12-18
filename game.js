@@ -32,13 +32,12 @@ const baseCharacterStats = Object.freeze({
   fireResistance: 0, iceResistance: 0, poisonResistance: 0, lightningResistance: 0
 });
 
-function resourceMaximums(attributes) {
-  return { maxHealth: Math.max(0, attributes.stamina || 0) * resourcesPerAttribute,
-    maxEnergy: Math.max(0, attributes.willpower || 0) * resourcesPerAttribute };
+function resourceMaximums(attributes, capacity = heroResourceCapacity) {
+  return { maxHealth: capacity(attributes.stamina), maxEnergy: capacity(attributes.willpower) };
 }
 
-function withFullResources(attributes) {
-  const maximums = resourceMaximums(attributes);
+function withFullResources(attributes, capacity) {
+  const maximums = resourceMaximums(attributes, capacity);
   return { ...attributes, ...maximums, health: maximums.maxHealth, energy: maximums.maxEnergy };
 }
 // Resistances store percentage points. Equipment adds to these values after
@@ -47,13 +46,12 @@ function initialCharacterStats(race, characterClass, titleId = null) {
   const racial = raceDefinitions[race], job = classDefinitions[characterClass];
   const stats = { ...baseCharacterStats, ...racial.values };
   for (const stat of originStats) stats[stat] += job.values[stat] - 10;
-  const directArmor = stats.armor - stats.stamina / 5;
   for (const [index, stat] of resistanceKeys.entries()) {
     stats[stat] = (racial.resists?.[index] || 0) + (job.resists?.[index] || 0);
     if (characterClass === "elementalist") stats[stat] = Math.max(0, stats[stat]);
   }
-  const result = statsWithTitle(withFullResources(stats), titleId, resourcesPerAttribute);
-  result.armor = directArmor + result.stamina / 5 + (activeTitle(titleId)?.effects.stats?.armor || 0);
+  const result = statsWithTitle(withFullResources(stats), titleId);
+  setIntrinsicAttributes(result);
   if (race === "ghost") {
     result.theoreticalMaxHealth = result.maxHealth;
     result.maxEnergy += result.maxHealth; result.energy = result.maxEnergy;
@@ -95,7 +93,7 @@ const enemyBaseAttributes = {
     poisonResistance: 50, lightningResistance: 0 },
   slime: { strength: 21, stamina: 7, willpower: 1, power: 2, armor: 2, fireResistance: 25, iceResistance: 0,
     poisonResistance: 75, lightningResistance: 0 },
-  rat: { strength: 23, stamina: 3, willpower: 1, power: 1, armor: 1, fireResistance: 0, iceResistance: 0,
+  rat: { strength: 26, stamina: 3, willpower: 1, power: 1, armor: 1, fireResistance: 0, iceResistance: 0,
     poisonResistance: 25, lightningResistance: 0 },
   beetle: { strength: 24, stamina: 5, willpower: 1, power: 1, armor: 6, fireResistance: 0, iceResistance: 25,
     poisonResistance: 0, lightningResistance: 25 },
@@ -107,8 +105,8 @@ const enemyBaseAttributes = {
     poisonResistance: 50, lightningResistance: 0 },
   "skeleton-full-armor": { strength: 34, stamina: 7, willpower: 4, power: 5, armor: 15, fireResistance: 0, iceResistance: 25,
     poisonResistance: 50, lightningResistance: 0 },
-  "slime-blue": { strength: 18, stamina: 6, willpower: 1, power: 2, armor: 1, fireResistance: 0, iceResistance: 0,
-    poisonResistance: 25, lightningResistance: -15 },
+  "slime-blue": { strength: 18, stamina: 5, willpower: 1, power: 2, armor: 1, fireResistance: 0, iceResistance: 0,
+    poisonResistance: 0, lightningResistance: -15 },
   "slime-fire": { strength: 23, stamina: 7, willpower: 2, power: 5, armor: 2, fireResistance: 60, iceResistance: -20,
     poisonResistance: 25, lightningResistance: 0 },
   "slime-ice": { strength: 22, stamina: 8, willpower: 2, power: 5, armor: 3, fireResistance: -20, iceResistance: 60,
@@ -160,7 +158,11 @@ function enemyStatsAtLevel(type, level = 1, attributeBonuses = {}) {
     const scaled = Math.floor(base[stat] * (100 + enemyGrowthPercent[stat] * (enemyLevel - 1)) / 100);
     attributes[stat] = scaled + (attributeBonuses[stat] || 0);
   }
-  return withFullResources(attributes);
+  // Monsters retain the linear curve for both Vigor and Will.
+  return withFullResources(attributes, enemyHealthFromStamina);
+}
+function enemyHealthFromStamina(stamina = 0) {
+  return Math.max(0, stamina) * resourcesPerAttribute;
 }
 const enemyBaseStats = Object.fromEntries(Object.keys(enemyBaseAttributes)
   .map(type => [type, enemyStatsAtLevel(type)]));
@@ -611,7 +613,7 @@ const menu = document.getElementById("menu");
 const characterCreate = document.getElementById("character-create");
 const game = document.getElementById("game");
 const levelUpDialog = document.getElementById("level-up");
-const levelUpStats = ["strength", "stamina", "willpower", "power"];
+const levelUpStats = specializationAttributes;
 const levelUpOptions = levelUpStats.map(stat =>
   document.getElementById("level-up-" + stat));
 const levelUpValues = levelUpStats.map(stat => document.getElementById("level-up-" + stat + "-value"));
@@ -841,13 +843,24 @@ function rollBasicAttackHits(target, now = gameTime) {
     const type = types[Math.min(4, Math.floor(Math.random() * 5))];
     components = {[type]:Object.values(raw).reduce((total, amount) => total + amount, 0)};
   }
+  const multiplier = outgoingDamageMultiplier(player,now) *
+    (1 + momentumLevel(player,now) * momentumRules.bonusPerLevel);
   return types.filter(type => components[type] > 0).map(type => {
-    const value = components[type];
-    const damage = type === "physical" ? physicalDamageAfterArmor(value * outgoingDamageMultiplier(player,now), target.armor) :
-      elementalDamageAfterResistance(value * outgoingDamageMultiplier(player,now), effectiveResistance(target,type + "Resistance"));
+    const value = components[type] * multiplier;
+    const damage = type === "physical" ? physicalDamageAfterArmor(value, target.armor) :
+      elementalDamageAfterResistance(value, effectiveResistance(target,type + "Resistance"));
     return {type, damage:titleDamage(player,target,damage,{kind:type === "physical" ? "physical" : "elemental",element:type === "physical" ? null : type}), color:damageColors[type]};
   });
 }
+
+// Count one contact after calculating every damage component at the previous level.
+function confirmedBasicAttackHits(target, now) {
+  if (!isHostileTarget(target, now)) return [];
+  const hits = rollBasicAttackHits(target, now);
+  if (hits.some(hit => hit.damage > 0)) registerMomentumHit(player, now);
+  return hits;
+}
+
 function applyAlchemistPoison(target, now) {
   if (player.characterClass !== "alchemist" || !isHostileTarget(target,now)) return;
   const old = target.alchemistPoison;
@@ -878,6 +891,8 @@ function tickAlchemistPoison(now) {
 function refreshEquipmentBonuses() {
   if (!player) return;
   const previous = player.equipmentBonuses || emptyEquipmentBonuses();
+  const oldStamina = player.stamina;
+  const oldWillpower = player.willpower;
   // Remove only prior gear contributions: Rage's temporary Strength stays.
   // Pele de Ferro keeps its separate cast-time protection as well.
   for (const stat of equipmentNumericStats) {
@@ -885,9 +900,6 @@ function refreshEquipmentBonuses() {
     const factor = player.characterClass === "elementalist" && resistanceKeys.includes(stat) ? 2 : 1;
     player[stat] -= (previous[stat] || 0) * factor;
   }
-  player.armor -= (previous.stamina || 0) / 5;
-  player.maxHealth -= (previous.maxHealth || 0) + (previous.stamina || 0) * resourcesPerAttribute;
-  player.maxEnergy -= (previous.maxEnergy || 0) + (previous.willpower || 0) * resourcesPerAttribute;
 
   const next = collectEquipmentBonuses();
   for (const stat of equipmentNumericStats) {
@@ -895,16 +907,9 @@ function refreshEquipmentBonuses() {
     const factor = player.characterClass === "elementalist" && resistanceKeys.includes(stat) ? 2 : 1;
     player[stat] += (next[stat] || 0) * factor;
   }
-  player.maxHealth += (next.maxHealth || 0) + (next.stamina || 0) * resourcesPerAttribute;
-  player.maxEnergy += (next.maxEnergy || 0) + (next.willpower || 0) * resourcesPerAttribute;
-  player.armor += (next.stamina || 0) / 5;
-  if (player.race === "ghost") {
-    const previousHealth = (previous.maxHealth || 0) + (previous.stamina || 0) * resourcesPerAttribute;
-    const nextHealth = (next.maxHealth || 0) + (next.stamina || 0) * resourcesPerAttribute;
-    player.theoreticalMaxHealth += nextHealth - previousHealth;
-    player.maxEnergy += nextHealth - previousHealth;
-    player.maxHealth = player.health = 0;
-  }
+  player.maxEnergy += heroEnergyFromWillpower(player.willpower) - heroEnergyFromWillpower(oldWillpower)
+    + (next.maxEnergy || 0) - (previous.maxEnergy || 0);
+  applyHeroHealthChange(player, oldStamina, (next.maxHealth || 0) - (previous.maxHealth || 0));
   clampCharacterResources(player);
   player.equipmentBonuses = next;
 }
@@ -940,12 +945,13 @@ function calculateRunScore() {
 function resetLevelUpChoice() {
   levelUpPoints.textContent = formatResource(levelUpPending);
   for (const [index, stat] of levelUpStats.entries()) {
-    levelUpValues[index].textContent = player ? formatResource(player[stat] - (player.equipmentBonuses?.[stat] || 0)) : "0";
+    levelUpValues[index].textContent = player ? formatResource(player.intrinsicAttributes[stat]) : "0";
     levelUpOptions[index].disabled = !levelUpPending;
   }
 }
 
 function openLevelUpChoice() {
+  specializationHud.hide();
   if (!levelUpPending || player.finished) return;
   resetLevelUpChoice();
   levelUpView.update(formatResource(player.level), player.race);
@@ -957,19 +963,33 @@ function openLevelUpChoice() {
   levelUpView.fit();
 }
 
+// Equipment changes capacity only. Level points also grant the exact capacity gained.
+function applyHeroHealthChange(hero, oldStamina, flatChange = 0) {
+  const delta = heroHealthFromStamina(hero.stamina) - heroHealthFromStamina(oldStamina) + flatChange;
+  if (hero.race === "ghost") {
+    hero.theoreticalMaxHealth += delta;
+    hero.maxEnergy += delta;
+  } else hero.maxHealth += delta;
+  return delta;
+}
+
+function grantHeroAttribute(hero, stat) {
+  const own = hero.intrinsicAttributes;
+  setIntrinsicAttributes(hero, { ...own, [stat]: own[stat] + 1 });
+  hero[stat] += 1;
+  if (stat === "stamina") {
+    const gained = applyHeroHealthChange(hero, hero.stamina - 1);
+    hero[livingResource(hero)] += gained;
+  } else if (stat === "willpower") {
+    const gained = heroEnergyFromWillpower(hero.willpower) - heroEnergyFromWillpower(hero.willpower - 1);
+    hero.maxEnergy += gained;
+    hero.energy += gained;
+  }
+}
+
 function chooseLevelUpAttribute(stat) {
   if (!levelUpDialog.open || !levelUpPending || player.finished || !levelUpStats.includes(stat)) return;
-  player[stat] += 1;
-  if (stat === "stamina") {
-    player.armor += 1 / 5;
-    if (player.race === "ghost") {
-      player.theoreticalMaxHealth += resourcesPerAttribute;
-      player.maxEnergy += resourcesPerAttribute; player.energy += resourcesPerAttribute;
-    } else { player.maxHealth += resourcesPerAttribute; player.health += resourcesPerAttribute; }
-  } else if (stat === "willpower") {
-    player.maxEnergy += resourcesPerAttribute;
-    player.energy += resourcesPerAttribute;
-  }
+  grantHeroAttribute(player, stat);
   levelUpPending -= 1;
   resetLevelUpChoice();
   if (levelUpPending) levelUpView.fit();
@@ -1010,20 +1030,51 @@ levelUpDialog.addEventListener("close", () => {
   if (previous === null) scheduleBackgroundTick();
 });
 
-function healthRegenerationPerSecond(stamina) {
-  // Fraction of maximum health per second; Vigor above 100 only adds maximum health.
-  return .05 * Math.pow(Math.min(100, Math.max(0, stamina)) / 100, .2);
+function healthRegenerationPerSecond(attribute, coefficient = .05) {
+  return coefficient * Math.pow(Math.min(100, Math.max(0, attribute)) / 100, .2);
 }
 
-function regenerateActorResources(actor, fraction) {
+function resourceRegenerationPerSecond(actor, resource) {
+  const vitality = actor.specialization === specializationByAttribute.stamina;
+  if (resource === "energy") {
+    if (actor.race === "ghost") {
+      return healthRegenerationPerSecond((vitality ? actor.stamina : actor.willpower) || 0, .03);
+    }
+    return healthRegenerationPerSecond(actor.willpower || 0);
+  }
+  // Only heroes have intrinsic attributes. Enemies keep their original curve.
+  const coefficient = actor.intrinsicAttributes && !vitality ? .03 : .05;
+  return healthRegenerationPerSecond(actor.stamina || 0, coefficient);
+}
+
+const heroCombatWindowMs = 3000;
+
+function registerHeroCombat(hero, now) {
+  hero.combatUntil = now + heroCombatWindowMs;
+}
+
+function receiveEnemyHit(hero, damage, now) {
+  // Includes hits absorbed by ice or deferred by Monk. Self-damage bypasses this path.
+  const hit = receiveCharacterDamage(hero, damage, now);
+  if (hit > 0) registerHeroCombat(hero, now);
+  return hit;
+}
+
+function combatHealthMultiplier(actor, now) {
+  return now < actor.combatUntil ? .5 : 1;
+}
+
+function regenerateActorResources(actor, fraction, now = gameTime) {
   if (!actorAlive(actor)) return;
-  for (const [resource, maximum, attribute] of [["health", "maxHealth", "stamina"],
-    ["energy", "maxEnergy", "willpower"]]) {
+  for (const [resource, maximum] of [["health", "maxHealth"], ["energy", "maxEnergy"]]) {
     const limit = actor[maximum] || 0;
-    const rate = Math.max(0, actor[attribute] || 0);
-    if (limit <= 0 || rate <= 0) continue;
-    const recovery = healthRegenerationPerSecond(rate) * fraction * attributeTiming.periodMs / 1000 *
-      (resource === "health" ? (raceDefinitions[actor.race]?.healthRegenerationMultiplier ?? 1) : 1);
+    if (limit <= 0) continue;
+    const rate = resourceRegenerationPerSecond(actor, resource);
+    if (rate <= 0) continue;
+    const recovery = rate * fraction * attributeTiming.periodMs / 1000 *
+      (resource === "health" ? (raceDefinitions[actor.race]?.healthRegenerationMultiplier ?? 1) *
+        combatHealthMultiplier(actor, now) *
+        healingRegenerationMultiplier(actor, now, fraction * attributeTiming.periodMs) : 1);
     recoverResource(actor, resource, limit * recovery);
   }
 }
@@ -1102,10 +1153,16 @@ const abilities = createAbilitySystem({
     swing = { direction: angle, started: gameTime, checked: 0, hit: true, ability: true,
       sequenceStarted: gameTime, cuts,
       x: player.x, y: player.y };
+    return doubleAnimationUntil;
   },
   defeat: target => dropEnemyItem(target, gameTime), targetAt: point => enemyAt(point),
   refresh: () => { showHealth(); if (inventory.open) showCharacterSheet(); }
 });
+
+const specializationHud = createSpecializationHud(canvas, () =>
+  !game.hidden && player && !player.finished && gameHasFocus() && !inventory.open &&
+  !levelUpDialog.open && !abilities.isAiming() && !abilities.isPicking()
+);
 
 function rect(x, y, w, h, color) {
   ctx.fillStyle = color;
@@ -1590,7 +1647,10 @@ function applyEnemyDamage(target, damage, now, source = player, color = damageCo
   const sourceFriendly=source===player||isControlledAlly(source,now);
   if(sourceFriendly===isControlledAlly(target,now))return 0;
   const before=target.health;target.health=Math.max(0,before-damage);
-  if(source===player)alertEnemyFromDamage(target,before-target.health,now);
+  if (source === player && before > target.health) {
+    registerHeroCombat(player, now);
+    alertEnemyFromDamage(target,before-target.health,now);
+  }
   addDamageNumber(target,before-target.health,color,row);target.flashUntil=now+150;
   if(target.health===0)dropEnemyItem(target,now);
   return before-target.health;
@@ -1854,7 +1914,7 @@ function updateEnemy(target, now, dt) {
           return;
         }
         const damage = abilities.reducePhysicalDamage(calculateDamage(target.strength ?? 1, target.weapon, player.armor,target));
-        receiveCharacterDamage(player, damage, now);
+        receiveEnemyHit(player, damage, now);
         addDamageNumber(player, damage, "#ff8270");
         player.flashUntil = now + 240;
         showHealth();
@@ -1993,35 +2053,87 @@ function dropEnemyItem(target, now = gameTime) {
   }
   if (Math.random() >= enemyDropChance) return;
   const item = createItemInstance(createDroppedItem(depth));
-  // Toss away from the player, trying nearby directions before staying in place.
+  // Prefer the original toss away from the player except near the stairs.
   const direction = Math.atan2(target.y - player.y, target.x - player.x);
   launchGroundItem(item, target, now, direction);
 }
 
+function outsideStairMargin(point, margin = tileSize) {
+  const s = floor.stairs;
+  return !s || point.x <= s.left - margin || point.x >= s.right + margin ||
+    point.y <= s.top - margin || point.y >= s.bottom + margin;
+}
+
+// Pickup targets the cell center. The outer ring of the generated 5x5 landing
+// gives us walkable centers even when a monster dies right on the steps.
+function stairDropLanding(intended, validLanding) {
+  const s = floor.stairs;
+  const center = tileCenter(tileAt((s.left + s.right) / 2, (s.top + s.bottom) / 2));
+  // Compare distances from the actual trigger edges, including near its corners.
+  const horizontal = Math.max(s.left - player.x, player.x - s.right) >=
+    Math.max(s.top - player.y, player.y - s.bottom);
+  const side = Math.sign(horizontal ? player.x - center.x : player.y - center.y);
+  const occupied = new Set(floor.drops.map(drop => tileAt(drop.x, drop.y)));
+  let best = null, bestRank = Infinity, bestDistance = Infinity;
+  function consider(point) {
+    if (!validLanding(point)) return;
+    const cell = tileAt(point.x, point.y);
+    const goal = tileCenter(cell);
+    if (!clearMovementFloor(goal.x, goal.y, radius)) return;
+    const onPlayerSide = horizontal ? (goal.x - center.x) * side >= 2 * tileSize
+      : (goal.y - center.y) * side >= 2 * tileSize;
+    // First keep the pickup on the player's side, then spread simultaneous drops.
+    const direct = onPlayerSide && clearMovementPath(player, goal, radius);
+    const rank = (direct ? 0 : onPlayerSide ? 2 : 4) + (occupied.has(cell) ? 1 : 0);
+    const distance = Math.hypot(point.x - intended.x, point.y - intended.y) +
+      Math.hypot(goal.x - player.x, goal.y - player.y);
+    if (rank < bestRank || (rank === bestRank && distance < bestDistance)) {
+      best = point;
+      bestRank = rank;
+      bestDistance = distance;
+    }
+  }
+  consider(intended);
+  for (let row = -2; row <= 2; row++) for (let col = -2; col <= 2; col++) {
+    if (Math.max(Math.abs(row), Math.abs(col)) === 2)
+      consider({x: center.x + col * tileSize, y: center.y + row * tileSize});
+  }
+  return best;
+}
+
 function launchGroundItem(item, origin, now, direction, distance = 9) {
-  let x = origin.x, y = origin.y;
   const sourceChest = (floor.chests || []).includes(origin) ? origin : null;
   const padding = sourceChest ? radius : 3;
-  const validLanding = landing => clearMovementFloor(landing.x, landing.y, padding) &&
-    clearPath(origin, landing, padding) && !chestBlocksPath(origin, landing, padding, sourceChest);
-  let landed = false;
-  for (const offset of [0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2, Math.PI]) {
-    const landing = { x: origin.x + Math.cos(direction + offset) * distance,
-      y: origin.y + Math.sin(direction + offset) * distance };
-    if (!validLanding(landing)) continue;
-    ({ x, y } = landing);
-    landed = true;
-    break;
+  const validLanding = landing => outsideStairMargin(landing) &&
+    clearMovementFloor(landing.x, landing.y, padding) && clearPath(origin, landing, padding) &&
+    !chestBlocksPath(origin, landing, padding, sourceChest);
+  const toss = angle => ({ x: origin.x + Math.cos(angle) * distance,
+    y: origin.y + Math.sin(angle) * distance });
+  let destination = null;
+  if (!outsideStairMargin(origin, tileSize + distance)) {
+    destination = stairDropLanding(toss(direction), validLanding);
   }
-  if (sourceChest && !landed) {
-    // Never use the solid chest cell as the fallback landing.
+  if (!destination) {
+    for (const offset of [0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2, Math.PI]) {
+      const landing = toss(direction + offset);
+      if (validLanding(landing)) { destination = landing; break; }
+    }
+  }
+  if (!destination && sourceChest) {
     for (const [dx, dy] of [[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[1,-1],[-1,1],[1,1]]) {
       const landing = { x: origin.x + dx * tileSize, y: origin.y + dy * tileSize };
-      if (!validLanding(landing)) continue;
-      ({ x, y } = landing);landed = true;break;
+      if (validLanding(landing)) { destination = landing; break; }
     }
-    if (!landed) return false;
+    if (!destination) return false; // The chest retains this exact item for retry.
   }
+  if (!destination && outsideStairMargin(origin)) destination = origin;
+  if (!destination) {
+    // A blocked ring cannot occur in generated rooms. Keep the roll on this floor
+    // if the layout ever changes instead of dropping the item inside the exit.
+    (floor.pendingDrops ??= []).push({item, origin, direction, distance});
+    return false;
+  }
+  const { x, y } = destination;
   floor.drops.push({ item, x, y, originX: origin.x, originY: origin.y, startedAt: now });
   if (!dropImages.has(item.icon)) {
     const image = new Image();
@@ -2116,7 +2228,7 @@ function checkSwordHit(now) {
       const dx = target.x - pose.cx, dy = target.y - 8 - pose.cy;
       const along = Math.max(6, Math.min(pose.reach, dx * ux + dy * uy));
       if (Math.hypot(dx - along * ux, dy - along * uy) > target.radius || !clearPath(player, target, 0)) continue;
-      const hits = rollBasicAttackHits(target, now);
+      const hits = confirmedBasicAttackHits(target, now);
       applyAlchemistPoison(target, now);
       const firstRow = hits.some(hit => hit.damage > 0) && abilities.breakIce(target) ? 1 : 0;
       for (const [index, hit] of hits.entries()) {
@@ -2642,6 +2754,10 @@ function updateSimulation(now, dt) {
     const { x, y } = player;
     updatePlayerOrder(now, dt);
     updateChests(now);
+    if (floor.pendingDrops?.length) {
+      for (const drop of floor.pendingDrops.splice(0))
+        launchGroundItem(drop.item, drop.origin, now, drop.direction, drop.distance);
+    }
     playerMoved = player.x !== x || player.y !== y;
     stride = playerMoved ? stride + Math.hypot(player.x - x, player.y - y) : 0;
     collectPlayerTileDrops(now);
@@ -2790,6 +2906,7 @@ function clearSwings() {
 }
 
 function showHealth() {
+  specializationHud.update(player, gameTime);
   inventoryHealth.textContent = formatResource(player.maxHealth);
   for (const [bar, fill, current, maximum] of [[healthDisplay, healthFill, player.health, player.maxHealth],
     [energyDisplay, energyFill, player.energy, player.maxEnergy]]) {
@@ -2937,6 +3054,7 @@ function showInventorySpells() {
 
 gameLanguage.subscribe(() => {
   if (game.hidden || !player) return;
+  specializationHud.update(player, gameTime);
   inventoryFigure.setAttribute("aria-label", creationText.text("appearance", {
     race: creationText.origin("race", player.race, raceDefinitions[player.race]).name,
     class: creationText.origin("class", player.characterClass, classDefinitions[player.characterClass]).name
@@ -2965,12 +3083,13 @@ function snapshotRankingRun(result) {
   const equipped=abilities.inspect();
   return {id:runStats.rankingId,endedAt:new Date().toISOString(),race:{id:player.race,name:raceDefinitions[player.race].name},
     characterClass:{id:player.characterClass,name:classDefinitions[player.characterClass].name},
-    title:title?{id:title.id,name:title.name}:null,level:player.level,seed:runSeed,rules:"score-100-10-1/balance-20261206",
+    title:title?{id:title.id,name:title.name}:null,level:player.level,seed:runSeed,rules:"score-100-10-1/balance-20261215",mastery:hasMastery(player),
     testMode:player.skillTestMode===true,score:result,stats,equipment,
     skills:equipped.slots.map(id=>{const skill=abilityCatalog.find(skill=>skill.id===id);return skill?{id:skill.id,name:skill.name,fixed:equipped.fixedSlots.includes(id)}:null;})};
 }
 
 function finishRun() {
+  specializationHud.hide();
   characterLoading.stop();
   const result = runStats.result ??= Object.freeze(calculateRunScore());
   runStats.rankingResult ??= personalRanking.record(snapshotRankingRun(result));
@@ -3000,6 +3119,7 @@ inventory.addEventListener("close", () => {
 });
 
 function toggleInventory() {
+  specializationHud.hide();
   if (game.hidden || player.finished || !gameHasFocus() || levelUpDialog.open) return;
   // Inventory captures new input while the existing world action keeps running.
   abilities.cancel();
@@ -3155,7 +3275,7 @@ function beginPreparedRun() {
     ...initialCharacterStats(race.value, characterClass.value, titleId),
     equipmentBonuses: emptyEquipmentBonuses(), resourceDebt: [], overlife: 0, snowReadyAt: 3000, overload: 0,
     skillTestMode: !!document.getElementById("skill-test-mode").checked,
-    finished: false, level: 1, xp: 0, manaPearls: 0,
+    finished: false, combatUntil: 0, level: 1, xp: 0, manaPearls: 0,
     spells: initialFixedAbilities(race.value, characterClass.value)
       .map(id => abilityCatalog.find(skill => skill.id === id).name)
   };
@@ -3178,6 +3298,7 @@ function beginPreparedRun() {
 }
 
 function showMenu() {
+  specializationHud.hide();
   end.hidden = true;
   finishDraw(false);
   loadingRequest++;loadingPending=false;clearTimeout(loadingFlameTimer);

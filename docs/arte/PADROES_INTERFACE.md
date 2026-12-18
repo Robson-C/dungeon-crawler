@@ -1,3 +1,5 @@
+> **16/12/2026 · Especialização na partida** — [Indicador da partida](../interface/especializacoes-20261216/README.md). Emblema octogonal de 64 px para retrato de 82 px, à direita das barras. Usar a [referência aprovada](../interface/especializacoes-20261216/previa.png) para conferir posição, escala, contraste e três losangos exclusivos do Ímpeto. A pedra vazia indica empate.
+
 > **13/12/2026 · Subida de nível C** — Grade 2×2 com quatro botões +, dicas localizadas e pausa até o último ponto. [Implementação e limites dos testes](../progressao/nivel-c-20261213/README.md).
 
 ## Fim da partida — 13/12/2026

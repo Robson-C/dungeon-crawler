@@ -1,3 +1,23 @@
+## Versão consolidada · 18/12/2026
+
+[Conteúdo, testes e sincronização](../publicacoes/20261218/README.md). As indicações locais ou de publicação pendente dos registros anteriores referem-se às respectivas datas.
+
+## Atualização de 17/12/2026 · Bases dos inimigos
+
+[Rato e Slime azul](../balanceamento/inimigos-20261217/README.md) ativos na Principal local. Todos os andares usam uma [ficha por tipo](08-inimigos-e-chefes.md). Rato parte de 26 de Força. Slime azul parte de 5 de Vigor e 50 de Vida, com resistência a veneno fixa em 0. Curva e fatores do chefe preservados. Sem publicação.
+
+## Atualização de 17/12/2026
+
+[Esqueleto e Fantasma](04-racas-classes-e-titulos.md) ativos na Principal local. [Custo e recarga](05-habilidades.md#modificadores-e-amostragem) valem sobre os números históricos. Sem publicação.
+
+> **15/12/2026 · Principal local** — [Cura evoluída e oito golpes do Humano Aventureiro](../integracoes/cura-humano-20261215/README.md) integrados da Frente 2. Sem publicação.
+
+> **15/12/2026 · Principal local** — [Identificação das especializações](02-atributos-e-recursos.md#especialização-do-herói) ativa e validada. [Ímpeto](03-combate-e-efeitos.md#ímpeto) ativo e testado. [Vitalidade](02-atributos-e-recursos.md#regeneração) ativa e testada. [Sobrecarga](05-habilidades.md#sobrecarga) e nova capacidade de Energia ativas e testadas. [Maestria](05-habilidades.md#maestria-de-poder) ativa nas 15 habilidades. [Comparação](../balanceamento/maestria-20261215/README.md) concluída. [Indicador da partida](../interface/especializacoes-20261216/README.md) ativo na Principal local em 16/12. Sem publicação.
+
+> **15/12/2026 · Principal local** — [Vida por Vigor total](02-atributos-e-recursos.md) implementada, sem Armadura derivada. [Resultados e limites](../balanceamento/vigor-20261215/README.md). Sem sincronização ou publicação desta mudança.
+
+> **14/12/2026 · Principal local** — [Regeneração natural de Vida em combate](02-atributos-e-recursos.md) aplicada e [validada até o andar 50](../balanceamento/regen-20261214/README.md). Frente 2 sem a alteração, sem publicação desta etapa. Poder continua planejado.
+
 > **Publicado11/12/2026:** [recibo](../publicacoes/20261211/README.md) confirma commitfuncional 4e0c1c4 na master remota: carregamento, ranking e quatro telas traduzidas, testes/docs/skillportátil. Avisos locais anteriores de publicação pendente desses recursos são históricos. Criação de personagem multilíngue permanece planejada.
 
 ## Tipografia A dos três cabeçalhos — Principal local, 11/12/2026
@@ -134,14 +154,14 @@ Base publicada: `e5382df1c27bd08d76e5c198ee1a7444358982ae`, confirmada em origin
 | --- | --- | --- |
 | Menu, criação, mouse e combate | Ativos | Base publicada06/12; tela de carregamento ativa localmente em10/12, ainda não publicada |
 | Raças/classes/atributos/passivas | 10×10, Poder, Vigor/5, Fantasma/Monge/sobrevida e regras atuais ativos | Código consolidado publicado06/12; outras frentes deste host conservam base6ecff3d e mudanças próprias |
-| Habilidades | 15ativas,14evoluções; Orbes fora da oferta | Base publicada; Cura evoluída ainda planejada: regen natural+50%/5s aos50Poder |
+| Habilidades | 15 ativas e 15 evoluções | [Cura evoluída](05-habilidades.md#cura-evoluída) integrada na Principal local em 15/12. Maestria ativa |
 | Controle Mental/equipes/Isca | Ativos; aliados ignorados por dano hostil do herói | Publicados no conjunto06/12; regras não alteradas pela otimização |
 | Equipamentos/loot/reforja | 75modelos/25armas, extras, venda, reforja, coleta e baús ativos | Comparação/proteção/ordenação cíclica/indicação de habilidades planejadas |
 | Inimigos/chefes | 24perfis, crescimento12/6/2; chefes opcionais ativos | Publicados06/12; calibrar antes de conteúdo novo |
 | Pool | 24tipos em1–50; cinco legados após50 | Continuidade postergada pelo usuário até após balanceamento |
 | Mundo e relógio | Seed, escadas e simulação em segundo plano; única pausa deliberada na distribuição de nível | Preservados; fila de download futura não pausa combate |
 | XP, pontuação e perfil | XP/nível/resultado/títulos ativos; ranking tabela/5.000snapshots IndexedDBv2,15amostras padrão,11stats/build/ficha/7idiomas | Principal local10/12; testes locais/amostras/upgrade/100combinações passaram, visual atual nativo pendente; sem sync/publicação. [Regras](../ranking/README.md); limpar lote antes da versão definitiva |
-| Catálogo | 75 itens/15 habilidades/24 inimigos, consulta sem mutação; sete idiomas completos e texto fora das placas | Base publicada06/12; tradução integral Principal local11/12, testada emDOM/Canvas, sem sync/publicação. CSS nativo/aceite pendentes. [Contrato](../catalogo/idiomas-20261211/README.md); Cura evoluída continua planejada |
+| Catálogo | 75 itens/15 habilidades/24 inimigos, consulta sem mutação; sete idiomas completos e texto fora das placas | Base publicada06/12; tradução integral Principal local11/12, testada emDOM/Canvas, sem sync/publicação. CSS nativo/aceite pendentes. [Contrato](../catalogo/idiomas-20261211/README.md); Cura evoluída ativa nos sete idiomas na Principal local |
 | Resolução dos personagens | 100combinações,200atlas50%, estáticos em alta | Publicado em e5382df; pacote157,41MiB testado emCanvas/DOM; sem sincronização reversa |
 | Carregamento/offline | Estáticos na seleção; duas folhas do escolhido; tela e fila serial após30s; cache de sprites | Principal local10/12, não publicado/sincronizado. [Regras e testes](../desempenho/carregamento-20261210/README.md). Offline integral do site continua planejado |
 | Desempenho | F8 ativo; terreno já possui cache, minimapa ainda redesenha fundo | Cache de minimapa/retrato e agrupamento de scripts planejados; medir ganho |

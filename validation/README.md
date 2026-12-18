@@ -1,3 +1,41 @@
+## Inimigos · fichas únicas e crescimento · 17/12/2026
+
+[Resultados e protocolo](../docs/balanceamento/inimigos-20261217/README.md). A referência [enemy-profiles.cjs](fixtures/enemy-profiles.cjs) mantém os 22 perfis inalterados de 06/12 e atualiza as duas bases de 17/12 sem modificar o registro histórico. Os testes curva-inimigos, progressao-inimigos, inimigos e perfis-inimigos conferem a mesma regra desde o nível 1. A curva cobre os níveis 1–501, incluindo o piso do Vigor antes do cálculo da Vida. O teste `chefe-andar` cobre multiplicadores, rota opcional, combate e saque. Os testes ficam em validation/ e usam a extensão .cjs.
+
+## Raças e primeiro andar · 17/12/2026
+
+Use `node validation/racas-desespero.cjs` para custo racial, mira, classes e idiomas. O [protocolo de simulação](../docs/balanceamento/racas-20261217/README.md) explica os modos de `validation/primeiro-andar-racas.cjs` e a comparação com a versão anterior.
+
+## Pouso de itens perto da escada · 16/12/2026
+
+Rodar `node validation/drop-escada.cjs` e `node validation/coleta-automatica.cjs`. O primeiro verifica o [pouso seguro](../docs/referencia/06-itens-e-equipamentos.md#drop-baús-e-coleta), simula cliques de coleta e testa uma descida intencional. O segundo confere as regras da mochila e da coleta automática, inclusive com um item inserido artificialmente sobre a saída. Ambos usam Node e DOM simulado, com carregamento de imagens dispensado.
+
+## HUD de especialização · 16/12/2026
+
+`node validation/hud-especializacao.cjs` verifica 42 combinações de dicas e idiomas, acertos, renovação e expiração de Ímpeto, empate, interação com o mapa e arte em escala. [Escopo e limites](../docs/interface/especializacoes-20261216/README.md).
+
+## Integração da Cura e do Humano Aventureiro · 15/12/2026
+
+Rodar `node validation/cura-evolucao.cjs` e `node validation/ataque-diagonal-superior.cjs`. A segunda suíte confere a versão atual com as quatro diagonais e 25 armas. O teste inferior isolado é histórico e espera o atlas anterior às superiores. Para separar saídas, definir `CHAOS_VALIDATION_OUT` por teste. [Cobertura e limites](../docs/integracoes/cura-humano-20261215/README.md).
+
+## Especializações · 15/12/2026
+
+`node validation/maestria.cjs` lança as 15 habilidades em 30 cenários, troca a liderança após cada uso e verifica a curva e os controles. Complementar com `cura-evolucao.cjs`, `sobrecarga.cjs`, `ranking-integracao.cjs`, `ranking-tooltips.cjs` e as suítes de idiomas. Definir `CHAOS_VALIDATION_OUT` por suíte de textos para preservar os relatórios anteriores. Os testes individuais antigos que exigem 50 Poder são históricos. [Comparação e comandos](../docs/balanceamento/maestria-20261215/README.md).
+
+`node validation/sobrecarga.cjs` confere as 3.000 combinações com título, a capacidade por Vontade, trocas de equipamento, liderança, mira e custo, os bloqueios de 250/470/705 ms, Fantasma Monge e Esqueleto. `node validation/sobrecarga-30s.cjs` compara cinco distribuições com três habilidades, esperando ou antecipando a recarga.
+
+`node validation/vitalidade.cjs` testa as curvas de Vida e Energia, as exceções de Vampiro e Fantasma, troca de atributo ao perder a liderança, equipamento, preservação do pulso, dívida do Monge, capa e regeneração inimiga. Complementar com `regen-combate.cjs`, `regeneracao.cjs` e `criacao-atributos.cjs`. Para testar apenas as regras em `origens-dez.cjs`, usar `node validation/origens-dez.cjs --rules`. A execução padrão desse último também carrega os sprites e exige mais memória.
+
+`node validation/impeto.cjs` exercita a colisão do ataque básico, os três níveis, troca de alvo, morte, golpes sem contato, limite exato de 5 s, componentes elementais, passivas, habilidades, pausa de nível, inventário, liderança, andar e nova partida. Usa DOM e relógio simulados.
+
+`node validation/diagnostico-50.cjs --series` simula 1 s entre alvos. Acrescentar `--rest10` para 10 s. Cada execução grava 3.584 séries de oito distribuições em `codex-evidence/P-MAESTRIA-20261215/after/series.json` ou `series10.json` no Git privado, substituindo a saída correspondente. Acrescentar `--wait` para aguardar as recargas com a curva nova em `wait`. O controle em `before` foi medido com os scripts anteriores. Comparar diretamente os JSON para incluir os híbridos. [Resultados de Sobrecarga](../docs/balanceamento/sobrecarga-20261215/README.md). `--control` desativa apenas o redutor de combate. [Resultados e limites](../docs/balanceamento/vitalidade-20261215/README.md). A comparação histórica de Ímpeto usou as pastas anteriores P-VIGOR-20261215 e P-IMPETO-20261215.
+
+`node validation/especializacoes.cjs` confere liderança única, empates no topo, título, equipamento, Raiva, distribuição ponto a ponto, andar e reinício. Usa DOM simulado e dados descartáveis. O título Erudito ativa Maestria no início e Poder alto isolado na ficha sem liderança própria não ativa o terceiro corte. Ver [plano vivo](../docs/planejamento/ESPECIALIZACOES.md).
+
+## Vigor do herói · 15/12/2026
+
+`node validation/vigor.cjs` confere curva, ganho por nível, títulos, troca de itens, Fantasma, Monge, capa e crescimento de inimigos. `niveis.cjs` e `nivel-interface.cjs` cobrem os controles. [Comandos e limites do diagnóstico](../docs/balanceamento/vigor-20261215/README.md). O simulador usa a mesma função de nível do jogo. Os arquivos privados de `comparar-regen.cjs` continuam sendo os da análise anterior.
+
 ## Visor local de sprites — Frente 2, 12/12/2026
 
 `node --expose-gc validation/visor-sprites.cjs` executa o [visor](../visor-sprites.html) com DOM simulado e Canvas real. Carrega apenas arquivos locais e não grava imagens, perfis ou fixtures. Confere 100 combinações, oito direções, troca de origem, marcadores, reprodução, duração e entrada no ataque a partir de repouso e corrida. No Humano/Aventureiro verifica todas as passadas. Nas demais combinações usa uma passada por direção. Ver [instruções](../docs/arte/revisao-sprites/REGISTRO.md).
@@ -6,7 +44,11 @@
 
 `node validation/habilidades-idiomas.cjs` percorre210fichas/7idiomas e testaCura doFantasma, habilidadefixa, slotvazio/Estudioso, seletor/foco/mira, recarga/custo real, mensagens e contador. Entrada real/DOM-Canvas simulado sem atlas alheios; saída emdocs/habilidades/idiomas-partida-20261212. [Contrato e limites](../docs/habilidades/idiomas-partida-20261212/README.md). Inventário/regras não alterados.
 
-> **13/12/2026 · Diagnóstico de combate** — `node validation/diagnostico-50.cjs`, depois `node validation/diagnostico-50.cjs --series` e `node validation/diagnostico-50.cjs --report`. Os dois primeiros comandos gravam evidências privadas. O último atualiza os dados agregados do [relatório](../docs/balanceamento/diagnostico-20261213/README.md).
+## Regeneração em combate · 14/12/2026
+
+`node validation/regen-combate.cjs` cobre a janela de 3 s, impactos, veneno, aliados, autoveneno, recuperação, raças, classes, relógio e reinício. Executar também `node validation/regeneracao.cjs` e `node validation/balanceamento-curvas.cjs`. Os três usam o ambiente leve de simulação, sem carregar os atlas. As expectativas vigentes incluem Armadura limitada a 90 no cálculo, Energia pela curva de Vontade e dois e três golpes nos dois duelos do nível 9. As contagens antigas abaixo são históricas.
+
+O [comparativo até o andar 50](../docs/balanceamento/regen-20261214/README.md) descreve os comandos de controle, simulação e comparação. `--report` grava no Git privado e preserva o [diagnóstico de 13/12](../docs/balanceamento/diagnostico-20261213/README.md).
 
 > **13/12/2026 · Subida de nível C** — Grade 2×2 com quatro botões +, dicas localizadas e pausa até o último ponto. [Implementação e limites dos testes](../docs/progressao/nivel-c-20261213/README.md).
 
@@ -146,7 +188,7 @@ Integrados e validados nesta Principal: nove classes Goblin não-Aventureiro e m
 
 # Perfis e crescimento dos inimigos — 06/12/2026
 
-node validation/curva-inimigos.cjs verifica24perfis até501, atributos/recursos/limites inteiros, resistências/fraquezas, bônus únicos e spawns reais. progressao-inimigos, perfis-inimigos e pool-50 conservam seus cenários de recursos/combate/mapas com expectativas12/6/2 atualizadas. node validation/simular-balanceamento-inimigos.cjs reproduz a comparação numérica96trajetórias; não é playtest de sobrevivência. Comandos/resultados/limites em docs/inimigos/balanceamento-20261206/README.md.
+node validation/curva-inimigos.cjs verifica24perfis até501, atributos/recursos/limites inteiros, resistências/fraquezas, bônus únicos e spawns reais. progressao-inimigos, perfis-inimigos e pool-50 conservam seus cenários de recursos/combate/mapas com expectativas12/6/2 atualizadas. O comando `node validation/simular-balanceamento-inimigos.cjs` compara 96 trajetórias numéricas com as bases vigentes. A saída vai para CHAOS_VALIDATION_OUT ou docs/balanceamento/inimigos-20261217/simulacao.json. A simulação mede tempo de combate sem medir sobrevivência. Comandos/resultados/limites em docs/inimigos/balanceamento-20261206/README.md.
 
 Os testes crescimento-vida.cjs e balanceamento-curvas.cjs descrevem os ajustes históricos de30/11 (Vigor nos pares/K30/regen anterior de Energia); não representam a curva atual. Suas fontes, comparações e fixtures anteriores são preservadas. A suíte atual deste escopo é tools/check-enemy-balance.cjs mais curva-inimigos.cjs.
 

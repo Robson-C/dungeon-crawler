@@ -1,0 +1,26 @@
+{
+  "previewOnly": true,
+  "productionFilesUnchanged": [
+    "gameplay-art.js",
+    "assets/characters/explorer/human-adventurer.webp",
+    "assets/characters/explorer/placements.json",
+    "assets/characters/runtime-50/human-adventurer-main.webp",
+    "assets/characters/runtime-50/manifest.json",
+    "character-resolution-data.js"
+  ],
+  "previewControllerTested": true,
+  "views": 2,
+  "phases": 5,
+  "speeds": [
+    1,
+    0.5,
+    0.25
+  ],
+  "weaponToggle": true,
+  "manualOrientationAndArmedSideReview": true,
+  "anatomyNotAutomaticallyCertified": true,
+  "nativeBrowser": false,
+  "userApproval": "pending",
+  "syntaxChecked": true,
+  "allTenFrameBordersTransparent": true
+}

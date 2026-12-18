@@ -1,0 +1,46 @@
+{
+  "tool": "imagegen",
+  "prompt": "Use case: identity-preserve. Game animation proposal, FOUR WHOLE-BODY drawings in one square2x2 sheet, true transparent background, clear gap and margins in each quadrant, entire toes/hair/cape fit. Image1 is the EXACT approved resting camera angle for this character: THREE-QUARTER BACK, facing AWAY FROM VIEWER toward screen UPPER RIGHT/northeast. Image2 is directly back-facing reference only for costume consistency. Keep same young Human Adventurer, tousled brown hair, rusty-red short cape, olive rolled sleeves, brown leather bracers/gloves, brown leather tunic, belt/pouches, trousers and boots, same proportions and fine painted RPG sprite style. No weapon, prop, FX, labels, grid, borders, floor or shadows. Right fist grips an invisible handle; game adds sword later.\nCRITICAL: in ALL FOUR phases keep image1's three-quarter BACK view. BACK of head, BACK of shoulders and cape toward viewer dominate. A sliver of right cheek/ear/profile can be visible at viewer RIGHT, but NEVER show the chest/front lacing/belt buckle or frontal face. Hips/knees/toes aim away toward upper right; foreshortening/front-back depth remains consistent. Do NOT turn to frontal preparation. Do NOT make a diagonal by rotating an arm alone.\nONE fluid broad HORIZONTAL SWORD CUT in the space IN FRONT OF HIS CHEST, on the FAR SIDE away from camera, NOT overhead. Anatomical RIGHT weapon arm is attached to the shoulder on viewer RIGHT of his BACK in this view. It starts on viewer right and moves across the FAR side of the chest toward viewer left as he cuts; allow forearm/fist to be partly hidden by the chest/cape, do not raise it near the ear to show it. LEFT free arm is viewer LEFT of his back, stays low/open for balance in all frames, never raised into a second fist. Make the weapon-arm anatomy unambiguous through the visible right upper arm, elbow and wrist; no swapped hand.\nTOP LEFT preparation: grounded wide stance, soft bent knees. RIGHT shoulder draws slightly back; right elbow slightly bent and away from RIGHT ribs; RIGHT closed fist outside silhouette on viewer RIGHT at LOWER CHEST level, visibly BELOW shoulder. Same backside camera. Free left hand relaxed low on viewer left. Cape gathers behind toward viewer left. No fist near head.\nTOP RIGHT contact: weight shifts onto forward boot pointing upper right. RIGHT upper arm advances from the RIGHT shoulder, right elbow below shoulder, right fist projects AWAY/up-right in front of chest at chest height, below head. Oblique foreshortening, gentle shoulder rotation, rear three-quarter view preserved. Right forearm can overlap far right edge of torso. Do not extend it high as an overhead stab. Free left arm trails low at viewer left.\nBOTTOM LEFT follow-through: SAME RIGHT arm sweeps horizontally ACROSS THE FAR FRONT of the chest, from right to left. Right shoulder rotates gently forward. Right upper arm and elbow remain associated with viewer-right shoulder; forearm passes on FAR side, mostly occluded by torso/cape. A small portion of closed RIGHT fist/knuckles may emerge at far viewer-left chest edge, below shoulder, not high by head. It is anatomically okay for fist to be hidden. Free LEFT hand still hangs LOW beside viewer-left hip with relaxed fingers, distinct from active hand higher at chest. Cape fans behind left but doesn't cover head.\nBOTTOM RIGHT recovery: near image1 resting stance, feet closer together, RIGHT arm relaxes down on viewer RIGHT, right fist beside right hip, free left hand by opposite hip. Back/upper-right view exactly preserved, head upright not twisted, cape settles.\nEach figure same scale/head size and consistent light. Whole-body natural drawings, not cutout puppet limbs. Broad shoulder-led sweep with planted feet, avoid huge jumps and overhead gestures. Preserve character identity and recognizable upper-right/back diagonal in every phase.",
+  "reference": [
+    "repouso-superior-atual.png",
+    "costas-aprovadas.png"
+  ],
+  "previewOnly": true,
+  "sha256": "060960a8f2f368fe4f4a99f13affe762f64c44ee448e0de1b79a9d5f2cefd3a3",
+  "width": 1254,
+  "height": 1254,
+  "previewRegistration": [
+    [
+      202,
+      169,
+      20
+    ],
+    [
+      220,
+      135,
+      20
+    ],
+    [
+      232,
+      94,
+      -45
+    ],
+    [
+      127,
+      97,
+      -145
+    ],
+    [
+      213,
+      158,
+      20
+    ]
+  ],
+  "weaponLayer": "behind",
+  "phaseDurationsMs": [
+    102,
+    70,
+    77,
+    51
+  ]
+}

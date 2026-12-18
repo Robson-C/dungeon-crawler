@@ -1,5 +1,5 @@
 const assert = require("node:assert/strict");
-const { setup } = require("./harness.cjs");
+const { setup } = require("./catalogo-idiomas.cjs");
 
 async function main() {
   const { run, elements, races, classes, inventory, window, clickWorld, equipAbility } = await setup();
@@ -79,13 +79,14 @@ async function main() {
         fireResistance:0,iceResistance:0,poisonResistance:0,state:'recovery',remaining:1000}];
       floor.stairs={left:800,right:832,top:400,bottom:432};
       Object.assign(player,{x:160,y:160,health:player.maxHealth,energy:player.maxEnergy,power:10,
-        stamina:0,willpower:0,finished:false});
+        strength:10,stamina:0,willpower:0,finished:false});
+      setIntrinsicAttributes(player); // Tied leaders exercise base abilities without Mastery or Overcharge.
       gameTime=0;previous=null;regenerationElapsedMs=0;updateCamera();`);
     let expectedEnergy = run("player.energy");
     for (let slot = 0; slot < expectedFixed.length; slot++) {
       const id = expectedFixed[slot];
       const cost = ({fire:18,poison:22,ice:20,heal:20})[id];
-      const deadline = ({fire:4000,poison:6000,ice:7000,heal:6000})[id] * (race.value === "skeleton" ? .9 : 1);
+      const deadline = ({fire:4000,poison:6000,ice:7000,heal:6000})[id];
       if (id === "heal" && race.value !== "ghost") run("player.health=player.maxHealth-30");
       const beforeHealth = run("player.health");
       const target = { x: 180, y: 150 };
@@ -100,7 +101,7 @@ async function main() {
       }
       assert(!run("abilities.isAiming()"));
       if (id === "ice") assert.equal(run("floor.enemies[0].prison.until"),3000);
-      expectedEnergy -= cost;
+      expectedEnergy -= race.value === "skeleton" ? Math.max(1, cost * (beforeHealth / run("player.maxHealth"))) : cost;
       assert.equal(run("player.energy"), expectedEnergy);
       assert.equal(run("abilities.inspect().cooldowns.get('" + id + "')"), deadline);
       const effects = json("abilities.inspect().effects");

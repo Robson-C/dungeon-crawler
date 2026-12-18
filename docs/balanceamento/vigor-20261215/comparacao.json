@@ -1,0 +1,536 @@
+{
+  "seeds": [
+    42,
+    701,
+    19061,
+    90001,
+    13017,
+    27182,
+    50021,
+    31337
+  ],
+  "origins": [
+    [
+      "human",
+      "adventurer"
+    ],
+    [
+      "draconic",
+      "elementalist"
+    ],
+    [
+      "vampire",
+      "guardian"
+    ],
+    [
+      "robot",
+      "berserker"
+    ],
+    [
+      "demon",
+      "alchemist"
+    ],
+    [
+      "goblin",
+      "accumulator"
+    ],
+    [
+      "ghost",
+      "scholar"
+    ]
+  ],
+  "seriesPerGroup": 56,
+  "columns": [
+    "combatOnly1s",
+    "levelOnly1s",
+    "total1s",
+    "combatOnly10s",
+    "total10s"
+  ],
+  "means": [
+    "combatOnly",
+    "total"
+  ],
+  "groups": [
+    {
+      "route": "full",
+      "d": 1,
+      "build": "strength",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "power",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "stamina",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "full",
+      "d": 1,
+      "build": "balanced",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "strength",
+      "wins": [
+        35,
+        35,
+        20,
+        55,
+        55
+      ]
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "power",
+      "wins": [
+        26,
+        26,
+        17,
+        56,
+        56
+      ]
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "stamina",
+      "wins": [
+        56,
+        36,
+        27,
+        56,
+        56
+      ]
+    },
+    {
+      "route": "full",
+      "d": 15,
+      "build": "balanced",
+      "wins": [
+        50,
+        40,
+        29,
+        56,
+        56
+      ]
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "strength",
+      "wins": [
+        28,
+        28,
+        8,
+        55,
+        44
+      ]
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "power",
+      "wins": [
+        21,
+        21,
+        15,
+        51,
+        46
+      ]
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "stamina",
+      "wins": [
+        56,
+        37,
+        20,
+        56,
+        53
+      ]
+    },
+    {
+      "route": "full",
+      "d": 30,
+      "build": "balanced",
+      "wins": [
+        46,
+        34,
+        13,
+        56,
+        48
+      ]
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "strength",
+      "wins": [
+        19,
+        19,
+        1,
+        43,
+        33
+      ],
+      "means": [
+        {
+          "hp": 391.25,
+          "armor": 38.55,
+          "regen": 9.7
+        },
+        {
+          "hp": 261.7,
+          "armor": 33.29,
+          "regen": 6.51
+        }
+      ]
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "power",
+      "wins": [
+        10,
+        10,
+        1,
+        44,
+        35
+      ],
+      "means": [
+        {
+          "hp": 391.25,
+          "armor": 38.55,
+          "regen": 9.7
+        },
+        {
+          "hp": 261.7,
+          "armor": 33.29,
+          "regen": 6.51
+        }
+      ]
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "stamina",
+      "wins": [
+        56,
+        18,
+        7,
+        56,
+        56
+      ],
+      "means": [
+        {
+          "hp": 1391.25,
+          "armor": 58.55,
+          "regen": 39.21
+        },
+        {
+          "hp": 762.41,
+          "armor": 33.29,
+          "regen": 21.55
+        }
+      ]
+    },
+    {
+      "route": "full",
+      "d": 50,
+      "build": "balanced",
+      "wins": [
+        35,
+        17,
+        3,
+        56,
+        42
+      ],
+      "means": [
+        {
+          "hp": 678.04,
+          "armor": 43.58,
+          "regen": 19.24
+        },
+        {
+          "hp": 423.57,
+          "armor": 33.29,
+          "regen": 12.31
+        }
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "strength",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "power",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "stamina",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 1,
+      "build": "balanced",
+      "wins": [
+        27,
+        27,
+        21,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "strength",
+      "wins": [
+        15,
+        15,
+        1,
+        52,
+        45
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "power",
+      "wins": [
+        3,
+        3,
+        0,
+        51,
+        45
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "stamina",
+      "wins": [
+        29,
+        6,
+        2,
+        56,
+        42
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 15,
+      "build": "balanced",
+      "wins": [
+        14,
+        5,
+        1,
+        55,
+        46
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "strength",
+      "wins": [
+        5,
+        5,
+        0,
+        29,
+        11
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "power",
+      "wins": [
+        0,
+        0,
+        0,
+        26,
+        13
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "stamina",
+      "wins": [
+        36,
+        1,
+        0,
+        53,
+        15
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 30,
+      "build": "balanced",
+      "wins": [
+        5,
+        4,
+        0,
+        42,
+        11
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "strength",
+      "wins": [
+        2,
+        2,
+        0,
+        24,
+        10
+      ],
+      "means": [
+        {
+          "hp": 337.77,
+          "armor": 34.43,
+          "regen": 8.35
+        },
+        {
+          "hp": 237.05,
+          "armor": 30.29,
+          "regen": 5.92
+        }
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "power",
+      "wins": [
+        0,
+        0,
+        0,
+        28,
+        13
+      ],
+      "means": [
+        {
+          "hp": 337.77,
+          "armor": 34.43,
+          "regen": 8.35
+        },
+        {
+          "hp": 237.05,
+          "armor": 30.29,
+          "regen": 5.92
+        }
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "stamina",
+      "wins": [
+        38,
+        0,
+        0,
+        56,
+        23
+      ],
+      "means": [
+        {
+          "hp": 1162.77,
+          "armor": 50.93,
+          "regen": 33.02
+        },
+        {
+          "hp": 649.55,
+          "armor": 30.29,
+          "regen": 18.54
+        }
+      ]
+    },
+    {
+      "route": "rush",
+      "d": 50,
+      "build": "balanced",
+      "wins": [
+        5,
+        0,
+        0,
+        46,
+        18
+      ],
+      "means": [
+        {
+          "hp": 575.63,
+          "armor": 38.6,
+          "regen": 16.04
+        },
+        {
+          "hp": 370.54,
+          "armor": 30.29,
+          "regen": 10.61
+        }
+      ]
+    }
+  ]
+}

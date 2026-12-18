@@ -1,28 +1,38 @@
-> **P-BALANCEAMENTO-INIMIGOS-20261206 — aplicado e validado na Principal:** 24 perfis completos, cinco bases antigas preservadas e19 provisórios substituídos. Curva linear sobre a base12% Força/Poder,6% Vigor/Vontade,2% Armadura por andar adicional; recursos10×atributo e resistências próprias. Nove verificações,96trajetórias numéricas e integridade passaram; sem playtest nativo, integração/publicação. Pool1–50 e legado51+ preservados; continuidade/endgame pendentes. Regras/tabela/resultados: docs/inimigos/balanceamento-20261206/README.md. Notas anteriores sobre19perfis1 e Vigor nos pares são históricas.
-
 # Inimigos, famílias e chefes
 
-Estado documental: **CONSOLIDADA — 03/12/2026**. Regras descritas abaixo: código ativo na **Principal local**, master/HEAD `6ecff3d` mais alterações sem commit, não a versão publicada no GitHub. [Estado por cópia e entregas](ESTADO_DOS_SISTEMAS.md) identifica Frentes 2/3, integrações e planos.
-
-Fontes e símbolos desta página foram lidos; a execução de testes é discriminada em [evidências e limites](REVISAO_FINAL.md). O preenchimento de 02/12 e a revisão/correção de baús de 03/12 são etapas anteriores; não tratar seus resultados como nova bateria executada nesta consolidação. A consolidação anterior está identificada em `codex-evidence/consolidacao-documentacao-20261203`; a integração atual das Frentes 2 e 3 e seus testes ficam em `codex-evidence/integracao-frentes-20261203`, no Git privado. O parecer separa as execuções de cada etapa.
-
 [Índice](../../DOCUMENTACAO.md) · [Mapa de interações](MAPA_INTERACOES.md) · [Pendências](PENDENCIAS.md)
+
+## Ficha base única por tipo · Principal local · 17/12/2026
+
+Cada tipo mantém uma ficha base em todos os andares. O andar determina o bônus de crescimento. Para ajustar um inimigo, edite sua ficha em `enemyBaseAttributes`. Para ajustar o ritmo de evolução, revise a fórmula de crescimento. O conjunto de inimigos de cada andar só define quais tipos podem aparecer.
+
+Valores no nível 1, antes de qualquer crescimento ou bônus de encontro
+
+| Tipo | Vida comum | Vida do chefe | Força | Vigor | Resistência a veneno | Resistência elétrica |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rato | 30 | 60 | 26 | 3 | 25 | 0 |
+| Slime Límpido (azul) | 50 | 100 | 18 | 5 | 0 | −15 |
+
+Em [game.js](../../game.js), `enemyStatsAtLevel` calcula os valores diretamente da mesma ficha em qualquer nível. A geração, os chefes e o [Catálogo](../../catalog.js) consultam a mesma função. A Força do Rato entra no cálculo de dano físico antes da Armadura. O Slime azul recebe o dano integral de veneno, inclusive de habilidades e equipamentos. Com o Vigor menor, sua Vida máxima e sua regeneração absoluta também caem. O Slime Venenoso tem outro perfil.
+
+No andar 2 o Rato tem 29 de Força. O Slime azul continua com 50 de Vida e 0 de resistência a veneno. Seu Vigor chega a 6 no andar 5, quando sua Vida passa a 60. [Simulação, decisão do chefe e limites](../balanceamento/inimigos-20261217/README.md). A [matriz](ESTADO_DOS_SISTEMAS.md) registra a situação local e o histórico.
 
 ## Disponibilidade
 
 enemyTypes registra 24 tipos em seis famílias: undead/slimes/monsters/ghosts/constructs/naturals. Todos estão ativos em availableEnemyTypes e no pool da Principal após integração da Frente 2. Os quatro Mortos-vivos se chamam Esqueleto Decapitado, Errante, Saqueador e Legionário; seus IDs técnicos permanecem skeleton/skeleton-skull/skeleton-worn-armor/skeleton-full-armor.
 
-## Perfis atuais — cinco anteriores preservados
+## Bases de crescimento de seis tipos
 
 | Tipo | Força | Vigor | Vontade | Poder | Armadura | Fogo/gelo/veneno/raio |
 | --- | --- | --- | --- | --- | --- | --- |
 | skeleton |27|4|2|2|5|0/25/50/0|
 | slime |21|7|1|2|2|25/0/75/0|
-| rat |23|3|1|1|1|0/0/25/0|
+| slime-blue |18|5|1|2|1|0/0/0/−15|
+| rat |26|3|1|1|1|0/0/25/0|
 | beetle |24|5|1|1|6|0/25/0/25|
 | armor |30|7|2|3|7|25/25/0/50|
 
-Nível=andar. enemyStatsAtLevel aplica piso(base × (100 + taxa × (andar−1)) /100):12% para Força/Poder,6% para Vigor/Vontade e2% para Armadura por andar adicional, sempre sobre a base, sem crescimento composto. Resistências e fraquezas constantes. Recursos10×Vigor/Vontade, cheios no spawn. Bônus opcionais de encontro entram depois do escalonamento. Perfis inimigos próprios, sem Armadura adicional automática de Vigor.
+O nível corresponde ao andar. Cada atributo cresce sobre sua base fixa pela fórmula `piso(base × (100 + taxa × (andar − 1)) / 100)`. Força e Poder crescem 12%, Vigor e Vontade 6%, Armadura 2%. O jogo arredonda para baixo e depois aplica os bônus de encontro. A Vida equivale a dez vezes o Vigor e a Energia a dez vezes a Vontade. Ambos começam cheios. Vigor não concede Armadura aos inimigos. As resistências vêm do perfil e não crescem com o nível.
 
 ## Pool e população
 
@@ -40,13 +50,9 @@ Geração acrescenta tipo predominante dos comuns; dominantEnemyFamily tem nome 
 
 ## Plano e integração
 
-[Pool 1–50](../inimigos/FAMILIAS_E_TIPOS.md) e [regras funcionais](../inimigos/POOL_FUNCIONAL.md) estão implementados e integrados localmente. Os19perfis antes provisórios agora têm atributos/resistências próprios; tabela completa em [balanceamento06/12](../inimigos/balanceamento-20261206/README.md). Os cinco perfis acima foram preservados na base. Elementos/habilidades, números definitivos e curva acima do 50 continuam pendentes.
+[Pool 1–50](../inimigos/FAMILIAS_E_TIPOS.md) e [regras funcionais](../inimigos/POOL_FUNCIONAL.md) estão implementados e integrados localmente. A [tabela de 06/12](../inimigos/balanceamento-20261206/README.md) registra os 24 perfis antes da revisão do Rato e do Slime azul. As outras 22 bases permanecem iguais. Elementos/habilidades, números definitivos e curva acima do 50 continuam pendentes.
 
-## O que já está ligado em cada cópia
-
-A Principal carrega enemy-pool.js/active-enemy-art.js e os metadados das seis famílias. Os 24 tipos têm renderização e perfil ativo; Naturais deixaram de ser exclusivos das prévias. A integração migra o campo provisório Intelecto para Poder e conserva o restante do conteúdo da origem. As duas frentes continuam nas regras antigas de herói, sem sincronização reversa nesta tarefa.
-
-A tabela completa está em FAMILIAS_E_TIPOS; as decisões de implementação, chefes e reservas estão em POOL_FUNCIONAL. A revisão operacional da Frente 2 registrou a conclusão mesmo com STATUS_FRENTE atrasado. O fechamento e os testes da integração na Principal são discriminados no parecer, sem atribuir os testes da origem à versão integrada.
+Os registros da [integração anterior](REVISAO_FINAL.md) documentam a situação de 03/12. A [coordenação atual](../../COORDENACAO.md) mantém a Principal e a Frente 2.
 
 ## Interações da IA e dos perfis
 
@@ -59,7 +65,7 @@ A tabela completa está em FAMILIAS_E_TIPOS; as decisões de implementação, ch
 | Inimigo ferido e vivo | Regen pelo máximo e Vigor | Reduz dano líquido de builds lentas; depende do equilíbrio futuro |
 | Morte | Uma recompensa por dropRolled | XP pode abrir nível e interromper a sequência de efeitos até retomar |
 
-Chefe dobra Vida máxima/atual e tamanho; o restante do perfil mantém a base do tipo. Como a regeneração usa percentual do máximo, o dobro de Vida implica recuperação absoluta maior com a mesma taxa. Ser maior altera a colisão, mas a geração testa rota até a escada com ele vivo. Não há arena/fechamento de passagem obrigatório.
+O chefe nasce com o dobro da Vida e 1,5 vez o tamanho e o raio do comum. Os demais atributos seguem o perfil do tipo naquele andar. Como a regeneração usa percentual do máximo, o dobro de Vida implica recuperação absoluta maior com a mesma taxa. Ser maior altera a colisão, mas a geração testa rota até a escada com ele vivo. Não há arena/fechamento de passagem obrigatório.
 
 Títulos antigos por tipo não abrangem automaticamente parentes novos: um bônus contra skeleton não se estende a skeleton-skull. Família serve ao agrupamento do catálogo e à identidade de conteúdo; cores, asas/fogo e nomes não concedem dano, voo, imunidade, habilidade ou resistência sem perfil/regra explícitos. O herói Fantasma não deve ser confundido com o tipo inimigo ghost.
 

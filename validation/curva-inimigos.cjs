@@ -1,9 +1,9 @@
 "use strict";
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
-const {setup}=require('./harness.cjs'),reference=require('./fixtures/enemy-balance-20261206.json');
+const {setup}=require('./harness.cjs'),profiles=require('./fixtures/enemy-profiles.cjs');
 async function main(){
   const {run,inventory}=await setup();inventory.close();
-  assert.deepEqual(JSON.parse(run('JSON.stringify(enemyBaseAttributes)')),reference.after);
+  assert.deepEqual(JSON.parse(run('JSON.stringify(enemyBaseAttributes)')),profiles);
   assert.equal(run('provisionalEnemyTypes.length'),0);
   const result=run(`(()=>{
     const before=JSON.stringify(enemyBaseAttributes),ids=availableEnemyTypes,stats=['strength','stamina','willpower','power','armor'];
@@ -11,7 +11,14 @@ async function main(){
     for(const type of ids){const base=enemyBaseAttributes[type];let prior=null;
       for(let d=1;d<=501;d++){const e=enemyStatsAtLevel(type,d);
         if(!Object.values(e).every(Number.isFinite))throw Error('Nonfinite '+type+'/'+d);
-        for(const key of stats){if(!Number.isInteger(e[key])||e[key]<1)throw Error('Invalid integer '+type+'/'+key);if(prior&&e[key]<prior[key])throw Error('Nonmonotonic');monotonic++;}
+        for(const key of stats){
+          if(!Number.isInteger(e[key])||e[key]<1)throw Error('Invalid integer '+type+'/'+key);
+          const growth={strength:12,power:12,stamina:6,willpower:6,armor:2}[key];
+          const expected=Math.floor(base[key]*(100+growth*(d-1))/100);
+          if(e[key]!==expected)throw Error('Growth '+type+'/'+d+'/'+key);
+          if(prior&&e[key]<prior[key])throw Error('Nonmonotonic');
+          monotonic++;
+        }
         if(e.health!==e.maxHealth||e.energy!==e.maxEnergy||e.maxHealth!==e.stamina*10||e.maxEnergy!==e.willpower*10)throw Error('Invalid full resources');resources++;
         for(const key of resistanceKeys){if(e[key]!==base[key])throw Error('Resistance changed with depth');resists++;}
         prior=e;profiles++;
@@ -20,6 +27,13 @@ async function main(){
     if(JSON.stringify(enemyBaseAttributes)!==before)throw Error('Base mutation');
     return {profiles,resources,resists,monotonic};
   })()`);
+  // Check the transition out of the first floor and the exact integer steps.
+  for(const [level,strength,life] of [[1,26,50],[2,29,50],[5,38,60],[10,54,70],[20,85,100],[50,178,190],[501,1586,1550]]){
+    const rat=run("enemyStatsAtLevel('rat',"+level+")");
+    const blue=run("enemyStatsAtLevel('slime-blue',"+level+")");
+    assert.deepEqual([rat.strength,blue.maxHealth,blue.poisonResistance,blue.lightningResistance],
+      [strength,life,0,-15],"Rat and blue slime at level "+level);
+  }
   const examples={1:[27,4,2,2,5,40],10:[56,6,3,4,5,60],30:[120,10,5,8,7,100],50:[185,15,7,13,9,150],51:[189,16,8,14,10,160],100:[347,27,13,25,14,270],200:[671,51,25,49,24,510],500:[1643,123,61,121,54,1230]};
   for(const [level,expected]of Object.entries(examples))assert.deepEqual(Array.from(run(`{const e=enemyStatsAtLevel('skeleton',${level});[e.strength,e.stamina,e.willpower,e.power,e.armor,e.health]}`)),expected,'independent checkpoint '+level);
   // Decimal boundaries round down once; the increment is always a share of level 1.
@@ -43,6 +57,8 @@ async function main(){
       if(JSON.stringify(map)!==JSON.stringify(generateFloor(seed,d)))throw Error('Seed changed');
     }return {count,seen:[...seen]};})()`);
   const report={passed:true,...result,generated,examples,scope:'24 profiles, 1–501 growth, full derived resources, persistent resistances/negative weaknesses, integer boundaries, immutable bases/one-time bonuses, physical cap, actual spawns/boss scaling/seed determinism',limits:'Automated Node/DOM/Canvas; no native playtest or proof of infinite balance'};
-  const out=path.resolve(__dirname,'../docs/inimigos/balanceamento-20261206');fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'curva.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+  const out=process.env.CHAOS_VALIDATION_OUT;
+  if(out){fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'curva.json'),JSON.stringify(report,null,2));}
+  console.log(JSON.stringify(report));
 }
 main().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,3 +1,11 @@
+## Situação na Principal · 17/12/2026
+
+Este resumo prevalece sobre os registros por data abaixo. [Planejamento compartilhado](../../PLANEJAMENTO_COMPARTILHADO.md) e [pendências](../referencia/PENDENCIAS.md) registram os próximos passos.
+
+- Já funcionam o ranking pessoal com rolagem, os dados da partida selecionada e os tooltips, o carregamento do personagem e a fila de sprites, a comparação, a proteção e a [organização do inventário](../inventario/organizacao-20261212/README.md).
+- A redução da regeneração em combate, as quatro [especializações](ESPECIALIZACOES.md) e a Cura com Maestria já estão ativas. O [primeiro andar](../balanceamento/inimigos-20261217/README.md) recebeu o ajuste de Rato e Slime azul.
+- Continuam pendentes o balanceamento posterior, o áudio, o suporte offline integral e a retirada das amostras de desenvolvimento do ranking antes da versão definitiva. Ranking online é uma possibilidade futura.
+
 ## Atualização de 13/12/2026
 
 [Entrega consolidada](../publicacoes/20261213/README.md) · [Próximo estudo de balanceamento](../planejamento/BALANCEAMENTO_20261213.md) · [Revisão de sprites](../arte/revisao-sprites/RETOMADA.md). O redutor de regeneração e o novo cálculo de Poder continuam em planejamento.
@@ -47,7 +55,7 @@
 
 ## 3. Inventário: comparação, proteção e organização
 
-Planejados e aceitos:
+Critérios originais, com entrega posterior registrada acima.
 
 - Comparar item com o equipado, incluindo atributos, efeitos e habilidade concedida. Não resumir qualidade a “nível maior”; preservar o valor das sinergias.
 - Marcar item protegido contra **venda e sacrifício na reforja**. A proteção pertence à instância e acompanha movimentação/troca. Reforja deve conferir a proteção no consumo, além da apresentação. Desmarcar explicitamente para consumir.
@@ -76,17 +84,15 @@ Depois, acrescentar inimigos/itens/classes/raças sobre o padrão consolidado. C
 
 São otimizações futuras, não entregues pela redução de sprites. Comparar coletas do monitor antes e depois; uma medição truncada de recursos não mede o download completo. Lista/pacote de157,41MiB é medição de arquivos, não tráfego inicial nem RAM total.
 
-## 6. Cura evoluída — plano confirmado, execução pendente
+<a id="6-cura-evoluída--plano-confirmado-execução-pendente"></a>
 
-O usuário lembrou corretamente o plano de **+50% à regeneração natural de Vida por5s**, além da cura imediata, com requisito de **50Poder**. Um novo uso renova os5s sem acumular bônus. Fonte histórica: [plano de habilidades da Frente2](HABILIDADES_FRENTE2_20261202.md), seção Isca e Cura. A antiga categoria Utilidade nesse snapshot foi superada: **Cura é Potência**.
+## 6. Cura evoluída · integrada em 15/12/2026
 
-**Código atual da Principal:** `abilities.js`, ramo `skill.healing`, chama `receiveAbilityHealing` e cria apenas efeito visual de600ms. Não instala buff/timer de regeneração. `catalog.js/catalogSkillEvolutions.heal` descreve explicitamente “Planejada”. A evolução não está ativa, embora já tenha definição.
-
-Aplicar em etapa própria. Não confundir +50% à taxa com curar50%daVidaMáxima. Preservar Fantasma (sem recuperação de Vida/Energia por Cura), Curandeiro (cura direta dobrada), Vampiro (modificador racial natural), Monge (recuperação primeiro sobre pendência) e sobrevida da neve (não recebe cura). Antes de implementar, fechar ordem com teto e multiplicador racial, dependência de Poder após lançamento, acesso à evolução com Vida cheia e término/reset do buff; não declarar essas bordas resolvidas pelo texto curto. Cura direta, categoria e custo/recarga atuais não são alterados por este registro.
+[Regra, interações e teste](../referencia/05-habilidades.md#cura-evoluída). Categoria Potência. A revisão do requisito de Poder pertence à etapa futura de Maestria.
 
 ## 7. Ordem, localização e manutenção
 
-O usuário aceitou estes serviços para o planejamento, sem atribuir sequência estrita entre ranking, carregamento, inventário e otimizações. Podem ser propostos separadamente; execução depende de escopo aprovado. Ordem explicitamente definida: balanceamento → sons → conteúdo novo. Cura permanece pendência funcional com evolução definida.
+O usuário aceitou estes serviços para o planejamento, sem atribuir sequência estrita entre ranking, carregamento, inventário e otimizações. Podem ser propostos separadamente; execução depende de escopo aprovado. Ordem explicitamente definida: balanceamento → sons → conteúdo novo. A evolução da Cura foi concluída na Principal local em 15/12.
 
 Atualizar o capítulo dono, a matriz e pendências junto de cada entrega. Marcar implementado apenas após conferir o código consumidor; texto de catálogo não comprova efeito. Distinguir Principal local, publicação, frentes e plano. Arquivar estados substituídos como históricos, conservando decisões/recibos úteis, sem deixá-los competir com tabelas atuais.
 

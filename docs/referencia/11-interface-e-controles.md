@@ -1,3 +1,7 @@
+## Maestria · 15/12/2026
+
+[Maestria de Poder](05-habilidades.md#maestria-de-poder) rege a linha laranja nas 15 habilidades. Como jogar explica a curva e o Catálogo exibe os coeficientes e os marcos de controle. Novas partidas gravam a liderança em Poder no Ranking para que itens não simulem a especialização. Fichas antigas usam a regra anterior. [Indicador da partida](../interface/especializacoes-20261216/README.md) ativo em 16/12 na Principal local. À direita da Energia e da Vida, passe o mouse ou dê foco ao emblema para ler o efeito e o atributo líder. Os três losangos de Ímpeto mostram o bônus do próximo ataque básico. A dica não captura comandos do mapa.
+
 ## Controles integrados em 13/12/2026
 
 Clique esquerdo usa a habilidade ou abre a escolha no espaço vazio. Botão direito abre a troca nos espaços editáveis. Habilidades de origem permanecem fixas. A interface traduzida segue esse padrão nos sete idiomas. [Entrega e testes](../publicacoes/20261213/README.md). Os registros anteriores documentam as etapas de cada frente.
@@ -209,11 +213,11 @@ Vida vermelha e Energia dourada sem números desenhados. Compromisso do Monge ve
 
 Atributos, recursos, dano e recarga do tooltip usam Math.floor, mantendo frações nos cálculos internos. A exceção atual é o contador sobre o botão da habilidade: usa Math.ceil(tempoRestanteMs/1000), arredondando para cima enquanto há recarga; ao terminar, o texto desaparece. Assim, uma recarga efetiva de 0,5 s consta como 0 s no tooltip, mas o botão mostra 1 quando faltam 0,5 s. Nenhum dos textos altera o prazo real. Essa diferença frente à preferência de arredondar para baixo está registrada em P05; não foi alterada no jogo. ARIA usa valores/descrições, mas acessibilidade completa não foi testada.
 
-O tooltip do Golpe Duplo acrescenta a frase laranja “Um golpe adicional.” abaixo da descrição principal somente com 50 ou mais de Poder efetivo. Nome e ícone permanecem iguais; o dano indicado passa de ×2 para ×3. Esse texto acompanha o estado atual do herói, enquanto a quantidade de cortes de um lançamento em andamento permanece a escolhida ao lançar.
+O tooltip do Golpe Duplo acrescenta a frase laranja “Um golpe adicional.” abaixo da descrição principal somente com Maestria. Nome e ícone permanecem iguais; o dano indicado passa de ×2 para ×3. Esse texto acompanha o estado atual do herói, enquanto a quantidade de cortes de um lançamento em andamento permanece a escolhida ao lançar.
 
-O Ataque Circular usa a mesma linha laranja do tooltip: “Corte ampliado e mais poderoso.” com 50 Poder efetivo. O valor de dano acompanha 180% do Poder, antes dos modificadores/defesa; abaixo do requisito usa 150% e oculta a linha. Trocar para Duplo, Sopro, Corrente, Frasco, Gelo ou Gancho mantém a frase própria de cada um; outras habilidades não mostram evolução ainda.
+O Ataque Circular usa a mesma linha laranja do tooltip: “Corte ampliado e mais poderoso.” com Maestria. O valor de dano acompanha 180% da potência, antes dos modificadores/defesa; sem Maestria usa 150% e oculta a linha. Trocar para Duplo, Sopro, Corrente, Frasco, Gelo ou Gancho mantém a frase própria de cada um; outras habilidades não mostram evolução ainda.
 
-O Sopro de Fogo mostra “Chamas mais longas e poderosas.” em laranja com 50 Poder efetivo e passa a indicar 180% do Poder. A mira aumenta 30% de alcance (65→84,5), mantendo abertura de 60 graus; consulta Poder atual até a confirmação. O efeito lançado guarda o alcance escolhido por 350 ms. Nome/ícone/custo18/recarga4s permanecem. Abaixo do requisito usa 150%, alcance65 e oculta a linha.
+O Sopro de Fogo mostra “Chamas mais longas e poderosas.” em laranja com Maestria e passa a indicar 180% da potência. A mira aumenta 30% de alcance (65→84,5), mantendo abertura de 60 graus; consulta a especialização atual até a confirmação. O efeito lançado guarda o alcance escolhido por 350 ms. Nome/ícone/custo18/recarga4s permanecem. Sem Maestria usa 150%, alcance65 e oculta a linha.
 
 ## Layout e fontes
 
@@ -229,7 +233,7 @@ Marcar **Testar todas as habilidades** na criação libera as15no seletor dos sl
 
 O catálogo abre pelo menu e não entrega item/habilidade à run. Itens: seis filtros e18modelos/página; ficha consulta nível1/grupos possíveis de extras, sem gerador de loot. Inimigos: seis famílias/24tipos consultáveis, com setas por família e nível de consulta enemyStatsAtLevel. São4Mortos-vivos,5Slimes,3Monstros,4Fantasmas,5Constructos,3Naturais; extremos não circulam e navegar não altera o pool. Vinte retratos dedicados têm fontes/hashes em assets/catalog/portrait-illustrations.json; quatro artes anteriores foram preservadas.
 
-Habilidades: oito por página e filtros Físicas/Elementais/Utilidade. O filtro visual usa skill.element/physical e não é a categoria Potência/Utilidade do Acumulador: Cura/Raiva podem aparecer como Utilidade de consulta e continuar Potência mecânica. Quinze fichas ocupam duas páginas gerais; Orbes fora da oferta. Ficha é referência base, sem simular modificadores da build. Descrição/evolução no bloco comum; Cura evoluída é identificada como planejada.
+Habilidades: oito por página e filtros Físicas/Elementais/Utilidade. O filtro visual usa skill.element/physical e não é a categoria Potência/Utilidade do Acumulador: Cura/Raiva podem aparecer como Utilidade de consulta e continuar Potência mecânica. Quinze fichas ocupam duas páginas gerais; Orbes fora da oferta. Ficha é referência base, sem simular modificadores da build. Descrição e evolução no bloco comum. [Cura evoluída](05-habilidades.md#cura-evoluída) ativa nos sete idiomas.
 
 ## Ordens, foco e feedback
 
@@ -252,22 +256,22 @@ Testes relacionados (execuções da integração atual discriminadas no parecer)
 
 ## Tooltip da Corrente Elétrica — 03/12/2026
 
-Mantém descrição principal, nome e ícone. Mostra os quatro danos em ordem sob “Dano por salto”, cada valor arredondado para baixo. Com 50 Poder efetivo, acrescenta “Descargas mais poderosas.” em laranja. O bloco de dano usa rótulo acima dos valores, permitindo quebra de linha em números longos somente para essa habilidade, por data-ability=chain no tooltip. Custos20/recarga5s permanecem; troca de Poder/equipamento atualiza valores e elegibilidade. As outras habilidades conservam o layout anterior.
+Mantém descrição principal, nome e ícone. Mostra os quatro danos em ordem sob “Dano por salto”, cada valor arredondado para baixo. Com Maestria, acrescenta “Descargas mais poderosas.” em laranja. O bloco de dano usa rótulo acima dos valores, permitindo quebra de linha em números longos somente para essa habilidade, por data-ability=chain no tooltip. Custos20/recarga5s permanecem; itens atualizam os valores e a liderança própria determina a Maestria. As outras habilidades conservam o layout anterior.
 
 
 ## Tooltip do Frasco Venenoso — 03/12/2026
 
-Com 50 Poder efetivo, descrição/detalhe passam de 8 pulsos (4 s) para 12 pulsos (6 s), e a linha laranja mostra “Poça duradoura e veneno persistente.”. O número principal continua o dano cheio por pulso, inteiro para baixo; residual causa metade desse dano bruto e aplica a resistência por sua própria fórmula. Trocar equipamento atualiza o tooltip, mas não a versão de um frasco já lançado. Preservados ícone/nome/custo22/recarga6s e layout das outras habilidades.
+Com Maestria, descrição/detalhe passam de 8 pulsos (4 s) para 12 pulsos (6 s), e a linha laranja mostra “Poça duradoura e veneno persistente.”. O número principal continua o dano cheio por pulso, inteiro para baixo; residual causa metade desse dano bruto e aplica a resistência por sua própria fórmula. Trocar equipamento atualiza o tooltip, mas não a versão de um frasco já lançado. Preservados ícone/nome/custo22/recarga6s e layout das outras habilidades.
 
 
 ## Tooltip da Prisão de Gelo — 04/12/2026
 
-Com50Poder efetivo mostra “Gelo denso: golpes reduzem sua duração.” em laranja e descrição sem prometer quebra no próximo golpe; abaixo, oculta a linha e usa descrição normal. Nota explica término/reaplicação. Dano do estilhaçamento continua inteiro para baixo, custo20/recarga7s/nome/ícone preservados. Equipamento atualiza tooltip e próxima prisão, sem mudar a já lançada. O básico só reserva uma linha adicional de dano quando há estilhaçamento real; mesma separação para pulso do Alquimista.
+Com Maestria mostra “Gelo denso: golpes reduzem sua duração.” em laranja e descrição sem prometer quebra no próximo golpe; abaixo, oculta a linha e usa descrição normal. Nota explica término/reaplicação. Dano do estilhaçamento continua inteiro para baixo, custo20/recarga7s/nome/ícone preservados. Equipamento atualiza o dano da próxima prisão, mantendo a versão e o dano guardados na anterior. O básico só reserva uma linha adicional de dano quando há estilhaçamento real; mesma separação para pulso do Alquimista.
 
 
 ## Tooltip e corrente do Gancho — 04/12/2026
 
-Com 50 Poder efetivo, a linha laranja mostra “Atordoa por 1s após puxar.”. Nome/ícone/dano/custo15/recarga5s e desenho do projétil/mira continuam iguais. A corrente permanece presa ao alvo no arraste visível e desaparece ao terminar ou ao morrer; o stun mantém o inimigo sem ações. Equipamento atualiza o tooltip e a próxima versão, sem mudar a já lançada. A corrente visual acompanha o corpo atual do herói; a posição de destino do arraste continua a registrada no impacto.
+Com Maestria, a linha laranja mostra “Atordoa por 1s após puxar.”. Nome/ícone/dano/custo15/recarga5s e desenho do projétil/mira continuam iguais. A corrente permanece presa ao alvo no arraste visível e desaparece ao terminar ou ao morrer; o stun mantém o inimigo sem ações. Equipamento altera o dano do Gancho. A Maestria no lançamento determina o atordoamento. A corrente visual acompanha o corpo atual do herói; a posição de destino do arraste continua a registrada no impacto.
 
 ## Carregamento por combinação — 10/12/2026
 

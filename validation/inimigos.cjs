@@ -83,23 +83,20 @@ async function main() {
 
   // Generated enemies use the type profile while keeping the seeded count and layout.
   const seen=new Set();
-  const expectedProfiles={
-    skeleton:[40,27,5,0,25,50,0],slime:[70,21,2,25,0,75,0],rat:[30,23,1,0,0,25,0],
-    beetle:[50,24,6,0,25,0,25],armor:[70,30,7,25,25,0,50]
-  };
+  const profiles=require("./fixtures/enemy-profiles.cjs");
   for(let seed=0;seed<100;seed++) {
     run(`globalThis.actualFloor=generateFloor(${seed},${seed%12+1});`);
     assert(run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")>=8&&run("actualFloor.enemies.filter(enemy=>!enemy.isBoss).length")<=15);
     assert.equal(run("actualFloor.enemies.filter(enemy=>enemy.isBoss).length"),1);
     for(const enemy of run("actualFloor.enemies")) {
-      const expected=expectedProfiles[enemy.type]||[10,1,1,1,1,1,1];
       const growth=seed%12;assert.equal(enemy.level,growth+1);
-      const health=(expected[0]+Math.floor((growth+1)/2)*10)*(enemy.isBoss?2:1);
-      assert.equal(enemy.health,health);assert.equal(enemy.maxHealth,health);
-      assert.equal(enemy.health,enemy.stamina*10*(enemy.isBoss?2:1));assert.equal(enemy.energy,enemy.willpower*10);
-      assert.equal(enemy.strength,expected[1]+growth);assert.equal(enemy.armor,expected[2]+growth);
-      assert.equal(enemy.fireResistance,expected[3]);assert.equal(enemy.iceResistance,expected[4]);
-      assert.equal(enemy.poisonResistance,expected[5]);assert.equal(enemy.lightningResistance,expected[6]);
+      const profile=profiles[enemy.type];
+      for(const [key,rate] of Object.entries({strength:12,stamina:6,power:12,willpower:6,armor:2})){
+        assert.equal(enemy[key],Math.floor(profile[key]*(100+rate*growth)/100),enemy.type+" "+key);
+      }
+      assert.equal(enemy.health,enemy.stamina*10*(enemy.isBoss?2:1));
+      assert.equal(enemy.maxHealth,enemy.health);assert.equal(enemy.energy,enemy.willpower*10);
+      for(const key of ["fireResistance","iceResistance","poisonResistance","lightningResistance"])assert.equal(enemy[key],profile[key]);
       assert(run(`actualFloor.tiles[tileAt(${enemy.x},${enemy.y})]`));
     }
     const types=run("actualFloor.enemies.map(e=>e.type)");types.forEach(id=>{assert(run(`availableEnemyTypes.includes('${id}')`));seen.add(id);});
@@ -163,9 +160,9 @@ async function main() {
     floor.stairs={left:800,right:830,top:400,bottom:430};gameTime=0;previous=null;clearPlayerOrder();frame(0);frame(50);`);
   assert.equal(run("floor.enemies.length"),24);
   const result={result:"passed",sourceFrames,draws,seedComparisons:100,directions:8,types:5,
-    cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, seeded pool/count and all five approved combat profiles",
+    cases:"Directional sprites, mirrored left views, stride/stop, impact/recovery, single hit, dodge, walls, sword kills, seeded pool/count and active combat profiles",
     limitation:"Local Canvas/DOM tests; browser visual verification pending"};
-  const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/integracao-frentes-20261203/tests"],{cwd:root,encoding:"utf8"}).trim();
+  const evidence=process.env.CHAOS_VALIDATION_OUT||cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/integracao-frentes-20261203/tests"],{cwd:root,encoding:"utf8"}).trim();
   fs.mkdirSync(evidence,{recursive:true});fs.writeFileSync(path.join(evidence,"validacao-animacoes.json"),JSON.stringify(result,null,2)+"\n");
   console.log(JSON.stringify(result,null,2));
 }

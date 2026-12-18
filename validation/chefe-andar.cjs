@@ -41,8 +41,9 @@ async function main(){
   }
 
   run("globalThis.bossDrawRoom=drawRoom;globalThis.bossDrawPlayer=drawPlayer;globalThis.bossDrawTarget=drawTarget;drawRoom=()=>{};drawPlayer=()=>{};drawTarget=()=>{};drawMinimap=()=>{};drawHudPortrait=()=>{};drawInventoryFigure=()=>{}");
-  function fresh(level=1){
-    run(`startRun();floor.tiles.fill(1);floor.chests=[];floor.drops=[];
+  async function fresh(level=1){
+    await run("startRun()");
+    run(`floor.tiles.fill(1);floor.chests=[];floor.drops=[];
       floor.stairs={left:800,right:832,top:800,bottom:832};depth=${level};
       Object.assign(player,{x:160,y:160,health:10000,maxHealth:10000,energy:100,maxEnergy:100,
         stamina:0,willpower:0,level:${level},xp:0,strength:1000,finished:false});
@@ -52,7 +53,7 @@ async function main(){
     inventory.close();
   }
   for(const [roll,expected]of [[0,1],[.5,2],[.999,3]]){
-    fresh(15);run(`globalThis.bossRollCalls=0;Math.random=()=>{bossRollCalls++;return ${roll}};
+    await fresh(15);run(`globalThis.bossRollCalls=0;Math.random=()=>{bossRollCalls++;return ${roll}};
       swing={direction:0,started:0,checked:0,hit:false,x:160,y:160};checkSwordHit(150);`);
     assert.equal(run("floor.enemies[0].health"),0);assert.equal(run("floor.drops.length"),expected);
     assert.equal(run("runStats.defeated"),1);assert.equal(run("runStats.enemyPoints"),150);
@@ -69,13 +70,13 @@ async function main(){
     while(run("floor.drops.length")&&time<2000){run(`Object.assign(player,{x:floor.drops[0].x,y:floor.drops[0].y});frame(${time})`);time+=50;}
     assert.equal(run("floor.drops.length"),0);assert.equal(bag.filter(slot=>itemName(slot)!=="vazio").length,expected);
   }
-  fresh();run("Math.random=()=>.99;floor.enemies[0].isBoss=false;floor.enemies[0].health=0;dropEnemyItem(floor.enemies[0])");
+  await fresh();run("Math.random=()=>.99;floor.enemies[0].isBoss=false;floor.enemies[0].health=0;dropEnemyItem(floor.enemies[0])");
   assert.equal(run("floor.drops.length"),0,"Common monsters retain the 50% drop roll");
-  fresh();run("Math.random=()=>0;player.finished=true;floor.enemies[0].health=0;dropEnemyItem(floor.enemies[0])");
+  await fresh();run("Math.random=()=>0;player.finished=true;floor.enemies[0].health=0;dropEnemyItem(floor.enemies[0])");
   assert.equal(run("floor.drops.length"),0);
 
   for (const skill of ['fire','poison']) {
-    fresh(15);equipAbility(skill);
+    await fresh(15);equipAbility(skill);
     run(`Math.random=()=>.5;player.power=100;abilities.assign(0,'${skill}');abilities.activate(0);
       abilities.confirm({x:178,y:${skill==='poison'?160:150}});`);
     for (let time=0;time<=1500;time+=50) run(`frame(${time})`);
@@ -87,7 +88,7 @@ async function main(){
     assert.equal(run("player.xp"),reward);
     assert.equal(run("floor.drops.length"),2);
   }
-  fresh();
+  await fresh();
   assert(run(`(()=>{const normal={...enemyStatsAtLevel('skeleton',15)},boss={...normal};
     boss.maxHealth*=2;normal.health=normal.maxHealth/2;boss.health=boss.maxHealth/2;
     normal.energy=boss.energy=0;const normalBefore=normal.health,bossBefore=boss.health;
@@ -97,7 +98,8 @@ async function main(){
   // Optional means no kill gate and an actual route to descent with this boss alive.
   let optionalRoutes=0;
   for(const seed of [1,42,191,19061,90001]){
-    run(`startRun();floor=generateFloor(${seed},15);depth=15;floor.enemies=floor.enemies.filter(enemy=>enemy.isBoss);
+    await run("startRun()");
+    run(`floor=generateFloor(${seed},15);depth=15;floor.enemies=floor.enemies.filter(enemy=>enemy.isBoss);
       Object.assign(player,floor.spawn,{health:100000,maxHealth:100000,stamina:0,willpower:0});
       globalThis.aliveStairBoss=floor.enemies[0];globalThis.stairGoal={x:(floor.stairs.left+floor.stairs.right)/2,y:(floor.stairs.top+floor.stairs.bottom)/2};
       globalThis.optionalRoute=findPlayerPath(stairGoal,0);`);
@@ -110,7 +112,7 @@ async function main(){
     assert(run("aliveStairBoss.health>0"));optionalRoutes++;
   }
   // Live collision, selection beyond normal height and equal incoming damage.
-  fresh();run("floor.enemies[0].health=80;player.strength=10;floor.enemies[0].x=184;updateCamera()");
+  await fresh();run("floor.enemies[0].health=80;player.strength=10;floor.enemies[0].x=184;updateCamera()");
   assert(!run("canStand(172,160)"));assert(run("canStand(169,160)"));
   // A radius-9 body spans three cells: a central wall cannot hide between its corners.
   run("globalThis.wallCell=tileAt(168,168);floor.tiles[wallCell]=0");
@@ -137,7 +139,7 @@ async function main(){
     assert.deepEqual(boss.args,normal.args,"Only presentation scale changes, not atlas cropping");
     assert(Math.abs(Math.hypot(boss.matrix[0],boss.matrix[1])/Math.hypot(normal.matrix[0],normal.matrix[1])-1.5)<1e-9);scaleCases++;
   }
-  fresh();run("floor.enemies[0].health=80;damageNumbers.length=0;addDamageNumber(floor.enemies[0],5)");
+  await fresh();run("floor.enemies[0].health=80;damageNumbers.length=0;addDamageNumber(floor.enemies[0],5)");
   assert(run("damageNumbers[0].y<floor.enemies[0].y-enemyArtData.skeleton.height*1.5"));
 
   const evidence=cp.execFileSync("git",["rev-parse","--git-path","codex-evidence/chefe-andar-20261130"],{encoding:"utf8"}).trim();

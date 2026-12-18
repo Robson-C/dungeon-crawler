@@ -1,5 +1,7 @@
 # Balanceamento dos inimigos — 06/12/2026
 
+> Registro histórico de 06/12. A [revisão de 17/12](../../referencia/08-inimigos-e-chefes.md) atualizou as bases do Rato e do Slime Límpido em todos os andares. Os dados e ensaios abaixo preservam os valores da época.
+
 P-BALANCEAMENTO-INIMIGOS-20261206. Usuário confirmou implemente sua sugestão após a análise de 96 trajetórias numéricas. Implementação somente na Principal. Nove verificações pós-mudança e integridade seletiva concluídas; resultados efetivos em curva.json, validacao.json, integridade.json, simulacao.json e logs. Não integrado à Frente2 ou publicado.
 
 ## Regras aplicadas

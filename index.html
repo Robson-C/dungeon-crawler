@@ -286,6 +286,7 @@
   <script src="end-locales.js" defer></script>
   <script src="end-screen.js" defer></script>
   <script src="level-up.js" defer></script>
+  <script src="specialization-hud.js" defer></script>
   <script src="game.js" defer></script>
   <script src="creation-i18n.js" defer></script>
   <link rel="stylesheet" href="assets/creation-localized/font.css">
@@ -715,6 +716,15 @@
         <div class="resource-bars" aria-label="Recursos do personagem">
           <div id="health" class="resource-bar health-bar" role="progressbar" aria-label="Vida" aria-valuemin="0"><div class="resource-track"><span id="health-fill" aria-hidden="true"></span><span id="health-debt" class="resource-debt" aria-hidden="true"></span><span id="health-overlife" aria-hidden="true"></span></div></div>
           <div id="energy" class="resource-bar energy-bar" role="progressbar" aria-label="Energia" aria-valuemin="0"><div class="resource-track"><span id="energy-fill" aria-hidden="true"></span><span id="energy-debt" class="resource-debt" aria-hidden="true"></span></div></div>
+        </div>
+        <div id="specialization-badge" role="img" tabindex="0" aria-describedby="specialization-tooltip">
+          <div class="momentum-marks" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <div id="specialization-tooltip" role="tooltip" class="game-ability-tooltip" hidden>
+          <b id="specialization-stat" class="ability-tooltip-type"></b>
+          <strong id="specialization-name" class="ability-tooltip-name"></strong>
+          <p id="specialization-effect" class="ability-tooltip-description"></p>
+          <strong id="specialization-bonus" hidden></strong>
         </div>
       </div>
       <div id="minimap" aria-label="Mapa do andar">

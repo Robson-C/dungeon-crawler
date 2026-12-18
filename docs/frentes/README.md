@@ -1,3 +1,7 @@
+## Frente 2 · 18/12/2026
+
+[Status](20261218-historico/frente2/STATUS_FRENTE.md) e [revisão](20261218-historico/frente2/REVISAO_OPERACIONAL.md) preservam os acréscimos da Frente 2 desde o corte de 14/12. Para a coordenação atual, consulte [COORDENACAO.md](../../COORDENACAO.md).
+
 > **Conferência11/12/2026:** Frentes2/3 destePC continuam nos cortes de04/12 já integrados, sem nova funcionalidade. Prévias e variantes históricas exclusivas foram preservadas para viajar noGit; não são código ativo. [Auditoria/mapa/limites](../publicacoes/20261211/README.md). Sem sincronização reversa.
 
 > **Publicação06/12/2026:** snapshots históricos atuais daFrente2: [status](20261206-publicacao/frente2-status.md) e [revisão](20261206-publicacao/frente2-revisao-operacional.md). Código consolidado na master; frentes ausentes em outroPC não devem ser recriadas automaticamente.

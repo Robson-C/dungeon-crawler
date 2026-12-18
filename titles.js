@@ -67,13 +67,15 @@ function titleBandForScore(score) {
 
 // Pure calculation: preview and a newly created hero can share this without
 // mutating race/class definitions or reapplying bonuses during equipment swaps.
-function statsWithTitle(stats, titleId, resourcesPerPoint = 10) {
+function statsWithTitle(stats, titleId) {
   const result = { ...stats }, modifiers = activeTitle(titleId)?.effects.stats ?? {};
   for (const [key, value] of Object.entries(modifiers)) {
     if (key !== "maxHealth" && key !== "maxEnergy") result[key] += value;
   }
-  const healthChange = (modifiers.maxHealth ?? 0) + (modifiers.stamina ?? 0) * resourcesPerPoint;
-  const energyChange = (modifiers.maxEnergy ?? 0) + (modifiers.willpower ?? 0) * resourcesPerPoint;
+  const healthChange = (modifiers.maxHealth ?? 0) +
+    heroHealthFromStamina(result.stamina) - heroHealthFromStamina(stats.stamina);
+  const energyChange = (modifiers.maxEnergy ?? 0) +
+    heroEnergyFromWillpower(result.willpower) - heroEnergyFromWillpower(stats.willpower);
   result.maxHealth += healthChange; result.health += healthChange;
   result.maxEnergy += energyChange; result.energy += energyChange;
   return result;

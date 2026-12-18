@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "character": "human-adventurer",
+  "directions": [
+    "SE",
+    "SO"
+  ],
+  "preservedStraightAttacks": true,
+  "preservedRunning": true,
+  "oldContactDefectDetected": true,
+  "wideArcDegrees": 195,
+  "visibleCellChanges": [
+    {
+      "scale": 1,
+      "changed": [
+        "3:8",
+        "3:6",
+        "3:5",
+        "3:7"
+      ]
+    },
+    {
+      "scale": 2,
+      "changed": [
+        "3:8",
+        "3:5",
+        "3:6",
+        "3:7"
+      ]
+    }
+  ],
+  "focusedLiveViewer": true,
+  "archivedComparisonControls": true,
+  "fullOtherOriginsSuite": false,
+  "nativeBrowser": false
+}

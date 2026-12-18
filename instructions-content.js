@@ -49,8 +49,8 @@ function createInstructionContent(rules) {
       {id:"aim",title:"Alvo indica onde aplicar",lead:"Algumas habilidades agem imediatamente. Outras abrem uma mira e aguardam o clique esquerdo.",
         blocks:[rows("Sem escolher um ponto",[["Próprio","Aplica em você, como Cura ou Aura de Fogo."],["Ao redor","Atinge a área em volta do herói, como Ataque Circular."]]),rows("Com mira",[["Direção","Aponte e clique para orientar o golpe ou projétil."],["Inimigo","Clique em um inimigo válido."],["Local","Clique no ponto do chão onde quer o efeito."]])],
         note:"Botão direito ou Esc cancela a mira. Abrir a mira não pausa os inimigos."},
-      {id:"evolution",title:"Poder também pode evoluir",lead:"Ao atingir o requisito de Poder, habilidades com evolução ativa ganham a melhoria descrita em laranja.",
-        blocks:[block("Veja o efeito correto","O Catálogo explica a habilidade e sua evolução. Durante a partida, o tooltip mostra o efeito disponível com os seus atributos atuais."),block("Pulsos e distâncias","Um pulso dura 0,5 s. As distâncias usam a mesma unidade do mapa: alcance de 5 unidades significa cinco células do andar.")],
+      {id:"evolution",title:"Maestria de Poder",lead:"Se Poder for o maior atributo sem contar itens, suas habilidades ganham a melhoria em laranja. Empates desativam a Maestria.",
+        blocks:[block("Potência","Com itens, cada ponto de Poder vale 1 de potência até 10 e 2 depois. Isca e Controle ganham bônus em 40 e 70 de Poder."),block("Pulsos e distâncias","Um pulso dura 0,5 s. As distâncias usam a mesma unidade do mapa: alcance de 5 unidades significa cinco células do andar.")],
         note:"Para experimentar as opções, existe Testar todas as habilidades na criação. Isso não concede equipamentos nem remove custos ou recargas."}
     ]},
     {id:"loot",label:"Saque e sorteios",pages:[

@@ -16,7 +16,7 @@ Menu → Jogar → criação → entrar → explorar/combater/coletar → escada
 
 Implementados na Principal: dez raças e dez classes, quatro atributos, títulos, combate, quinze habilidades, equipamento e mochila, reforja, loot e venda, baús, 24 tipos de inimigos ativos, chefe por andar, IA/patrulha, mapa/minimapa, XP/níveis, pontuação e perfil de títulos, HUD, catálogo de consulta e simulação em segundo plano.
 
-Os 24 tipos das seis famílias estão ativos na Principal após integração da Frente 2, com pool dos andares 1–50 e 19 perfis provisórios. A Frente 3 forneceu seis novas aparências humanas, agora integradas; Robô/Anomalia/Boneco e Estudioso/Monge/Acumulador continuam com fallback. O Golpe Duplo ganha terceiro corte, o Ataque Circular amplia raio/dano e o Sopro de Fogo amplia alcance/dano e a Corrente Elétrica fortalece sua sequência decrescente e o Frasco amplia duração/aplica residual e o Gelo se torna denso e o Gancho atordoa após puxar aos 50 Poder; as demais evoluções e a nova tabela numérica das habilidades permanecem planejadas.
+Os 24 tipos das seis famílias estão ativos na Principal após integração da Frente 2, com [perfis próprios e distribuição do 1º ao 50º andar](08-inimigos-e-chefes.md). As 100 combinações de raça e classe têm aparência ativa. As 15 habilidades oferecem aprimoramentos com [Maestria](05-habilidades.md#maestria-de-poder), ativa quando Poder lidera sem itens ou efeitos temporários. A revisão dos demais custos e recargas permanece planejada.
 
 ## Vida útil dos dados
 

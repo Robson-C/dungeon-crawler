@@ -1,7 +1,8 @@
 'use strict';
 const fs=require('fs'),path=require('path'),Module=require('module'),assert=require('assert/strict');
 const canvas=require(require.resolve('@napi-rs/canvas',{paths:[path.dirname(process.execPath)]}));
-const root=path.resolve(__dirname,'..'),out=path.join(root,'docs/catalogo/idiomas-20261211');
+const root=path.resolve(__dirname,'..'),out=process.env.CHAOS_VALIDATION_OUT||path.join(root,'docs/catalogo/idiomas-20261211');
+if(require.main===module)fs.mkdirSync(out,{recursive:true});
 async function setup(){
   canvas.GlobalFonts.registerFromPath(path.join(root,'assets/fonts/lora-variable.ttf'),'Lora');
   canvas.GlobalFonts.registerFromPath(path.join(root,'assets/fonts/catalog-noto-serif-sc.ttf'),'Catalog Noto Serif SC');
@@ -71,6 +72,14 @@ async function main(){
   }
   run('Math.random=catalogOriginalRandom');
   const missing=run('gameCatalogView.translation.missing()');
+  assert.equal(missing.length,0,JSON.stringify(missing));
+  const mastery={'pt-BR':'Maestria',en:'Mastery',es:'Maestría',ru:'Мастерство','zh-CN':'精通',de:'Meisterschaft',fr:'Maîtrise'};
+  const skills=entries.filter(x=>x.kind==='skill');
+  assert.equal(skills.length,105);
+  for(const {nodes,locale,id} of skills){
+    assert.equal(nodes['catalog-skill-evolution'].split('\n')[0],mastery[locale]);
+    if(['mind','decoy'].includes(id))assert.match(nodes['catalog-skill-description'],/40.*70/);
+  }
   fs.writeFileSync(path.join(out,'controls.json'),JSON.stringify(controls,null,2));
   fs.writeFileSync(path.join(out,'missing.json'),JSON.stringify(missing,null,2));
   fs.writeFileSync(path.join(out,'entries.json'),JSON.stringify(entries,null,2));fs.writeFileSync(path.join(out,'rendered-strings.json'),JSON.stringify([...texts],null,2));

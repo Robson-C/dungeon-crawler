@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "character": "human-adventurer",
+  "directions": [
+    "NE",
+    "NO"
+  ],
+  "preservedStraightAttacks": true,
+  "preservedLowerAttacks": true,
+  "preservedRunning": true,
+  "approvedPreviewSources": true,
+  "wideArcDegrees": 165,
+  "visibleCellChanges": [
+    {
+      "scale": 1,
+      "changed": [
+        "4:6",
+        "4:7",
+        "4:5",
+        "4:8"
+      ]
+    },
+    {
+      "scale": 2,
+      "changed": [
+        "4:6",
+        "4:7",
+        "4:5",
+        "4:8"
+      ]
+    }
+  ],
+  "focusedLiveViewer": true,
+  "archivedComparisonControls": true,
+  "weapons": 25,
+  "weaponDrawings": 250,
+  "fullOtherOriginsSuite": false,
+  "nativeBrowser": false
+}

@@ -30,7 +30,7 @@ async function main(){
       }
     }
     for(const skill of run("abilityCatalog"))for(const power of [10,50]){
-      run(`Object.assign(player,{power:${power},race:'human',characterClass:'adventurer'});abilities.assign(0,${j(skill.id)});abilities.refresh()`);
+      run(`Object.assign(player,{power:${power},specialization:${power===50?"'mastery'":"null"},race:'human',characterClass:'adventurer'});abilities.assign(0,${j(skill.id)});abilities.refresh()`);
       set("pt-BR");slot.dispatch("pointerenter");assert(!tip.hidden);
       const source=run(`describeAbilityTooltip(abilityCatalog.find(s=>s.id===${j(skill.id)}),player,{items:inventoryView.getEquippedItems(),time:gameTime,key:'1'})`);
       for(const locale of locales){

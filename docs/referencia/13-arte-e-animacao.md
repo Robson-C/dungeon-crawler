@@ -1,3 +1,7 @@
+## Humano Aventureiro
+
+**15/12/2026 · Principal local.** Oito direções do ataque básico aprovadas na Frente 2 e integradas. [Diagonais inferiores 02](../arte/revisao-sprites/ataque-diagonal-inferior-02/README.md) em 3:0 e 3:5–8, [superiores 01](../arte/revisao-sprites/ataque-diagonal-superior-01/README.md) em 4:5–8, com espelhamento. Mantidos os quatro golpes retos e as corridas. Atlas original, redução a 50%, punhos e manifestos conferidos. [Integração e verificações](../integracoes/cura-humano-20261215/README.md). As revisões abaixo são históricas.
+
 ## Revisão de personagens — Frente 2 local, 12/12/2026
 
 13/12/2026 · [Ataque norte 02 do Humano/Aventureiro](../arte/revisao-sprites/REGISTRO.md). Em todas as direções o ataque básico avança à frente do peito. Aplicação visual desta etapa restrita a 2:5–8. Na vista de costas conferir o braço e a arma passando atrás da silhueta. O registro de mão em 6 e 7 é projetado. Validar com `node validation/ataque-norte.cjs` contra a revisão 01. O golpe sul e a corrida norte continuam cobertos pelos testes próprios.
