@@ -1,0 +1,16 @@
+{
+  "source": "exec-f5e33b74-e060-4b23-ad68-8db1b7ab051c.png",
+  "sha256": "f7a5739ffb4ccc2c4335053886788e4cad30327d056701b4ace337c0426a4daf",
+  "refs": [
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-03/fontes/pecas.png",
+      "sha256": "1124573c7fca3cfa556d56a62de6d93112345cd14a741c715a6673bfff1a5124"
+    },
+    {
+      "file": "assets/characters/human-guardian/sources/lateral-first.png",
+      "sha256": "f072628d7d5979a5334ab4c559eadfb35c25860a3d5edb1cd4673ffcbce7b00c"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Edit the supplied knight rig sprite sheet FIRST image. Same 3:1 wide transparent sheet. Need separate RIGID HIP PLATES for animating this same running knight, plus cape frames. Each piece unattached. EXACT same finish and material as first image.\n1) Far left reproduce that EXACT SAME head and torso component of first reference. Keep the SAME face size, adult eye and ear, small nose, stern face, stubble, short hair with highlights and deep side part, 3/4 rightward side profile, identical red collar and shoulders, armored chest, NO ARM, same belt with square clasp. CHANGE ONLY the area BELOW his belt. REMOVE all the protruding rigid silver plates that hang from belt. Keep only SHORT rounded hip padding with a little chainmail hanging under the belt. No attached legs, no arms. Entire component about 90% of sheet height.\n2) Next to torso, place the REMOVED stack of three overlapping flared Tasset plates as a single wearable component. Exactly three layered waist-width articulated plates with silver rivets and warm silver. Seen from the side, hanging straight down. This component will be attached over the dark blue thigh. No cloth or belt.\n3) Beside it a small separate two-tier front metal flap like the small silver plates below the buckle on the first image. Neat right-facing angles.\n4) To the right, the other two thirds of the canvas, draw three SEPARATE versions of precisely the same crimson cape from the first reference, flowing toward left. Each like a flowing triangular cloth in wind. Small top collar connection is on the RIGHT, wide flowing wavy folds near trailing edge on the LEFT. Vary the folds as if in three successive phases of the wind. Preserve the exact same shade, light and finish of dark scarlet red. Every component must be separate with clear transparent margin. No duplicates of any other pieces, no scenery, text, lines, shadows or other items."
+}

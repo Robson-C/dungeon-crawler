@@ -1,0 +1,334 @@
+{
+  "method": "camadas",
+  "poses": {
+    "5:0": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          228,
+          235
+        ],
+        "knee": [
+          197,
+          179
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 279,
+        "thigh": [
+          169,
+          161
+        ]
+      },
+      "far": {
+        "boot": [
+          76,
+          224
+        ],
+        "knee": [
+          130,
+          199
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 282,
+        "thigh": [
+          145,
+          170
+        ]
+      },
+      "hip": [
+        157,
+        166
+      ]
+    },
+    "5:1": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          196,
+          253
+        ],
+        "knee": [
+          193,
+          192
+        ],
+        "loaded": true,
+        "contact": 109,
+        "link": 282,
+        "thigh": [
+          168,
+          171
+        ]
+      },
+      "far": {
+        "boot": [
+          109,
+          200
+        ],
+        "knee": [
+          158,
+          209
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 290,
+        "thigh": [
+          156,
+          179
+        ]
+      },
+      "hip": [
+        162,
+        175
+      ]
+    },
+    "5:2": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          145,
+          253
+        ],
+        "knee": [
+          171,
+          203
+        ],
+        "loaded": true,
+        "contact": 109,
+        "link": 287,
+        "thigh": [
+          161,
+          172
+        ]
+      },
+      "far": {
+        "boot": [
+          170,
+          221
+        ],
+        "knee": [
+          200,
+          171
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 279,
+        "thigh": [
+          171,
+          160
+        ]
+      },
+      "hip": [
+        166,
+        166
+      ]
+    },
+    "5:3": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          99,
+          244
+        ],
+        "knee": [
+          139,
+          200
+        ],
+        "loaded": false,
+        "contact": 21,
+        "link": 281,
+        "thigh": [
+          148,
+          169
+        ]
+      },
+      "far": {
+        "boot": [
+          208,
+          213
+        ],
+        "knee": [
+          204,
+          154
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 278,
+        "thigh": [
+          172,
+          150
+        ]
+      },
+      "hip": [
+        160,
+        160
+      ]
+    },
+    "5:4": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          76,
+          224
+        ],
+        "knee": [
+          130,
+          199
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 282,
+        "thigh": [
+          145,
+          170
+        ]
+      },
+      "far": {
+        "boot": [
+          228,
+          235
+        ],
+        "knee": [
+          197,
+          179
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 279,
+        "thigh": [
+          169,
+          161
+        ]
+      },
+      "hip": [
+        157,
+        166
+      ]
+    },
+    "5:5": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          109,
+          200
+        ],
+        "knee": [
+          158,
+          209
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 290,
+        "thigh": [
+          156,
+          179
+        ]
+      },
+      "far": {
+        "boot": [
+          196,
+          253
+        ],
+        "knee": [
+          193,
+          192
+        ],
+        "loaded": true,
+        "contact": 109,
+        "link": 282,
+        "thigh": [
+          168,
+          171
+        ]
+      },
+      "hip": [
+        162,
+        175
+      ]
+    },
+    "5:6": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          170,
+          221
+        ],
+        "knee": [
+          200,
+          171
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 279,
+        "thigh": [
+          171,
+          160
+        ]
+      },
+      "far": {
+        "boot": [
+          145,
+          253
+        ],
+        "knee": [
+          171,
+          203
+        ],
+        "loaded": true,
+        "contact": 109,
+        "link": 287,
+        "thigh": [
+          161,
+          172
+        ]
+      },
+      "hip": [
+        166,
+        166
+      ]
+    },
+    "5:7": {
+      "source": "interseção de coxa e caneleira, centro da bota e faixa de contato na imagem",
+      "near": {
+        "boot": [
+          208,
+          213
+        ],
+        "knee": [
+          204,
+          154
+        ],
+        "loaded": false,
+        "contact": 0,
+        "link": 278,
+        "thigh": [
+          172,
+          150
+        ]
+      },
+      "far": {
+        "boot": [
+          99,
+          244
+        ],
+        "knee": [
+          139,
+          200
+        ],
+        "loaded": false,
+        "contact": 21,
+        "link": 281,
+        "thigh": [
+          148,
+          169
+        ]
+      },
+      "hip": [
+        160,
+        160
+      ]
+    }
+  },
+  "sha256": "3ae9302dfe9d17bff75acd0dff5ab8a0bd2f56ecaa93dfbb4a72de6d5f8e0e2a"
+}

@@ -1,3 +1,9 @@
+## P-INTEGRACAO-GUIA-HUMANO · Integrado e validado na Principal
+
+Robson solicitou integrar a Frente 2 e publicar em origin/master. Base ac0c8ea, manifesto P-SYNC-CASA-20261219. [Registro das prévias](docs/arte/revisao-sprites/REGISTRO.md). A skill chaos-crawl-revisao-sprites reúne anatomia, identidade das pernas, continuidade, figura completa, silhueta, materiais, luz, biomecânica e guias 01 e 02. Aventureiro 07 e Guardião 04 em avaliação. Oito poses laterais do guia aprovadas e 41 em avaliação. A 01 do Guardião reprovada fica em arquivo histórico, sem atualização dos manifestos ativos. Nenhum arquivo de jogo alterado. Origem preservada sem sincronização reversa.
+
+Passaram 16 capturas históricas, testes de biomecânica, silhueta, proporção e luz, comparação 04/07, 128 pares e 48 ciclos do visor. O guia lateral e o mestre também passaram em cópia extraída do índice, com o rig.js preservado byte a byte. O revisor sinalizou 21 transições do Guardião ativo, sem marcos compatíveis para biomecânica, e 13 do Aventureiro ativo. Canvas e DOM simulado, sem navegador nativo. Revisar as prévias antes de pintar ou ativar. Para reverter a integração, restaurar apenas documentação e skill desta entrega a partir da base. Publicação verificável pelo histórico remoto.
+
 # Dungeon Crawler — 25/11/2026
 
 Etapa 1 aprovada pelo usuário e implementada localmente em JavaScript e Canvas 2D. Abra `index.html` com `style.css` e `game.js` na mesma pasta. O personagem fixo percorre uma sala, contorna um pilar e chega à escada. O botão Reiniciar restaura a posição inicial.
@@ -4573,3 +4579,59 @@ A master remota recebeu be192c7 antes da conclusão do ensaio local do visor. Os
 As execuções contínuas na Principal saíram com código 1 após o marcador de 90, sem diagnóstico conclusivo. A retomada usou o teste visor-sprites em memória, dividido em dez processos sequenciais de dez origens, 45 s por processo. Mantidas as verificações por origem e ajustadas as contagens a cada lote. Passaram 100 combinações, oito direções, 832 transições de corrida, 800 de repouso e troca rápida. Pico observado de 2.874 MiB. O resultado não certifica uma sessão contínua com todos os personagens nem a aparência das prévias. Sem partida manual. O reinício do Windows consta como atualização planejada.
 
 Evidências e recibos no Git privado em codex-evidence/P-F2-VISOR-PREVIAS-20261218. Para reversão, comparar os documentos com o arquivo docs.zip do backup e com b309c41. Retirar apenas as mudanças desta integração se necessário, preservando trabalho posterior e a origem da Frente 2.
+
+## P-SYNC-CASA-20261219 · Em andamento
+
+O usuário confirmou a atualização da Principal e da Frente 2 a partir do GitHub, a adaptação do protocolo de coordenação, a validação das cópias e o teste de avisos. A Principal estava em 061b568. A Frente 2 estava em 1439160 com 530 alterações já recebidas em 13/12. Destino ac0c8ea. Preservar históricos e branches, sem publicar ou alterar regras de jogo.
+
+## P-SYNC-CASA-20261219 · Sincronização de casa concluída
+
+A Principal e a Frente 2 estão em ac0c8ea, nas branches locais próprias. As duas cópias completas compartilham 10537 arquivos de jogo, materiais, documentação, validação e skills. Em 356 textos a única diferença é a quebra de linha, registrada por cópia no manifesto. Os registros individuais de cada frente ficam separados. [Coordenação de casa](COORDENACAO.md) · [Versão recebida](docs/publicacoes/20261218/README.md). Sem alteração das regras do jogo ou envio ao GitHub. Reserva encerrada.
+
+A Principal enviou um teste autorizado à Frente 2, que confirmou a base e o protocolo inclusive para pedidos diretos. A Principal recebeu o retorno pela consulta de conclusão da tarefa. Um aviso espontâneo iniciado pela Frente 2 continua sem teste. Quando faltar autorização ou canal de envio, registrar o aviso pendente e informar o usuário.
+
+A Principal executou a atualização nas duas pastas com autorização do usuário. Avanço direto a partir de 061b568 na Principal e de 1439160 na Frente 2. Os 530 arquivos previamente entregues coincidiram com o recibo de 13/12 e foram preservados no Git privado da Principal, em codex-evidence/P-SYNC-CASA-20261219/frente2-antes. Para reconstituir o estado anterior, comparar com os respectivos commits e essa cópia, preservando trabalho posterior. Foram adaptados AGENTS.md e COORDENACAO.md, mantidos os históricos de cada frente e verificados os dois identificadores de conversa. O manifesto privado passa a ser a referência dos próximos comparativos locais.
+
+Nesta cópia, passaram nove ensaios na versão atual. Cobertura de especializações, Maestria, indicador, raças, pouso de itens, Cura, carregamento, curva de 24 perfis nos níveis 1–501 e golpe diagonal superior com preservação dos inferiores. O ensaio antigo da diagonal inferior rejeitou o quadro 4:6 da revisão posterior. Passou separadamente com os seis arquivos de referência preservados em ataque-diagonal-superior-01/base. A conferência atual validou 500 desenhos com 25 armas e as transições do Humano Aventureiro. Execução Node, DOM e Canvas simulados, com carregamento reduzido na curva e resultados no Git privado. Sem avaliação visual nativa ou aceite novo das prévias.
+
+## P-BIOMECANICA-01 · Principal em andamento
+
+Autorizada a evolução da skill para biomecânica, trajetórias e ordem temporal na base ac0c8ea. Reservados scripts e referências novos de biomecânica, seção própria no fim do SKILL.md, testes e evidências de biomecanica-01. Casos de leitura do Aventureiro e do Guardião lateral 01 reprovado. A Frente 2 mantém sua reserva de continuidade e lateral 02. Sem mudança no jogo, sprites, outras frentes, integração ou publicação.
+
+## P-BIOMECANICA-01 · Concluída na Principal
+
+[Comparador e resultados](docs/arte/revisao-sprites/biomecanica-01/README.md). Base ac0c8ea. A skill passou a revisar ordem temporal, apoio e trajetória lateral e a exibir alertas de arco nas oito vistas. Guardião lateral 01 apenas como caso reprovado. A Frente 2 mantém o trabalho próprio da lateral 02 e de continuidade. Conciliar as seções da skill e os trechos vizinhos de revisar.cjs em integração posterior. Reserva encerrada. Sem alterações no jogo, integração ou publicação.
+
+Passaram as 16 capturas antigas, teste temporal e dois ensaios de geração com destino privado, 53 poses e 80 estados cada. Conferência em DOM simulado e Canvas, sem partida ou browser nativo. Limites e medidas no relatório. Para desfazer, revisar só os acréscimos da skill, arquivos biomecanica-01 e registros desta tarefa. Preservar a coordenação e entregas de outras frentes. Cópia inicial e resultados privados em .git/codex-evidence/P-BIOMECANICA-01.
+
+## P-F2-BIOMECANICA-20261220 · Entregue à Frente 2 e diagnóstico local concluído
+
+A Frente 2 recebeu a skill combinada e o aviso na conversa Chaos Crawl 2. Testados o controle Guardião lateral 01 e, na Principal, o Humano/Aventureiro. Aterrissagem e apoio laterais do Aventureiro precisam de revisão antes de servirem de modelo. Sem mudança em sprites ou código do jogo, sem commit ou publicação.
+
+Robson confirmou a transferência da biomecânica à Frente 2, a preservação da continuidade e do Guardião, os testes e o aviso à outra conversa. Depois, analisar o Humano/Aventureiro. Base ac0c8ea em ambas. Escopo de escrita na Frente 2 limitado à skill de sprites e aos dois arquivos do comparador biomecanica-01. Sem alterações de jogo, arte, publicação ou integração reversa.
+
+A partir da base comum ac0c8ea, conciliei SKILL.md e scripts/revisar.cjs em três vias com conferência de preservação das linhas da Frente 2. Mantidos os outros 16 arquivos locais da skill, inclusive continuidade, identidade e materiais. Adicionados references/biomecanica.md, references/marcos-laterais.json, scripts/biomecanica.cjs e .html, scripts/painel-biomecanica.cjs, scripts/teste-biomecanica.cjs e os dois arquivos de docs/arte/revisao-sprites/biomecanica-01. A Frente 2 recebeu orientação de marcar a próxima prévia do Guardião pelo próprio hash. A lateral 01 reprovada permanece controle histórico.
+
+Na Frente 2 passaram regressao.cjs (16 capturas), teste-biomecanica.cjs (2 casos, ambos os espelhos e 3 velocidades), revisar e conferir no Guardião (25 transições para revisão). Na Principal passaram revisar e conferir no Aventureiro. Ensaios em Canvas e DOM simulado, com destino privado, 53 poses e 80 estados nas oito direções por personagem. Sem navegador nativo ou partida. A execução dos testes não aprova a arte.
+
+Aventureiro com e sem espada inicial, seguindo a ordem de jogo. Dos 13 avisos, oito são os mesmos quatro pares laterais nos dois sentidos. Em 5:0→1 e 5:4→5 a bota perde alcance sem transição legível para o peso. Em 5:1→2 e 5:5→6 a sola marcada avança cerca de 2,01 e 1,56 unidades no mapa durante o apoio, enquanto a perna livre atravessa rapidamente. Emenda 5:7→0 na ordem correta. Sul 1:4→3→2→1, alternância visível. Conferir melhor a distinção entre as extensões nas diagonais 3:1 e 3:3, 4:1 e 4:3. Cinco avisos de semelhança entre apoios não comprovam inversão. Sem alerta de arco ou troca de camada nos golpes. Rever visualmente a volta 4:7→8 (165 graus) e 2:7→8 (118 graus) antes de concluir sobre suavidade. Oclusão parcial da espada dorsal. Nenhuma correção de arte ou mudança de aprovação nesta etapa.
+
+Evidências privadas e originais para reversão em .git/codex-evidence/P-F2-BIOMECANICA-20261220 da Principal. Antes de desfazer uma parte da entrega, comparar mesclados e origem-f2 e retirar só as adições desta tarefa, protegendo edições posteriores. Pranchas em ensaio/human-adventurer. Próxima proposta para o usuário é uma prévia isolada das oito fases laterais.
+
+## P-AVENTUREIRO-LATERAL-05 · Prévia entregue para avaliação
+
+[Comparar corrida lateral do Humano/Aventureiro](docs/arte/revisao-sprites/aventureiro-lateral-05/comparar.html) · [Fontes, testes, limites e reprodução](docs/arte/revisao-sprites/aventureiro-lateral-05/README.md). Oito fases em ambos os sentidos, punho revisto e espada inicial. Quatro alertas por sentido na 04 e nenhum na candidata. Impulso na ponta em 3 e 7 permanece inconclusivo na medição de deriva. Passaram 16 casos históricos, o teste de biomecânica e 128 pares e 48 ciclos do comparador em Canvas e DOM simulado. Sem partida nativa. Dez hashes do jogo preservados. Originais na subpasta base. Reversão limitada a esta pasta de prévia e às entradas de acompanhamento. Aguardar Robson antes de qualquer aplicação.
+
+Robson autorizou nova corrida lateral de Humano/Aventureiro em oito poses para prévia isolada na Principal ac0c8ea. Reproduzidos recuos e deslizamento na lateral 04. A skill já tem regressões para o caso. Escopo em docs/arte/revisao-sprites/aventureiro-lateral-05. Arte ativa, regras, tempos, espadas, outras vistas e Frente 2 preservados. Sem promoção ou publicação.
+
+## P-AVENTUREIRO-LATERAL-06 · Prévia isolada aguardando avaliação de Robson
+
+[Comparador](docs/arte/revisao-sprites/aventureiro-lateral-06/comparar.html) e [fontes, testes e limites](docs/arte/revisao-sprites/aventureiro-lateral-06/README.md). Robson autorizou a atualização da skill e a prévia em oito desenhos inteiros após reprovar a montagem 05. Principal ac0c8ea. Mantidos jogo, versão 04 ativa, 05 como controle de regressão e trabalho da Frente 2. Sem aplicação, integração, commit ou publicação.
+
+A skill chaos-crawl-revisao-sprites ganhou references/figura-completa.md e scripts/silhueta.cjs, vinculados pelo SKILL.md e por scripts/revisar.cjs. A análise dos contornos dos atlas independe das coordenadas da figura. Detectada a 05 em duas resoluções, sem falso positivo da 04. Executados os testes históricos, biomecânica, silhueta e o revisor da 04 com saída privada em .git/codex-evidence/P-AVENTUREIRO-LATERAL-06. A 06 foi gerada e testada na pasta própria com duas resoluções e a espada inicial. Foram conferidos 128 pares e 48 ciclos em Canvas e DOM simulado. Pranchas inspecionadas nos dois sentidos. Os impulsos nas pontas em 3 e 7 ficam inconclusivos para a medição da deriva. Navegador integrado indisponível, sem teste nativo. Reversão restrita à nova pasta, aos dois arquivos novos da skill, aos acréscimos de silhueta no revisor e SKILL.md e às entradas desta tarefa. Preservar biomecânica anterior e fontes históricas.
+
+## P-AVENTUREIRO-LATERAL-07 · Prévia local pronta para avaliação
+
+Robson autorizou prévia isolada da corrida Humano/Aventureiro em cima da 04, mudando só 5:0 e 5:4, e atualização da skill de revisão para espessura, luz e materiais. Base ac0c8ea. Preservar outros seis quadros pixel por pixel, tempos, jogo, registros históricos e Frente 2. Sem aplicação ou publicação.
+
+[Comparador e relatório](docs/arte/revisao-sprites/aventureiro-lateral-07/README.md) com duas poses inteiras e seis preservadas nas duas escalas e nos dois sentidos, inclusive com arma. Skill local atualizada em SKILL.md, references/proporcao-luz.md e scripts/proporcao-luz.cjs. Conferidos 128 pares, 48 ciclos, biomecânica, silhueta, proporção, luz, 16 capturas históricas e dez hashes ativos. Canvas e DOM simulado, sem sessão nativa. Persistem os avisos antigos em 5:2 e 5:6 e a incerteza nas pontas. Mudanças em joelhos, espessura, manga e sombra detalhadas no relatório. Preservadas a 04 ativa e as bases históricas. Aguardar Robson. Sem aplicação, sincronização, commit ou envio. Para reverter, manter a 04 e retirar somente os acréscimos desta revisão na skill.

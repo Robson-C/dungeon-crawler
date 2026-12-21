@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Humano · Estudo da corrida lateral</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091418;color:#e5efed;font:15px/1.45 system-ui}main{max-width:1030px;padding:22px;margin:auto}h1{font:700 32px Georgia;color:#ffe6b8;margin:2px 0 14px}small{color:#efbf78;letter-spacing:2px;font-weight:bold}.row,.pair,header{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}.pair{display:grid;grid-template-columns:1fr 1fr}figure{border:1px solid #355158;border-radius:10px;overflow:hidden;margin:0;background:#10212a}figure+figure{border-color:#599985}figcaption{background:#1c333b;color:#e2ece9;padding:7px 12px;font-weight:bold}figure+figure figcaption{color:#88e2c9}canvas{display:block;width:100%;min-width:0}button,select{color:#eaf4ef;font:inherit;cursor:pointer;background:#172d36;border:1px solid #405c62;border-radius:6px;padding:7px 11px}button:hover,select:hover{border-color:#ffd990}button[aria-pressed=true]{background:#483720;color:#ffe7b9;border-color:#ffd990}#play{background:#ffd990;color:#1a1b18;font-weight:bold;min-width:104px}nav{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:14px 0}nav button{padding:2px;min-width:0}label{white-space:nowrap}input{accent-color:#ffd990}.row{margin:12px 0}p{color:#b7ced1;margin:4px 0;font-size:14px}output{color:#ffe0a7;font-weight:600}#phase{padding:9px 0;min-height:40px}a{color:#93dfcf} @media(max-width:600px){main{padding:9px}figcaption{font-size:12px}.pair{gap:5px}nav{grid-template-columns:repeat(4,1fr)}}
+</style>
+<main><header><small>CHAOS CRAWL · ESTUDO 01</small><a href="quadros.png">Ver prancha</a></header>
+<h1>Humano · Corrida lateral</h1>
+<div class="pair"><figure><figcaption id="prev"></figcaption><canvas id="left" width="640" height="576"></canvas></figure><figure><figcaption id="curr"></figcaption><canvas id="right" width="640" height="576"></canvas></figure></div>
+<div class="row"><button id="play">Reproduzir</button><button id="back" aria-label="Anterior">◀</button><button id="next" aria-label="Próximo">▶</button>
+<select id="rate" aria-label="Velocidade"><option value="1">1×</option><option value=".5">½×</option><option selected value=".25">¼×</option></select>
+<select id="pair" aria-label="Comparar com"><option value="1">Quadro anterior</option><option value="4">Meio ciclo</option></select>
+<select id="only" aria-label="Pernas"><option value="both">Corpo inteiro</option><option value="near">Só perna próxima</option><option value="far">Só perna distante</option></select></div>
+<div class="row"><label><input id="mirror" type="checkbox"> Esquerda</label><label><input id="color" type="checkbox"> Distinguir lados</label><label><input id="blade" type="checkbox"> Espada guia</label><label><input id="fixed" type="checkbox"> Piso fixo</label><label><input id="guides" type="checkbox"> Contatos</label></div>
+<output id="phase"></output><nav id="strip"></nav>
+<p id="legend" hidden><b style="color:#62dfbf">● Próxima</b>　<b style="color:#ffc379">● Distante</b>　Cores só para acompanhar o movimento.</p>
+<p>Setas avançam ou recuam uma pose. Espaço reproduz ou pausa. Clique em uma miniatura para congelar o quadro. No piso fixo, o corpo avança e as marcas do chão ficam paradas.</p></main>
+<script src="rig.js"></script><script>
+"use strict";
+const el=id=>document.getElementById(id);
+let frame=2,playing=false,last=null,elapsed=0,handle;
+const buttons=cycle.map(p=>{
+ const b=document.createElement('button'),c=document.createElement('canvas');c.width=320;c.height=288;b.append(c,'5:'+p.i);el('strip').append(b);b.onclick=()=>seek(p.i);return {b,c}
+});
+const phase=['Alcance em voo','Recepção do peso','Passagem do pé no ar','Impulso pela ponta'];
+function paint(canvas,i,mini=false){
+ const g=canvas.getContext('2d'),opt={only:el('only').value};
+ for(const k of ['mirror','color','blade','guides'])opt[k]=el(k).checked;
+ const fixed=!mini&&el('fixed').checked,sign=opt.mirror?-1:1;
+ const factor=canvas.width/(fixed?720:320);
+ g.save();g.clearRect(0,0,canvas.width,canvas.height);g.translate(canvas.width/2,canvas.height*.91);g.scale(factor,factor);
+ const shift=sign*(i-3.5)*step;
+ g.fillStyle='#536e74';g.fillRect(-370,0,740,1.4);
+ for(let j=-6;j<=6;j++)g.fillRect(sign*(58+(j*4-2.5)*step)-(fixed?0:shift)-1,0,2,11);
+ g.translate(-160+(fixed?shift:0),-264);draw(g,cycle[i],opt);g.restore();
+}
+function refresh(){
+ const prev=(frame+8-Number(el('pair').value))%8;
+ el('prev').textContent=(el('pair').value==='4'?'Meio ciclo':'Anterior')+' · 5:'+prev;
+ el('curr').textContent='Atual · 5:'+frame;
+ for(const [c,i] of [['left',prev],['right',frame]])paint(el(c),i);
+ for(const [i,{b,c}] of buttons.entries()){b.setAttribute('aria-pressed',String(i===frame));paint(c,i,true)}
+ el('legend').hidden=!el('color').checked;
+ const p=cycle[frame];
+ el('phase').textContent=phase[frame%4]+'　·　Próxima — '+p.near.contact+'　·　Distante — '+p.far.contact;
+}
+function tick(t){
+ if(!playing)return;
+ if(last!==null)elapsed+=(t-last)*Number(el('rate').value);last=t;
+ if(elapsed>=dt){frame=(frame+Math.floor(elapsed/dt))%8;elapsed%=dt;refresh()}
+ handle=requestAnimationFrame(tick);
+}
+function play(on){cancelAnimationFrame(handle);last=null;elapsed=0;playing=on;el('play').textContent=on?'Pausar':'Reproduzir';if(on)handle=requestAnimationFrame(tick)}
+function seek(i){play(false);frame=(i+8)%8;refresh()}
+el('back').onclick=()=>seek(frame-1);el('next').onclick=()=>seek(frame+1);el('play').onclick=()=>play(!playing);
+for(const k of ['only','pair','color','blade','mirror','fixed','guides'])el(k).onchange=refresh;
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(frame+(e.key==='ArrowRight'?1:-1))}
+ if(e.code==='Space'&&e.target.tagName!=='INPUT'){e.preventDefault();play(!playing)}
+});document.addEventListener('visibilitychange',()=>{last=null});refresh();
+</script></html>

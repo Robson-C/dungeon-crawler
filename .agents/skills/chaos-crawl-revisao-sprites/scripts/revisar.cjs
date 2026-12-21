@@ -227,8 +227,28 @@ async function mainReview(){
     console.log("Materiais a conferir",Object.keys(data.materials).filter(k=>data.materials[k].review));
     console.log("Inspeção lateral manual",data.anatomy);
   }
+  if(id==="human-guardian"){
+    const file="assets/characters/human-guardian/lateral-placements.json";
+    const [marks]=JSON.parse(read(file));
+    const {anatomy,alternancia}=require("./lateral.cjs");
+    hashes[file]=createHash("sha256").update(fs.readFileSync(path.join(root,file))).digest("hex");
+    data.anatomy={...anatomy(marks),opposite:alternancia(marks.feet)};
+  }
+  const profile=cache.get(lateral);
+  if(profile.width===1280&&profile.height===144){
+    const ctx=surface(profile.width,profile.height).getContext("2d");
+    ctx.drawImage(profile,0,0);
+    data.silhueta=require("./silhueta.cjs").inspect(ctx.getImageData(0,0,profile.width,profile.height));
+    console.log("Silhueta final · rever a figura completa",data.silhueta.flags);
+  }
   appendWarnings(data);
+  const bio=require("./biomecanica.cjs").attach(data);
+  console.log("Biomecânica lateral",bio.status,bio.reason||"· inspeção visual obrigatória");
   const viewer=fs.readFileSync(path.join(__dirname,"visor.html"),"utf8")
+    .replace("</header>",(data.silhueta?.flags.length?"<p>Rever silhueta · "+data.silhueta.flags.join(" · ")+"</p>":"")+"</header>")
+    .replace("</header>",bio.views
+      ? '</header><p><a style="color:#ffd587" href="biomecanica.html">Examinar a corrida lateral com articulações e rastros →</a></p>'
+      : '</header><p>Biomecânica lateral inconclusiva. Conferir marcos nesta versão da arte.</p>')
     .replace("__DATA__",()=>JSON.stringify(data)).replace("__FULL__",()=>film("full")).replace("__BARE__",()=>film("bare"));
   const files={"revisao.html":viewer,"medidas.json":JSON.stringify(data,null,2)+"\n",
     "espada.png":sheet(true),"marcadores.png":sheet(false)};
@@ -236,5 +256,9 @@ async function mainReview(){
   fs.mkdirSync(out);
   for(const [name,content] of Object.entries(files))fs.writeFileSync(path.join(out,name),content,{flag:"wx"});
   console.log(id,data.alerts.length,"transições sinalizadas. Revisão visual necessária.",out);
+  if(bio.views){
+    const panel=require("./painel-biomecanica.cjs");
+    fs.writeFileSync(path.join(out,"biomecanica.html"),panel.page([await panel.archive(out)]),{flag:"wx"});
+  }
 }
 mainReview().catch(err=>{console.error(err);process.exitCode=1;});

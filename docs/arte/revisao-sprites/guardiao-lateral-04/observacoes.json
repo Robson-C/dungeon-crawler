@@ -1,0 +1,238 @@
+{
+  "sha256": "a5e09ce9e0726b9f597f54d1c2787010fff9f7b0e9396c7e92f96bebf1c1730e",
+  "method": "leitura-cega",
+  "poses": {
+    "5:0": {
+      "hip": [
+        152,
+        156
+      ],
+      "near": {
+        "knee": [
+          213,
+          174
+        ],
+        "boot": [
+          252,
+          216
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          120,
+          193
+        ],
+        "boot": [
+          76,
+          233
+        ],
+        "loaded": false
+      },
+      "source": "Coxa clara sobre a escura. Pernas abertas, ambas as botas suspensas."
+    },
+    "5:1": {
+      "hip": [
+        158,
+        174
+      ],
+      "near": {
+        "knee": [
+          208,
+          192
+        ],
+        "boot": [
+          202,
+          252
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          158,
+          210
+        ],
+        "boot": [
+          109,
+          209
+        ],
+        "loaded": false
+      },
+      "source": "Joelho sobre a bota clara, o calcanhar escuro atrás da dobra da perna."
+    },
+    "5:2": {
+      "hip": [
+        151,
+        164
+      ],
+      "near": {
+        "knee": [
+          155,
+          200
+        ],
+        "boot": [
+          152,
+          253
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          213,
+          178
+        ],
+        "boot": [
+          187,
+          225
+        ],
+        "loaded": false
+      },
+      "source": "A perna clara está quase vertical e a escura avança no ar, espaço entre as botas."
+    },
+    "5:3": {
+      "hip": [
+        152,
+        154
+      ],
+      "near": {
+        "knee": [
+          128,
+          201
+        ],
+        "boot": [
+          93,
+          248
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          229,
+          155
+        ],
+        "boot": [
+          224,
+          215
+        ],
+        "loaded": false
+      },
+      "source": "Apoio claro na ponta. A bota escura levantada segue o joelho adiante."
+    },
+    "5:4": {
+      "hip": [
+        147,
+        153
+      ],
+      "near": {
+        "knee": [
+          124,
+          188
+        ],
+        "boot": [
+          76,
+          230
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          219,
+          173
+        ],
+        "boot": [
+          255,
+          208
+        ],
+        "loaded": false
+      },
+      "source": "Atrás a clara sob as três placas. Escura estendida à frente, sem apoio."
+    },
+    "5:5": {
+      "hip": [
+        153,
+        166
+      ],
+      "near": {
+        "knee": [
+          157,
+          206
+        ],
+        "boot": [
+          106,
+          205
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          207,
+          193
+        ],
+        "boot": [
+          200,
+          253
+        ],
+        "loaded": true
+      },
+      "source": "A canela clara dobra atrás do joelho, a bota escura pousa sob o joelho distante."
+    },
+    "5:6": {
+      "hip": [
+        152,
+        163
+      ],
+      "near": {
+        "knee": [
+          212,
+          174
+        ],
+        "boot": [
+          188,
+          221
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          148,
+          200
+        ],
+        "boot": [
+          150,
+          253
+        ],
+        "loaded": true
+      },
+      "source": "Coxa clara levantada adiante, bota clara suspensa, canela escura apoia."
+    },
+    "5:7": {
+      "hip": [
+        152,
+        155
+      ],
+      "near": {
+        "knee": [
+          227,
+          153
+        ],
+        "boot": [
+          225,
+          207
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          126,
+          201
+        ],
+        "boot": [
+          91,
+          248
+        ],
+        "loaded": true
+      },
+      "source": "Joelho claro conduz, bota clara livre. Ponta escura empurra atrás."
+    }
+  }
+}

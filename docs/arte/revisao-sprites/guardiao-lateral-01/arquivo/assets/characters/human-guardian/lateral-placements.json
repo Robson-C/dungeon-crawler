@@ -1,0 +1,272 @@
+[
+  {
+    "job": "guardian",
+    "frames": 8,
+    "cell": [
+      320,
+      288
+    ],
+    "records": [
+      {
+        "frame": 0,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 53,
+          "top": 29,
+          "width": 349,
+          "height": 363
+        },
+        "scale": 0.6473829201101928,
+        "left": 52,
+        "top": 29,
+        "width": 226,
+        "height": 235,
+        "baseline": 264
+      },
+      {
+        "frame": 1,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 521,
+          "top": 34,
+          "width": 237,
+          "height": 358
+        },
+        "scale": 0.6452513966480447,
+        "left": 53,
+        "top": 33,
+        "width": 153,
+        "height": 231,
+        "baseline": 264
+      },
+      {
+        "frame": 2,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 997,
+          "top": 34,
+          "width": 245,
+          "height": 359
+        },
+        "scale": 0.6518105849582173,
+        "left": 57,
+        "top": 30,
+        "width": 160,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 3,
+        "file": "sources/lateral-01/fase3.png",
+        "bounds": {
+          "left": 137,
+          "top": 89,
+          "width": 841,
+          "height": 1008
+        },
+        "scale": 0.2361111111111111,
+        "left": 49,
+        "top": 26,
+        "width": 199,
+        "height": 238,
+        "baseline": 264
+      },
+      {
+        "frame": 4,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 47,
+          "top": 453,
+          "width": 355,
+          "height": 360
+        },
+        "scale": 0.6527777777777778,
+        "left": 47,
+        "top": 29,
+        "width": 232,
+        "height": 235,
+        "baseline": 264
+      },
+      {
+        "frame": 5,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 538,
+          "top": 455,
+          "width": 215,
+          "height": 358
+        },
+        "scale": 0.6452513966480447,
+        "left": 64,
+        "top": 33,
+        "width": 139,
+        "height": 231,
+        "baseline": 264
+      },
+      {
+        "frame": 6,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 995,
+          "top": 455,
+          "width": 254,
+          "height": 358
+        },
+        "scale": 0.6536312849162011,
+        "left": 56,
+        "top": 30,
+        "width": 166,
+        "height": 234,
+        "baseline": 264
+      },
+      {
+        "frame": 7,
+        "file": "sources/lateral-01/corrida.png",
+        "bounds": {
+          "left": 1451,
+          "top": 455,
+          "width": 308,
+          "height": 358
+        },
+        "scale": 0.664804469273743,
+        "left": 46,
+        "top": 26,
+        "width": 205,
+        "height": 238,
+        "baseline": 264
+      }
+    ],
+    "feet": [
+      {
+        "near": [
+          255,
+          247
+        ],
+        "far": [
+          68,
+          247
+        ]
+      },
+      {
+        "near": [
+          178,
+          250
+        ],
+        "far": [
+          100,
+          183
+        ]
+      },
+      {
+        "near": [
+          150,
+          250
+        ],
+        "far": [
+          187,
+          216
+        ]
+      },
+      {
+        "near": [
+          109,
+          249
+        ],
+        "far": [
+          224,
+          210
+        ]
+      },
+      {
+        "near": [
+          66,
+          249
+        ],
+        "far": [
+          257,
+          247
+        ]
+      },
+      {
+        "near": [
+          98,
+          201
+        ],
+        "far": [
+          179,
+          250
+        ]
+      },
+      {
+        "near": [
+          192,
+          219
+        ],
+        "far": [
+          149,
+          250
+        ]
+      },
+      {
+        "near": [
+          230,
+          211
+        ],
+        "far": [
+          95,
+          248
+        ]
+      }
+    ],
+    "freeArm": [
+      [
+        119,
+        157,
+        157,
+        162
+      ],
+      [
+        119,
+        156,
+        158,
+        166
+      ],
+      [
+        109,
+        162,
+        154,
+        161
+      ],
+      [
+        96,
+        156,
+        156,
+        157
+      ],
+      [
+        106,
+        163,
+        155,
+        162
+      ],
+      [
+        116,
+        159,
+        158,
+        167
+      ],
+      [
+        112,
+        159,
+        155,
+        163
+      ],
+      [
+        120,
+        155,
+        154,
+        162
+      ]
+    ]
+  }
+]

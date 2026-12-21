@@ -1,0 +1,12 @@
+{
+  "source": "exec-825f8f9d-aa2f-4928-abe2-f287a5bbf798.png",
+  "sha256": "640eb20efdcb8787de83762e6a1deee3ef73f9f30cc797181ba07b4a62b5fe49",
+  "refs": [
+    {
+      "file": "assets/characters/human-guardian/sources/lateral-01/fase3-original.png",
+      "sha256": "fff090e2db52dea53ec12e4f2457f23e2400d2ab6ed9e37675c6d5c01931def3"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Edit this exact single full body game sprite on alpha transparency. It is frame 3 of an eight-frame animation, an adjacent frame will be identical so preserve its outline, size, expression, head and hairstyle exactly. Do not change rendering style, body size, proportions, feet or pose at all except two specific edits. FIRST: darken the metal armor on the lifted far leg (the leg reaching towards SCREEN RIGHT, the one with its bent knee sticking out to the right, toe floating up) several shades so it reads as dark cool gunmetal under cast shadow from thigh through kneecap, shin, shoe, all the way to metal toes. Keep detailed reflections and plate shapes. The foot on ground extending back towards SCREEN LEFT retains bright silver metal armor unchanged. SECOND: let the rear arm, the small one trailing behind torso on the left in front of red cape, swing VERY SLIGHTLY further backwards, shift the closed trailing fist to left by only 4 percent of canvas width, wrist straight, no elbow change to the front arm. Preserve bright silver foreground arm and shoulder, bright silver supporting leg, exact look of brown face and hair, boots, waist, billowing red cloth and silhouette. No weapons. No other changes. Do not crop. No background, no shadow underneath. Match the whole body dimensions of the provided frame, including the empty margins."
+}

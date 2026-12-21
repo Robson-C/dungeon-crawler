@@ -1,0 +1,20 @@
+{
+  "source": "exec-fc0abc08-835f-417b-a8e4-51b9cc2839ca.png",
+  "sha256": "124d46943c142ed6a7a18e6259e7f6ddfe3b7ef3e7a36c9784cb95007f60bdfe",
+  "refs": [
+    {
+      "file": "assets/characters/human-guardian/sources/lateral-opposite.png",
+      "sha256": "0e2e40b03addbd6e0fc9a8d4be2312c90aa16fac9f5a30a0851424df907350b1"
+    },
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/meio.png",
+      "sha256": "a06680ead8cee3d2932521af03505deb710d479a2889783d4a185f47988da268"
+    },
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/peso.png",
+      "sha256": "d9657742f76a3437b0ff6da1b07bcf3c05cfbfd28f73c50cd4b1a76e2792e7f1"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Please produce a precise corrected knight running sprite sheet. The FIRST sheet is the MASTER CHARACTER, retouch ONLY the legs of the knight on the FIRST sheet. Leave everything from belt upward EXACTLY how it is in the FIRST sheet. Preserve small head size. Do NOT enlarge his head, no big hair or rosy cheeks. Keep the stern expression and adult restrained eye size, face proportions, clean cheek, ear, chin, warm tan natural face and identical armor with same upper bodies, belt, diamond quilted dark blue thigh fabric, tassets, knee guards and gloves. All four figures running to screen right, upper bodies, fists and arms like FIRST sheet, identical scale, exact 2 by 2 layout, transparent background, generous margins around each. No props. The second and third images are for leg pose ONLY, ignore their heads and arms. This is an exact change to lower body pose only. All four drawings are in MID-STRIDE PASSAGE (one foot directly UNDER waist, other bent in air off ground) NEVER full extended strides. \nBoth upper sprites' legs: use legs of the BOTTOM LEFT second reference, the WEIGHT BEARING foot is a little behind hips. Near foot on ground below rear of belt, forward raised knee and far folded back shin with half-hidden airborne dangling boot just behind standing calf. \nBoth lower sprites' legs: use legs of the BOTTOM LEFT third reference, lifted thigh ON VIEWER SIDE, with the three side waist tabs tipped up on the forward leg. Near raised armored boot passing directly IN FRONT of the weight bearing shin, its toes pointing down above floor. Far leg supports all weight directly beneath rear of belt. Near shin and raised boot fully visible. Preserve leg proportions of FIRST. Boots must never merge. Aim for lifted foot still angled mostly downward, a full boot length above ground. No new objects, no grid, no text, no weapons, no floor. Match the small original knight head of FIRST sheet precisely."
+}

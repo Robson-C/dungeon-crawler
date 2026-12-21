@@ -1,0 +1,16 @@
+{
+  "source": "exec-b657c01d-b0f8-4934-a707-603fcc3c259d.png",
+  "sha256": "7affbad2ce4e5525820b0274b467b9a0bd5ef41e80ccb7d29c00627667a4f390",
+  "refs": [
+    {
+      "file": "assets/characters/human-guardian/sources/lateral-01/referencia.png",
+      "sha256": "c018387d3556369130d6488a27208e23e449757926d8f84b979ed1e7f854d3ce"
+    },
+    {
+      "file": "assets/characters/human-guardian/sources/guardian-0.png",
+      "sha256": "952bfa2f7e9ea816b16dd8df3899798484718a0fecfa35d79cef47429573d929"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Create one wide transparent 2D sprite sheet, exactly 4 columns x 2 rows, EIGHT separate full body sprites. The first image is a STRICT POSE TEMPLATE. Treat it as an onion-skin drawing of an existing 8-frame side-run animation. Re-dress every pose in exactly the bright steel plate armor of the second image and use the second image's short swept brown hair, face, red cloth cape and heroic proportions. Repaint the same right-facing human Guardian knight eight times. Copy the leg silhouettes, depth ordering and joint positions of the FIRST image frame-for-frame, not the second image's stance. Perfectly consistent side profile running toward screen RIGHT. Anatomically correct all eight. Background transparent throughout. Cell centers x=12.5%,37.5%,62.5%,87.5%, y=25%,75%. Each figure including boots, hair and flowing red cape fits WITH clear empty margin, no overlap, equal scale, matching straight horizon and identical lighting. Detailed hand-painted warm fantasy action RPG art of image 2, same medium silver metal plates, silver gauntlets, brown belt, tasset skirt, dark padding, metallic kneepads and plate boots, no helmet. No weapons, no props, no text, no ground shadow. TWO EMPTY CLOSED FISTS. Near/foreground bent arm keeps its closed gauntlet in front of the abdomen, about belt height with a small natural rise and fall; distant arm gently pumping back under cape. \nMost important: both strides of a real run. The leg closest to the viewer has bright silver armor. The distant leg is in deeper shadow, cool dark iron. Top row the NEAR leg is the lead supporting leg, progresses from a long forward stride to under him to pushing back. Bottom row reverse the TWO legs, FAR leg leads and supports. Top row left to right: 1 NEAR bright leg reaches far forward, far dark leg extended back. 2 near bent on ground, dark rear boot kicked back shin horizontal. 3 near vertical supporting under body, far dark knee lifted with bent shin. 4 near pushing back toe on ground, dark knee forward, dark boot lifted reaching ahead. Bottom row: 5 NEAR shiny leg extended BACK, dark leg reaches far forward. 6 near leg trailing kicked back shin horizontal, dark leg bent planted. 7 near knee raised high, far dark leg straight supports below. 8 near leg forward knee high boot reaching out still off ground, dark leg pushing back. Exactly match the positions from the first reference and the armor from the second. Clean readable silhouettes."
+}

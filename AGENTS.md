@@ -1,3 +1,7 @@
+## Em casa · 19/12/2026
+
+Para as cópias em `C:/Users/Robson/Documents/ChatGPT/Hack Slash` e `C:/Users/Robson/.codex/worktrees/65a2/Hack Slash`, seguir a [coordenação de casa](COORDENACAO.md) acima das instruções históricas de outras máquinas. Aqui há duas conversas autorizadas com checkout completo. A Principal coordena e distribui tarefas autorizadas. A Frente 2 informa reserva, bloqueio relevante e conclusão à Principal, inclusive em pedidos diretos. Validar as identidades locais a cada aviso. Consultar os dois status, a [documentação](DOCUMENTACAO.md), a [skill do projeto](.agents/skills/chaos-crawl-desenvolvimento/SKILL.md) e o planejamento da Principal. Registrar trabalho na própria cópia.
+
 ## Coordenação vigente no PC do serviço · 14/12/2026
 
 Há duas frentes ativas. A Principal mantém o projeto completo e coordena a Frente 2. A Frente 3 foi encerrada. Seguir [COORDENACAO.md](COORDENACAO.md), que prevalece sobre as fotografias históricas abaixo, inclusive nas referências a três status, mensagens, integração e GitHub. Confirmar a pasta e a branch atuais. Não recriar worktrees ausentes.

@@ -1,5 +1,29 @@
 # Revisão de sprites dos heróis
 
+## Principal · integração sobre ac0c8ea
+
+[Guia humano 02](humano-esqueleto-02/comparar.html) com 49 poses. Oito laterais aprovadas e 41 em avaliação. [Aventureiro 07](aventureiro-lateral-07/comparar.html) em avaliação sobre a 04. As tentativas 05 e 06 ficam como evidência. Nenhuma dessas prévias está no jogo.
+
+## Humano · guia lateral 01
+
+[Prévia e conferência](humano-esqueleto-01/README.md). Aprovada a lateral. Sem pintura.
+
+## Humano/Guardião · lateral 04 · Frente 2 · aguarda avaliação
+
+[Comparador](guardiao-lateral-04/comparar.html) · [Quatro etapas, evidências e limites](guardiao-lateral-04/README.md). Oito figuras inteiras. Sem aplicação. A 03 foi reprovada em anatomia e fica como controle.
+
+## Humano/Guardião · lateral 03 · Frente 2 · reprovada
+
+[Comparar](guardiao-lateral-03/comparar.html) · [Leitura das pernas e limites](guardiao-lateral-03/README.md). A proposta por peças permite rastrear cada perna e confrontar suas imagens com as marcações. Nenhuma mudança no jogo. Mantida para regressão.
+
+## Humano/Guardião · lateral 02 · Frente 2 · reprovada em 5:1 → 5:2
+
+[Comparador com a arte original](guardiao-lateral-02/comparar.html) · [Painel de biomecânica](guardiao-lateral-02/biomecanica.html) · [Revisão e testes](guardiao-lateral-02/README.md). Oito quadros históricos, sem alteração do jogo. A skill confere também rosto, partes da armadura, malha e luz em regiões equivalentes. Preservar os controles da 01 e a folha 02 ao integrar a skill.
+
+## Humano/Guardião · lateral 01 · Frente 2
+
+[Comparação dos oito quadros](guardiao-lateral-01/human-guardian/comparar.html) · [Resultado da revisão](guardiao-lateral-01/README.md). Aplicada apenas na origem e reprovada por variação de rosto e armadura. As linhas antigas da triagem são históricas. A galeria de nove classes de 18/12 contém estudos de golpe que o usuário reprovou. Não ativar em lote. Revisar uma classe e um movimento por vez com o Aventureiro aprovado como referência.
+
 > 15/12/2026 · Oito golpes básicos do Humano Aventureiro aprovados e [integrados na Principal](../../integracoes/cura-humano-20261215/README.md). Sem publicação. Os relatos anteriores da Frente 2 abaixo são históricos.
 
 ## Superiores01 · aplicadas15/12/2026 · Humano/Aventureiro
@@ -412,3 +436,8 @@ Triagem inicial da espada, preservada para comparação. Os aceites posteriores 
 | Vampiro | Curandeiro | `vampire-healer` | Triagem 01 | NE, SE | Cruza | Contato · mín. 60,7% |
 | Vampiro | Monge | `vampire-monk` | Triagem 01 | L, NE, SE | Sem cruzamento | Contato · mín. 64,3% |
 | Vampiro | Estudioso | `vampire-scholar` | Triagem 01 | L, NE, SE | Sem cruzamento | Contato · mín. 60,2% |
+
+## F2-HUMANO-ESQUELETO-02 · prévia concluída na Frente 2
+
+Robson aprovou a lateral 01 e autorizou fazer o conjunto junto se o tempo fosse semelhante. Base ac0c8ea. Visor, mestre, gerador, poses e prancha em docs/arte/revisao-sprites/humano-esqueleto-02. Depende do rig 01 intacto. Skill chaos-crawl-revisao-sprites atualizada em SKILL.md, references/esqueleto-humano.md e scripts/teste-mestre.cjs. Regeneração e inspeção da prancha, teste-esqueleto.cjs e teste-mestre.cjs passaram. 49 poses, 98 enquadramentos, lateral idêntica nos dois sentidos e 48 entradas e retornos no DOM simulado. Sem teste nativo. Pendentes avaliação das 41 novas poses e eventual autorização de pintura. Prévia isolada, reversível sem tocar no jogo. Sem integração, publicação ou edição da Principal.
+[Visor e critérios](humano-esqueleto-02/README.md)

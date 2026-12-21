@@ -29,6 +29,37 @@ async function inspect(label,id){
   return {m,has};
 }
 async function main(){
+  await require("./teste-figura-final.cjs")();
+  require("./teste-identidade.cjs")();
+  // Mesma região da coxa anterior. Na lateral 01 uma placa apareceu sobre a malha.
+  const {patch,compare,travel,profile}=require("./continuidade.cjs");
+  const capture=async file=>{
+    const canvas=r.createCanvas(2560,288),ctx=canvas.getContext("2d");
+    ctx.drawImage(await r.loadImage(path.join(root,file)),0,0);
+    return ctx.getImageData(0,0,2560,288);
+  };
+  const originalGuard=await capture("guardiao-lateral-01/base/guardian.webp");
+  const rejectedGuard=await capture("guardiao-lateral-02/base/guardian.webp");
+  const profileBox=[100,20,220,73];
+  assert(profile(rejectedGuard,3,profileBox)-profile(originalGuard,3,profileBox)>=4);
+  assert.equal(profile(originalGuard,3,[100,20,154,73]),null);
+  assert.equal(profile(originalGuard,3,null),null);
+  // A dobra escura não é comparável ao topo iluminado do losango.
+  const fold=[174,188,2];
+  const previewGuard=await capture("guardiao-lateral-02/previa.webp");
+  assert.equal(compare(patch(originalGuard,0,fold),patch(previewGuard,0,fold)).status,"sem alerta");
+  assert.equal(compare(patch(originalGuard,0,[180,184,2]),patch(previewGuard,0,fold)).status,"rever");
+  const cloth=patch(originalGuard,0,[180,184,2]);
+  assert.equal(compare(cloth,patch(originalGuard,0,[185,184,2])).status,"sem alerta");
+  assert.equal(compare(cloth,patch(rejectedGuard,0,[195,184,2])).status,"rever");
+  assert.equal(compare(cloth,patch(rejectedGuard,0,[3,3,2])).status,"inconclusivo");
+  const [prior]=JSON.parse(fs.readFileSync(path.join(root,"guardiao-lateral-02/base/lateral-placements.json"),"utf8"));
+  assert(travel(prior.feet)[6].near>95 && travel(prior.feet)[2].far>92);
+  const {alternancia}=require("./lateral.cjs");
+  const feet=JSON.parse(fs.readFileSync(path.resolve(root,"../../../assets/characters/lateral-run-eight/registration.json"),"utf8")).jobs.adventurer.feet;
+  assert(alternancia(feet).every(p=>p.status==="alterna"));
+  assert(alternancia([...feet.slice(0,4),...feet.slice(0,4)]).every(p=>p.status==="rever apoio"));
+  assert.equal(alternancia(feet.slice(0,7))[3].status,"inconclusivo");
   const {arc,review}=require("./arco.cjs");
   const oldArc=review(JSON.parse(fs.readFileSync(path.join(root,"diagonal-superior-01/human-adventurer/medidas.json"),"utf8")));
   assert(oldArc.S.flags.includes("contato fora da direção"));

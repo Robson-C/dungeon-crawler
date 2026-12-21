@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chaos Crawl · Movimento humano</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081519;color:#deeceb;font:15px/1.4 system-ui}main{max-width:1050px;margin:auto;padding:18px}header,nav,.bar,.row,.caption{display:flex;align-items:center;gap:7px;flex-wrap:wrap}header,.caption{justify-content:space-between}small{color:#eabe75;letter-spacing:2px;font-weight:bold}h1{font: bold 34px Georgia;margin:3px 0;color:#ffe3af}button,select,a{background:#152b34;color:#eef5f6;border:1px solid #3c5862;padding:9px 13px;border-radius:7px;font:inherit;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#ffd38a}button[aria-pressed=true],#play{color:#1a211d;background:#ffdc99;border-color:#ffdc99;font-weight:bold}nav{margin:10px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{background:radial-gradient(#203740,#0f2028);border:1px solid #34505a;border-radius:9px;overflow:hidden}article+article{border-color:#448579;color:#78e8d2}.caption{padding:10px 14px;background:#1c333c;font-weight:bold}canvas{display:block;width:100%}section{margin:12px 0}.bar label{margin-left:5px}input{accent-color:#f8ce83}#frames{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:6px}#frames button{min-width:0;padding:2px 0 6px;font-size:13px}#frames canvas{max-width:135px;margin:auto}#frames [aria-pressed=true]{color:#ffe4a9;background:#382f22;outline:1px solid #ffc976}.info{display:flex;align-items:center;gap:20px;border-top:1px solid #2b4348;padding-top:10px;color:#b4cbce}.info canvas{width:162px;background:#10252d;border-radius:9px}.teal{color:#62dfbf}.amber{color:#ffc379}p{margin:5px 0}#status{margin-left:auto;color:#ffda97}#dirs button{font-size:19px;line-height:20px}#dirs{margin-right:auto}kbd{color:white}@media(max-width:700px){main{padding:8px}button,select,a{padding:7px}#frames{grid-template-columns:repeat(auto-fit,minmax(72px,1fr))}.info{flex-wrap:wrap}.caption{font-size:12px}h1{font-size:26px}}
+</style>
+<main>
+<header><div><small>CHAOS CRAWL · ESTUDO 02</small><h1>Humano · <span id="heading">Lateral direita</span></h1></div><a href="quadros.png" target="_blank">Ver 49 poses ↗</a></header>
+<nav><div class="row" id="dirs"></div><button id="idle">Parado</button><button id="run">Correr</button><button id="attack">Atacar</button></nav>
+<div class="pair">
+<article><div class="caption">Anterior <span id="prevLabel"></span></div><canvas id="prev" width="840" height="656"></canvas></article>
+<article><div class="caption">Atual <span id="nowLabel"></span></div><canvas id="now" width="840" height="656"></canvas></article>
+</div>
+<section class="bar"><button id="play">Pausar</button><button id="back" title="Quadro anterior">◀</button><button id="next" title="Próximo quadro">▶</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
+<label><input type="checkbox" id="blade" checked>Espada</label><label><input type="checkbox" id="color" checked>Cores</label><label><input type="checkbox" id="guides" checked>Apoios</label><label><input type="checkbox" id="xray">Raio X</label>
+<select id="only" aria-label="Isolar perna"><option value="both">Corpo inteiro</option><option value="near">Perna do lado armado</option><option value="far">Perna oposta</option></select>
+<strong id="status"></strong></section>
+<section id="frames"></section>
+<div class="info"><canvas id="plan" width="360" height="320"></canvas><div><b>Vista de cima · <span id="phase"></span></b>
+<p id="detail"></p><p><span class="teal">Verde · lado armado</span> &nbsp; <span class="amber">Laranja · lado oposto</span> &nbsp; Pontos dourados · apoio</p>
+<p>Pause no passo desejado e clique em <b>Atacar</b> para conferir a entrada. Reproduzir conclui o golpe e retoma a pose de origem.</p>
+<p><kbd>Espaço</kbd> pausa · <kbd>← →</kbd> quadro a quadro · <kbd>A</kbd> ataca · <kbd>R</kbd> corre · <kbd>P</kbd> para</p></div></div>
+</main>
+<script src="../humano-esqueleto-01/rig.js"></script><script src="mestre.js"></script><script src="visor.js"></script></html>

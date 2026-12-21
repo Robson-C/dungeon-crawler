@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guardião · Corrida lateral 04</title>
+<style>
+*{box-sizing:border-box}body{background:#091419;color:#f5ead7;margin:0;font:15px/1.45 system-ui,sans-serif}main{max-width:1030px;padding:clamp(12px,3vw,32px);margin:auto}header,.line,.controls,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}h1{font:700 clamp(26px,4vw,38px) Georgia,serif;color:#ffe4ad;margin:4px 0}small{letter-spacing:.17em;font-size:11px;font-weight:700;color:#edb86a}a{color:#89e6cd;text-underline-offset:4px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 14px}figure{margin:0;border-radius:9px;background:#112128;overflow:hidden;border:1px solid #35515c}figure+figure{border-color:#407a70}figcaption{padding:9px 12px;background:#1b3048;font-weight:650}figure+figure figcaption{color:#88edce}canvas{display:block;width:100%;height:auto}button,select{background:#172b33;border:1px solid #435e66;border-radius:6px;color:#feefd6;cursor:pointer;font:inherit;padding:8px 13px}button:hover,select:hover,button:focus-visible{border-color:#edb86a}button:focus-visible,a:focus-visible{outline:2px solid #89e6cd}#play{background:#ffda93;color:#211609;min-width:111px;border-color:#ffda93;font-weight:700}.controls{gap:8px}label{white-space:nowrap}input{accent-color:#ffd68f;vertical-align:middle}.tools{margin:14px 0;color:#c9d9dc}nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}nav button{padding:0 0 4px;font-size:13px;color:#bdd4db;background:#112128}nav button[aria-pressed=true]{background:#3c3040;border-color:#ffda93;color:#ffda93;box-shadow:inset 0 0 0 1px #ffda93}output{font-weight:650;color:#ffda93}footer{font-size:13px;color:#afc3cb;margin-top:16px}#loading{color:#ffc892}@media(max-width:640px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}.pair{gap:4px}figcaption{font-size:12px;padding:7px}}
+</style>
+<main>
+<header><div><small>CHAOS CRAWL · CORRIDA LATERAL</small><h1>Humano / Guardião</h1></div><a href="biomecanica.html">Ver articulações e apoios ↗</a></header>
+<div id="loading">Carregando os quadros…</div>
+<div class="pair"><figure><figcaption class="line"><span id="source">Original</span><span id="prev"></span></figcaption><canvas id="left" width="816" height="672"></canvas></figure>
+<figure><figcaption class="line">Prévia 04 <span id="curr"></span></figcaption><canvas id="right" width="816" height="672"></canvas></figure></div>
+<div class="line"><div class="controls"><button id="play">Reproduzir</button><button id="back" aria-label="Quadro anterior">◀</button><button id="next" aria-label="Quadro seguinte">▶</button>
+<select id="rate" aria-label="Velocidade"><option value="1">1×</option><option value="0.5">½×</option><option value="0.25">¼×</option></select></div>
+<label><input type="checkbox" id="armed"> Espada</label><label><input type="checkbox" id="mirror"> Esquerda</label><label><input type="checkbox" id="legs"> Marcar joelhos e botas</label><output id="counter"></output></div>
+<div class="line tools"><label>Comparar com <select id="mode"><option value="previous">Quadro anterior</option><option value="original">Original</option><option value="old">Prévia 03</option><option value="opposite">Meio ciclo</option><option value="first">Quadro zero</option></select></label>
+<label>Detalhe <select id="zoom"><option value="all">Corpo inteiro</option><option value="head">Cabeça</option><option value="chest">Tronco e braços</option><option value="legs">Pernas e botas</option><option value="small">Tamanho reduzido</option></select></label></div>
+<div id="legend" hidden><span style="color:#62e1c2">● Próxima</span>　<span style="color:#ffa748">● Distante</span>　<span style="color:#a9b8be">Leitura da prévia 04</span></div><nav id="strip" aria-label="Quadros da prévia 04"></nav>
+<footer>Selecione uma pose para pausar. Use ← e → para avançar quadro a quadro e espaço para reproduzir. O original é a arte anterior à tentativa 01. A prévia 04 está apenas neste comparador. Os pontos indicam joelho e bota da perna próxima em verde e a distante em laranja.</footer>
+</main><script>
+"use strict";
+const el=id=>document.getElementById(id), sprites={},tiles=[];
+let pos=2,playing=false,ready=false,elapsed=0,last=null,request=null;
+const names={old:"Prévia 03",original:"Original",previous:"Anterior",opposite:"Meio ciclo",first:"Quadro zero"};
+function frame(canvas,version,i,detail="all"){
+  const g=canvas.getContext("2d"),west=el("mirror").checked;
+  const src=sprites[version+(el("armed").checked?"-com":"-sem")];
+  const [x,y,w,h]=({all:[0,0,272,224],head:[105,22,85,70],chest:[55,58,153,126],legs:[42,87,170,140],small:[0,0,272,224]})[detail];
+  g.clearRect(0,0,canvas.width,canvas.height);
+  const z=detail==="small"?0.25:canvas.width/272;
+  const bounds=[i*272+(west?272-w-x:x),west*224+y,w,h,(canvas.width-272*z)/2,(canvas.height-224*z)/2,272*z,224*z];
+  g.drawImage(src,...bounds);
+  if(version==="previa"&&el("legs").checked){
+    g.globalAlpha=.63;g.drawImage(sprites.destaque,...bounds);g.globalAlpha=1;
+  }
+}
+function paint(){
+  if(!ready)return;
+  const mode=el("mode").value, other=({original:pos,old:pos,previous:(pos+7)%8,opposite:(pos+4)%8,first:0})[mode];
+  el("source").textContent=names[mode];el("prev").textContent="5:"+other;el("curr").textContent="5:"+pos;
+  frame(el("left"),mode==="original"||mode==="old"?mode:"previa",other,el("zoom").value);
+  frame(el("right"),"previa",pos,el("zoom").value);
+  el("counter").textContent="Quadro "+(pos+1)+" / 8";
+  tiles.forEach(({button},i)=>button.setAttribute("aria-pressed",String(i===pos)));
+}
+function refresh(){
+  if(!ready)return;
+  el("legend").hidden=!el("legs").checked;tiles.forEach(({canvas},i)=>frame(canvas,"previa",i));paint();
+}
+function tick(now){
+  if(!playing)return;
+  if(last!==null)elapsed+=(now-last)*Number(el("rate").value);
+  last=now;
+  if(elapsed>=62.5){pos=(pos+Math.floor(elapsed/62.5))%8;elapsed%=62.5;paint()}
+  request=requestAnimationFrame(tick);
+}
+function play(active){
+  cancelAnimationFrame(request);last=null;elapsed=0;playing=active;
+  el("play").textContent=active?"Pausar":"Reproduzir";
+  if(active)request=requestAnimationFrame(tick);
+}
+function seek(i){play(false);pos=(i+8)%8;paint()}
+for(let i=0;i<8;i++){
+  const button=document.createElement("button"),canvas=document.createElement("canvas");
+  canvas.width=272;canvas.height=224;button.append(canvas,"5:"+i);button.onclick=()=>seek(i);
+  el("strip").append(button);tiles.push({button,canvas});
+}
+el("back").onclick=()=>seek(pos-1);el("next").onclick=()=>seek(pos+1);el("play").onclick=()=>play(!playing);
+for(const id of ["armed","mirror","mode","zoom","legs"])el(id).onchange=refresh;
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();seek(pos+(e.key==="ArrowRight"?1:-1))}
+  if(e.code==="Space"&&!["INPUT","BUTTON"].includes(e.target.tagName)){e.preventDefault();play(!playing)}
+});
+document.addEventListener("visibilitychange",()=>{last=null});
+Promise.all(["original-com","original-sem","previa-com","previa-sem","destaque","old-com","old-sem"].map(key=>new Promise((resolve,reject)=>{
+  const img=new Image();img.onload=()=>{sprites[key]=img;resolve()};img.onerror=reject;img.src=key.startsWith("old-")?"../guardiao-lateral-03/previa-"+key.slice(4)+".png":key+".png";
+}))).then(()=>{ready=true;el("loading").hidden=true;refresh();play(false)})
+.catch(()=>{el("loading").textContent="Falha ao abrir as folhas PNG. Mantenha as pastas das prévias 03 e 04 lado a lado."});
+</script></html>

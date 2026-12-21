@@ -1,0 +1,2574 @@
+[
+  {
+    "title": "Atual 04",
+    "report": {
+      "atlas": "assets/characters/runtime-50/human-adventurer-lateral.webp",
+      "hash": "869ad9892447e284db0c14f679ba1a49cd5d97dc86c2a64eca28b65fe7c14748",
+      "views": {
+        "L": {
+          "status": "rever",
+          "pending": true,
+          "visual": "pendente",
+          "rows": [
+            {
+              "pose": "5:0",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 0,
+                "support": "reach",
+                "sole": null,
+                "hip": [
+                  158,
+                  171
+                ],
+                "shoulder": [
+                  148,
+                  109
+                ],
+                "elbow": [
+                  134,
+                  134
+                ],
+                "free": [
+                  122,
+                  163
+                ],
+                "kneeNear": [
+                  210,
+                  202
+                ],
+                "kneeFar": [
+                  107,
+                  209
+                ],
+                "near": [
+                  246,
+                  249
+                ],
+                "far": [
+                  65,
+                  252
+                ],
+                "hand": [
+                  180,
+                  146
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "voo ou contato"
+              ],
+              "dx": {
+                "hip": 5,
+                "shoulder": 3,
+                "elbow": 1,
+                "hand": 1,
+                "free": 2,
+                "kneeNear": 12,
+                "kneeFar": -15,
+                "near": 30,
+                "far": -31
+              },
+              "travel": {
+                "hip": 0.48,
+                "shoulder": 0.32,
+                "elbow": 0.37,
+                "hand": 0.28,
+                "free": 0.25,
+                "kneeNear": 3.63,
+                "kneeFar": 1.44,
+                "near": 4.1,
+                "far": 2.76
+              },
+              "drift": {},
+              "from": "5:7",
+              "phase": "alcance",
+              "hipY": 2
+            },
+            {
+              "pose": "5:1",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 1,
+                "support": "near",
+                "sole": [
+                  175,
+                  263
+                ],
+                "hip": [
+                  159,
+                  173
+                ],
+                "shoulder": [
+                  151,
+                  110
+                ],
+                "elbow": [
+                  141,
+                  134
+                ],
+                "free": [
+                  124,
+                  158
+                ],
+                "kneeNear": [
+                  175,
+                  197
+                ],
+                "kneeFar": [
+                  135,
+                  200
+                ],
+                "near": [
+                  175,
+                  255
+                ],
+                "far": [
+                  93,
+                  180
+                ],
+                "hand": [
+                  179,
+                  150
+                ]
+              },
+              "flags": [
+                {
+                  "code": "aterrissagem",
+                  "detail": "Bota próxima recua 71 px ao receber peso"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": 1,
+                "shoulder": 3,
+                "elbow": 7,
+                "hand": -1,
+                "free": 2,
+                "kneeNear": -35,
+                "kneeFar": 28,
+                "near": -71,
+                "far": 28
+              },
+              "travel": {
+                "hip": 0.2,
+                "shoulder": 0.28,
+                "elbow": 0.62,
+                "hand": 0.37,
+                "free": 0.48,
+                "kneeNear": 3.15,
+                "kneeFar": 2.62,
+                "near": 6.34,
+                "far": 6.87
+              },
+              "drift": {},
+              "from": "5:0",
+              "phase": "apoio",
+              "hipY": 2
+            },
+            {
+              "pose": "5:2",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 2,
+                "support": "near",
+                "sole": [
+                  147,
+                  263
+                ],
+                "hip": [
+                  151,
+                  168
+                ],
+                "shoulder": [
+                  152,
+                  111
+                ],
+                "elbow": [
+                  142,
+                  130
+                ],
+                "free": [
+                  106,
+                  156
+                ],
+                "kneeNear": [
+                  149,
+                  205
+                ],
+                "kneeFar": [
+                  202,
+                  166
+                ],
+                "near": [
+                  147,
+                  251
+                ],
+                "far": [
+                  186,
+                  218
+                ],
+                "hand": [
+                  183,
+                  144
+                ]
+              },
+              "flags": [
+                {
+                  "code": "articulacao",
+                  "detail": "Deslocamento brusco · joelho distante"
+                },
+                {
+                  "code": "deslizamento",
+                  "detail": "Bota próxima desloca o apoio em 2.01 un."
+                },
+                {
+                  "code": "recuperacao",
+                  "detail": "Bota distante percorre quase dois passos de quadro ou mais"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -8,
+                "shoulder": 1,
+                "elbow": 1,
+                "hand": 4,
+                "free": -18,
+                "kneeNear": -26,
+                "kneeFar": 67,
+                "near": -28,
+                "far": 93
+              },
+              "travel": {
+                "hip": 0.84,
+                "shoulder": 0.13,
+                "elbow": 0.37,
+                "hand": 0.64,
+                "free": 1.61,
+                "kneeNear": 2.42,
+                "kneeFar": 6.69,
+                "near": 2.52,
+                "far": 8.94
+              },
+              "drift": {
+                "near": 2.01
+              },
+              "from": "5:1",
+              "phase": "passagem",
+              "hipY": -5
+            },
+            {
+              "pose": "5:3",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 3,
+                "support": "near",
+                "sole": null,
+                "hip": [
+                  150,
+                  170
+                ],
+                "shoulder": [
+                  150,
+                  105
+                ],
+                "elbow": [
+                  137,
+                  129
+                ],
+                "free": [
+                  96,
+                  158
+                ],
+                "kneeNear": [
+                  129,
+                  204
+                ],
+                "kneeFar": [
+                  197,
+                  163
+                ],
+                "near": [
+                  105,
+                  252
+                ],
+                "far": [
+                  209,
+                  209
+                ],
+                "hand": [
+                  187,
+                  141
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": -1,
+                "shoulder": -2,
+                "elbow": -5,
+                "hand": 4,
+                "free": -10,
+                "kneeNear": -20,
+                "kneeFar": -5,
+                "near": -42,
+                "far": 23
+              },
+              "travel": {
+                "hip": 0.2,
+                "shoulder": 0.56,
+                "elbow": 0.45,
+                "hand": 0.44,
+                "free": 0.91,
+                "kneeNear": 1.78,
+                "kneeFar": 0.52,
+                "near": 3.74,
+                "far": 2.2
+              },
+              "drift": {},
+              "from": "5:2",
+              "phase": "impulso",
+              "hipY": 2
+            },
+            {
+              "pose": "5:4",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 4,
+                "support": "reach",
+                "sole": null,
+                "hip": [
+                  156,
+                  171
+                ],
+                "shoulder": [
+                  151,
+                  109
+                ],
+                "elbow": [
+                  143,
+                  130
+                ],
+                "free": [
+                  105,
+                  162
+                ],
+                "kneeNear": [
+                  111,
+                  202
+                ],
+                "kneeFar": [
+                  215,
+                  203
+                ],
+                "near": [
+                  58,
+                  252
+                ],
+                "far": [
+                  252,
+                  250
+                ],
+                "hand": [
+                  186,
+                  144
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "voo ou contato"
+              ],
+              "dx": {
+                "hip": 6,
+                "shoulder": 1,
+                "elbow": 6,
+                "hand": -1,
+                "free": 9,
+                "kneeNear": -18,
+                "kneeFar": 18,
+                "near": -47,
+                "far": 43
+              },
+              "travel": {
+                "hip": 0.54,
+                "shoulder": 0.37,
+                "elbow": 0.54,
+                "hand": 0.28,
+                "free": 0.88,
+                "kneeNear": 1.61,
+                "kneeFar": 3.9,
+                "near": 4.18,
+                "far": 5.29
+              },
+              "drift": {},
+              "from": "5:3",
+              "phase": "alcance",
+              "hipY": 1
+            },
+            {
+              "pose": "5:5",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 5,
+                "support": "far",
+                "sole": [
+                  175,
+                  263
+                ],
+                "hip": [
+                  153,
+                  170
+                ],
+                "shoulder": [
+                  150,
+                  109
+                ],
+                "elbow": [
+                  140,
+                  131
+                ],
+                "free": [
+                  106,
+                  156
+                ],
+                "kneeNear": [
+                  139,
+                  200
+                ],
+                "kneeFar": [
+                  176,
+                  198
+                ],
+                "near": [
+                  98,
+                  203
+                ],
+                "far": [
+                  175,
+                  257
+                ],
+                "hand": [
+                  184,
+                  144
+                ]
+              },
+              "flags": [
+                {
+                  "code": "aterrissagem",
+                  "detail": "Bota distante recua 77 px ao receber peso"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -3,
+                "shoulder": -1,
+                "elbow": -3,
+                "hand": -2,
+                "free": 1,
+                "kneeNear": 28,
+                "kneeFar": -39,
+                "near": 40,
+                "far": -77
+              },
+              "travel": {
+                "hip": 0.28,
+                "shoulder": 0.09,
+                "elbow": 0.28,
+                "hand": 0.18,
+                "free": 0.54,
+                "kneeNear": 2.5,
+                "kneeFar": 3.5,
+                "near": 5.63,
+                "far": 6.88
+              },
+              "drift": {},
+              "from": "5:4",
+              "phase": "apoio",
+              "hipY": -1
+            },
+            {
+              "pose": "5:6",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 6,
+                "support": "far",
+                "sole": [
+                  142,
+                  263
+                ],
+                "hip": [
+                  149,
+                  169
+                ],
+                "shoulder": [
+                  149,
+                  106
+                ],
+                "elbow": [
+                  139,
+                  130
+                ],
+                "free": [
+                  109,
+                  157
+                ],
+                "kneeNear": [
+                  199,
+                  167
+                ],
+                "kneeFar": [
+                  144,
+                  204
+                ],
+                "near": [
+                  185,
+                  218
+                ],
+                "far": [
+                  142,
+                  253
+                ],
+                "hand": [
+                  181,
+                  145
+                ]
+              },
+              "flags": [
+                {
+                  "code": "articulacao",
+                  "detail": "Deslocamento brusco · joelho próximo"
+                },
+                {
+                  "code": "deslizamento",
+                  "detail": "Bota distante desloca o apoio em 1.56 un."
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -4,
+                "shoulder": -1,
+                "elbow": -1,
+                "hand": -3,
+                "free": 3,
+                "kneeNear": 60,
+                "kneeFar": -32,
+                "near": 87,
+                "far": -33
+              },
+              "travel": {
+                "hip": 0.37,
+                "shoulder": 0.28,
+                "elbow": 0.13,
+                "hand": 0.28,
+                "free": 0.28,
+                "kneeNear": 6.09,
+                "kneeFar": 2.9,
+                "near": 7.86,
+                "far": 2.96
+              },
+              "drift": {
+                "far": 1.56
+              },
+              "from": "5:5",
+              "phase": "passagem",
+              "hipY": -1
+            },
+            {
+              "pose": "5:7",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 7,
+                "support": "far",
+                "sole": null,
+                "hip": [
+                  153,
+                  169
+                ],
+                "shoulder": [
+                  145,
+                  107
+                ],
+                "elbow": [
+                  133,
+                  130
+                ],
+                "free": [
+                  120,
+                  161
+                ],
+                "kneeNear": [
+                  198,
+                  163
+                ],
+                "kneeFar": [
+                  122,
+                  203
+                ],
+                "near": [
+                  216,
+                  214
+                ],
+                "far": [
+                  96,
+                  252
+                ],
+                "hand": [
+                  179,
+                  143
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 4,
+                "shoulder": -4,
+                "elbow": -6,
+                "hand": -2,
+                "free": 11,
+                "kneeNear": -1,
+                "kneeFar": -22,
+                "near": 31,
+                "far": -46
+              },
+              "travel": {
+                "hip": 0.36,
+                "shoulder": 0.37,
+                "elbow": 0.53,
+                "hand": 0.25,
+                "free": 1.04,
+                "kneeNear": 0.37,
+                "kneeFar": 1.96,
+                "near": 2.78,
+                "far": 4.09
+              },
+              "drift": {},
+              "from": "5:6",
+              "phase": "impulso",
+              "hipY": 0
+            }
+          ]
+        },
+        "O": {
+          "status": "rever",
+          "pending": true,
+          "visual": "pendente",
+          "rows": [
+            {
+              "pose": "5:0",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 0,
+                "support": "reach",
+                "sole": null,
+                "hip": [
+                  158,
+                  171
+                ],
+                "shoulder": [
+                  148,
+                  109
+                ],
+                "elbow": [
+                  134,
+                  134
+                ],
+                "free": [
+                  122,
+                  163
+                ],
+                "kneeNear": [
+                  210,
+                  202
+                ],
+                "kneeFar": [
+                  107,
+                  209
+                ],
+                "near": [
+                  246,
+                  249
+                ],
+                "far": [
+                  65,
+                  252
+                ],
+                "hand": [
+                  180,
+                  146
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "voo ou contato"
+              ],
+              "dx": {
+                "hip": 5,
+                "shoulder": 3,
+                "elbow": 1,
+                "hand": 1,
+                "free": 2,
+                "kneeNear": 12,
+                "kneeFar": -15,
+                "near": 30,
+                "far": -31
+              },
+              "travel": {
+                "hip": 0.48,
+                "shoulder": 0.32,
+                "elbow": 0.37,
+                "hand": 0.28,
+                "free": 0.25,
+                "kneeNear": 3.63,
+                "kneeFar": 1.44,
+                "near": 4.1,
+                "far": 2.76
+              },
+              "drift": {},
+              "from": "5:7",
+              "phase": "alcance",
+              "hipY": 2
+            },
+            {
+              "pose": "5:1",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 1,
+                "support": "near",
+                "sole": [
+                  175,
+                  263
+                ],
+                "hip": [
+                  159,
+                  173
+                ],
+                "shoulder": [
+                  151,
+                  110
+                ],
+                "elbow": [
+                  141,
+                  134
+                ],
+                "free": [
+                  124,
+                  158
+                ],
+                "kneeNear": [
+                  175,
+                  197
+                ],
+                "kneeFar": [
+                  135,
+                  200
+                ],
+                "near": [
+                  175,
+                  255
+                ],
+                "far": [
+                  93,
+                  180
+                ],
+                "hand": [
+                  179,
+                  150
+                ]
+              },
+              "flags": [
+                {
+                  "code": "aterrissagem",
+                  "detail": "Bota próxima recua 71 px ao receber peso"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": 1,
+                "shoulder": 3,
+                "elbow": 7,
+                "hand": -1,
+                "free": 2,
+                "kneeNear": -35,
+                "kneeFar": 28,
+                "near": -71,
+                "far": 28
+              },
+              "travel": {
+                "hip": 0.2,
+                "shoulder": 0.28,
+                "elbow": 0.62,
+                "hand": 0.37,
+                "free": 0.48,
+                "kneeNear": 3.15,
+                "kneeFar": 2.62,
+                "near": 6.34,
+                "far": 6.87
+              },
+              "drift": {},
+              "from": "5:0",
+              "phase": "apoio",
+              "hipY": 2
+            },
+            {
+              "pose": "5:2",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 2,
+                "support": "near",
+                "sole": [
+                  147,
+                  263
+                ],
+                "hip": [
+                  151,
+                  168
+                ],
+                "shoulder": [
+                  152,
+                  111
+                ],
+                "elbow": [
+                  142,
+                  130
+                ],
+                "free": [
+                  106,
+                  156
+                ],
+                "kneeNear": [
+                  149,
+                  205
+                ],
+                "kneeFar": [
+                  202,
+                  166
+                ],
+                "near": [
+                  147,
+                  251
+                ],
+                "far": [
+                  186,
+                  218
+                ],
+                "hand": [
+                  183,
+                  144
+                ]
+              },
+              "flags": [
+                {
+                  "code": "articulacao",
+                  "detail": "Deslocamento brusco · joelho distante"
+                },
+                {
+                  "code": "deslizamento",
+                  "detail": "Bota próxima desloca o apoio em 2.01 un."
+                },
+                {
+                  "code": "recuperacao",
+                  "detail": "Bota distante percorre quase dois passos de quadro ou mais"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -8,
+                "shoulder": 1,
+                "elbow": 1,
+                "hand": 4,
+                "free": -18,
+                "kneeNear": -26,
+                "kneeFar": 67,
+                "near": -28,
+                "far": 93
+              },
+              "travel": {
+                "hip": 0.84,
+                "shoulder": 0.13,
+                "elbow": 0.37,
+                "hand": 0.64,
+                "free": 1.61,
+                "kneeNear": 2.42,
+                "kneeFar": 6.69,
+                "near": 2.52,
+                "far": 8.94
+              },
+              "drift": {
+                "near": 2.01
+              },
+              "from": "5:1",
+              "phase": "passagem",
+              "hipY": -5
+            },
+            {
+              "pose": "5:3",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 3,
+                "support": "near",
+                "sole": null,
+                "hip": [
+                  150,
+                  170
+                ],
+                "shoulder": [
+                  150,
+                  105
+                ],
+                "elbow": [
+                  137,
+                  129
+                ],
+                "free": [
+                  96,
+                  158
+                ],
+                "kneeNear": [
+                  129,
+                  204
+                ],
+                "kneeFar": [
+                  197,
+                  163
+                ],
+                "near": [
+                  105,
+                  252
+                ],
+                "far": [
+                  209,
+                  209
+                ],
+                "hand": [
+                  187,
+                  141
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": -1,
+                "shoulder": -2,
+                "elbow": -5,
+                "hand": 4,
+                "free": -10,
+                "kneeNear": -20,
+                "kneeFar": -5,
+                "near": -42,
+                "far": 23
+              },
+              "travel": {
+                "hip": 0.2,
+                "shoulder": 0.56,
+                "elbow": 0.45,
+                "hand": 0.44,
+                "free": 0.91,
+                "kneeNear": 1.78,
+                "kneeFar": 0.52,
+                "near": 3.74,
+                "far": 2.2
+              },
+              "drift": {},
+              "from": "5:2",
+              "phase": "impulso",
+              "hipY": 2
+            },
+            {
+              "pose": "5:4",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 4,
+                "support": "reach",
+                "sole": null,
+                "hip": [
+                  156,
+                  171
+                ],
+                "shoulder": [
+                  151,
+                  109
+                ],
+                "elbow": [
+                  143,
+                  130
+                ],
+                "free": [
+                  105,
+                  162
+                ],
+                "kneeNear": [
+                  111,
+                  202
+                ],
+                "kneeFar": [
+                  215,
+                  203
+                ],
+                "near": [
+                  58,
+                  252
+                ],
+                "far": [
+                  252,
+                  250
+                ],
+                "hand": [
+                  186,
+                  144
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "voo ou contato"
+              ],
+              "dx": {
+                "hip": 6,
+                "shoulder": 1,
+                "elbow": 6,
+                "hand": -1,
+                "free": 9,
+                "kneeNear": -18,
+                "kneeFar": 18,
+                "near": -47,
+                "far": 43
+              },
+              "travel": {
+                "hip": 0.54,
+                "shoulder": 0.37,
+                "elbow": 0.54,
+                "hand": 0.28,
+                "free": 0.88,
+                "kneeNear": 1.61,
+                "kneeFar": 3.9,
+                "near": 4.18,
+                "far": 5.29
+              },
+              "drift": {},
+              "from": "5:3",
+              "phase": "alcance",
+              "hipY": 1
+            },
+            {
+              "pose": "5:5",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 5,
+                "support": "far",
+                "sole": [
+                  175,
+                  263
+                ],
+                "hip": [
+                  153,
+                  170
+                ],
+                "shoulder": [
+                  150,
+                  109
+                ],
+                "elbow": [
+                  140,
+                  131
+                ],
+                "free": [
+                  106,
+                  156
+                ],
+                "kneeNear": [
+                  139,
+                  200
+                ],
+                "kneeFar": [
+                  176,
+                  198
+                ],
+                "near": [
+                  98,
+                  203
+                ],
+                "far": [
+                  175,
+                  257
+                ],
+                "hand": [
+                  184,
+                  144
+                ]
+              },
+              "flags": [
+                {
+                  "code": "aterrissagem",
+                  "detail": "Bota distante recua 77 px ao receber peso"
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -3,
+                "shoulder": -1,
+                "elbow": -3,
+                "hand": -2,
+                "free": 1,
+                "kneeNear": 28,
+                "kneeFar": -39,
+                "near": 40,
+                "far": -77
+              },
+              "travel": {
+                "hip": 0.28,
+                "shoulder": 0.09,
+                "elbow": 0.28,
+                "hand": 0.18,
+                "free": 0.54,
+                "kneeNear": 2.5,
+                "kneeFar": 3.5,
+                "near": 5.63,
+                "far": 6.88
+              },
+              "drift": {},
+              "from": "5:4",
+              "phase": "apoio",
+              "hipY": -1
+            },
+            {
+              "pose": "5:6",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 6,
+                "support": "far",
+                "sole": [
+                  142,
+                  263
+                ],
+                "hip": [
+                  149,
+                  169
+                ],
+                "shoulder": [
+                  149,
+                  106
+                ],
+                "elbow": [
+                  139,
+                  130
+                ],
+                "free": [
+                  109,
+                  157
+                ],
+                "kneeNear": [
+                  199,
+                  167
+                ],
+                "kneeFar": [
+                  144,
+                  204
+                ],
+                "near": [
+                  185,
+                  218
+                ],
+                "far": [
+                  142,
+                  253
+                ],
+                "hand": [
+                  181,
+                  145
+                ]
+              },
+              "flags": [
+                {
+                  "code": "articulacao",
+                  "detail": "Deslocamento brusco · joelho próximo"
+                },
+                {
+                  "code": "deslizamento",
+                  "detail": "Bota distante desloca o apoio em 1.56 un."
+                }
+              ],
+              "missing": [],
+              "dx": {
+                "hip": -4,
+                "shoulder": -1,
+                "elbow": -1,
+                "hand": -3,
+                "free": 3,
+                "kneeNear": 60,
+                "kneeFar": -32,
+                "near": 87,
+                "far": -33
+              },
+              "travel": {
+                "hip": 0.37,
+                "shoulder": 0.28,
+                "elbow": 0.13,
+                "hand": 0.28,
+                "free": 0.28,
+                "kneeNear": 6.09,
+                "kneeFar": 2.9,
+                "near": 7.86,
+                "far": 2.96
+              },
+              "drift": {
+                "far": 1.56
+              },
+              "from": "5:5",
+              "phase": "passagem",
+              "hipY": -1
+            },
+            {
+              "pose": "5:7",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 7,
+                "support": "far",
+                "sole": null,
+                "hip": [
+                  153,
+                  169
+                ],
+                "shoulder": [
+                  145,
+                  107
+                ],
+                "elbow": [
+                  133,
+                  130
+                ],
+                "free": [
+                  120,
+                  161
+                ],
+                "kneeNear": [
+                  198,
+                  163
+                ],
+                "kneeFar": [
+                  122,
+                  203
+                ],
+                "near": [
+                  216,
+                  214
+                ],
+                "far": [
+                  96,
+                  252
+                ],
+                "hand": [
+                  179,
+                  143
+                ]
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 4,
+                "shoulder": -4,
+                "elbow": -6,
+                "hand": -2,
+                "free": 11,
+                "kneeNear": -1,
+                "kneeFar": -22,
+                "near": 31,
+                "far": -46
+              },
+              "travel": {
+                "hip": 0.36,
+                "shoulder": 0.37,
+                "elbow": 0.53,
+                "hand": 0.25,
+                "free": 1.04,
+                "kneeNear": 0.37,
+                "kneeFar": 1.96,
+                "near": 2.78,
+                "far": 4.09
+              },
+              "drift": {},
+              "from": "5:6",
+              "phase": "impulso",
+              "hipY": 0
+            }
+          ]
+        }
+      },
+      "visual": "pendente",
+      "pending": true,
+      "status": "rever"
+    }
+  },
+  {
+    "title": "Prévia 06",
+    "report": {
+      "atlas": "assets/characters/runtime-50/human-adventurer-lateral.webp",
+      "hash": "c427958f8a6cd72e30f0f04aa363e8dcbe7a987f8b49775694342d60335e1f5c",
+      "views": {
+        "L": {
+          "status": "inconclusivo",
+          "pending": true,
+          "visual": "pendente",
+          "rows": [
+            {
+              "pose": "5:0",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 0,
+                "support": "flight",
+                "hip": [
+                  152,
+                  156.8
+                ],
+                "shoulder": [
+                  157.2,
+                  105.3
+                ],
+                "elbow": [
+                  152.4,
+                  124.1
+                ],
+                "hand": [
+                  188.3,
+                  132
+                ],
+                "free": [
+                  110.5,
+                  144.4
+                ],
+                "kneeNear": [
+                  207.4,
+                  181.1
+                ],
+                "kneeFar": [
+                  112.9,
+                  188.7
+                ],
+                "near": [
+                  247.3,
+                  219.8
+                ],
+                "far": [
+                  71.1,
+                  234.1
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1.7,
+                "shoulder": 1.8,
+                "elbow": 3.7,
+                "hand": 2.9,
+                "free": -9.7,
+                "kneeNear": -1.1,
+                "kneeFar": -3.4,
+                "near": 31.4,
+                "far": -8.8
+              },
+              "travel": {
+                "hip": 0.42,
+                "shoulder": 0.48,
+                "elbow": 0.34,
+                "hand": 0.26,
+                "free": 0.91,
+                "kneeNear": 2.81,
+                "kneeFar": 0.87,
+                "near": 3.06,
+                "far": 1.32
+              },
+              "drift": {},
+              "from": "5:7",
+              "phase": "alcance",
+              "hipY": -4.4
+            },
+            {
+              "pose": "5:1",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 1,
+                "support": "near",
+                "hip": [
+                  153,
+                  173.4
+                ],
+                "shoulder": [
+                  159.8,
+                  120.7
+                ],
+                "elbow": [
+                  153.8,
+                  140.7
+                ],
+                "hand": [
+                  189.3,
+                  151.4
+                ],
+                "free": [
+                  120.7,
+                  157.4
+                ],
+                "kneeNear": [
+                  201.3,
+                  197.3
+                ],
+                "kneeFar": [
+                  158.6,
+                  210.4
+                ],
+                "near": [
+                  199.3,
+                  254.3
+                ],
+                "far": [
+                  112.4,
+                  202.9
+                ],
+                "sole": [
+                  198.9,
+                  263.5
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1,
+                "shoulder": 2.6,
+                "elbow": 1.4,
+                "hand": 1,
+                "free": 10.2,
+                "kneeNear": -6.1,
+                "kneeFar": 45.7,
+                "near": -48,
+                "far": 41.3
+              },
+              "travel": {
+                "hip": 1.48,
+                "shoulder": 1.39,
+                "elbow": 1.48,
+                "hand": 1.73,
+                "free": 1.47,
+                "kneeNear": 1.54,
+                "kneeFar": 4.5,
+                "near": 5.26,
+                "far": 4.61
+              },
+              "drift": {},
+              "from": "5:0",
+              "phase": "apoio",
+              "hipY": 16.6
+            },
+            {
+              "pose": "5:2",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 2,
+                "support": "near",
+                "hip": [
+                  149.6,
+                  162.8
+                ],
+                "shoulder": [
+                  150.4,
+                  110.2
+                ],
+                "elbow": [
+                  145.1,
+                  126.2
+                ],
+                "hand": [
+                  177.8,
+                  136.9
+                ],
+                "free": [
+                  113,
+                  146.8
+                ],
+                "kneeNear": [
+                  150,
+                  199
+                ],
+                "kneeFar": [
+                  200.3,
+                  183.8
+                ],
+                "near": [
+                  150.8,
+                  255.4
+                ],
+                "far": [
+                  177.8,
+                  226.8
+                ],
+                "sole": [
+                  150.8,
+                  263.4
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": -3.4,
+                "shoulder": -9.4,
+                "elbow": -8.7,
+                "hand": -11.5,
+                "free": -7.7,
+                "kneeNear": -51.3,
+                "kneeFar": 41.7,
+                "near": -48.5,
+                "far": 65.4
+              },
+              "travel": {
+                "hip": 0.99,
+                "shoulder": 1.25,
+                "elbow": 1.5,
+                "hand": 1.65,
+                "free": 1.17,
+                "kneeNear": 4.57,
+                "kneeFar": 4.4,
+                "near": 4.32,
+                "far": 6.2
+              },
+              "drift": {
+                "near": 0.22
+              },
+              "from": "5:1",
+              "phase": "passagem",
+              "hipY": -10.6
+            },
+            {
+              "pose": "5:3",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 3,
+                "support": "near",
+                "hip": [
+                  150.6,
+                  157.4
+                ],
+                "shoulder": [
+                  154.1,
+                  107.6
+                ],
+                "elbow": [
+                  154.1,
+                  125
+                ],
+                "hand": [
+                  190,
+                  129.6
+                ],
+                "free": [
+                  106.6,
+                  141.2
+                ],
+                "kneeNear": [
+                  114.4,
+                  200.6
+                ],
+                "kneeFar": [
+                  204.3,
+                  151.6
+                ],
+                "near": [
+                  82.7,
+                  245
+                ],
+                "far": [
+                  211.6,
+                  209.5
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 1,
+                "shoulder": 3.7,
+                "elbow": 9,
+                "hand": 12.2,
+                "free": -6.4,
+                "kneeNear": -35.6,
+                "kneeFar": 4,
+                "near": -68.1,
+                "far": 33.8
+              },
+              "travel": {
+                "hip": 0.49,
+                "shoulder": 0.4,
+                "elbow": 0.81,
+                "hand": 1.27,
+                "free": 0.76,
+                "kneeNear": 3.17,
+                "kneeFar": 2.89,
+                "near": 6.13,
+                "far": 3.38
+              },
+              "drift": {},
+              "from": "5:2",
+              "phase": "impulso",
+              "hipY": -5.4
+            },
+            {
+              "pose": "5:4",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 4,
+                "support": "flight",
+                "hip": [
+                  152.9,
+                  159.5
+                ],
+                "shoulder": [
+                  159.5,
+                  108.9
+                ],
+                "elbow": [
+                  158.4,
+                  126
+                ],
+                "hand": [
+                  199.6,
+                  133.4
+                ],
+                "free": [
+                  105,
+                  144.7
+                ],
+                "kneeNear": [
+                  113.2,
+                  187.9
+                ],
+                "kneeFar": [
+                  208.2,
+                  179.7
+                ],
+                "near": [
+                  74.7,
+                  230.3
+                ],
+                "far": [
+                  243.6,
+                  216.3
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 2.3,
+                "shoulder": 5.4,
+                "elbow": 4.3,
+                "hand": 9.6,
+                "free": -1.6,
+                "kneeNear": -1.2,
+                "kneeFar": 3.9,
+                "near": -8,
+                "far": 32
+              },
+              "travel": {
+                "hip": 0.28,
+                "shoulder": 0.49,
+                "elbow": 0.39,
+                "hand": 0.92,
+                "free": 0.34,
+                "kneeNear": 1.14,
+                "kneeFar": 2.52,
+                "near": 1.49,
+                "far": 2.91
+              },
+              "drift": {},
+              "from": "5:3",
+              "phase": "alcance",
+              "hipY": 2.1
+            },
+            {
+              "pose": "5:5",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 5,
+                "support": "far",
+                "hip": [
+                  154.4,
+                  173.5
+                ],
+                "shoulder": [
+                  160.7,
+                  120.4
+                ],
+                "elbow": [
+                  160.7,
+                  140.3
+                ],
+                "hand": [
+                  199.4,
+                  145.8
+                ],
+                "free": [
+                  111.5,
+                  156
+                ],
+                "kneeNear": [
+                  161.1,
+                  206.8
+                ],
+                "kneeFar": [
+                  195.9,
+                  196.6
+                ],
+                "near": [
+                  111.5,
+                  197.8
+                ],
+                "far": [
+                  197.4,
+                  253.3
+                ],
+                "sole": [
+                  197.8,
+                  263.4
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1.5,
+                "shoulder": 1.2,
+                "elbow": 2.3,
+                "hand": -0.2,
+                "free": 6.5,
+                "kneeNear": 47.9,
+                "kneeFar": -12.3,
+                "near": 36.8,
+                "far": -46.2
+              },
+              "travel": {
+                "hip": 1.25,
+                "shoulder": 1.03,
+                "elbow": 1.29,
+                "hand": 1.1,
+                "free": 1.16,
+                "kneeNear": 4.58,
+                "kneeFar": 1.86,
+                "near": 4.37,
+                "far": 5.27
+              },
+              "drift": {},
+              "from": "5:4",
+              "phase": "apoio",
+              "hipY": 14
+            },
+            {
+              "pose": "5:6",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 6,
+                "support": "far",
+                "hip": [
+                  149.8,
+                  160.5
+                ],
+                "shoulder": [
+                  152.8,
+                  112
+                ],
+                "elbow": [
+                  153.6,
+                  127
+                ],
+                "hand": [
+                  191.3,
+                  131.2
+                ],
+                "free": [
+                  108.6,
+                  149.3
+                ],
+                "kneeNear": [
+                  198.6,
+                  174.7
+                ],
+                "kneeFar": [
+                  152.8,
+                  195.8
+                ],
+                "near": [
+                  177.8,
+                  219.6
+                ],
+                "far": [
+                  149,
+                  256.2
+                ],
+                "sole": [
+                  149,
+                  263.5
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": -4.6,
+                "shoulder": -7.9,
+                "elbow": -7.1,
+                "hand": -8.1,
+                "free": -2.9,
+                "kneeNear": 37.5,
+                "kneeFar": -43.1,
+                "near": 66.3,
+                "far": -48.4
+              },
+              "travel": {
+                "hip": 1.23,
+                "shoulder": 1.03,
+                "elbow": 1.34,
+                "hand": 1.49,
+                "free": 0.65,
+                "kneeNear": 4.39,
+                "kneeFar": 3.84,
+                "near": 6.21,
+                "far": 4.31
+              },
+              "drift": {
+                "far": 0.16
+              },
+              "from": "5:5",
+              "phase": "passagem",
+              "hipY": -13
+            },
+            {
+              "pose": "5:7",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 7,
+                "support": "far",
+                "hip": [
+                  150.3,
+                  161.2
+                ],
+                "shoulder": [
+                  155.4,
+                  110.4
+                ],
+                "elbow": [
+                  148.7,
+                  124.9
+                ],
+                "hand": [
+                  185.4,
+                  131.5
+                ],
+                "free": [
+                  120.2,
+                  147.5
+                ],
+                "kneeNear": [
+                  208.5,
+                  149.5
+                ],
+                "kneeFar": [
+                  116.3,
+                  197.9
+                ],
+                "near": [
+                  215.9,
+                  205.7
+                ],
+                "far": [
+                  79.9,
+                  246
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 0.5,
+                "shoulder": 2.6,
+                "elbow": -4.9,
+                "hand": -5.9,
+                "free": 11.6,
+                "kneeNear": 9.9,
+                "kneeFar": -36.5,
+                "near": 38.1,
+                "far": -69.1
+              },
+              "travel": {
+                "hip": 0.08,
+                "shoulder": 0.27,
+                "elbow": 0.47,
+                "hand": 0.53,
+                "free": 1.04,
+                "kneeNear": 2.41,
+                "kneeFar": 3.25,
+                "near": 3.61,
+                "far": 6.22
+              },
+              "drift": {},
+              "from": "5:6",
+              "phase": "impulso",
+              "hipY": 0.7
+            }
+          ]
+        },
+        "O": {
+          "status": "inconclusivo",
+          "pending": true,
+          "visual": "pendente",
+          "rows": [
+            {
+              "pose": "5:0",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 0,
+                "support": "flight",
+                "hip": [
+                  152,
+                  156.8
+                ],
+                "shoulder": [
+                  157.2,
+                  105.3
+                ],
+                "elbow": [
+                  152.4,
+                  124.1
+                ],
+                "hand": [
+                  188.3,
+                  132
+                ],
+                "free": [
+                  110.5,
+                  144.4
+                ],
+                "kneeNear": [
+                  207.4,
+                  181.1
+                ],
+                "kneeFar": [
+                  112.9,
+                  188.7
+                ],
+                "near": [
+                  247.3,
+                  219.8
+                ],
+                "far": [
+                  71.1,
+                  234.1
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1.7,
+                "shoulder": 1.8,
+                "elbow": 3.7,
+                "hand": 2.9,
+                "free": -9.7,
+                "kneeNear": -1.1,
+                "kneeFar": -3.4,
+                "near": 31.4,
+                "far": -8.8
+              },
+              "travel": {
+                "hip": 0.42,
+                "shoulder": 0.48,
+                "elbow": 0.34,
+                "hand": 0.26,
+                "free": 0.91,
+                "kneeNear": 2.81,
+                "kneeFar": 0.87,
+                "near": 3.06,
+                "far": 1.32
+              },
+              "drift": {},
+              "from": "5:7",
+              "phase": "alcance",
+              "hipY": -4.4
+            },
+            {
+              "pose": "5:1",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 1,
+                "support": "near",
+                "hip": [
+                  153,
+                  173.4
+                ],
+                "shoulder": [
+                  159.8,
+                  120.7
+                ],
+                "elbow": [
+                  153.8,
+                  140.7
+                ],
+                "hand": [
+                  189.3,
+                  151.4
+                ],
+                "free": [
+                  120.7,
+                  157.4
+                ],
+                "kneeNear": [
+                  201.3,
+                  197.3
+                ],
+                "kneeFar": [
+                  158.6,
+                  210.4
+                ],
+                "near": [
+                  199.3,
+                  254.3
+                ],
+                "far": [
+                  112.4,
+                  202.9
+                ],
+                "sole": [
+                  198.9,
+                  263.5
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1,
+                "shoulder": 2.6,
+                "elbow": 1.4,
+                "hand": 1,
+                "free": 10.2,
+                "kneeNear": -6.1,
+                "kneeFar": 45.7,
+                "near": -48,
+                "far": 41.3
+              },
+              "travel": {
+                "hip": 1.48,
+                "shoulder": 1.39,
+                "elbow": 1.48,
+                "hand": 1.73,
+                "free": 1.47,
+                "kneeNear": 1.54,
+                "kneeFar": 4.5,
+                "near": 5.26,
+                "far": 4.61
+              },
+              "drift": {},
+              "from": "5:0",
+              "phase": "apoio",
+              "hipY": 16.6
+            },
+            {
+              "pose": "5:2",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 2,
+                "support": "near",
+                "hip": [
+                  149.6,
+                  162.8
+                ],
+                "shoulder": [
+                  150.4,
+                  110.2
+                ],
+                "elbow": [
+                  145.1,
+                  126.2
+                ],
+                "hand": [
+                  177.8,
+                  136.9
+                ],
+                "free": [
+                  113,
+                  146.8
+                ],
+                "kneeNear": [
+                  150,
+                  199
+                ],
+                "kneeFar": [
+                  200.3,
+                  183.8
+                ],
+                "near": [
+                  150.8,
+                  255.4
+                ],
+                "far": [
+                  177.8,
+                  226.8
+                ],
+                "sole": [
+                  150.8,
+                  263.4
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": -3.4,
+                "shoulder": -9.4,
+                "elbow": -8.7,
+                "hand": -11.5,
+                "free": -7.7,
+                "kneeNear": -51.3,
+                "kneeFar": 41.7,
+                "near": -48.5,
+                "far": 65.4
+              },
+              "travel": {
+                "hip": 0.99,
+                "shoulder": 1.25,
+                "elbow": 1.5,
+                "hand": 1.65,
+                "free": 1.17,
+                "kneeNear": 4.57,
+                "kneeFar": 4.4,
+                "near": 4.32,
+                "far": 6.2
+              },
+              "drift": {
+                "near": 0.22
+              },
+              "from": "5:1",
+              "phase": "passagem",
+              "hipY": -10.6
+            },
+            {
+              "pose": "5:3",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 3,
+                "support": "near",
+                "hip": [
+                  150.6,
+                  157.4
+                ],
+                "shoulder": [
+                  154.1,
+                  107.6
+                ],
+                "elbow": [
+                  154.1,
+                  125
+                ],
+                "hand": [
+                  190,
+                  129.6
+                ],
+                "free": [
+                  106.6,
+                  141.2
+                ],
+                "kneeNear": [
+                  114.4,
+                  200.6
+                ],
+                "kneeFar": [
+                  204.3,
+                  151.6
+                ],
+                "near": [
+                  82.7,
+                  245
+                ],
+                "far": [
+                  211.6,
+                  209.5
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 1,
+                "shoulder": 3.7,
+                "elbow": 9,
+                "hand": 12.2,
+                "free": -6.4,
+                "kneeNear": -35.6,
+                "kneeFar": 4,
+                "near": -68.1,
+                "far": 33.8
+              },
+              "travel": {
+                "hip": 0.49,
+                "shoulder": 0.4,
+                "elbow": 0.81,
+                "hand": 1.27,
+                "free": 0.76,
+                "kneeNear": 3.17,
+                "kneeFar": 2.89,
+                "near": 6.13,
+                "far": 3.38
+              },
+              "drift": {},
+              "from": "5:2",
+              "phase": "impulso",
+              "hipY": -5.4
+            },
+            {
+              "pose": "5:4",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 4,
+                "support": "flight",
+                "hip": [
+                  152.9,
+                  159.5
+                ],
+                "shoulder": [
+                  159.5,
+                  108.9
+                ],
+                "elbow": [
+                  158.4,
+                  126
+                ],
+                "hand": [
+                  199.6,
+                  133.4
+                ],
+                "free": [
+                  105,
+                  144.7
+                ],
+                "kneeNear": [
+                  113.2,
+                  187.9
+                ],
+                "kneeFar": [
+                  208.2,
+                  179.7
+                ],
+                "near": [
+                  74.7,
+                  230.3
+                ],
+                "far": [
+                  243.6,
+                  216.3
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 2.3,
+                "shoulder": 5.4,
+                "elbow": 4.3,
+                "hand": 9.6,
+                "free": -1.6,
+                "kneeNear": -1.2,
+                "kneeFar": 3.9,
+                "near": -8,
+                "far": 32
+              },
+              "travel": {
+                "hip": 0.28,
+                "shoulder": 0.49,
+                "elbow": 0.39,
+                "hand": 0.92,
+                "free": 0.34,
+                "kneeNear": 1.14,
+                "kneeFar": 2.52,
+                "near": 1.49,
+                "far": 2.91
+              },
+              "drift": {},
+              "from": "5:3",
+              "phase": "alcance",
+              "hipY": 2.1
+            },
+            {
+              "pose": "5:5",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 5,
+                "support": "far",
+                "hip": [
+                  154.4,
+                  173.5
+                ],
+                "shoulder": [
+                  160.7,
+                  120.4
+                ],
+                "elbow": [
+                  160.7,
+                  140.3
+                ],
+                "hand": [
+                  199.4,
+                  145.8
+                ],
+                "free": [
+                  111.5,
+                  156
+                ],
+                "kneeNear": [
+                  161.1,
+                  206.8
+                ],
+                "kneeFar": [
+                  195.9,
+                  196.6
+                ],
+                "near": [
+                  111.5,
+                  197.8
+                ],
+                "far": [
+                  197.4,
+                  253.3
+                ],
+                "sole": [
+                  197.8,
+                  263.4
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": 1.5,
+                "shoulder": 1.2,
+                "elbow": 2.3,
+                "hand": -0.2,
+                "free": 6.5,
+                "kneeNear": 47.9,
+                "kneeFar": -12.3,
+                "near": 36.8,
+                "far": -46.2
+              },
+              "travel": {
+                "hip": 1.25,
+                "shoulder": 1.03,
+                "elbow": 1.29,
+                "hand": 1.1,
+                "free": 1.16,
+                "kneeNear": 4.58,
+                "kneeFar": 1.86,
+                "near": 4.37,
+                "far": 5.27
+              },
+              "drift": {},
+              "from": "5:4",
+              "phase": "apoio",
+              "hipY": 14
+            },
+            {
+              "pose": "5:6",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 6,
+                "support": "far",
+                "hip": [
+                  149.8,
+                  160.5
+                ],
+                "shoulder": [
+                  152.8,
+                  112
+                ],
+                "elbow": [
+                  153.6,
+                  127
+                ],
+                "hand": [
+                  191.3,
+                  131.2
+                ],
+                "free": [
+                  108.6,
+                  149.3
+                ],
+                "kneeNear": [
+                  198.6,
+                  174.7
+                ],
+                "kneeFar": [
+                  152.8,
+                  195.8
+                ],
+                "near": [
+                  177.8,
+                  219.6
+                ],
+                "far": [
+                  149,
+                  256.2
+                ],
+                "sole": [
+                  149,
+                  263.5
+                ]
+              },
+              "flags": [],
+              "missing": [],
+              "dx": {
+                "hip": -4.6,
+                "shoulder": -7.9,
+                "elbow": -7.1,
+                "hand": -8.1,
+                "free": -2.9,
+                "kneeNear": 37.5,
+                "kneeFar": -43.1,
+                "near": 66.3,
+                "far": -48.4
+              },
+              "travel": {
+                "hip": 1.23,
+                "shoulder": 1.03,
+                "elbow": 1.34,
+                "hand": 1.49,
+                "free": 0.65,
+                "kneeNear": 4.39,
+                "kneeFar": 3.84,
+                "near": 6.21,
+                "far": 4.31
+              },
+              "drift": {
+                "far": 0.16
+              },
+              "from": "5:5",
+              "phase": "passagem",
+              "hipY": -13
+            },
+            {
+              "pose": "5:7",
+              "ms": 62.5,
+              "advance": 4.5,
+              "marks": {
+                "phase": 7,
+                "support": "far",
+                "hip": [
+                  150.3,
+                  161.2
+                ],
+                "shoulder": [
+                  155.4,
+                  110.4
+                ],
+                "elbow": [
+                  148.7,
+                  124.9
+                ],
+                "hand": [
+                  185.4,
+                  131.5
+                ],
+                "free": [
+                  120.2,
+                  147.5
+                ],
+                "kneeNear": [
+                  208.5,
+                  149.5
+                ],
+                "kneeFar": [
+                  116.3,
+                  197.9
+                ],
+                "near": [
+                  215.9,
+                  205.7
+                ],
+                "far": [
+                  79.9,
+                  246
+                ],
+                "sole": null
+              },
+              "flags": [],
+              "missing": [
+                "sole"
+              ],
+              "dx": {
+                "hip": 0.5,
+                "shoulder": 2.6,
+                "elbow": -4.9,
+                "hand": -5.9,
+                "free": 11.6,
+                "kneeNear": 9.9,
+                "kneeFar": -36.5,
+                "near": 38.1,
+                "far": -69.1
+              },
+              "travel": {
+                "hip": 0.08,
+                "shoulder": 0.27,
+                "elbow": 0.47,
+                "hand": 0.53,
+                "free": 1.04,
+                "kneeNear": 2.41,
+                "kneeFar": 3.25,
+                "near": 3.61,
+                "far": 6.22
+              },
+              "drift": {},
+              "from": "5:6",
+              "phase": "impulso",
+              "hipY": 0.7
+            }
+          ]
+        }
+      },
+      "visual": "pendente",
+      "pending": true,
+      "status": "inconclusivo"
+    }
+  }
+]

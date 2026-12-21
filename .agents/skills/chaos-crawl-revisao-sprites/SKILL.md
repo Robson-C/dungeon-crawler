@@ -7,7 +7,19 @@ description: Revisar sprites de heróis de Chaos Crawl, inclusive antes de corri
 
 Atue na cópia indicada pelo usuário. Consulte o capítulo 13 de `docs/referencia/`, o [registro de revisão](../../../docs/arte/revisao-sprites/REGISTRO.md) e a entrada ativa do jogo. Confira as regras de escopo e coordenação do projeto. Uma revisão não autoriza mudanças de arte, registro de mãos, renderizador ou combate.
 
+## Guia de movimento antes da pintura
+
+Para a lateral humana consultar [esqueleto mestre](references/esqueleto-humano.md). Executar scripts/teste-esqueleto.cjs antes da comparação visual. Preservar a separação entre proposta, guia aprovado e pintura conferida.
+
+## Quatro revisões em ordem obrigatória
+
+Seguir [figura final](references/figura-final.md). Primeiro anatomia sem arma e sem guias, depois movimento, identidade e por último acabamento. A leitura visual deve ser independente das articulações previstas. Uma falha interrompe o avanço. Corrigir dentro do escopo e recomeçar pela primeira etapa. A ordem vale também quando se usar a lista de continuidade. Para a corrida lateral executar scripts/figura-final.cjs em cada novo atlas. Uma triagem limpa ainda exige revisão humana.
+
 ## Antes de qualquer correção
+
+**Prioridade da corrida lateral.** Antes de acertar luz ou acabamento, seguir a [identidade das pernas](references/identidade-pernas.md). Cruzar a leitura independente com a biomecânica. Exigir que a perna recolhida avance pelo ar, alcance à frente e receba o peso. Não aprovar só porque as marcações alternam ou a deriva é pequena. Executar `node .agents/skills/chaos-crawl-revisao-sprites/scripts/teste-identidade.cjs` e guardar a leitura da folha candidata.
+
+Em **toda revisão**, inclusive de quadros que passaram nos testes, seguir a [conferência da cabeça às botas](references/continuidade.md). Registrar referência, pose, visibilidade, diferenças por região e o que ficou inconclusivo. Repetir após cada nova geração. Nunca aceitar o conjunto só por ritmo, silhueta, cor média ou encaixe da arma.
 
 1. Reproduzir na base anterior. Registrar o que se vê, direção, ação, poses, tamanho de jogo e versão. Se só houver uma captura, separar o que ela prova do que precisa de reprodução.
 2. Investigar por que a revisão deixou passar. Distinguir dado que não era medido, limiar inadequado, sequência errada, validação só técnica e inspeção visual ausente. Conferir desenho sem equipamento, registro, camada e tempo antes de escolher a causa.
@@ -50,7 +62,7 @@ Para pegada, verificar o centro dos dedos independentemente dos pixels opacos. C
 
 Quando houver cintilação, medir separadamente cabelo, couro, manga e capa (scripts/materiais.cjs). Para sombra, conferir a composição final no jogo e visor, incluindo faixa transparente em todo o perímetro (scripts/sombra.cjs). A extração da figura sem equipamento ignora o chão e não detecta cortes do gradiente. Consultar references/movimento.md antes de transportar as marcações.
 
-Na corrida lateral, verificar a amplitude máxima e o retorno do braço livre. Consultar também `anatomy` em medidas.json quando disponível. Fazer a inspeção manual dos punhos e das botas descrita em references/movimento.md mesmo com zero alertas. Registrar as passagens examinadas.
+Na corrida lateral, seguir separadamente as duas botas, desde o quadril, e conferir a troca de apoio de i para i+4 com a função alternancia de scripts/lateral.cjs. Conferir também a amplitude máxima e o retorno do braço livre, inclusive a emenda 7→0. Consultar `anatomy` em medidas.json quando disponível. Fazer a inspeção manual dos punhos e das botas descrita em references/movimento.md mesmo com zero alertas. Registrar as passagens examinadas.
 
 No visor-sprites.html usar **Comparar meio ciclo** para verificar as pernas, **Sobrepor poses** e **Eixo e chão** para localizar saltos. Começar sem espada. Conferir contatos, passagens e retorno 4→1 ou 8→1 em ambos os sentidos. Rastrear quadril → joelho → bota e separar avanço, apoio e recuperação. Repetir armado para verificar encaixe, trajetória da ponta, camada e rigidez. Usar **Atacar** de cada passada afetada e do repouso. Conferir a preparação, contato, saída e retorno. **Ver retomada** compara a saída final com a origem escolhida e não simula a decisão de movimento do jogo. Verificar a partida se a falha depender da mudança de direção ou do tempo real.
 
@@ -60,6 +72,31 @@ No visor-sprites.html usar **Comparar meio ciclo** para verificar as pernas, **S
 4. A prancha reúne 45 poses mais oito laterais. Os desenhos 0:1–0:4 são referências fora do ciclo, reproduzidas separadamente. Use 5:0–5:7 para corrida lateral e as colunas 1–4 das outras linhas para os demais ciclos. Não trate as 53 células como uma animação contínua. O visor mostra oito direções do renderizador de partida e a espada inicial. Não estenda o resultado a outras armas ou habilidades.
 5. Trate os alertas como triagem. Ausência de alerta não garante acerto. Compare mesmo quadros sem alerta, sobretudo o arco do golpe. Saiba distinguir troca de braço, balanço brusco da mesma mão e arma encoberta pelo corpo. Para limiares e limitações, consulte o registro.
 
+## Biomecânica e ordem temporal
+
+Antes de usar um personagem como referência, seguir o [protocolo de biomecânica](references/biomecanica.md). O Aventureiro lateral 04 tem uma aterrissagem a revisar em 5:4 → 5:5. Incluir a volta de 5:7 a 5:0. Conferir apoio em relação ao piso e identidade das pernas mesmo se os quatro pares opostos alternarem.
+
+Conferir `biomecanica` em `medidas.json`, os avisos na lista principal e o painel `biomecanica.html` quando disponível. Sem marcações da folha, registrar a lacuna e fazer a leitura manual. Antes de produzir em lote, conferir o primeiro movimento completo com e sem arma, na escala de jogo e com os dois espelhos aplicáveis. Mostrar a prévia ao usuário antes de aplicar a correção.
+
+Executar também `node .agents/skills/chaos-crawl-revisao-sprites/scripts/teste-biomecanica.cjs` para regressões temporais. Consultar o [comparador de exemplos históricos](../../../docs/arte/revisao-sprites/biomecanica-01/comparar.html).
+
+## Figura completa na corrida lateral
+
+Seguir [figura completa](references/figura-completa.md) antes de concluir sobre uma nova corrida. Ler o movimento no sprite final sem marcações, em seguida com arma. Conferir os quatro pares no contorno extraído dos pixels, o encaixe visual do tronco e membros e todas as transições. A montagem Aventureiro 05 reprovada é um caso de regressão. Executar também `node .agents/skills/chaos-crawl-revisao-sprites/scripts/silhueta.cjs`. A ausência de avisos de posição não aprova a figura.
+
+## Espessura, iluminação e preservação da base
+
+Em revisões localizadas, usar o [protocolo de proporção e luz](references/proporcao-luz.md) nas duas escalas. Rodar `node .agents/skills/chaos-crawl-revisao-sprites/scripts/proporcao-luz.cjs` para o caso Aventureiro 06 e repetir com a pasta da candidata compatível. Conferir joelho, volume, materiais e codificação. Comparar RGBA integral e reduzido das poses que precisam permanecer idênticas. Inspecionar também os avisos já existentes na base, sem exigir mudanças fora do escopo.
+
 ## Entregar o diagnóstico
 
 Identifique direção, intervalo exato, evidência e confiança. Diferencie falha confirmada, suspeita, movimento esperado e pendência. Linke a prancha ou o visor. Quando autorizado, atualize somente as linhas examinadas no registro, com a revisão correspondente e o que ainda falta verificar. Mantenha aprovações restritas à ação vista. Registre a execução na própria frente. Correções precisam de escopo próprio.
+
+## Guia humano em oito direções
+
+Usar [o visor 02](../../../docs/arte/revisao-sprites/humano-esqueleto-02/README.md) como referência de movimento. Só a corrida lateral 01 tem aprovação prévia. Nunca considerar uma classe aprovada por coincidência com a projeção.
+
+1. Antes de pintar, identificar cada cadeia quadril–joelho–tornozelo–sola no espaço do herói. Conferir com cores e depois sem cores. Comparar extensão, apoio, impulso e recuperação inclusive na emenda. Em quatro poses conferir também o percurso entre as amostras. Pé mais baixo na tela pode estar mais perto da câmera. Conferir altura em relação ao chão local.
+2. Comparar frente e costas na mesma fase. Espelhar o conjunto inteiro, incluindo ombro armado, arco, apoios e mão de origem. A cor identifica a cadeia espelhada, não necessariamente a direita anatômica. Não inferir troca de perna pelo brilho.
+3. Conferir preparo, contato, saída e retorno em planta e na projeção. Medir direção da mão e ponta relativas ao ombro armado. O contato segue a frente local. Testar saída distinta e retorno a partir de cada passada. Conferir encurtamento e oclusão real sem depender de transparência diagnóstica.
+4. Separar aprovação da mecânica, da silhueta sem guias e da pintura. Se uma peça esconde apoio ou mão, revisar a arte sobreposta e o recorte antes de liberar. Conferir novamente anatomia, identidade, material e luz no tamanho de jogo. O guia não altera colisão nem fixa a aprovação de outras raças.

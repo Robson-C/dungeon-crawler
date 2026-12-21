@@ -1,0 +1,42 @@
+[
+  {
+    "file": "./assets/characters/human-guardian/guardian.webp",
+    "sha256": "9872745AD1DC53B0CF7DB622303BDD10B7F1E0AA21CA5218475655371DFC90B0"
+  },
+  {
+    "file": "./assets/characters/human-guardian/human-guardian.webp",
+    "sha256": "CCEFAEB3BB4058D22D4ACCF5AA63CFF6D551AD0EC83F98C8F08E3CB2AAE685CC"
+  },
+  {
+    "file": "./assets/characters/human-guardian/registration.js",
+    "sha256": "5B3A0FF324F3B513B4AE5BD9C01EF9BAB74E90F9FB8310C92BF235BDBADC30A6"
+  },
+  {
+    "file": "./assets/characters/human-guardian/renderer.js",
+    "sha256": "E4BE4C87A4513298A0440A6C0B880476AFC5AA66F687400DF4A41F5C3C52B724"
+  },
+  {
+    "file": "./assets/characters/human-guardian/lateral-placements.json",
+    "sha256": "75E0C92B8B00748B065912F612E6204D788D4B8D47CF7521A306845485C5085F"
+  },
+  {
+    "file": "./assets/characters/runtime-50/human-guardian-lateral.webp",
+    "sha256": "34D6F1EE80F1A72D69FDBD520A73BD7AB494C5716CD23AF19B3DF3B7FC072FE5"
+  },
+  {
+    "file": "./assets/characters/runtime-50/manifest.json",
+    "sha256": "BFFA36DF3BA1ADDF386ADDCB24FA7465F067BB9F166183F4037FF317ED491B7A"
+  },
+  {
+    "file": "./character-resolution-data.js",
+    "sha256": "59B94272E227EBC9A31F2769C3DAD155F1EA089E111AF4D9FCBDF52E99676E34"
+  },
+  {
+    "file": "./gameplay-art.js",
+    "sha256": "5A74348C95BF9E9305811AC7DCB07AACA10ED5AE0D0E67D3F39059B4149952E6"
+  },
+  {
+    "file": "./game.js",
+    "sha256": "01454063BB8FAD9E7D82439D1AF3E3A17EBB2AD60028FACA82FBFFD2882843DD"
+  }
+]

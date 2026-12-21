@@ -1,5 +1,11 @@
 # Como revisar movimento no Chaos Crawl
 
+## Passada lateral com armadura
+
+No Guardião, a silhueta externa parecida entre 0/4, 1/5, 2/6 e 3/7 escondia a identidade da perna. O alerta de ritmo e o ângulo fixo da arma deixavam essa pergunta em aberto. Seguir a sobreposição da saia, coxa, joelheira, canela e bota antes de anotar near (perna próxima da câmera) e far (distante). Usar pontos da própria folha, conferindo a origem e o hash. Uma identidade invisível fica inconclusiva. Não reutilizar a ficha do Guardião antigo de lateral-run-eight no Guardião ativo de human-guardian.
+
+Em cada par separado por meio ciclo, a separação horizontal das botas deve inverter o sinal na extensão. Na passagem examinar a diferença de altura entre elas. Alternancia compara os dois vetores e admite pequenas diferenças de perspectiva. Conferir no desenho as passagens sinalizadas e também a volta 7→0. Conferir a mão da arma dentro da manopla e o cotovelo livre contra o quadril. Examinar o avanço da capa e os reflexos do metal com a cabeça alinhada. Luz mudando só numa placa que gira é diferente da figura inteira clareando.
+
 ## Orientação visual é uma aprovação separada · 15/12/2026
 
 Falha confirmada pelo jogador: a recuperação inferior01 (3:8, espelhada) foi identificada pelo assistente como SO pelo rótulo do código, mas lê visualmente como esquerda. As verificações anatômicas acima já eram obrigatórias; não foram executadas de forma suficiente. Ângulo do corte, marcador no punho, pixels preservados ou nome SE/SO não certificam orientação do corpo.

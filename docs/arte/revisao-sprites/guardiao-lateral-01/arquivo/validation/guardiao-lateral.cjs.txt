@@ -1,0 +1,50 @@
+"use strict";
+const fs=require("node:fs"), path=require("node:path"), assert=require("node:assert/strict");
+const sharp=require(require.resolve("sharp",{paths:[path.dirname(process.execPath),__dirname]}));
+const root=path.resolve(__dirname,"..");
+const dir="docs/arte/revisao-sprites/", now=dir+"guardiao-lateral-01/human-guardian/";
+const read=f=>fs.readFileSync(path.join(root,f));
+const json=f=>JSON.parse(read(f));
+const before=json(dir+"guardiao-lateral-antes/human-guardian/medidas.json");
+const after=json(now+"medidas.json");
+async function check(){
+  const pack=require("../tools/pack-guardian-lateral.cjs");
+  const {packed,half,placements,lateralHands}=await pack();
+  assert(packed.equals(read("assets/characters/human-guardian/guardian.webp")));
+  assert(half.equals(read("assets/characters/runtime-50/human-guardian-lateral.webp")));
+  assert.deepEqual(before.sequences,after.sequences);
+  const others=m=>m.alerts.filter(f=>!["L","O"].includes(f.dir));
+  assert.deepEqual(others(after),others(before));
+  assert.deepEqual(after.anatomy.opposite.map(p=>p.status),Array(4).fill("alterna"));
+  assert.equal(after.anatomy.arm.review,false);
+  const {alternancia}=require("../.agents/skills/chaos-crawl-revisao-sprites/scripts/lateral.cjs");
+  assert.deepEqual(alternancia(placements[0].feet),after.anatomy.opposite);
+  for(const d of ["L","O"]){
+    const flags=m=>m.alerts.filter(f=>f.dir===d).flatMap(f=>f.flags);
+    for(const term of ["ritmo desigual","iluminação","ângulo constante"])
+      assert(flags(before).some(f=>f.includes(term)));
+    assert.deepEqual(flags(after),[]);
+    const m=after.motion.directions[d];
+    assert(Math.max(...m.grips)<Math.max(...before.motion.directions[d].grips));
+    assert(m.rotation>0);
+    for(const [col,[idx,ms]] of after.sequences[d].corrida.entries()){
+      const current=after.frames[idx];
+      assert.equal(ms,62.5);
+      assert.equal(current.pose,"5:"+col);
+      assert.deepEqual([...current.grip,current.angle],lateralHands[col]);
+      assert(!current.behind && current.foot===199 && current.contact>=40);
+    }
+  }
+  for(const f of after.frames)if(!f.pose.startsWith("5:"))assert.deepEqual(f,before.frames[f.index]);
+  for(const [file,hash] of Object.entries(before.hashes)){
+    if(!/human-guardian-lateral\.webp|human-guardian\/(registration|renderer)\.js|character-resolution-data\.js/.test(file))
+      assert.equal(after.hashes[file],hash,file);
+  }
+  for(const [name,duration] of [["normal",500],["lento",2000]]){
+    const m=await sharp(read(now+name+".webp"),{animated:true}).metadata();
+    assert.equal(m.pages,8);
+    assert.equal(m.delay.reduce((a,b)=>a+b),duration);
+  }
+  console.log("Guardião lateral OK. 4 apoios opostos, 2 sentidos, 8 poses, 2 resoluções, demais estados preservados.");
+}
+check().catch(e=>{console.error(e);process.exitCode=1;});

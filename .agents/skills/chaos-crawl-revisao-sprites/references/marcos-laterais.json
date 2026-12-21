@@ -1,0 +1,222 @@
+{
+  "human-adventurer": {
+    "id": "human-adventurer",
+    "sha256": "869ad9892447e284db0c14f679ba1a49cd5d97dc86c2a64eca28b65fe7c14748",
+    "poses": {
+      "5:0": {
+        "phase": 0,
+        "support": "reach",
+        "sole": null,
+        "hip": [158, 171],
+        "shoulder": [148, 109],
+        "elbow": [134, 134],
+        "free": [122, 163],
+        "kneeNear": [210, 202],
+        "kneeFar": [107, 209],
+        "near": [246, 249],
+        "far": [65, 252]
+      },
+      "5:1": {
+        "phase": 1,
+        "support": "near",
+        "sole": [175, 263],
+        "hip": [159, 173],
+        "shoulder": [151, 110],
+        "elbow": [141, 134],
+        "free": [124, 158],
+        "kneeNear": [175, 197],
+        "kneeFar": [135, 200],
+        "near": [175, 255],
+        "far": [93, 180]
+      },
+      "5:2": {
+        "phase": 2,
+        "support": "near",
+        "sole": [147, 263],
+        "hip": [151, 168],
+        "shoulder": [152, 111],
+        "elbow": [142, 130],
+        "free": [106, 156],
+        "kneeNear": [149, 205],
+        "kneeFar": [202, 166],
+        "near": [147, 251],
+        "far": [186, 218]
+      },
+      "5:3": {
+        "phase": 3,
+        "support": "near",
+        "sole": null,
+        "hip": [150, 170],
+        "shoulder": [150, 105],
+        "elbow": [137, 129],
+        "free": [96, 158],
+        "kneeNear": [129, 204],
+        "kneeFar": [197, 163],
+        "near": [105, 252],
+        "far": [209, 209]
+      },
+      "5:4": {
+        "phase": 4,
+        "support": "reach",
+        "sole": null,
+        "hip": [156, 171],
+        "shoulder": [151, 109],
+        "elbow": [143, 130],
+        "free": [105, 162],
+        "kneeNear": [111, 202],
+        "kneeFar": [215, 203],
+        "near": [58, 252],
+        "far": [252, 250]
+      },
+      "5:5": {
+        "phase": 5,
+        "support": "far",
+        "sole": [175, 263],
+        "hip": [153, 170],
+        "shoulder": [150, 109],
+        "elbow": [140, 131],
+        "free": [106, 156],
+        "kneeNear": [139, 200],
+        "kneeFar": [176, 198],
+        "near": [98, 203],
+        "far": [175, 257]
+      },
+      "5:6": {
+        "phase": 6,
+        "support": "far",
+        "sole": [142, 263],
+        "hip": [149, 169],
+        "shoulder": [149, 106],
+        "elbow": [139, 130],
+        "free": [109, 157],
+        "kneeNear": [199, 167],
+        "kneeFar": [144, 204],
+        "near": [185, 218],
+        "far": [142, 253]
+      },
+      "5:7": {
+        "phase": 7,
+        "support": "far",
+        "sole": null,
+        "hip": [153, 169],
+        "shoulder": [145, 107],
+        "elbow": [133, 130],
+        "free": [120, 161],
+        "kneeNear": [198, 163],
+        "kneeFar": [122, 203],
+        "near": [216, 214],
+        "far": [96, 252]
+      }
+    }
+  },
+  "human-guardian": {
+    "id": "human-guardian",
+    "sha256": "34d6f1ee80f1a72d69fdbd520a73bd7ab494c5716cd23af19b3df3b7fc072fe5",
+    "poses": {
+      "5:0": {
+        "phase": 0,
+        "support": "reach",
+        "sole": null,
+        "hip": [157, 162],
+        "shoulder": [152, 108],
+        "elbow": [144, 127],
+        "free": [119, 157],
+        "kneeNear": [211, 194],
+        "kneeFar": [115, 206],
+        "near": [255, 247],
+        "far": [68, 247]
+      },
+      "5:1": {
+        "phase": 1,
+        "support": "near",
+        "sole": [178, 263],
+        "hip": [158, 166],
+        "shoulder": [151, 111],
+        "elbow": [144, 133],
+        "free": [119, 156],
+        "kneeNear": [183, 196],
+        "kneeFar": [137, 197],
+        "near": [178, 250],
+        "far": [100, 183]
+      },
+      "5:2": {
+        "phase": 2,
+        "support": "near",
+        "sole": [150, 263],
+        "hip": [154, 161],
+        "shoulder": [153, 106],
+        "elbow": [145, 128],
+        "free": [109, 162],
+        "kneeNear": [150, 203],
+        "kneeFar": [203, 165],
+        "near": [150, 250],
+        "far": [187, 216]
+      },
+      "5:3": {
+        "phase": 3,
+        "support": "near",
+        "sole": null,
+        "hip": [156, 157],
+        "shoulder": [151, 103],
+        "elbow": [140, 128],
+        "free": [96, 156],
+        "kneeNear": [134, 203],
+        "kneeFar": [205, 159],
+        "near": [109, 249],
+        "far": [224, 210]
+      },
+      "5:4": {
+        "phase": 4,
+        "support": "reach",
+        "sole": null,
+        "hip": [155, 162],
+        "shoulder": [151, 110],
+        "elbow": [142, 128],
+        "free": [106, 163],
+        "kneeNear": [118, 201],
+        "kneeFar": [211, 196],
+        "near": [66, 249],
+        "far": [257, 247]
+      },
+      "5:5": {
+        "phase": 5,
+        "support": "far",
+        "sole": [179, 263],
+        "hip": [158, 167],
+        "shoulder": [152, 110],
+        "elbow": [142, 131],
+        "free": [116, 159],
+        "kneeNear": [141, 202],
+        "kneeFar": [185, 196],
+        "near": [98, 201],
+        "far": [179, 250]
+      },
+      "5:6": {
+        "phase": 6,
+        "support": "far",
+        "sole": [149, 263],
+        "hip": [155, 163],
+        "shoulder": [152, 108],
+        "elbow": [144, 129],
+        "free": [112, 159],
+        "kneeNear": [203, 164],
+        "kneeFar": [147, 202],
+        "near": [192, 219],
+        "far": [149, 250]
+      },
+      "5:7": {
+        "phase": 7,
+        "support": "far",
+        "sole": null,
+        "hip": [154, 162],
+        "shoulder": [155, 104],
+        "elbow": [144, 126],
+        "free": [120, 155],
+        "kneeNear": [210, 161],
+        "kneeFar": [132, 204],
+        "near": [230, 211],
+        "far": [95, 248]
+      }
+    }
+  }
+}

@@ -1,3 +1,17 @@
+## Coordenação em casa · 19/12/2026
+
+Neste computador, este protocolo e as identidades abaixo prevalecem sobre os caminhos e cortes históricos. Versão de partida `ac0c8ea` da master do GitHub. As duas cópias são completas. A configuração parcial do computador do serviço permanece específica daquela máquina.
+
+| Conversa autorizada | Raiz | Branch local |
+| --- | --- | --- |
+| Chaos Crawl Principal | `C:/Users/Robson/Documents/ChatGPT/Hack Slash` | `codex/corrige-recarga-corte-duplo-e-inventario` |
+| Chaos Crawl 2 | `C:/Users/Robson/.codex/worktrees/65a2/Hack Slash` | `codex/balanceamento-pool-inimigos` |
+
+1. A Principal organiza a fila e pode encaminhar à Chaos Crawl 2 tarefas que o usuário já autorizou. Informar ID, base, trechos reservados, limites e critérios de entrega. Manter a confirmação de escopo para novos trabalhos. A segunda conversa continua responsável pelos pedidos feitos diretamente nela.
+2. Consultar os dois `STATUS_FRENTE.md`, o planejamento central e a skill portátil da Principal. Cada frente registra início, bloqueios e fechamento em seu próprio status e revisão. A Frente 2 avisa a Principal ao reservar uma tarefa, encontrar bloqueio relevante e concluir, inclusive em pedidos diretos. A entrega informa ID, versão de partida, mudanças, testes, limites e o que está pronto para importar.
+3. Antes do envio, verificar nome, pasta e o campo `ownerThreadId` de `codex-thread.json` no diretório retornado por `git rev-parse --absolute-git-dir` da destinatária. Usar apenas as duas conversas locais acima e o canal de mensagens do Codex, dentro da autorização do usuário. Se indisponível, registrar aviso pendente e informar ao usuário. Evitar respostas automáticas em cadeia. Nenhuma terceira frente ou subagente.
+4. A Principal compara diferenças reais contra o manifesto da última sincronização, inclusive edições sem commit. Ao integrar, preservar mudanças compatíveis e consultar o usuário se houver intenções incompatíveis. A entrega de uma tarefa não sincroniza os arquivos. Publicação e sincronização reversa dependem de pedido próprio. No próximo computador, identificar as cópias reais em uso e seguir o protocolo da máquina correspondente.
+
 # Principal e Frente 2 · 14/12/2026
 
 Esta é a organização vigente no PC do serviço. Os registros anteriores com três frentes são históricos. A base inicial de 14/12 foi `061b568`. Para o corte de 18/12, consulte o [registro da sincronização](docs/publicacoes/20261218/README.md) e o manifesto privado vigente. O checkout de referência mantém o Git comum e não é uma frente ativa.

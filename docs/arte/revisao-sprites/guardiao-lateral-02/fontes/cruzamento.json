@@ -1,0 +1,16 @@
+{
+  "source": "exec-7c54c255-8de8-4250-abdb-0ab56c271ff1.png",
+  "sha256": "b9178791049bef1e108a6295dc15abbae8e89fe8687a685db95399d196f898c1",
+  "refs": [
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/primeira.png",
+      "sha256": "4a04873f8118f65356af0304c09abc9e311e076cf3d870191710f1dec6e85763"
+    },
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/passagem.png",
+      "sha256": "cce55aa6bc960f7159e1d77be2eca06a5c8dc905a50235102fc1f111fe706222"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Edit medium of these supplied two animation sheets: keep exactly the FIRST reference upper body art throughout, identical face and its small size relative to shoulders, same exact expression / ear / short hair / face / warm steel / vermilion cloak, near arm always bent FORWARD as if holding sword but hand empty. Create a new 2 by 2 transparent sprite sheet, four right-facing full-body poses, all safe margins and same character scale. No shadows, grids or text, no weapon. Need 4 MID-STRIDE RUN POSES ONLY. Absolutely NO STRAIGHT EXTENDED FORWARD LEGS. The two poses on the LEFT have one weight bearing foot BELOW HIPS, other in air, calf overlap. The two on RIGHT are pushing off. Preserve all clothing detail, dark charcoal blue diamond fabric exposed on both thighs, three steel flaps above it at hip, chainmail in gap, plated steel knee, shin plates and articulated silver boots. All armor on both legs same hue and warm silver, minor shading ONLY, brightness like FIRST image.\nUpper left: Like bottom left of first sheet: near leg planted under body, far leg knee raised. Bring the raised boot BACK half a boot length, so its HEEL is just obscured behind the calf of the standing leg with the toes of raised boot visible on right and pointing down. Air boot off the ground by one boot length.\nUpper right: like bottom right of FIRST sheet, pushing off on toe with near leg behind. Far bent leg with thigh exposed, shin almost vertical under the knee and toe lifted forward slightly below the other knee. \nBottom left: Like bottom left of SECOND sheet: bright raised leg closest to viewer is crossing in FRONT of the vertical planted leg. Important: move that raised boot forward by half a boot LENGTH so that the ankle armor overlays the shin of the planted leg, hanging toe points downward and slightly forward, just below knee of the standing leg, still in air at least one boot length above ground. It is passing through, between the second sheet's two bottom poses. Retain the raised near thigh pointing up with the waist tasset plates tilting toward viewer's right. \nBottom right: same as bottom right of SECOND sheet, but the lower leg is slightly bent back so its ankle is just behind the raised knee. Far leg pushing off behind. Retain the small original head and natural steep brow of FIRST reference not the larger one in second. No mirroring."
+}

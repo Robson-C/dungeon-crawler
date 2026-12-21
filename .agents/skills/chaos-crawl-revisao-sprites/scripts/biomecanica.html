@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaos Crawl · Laboratório de corrida</title>
+<style>
+*{box-sizing:border-box}body{background:#0b1319;color:#f5efde;font:15px/1.4 system-ui;margin:0}
+main{max-width:1120px;margin:auto;padding:24px}h1{font: bold 34px Georgia;margin:4px 0 16px}
+small{letter-spacing:.15em;text-transform:uppercase;color:#daaf68}button,select,label{font:inherit;color:inherit}
+button,select{background:#182832;border:1px solid #475962;border-radius:6px;padding:7px 13px;cursor:pointer}
+button[aria-pressed=true],#play{color:#161e22;background:#f4c875;border-color:#f4c875;font-weight:700}
+button:hover,select:hover{border-color:#f4c875}nav,header,footer,#legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+header{justify-content:space-between}#tabs{display:flex;gap:8px;flex-wrap:wrap}
+input{accent-color:#ffcd75}#views{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+figure{margin:0;background:#10222b;border:1px solid #324851;border-radius:8px;overflow:hidden;min-width:0}
+figure:nth-child(2){border-color:#f4c875}figcaption{display:flex;justify-content:space-between;background:#1a303a;padding:9px 12px}
+canvas{width:100%;display:block}#steps{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:12px 0}
+#steps button{padding:7px 2px;font-variant-numeric:tabular-nums}#steps span{display:block;font-size:12px}
+#steps .flag{border-bottom:3px solid #ff8d67}#metrics{padding:14px 18px;background:#14242d;border-left:3px solid #f4c875;border-radius:3px}
+#metrics strong{color:#ffd891}#notes{margin:7px 0 0;color:#e4d6c2}footer,#legend{color:#b6c8cd;font-size:13px}#status{color:#ffbd94}
+@media(max-width:720px){main{padding:12px}#steps{grid-template-columns:repeat(4,1fr)}figcaption{padding:5px;font-size:11px}#views{gap:3px}}
+</style>
+<main>
+<small>Chaos Crawl &nbsp; / &nbsp; Revisão de movimento</small>
+<header><h1>Corrida lateral</h1><div id="tabs"></div></header>
+<nav aria-label="Reprodução">
+<button id="play">Reproduzir</button><button id="prev" aria-label="Voltar um quadro">◀</button><button id="next" aria-label="Avançar um quadro">▶</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value="0.5">½×</option><option value="0.25" selected>¼×</option></select>
+<select id="direction" aria-label="Direção"><option value="L">Direita</option><option value="O">Esquerda</option></select>
+<label><input id="bones" type="checkbox" checked> Articulações</label>
+<label><input id="traces" type="checkbox" checked> Rastros</label>
+<label><input id="armed" type="checkbox"> Espada</label>
+<label><input id="world" type="checkbox" checked> Piso fixo</label>
+</nav>
+<div id="views"><figure><figcaption></figcaption><canvas width="816" height="672"></canvas></figure>
+<figure><figcaption></figcaption><canvas width="816" height="672"></canvas></figure>
+<figure><figcaption></figcaption><canvas width="816" height="672"></canvas></figure></div>
+<div id="legend"><span style="color:#61e3da">● Perna próxima</span><span style="color:#ffa25c">● Perna distante</span><span style="color:#f4e29a">● Tronco e braço armado</span><span>Traços pontilhados mostram as duas fases anteriores.</span></div>
+<div id="steps"></div>
+<section id="metrics"><strong id="pair"></strong><div id="notes"></div></section>
+<footer><span id="status"></span>Marcos anatômicos estimados. O cabo segue o registro do jogo. Com piso fixo, os três quadros incluem o avanço do herói em relação ao quadro central. A barra coral indica uma transição a revisar.</footer>
+</main>
+<script>
+"use strict";
+const {cases,scale}=__CASES__;
+const el=id=>document.getElementById(id),labels=["Anterior","Atual","Seguinte"];
+const figures=Array.from(document.querySelectorAll("figure"));
+let selected=0,pos=5,playing=false,elapsed=0,last=null,request=null;
+const rows=()=>cases[selected].report.views[el("direction").value].rows;
+const at=i=>rows()[(i+8)%8];
+const colors=["#61e3da","#ffa25c","#f4e29a"];
+function render(i,slot){
+  const frame=at(i),fig=figures[slot],g=fig.querySelector("canvas").getContext("2d");
+  fig.querySelector("figcaption").textContent=labels[slot]+"  ·  "+frame.pose;
+  const mirror=el("direction").value==="O",sign=mirror?-1:1,world=el("world").checked;
+  const shift=world?8*sign*(slot===0?-frame.advance:slot===2?at(i-1).advance:0):0;
+  const x=136+shift;
+  g.setTransform(3,0,0,3,0,0);g.clearRect(0,0,272,224);
+  g.fillStyle="#28434b";g.fillRect(0,200,272,1);
+  for(let c=10;c<272;c+=18)g.fillRect(c,201,1,5);
+  const image=cases[selected].images[el("armed").checked?0:1];
+  if(image.complete&&image.naturalWidth)g.drawImage(image,(i+8)%8*272,mirror?224:0,272,224,shift,0,272,224);
+  function project(p,dx=0){return [x+sign*((p[0]-160)*8*scale-dx),200+(p[1]-264)*8*scale];}
+  function joint(p,color){
+    g.beginPath();g.arc(...project(p),2.8,0,2*Math.PI);g.fillStyle=color;g.fill();g.strokeStyle="#08161d";g.lineWidth=1;g.stroke();
+  }
+  for(const [keys,color] of [[["hip","kneeFar","far"],colors[1]],[["hip","kneeNear","near"],colors[0]],[["hip","shoulder","elbow","hand"],colors[2]]]){
+    if(el("traces").checked)for(const key of keys.slice(1)){
+      let dx=0;g.beginPath();g.setLineDash([2,2]);g.strokeStyle=color;g.lineWidth=1.1;
+      for(let j=0;j<=2;j++){
+        const p=at(i-j).marks[key];if(!p)break;
+        if(j&&world)dx+=8*at(i-j).advance;
+        if(!j)g.moveTo(...project(p,dx));else g.lineTo(...project(p,dx));
+      }
+      g.stroke();g.setLineDash([]);
+    }
+    if(!el("bones").checked)continue;
+    let old=null;
+    for(const key of keys){
+      const p=frame.marks[key];
+      if(p&&old){g.beginPath();g.moveTo(...project(old));g.lineTo(...project(p));g.strokeStyle=color;g.lineWidth=1.7;g.stroke();}
+      if(p)joint(p,color);old=p;
+    }
+  }
+  if(el("bones").checked&&frame.marks.free)joint(frame.marks.free,"#e0d0f3");
+  if(frame.marks.sole){g.fillStyle=frame.marks.support==="near"?colors[0]:colors[1];g.fillRect(project(frame.marks.sole)[0]-7,199,14,3);}
+}
+function show(){
+  const r=at(pos),f=r.flags.map(z=>z.detail);
+  for(let i=0;i<3;i++)render(pos+i-1,i);
+  rows().forEach((row,i)=>{
+    const button=el("steps").children[i];button.setAttribute("aria-pressed",String(i===pos));
+    button.className=row.flags.length?"flag":"";
+    button.textContent=row.pose;const tag=document.createElement("span");tag.textContent=row.phase||"sem fase";button.append(tag);
+  });
+  el("pair").textContent=r.from+" → "+r.pose+"   ·   "+at(pos-1).ms+" ms   ·   Δx das botas no atlas   "+(r.dx.near??"—")+" / "+(r.dx.far??"—")+" px";
+  const missing=r.missing.length?" · Conferir "+r.missing.map(k=>k==="sole"?"saída da sola":k).join(", "):"";
+  el("notes").textContent=(f.join("  ·  ")||"Sem alerta automático nesta transição")+missing;
+  el("status").textContent="Avaliação visual pendente.";
+}
+function pause(){if(request!==null)cancelAnimationFrame(request);request=null;playing=false;last=null;elapsed=0;el("play").textContent="Reproduzir";}
+function seek(i){pause();pos=(i+8)%8;show();}
+function tick(now){
+  if(!playing)return;
+  if(last!==null)elapsed+=Math.min(now-last,500)*Number(el("speed").value);
+  last=now;
+  const previous=pos;
+  while(elapsed>=at(pos).ms){elapsed-=at(pos).ms;pos=(pos+1)%8;}
+  if(previous!==pos)show();request=requestAnimationFrame(tick);
+}
+for(let i=0;i<8;i++){const b=document.createElement("button");b.onclick=()=>seek(i);el("steps").append(b);}
+cases.forEach((c,i)=>{
+  const b=document.createElement("button");b.textContent=c.title;el("tabs").append(b);
+  b.onclick=()=>{selected=i;Array.from(el("tabs").children).forEach((node,k)=>node.setAttribute("aria-pressed",String(k===i)));seek(pos);};
+  c.images=c.films.map(url=>{const im=new Image();im.onload=show;im.src=url;return im;});
+});
+el("prev").onclick=()=>seek(pos-1);el("next").onclick=()=>seek(pos+1);
+el("play").onclick=()=>{if(playing)pause();else{playing=true;el("play").textContent="Pausar";request=requestAnimationFrame(tick);}};
+for(const id of ["direction","traces","bones","armed","world"])el(id).onchange=show;
+el("tabs").children[0].onclick();
+</script></html>

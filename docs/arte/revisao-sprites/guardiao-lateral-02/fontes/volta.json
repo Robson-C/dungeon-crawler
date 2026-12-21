@@ -1,0 +1,16 @@
+{
+  "source": "exec-57c9378d-ba20-4c48-90f3-616c2d4d0962.png",
+  "sha256": "b69d7aaa46fa5ae8e5b1e04a93a1f598176912dd4489fdc0cb5d48c0fba5f382",
+  "refs": [
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/primeira.png",
+      "sha256": "4a04873f8118f65356af0304c09abc9e311e076cf3d870191710f1dec6e85763"
+    },
+    {
+      "file": "docs/arte/revisao-sprites/guardiao-lateral-02/fontes/segunda.png",
+      "sha256": "b8268ac30414c5c97913587274263c90289397ca784efed48a03ff09ea446ad9"
+    }
+  ],
+  "transparent_background": true,
+  "prompt": "Edit this exact same detailed fantasy knight sprite sheet for animation. First sheet is the CANONICAL body and arms. Need one new sheet of FOUR complete running figures on transparent background 2x2 EXACT same positions, scale, style, spacing, identical right-facing knight, neutral warm lighting, no shadows or props, full body NOT touching cell edges. The critical instruction: COPY THE FIRST SHEET FROM THE WAIST UP EXACTLY. In every pose the NEAR shoulder pauldron and NEAR elbow point down, near FOREARM BENDS FORWARD, near empty clenched gauntlet in FRONT OF BELLY at the belt ready to hold a sword. Far arm BEHIND, always BELOW the red cape with empty hand. No swapping arms. Face, hair, ear and size of his small head must be identical to FIRST reference, same profile looking right. No weapons. SECOND image is reference ONLY for legs. Differentiate the legs in DEPTH. The knee/shin/boot facing us (near) should show outer face of its knee plate, side rivet on shin cuff and ankle, full warm silver, bright, in front of other leg. Far boot same identical steel with slightly more shadow. No over-darkening. Keep the THREE same waist tasset plates, tiny chain mail skirt and EXPOSED dark blue diamond-quilted THIGHS, NO METAL THIGHS. Knee guards and steel boots same design on BOTH legs. Four different new poses of the SECOND half of a RIGHT-facing run. Top LEFT: full extension, NEAR leg all the way BACK, far leg in front extended striking heel. Top RIGHT: FAR foot planted on ground a short step ahead of hips, NEAR trailing leg partially flexed, toe lifting from ground. Bottom LEFT: FAR foot planted on ground directly under hips, NEAR thigh clearly crossing IN FRONT of it with NEAR knee raised forward, NEAR shin folded back diagonally pointing down and back, NEAR boot off ground just behind supporting calf. Bottom RIGHT: FAR leg back pushing off on toe, NEAR thigh at front, NEAR knee high, lower leg swinging forward and down with a clearly bent knee, heel not landing yet. Maintain same head, body, and especially both arms exactly like FIRST sheet across all poses, only subtle slight variation in fist height and cape waving. Keep entire silhouettes in frame with clear margins. No text or grid."
+}

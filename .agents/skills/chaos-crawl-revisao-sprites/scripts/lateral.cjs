@@ -72,4 +72,19 @@ function lateral(frames,poses,read,rotation,warn){
   if(rotation===0)warn(0,"ângulo constante · conferir balanço e braço livre");
   return {legs,bands,freeHand:"marcar em relação ao quadril e conferir o braço sem espada"};
 }
-module.exports={lateral,freeArm,anatomy};
+// Pares opostos em células 320 × 288, anotados a partir das pernas reais.
+// A projeção em duas dimensões permite conferir também as fases de passagem.
+function alternancia(feet){
+  const vectors=Array.from({length:8},(_,i)=>{
+    const f=feet?.[i];
+    if(![f?.near,f?.far].every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))return null;
+    return f.near.map((x,j)=>x-f.far[j]);
+  });
+  return vectors.slice(0,4).map((a,i)=>{
+    const b=vectors[i+4],pair=[i,i+4];
+    if(!a||!b||Math.min(Math.hypot(...a),Math.hypot(...b))<16)return {pair,status:"inconclusivo"};
+    const cos=(a[0]*b[0]+a[1]*b[1])/(Math.hypot(...a)*Math.hypot(...b));
+    return {pair,status:cos<-.5?"alterna":"rever apoio"};
+  });
+}
+module.exports={lateral,freeArm,anatomy,alternancia};
