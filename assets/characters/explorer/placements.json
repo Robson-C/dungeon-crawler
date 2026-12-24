@@ -687,96 +687,136 @@
       "row": 3,
       "pose": 1,
       "sourceCell": {
-        "file": "diagonal-03/corrida.png",
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
         "left": 0,
         "top": 0,
-        "width": 627,
-        "height": 627
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 99,
-        "top": 40,
-        "width": 411,
-        "height": 537
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.43202979515828677,
-      "left": 63,
-      "top": 31,
-      "width": 178,
-      "height": 232,
-      "baseline": 263
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          164,
+          138
+        ],
+        "cell": [
+          164,
+          138
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 2,
       "sourceCell": {
-        "file": "diagonal-03/corrida.png",
-        "left": 627,
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
+        "left": 320,
         "top": 0,
-        "width": 627,
-        "height": 627
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 99,
-        "top": 41,
-        "width": 372,
-        "height": 534
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.42696629213483145,
-      "left": 65,
-      "top": 37,
-      "width": 159,
-      "height": 228,
-      "baseline": 265
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          154,
+          153
+        ],
+        "cell": [
+          154,
+          153
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 3,
       "sourceCell": {
-        "file": "diagonal-03/corrida.png",
-        "left": 0,
-        "top": 627,
-        "width": 627,
-        "height": 627
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
+        "left": 640,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 98,
-        "top": 38,
-        "width": 403,
-        "height": 544
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.43014705882352944,
-      "left": 61,
-      "top": 29,
-      "width": 173,
-      "height": 234,
-      "baseline": 263
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          137,
+          154
+        ],
+        "cell": [
+          137,
+          154
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 4,
       "sourceCell": {
-        "file": "diagonal-03/corrida.png",
-        "left": 627,
-        "top": 627,
-        "width": 627,
-        "height": 627
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
+        "left": 960,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 105,
-        "top": 38,
-        "width": 389,
-        "height": 541
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.4269870609981516,
-      "left": 66,
-      "top": 34,
-      "width": 166,
-      "height": 231,
-      "baseline": 265
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          156,
+          157
+        ],
+        "cell": [
+          156,
+          157
+        ]
+      }
     },
     {
       "view": "southeast",

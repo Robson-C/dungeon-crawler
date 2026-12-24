@@ -1,8 +1,72 @@
+## Oscilação da cabeça · Ativa localmente
+
+[Aplicação](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md). Correção aprovada e aplicada na Principal local sobre f5029eb. Somente corrida diagonal inferior do Ferreiro e Acumulador humanos, 3:1–3:4 e espelho. Atlas, derivados 50%, placements e registros de resolução. Topo oscila 6 px no original e 3 px na redução. A igualdade exata por fase na redução falhou no Ferreiro. A comparação facial com o primeiro quadro indicou deslocamentos verticais 0/2/−1/2 e 0/3/−1/3 respectivamente, até 1 px da referência 0/3/0/3. Mantida a pintura aprovada. 16 células conferidas, 164 preservadas e 400 transições no visor simulado. Sem partida manual ou publicação. Backup seletivo dos oito arquivos em codex-backups/diagonal-cabeca-05-ativa.
+
+## Movimento da cabeça · Ferreiro e Acumulador
+
+[Comparativo](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md). Prévia isolada sobre f5029eb e pintura 02 ativa. Aventureiro como referência. Topo do Ferreiro 26/27/27/27 → 23/29/23/29 e do Acumulador 27/27/28/27 → 24/30/24/30. Skill local de revisão e continuidade atualizadas. 24 ciclos no visor simulado, pranchas revisadas nos dois sentidos com e sem espada. Sem navegador ou mudança no jogo. Backup dos documentos e skill em codex-backups/diagonal-cabeca-05. Aguardar avaliação.
+
+## Corrida diagonal inferior · Pintura 02 ativa
+
+[Relatório](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/README.md). Pintura 02 aprovada e aplicada na Principal local sobre f5029eb. Ferreiro e Acumulador humanos, corrida diagonal inferior 3:1 a 3:4 e espelho. Atlas original e 50%, placements e registros de resolução. Punhos, tempo e outros movimentos preservados. Verificação de pixels visíveis passou em 16 células alteradas e 164 preservadas. Visor simulado com dez classes, 400 transições e inspeção das duas direções com e sem espada. Sem partida manual, sincronização ou publicação. Reversão seletiva dos oito arquivos de aplicação pelo backup codex-backups/diagonal-pintura02-ativa.
+
+## Ferreiro e Acumulador · Prévia 02 em avaliação (histórico)
+
+[Oito pinturas completas](humanos-diagonal-inferior-05-pintura-02/README.md) sobre o modelo 05. O usuário aprovou as outras oito classes. A montagem anterior destas duas continua ativa com defeitos de luva, bolsa e ferramentas. Apenas prévia autorizada. 76 hashes, 96 composições e 36 ciclos simulados. Sem aplicação ou publicação. Backup seletivo dos registros em codex-backups/humanos-diagonal-inferior-05-pintura-02. Aguardar avaliação.
+
+## Corrida diagonal inferior humana · Ativa na Principal local
+
+[Dez classes e validação](humanos-diagonal-inferior-05/README.md). Células 3:1 a 3:4 e espelho com o movimento 05, ferramentas do Ferreiro e bolsa do Acumulador corrigidas. Ciclo de 500 ms. Demais movimentos preservados.
+
+Aplicação autorizada sobre f5029eb. 80 células nas duas resoluções, 820 intactas e 400 transições no visor simulado. Sem partida manual ou publicação. Backup seletivo codex-backups/humanos-diagonal-inferior-05. Próximo passo disponível para avaliação no jogo.
+
+## Humano · Sete classes · Prévia em avaliação
+
+Base f5029eb. Alquimista aprovado. [28 pinturas da diagonal inferior](humano-rig-diagonal-05-sete/README.md) autorizadas sobre a 05. 213 hashes, 224 composições, 28 armas e 36 ciclos simulados. Variações em acessórios. Sem partida, instalação ou publicação. Aguardar avaliação. Reversão pela retirada da prévia e restauração seletiva dos registros em codex-backups/humano-rig-diagonal-05-sete.
+
+## Humano · Alquimista · Prévia em avaliação
+
+Base f5029eb. Usuário aprovou a diagonal 05 e autorizou [estudo do Alquimista](humano-rig-diagonal-05-alquimista/README.md). Mesmos contornos, arma e poses. 162 hashes, 96 composições e 36 ciclos simulados. Variação nos frascos. Sem partida, aplicação ou publicação. Aguardar avaliação. Reversão pela retirada da prévia e restauração seletiva dos três registros em codex-backups/humano-rig-diagonal-05-alquimista.
+
+## Humano · rig diagonal 05 · Prévia isolada para avaliação
+
+Base f5029eb. [Prévia e testes](humano-rig-diagonal-05/README.md). Pintura das duas classes, movimento da 04 e espada em primeiro plano. 126 hashes, 96 composições, 36 ciclos simulados. Reuso técnico de 12 camadas com cores do Alquimista, sem validar roupa completa. Sem partida, integração ou publicação. Backup privado codex-backups/humano-rig-diagonal-05. Para reverter, restaurar apenas as entradas dos três registros e retirar a pasta isolada. Aguardando avaliação visual.
+
 # Revisão de sprites dos heróis
+
+## Humano · diagonal inferior · materiais
+
+[Prévia 04](humano-rig-diagonal-04/README.md) em avaliação. Movimento da 03 preservado. Sem ativação.
+
+## Humano · diagonal inferior · ombros e capa
+
+[Prévia 03](humano-rig-diagonal-03/README.md) em avaliação, com os movimentos da 02 preservados. Sem ativação.
+
+## Humano · diagonal inferior · braços compartilhados
+
+Pernas da 01 aprovadas e preservadas. [Prévia 02](humano-rig-diagonal-02/README.md) em avaliação. Sem ativação.
+
+## Humano · Aventureiro diagonal inferior 3:2 · 22/12/2026
+
+[Prévia 03](aventureiro-se32-previa-03/README.md) reprovada por proporção da perna. [Prova de movimento comum](humano-rig-diagonal-01/README.md) com pernas aprovadas, sem ativação.
+
+[Esqueleto isolado](aventureiro-se32-esqueleto-02/README.md) aprovado para a prévia pintada. [Pernas separadas](aventureiro-se32-esqueleto-02/pernas.png). [Pintura 02](aventureiro-se32-previa-02/comparar.html) reprovada por avanço excessivo do joelho e projeção do calcanhar. [Guia sobreposto](aventureiro-se32-previa-02/guia-pintura.png). Sem ativação.
+
+## Humano · Aventureiro diagonal inferior 3:2 · 21/12/2026
+
+[Proposta dos quatro quadros](aventureiro-se32-previa-01/comparar.html) com o joelho mais à frente no segundo. [Verificações](aventureiro-se32-previa-01/README.md). Reprovada por Robson em 22/12. Canela ilegível e pé desproporcional. Não aplicar.
+
+## Humano · Aventureiro lateral 09 · 21/12/2026
+
+[Visor](aventureiro-lateral-09/comparar.html) e [passagem que motivou a revisão](aventureiro-lateral-09/passagem.png). Oito figuras desenhadas inteiras sobre o guia lateral. [Diferenças e limites](aventureiro-lateral-09/README.md). Aprovada e ativa na Principal. [Revisão com espada](aventureiro-ativo-09/human-adventurer/revisao.html). A 04 fica como comparação histórica.
+
+## Humano · Aventureiro lateral 08 · 21/12/2026
+
+[Prévia sobre o guia aprovado](aventureiro-lateral-08/comparar.html) reprovada por Robson. Na passagem, o braço distante parece interrompido e as juntas denunciam a montagem. [Relatório](aventureiro-lateral-08/README.md) com as oito poses, espelhos, apoios e avisos nas duas recuperações. A 04 estava ativa nessa etapa. A 07 permanece disponível como tentativa anterior. As demais poses não foram alteradas.
 
 ## Principal · integração sobre ac0c8ea
 
-[Guia humano 02](humano-esqueleto-02/comparar.html) com 49 poses. Oito laterais aprovadas e 41 em avaliação. [Aventureiro 07](aventureiro-lateral-07/comparar.html) em avaliação sobre a 04. As tentativas 05 e 06 ficam como evidência. Nenhuma dessas prévias está no jogo.
+[Guia humano 02](humano-esqueleto-02/comparar.html) com 49 poses. Oito laterais aprovadas e 41 em avaliação. [Aventureiro 07](aventureiro-lateral-07/comparar.html) substituído pela 09. As tentativas 05 e 06 ficam como evidência. Nenhuma dessas prévias está no jogo.
 
 ## Humano · guia lateral 01
 

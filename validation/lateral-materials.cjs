@@ -43,8 +43,9 @@ async function pixels(input){
 }
 async function check(){
   const base=await require("../tools/pack-explorer-lateral.cjs")({original:true});
-  const full=manifest.characters["human-adventurer"].lateral;
-  for(const [kind,file,original] of [["full",full,base.packed],["game",manifest.sources[full].file,base.half]]){
+  // A calibração de cores de 03 para 04 preservava alfa. A 09 tem desenhos novos.
+  const ref="docs/arte/revisao-sprites/aventureiro-lateral-05/base/";
+  for(const [kind,file,original] of [["full",ref+"original.webp",base.packed],["game",ref+"original-50.webp",base.half]]){
     const a=await pixels(original),b=await pixels(path.join(root,file));
     assert.equal(a.data.length,b.data.length);
     for(let j=3;j<a.data.length;j+=4)assert.equal(a.data[j],b.data[j]);

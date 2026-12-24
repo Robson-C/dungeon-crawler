@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Corrida diagonal · Humano</title>
+<style>
+*{box-sizing:border-box}body{background:#091618;color:#f0d9b0;font:16px Georgia;margin:4vh auto;padding:0 14px;max-width:940px}h1{font-size:clamp(24px,4vw,35px);margin:6px 0 18px}small{color:#a4b8b2;letter-spacing:2px;font:small-caps 14px Georgia}section,nav,footer{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}section{gap:1px;background:#43514a;border:1px solid #576058;margin:16px 0}article{flex:1;text-align:center;background:radial-gradient(ellipse,#20383b,#102126);min-width:0}h2{font-size:21px;margin:14px 0 0}canvas{width:100%;max-width:440px;display:block;margin:auto}select,button{color:#efd7ac;background:#162729;border:1px solid #766347;border-radius:4px;font:inherit;padding:8px 13px;cursor:pointer}button.active,button:hover{background:#523722;color:#ffe8b9;border-color:#e5b25f}footer{margin:18px 0;color:#aac0b9;font-size:15px}p{text-align:center;color:#b3c8bf;line-height:1.5}b{color:#f5d490}
+</style><small>CHAOS CRAWL  /  ESTUDO 02 · BRAÇOS</small><h1>Humano · Corrida diagonal</h1>
+<nav><select aria-label="Camada" id="mode"><option value="figuras">Proposta sem espada</option><option value="armados">Proposta com espada</option><option value="guia">Guia dos braços</option><option value="originais">Prévia 01 · braços antigos</option></select>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5" selected>½×</option><option value=".25">¼×</option></select>
+<button id="flip">Espelhar</button><button id="zoom">Escala 50%</button></nav>
+<section><article><h2>Aventureiro</h2><canvas width="640" height="576"></canvas></article><article><h2>Guardião</h2><canvas width="640" height="576"></canvas></article></section>
+<nav><button id="play">Pausar</button><button data-i="0">3:1</button><button data-i="1">3:2</button><button data-i="2">3:3</button><button data-i="3">3:4</button></nav>
+<footer>Clique em um quadro para pausar. Use as setas para avançar ou voltar e espaço para reproduzir.</footer>
+<p><b>Braços e pernas com movimento compartilhado.</b> Pernas da prévia 01 preservadas.<br>Na sobreposição, verde e dourado identificam o braço armado e o livre, respectivamente.</p>
+<script>
+const el=id=>document.getElementById(id),buttons=[...document.querySelectorAll('[data-i]')],can=[...document.querySelectorAll('canvas')],images={};
+let i=0,run=true,flip=false,small=false,prev=0,time=0;
+function paint(){
+ const im=images[el('mode').value];if(!im?.naturalWidth)return;
+ can.forEach((c,k)=>{let g=c.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,640,576);g.translate(320,288);g.scale(flip?-2:2,2);g.drawImage(im,320*i,k*288,320,288,-160,-144,320,288);c.style.maxWidth=small?'160px':'440px'});
+ buttons.forEach((b,n)=>b.classList.toggle('active',i===n));el('play').textContent=run?'Pausar':'Reproduzir';
+}
+for(const o of el('mode').options){let im=images[o.value]=new Image();im.onload=paint;im.src=o.value+'.png'}
+function frame(n){i=(n+4)%4;run=false;time=0;paint()}
+buttons.forEach((b,n)=>b.onclick=()=>frame(n));
+el('play').onclick=()=>{run=!run;paint()};el('mode').onchange=paint;
+el('flip').onclick=()=>{flip=!flip;el('flip').classList.toggle('active',flip);paint()};
+el('zoom').onclick=()=>{small=!small;el('zoom').textContent=small?'Ampliar':'Escala 50%';paint()};
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(e.code==='Space'){e.preventDefault();el('play').click()}if(e.key==='ArrowLeft')frame(i-1);if(e.key==='ArrowRight')frame(i+1)};
+function loop(t){if(run&&prev){time+=Math.min(100,t-prev)*Number(el('speed').value);if(time>=125){time-=125;i=(i+1)%4;paint()}}prev=t;requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></html>

@@ -1,0 +1,238 @@
+{
+  "method": "leitura-cega",
+  "sha256": "03516e0f113d63c1e851ffbf797daac24db63b6ea2a307ad545369f31c5c5d55",
+  "poses": {
+    "5:0": {
+      "hip": [
+        156,
+        146
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          209,
+          164
+        ],
+        "boot": [
+          254,
+          221
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          126,
+          190
+        ],
+        "boot": [
+          67,
+          217
+        ],
+        "loaded": false
+      }
+    },
+    "5:1": {
+      "hip": [
+        160,
+        157
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          202,
+          188
+        ],
+        "boot": [
+          192,
+          253
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          160,
+          201
+        ],
+        "boot": [
+          106,
+          185
+        ],
+        "loaded": false
+      }
+    },
+    "5:2": {
+      "hip": [
+        156,
+        146
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          159,
+          188
+        ],
+        "boot": [
+          145,
+          250
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          197,
+          159
+        ],
+        "boot": [
+          185,
+          220
+        ],
+        "loaded": false
+      }
+    },
+    "5:3": {
+      "hip": [
+        158,
+        144
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          155,
+          194
+        ],
+        "boot": [
+          100,
+          244
+        ],
+        "loaded": true
+      },
+      "far": {
+        "knee": [
+          226,
+          129
+        ],
+        "boot": [
+          234,
+          196
+        ],
+        "loaded": false
+      }
+    },
+    "5:4": {
+      "hip": [
+        159,
+        144
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          126,
+          183
+        ],
+        "boot": [
+          77,
+          218
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          211,
+          162
+        ],
+        "boot": [
+          251,
+          223
+        ],
+        "loaded": false
+      }
+    },
+    "5:5": {
+      "hip": [
+        164,
+        151
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          170,
+          192
+        ],
+        "boot": [
+          117,
+          183
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          200,
+          182
+        ],
+        "boot": [
+          192,
+          252
+        ],
+        "loaded": true
+      }
+    },
+    "5:6": {
+      "hip": [
+        162,
+        146
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          205,
+          158
+        ],
+        "boot": [
+          186,
+          216
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          165,
+          187
+        ],
+        "boot": [
+          146,
+          252
+        ],
+        "loaded": true
+      }
+    },
+    "5:7": {
+      "hip": [
+        157,
+        141
+      ],
+      "source": "Leitura do contorno pela cintura, dobras e punhos das botas em quadros.png e espelho.png",
+      "near": {
+        "knee": [
+          224,
+          128
+        ],
+        "boot": [
+          242,
+          198
+        ],
+        "loaded": false
+      },
+      "far": {
+        "knee": [
+          143,
+          186
+        ],
+        "boot": [
+          101,
+          240
+        ],
+        "loaded": true
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Corrida diagonal · Sete classes humanas</title>
+<style>
+*{box-sizing:border-box}body{background:#09171b;color:#f8dbac;font:17px Georgia;margin:3vh auto;padding:0 2%;max-width:1260px}h1{font-size:clamp(22px,3vw,36px);margin:.3em 0}small,p{color:#abd1cb}small{letter-spacing:2px}nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:.45em;margin:14px 0}button,select,a{color:inherit;background:#192d31;border:1px solid #756349;border-radius:4px;font:inherit;padding:.42em .75em;cursor:pointer}button:hover,button.active{background:#5b3d20;border-color:#ffd575}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:6px}article{text-align:center;background:radial-gradient(#244047,#102329);border:1px solid #284044}article:first-child{background:#1e373a;color:#addbd4}canvas{display:block;width:100%;margin:auto}h2{font-size:18px;margin:0 0 14px}main.mini canvas{max-width:160px}main.large{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}footer{font-size:15px}
+</style><small>CHAOS CRAWL · ESTUDO 05</small><h1>Humano · Corrida diagonal inferior</h1>
+<nav><button id="play">Pausar</button><select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5" selected>½×</option><option value=".25">¼×</option></select><button id="weapon">Ocultar espada</button><button id="flip">Espelhar</button><select id="size" aria-label="Tamanho"><option value="">Galeria</option><option value="mini">50%</option><option value="large">Ampliado</option></select></nav>
+<nav><button data-i="0">3:1</button><button data-i="1">3:2</button><button data-i="2">3:3</button><button data-i="3">3:4</button></nav><main></main>
+<footer><a href="figuras-fundo.png">Quatro poses</a><a href="armados-fundo.png">Com espada</a><a href="armados-espelho.png">Espelhadas</a></footer>
+<script>
+const el=id=>document.getElementById(id),frames=[...document.querySelectorAll('[data-i]')],names=['Aventureiro · 05','Elementalista','Berserker','Curandeiro','Ferreiro','Estudioso','Monge','Acumulador'],grid=document.querySelector('main');
+const canvases=names.map(n=>{const a=document.createElement('article'),h=document.createElement('h2'),c=document.createElement('canvas');c.width=640;c.height=576;h.textContent=n;a.append(c,h);grid.append(a);return c});
+let i=0,run=true,flip=false,weapon=true,t=0,last=0;
+const images=[new Image(),new Image()];
+function draw(){
+const img=images[Number(weapon)];if(!img.naturalWidth)return;
+canvases.forEach((c,j)=>{const g=c.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,640,576);g.translate(320,288);g.scale(flip?-2:2,2);g.drawImage(img,i*320,j*288,320,288,-160,-144,320,288)});
+frames.forEach((b,j)=>b.classList.toggle('active',i===j));el('play').textContent=run?'Pausar':'Reproduzir';el('weapon').textContent=weapon?'Ocultar espada':'Mostrar espada';el('flip').classList.toggle('active',flip);
+}
+images.forEach((img,j)=>{img.onload=draw;img.src=(j?'armados':'figuras')+'-visor.png'});
+frames.forEach((b,j)=>b.onclick=()=>{i=j;t=0;run=false;draw()});
+el('weapon').onclick=()=>{weapon=!weapon;draw()};el('play').onclick=()=>{run=!run;draw()};el('flip').onclick=()=>{flip=!flip;draw()};el('size').onchange=()=>grid.className=el('size').value;
+function loop(now){if(run&&last){t+=Math.min(100,now-last)*Number(el('speed').value);if(t>=125){t-=125;i=(i+1)%4;draw()}}last=now;requestAnimationFrame(loop)}requestAnimationFrame(loop)
+</script></html>

@@ -1,3 +1,89 @@
+## Entrega para GitHub · 24/12/2026 · Principal
+
+Base f5029eb. Publicação da master autorizada. Frente 2 na mesma base com registros locais próprios, sem arte ou código pendente de integração. A cópia da Frente 2 permanece intacta. Os relatos de prévia e pendências abaixo são históricos nas etapas já aplicadas.
+
+Para continuar em casa, atualizar a cópia pela master e consultar [movimento 05](docs/arte/revisao-sprites/humano-rig-diagonal-05/README.md), [dez classes humanas](docs/arte/revisao-sprites/humanos-diagonal-inferior-05/README.md), [pintura dos acessórios](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/README.md), [cabeça e gola](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md) e [skill de revisão](.agents/skills/chaos-crawl-revisao-sprites/SKILL.md). A diagonal inferior e o espelho usam quatro quadros nas dez classes. A [lateral 09](docs/arte/revisao-sprites/aventureiro-lateral-09/README.md) vale para o Aventureiro humano. Os estudos anteriores servem para comparação. Não reexecutar empacotadores históricos sobre a arte final.
+
+Validação da versão local antes do envio. Sintaxe JS e JSON, hashes e tamanhos de 11 atlas, lateral e materiais, fase da cabeça, 24 ciclos do comparador e comparação com a cópia anterior (16 células novas e 164 intactas nas duas resoluções de Ferreiro e Acumulador). O visor simulado em processo único encerrou após 80 origens com código -1073740791. Repetição completa aprovada em cinco processos com Aventureiro de controle em cada lote, cobrindo 100 combinações nas oito direções, armas, transições e troca rápida. Sem partida manual. Backup de registros, scripts formatados e teste em codex-backups/diagonal-cabeca-05-ativa-publicacao. Para desfazer a entrega, reverter o commit em nova revisão. Conferir master remota e implantação Pages após o envio.
+
+## Oscilação da cabeça · Ativa localmente
+
+[Aplicação](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md). Correção aprovada e aplicada na Principal local sobre f5029eb. Somente corrida diagonal inferior do Ferreiro e Acumulador humanos, 3:1–3:4 e espelho. Atlas, derivados 50%, placements e registros de resolução. Topo oscila 6 px no original e 3 px na redução. A igualdade exata por fase na redução falhou no Ferreiro. A comparação facial com o primeiro quadro indicou deslocamentos verticais 0/2/−1/2 e 0/3/−1/3 respectivamente, até 1 px da referência 0/3/0/3. Mantida a pintura aprovada. 16 células conferidas, 164 preservadas e 400 transições no visor simulado. Sem partida manual ou publicação. Backup seletivo dos oito arquivos em codex-backups/diagonal-cabeca-05-ativa.
+
+## Movimento da cabeça · Ferreiro e Acumulador
+
+[Comparativo](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md). Prévia isolada sobre f5029eb e pintura 02 ativa. Aventureiro como referência. Topo do Ferreiro 26/27/27/27 → 23/29/23/29 e do Acumulador 27/27/28/27 → 24/30/24/30. Skill local de revisão e continuidade atualizadas. 24 ciclos no visor simulado, pranchas revisadas nos dois sentidos com e sem espada. Sem navegador ou mudança no jogo. Backup dos documentos e skill em codex-backups/diagonal-cabeca-05. Aguardar avaliação.
+
+## Corrida diagonal inferior · Pintura 02 ativa
+
+[Relatório](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/README.md). Pintura 02 aprovada e aplicada na Principal local sobre f5029eb. Ferreiro e Acumulador humanos, corrida diagonal inferior 3:1 a 3:4 e espelho. Atlas original e 50%, placements e registros de resolução. Punhos, tempo e outros movimentos preservados. Verificação de pixels visíveis passou em 16 células alteradas e 164 preservadas. Visor simulado com dez classes, 400 transições e inspeção das duas direções com e sem espada. Sem partida manual, sincronização ou publicação. Reversão seletiva dos oito arquivos de aplicação pelo backup codex-backups/diagonal-pintura02-ativa.
+
+## Ferreiro e Acumulador · Prévia 02 em avaliação (histórico)
+
+[Oito pinturas completas](docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/README.md) sobre o modelo 05. O usuário aprovou as outras oito classes. A montagem anterior destas duas continua ativa com defeitos de luva, bolsa e ferramentas. Apenas prévia autorizada. 76 hashes, 96 composições e 36 ciclos simulados. Sem aplicação ou publicação. Backup seletivo dos registros em codex-backups/humanos-diagonal-inferior-05-pintura-02. Aguardar avaliação.
+
+## Corrida diagonal inferior humana · Ativa na Principal local
+
+[Dez classes e validação](docs/arte/revisao-sprites/humanos-diagonal-inferior-05/README.md). Células 3:1 a 3:4 e espelho com o movimento 05, ferramentas do Ferreiro e bolsa do Acumulador corrigidas. Ciclo de 500 ms. Demais movimentos preservados.
+
+Aplicação autorizada sobre f5029eb. 80 células nas duas resoluções, 820 intactas e 400 transições no visor simulado. Sem partida manual ou publicação. Backup seletivo codex-backups/humanos-diagonal-inferior-05. Próximo passo disponível para avaliação no jogo.
+
+## Humano · Sete classes · Prévia em avaliação
+
+Base f5029eb. Alquimista aprovado. [28 pinturas da diagonal inferior](docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/README.md) autorizadas sobre a 05. 213 hashes, 224 composições, 28 armas e 36 ciclos simulados. Variações em acessórios. Sem partida, instalação ou publicação. Aguardar avaliação. Reversão pela retirada da prévia e restauração seletiva dos registros em codex-backups/humano-rig-diagonal-05-sete.
+
+## Humano · Alquimista · Prévia em avaliação
+
+Base f5029eb. Usuário aprovou a diagonal 05 e autorizou [estudo do Alquimista](docs/arte/revisao-sprites/humano-rig-diagonal-05-alquimista/README.md). Mesmos contornos, arma e poses. 162 hashes, 96 composições e 36 ciclos simulados. Variação nos frascos. Sem partida, aplicação ou publicação. Aguardar avaliação. Reversão pela retirada da prévia e restauração seletiva dos três registros em codex-backups/humano-rig-diagonal-05-alquimista.
+
+## Humano · rig diagonal 05 · Prévia isolada para avaliação
+
+Base f5029eb. [Prévia e testes](docs/arte/revisao-sprites/humano-rig-diagonal-05/README.md). Pintura das duas classes, movimento da 04 e espada em primeiro plano. 126 hashes, 96 composições, 36 ciclos simulados. Reuso técnico de 12 camadas com cores do Alquimista, sem validar roupa completa. Sem partida, integração ou publicação. Backup privado codex-backups/humano-rig-diagonal-05. Para reverter, restaurar apenas as entradas dos três registros e retirar a pasta isolada. Aguardando avaliação visual.
+
+## Humano · rig diagonal 04 · Prévia em avaliação
+
+Base f5029eb. Acabamento isolado da prévia 03 no Aventureiro e Guardião. Materiais compartilhados. Contornos, movimentos, empunhadura e cadência preservados. 95 hashes, 96 renderizações e 36 ciclos do visor simulado. Sem navegador, aplicação no jogo ou publicação. Aguardar avaliação da pintura. [Relatório](docs/arte/revisao-sprites/humano-rig-diagonal-04/README.md). Backup privado codex-backups/humano-rig-diagonal-04. Reversão limitada à pasta 04 e registros novos.
+
+## Humano · rig diagonal 03 · Prévia em avaliação
+
+Base f5029eb. Ajuste isolado da união dos ombros com o tronco e da capa nas duas classes. Ajustados gola, ombreira e balanço da capa. Membros preservados antes das sobreposições. 68 hashes, 96 renderizações, 30 ciclos do visor simulado. Sem navegador, aplicação no jogo, integração ou publicação. Aguardar avaliação. Reversão restrita à pasta 03 e respectivas entradas. [Relatório](docs/arte/revisao-sprites/humano-rig-diagonal-03/README.md). Backup privado codex-backups/humano-rig-diagonal-03.
+
+## Humano · rig diagonal 02 · Braços em avaliação
+
+Base f5029eb. Pernas da 01 aprovadas. Prévia isolada de braços e mãos com movimento comum para Aventureiro e Guardião. Comparados os oito buffers das pernas, 32 leituras de visibilidade, 44 hashes, 96 renderizações e 24 ciclos em DOM simulado. Sem navegador ou partida. Capa fixa com oscilação vertical. [Relatório](docs/arte/revisao-sprites/humano-rig-diagonal-02/README.md). Aguardar avaliação. Backup em codex-backups/humano-rig-diagonal-01-b. Reversão restrita à nova pasta e entradas de registro. Sem ativação, integração ou publicação.
+
+## Humano · rig diagonal 01 · Pernas aprovadas, braços substituídos na prévia 02
+
+Base f5029eb. Quatro poses do Aventureiro e reaproveitamento no Guardião. Pernas com movimento comum e troncos originais individuais. 22 hashes, 96 renderizações, três controles negativos e 24 ciclos do visor simulado conferidos. Sem navegador, ativação, integração ou publicação. Aguardar avaliação de acabamento e fluidez. [Relatório](docs/arte/revisao-sprites/humano-rig-diagonal-01/README.md). Backup privado codex-backups/humano-rig-diagonal-01. Reversão restrita ao diretório da prévia e ao registro desta entrada.
+
+## P-SE32-PINTURA-03-20261222 · Reprovada por proporção da perna
+
+Prévia 03 isolada para o 3:2 do Humano/Aventureiro, aguardando avaliação. Base f5029eb. Joelho intermediário e calcanhar reduzido. Dois sentidos com e sem espada, 36 ciclos no comparador em DOM simulado e Canvas. Só a célula 3:2 difere na simulação. 17 hashes preservados. Sem navegador, ativação, integração ou publicação. Backup privado em codex-backups/P-SE32-PINTURA-03-20261222. [Comparar](docs/arte/revisao-sprites/aventureiro-se32-previa-03/comparar.html).
+
+## P-SE32-PINTURA-02-20261222 · Pintura 02 reprovada
+
+Esqueleto aprovado por Robson. [Pintura 02 da corrida diagonal inferior 3:2](docs/arte/revisao-sprites/aventureiro-se32-previa-02/comparar.html) e [relatório](docs/arte/revisao-sprites/aventureiro-se32-previa-02/README.md) arquivados. Joelho e calcanhar exagerados. Sem aplicação, integração ou publicação.
+
+## P-SE32-GUIA-02-20261222 · Guia aprovado
+
+[Esqueleto proposto para 3:2](docs/arte/revisao-sprites/aventureiro-se32-esqueleto-02/README.md) e revisão da skill local concluídos. Aprovado para preparar a prévia pintada. Sem pintura, ativação, alteração na Frente 2 ou publicação.
+
+## P-PREVIA-SE32-20261221 · Prévia reprovada
+
+Prévia isolada de 3:2 do Humano/Aventureiro, com 3:4 como referência. [Comparador](docs/arte/revisao-sprites/aventureiro-se32-previa-01/comparar.html) e [evidências](docs/arte/revisao-sprites/aventureiro-se32-previa-01/README.md). Base local f5029eb com lateral 09. Sem mudanças no jogo, na Frente 2 ou no GitHub. Descartada por falha de anatomia. Não aplicar.
+
+## P-ATIVA-AVENTUREIRO-09-20261221 · Concluída localmente
+
+A 09 aprovada por Robson está ativa na Principal sobre f5029eb. Apenas corrida lateral do Humano/Aventureiro, oito poses nos dois sentidos e encaixes de arma. Repousos, ataques, outras corridas, velocidade e demais personagens preservados. Sem alteração na Frente 2, commit ou publicação. [Validação e limites](docs/arte/revisao-sprites/aventureiro-lateral-09/README.md). Backup e evidência privados sob o identificador da tarefa. Próxima etapa opcional de avaliação em partida.
+
+## P-HUMANO-AVENTUREIRO-09-20261221 · Prévia 09 aprovada e aplicada acima
+
+Reforçada a skill local de revisão de sprites após a reprovação da 08. [Corrida Humano/Aventureiro com oito poses inteiras](docs/arte/revisao-sprites/aventureiro-lateral-09/comparar.html) e [relatório](docs/arte/revisao-sprites/aventureiro-lateral-09/README.md). Base f5029eb. Sem ativação, alteração da Frente 2, commit ou publicação. A 04 ainda estava no jogo nessa etapa.
+
+## P-HUMANO-AVENTUREIRO-08-20261221 · Frente 2 sincronizada e prévia 08 reprovada
+
+Frente 2 atualizada de b309c41 para f5029eb por avanço direto. Checkout parcial, galeria, visor e registros próprios preservados. [Prévia animada da corrida Humano/Aventureiro](docs/arte/revisao-sprites/aventureiro-lateral-08/comparar.html) isolada na Principal, com as oito poses laterais do guia aprovado. [Testes e limites](docs/arte/revisao-sprites/aventureiro-lateral-08/README.md). Pintura 08 reprovada por Robson. A 04 era a versão ativa nessa etapa. Sem commit ou publicação.
+
 ## P-INTEGRACAO-GUIA-HUMANO · Integrado e validado na Principal
 
 Robson solicitou integrar a Frente 2 e publicar em origin/master. Base ac0c8ea, manifesto P-SYNC-CASA-20261219. [Registro das prévias](docs/arte/revisao-sprites/REGISTRO.md). A skill chaos-crawl-revisao-sprites reúne anatomia, identidade das pernas, continuidade, figura completa, silhueta, materiais, luz, biomecânica e guias 01 e 02. Aventureiro 07 e Guardião 04 em avaliação. Oito poses laterais do guia aprovadas e 41 em avaliação. A 01 do Guardião reprovada fica em arquivo histórico, sem atualização dos manifestos ativos. Nenhum arquivo de jogo alterado. Origem preservada sem sincronização reversa.

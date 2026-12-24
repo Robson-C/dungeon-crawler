@@ -1,6 +1,10 @@
 # Correção da corrida lateral — Aventureiro e Guardião
 
-## Aventureiro humano em 12/12/2026
+## Humano/Aventureiro · 21/12/2026
+
+A [09 aprovada](../../../docs/arte/revisao-sprites/aventureiro-lateral-09/README.md) é a lateral ativa nos dois sentidos. Os dois atlas vêm da prévia, com mãos e apoios em marcos.json. Na raiz, node tools/pack-explorer-lateral.cjs verifica sem gravar. O Guardião permanece intacto.
+
+## Histórico do Aventureiro humano em 12/12/2026
 
 O piloto lateral-04 da Frente 2 calibra as cores da lateral do Humano/Aventureiro. [Antes e depois](../../../docs/arte/revisao-sprites/lateral-04/human-adventurer/comparar.html). As referências de 02/12 abaixo permanecem históricas para o Aventureiro. O Guardião conserva o desenho anterior.
 

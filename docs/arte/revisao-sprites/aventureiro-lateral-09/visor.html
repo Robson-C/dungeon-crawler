@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Humano · Aventureiro | Corrida lateral</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ffefd4;background:radial-gradient(ellipse at top,#1a3337,#091417 80%);font:15px/1.45 system-ui;min-height:100vh}
+main{max-width:1030px;margin:auto;padding:clamp(12px,3vw,34px)}header,nav,footer,.rail,figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+small{font-size:12px;letter-spacing:.18em;color:#efb966;font-weight:700;text-transform:uppercase}h1{font: bold clamp(24px,4vw,38px) Georgia;margin:4px 0 14px}
+a{color:#ebc68c;text-underline-offset:4px}nav{justify-content:flex-start;margin:8px 0 16px}button,select{font:inherit;color:inherit;background:#172b2e;border:1px solid #456063;border-radius:6px;padding:7px 13px;cursor:pointer}button:hover,select:hover{border-color:#f0c783}
+label{cursor:pointer}input{accent-color:#eeb565;vertical-align:middle}
+#toggle,.rail .on{background:#f7ca82;color:#241701;border-color:#fbdfa3;font-weight:bold}#toggle{min-width:104px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}figure{margin:0;border:1px solid #445c5d;border-radius:10px;overflow:hidden;background:#102126;min-width:0}
+figure+figure{border-color:#d59948}figcaption{padding:11px 15px;font: bold 18px Georgia;background:#20373b}figure+figure figcaption{color:#ffdc9a;background:#3a3020}
+canvas{display:block;width:100%}.rail{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:16px 0}.rail button{padding:8px 0;font-variant-numeric:tabular-nums}
+footer{color:#bfceca;font-size:14px}#phase{color:#efc987;font-weight:600}#trace{display:flex;gap:18px;margin:8px 0;color:#d9e5e2}#trace[hidden]{display:none}
+@media(max-width:650px){.grid{gap:5px}figcaption{font-size:14px;padding:8px}nav{gap:6px}button,select{padding:6px 8px}body{font-size:13px}}
+</style>
+<main><header><div><small>Chaos Crawl · Humano Aventureiro</small><h1>Corrida lateral · Versão 09</h1></div><a href="biomecanica.html">Conferir articulações e apoio</a></header>
+<nav><button id="toggle">Pausar</button><button id="prev" aria-label="Anterior">◀</button><button id="next" aria-label="Próximo">▶</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
+<select id="direction" aria-label="Sentido"><option value="0">Direita</option><option value="1">Esquerda</option></select>
+<label><input type="checkbox" checked id="armed"> Espada</label>
+<label><input type="checkbox" id="legs"> Seguir pernas</label>
+<label><input type="checkbox" id="scale"> Escala de jogo (896 px)</label><label><input type="checkbox" id="overlay"> Sobrepor esqueleto</label>
+<label><input type="checkbox" id="old"> Comparar com a versão anterior</label></nav>
+<div class="grid"><figure><figcaption><span id="caption">Esqueleto aprovado</span></figcaption><canvas id="before" width="544" height="448"></canvas></figure>
+<figure><figcaption>Aventureiro <span>09</span></figcaption><canvas id="after" width="544" height="448"></canvas></figure></div>
+<div id="trace" hidden><span style="color:#ffd271">● Perna próxima</span><span style="color:#72eaea">● Perna distante</span></div>
+<div class="rail" id="frames"></div>
+<footer><span id="phase"></span><span>Ampliação integral · Redução na escala de jogo · 0,5 s por ciclo · Use as setas para avançar ou voltar.</span></footer></main>
+<script>
+const $=id=>document.getElementById(id), source=__ATLAS__, marks=__MARKS__;
+let elapsed=0,playing=true,previous=null,imgs;
+function draw(){
+ if(!imgs)return;
+ const t=elapsed/62.5,i=Math.floor(t)%8,dir=Number($('direction').value),sgn=dir?-1:1,armed=$('armed').checked?0:1;
+ const small=$('scale').checked,old=$('old').checked;
+ $('caption').textContent=old?'Anterior · 04':'Esqueleto aprovado';
+ for(const [j,id] of ['before','after'].entries()){
+ const canvas=$(id),ctx=canvas.getContext('2d');
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#112328';ctx.fillRect(0,0,544,448);
+ const scale=small?544/(canvas.clientWidth||450)*3/8:2;
+ ctx.translate(272,small?290:400);ctx.scale(scale,scale);
+ ctx.fillStyle='#182d30';ctx.fillRect(-1800,0,3600,750);
+ ctx.fillStyle='#527073';ctx.fillRect(-1800,0,3600,1);
+ for(let n=-28;n<=28;n++){let x=(n-(t%4)*sgn/2)*72;ctx.fillStyle=n%2?'#597577':'#bd9960';ctx.fillRect(x,1,2,n%2?5:10);}
+ ctx.fillStyle='rgba(0,0,0,.28)';ctx.beginPath();ctx.ellipse(0,0,47,5,0,0,Math.PI*2);ctx.fill();
+ const idx=(j||old)?j:2, z=small||idx===2?1:2;
+ ctx.drawImage(imgs[z===1?idx:idx+3][armed],i*272*z,dir*224*z,272*z,224*z,-136,-200,272,224);
+ if(j && $('overlay').checked){ctx.globalAlpha=.55;ctx.drawImage(imgs[2][1],i*272,dir*224,272,224,-136,-200,272,224);ctx.globalAlpha=1}
+ if($('legs').checked && (j||old)){
+ const m=marks[j][i];
+ for(const [k,f,col] of [['kneeFar','far','#72eaea'],['kneeNear','near','#ffd271']]){
+ ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=1.8;
+ for(const name of ['hip',k,f]){const [x,y]=m[name];ctx.lineTo(sgn*(x-160)*168/236,(y-264)*168/236)}ctx.stroke();
+ for(const name of [k,f]){const [x,y]=m[name];ctx.beginPath();ctx.arc(sgn*(x-160)*168/236,(y-264)*168/236,3.1,0,Math.PI*2);ctx.fillStyle=col;ctx.fill()}
+ }}
+ }
+ for(let k=0;k<8;k++)$('p'+k).className=k===i?'on':'';
+ $('trace').hidden=!$('legs').checked;
+ $('phase').textContent='5:'+i+' · '+['Alcance','Pouso','Passagem','Impulso'][i%4];
+ $('toggle').textContent=playing?'Pausar':'Reproduzir';
+}
+function set(i){elapsed=((i+8)%8)*62.5;playing=false;draw()}
+for(let k=0;k<8;k++){let b=document.createElement('button');b.id='p'+k;b.textContent='5:'+k;b.onclick=()=>set(k);$('frames').appendChild(b)}
+$('prev').onclick=()=>set(Math.floor(elapsed/62.5)-1);$('next').onclick=()=>set(Math.floor(elapsed/62.5)+1);
+$('toggle').onclick=()=>{playing=!playing;previous=null;draw()};
+for(let id of ['armed','direction','legs','scale','speed','old','overlay'])$(id).onchange=draw;
+window.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();$(e.key==='ArrowLeft'?'prev':'next').click()}});
+function tick(now){if(previous!==null&&playing){elapsed=(elapsed+(now-previous)*Number($('speed').value))%500;draw()}previous=now;requestAnimationFrame(tick)}
+Promise.all(source.map(row=>Promise.all(row.map(url=>{const im=new Image();im.src=url;return im.decode().then(()=>im)})))).then(im=>{imgs=im;draw();requestAnimationFrame(tick)}).catch(()=>$('phase').textContent='Falha ao abrir a prévia.');
+</script></html>

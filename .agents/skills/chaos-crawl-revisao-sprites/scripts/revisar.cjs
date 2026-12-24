@@ -213,17 +213,19 @@ async function mainReview(){
   if(data.ombroNorte)console.log("Ataque dorsal",data.ombroNorte);
   if(data.ombroSul)console.log("Ataque sul a partir do ombro",data.ombroSul);
   console.log("Arcos para revisão visual",data.arcos);
+  let lateralReview;
   if(shared){
     const file="assets/characters/lateral-run-eight/registration.json";
     const marks=JSON.parse(read(file)).jobs.adventurer;
     hashes[file]=createHash("sha256").update(fs.readFileSync(path.join(root,file))).digest("hex");
     data.anatomy=require("./lateral.cjs").anatomy(marks);
-    const areas="assets/characters/lateral-run-eight/materials-adventurer.json";
+    const areas=marks.review||"assets/characters/lateral-run-eight/materials-adventurer.json";
+    if(marks.review)lateralReview=JSON.parse(read(areas));
     const sprite=cache.get(lateral);
     const ink=surface(sprite.width,sprite.height).getContext("2d");
     ink.drawImage(sprite,0,0);
     hashes[areas]=createHash("sha256").update(read(areas)).digest("hex");
-    data.materials=require("./materiais.cjs").measure(ink.getImageData(0,0,sprite.width,sprite.height),JSON.parse(read(areas)));
+    data.materials=require("./materiais.cjs").measure(ink.getImageData(0,0,sprite.width,sprite.height),lateralReview?.regions||JSON.parse(read(areas)));
     console.log("Materiais a conferir",Object.keys(data.materials).filter(k=>data.materials[k].review));
     console.log("Inspeção lateral manual",data.anatomy);
   }
@@ -242,7 +244,7 @@ async function mainReview(){
     console.log("Silhueta final · rever a figura completa",data.silhueta.flags);
   }
   appendWarnings(data);
-  const bio=require("./biomecanica.cjs").attach(data);
+  const bio=require("./biomecanica.cjs").attach(data,lateralReview);
   console.log("Biomecânica lateral",bio.status,bio.reason||"· inspeção visual obrigatória");
   const viewer=fs.readFileSync(path.join(__dirname,"visor.html"),"utf8")
     .replace("</header>",(data.silhueta?.flags.length?"<p>Rever silhueta · "+data.silhueta.flags.join(" · ")+"</p>":"")+"</header>")
@@ -258,7 +260,7 @@ async function mainReview(){
   console.log(id,data.alerts.length,"transições sinalizadas. Revisão visual necessária.",out);
   if(bio.views){
     const panel=require("./painel-biomecanica.cjs");
-    fs.writeFileSync(path.join(out,"biomecanica.html"),panel.page([await panel.archive(out)]),{flag:"wx"});
+    fs.writeFileSync(path.join(out,"biomecanica.html"),panel.page([await panel.archive(out,undefined,lateralReview)]),{flag:"wx"});
   }
 }
 mainReview().catch(err=>{console.error(err);process.exitCode=1;});

@@ -1,4 +1,10 @@
+## Corrida diagonal inferior humana · Ativa na Principal local
+
+[Dez classes e validação](../arte/revisao-sprites/humanos-diagonal-inferior-05/README.md). Células 3:1 a 3:4 e espelho com o movimento 05, [segunda pintura do Ferreiro e Acumulador](../arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/README.md). [Movimento da cabeça corrigido](../arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/README.md) nas duas classes. Ciclo de 500 ms. Demais movimentos preservados.
+
 ## Humano Aventureiro
+
+**21/12/2026 · Principal local.** [Corrida lateral 09](../arte/revisao-sprites/aventureiro-lateral-09/README.md) aprovada e aplicada em 5:0 a 5:7, com espelhamento, oito encaixes de arma e o mesmo ciclo de 500 ms. A 04 é histórica. Demais movimentos preservados.
 
 **15/12/2026 · Principal local.** Oito direções do ataque básico aprovadas na Frente 2 e integradas. [Diagonais inferiores 02](../arte/revisao-sprites/ataque-diagonal-inferior-02/README.md) em 3:0 e 3:5–8, [superiores 01](../arte/revisao-sprites/ataque-diagonal-superior-01/README.md) em 4:5–8, com espelhamento. Mantidos os quatro golpes retos e as corridas. Atlas original, redução a 50%, punhos e manifestos conferidos. [Integração e verificações](../integracoes/cura-humano-20261215/README.md). As revisões abaixo são históricas.
 

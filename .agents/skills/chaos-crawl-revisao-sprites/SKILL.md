@@ -13,7 +13,7 @@ Para a lateral humana consultar [esqueleto mestre](references/esqueleto-humano.m
 
 ## Quatro revisões em ordem obrigatória
 
-Seguir [figura final](references/figura-final.md). Primeiro anatomia sem arma e sem guias, depois movimento, identidade e por último acabamento. A leitura visual deve ser independente das articulações previstas. Uma falha interrompe o avanço. Corrigir dentro do escopo e recomeçar pela primeira etapa. A ordem vale também quando se usar a lista de continuidade. Para a corrida lateral executar scripts/figura-final.cjs em cada novo atlas. Uma triagem limpa ainda exige revisão humana.
+Seguir [figura final](references/figura-final.md), inclusive as contraprovas da 08 e do [joelho na diagonal 3:2](references/figura-final.md#perna-recolhida-na-diagonal). Para pintura sobre guia humano exigir cada pose desenhada inteira. Guardar evidência da anatomia antes de usar os marcos. Primeiro anatomia sem arma e sem guias, depois movimento, identidade e por último acabamento. A leitura visual deve ser independente das articulações previstas. Uma falha interrompe o avanço. Corrigir dentro do escopo e recomeçar pela primeira etapa. A ordem vale também quando se usar a lista de continuidade. Para a corrida lateral executar scripts/figura-final.cjs em cada novo atlas. Uma triagem limpa ainda exige revisão humana.
 
 ## Antes de qualquer correção
 
@@ -100,3 +100,7 @@ Usar [o visor 02](../../../docs/arte/revisao-sprites/humano-esqueleto-02/README.
 2. Comparar frente e costas na mesma fase. Espelhar o conjunto inteiro, incluindo ombro armado, arco, apoios e mão de origem. A cor identifica a cadeia espelhada, não necessariamente a direita anatômica. Não inferir troca de perna pelo brilho.
 3. Conferir preparo, contato, saída e retorno em planta e na projeção. Medir direção da mão e ponta relativas ao ombro armado. O contato segue a frente local. Testar saída distinta e retorno a partir de cada passada. Conferir encurtamento e oclusão real sem depender de transparência diagnóstica.
 4. Separar aprovação da mecânica, da silhueta sem guias e da pintura. Se uma peça esconde apoio ou mão, revisar a arte sobreposta e o recorte antes de liberar. Conferir novamente anatomia, identidade, material e luz no tamanho de jogo. O guia não altera colisão nem fixa a aprovação de outras raças.
+
+## Cabeça durante a corrida
+
+Ao pintar ou revisar um ciclo, executar a [comparação de fase da cabeça](references/continuidade.md#fase-da-cabeça-na-corrida). Anotar o resultado também quando o esqueleto, a arma e os pés já passaram.

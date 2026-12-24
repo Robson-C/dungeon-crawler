@@ -686,96 +686,136 @@
       "row": 3,
       "pose": 1,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 429,
-        "top": 0,
-        "width": 453,
-        "height": 395
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+        "left": 0,
+        "top": 1440,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 99,
-        "top": 38,
-        "width": 209,
-        "height": 336
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6920821114369502,
-      "left": 98,
-      "top": 31,
-      "width": 145,
-      "height": 233,
-      "baseline": 264
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          164,
+          138
+        ],
+        "cell": [
+          164,
+          138
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 2,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 882,
-        "top": 0,
-        "width": 441,
-        "height": 395
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+        "left": 320,
+        "top": 1440,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 115,
-        "top": 34,
-        "width": 181,
-        "height": 337
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6920821114369502,
-      "left": 106,
-      "top": 28,
-      "width": 125,
-      "height": 233,
-      "baseline": 261
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          154,
+          153
+        ],
+        "cell": [
+          154,
+          153
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 3,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 0,
-        "top": 395,
-        "width": 433,
-        "height": 382
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+        "left": 640,
+        "top": 1440,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 91,
-        "top": 23,
-        "width": 253,
-        "height": 340
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6920821114369502,
-      "left": 89,
-      "top": 29,
-      "width": 175,
-      "height": 235,
-      "baseline": 264
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          137,
+          154
+        ],
+        "cell": [
+          137,
+          154
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 4,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 433,
-        "top": 395,
-        "width": 431,
-        "height": 382
+        "file": "../../../docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+        "left": 960,
+        "top": 1440,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 89,
-        "top": 23,
-        "width": 203,
-        "height": 338
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6920821114369502,
-      "left": 102,
-      "top": 27,
-      "width": 140,
-      "height": 234,
-      "baseline": 261
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          156,
+          157
+        ],
+        "cell": [
+          156,
+          157
+        ]
+      }
     },
     {
       "view": "southeast",

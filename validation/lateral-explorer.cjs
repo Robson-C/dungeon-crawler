@@ -7,7 +7,7 @@ async function compare(version){
   const input=f=>fs.readFileSync(path.join(root,f),"utf8"),previous=current?"../../lateral-0"+(version-1)+"/human-adventurer/":"../../movimento-01/human-adventurer/";
   const before=JSON.parse(input(previous+"medidas.json")), after=JSON.parse(input("medidas.json"));
   const old=require("../docs/arte/revisao-sprites/lateral-03/base-02.json").reg;
-  const reg=current?require("../assets/characters/lateral-run-eight/registration.json").jobs.adventurer:old;
+  const reg=current?require("../docs/arte/revisao-sprites/lateral-04/registro-aventureiro.json"):old;
   const arm=require("../.agents/skills/chaos-crawl-revisao-sprites/scripts/lateral.cjs").freeArm(reg.freeArm);
   if(current){
     assert(!arm.review);

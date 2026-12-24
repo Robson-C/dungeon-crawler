@@ -1,0 +1,74 @@
+[
+  {
+    "i": 0,
+    "from": {
+      "left": 74,
+      "top": 148,
+      "width": 359,
+      "height": 406
+    },
+    "to": {
+      "left": 66,
+      "top": 31,
+      "width": 187,
+      "height": 219
+    },
+    "filled": 1465,
+    "max": 8.94427190999916,
+    "count": 18951
+  },
+  {
+    "i": 1,
+    "from": {
+      "left": 609,
+      "top": 148,
+      "width": 311,
+      "height": 424
+    },
+    "to": {
+      "left": 378,
+      "top": 37,
+      "width": 177,
+      "height": 227
+    },
+    "filled": 588,
+    "max": 6.324555320336759,
+    "count": 18478
+  },
+  {
+    "i": 2,
+    "from": {
+      "left": 1162,
+      "top": 148,
+      "width": 329,
+      "height": 411
+    },
+    "to": {
+      "left": 694,
+      "top": 31,
+      "width": 190,
+      "height": 224
+    },
+    "filled": 1174,
+    "max": 7.810249675906654,
+    "count": 18690
+  },
+  {
+    "i": 3,
+    "from": {
+      "left": 1729,
+      "top": 151,
+      "width": 309,
+      "height": 427
+    },
+    "to": {
+      "left": 1022,
+      "top": 37,
+      "width": 174,
+      "height": 228
+    },
+    "filled": 664,
+    "max": 5.656854249492381,
+    "count": 18796
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "hands": [
+    [
+      164,
+      138,
+      -34
+    ],
+    [
+      154,
+      153,
+      -36
+    ],
+    [
+      137,
+      154,
+      -31
+    ],
+    [
+      156,
+      157,
+      -33
+    ]
+  ],
+  "proof": {
+    "human-blacksmith": {
+      "source": "docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/figuras.png",
+      "row": 0,
+      "hash": "bc2624a256f4fd039b5dab6d466997a6b2b764b904caff9970bbd247ef55ae2b",
+      "main": "1d6dae417413988d663402c3a83ce9f3f09cbb8b7c97725c3300fbf725978d08",
+      "runtime": "ca1b0d6c2704e25e4f9a2f36fc78c444ab5690f33def598b27759061c6d90b55"
+    },
+    "human-accumulator": {
+      "source": "docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02/figuras.png",
+      "row": 1,
+      "hash": "bc2624a256f4fd039b5dab6d466997a6b2b764b904caff9970bbd247ef55ae2b",
+      "main": "b7d0d206d091f70fdd48a44247caecb8a5a76dd24ff0319334b37b1747283d5f",
+      "runtime": "ba3553b8a30ecafe3ab254309ef41a18e2c8d4202bf852afb9ce37b36e6d3382"
+    }
+  },
+  "old": {
+    "assets/characters/human-blacksmith/human-blacksmith.webp": "80225b5e6d4ec749cb10f26b7d44202c456ad18e1e51ce32211f8f0fe00c5e56",
+    "assets/characters/runtime-50/human-blacksmith-main.webp": "1692950992c02df74d02f8f08dc465a24fe8cbb9e4d52eb2924145d856811260",
+    "assets/characters/human-blacksmith/placements.json": "28faaeb4aca8e85977730cb36b7c7c911c9d75c2a2c5ea72bed4ed9c8901158a",
+    "assets/characters/human-accumulator/human-accumulator.webp": "39558b5b9a062e5b43a06d21b7e0dd0cd4a372a9ae1e1fe71fc31a606477bcca",
+    "assets/characters/runtime-50/human-accumulator-main.webp": "b80f736e7de612ed4b813787405549ce1f77531d2c5de8f820cf2e10b55cf7e8",
+    "assets/characters/human-accumulator/placements.json": "2d3d0e1192115adc5fd3e0c7485d644e803c9e77e3500972b95f8bda10b22d15",
+    "assets/characters/runtime-50/manifest.json": "8adf564c4f80819292801a44b992aa4d7a188a353aa5c4e172cc2188858a7912",
+    "character-resolution-data.js": "e029604fdb15e21a5df2ad50e2099fd7a29555fcfdaedf9fe527c95eb12bb370"
+  }
+}

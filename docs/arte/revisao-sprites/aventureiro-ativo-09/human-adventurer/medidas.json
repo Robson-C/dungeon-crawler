@@ -1,0 +1,6407 @@
+{
+  "id": "human-adventurer",
+  "title": "Humano / Aventureiro",
+  "weapon": "short-sword",
+  "W": 272,
+  "H": 224,
+  "speed": 72,
+  "duration": 300,
+  "sequences": {
+    "L": {
+      "corrida": [
+        [
+          1,
+          62.5
+        ],
+        [
+          2,
+          62.5
+        ],
+        [
+          3,
+          62.5
+        ],
+        [
+          4,
+          62.5
+        ],
+        [
+          5,
+          62.5
+        ],
+        [
+          6,
+          62.5
+        ],
+        [
+          7,
+          62.5
+        ],
+        [
+          8,
+          62.5
+        ]
+      ],
+      "ataque": [
+        [
+          0,
+          400
+        ],
+        [
+          9,
+          102
+        ],
+        [
+          10,
+          70
+        ],
+        [
+          11,
+          77
+        ],
+        [
+          12,
+          51
+        ]
+      ]
+    },
+    "SE": {
+      "corrida": [
+        [
+          14,
+          125
+        ],
+        [
+          15,
+          125
+        ],
+        [
+          16,
+          125
+        ],
+        [
+          17,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          13,
+          400
+        ],
+        [
+          18,
+          102
+        ],
+        [
+          19,
+          70
+        ],
+        [
+          20,
+          77
+        ],
+        [
+          21,
+          51
+        ]
+      ]
+    },
+    "S": {
+      "corrida": [
+        [
+          23,
+          125
+        ],
+        [
+          24,
+          125
+        ],
+        [
+          25,
+          125
+        ],
+        [
+          26,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          22,
+          400
+        ],
+        [
+          27,
+          102
+        ],
+        [
+          28,
+          70
+        ],
+        [
+          29,
+          77
+        ],
+        [
+          30,
+          51
+        ]
+      ]
+    },
+    "SO": {
+      "corrida": [
+        [
+          32,
+          125
+        ],
+        [
+          33,
+          125
+        ],
+        [
+          34,
+          125
+        ],
+        [
+          35,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          31,
+          400
+        ],
+        [
+          36,
+          102
+        ],
+        [
+          37,
+          70
+        ],
+        [
+          38,
+          77
+        ],
+        [
+          39,
+          51
+        ]
+      ]
+    },
+    "O": {
+      "corrida": [
+        [
+          41,
+          62.5
+        ],
+        [
+          42,
+          62.5
+        ],
+        [
+          43,
+          62.5
+        ],
+        [
+          44,
+          62.5
+        ],
+        [
+          45,
+          62.5
+        ],
+        [
+          46,
+          62.5
+        ],
+        [
+          47,
+          62.5
+        ],
+        [
+          48,
+          62.5
+        ]
+      ],
+      "ataque": [
+        [
+          40,
+          400
+        ],
+        [
+          49,
+          102
+        ],
+        [
+          50,
+          70
+        ],
+        [
+          51,
+          77
+        ],
+        [
+          52,
+          51
+        ]
+      ]
+    },
+    "NO": {
+      "corrida": [
+        [
+          54,
+          125
+        ],
+        [
+          55,
+          125
+        ],
+        [
+          56,
+          125
+        ],
+        [
+          57,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          53,
+          400
+        ],
+        [
+          58,
+          102
+        ],
+        [
+          59,
+          70
+        ],
+        [
+          60,
+          77
+        ],
+        [
+          61,
+          51
+        ]
+      ]
+    },
+    "N": {
+      "corrida": [
+        [
+          63,
+          125
+        ],
+        [
+          64,
+          125
+        ],
+        [
+          65,
+          125
+        ],
+        [
+          66,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          62,
+          400
+        ],
+        [
+          67,
+          102
+        ],
+        [
+          68,
+          70
+        ],
+        [
+          69,
+          77
+        ],
+        [
+          70,
+          51
+        ]
+      ]
+    },
+    "NE": {
+      "corrida": [
+        [
+          72,
+          125
+        ],
+        [
+          73,
+          125
+        ],
+        [
+          74,
+          125
+        ],
+        [
+          75,
+          125
+        ]
+      ],
+      "ataque": [
+        [
+          71,
+          400
+        ],
+        [
+          76,
+          102
+        ],
+        [
+          77,
+          70
+        ],
+        [
+          78,
+          77
+        ],
+        [
+          79,
+          51
+        ]
+      ]
+    }
+  },
+  "alerts": [
+    {
+      "dir": "L",
+      "kind": "corrida",
+      "from": "5:0",
+      "to": "5:1",
+      "at": 1,
+      "delta": 15.6,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "L",
+      "kind": "corrida",
+      "from": "5:3",
+      "to": "5:4",
+      "at": 4,
+      "delta": 5.4,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "L",
+      "kind": "corrida",
+      "from": "5:4",
+      "to": "5:5",
+      "at": 5,
+      "delta": 9.2,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "O",
+      "kind": "corrida",
+      "from": "5:0",
+      "to": "5:1",
+      "at": 1,
+      "delta": 15.6,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "O",
+      "kind": "corrida",
+      "from": "5:3",
+      "to": "5:4",
+      "at": 4,
+      "delta": 5.4,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "O",
+      "kind": "corrida",
+      "from": "5:4",
+      "to": "5:5",
+      "at": 5,
+      "delta": 9.2,
+      "turn": 2,
+      "flags": [
+        "altura/apoio"
+      ]
+    },
+    {
+      "dir": "SE",
+      "kind": "corrida",
+      "from": "3:3",
+      "to": "3:4",
+      "at": 3,
+      "delta": 9.2,
+      "turn": 4,
+      "flags": [
+        "apoios semelhantes nas duas metades · conferir pernas"
+      ]
+    },
+    {
+      "dir": "S",
+      "kind": "corrida",
+      "from": "1:2",
+      "to": "1:1",
+      "at": 3,
+      "delta": 12.2,
+      "turn": 6,
+      "flags": [
+        "apoios semelhantes nas duas metades · conferir pernas"
+      ]
+    },
+    {
+      "dir": "SO",
+      "kind": "corrida",
+      "from": "3:3",
+      "to": "3:4",
+      "at": 3,
+      "delta": 9.2,
+      "turn": 4,
+      "flags": [
+        "apoios semelhantes nas duas metades · conferir pernas"
+      ]
+    },
+    {
+      "dir": "NO",
+      "kind": "corrida",
+      "from": "4:3",
+      "to": "4:4",
+      "at": 3,
+      "delta": 8.1,
+      "turn": 4,
+      "flags": [
+        "apoios semelhantes nas duas metades · conferir pernas"
+      ]
+    },
+    {
+      "dir": "NE",
+      "kind": "corrida",
+      "from": "4:3",
+      "to": "4:4",
+      "at": 3,
+      "delta": 8.1,
+      "turn": 4,
+      "flags": [
+        "apoios semelhantes nas duas metades · conferir pernas"
+      ]
+    },
+    {
+      "dir": "L",
+      "kind": "corrida",
+      "from": "5:7",
+      "to": "5:0",
+      "at": 0,
+      "delta": 16.6,
+      "turn": 1,
+      "flags": [
+        "braço livre quase imóvel"
+      ]
+    },
+    {
+      "dir": "O",
+      "kind": "corrida",
+      "from": "5:7",
+      "to": "5:0",
+      "at": 0,
+      "delta": 16.6,
+      "turn": 1,
+      "flags": [
+        "braço livre quase imóvel"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "dir": "L",
+      "pose": "0:0",
+      "archive": false,
+      "grip": [
+        145,
+        174
+      ],
+      "marker": [
+        125.3,
+        135.9
+      ],
+      "angle": 10,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 1,
+      "dir": "L",
+      "pose": "5:0",
+      "archive": false,
+      "grip": [
+        194,
+        119
+      ],
+      "marker": [
+        160.2,
+        96.8
+      ],
+      "angle": -32,
+      "behind": false,
+      "visible": 84.7,
+      "contact": 52,
+      "top": 26,
+      "foot": 183
+    },
+    {
+      "index": 2,
+      "dir": "L",
+      "pose": "5:1",
+      "archive": false,
+      "grip": [
+        204,
+        131
+      ],
+      "marker": [
+        167.3,
+        105.3
+      ],
+      "angle": -30,
+      "behind": false,
+      "visible": 84.8,
+      "contact": 50,
+      "top": 33,
+      "foot": 200
+    },
+    {
+      "index": 3,
+      "dir": "L",
+      "pose": "5:2",
+      "archive": false,
+      "grip": [
+        209,
+        108
+      ],
+      "marker": [
+        170.9,
+        88.9
+      ],
+      "angle": -34,
+      "behind": false,
+      "visible": 84.4,
+      "contact": 48,
+      "top": 27,
+      "foot": 199
+    },
+    {
+      "index": 4,
+      "dir": "L",
+      "pose": "5:3",
+      "archive": false,
+      "grip": [
+        215,
+        105
+      ],
+      "marker": [
+        175.2,
+        86.8
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 50,
+      "top": 26,
+      "foot": 200
+    },
+    {
+      "index": 5,
+      "dir": "L",
+      "pose": "5:4",
+      "archive": false,
+      "grip": [
+        220,
+        107
+      ],
+      "marker": [
+        178.7,
+        88.2
+      ],
+      "angle": -40,
+      "behind": false,
+      "visible": 84.1,
+      "contact": 52,
+      "top": 26,
+      "foot": 183
+    },
+    {
+      "index": 6,
+      "dir": "L",
+      "pose": "5:5",
+      "archive": false,
+      "grip": [
+        222,
+        116
+      ],
+      "marker": [
+        180.1,
+        94.6
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 84.1,
+      "contact": 51,
+      "top": 33,
+      "foot": 200
+    },
+    {
+      "index": 7,
+      "dir": "L",
+      "pose": "5:6",
+      "archive": false,
+      "grip": [
+        203,
+        117
+      ],
+      "marker": [
+        166.6,
+        95.4
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 52,
+      "top": 27,
+      "foot": 199
+    },
+    {
+      "index": 8,
+      "dir": "L",
+      "pose": "5:7",
+      "archive": false,
+      "grip": [
+        208,
+        110
+      ],
+      "marker": [
+        170.2,
+        90.4
+      ],
+      "angle": -33,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 50,
+      "top": 26,
+      "foot": 199
+    },
+    {
+      "index": 9,
+      "dir": "L",
+      "pose": "0:5",
+      "archive": false,
+      "grip": [
+        129,
+        92
+      ],
+      "marker": [
+        113.9,
+        77.6
+      ],
+      "angle": -125,
+      "behind": false,
+      "visible": 84.9,
+      "contact": 51,
+      "top": 39,
+      "foot": 199
+    },
+    {
+      "index": 10,
+      "dir": "L",
+      "pose": "0:6",
+      "archive": false,
+      "grip": [
+        239,
+        99
+      ],
+      "marker": [
+        192.2,
+        82.5
+      ],
+      "angle": 0,
+      "behind": false,
+      "visible": 87.2,
+      "contact": 50,
+      "top": 35,
+      "foot": 199
+    },
+    {
+      "index": 11,
+      "dir": "L",
+      "pose": "0:7",
+      "archive": false,
+      "grip": [
+        227,
+        159
+      ],
+      "marker": [
+        183.7,
+        125.3
+      ],
+      "angle": 55,
+      "behind": false,
+      "visible": 84.2,
+      "contact": 51,
+      "top": 38,
+      "foot": 199
+    },
+    {
+      "index": 12,
+      "dir": "L",
+      "pose": "0:8",
+      "archive": false,
+      "grip": [
+        144,
+        173
+      ],
+      "marker": [
+        124.6,
+        135.2
+      ],
+      "angle": 10,
+      "behind": false,
+      "visible": 86.1,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 13,
+      "dir": "SE",
+      "pose": "3:0",
+      "archive": false,
+      "grip": [
+        145,
+        173
+      ],
+      "marker": [
+        125.3,
+        135.2
+      ],
+      "angle": 25,
+      "behind": false,
+      "visible": 84.7,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 14,
+      "dir": "SE",
+      "pose": "3:1",
+      "archive": false,
+      "grip": [
+        147,
+        155
+      ],
+      "marker": [
+        126.7,
+        122.4
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 50,
+      "top": 34,
+      "foot": 199
+    },
+    {
+      "index": 15,
+      "dir": "SE",
+      "pose": "3:2",
+      "archive": false,
+      "grip": [
+        153,
+        165
+      ],
+      "marker": [
+        131,
+        129.5
+      ],
+      "angle": -42,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 48,
+      "top": 39,
+      "foot": 200
+    },
+    {
+      "index": 16,
+      "dir": "SE",
+      "pose": "3:3",
+      "archive": false,
+      "grip": [
+        155,
+        155
+      ],
+      "marker": [
+        132.4,
+        122.4
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 86.1,
+      "contact": 52,
+      "top": 33,
+      "foot": 199
+    },
+    {
+      "index": 17,
+      "dir": "SE",
+      "pose": "3:4",
+      "archive": false,
+      "grip": [
+        157,
+        164
+      ],
+      "marker": [
+        133.9,
+        128.8
+      ],
+      "angle": -34,
+      "behind": false,
+      "visible": 86.5,
+      "contact": 50,
+      "top": 36,
+      "foot": 200
+    },
+    {
+      "index": 18,
+      "dir": "SE",
+      "pose": "3:5",
+      "archive": false,
+      "grip": [
+        104,
+        120
+      ],
+      "marker": [
+        96.1,
+        97.5
+      ],
+      "angle": 160,
+      "behind": false,
+      "visible": 86,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 19,
+      "dir": "SE",
+      "pose": "3:6",
+      "archive": false,
+      "grip": [
+        189,
+        133
+      ],
+      "marker": [
+        156.6,
+        106.7
+      ],
+      "angle": 50,
+      "behind": false,
+      "visible": 83.9,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 20,
+      "dir": "SE",
+      "pose": "3:7",
+      "archive": false,
+      "grip": [
+        222,
+        91
+      ],
+      "marker": [
+        180.1,
+        76.8
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 86.3,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 21,
+      "dir": "SE",
+      "pose": "3:8",
+      "archive": false,
+      "grip": [
+        142,
+        161
+      ],
+      "marker": [
+        123.2,
+        126.7
+      ],
+      "angle": 25,
+      "behind": false,
+      "visible": 84.8,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 22,
+      "dir": "S",
+      "pose": "1:0",
+      "archive": false,
+      "grip": [
+        132,
+        178
+      ],
+      "marker": [
+        116.1,
+        138.8
+      ],
+      "angle": 70,
+      "behind": false,
+      "visible": 85.1,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 23,
+      "dir": "S",
+      "pose": "1:4",
+      "archive": false,
+      "grip": [
+        130,
+        153
+      ],
+      "marker": [
+        114.6,
+        121
+      ],
+      "angle": 49,
+      "behind": false,
+      "visible": 86.3,
+      "contact": 50,
+      "top": 33,
+      "foot": 197
+    },
+    {
+      "index": 24,
+      "dir": "S",
+      "pose": "1:3",
+      "archive": false,
+      "grip": [
+        132,
+        157
+      ],
+      "marker": [
+        116.1,
+        123.8
+      ],
+      "angle": 37,
+      "behind": false,
+      "visible": 86.4,
+      "contact": 49,
+      "top": 33,
+      "foot": 199
+    },
+    {
+      "index": 25,
+      "dir": "S",
+      "pose": "1:2",
+      "archive": false,
+      "grip": [
+        163,
+        151
+      ],
+      "marker": [
+        138.1,
+        119.6
+      ],
+      "angle": 29,
+      "behind": false,
+      "visible": 86.3,
+      "contact": 50,
+      "top": 31,
+      "foot": 197
+    },
+    {
+      "index": 26,
+      "dir": "S",
+      "pose": "1:1",
+      "archive": false,
+      "grip": [
+        151,
+        153
+      ],
+      "marker": [
+        129.6,
+        121
+      ],
+      "angle": 35,
+      "behind": false,
+      "visible": 86.3,
+      "contact": 50,
+      "top": 30,
+      "foot": 199
+    },
+    {
+      "index": 27,
+      "dir": "S",
+      "pose": "1:5",
+      "archive": false,
+      "grip": [
+        80,
+        136
+      ],
+      "marker": [
+        79.1,
+        108.9
+      ],
+      "angle": 138,
+      "behind": false,
+      "visible": 86.6,
+      "contact": 48,
+      "top": 36,
+      "foot": 199
+    },
+    {
+      "index": 28,
+      "dir": "S",
+      "pose": "1:6",
+      "archive": false,
+      "grip": [
+        125,
+        187
+      ],
+      "marker": [
+        111.1,
+        145.2
+      ],
+      "angle": 86,
+      "behind": false,
+      "visible": 86.4,
+      "contact": 50,
+      "top": 42,
+      "foot": 199
+    },
+    {
+      "index": 29,
+      "dir": "S",
+      "pose": "1:7",
+      "archive": false,
+      "grip": [
+        178,
+        132
+      ],
+      "marker": [
+        148.8,
+        106
+      ],
+      "angle": 47,
+      "behind": false,
+      "visible": 85.8,
+      "contact": 49,
+      "top": 36,
+      "foot": 199
+    },
+    {
+      "index": 30,
+      "dir": "S",
+      "pose": "1:8",
+      "archive": false,
+      "grip": [
+        124,
+        161
+      ],
+      "marker": [
+        110.4,
+        126.7
+      ],
+      "angle": 66,
+      "behind": false,
+      "visible": 86.4,
+      "contact": 51,
+      "top": 35,
+      "foot": 199
+    },
+    {
+      "index": 31,
+      "dir": "SO",
+      "pose": "3:0",
+      "archive": false,
+      "grip": [
+        145,
+        173
+      ],
+      "marker": [
+        146.7,
+        135.2
+      ],
+      "angle": 25,
+      "behind": false,
+      "visible": 84.7,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 32,
+      "dir": "SO",
+      "pose": "3:1",
+      "archive": false,
+      "grip": [
+        147,
+        155
+      ],
+      "marker": [
+        145.3,
+        122.4
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 50,
+      "top": 34,
+      "foot": 199
+    },
+    {
+      "index": 33,
+      "dir": "SO",
+      "pose": "3:2",
+      "archive": false,
+      "grip": [
+        153,
+        165
+      ],
+      "marker": [
+        141,
+        129.5
+      ],
+      "angle": -42,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 48,
+      "top": 39,
+      "foot": 200
+    },
+    {
+      "index": 34,
+      "dir": "SO",
+      "pose": "3:3",
+      "archive": false,
+      "grip": [
+        155,
+        155
+      ],
+      "marker": [
+        139.6,
+        122.4
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 86.1,
+      "contact": 52,
+      "top": 33,
+      "foot": 199
+    },
+    {
+      "index": 35,
+      "dir": "SO",
+      "pose": "3:4",
+      "archive": false,
+      "grip": [
+        157,
+        164
+      ],
+      "marker": [
+        138.1,
+        128.8
+      ],
+      "angle": -34,
+      "behind": false,
+      "visible": 86.5,
+      "contact": 50,
+      "top": 36,
+      "foot": 200
+    },
+    {
+      "index": 36,
+      "dir": "SO",
+      "pose": "3:5",
+      "archive": false,
+      "grip": [
+        104,
+        120
+      ],
+      "marker": [
+        175.9,
+        97.5
+      ],
+      "angle": 160,
+      "behind": false,
+      "visible": 86,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 37,
+      "dir": "SO",
+      "pose": "3:6",
+      "archive": false,
+      "grip": [
+        189,
+        133
+      ],
+      "marker": [
+        115.4,
+        106.7
+      ],
+      "angle": 50,
+      "behind": false,
+      "visible": 83.9,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 38,
+      "dir": "SO",
+      "pose": "3:7",
+      "archive": false,
+      "grip": [
+        222,
+        91
+      ],
+      "marker": [
+        91.9,
+        76.8
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 86.3,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 39,
+      "dir": "SO",
+      "pose": "3:8",
+      "archive": false,
+      "grip": [
+        142,
+        161
+      ],
+      "marker": [
+        148.8,
+        126.7
+      ],
+      "angle": 25,
+      "behind": false,
+      "visible": 84.8,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 40,
+      "dir": "O",
+      "pose": "0:0",
+      "archive": false,
+      "grip": [
+        145,
+        174
+      ],
+      "marker": [
+        146.7,
+        135.9
+      ],
+      "angle": 10,
+      "behind": false,
+      "visible": 86.2,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 41,
+      "dir": "O",
+      "pose": "5:0",
+      "archive": false,
+      "grip": [
+        194,
+        119
+      ],
+      "marker": [
+        111.8,
+        96.8
+      ],
+      "angle": -32,
+      "behind": false,
+      "visible": 84.7,
+      "contact": 52,
+      "top": 26,
+      "foot": 183
+    },
+    {
+      "index": 42,
+      "dir": "O",
+      "pose": "5:1",
+      "archive": false,
+      "grip": [
+        204,
+        131
+      ],
+      "marker": [
+        104.7,
+        105.3
+      ],
+      "angle": -30,
+      "behind": false,
+      "visible": 84.8,
+      "contact": 50,
+      "top": 33,
+      "foot": 200
+    },
+    {
+      "index": 43,
+      "dir": "O",
+      "pose": "5:2",
+      "archive": false,
+      "grip": [
+        209,
+        108
+      ],
+      "marker": [
+        101.1,
+        88.9
+      ],
+      "angle": -34,
+      "behind": false,
+      "visible": 84.4,
+      "contact": 48,
+      "top": 27,
+      "foot": 199
+    },
+    {
+      "index": 44,
+      "dir": "O",
+      "pose": "5:3",
+      "archive": false,
+      "grip": [
+        215,
+        105
+      ],
+      "marker": [
+        96.8,
+        86.8
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 50,
+      "top": 26,
+      "foot": 200
+    },
+    {
+      "index": 45,
+      "dir": "O",
+      "pose": "5:4",
+      "archive": false,
+      "grip": [
+        220,
+        107
+      ],
+      "marker": [
+        93.3,
+        88.2
+      ],
+      "angle": -40,
+      "behind": false,
+      "visible": 84.1,
+      "contact": 52,
+      "top": 26,
+      "foot": 183
+    },
+    {
+      "index": 46,
+      "dir": "O",
+      "pose": "5:5",
+      "archive": false,
+      "grip": [
+        222,
+        116
+      ],
+      "marker": [
+        91.9,
+        94.6
+      ],
+      "angle": -38,
+      "behind": false,
+      "visible": 84.1,
+      "contact": 51,
+      "top": 33,
+      "foot": 200
+    },
+    {
+      "index": 47,
+      "dir": "O",
+      "pose": "5:6",
+      "archive": false,
+      "grip": [
+        203,
+        117
+      ],
+      "marker": [
+        105.4,
+        95.4
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 52,
+      "top": 27,
+      "foot": 199
+    },
+    {
+      "index": 48,
+      "dir": "O",
+      "pose": "5:7",
+      "archive": false,
+      "grip": [
+        208,
+        110
+      ],
+      "marker": [
+        101.8,
+        90.4
+      ],
+      "angle": -33,
+      "behind": false,
+      "visible": 84.5,
+      "contact": 50,
+      "top": 26,
+      "foot": 199
+    },
+    {
+      "index": 49,
+      "dir": "O",
+      "pose": "0:5",
+      "archive": false,
+      "grip": [
+        129,
+        92
+      ],
+      "marker": [
+        158.1,
+        77.6
+      ],
+      "angle": -125,
+      "behind": false,
+      "visible": 84.9,
+      "contact": 51,
+      "top": 39,
+      "foot": 199
+    },
+    {
+      "index": 50,
+      "dir": "O",
+      "pose": "0:6",
+      "archive": false,
+      "grip": [
+        239,
+        99
+      ],
+      "marker": [
+        79.8,
+        82.5
+      ],
+      "angle": 0,
+      "behind": false,
+      "visible": 87.2,
+      "contact": 50,
+      "top": 35,
+      "foot": 199
+    },
+    {
+      "index": 51,
+      "dir": "O",
+      "pose": "0:7",
+      "archive": false,
+      "grip": [
+        227,
+        159
+      ],
+      "marker": [
+        88.3,
+        125.3
+      ],
+      "angle": 55,
+      "behind": false,
+      "visible": 84.2,
+      "contact": 51,
+      "top": 38,
+      "foot": 199
+    },
+    {
+      "index": 52,
+      "dir": "O",
+      "pose": "0:8",
+      "archive": false,
+      "grip": [
+        144,
+        173
+      ],
+      "marker": [
+        147.4,
+        135.2
+      ],
+      "angle": 10,
+      "behind": false,
+      "visible": 86.1,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 53,
+      "dir": "NO",
+      "pose": "4:0",
+      "archive": false,
+      "grip": [
+        202,
+        169
+      ],
+      "marker": [
+        106.1,
+        132.4
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 80.2,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 54,
+      "dir": "NO",
+      "pose": "4:1",
+      "archive": false,
+      "grip": [
+        225,
+        106
+      ],
+      "marker": [
+        89.7,
+        87.5
+      ],
+      "angle": -48,
+      "behind": true,
+      "visible": 80.6,
+      "contact": 50,
+      "top": 34,
+      "foot": 199
+    },
+    {
+      "index": 55,
+      "dir": "NO",
+      "pose": "4:2",
+      "archive": false,
+      "grip": [
+        220,
+        109
+      ],
+      "marker": [
+        93.3,
+        89.7
+      ],
+      "angle": -52,
+      "behind": true,
+      "visible": 81.1,
+      "contact": 50,
+      "top": 35,
+      "foot": 200
+    },
+    {
+      "index": 56,
+      "dir": "NO",
+      "pose": "4:3",
+      "archive": false,
+      "grip": [
+        223,
+        103
+      ],
+      "marker": [
+        91.2,
+        85.4
+      ],
+      "angle": -56,
+      "behind": true,
+      "visible": 82.2,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 57,
+      "dir": "NO",
+      "pose": "4:4",
+      "archive": false,
+      "grip": [
+        222,
+        111
+      ],
+      "marker": [
+        91.9,
+        91.1
+      ],
+      "angle": -52,
+      "behind": true,
+      "visible": 80.8,
+      "contact": 48,
+      "top": 38,
+      "foot": 200
+    },
+    {
+      "index": 58,
+      "dir": "NO",
+      "pose": "4:5",
+      "archive": false,
+      "grip": [
+        220,
+        135
+      ],
+      "marker": [
+        93.3,
+        108.2
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 79.6,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 59,
+      "dir": "NO",
+      "pose": "4:6",
+      "archive": false,
+      "grip": [
+        232,
+        94
+      ],
+      "marker": [
+        84.7,
+        79
+      ],
+      "angle": -45,
+      "behind": true,
+      "visible": 81.9,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 60,
+      "dir": "NO",
+      "pose": "4:7",
+      "archive": false,
+      "grip": [
+        127,
+        97
+      ],
+      "marker": [
+        159.5,
+        81.1
+      ],
+      "angle": -145,
+      "behind": true,
+      "visible": 83,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 61,
+      "dir": "NO",
+      "pose": "4:8",
+      "archive": false,
+      "grip": [
+        213,
+        158
+      ],
+      "marker": [
+        98.3,
+        124.5
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 85.5,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 62,
+      "dir": "N",
+      "pose": "2:0",
+      "archive": false,
+      "grip": [
+        209,
+        168
+      ],
+      "marker": [
+        170.9,
+        131.7
+      ],
+      "angle": 60,
+      "behind": true,
+      "visible": 84.3,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 63,
+      "dir": "N",
+      "pose": "2:1",
+      "archive": false,
+      "grip": [
+        216,
+        143
+      ],
+      "marker": [
+        175.9,
+        113.9
+      ],
+      "angle": -53,
+      "behind": true,
+      "visible": 85.6,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 64,
+      "dir": "N",
+      "pose": "2:2",
+      "archive": false,
+      "grip": [
+        212,
+        150
+      ],
+      "marker": [
+        173,
+        118.8
+      ],
+      "angle": -57,
+      "behind": true,
+      "visible": 79.3,
+      "contact": 49,
+      "top": 39,
+      "foot": 199
+    },
+    {
+      "index": 65,
+      "dir": "N",
+      "pose": "2:3",
+      "archive": false,
+      "grip": [
+        210,
+        134
+      ],
+      "marker": [
+        171.6,
+        107.5
+      ],
+      "angle": -62,
+      "behind": true,
+      "visible": 74.5,
+      "contact": 52,
+      "top": 33,
+      "foot": 199
+    },
+    {
+      "index": 66,
+      "dir": "N",
+      "pose": "2:4",
+      "archive": false,
+      "grip": [
+        219,
+        148
+      ],
+      "marker": [
+        178,
+        117.4
+      ],
+      "angle": -56,
+      "behind": true,
+      "visible": 83.5,
+      "contact": 50,
+      "top": 37,
+      "foot": 199
+    },
+    {
+      "index": 67,
+      "dir": "N",
+      "pose": "2:5",
+      "archive": false,
+      "grip": [
+        235,
+        125
+      ],
+      "marker": [
+        189.4,
+        101.1
+      ],
+      "angle": -19,
+      "behind": true,
+      "visible": 81.2,
+      "contact": 51,
+      "top": 37,
+      "foot": 199
+    },
+    {
+      "index": 68,
+      "dir": "N",
+      "pose": "2:6",
+      "archive": false,
+      "grip": [
+        173,
+        131
+      ],
+      "marker": [
+        145.3,
+        105.3
+      ],
+      "angle": -78,
+      "behind": true,
+      "visible": 29.6,
+      "contact": 51,
+      "top": 35,
+      "foot": 199
+    },
+    {
+      "index": 69,
+      "dir": "N",
+      "pose": "2:7",
+      "archive": false,
+      "grip": [
+        144,
+        131
+      ],
+      "marker": [
+        124.6,
+        105.3
+      ],
+      "angle": -148,
+      "behind": true,
+      "visible": 56.8,
+      "contact": 51,
+      "top": 37,
+      "foot": 199
+    },
+    {
+      "index": 70,
+      "dir": "N",
+      "pose": "2:8",
+      "archive": false,
+      "grip": [
+        211,
+        135
+      ],
+      "marker": [
+        172.3,
+        108.2
+      ],
+      "angle": -30,
+      "behind": true,
+      "visible": 83.6,
+      "contact": 51,
+      "top": 36,
+      "foot": 199
+    },
+    {
+      "index": 71,
+      "dir": "NE",
+      "pose": "4:0",
+      "archive": false,
+      "grip": [
+        202,
+        169
+      ],
+      "marker": [
+        165.9,
+        132.4
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 80.2,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 72,
+      "dir": "NE",
+      "pose": "4:1",
+      "archive": false,
+      "grip": [
+        225,
+        106
+      ],
+      "marker": [
+        182.3,
+        87.5
+      ],
+      "angle": -48,
+      "behind": true,
+      "visible": 80.6,
+      "contact": 50,
+      "top": 34,
+      "foot": 199
+    },
+    {
+      "index": 73,
+      "dir": "NE",
+      "pose": "4:2",
+      "archive": false,
+      "grip": [
+        220,
+        109
+      ],
+      "marker": [
+        178.7,
+        89.7
+      ],
+      "angle": -52,
+      "behind": true,
+      "visible": 81.1,
+      "contact": 50,
+      "top": 35,
+      "foot": 200
+    },
+    {
+      "index": 74,
+      "dir": "NE",
+      "pose": "4:3",
+      "archive": false,
+      "grip": [
+        223,
+        103
+      ],
+      "marker": [
+        180.8,
+        85.4
+      ],
+      "angle": -56,
+      "behind": true,
+      "visible": 82.2,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 75,
+      "dir": "NE",
+      "pose": "4:4",
+      "archive": false,
+      "grip": [
+        222,
+        111
+      ],
+      "marker": [
+        180.1,
+        91.1
+      ],
+      "angle": -52,
+      "behind": true,
+      "visible": 80.8,
+      "contact": 48,
+      "top": 38,
+      "foot": 200
+    },
+    {
+      "index": 76,
+      "dir": "NE",
+      "pose": "4:5",
+      "archive": false,
+      "grip": [
+        220,
+        135
+      ],
+      "marker": [
+        178.7,
+        108.2
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 79.6,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 77,
+      "dir": "NE",
+      "pose": "4:6",
+      "archive": false,
+      "grip": [
+        232,
+        94
+      ],
+      "marker": [
+        187.3,
+        79
+      ],
+      "angle": -45,
+      "behind": true,
+      "visible": 81.9,
+      "contact": 49,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 78,
+      "dir": "NE",
+      "pose": "4:7",
+      "archive": false,
+      "grip": [
+        127,
+        97
+      ],
+      "marker": [
+        112.5,
+        81.1
+      ],
+      "angle": -145,
+      "behind": true,
+      "visible": 83,
+      "contact": 51,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 79,
+      "dir": "NE",
+      "pose": "4:8",
+      "archive": false,
+      "grip": [
+        213,
+        158
+      ],
+      "marker": [
+        173.7,
+        124.5
+      ],
+      "angle": 20,
+      "behind": true,
+      "visible": 85.5,
+      "contact": 50,
+      "top": 32,
+      "foot": 199
+    },
+    {
+      "index": 80,
+      "dir": "L",
+      "pose": "0:1",
+      "archive": true,
+      "grip": [
+        124,
+        169
+      ],
+      "marker": [
+        110.4,
+        132.4
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 84,
+      "contact": 52,
+      "top": 42,
+      "foot": 199
+    },
+    {
+      "index": 81,
+      "dir": "L",
+      "pose": "0:2",
+      "archive": true,
+      "grip": [
+        209,
+        126
+      ],
+      "marker": [
+        170.9,
+        101.8
+      ],
+      "angle": -50,
+      "behind": false,
+      "visible": 83.9,
+      "contact": 51,
+      "top": 33,
+      "foot": 197
+    },
+    {
+      "index": 82,
+      "dir": "L",
+      "pose": "0:3",
+      "archive": true,
+      "grip": [
+        211,
+        132
+      ],
+      "marker": [
+        172.3,
+        106
+      ],
+      "angle": -50,
+      "behind": false,
+      "visible": 84.1,
+      "contact": 49,
+      "top": 43,
+      "foot": 199
+    },
+    {
+      "index": 83,
+      "dir": "L",
+      "pose": "0:4",
+      "archive": true,
+      "grip": [
+        145,
+        152
+      ],
+      "marker": [
+        125.3,
+        120.3
+      ],
+      "angle": -35,
+      "behind": false,
+      "visible": 84,
+      "contact": 50,
+      "top": 35,
+      "foot": 198
+    }
+  ],
+  "hashes": {
+    "items.js": "3257db7144d5451d2c268a759a57a9db1c06d1b89b242890c399dea6650dda28",
+    "character-resolution-data.js": "e69a8f5e0491ba117d2c16744ed7e26cc2e3b356184a25c5fa30a03dc69f1dae",
+    "character-resolution.js": "d6d9a078bad9a5c112fda99d79b814b5d5edac4d24009dc92c32740244e7bbbc",
+    "gameplay-art.js": "50c57ba606a2de449fdce169b81319791a702ffdc097a6ace0872e31f0443a10",
+    "game.js": "01454063bb8fad9e7d82439d1af3e3a17ebb2ad60028faca82fbffd2882843dd",
+    "assets/characters/runtime-50/human-adventurer-main.webp": "de686f2656b8fecca17ecd568b7c3876f9ab5441f38b00d6b858621b5d12b8fc",
+    "assets/characters/runtime-50/human-adventurer-lateral.webp": "03516e0f113d63c1e851ffbf797daac24db63b6ea2a307ad545369f31c5c5d55",
+    "assets/short-sword.png": "0cbe81d2435998abafb26eaea05c834b093090070ca98b5e162b40d202c00ad9",
+    "assets/characters/lateral-run-eight/registration.json": "b5fd766c755f950e629e3690bf03cbd12c92621ab3235f7946377438f5416e69",
+    "docs/arte/revisao-sprites/aventureiro-lateral-09/marcos.json": "81caa00e04b48736a61c6dee8c0c4845f3c1865494a52e6ad6037becc8bb511c"
+  },
+  "motion": {
+    "version": 2,
+    "directions": {
+      "L": {
+        "poses": [
+          {
+            "top": 26,
+            "bottom": 183,
+            "height": 158,
+            "edge": false,
+            "headX": 150.4,
+            "bodyX": 121.2,
+            "footX": 110.8
+          },
+          {
+            "top": 34,
+            "bottom": 199,
+            "height": 166,
+            "edge": false,
+            "headX": 156,
+            "bodyX": 126.6,
+            "footX": 160
+          },
+          {
+            "top": 27,
+            "bottom": 199,
+            "height": 173,
+            "edge": false,
+            "headX": 149.2,
+            "bodyX": 122.9,
+            "footX": 127.8
+          },
+          {
+            "top": 26,
+            "bottom": 199,
+            "height": 174,
+            "edge": false,
+            "headX": 152.1,
+            "bodyX": 134.8,
+            "footX": 98.2
+          },
+          {
+            "top": 26,
+            "bottom": 183,
+            "height": 158,
+            "edge": false,
+            "headX": 152.3,
+            "bodyX": 124.6,
+            "footX": 193.4
+          },
+          {
+            "top": 33,
+            "bottom": 199,
+            "height": 167,
+            "edge": false,
+            "headX": 156,
+            "bodyX": 129.5,
+            "footX": 159.5
+          },
+          {
+            "top": 27,
+            "bottom": 199,
+            "height": 173,
+            "edge": false,
+            "headX": 153.5,
+            "bodyX": 127.4,
+            "footX": 126.5
+          },
+          {
+            "top": 26,
+            "bottom": 199,
+            "height": 174,
+            "edge": false,
+            "headX": 153.5,
+            "bodyX": 133.2,
+            "footX": 98.9
+          }
+        ],
+        "grips": [
+          16.6,
+          15.6,
+          23.5,
+          6.7,
+          5.4,
+          9.2,
+          19,
+          8.6
+        ],
+        "spread": 28.8,
+        "rotation": 10,
+        "opposite": [
+          {
+            "pair": [
+              "5:0",
+              "5:4"
+            ],
+            "dx": 82.6,
+            "relative": 0.5227848101265823
+          },
+          {
+            "pair": [
+              "5:1",
+              "5:5"
+            ],
+            "dx": 0.5,
+            "relative": 0.003003003003003003
+          },
+          {
+            "pair": [
+              "5:2",
+              "5:6"
+            ],
+            "dx": 1.3,
+            "relative": 0.007514450867052024
+          },
+          {
+            "pair": [
+              "5:3",
+              "5:7"
+            ],
+            "dx": 0.7,
+            "relative": 0.004022988505747126
+          }
+        ],
+        "stride": {
+          "order": [
+            "5:0",
+            "5:1",
+            "5:2",
+            "5:3",
+            "5:4",
+            "5:5",
+            "5:6",
+            "5:7"
+          ],
+          "status": "conferir"
+        },
+        "side": {
+          "legs": [
+            87.9,
+            91.7,
+            76.4,
+            93.6,
+            89.5,
+            96.6,
+            76,
+            97.2
+          ],
+          "bands": [
+            [
+              {
+                "luma": 88.3,
+                "rg": 56,
+                "gb": 29.2
+              },
+              {
+                "luma": 82.1,
+                "rg": 62.1,
+                "gb": 26.2
+              },
+              {
+                "luma": 75.1,
+                "rg": 47.9,
+                "gb": 22.2
+              },
+              {
+                "luma": 68.2,
+                "rg": 31.7,
+                "gb": 17.1
+              }
+            ],
+            [
+              {
+                "luma": 89,
+                "rg": 57.1,
+                "gb": 29
+              },
+              {
+                "luma": 77.8,
+                "rg": 53.7,
+                "gb": 26.2
+              },
+              {
+                "luma": 73.3,
+                "rg": 44.8,
+                "gb": 22.1
+              },
+              {
+                "luma": 64.9,
+                "rg": 29.7,
+                "gb": 16.1
+              }
+            ],
+            [
+              {
+                "luma": 86.8,
+                "rg": 59.8,
+                "gb": 27.1
+              },
+              {
+                "luma": 74.4,
+                "rg": 51.6,
+                "gb": 25.1
+              },
+              {
+                "luma": 69.6,
+                "rg": 49.9,
+                "gb": 19.8
+              },
+              {
+                "luma": 58,
+                "rg": 31.7,
+                "gb": 15.3
+              }
+            ],
+            [
+              {
+                "luma": 86.2,
+                "rg": 60,
+                "gb": 27
+              },
+              {
+                "luma": 73.9,
+                "rg": 48.9,
+                "gb": 24.9
+              },
+              {
+                "luma": 63.7,
+                "rg": 44,
+                "gb": 17.8
+              },
+              {
+                "luma": 59.2,
+                "rg": 31.5,
+                "gb": 15.4
+              }
+            ],
+            [
+              {
+                "luma": 89.7,
+                "rg": 59.3,
+                "gb": 27.9
+              },
+              {
+                "luma": 75,
+                "rg": 58.9,
+                "gb": 24.5
+              },
+              {
+                "luma": 74.3,
+                "rg": 50.1,
+                "gb": 22.1
+              },
+              {
+                "luma": 54.3,
+                "rg": 29.1,
+                "gb": 13.5
+              }
+            ],
+            [
+              {
+                "luma": 87.8,
+                "rg": 59.5,
+                "gb": 27.5
+              },
+              {
+                "luma": 74.3,
+                "rg": 53.2,
+                "gb": 24.8
+              },
+              {
+                "luma": 71.3,
+                "rg": 48.7,
+                "gb": 21
+              },
+              {
+                "luma": 38.7,
+                "rg": 20.4,
+                "gb": 7.8
+              }
+            ],
+            [
+              {
+                "luma": 85.2,
+                "rg": 55.4,
+                "gb": 27
+              },
+              {
+                "luma": 76.4,
+                "rg": 50.1,
+                "gb": 25.7
+              },
+              {
+                "luma": 77.5,
+                "rg": 47.1,
+                "gb": 21.5
+              },
+              {
+                "luma": 60.2,
+                "rg": 31.3,
+                "gb": 14.8
+              }
+            ],
+            [
+              {
+                "luma": 85.3,
+                "rg": 55.5,
+                "gb": 27.1
+              },
+              {
+                "luma": 73.6,
+                "rg": 49.7,
+                "gb": 24.5
+              },
+              {
+                "luma": 75.3,
+                "rg": 46.2,
+                "gb": 21.1
+              },
+              {
+                "luma": 59.5,
+                "rg": 30.3,
+                "gb": 14.3
+              }
+            ]
+          ],
+          "freeHand": "marcar em relação ao quadril e conferir o braço sem espada"
+        }
+      },
+      "SE": {
+        "poses": [
+          {
+            "top": 35,
+            "bottom": 198,
+            "height": 164,
+            "edge": false,
+            "headX": 151.6,
+            "bodyX": 124,
+            "footX": 170.6
+          },
+          {
+            "top": 39,
+            "bottom": 199,
+            "height": 161,
+            "edge": false,
+            "headX": 150.8,
+            "bodyX": 126,
+            "footX": 137.9
+          },
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 150.7,
+            "bodyX": 125.8,
+            "footX": 169
+          },
+          {
+            "top": 37,
+            "bottom": 200,
+            "height": 164,
+            "edge": false,
+            "headX": 151,
+            "bodyX": 127,
+            "footX": 115.1
+          }
+        ],
+        "grips": [
+          13.5,
+          11.7,
+          10.2,
+          9.2
+        ],
+        "spread": 13.5,
+        "rotation": 8,
+        "opposite": [
+          {
+            "pair": [
+              "3:1",
+              "3:3"
+            ],
+            "dx": 1.6,
+            "relative": 0.009696969696969697
+          },
+          {
+            "pair": [
+              "3:2",
+              "3:4"
+            ],
+            "dx": 22.8,
+            "relative": 0.1403076923076923
+          }
+        ],
+        "diagonal": [
+          {
+            "pose": "3:1",
+            "passing": false,
+            "lead": 0.11585365853658537,
+            "tint": 78,
+            "hem": null
+          },
+          {
+            "pose": "3:2",
+            "passing": true,
+            "lead": -0.0801242236024845,
+            "tint": 77,
+            "hem": null
+          },
+          {
+            "pose": "3:3",
+            "passing": false,
+            "lead": 0.11024096385542176,
+            "tint": 78.4,
+            "hem": null
+          },
+          {
+            "pose": "3:4",
+            "passing": true,
+            "lead": -0.21890243902439027,
+            "tint": 77.9,
+            "hem": null
+          }
+        ],
+        "stride": {
+          "order": [
+            "3:1",
+            "3:2",
+            "3:3",
+            "3:4"
+          ],
+          "status": "conferir"
+        }
+      },
+      "S": {
+        "poses": [
+          {
+            "top": 33,
+            "bottom": 197,
+            "height": 165,
+            "edge": false,
+            "headX": 148.8,
+            "bodyX": 142.9,
+            "footX": 154.2
+          },
+          {
+            "top": 34,
+            "bottom": 199,
+            "height": 166,
+            "edge": false,
+            "headX": 148.7,
+            "bodyX": 144,
+            "footX": 144.4
+          },
+          {
+            "top": 32,
+            "bottom": 197,
+            "height": 166,
+            "edge": false,
+            "headX": 149.1,
+            "bodyX": 148.5,
+            "footX": 145.4
+          },
+          {
+            "top": 31,
+            "bottom": 199,
+            "height": 169,
+            "edge": false,
+            "headX": 148.7,
+            "bodyX": 147.1,
+            "footX": 159
+          }
+        ],
+        "grips": [
+          21,
+          4.5,
+          31.6,
+          12.2
+        ],
+        "spread": 33.1,
+        "rotation": 20,
+        "opposite": [
+          {
+            "pair": [
+              "1:4",
+              "1:2"
+            ],
+            "dx": 8.8,
+            "relative": 0.05317220543806647
+          },
+          {
+            "pair": [
+              "1:3",
+              "1:1"
+            ],
+            "dx": 14.6,
+            "relative": 0.08716417910447762
+          }
+        ],
+        "stride": {
+          "order": [
+            "1:4",
+            "1:3",
+            "1:2",
+            "1:1"
+          ],
+          "status": "conferir"
+        }
+      },
+      "SO": {
+        "poses": [
+          {
+            "top": 35,
+            "bottom": 198,
+            "height": 164,
+            "edge": false,
+            "headX": 119.4,
+            "bodyX": 147,
+            "footX": 100.4
+          },
+          {
+            "top": 39,
+            "bottom": 199,
+            "height": 161,
+            "edge": false,
+            "headX": 120.2,
+            "bodyX": 145,
+            "footX": 133.1
+          },
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 120.3,
+            "bodyX": 145.2,
+            "footX": 102
+          },
+          {
+            "top": 37,
+            "bottom": 200,
+            "height": 164,
+            "edge": false,
+            "headX": 120,
+            "bodyX": 144,
+            "footX": 155.9
+          }
+        ],
+        "grips": [
+          13.5,
+          11.7,
+          10.2,
+          9.2
+        ],
+        "spread": 13.5,
+        "rotation": 8,
+        "opposite": [
+          {
+            "pair": [
+              "3:1",
+              "3:3"
+            ],
+            "dx": 1.6,
+            "relative": 0.009696969696969697
+          },
+          {
+            "pair": [
+              "3:2",
+              "3:4"
+            ],
+            "dx": 22.8,
+            "relative": 0.1403076923076923
+          }
+        ],
+        "diagonal": [
+          {
+            "pose": "3:1",
+            "passing": false,
+            "lead": 0.11585365853658537,
+            "tint": 78,
+            "hem": null
+          },
+          {
+            "pose": "3:2",
+            "passing": true,
+            "lead": -0.08012422360248442,
+            "tint": 77,
+            "hem": null
+          },
+          {
+            "pose": "3:3",
+            "passing": false,
+            "lead": 0.11024096385542168,
+            "tint": 78.4,
+            "hem": null
+          },
+          {
+            "pose": "3:4",
+            "passing": true,
+            "lead": -0.21890243902439027,
+            "tint": 77.9,
+            "hem": null
+          }
+        ],
+        "stride": {
+          "order": [
+            "3:1",
+            "3:2",
+            "3:3",
+            "3:4"
+          ],
+          "status": "conferir"
+        }
+      },
+      "O": {
+        "poses": [
+          {
+            "top": 26,
+            "bottom": 183,
+            "height": 158,
+            "edge": false,
+            "headX": 120.6,
+            "bodyX": 149.8,
+            "footX": 160.2
+          },
+          {
+            "top": 34,
+            "bottom": 199,
+            "height": 166,
+            "edge": false,
+            "headX": 115,
+            "bodyX": 144.4,
+            "footX": 111
+          },
+          {
+            "top": 27,
+            "bottom": 199,
+            "height": 173,
+            "edge": false,
+            "headX": 121.8,
+            "bodyX": 148.1,
+            "footX": 143.2
+          },
+          {
+            "top": 26,
+            "bottom": 199,
+            "height": 174,
+            "edge": false,
+            "headX": 118.9,
+            "bodyX": 136.2,
+            "footX": 172.8
+          },
+          {
+            "top": 26,
+            "bottom": 183,
+            "height": 158,
+            "edge": false,
+            "headX": 118.7,
+            "bodyX": 146.4,
+            "footX": 77.6
+          },
+          {
+            "top": 33,
+            "bottom": 199,
+            "height": 167,
+            "edge": false,
+            "headX": 115,
+            "bodyX": 141.5,
+            "footX": 111.5
+          },
+          {
+            "top": 27,
+            "bottom": 199,
+            "height": 173,
+            "edge": false,
+            "headX": 117.5,
+            "bodyX": 143.6,
+            "footX": 144.5
+          },
+          {
+            "top": 26,
+            "bottom": 199,
+            "height": 174,
+            "edge": false,
+            "headX": 117.5,
+            "bodyX": 137.8,
+            "footX": 172.1
+          }
+        ],
+        "grips": [
+          16.6,
+          15.6,
+          23.5,
+          6.7,
+          5.4,
+          9.2,
+          19,
+          8.6
+        ],
+        "spread": 28.8,
+        "rotation": 10,
+        "opposite": [
+          {
+            "pair": [
+              "5:0",
+              "5:4"
+            ],
+            "dx": 82.6,
+            "relative": 0.5227848101265823
+          },
+          {
+            "pair": [
+              "5:1",
+              "5:5"
+            ],
+            "dx": 0.5,
+            "relative": 0.003003003003003003
+          },
+          {
+            "pair": [
+              "5:2",
+              "5:6"
+            ],
+            "dx": 1.3,
+            "relative": 0.007514450867052024
+          },
+          {
+            "pair": [
+              "5:3",
+              "5:7"
+            ],
+            "dx": 0.7,
+            "relative": 0.004022988505747126
+          }
+        ],
+        "stride": {
+          "order": [
+            "5:0",
+            "5:1",
+            "5:2",
+            "5:3",
+            "5:4",
+            "5:5",
+            "5:6",
+            "5:7"
+          ],
+          "status": "conferir"
+        },
+        "side": {
+          "legs": [
+            87.9,
+            91.7,
+            76.4,
+            93.6,
+            89.5,
+            96.6,
+            76,
+            97.2
+          ],
+          "bands": [
+            [
+              {
+                "luma": 88.3,
+                "rg": 56,
+                "gb": 29.2
+              },
+              {
+                "luma": 82.1,
+                "rg": 62.1,
+                "gb": 26.2
+              },
+              {
+                "luma": 75.1,
+                "rg": 47.9,
+                "gb": 22.2
+              },
+              {
+                "luma": 68.2,
+                "rg": 31.7,
+                "gb": 17.1
+              }
+            ],
+            [
+              {
+                "luma": 89,
+                "rg": 57.1,
+                "gb": 29
+              },
+              {
+                "luma": 77.8,
+                "rg": 53.7,
+                "gb": 26.2
+              },
+              {
+                "luma": 73.3,
+                "rg": 44.8,
+                "gb": 22.1
+              },
+              {
+                "luma": 64.9,
+                "rg": 29.7,
+                "gb": 16.1
+              }
+            ],
+            [
+              {
+                "luma": 86.8,
+                "rg": 59.8,
+                "gb": 27.1
+              },
+              {
+                "luma": 74.4,
+                "rg": 51.6,
+                "gb": 25.1
+              },
+              {
+                "luma": 69.6,
+                "rg": 49.9,
+                "gb": 19.8
+              },
+              {
+                "luma": 58,
+                "rg": 31.7,
+                "gb": 15.3
+              }
+            ],
+            [
+              {
+                "luma": 86.2,
+                "rg": 60,
+                "gb": 27
+              },
+              {
+                "luma": 73.9,
+                "rg": 48.9,
+                "gb": 24.9
+              },
+              {
+                "luma": 63.7,
+                "rg": 44,
+                "gb": 17.8
+              },
+              {
+                "luma": 59.2,
+                "rg": 31.5,
+                "gb": 15.4
+              }
+            ],
+            [
+              {
+                "luma": 89.7,
+                "rg": 59.3,
+                "gb": 27.9
+              },
+              {
+                "luma": 75,
+                "rg": 58.9,
+                "gb": 24.5
+              },
+              {
+                "luma": 74.3,
+                "rg": 50.1,
+                "gb": 22.1
+              },
+              {
+                "luma": 54.3,
+                "rg": 29.1,
+                "gb": 13.5
+              }
+            ],
+            [
+              {
+                "luma": 87.8,
+                "rg": 59.5,
+                "gb": 27.5
+              },
+              {
+                "luma": 74.3,
+                "rg": 53.2,
+                "gb": 24.8
+              },
+              {
+                "luma": 71.3,
+                "rg": 48.7,
+                "gb": 21
+              },
+              {
+                "luma": 38.7,
+                "rg": 20.4,
+                "gb": 7.8
+              }
+            ],
+            [
+              {
+                "luma": 85.2,
+                "rg": 55.4,
+                "gb": 27
+              },
+              {
+                "luma": 76.4,
+                "rg": 50.1,
+                "gb": 25.7
+              },
+              {
+                "luma": 77.5,
+                "rg": 47.1,
+                "gb": 21.5
+              },
+              {
+                "luma": 60.2,
+                "rg": 31.3,
+                "gb": 14.8
+              }
+            ],
+            [
+              {
+                "luma": 85.3,
+                "rg": 55.5,
+                "gb": 27.1
+              },
+              {
+                "luma": 73.6,
+                "rg": 49.7,
+                "gb": 24.5
+              },
+              {
+                "luma": 75.3,
+                "rg": 46.2,
+                "gb": 21.1
+              },
+              {
+                "luma": 59.5,
+                "rg": 30.3,
+                "gb": 14.3
+              }
+            ]
+          ],
+          "freeHand": "marcar em relação ao quadril e conferir o braço sem espada"
+        }
+      },
+      "NO": {
+        "poses": [
+          {
+            "top": 34,
+            "bottom": 198,
+            "height": 165,
+            "edge": false,
+            "headX": 121.1,
+            "bodyX": 132.7,
+            "footX": 176.7
+          },
+          {
+            "top": 36,
+            "bottom": 200,
+            "height": 165,
+            "edge": false,
+            "headX": 122.4,
+            "bodyX": 135.7,
+            "footX": 123.5
+          },
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 121.8,
+            "bodyX": 135.5,
+            "footX": 163.9
+          },
+          {
+            "top": 39,
+            "bottom": 200,
+            "height": 162,
+            "edge": false,
+            "headX": 122.2,
+            "bodyX": 133.8,
+            "footX": 141.8
+          }
+        ],
+        "grips": [
+          5.8,
+          5.8,
+          6.7,
+          8.1
+        ],
+        "spread": 8.1,
+        "rotation": 8,
+        "opposite": [
+          {
+            "pair": [
+              "4:1",
+              "4:3"
+            ],
+            "dx": 12.8,
+            "relative": 0.07734138972809668
+          },
+          {
+            "pair": [
+              "4:2",
+              "4:4"
+            ],
+            "dx": 18.3,
+            "relative": 0.11192660550458716
+          }
+        ],
+        "diagonal": [
+          {
+            "pose": "4:1",
+            "passing": false,
+            "lead": -0.3369696969696969,
+            "tint": 68.8,
+            "hem": 0.5818181818181818
+          },
+          {
+            "pose": "4:2",
+            "passing": false,
+            "lead": -0.006666666666666632,
+            "tint": 72.8,
+            "hem": 0.5636363636363636
+          },
+          {
+            "pose": "4:3",
+            "passing": false,
+            "lead": -0.25361445783132536,
+            "tint": 66.8,
+            "hem": 0.5783132530120482
+          },
+          {
+            "pose": "4:4",
+            "passing": false,
+            "lead": -0.12098765432098771,
+            "tint": 67,
+            "hem": 0.5925925925925926
+          }
+        ],
+        "stride": {
+          "order": [
+            "4:1",
+            "4:2",
+            "4:3",
+            "4:4"
+          ],
+          "status": "conferir"
+        }
+      },
+      "N": {
+        "poses": [
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 142.6,
+            "bodyX": 139.1,
+            "footX": 119.2
+          },
+          {
+            "top": 39,
+            "bottom": 198,
+            "height": 160,
+            "edge": false,
+            "headX": 141.6,
+            "bodyX": 139,
+            "footX": 151.8
+          },
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 142.1,
+            "bodyX": 138.7,
+            "footX": 168
+          },
+          {
+            "top": 38,
+            "bottom": 198,
+            "height": 161,
+            "edge": false,
+            "headX": 141.7,
+            "bodyX": 139.7,
+            "footX": 131.7
+          }
+        ],
+        "grips": [
+          5.8,
+          8.1,
+          16.1,
+          16.6
+        ],
+        "spread": 16.6,
+        "rotation": 9,
+        "opposite": [
+          {
+            "pair": [
+              "2:1",
+              "2:3"
+            ],
+            "dx": 48.8,
+            "relative": 0.2939759036144578
+          },
+          {
+            "pair": [
+              "2:2",
+              "2:4"
+            ],
+            "dx": 20.1,
+            "relative": 0.1252336448598131
+          }
+        ],
+        "stride": {
+          "order": [
+            "2:1",
+            "2:2",
+            "2:3",
+            "2:4"
+          ],
+          "status": "conferir"
+        }
+      },
+      "NE": {
+        "poses": [
+          {
+            "top": 34,
+            "bottom": 198,
+            "height": 165,
+            "edge": false,
+            "headX": 149.9,
+            "bodyX": 138.3,
+            "footX": 94.3
+          },
+          {
+            "top": 36,
+            "bottom": 200,
+            "height": 165,
+            "edge": false,
+            "headX": 148.6,
+            "bodyX": 135.3,
+            "footX": 147.5
+          },
+          {
+            "top": 33,
+            "bottom": 198,
+            "height": 166,
+            "edge": false,
+            "headX": 149.2,
+            "bodyX": 135.5,
+            "footX": 107.1
+          },
+          {
+            "top": 39,
+            "bottom": 200,
+            "height": 162,
+            "edge": false,
+            "headX": 148.8,
+            "bodyX": 137.2,
+            "footX": 129.2
+          }
+        ],
+        "grips": [
+          5.8,
+          5.8,
+          6.7,
+          8.1
+        ],
+        "spread": 8.1,
+        "rotation": 8,
+        "opposite": [
+          {
+            "pair": [
+              "4:1",
+              "4:3"
+            ],
+            "dx": 12.8,
+            "relative": 0.07734138972809668
+          },
+          {
+            "pair": [
+              "4:2",
+              "4:4"
+            ],
+            "dx": 18.3,
+            "relative": 0.11192660550458716
+          }
+        ],
+        "diagonal": [
+          {
+            "pose": "4:1",
+            "passing": false,
+            "lead": -0.33696969696969703,
+            "tint": 68.8,
+            "hem": 0.5818181818181818
+          },
+          {
+            "pose": "4:2",
+            "passing": false,
+            "lead": -0.006666666666666632,
+            "tint": 72.8,
+            "hem": 0.5636363636363636
+          },
+          {
+            "pose": "4:3",
+            "passing": false,
+            "lead": -0.25361445783132525,
+            "tint": 66.8,
+            "hem": 0.5783132530120482
+          },
+          {
+            "pose": "4:4",
+            "passing": false,
+            "lead": -0.12098765432098779,
+            "tint": 67,
+            "hem": 0.5925925925925926
+          }
+        ],
+        "stride": {
+          "order": [
+            "4:1",
+            "4:2",
+            "4:3",
+            "4:4"
+          ],
+          "status": "conferir"
+        }
+      }
+    },
+    "warnings": [
+      {
+        "dir": "SE",
+        "at": 3,
+        "reason": "apoios semelhantes nas duas metades · conferir pernas"
+      },
+      {
+        "dir": "S",
+        "at": 3,
+        "reason": "apoios semelhantes nas duas metades · conferir pernas"
+      },
+      {
+        "dir": "SO",
+        "at": 3,
+        "reason": "apoios semelhantes nas duas metades · conferir pernas"
+      },
+      {
+        "dir": "NO",
+        "at": 3,
+        "reason": "apoios semelhantes nas duas metades · conferir pernas"
+      },
+      {
+        "dir": "NE",
+        "at": 3,
+        "reason": "apoios semelhantes nas duas metades · conferir pernas"
+      },
+      {
+        "dir": "L",
+        "at": 0,
+        "reason": "braço livre quase imóvel"
+      },
+      {
+        "dir": "O",
+        "at": 0,
+        "reason": "braço livre quase imóvel"
+      }
+    ],
+    "links": [
+      {
+        "dir": "L",
+        "start": {
+          "from": "0:0",
+          "to": "0:5",
+          "delta": 83.5,
+          "turn": 135,
+          "layer": false,
+          "visibility": 1.3
+        },
+        "return": {
+          "from": "0:8",
+          "to": "0:0",
+          "delta": 1.4,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:0",
+          "to": "0:5",
+          "delta": 70.4,
+          "turn": 93,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:0",
+          "delta": 73.6,
+          "turn": 42,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:1",
+          "to": "0:5",
+          "delta": 84.5,
+          "turn": 95,
+          "layer": false,
+          "visibility": 0.1
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:1",
+          "delta": 73.2,
+          "turn": 40,
+          "layer": false,
+          "visibility": 1.3
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:2",
+          "to": "0:5",
+          "delta": 81.6,
+          "turn": 91,
+          "layer": false,
+          "visibility": 0.5
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:2",
+          "delta": 91.9,
+          "turn": 44,
+          "layer": false,
+          "visibility": 1.7
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:3",
+          "to": "0:5",
+          "delta": 87,
+          "turn": 87,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:3",
+          "delta": 98.3,
+          "turn": 48,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:4",
+          "to": "0:5",
+          "delta": 92.2,
+          "turn": 85,
+          "layer": false,
+          "visibility": 0.8
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:4",
+          "delta": 100.7,
+          "turn": 50,
+          "layer": false,
+          "visibility": 2
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:5",
+          "to": "0:5",
+          "delta": 96,
+          "turn": 87,
+          "layer": false,
+          "visibility": 0.8
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:5",
+          "delta": 96.6,
+          "turn": 48,
+          "layer": false,
+          "visibility": 2
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:6",
+          "to": "0:5",
+          "delta": 78.1,
+          "turn": 90,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:6",
+          "delta": 81.3,
+          "turn": 45,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "L",
+        "start": {
+          "from": "5:7",
+          "to": "0:5",
+          "delta": 81,
+          "turn": 92,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:7",
+          "delta": 89.8,
+          "turn": 43,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "SE",
+        "start": {
+          "from": "3:0",
+          "to": "3:5",
+          "delta": 67,
+          "turn": 135,
+          "layer": false,
+          "visibility": 1.3
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:0",
+          "delta": 12.4,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "SE",
+        "start": {
+          "from": "3:1",
+          "to": "3:5",
+          "delta": 55.4,
+          "turn": 162,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:1",
+          "delta": 7.8,
+          "turn": 63,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "SE",
+        "start": {
+          "from": "3:2",
+          "to": "3:5",
+          "delta": 66.5,
+          "turn": 158,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:2",
+          "delta": 11.7,
+          "turn": 67,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "SE",
+        "start": {
+          "from": "3:3",
+          "to": "3:5",
+          "delta": 61.9,
+          "turn": 162,
+          "layer": false,
+          "visibility": 0.1
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:3",
+          "delta": 14.3,
+          "turn": 63,
+          "layer": false,
+          "visibility": 1.3
+        }
+      },
+      {
+        "dir": "SE",
+        "start": {
+          "from": "3:4",
+          "to": "3:5",
+          "delta": 68.9,
+          "turn": 166,
+          "layer": false,
+          "visibility": 0.5
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:4",
+          "delta": 15.3,
+          "turn": 59,
+          "layer": false,
+          "visibility": 1.7
+        }
+      },
+      {
+        "dir": "S",
+        "start": {
+          "from": "1:0",
+          "to": "1:5",
+          "delta": 66.8,
+          "turn": 68,
+          "layer": false,
+          "visibility": 1.5
+        },
+        "return": {
+          "from": "1:8",
+          "to": "1:0",
+          "delta": 18.8,
+          "turn": 4,
+          "layer": false,
+          "visibility": 1.3
+        }
+      },
+      {
+        "dir": "S",
+        "start": {
+          "from": "1:4",
+          "to": "1:5",
+          "delta": 52.8,
+          "turn": 89,
+          "layer": false,
+          "visibility": 0.3
+        },
+        "return": {
+          "from": "1:8",
+          "to": "1:4",
+          "delta": 10,
+          "turn": 17,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "S",
+        "start": {
+          "from": "1:3",
+          "to": "1:5",
+          "delta": 56.1,
+          "turn": 101,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "1:8",
+          "to": "1:3",
+          "delta": 8.9,
+          "turn": 29,
+          "layer": false,
+          "visibility": 0
+        }
+      },
+      {
+        "dir": "S",
+        "start": {
+          "from": "1:2",
+          "to": "1:5",
+          "delta": 84.3,
+          "turn": 109,
+          "layer": false,
+          "visibility": 0.3
+        },
+        "return": {
+          "from": "1:8",
+          "to": "1:2",
+          "delta": 40.3,
+          "turn": 37,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "S",
+        "start": {
+          "from": "1:1",
+          "to": "1:5",
+          "delta": 73,
+          "turn": 103,
+          "layer": false,
+          "visibility": 0.3
+        },
+        "return": {
+          "from": "1:8",
+          "to": "1:1",
+          "delta": 28.2,
+          "turn": 31,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "SO",
+        "start": {
+          "from": "3:0",
+          "to": "3:5",
+          "delta": 67,
+          "turn": 135,
+          "layer": false,
+          "visibility": 1.3
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:0",
+          "delta": 12.4,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "SO",
+        "start": {
+          "from": "3:1",
+          "to": "3:5",
+          "delta": 55.4,
+          "turn": 162,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:1",
+          "delta": 7.8,
+          "turn": 63,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "SO",
+        "start": {
+          "from": "3:2",
+          "to": "3:5",
+          "delta": 66.5,
+          "turn": 158,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:2",
+          "delta": 11.7,
+          "turn": 67,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "SO",
+        "start": {
+          "from": "3:3",
+          "to": "3:5",
+          "delta": 61.9,
+          "turn": 162,
+          "layer": false,
+          "visibility": 0.1
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:3",
+          "delta": 14.3,
+          "turn": 63,
+          "layer": false,
+          "visibility": 1.3
+        }
+      },
+      {
+        "dir": "SO",
+        "start": {
+          "from": "3:4",
+          "to": "3:5",
+          "delta": 68.9,
+          "turn": 166,
+          "layer": false,
+          "visibility": 0.5
+        },
+        "return": {
+          "from": "3:8",
+          "to": "3:4",
+          "delta": 15.3,
+          "turn": 59,
+          "layer": false,
+          "visibility": 1.7
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "0:0",
+          "to": "0:5",
+          "delta": 83.5,
+          "turn": 135,
+          "layer": false,
+          "visibility": 1.3
+        },
+        "return": {
+          "from": "0:8",
+          "to": "0:0",
+          "delta": 1.4,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:0",
+          "to": "0:5",
+          "delta": 70.4,
+          "turn": 93,
+          "layer": false,
+          "visibility": 0.2
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:0",
+          "delta": 73.6,
+          "turn": 42,
+          "layer": false,
+          "visibility": 1.4
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:1",
+          "to": "0:5",
+          "delta": 84.5,
+          "turn": 95,
+          "layer": false,
+          "visibility": 0.1
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:1",
+          "delta": 73.2,
+          "turn": 40,
+          "layer": false,
+          "visibility": 1.3
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:2",
+          "to": "0:5",
+          "delta": 81.6,
+          "turn": 91,
+          "layer": false,
+          "visibility": 0.5
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:2",
+          "delta": 91.9,
+          "turn": 44,
+          "layer": false,
+          "visibility": 1.7
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:3",
+          "to": "0:5",
+          "delta": 87,
+          "turn": 87,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:3",
+          "delta": 98.3,
+          "turn": 48,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:4",
+          "to": "0:5",
+          "delta": 92.2,
+          "turn": 85,
+          "layer": false,
+          "visibility": 0.8
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:4",
+          "delta": 100.7,
+          "turn": 50,
+          "layer": false,
+          "visibility": 2
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:5",
+          "to": "0:5",
+          "delta": 96,
+          "turn": 87,
+          "layer": false,
+          "visibility": 0.8
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:5",
+          "delta": 96.6,
+          "turn": 48,
+          "layer": false,
+          "visibility": 2
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:6",
+          "to": "0:5",
+          "delta": 78.1,
+          "turn": 90,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:6",
+          "delta": 81.3,
+          "turn": 45,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "O",
+        "start": {
+          "from": "5:7",
+          "to": "0:5",
+          "delta": 81,
+          "turn": 92,
+          "layer": false,
+          "visibility": 0.4
+        },
+        "return": {
+          "from": "0:8",
+          "to": "5:7",
+          "delta": 89.8,
+          "turn": 43,
+          "layer": false,
+          "visibility": 1.6
+        }
+      },
+      {
+        "dir": "NO",
+        "start": {
+          "from": "4:0",
+          "to": "4:5",
+          "delta": 38.5,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.6
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:0",
+          "delta": 15.6,
+          "turn": 0,
+          "layer": false,
+          "visibility": 5.3
+        }
+      },
+      {
+        "dir": "NO",
+        "start": {
+          "from": "4:1",
+          "to": "4:5",
+          "delta": 29.4,
+          "turn": 68,
+          "layer": false,
+          "visibility": 1
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:1",
+          "delta": 53.4,
+          "turn": 68,
+          "layer": false,
+          "visibility": 4.9
+        }
+      },
+      {
+        "dir": "NO",
+        "start": {
+          "from": "4:2",
+          "to": "4:5",
+          "delta": 26,
+          "turn": 72,
+          "layer": false,
+          "visibility": 1.5
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:2",
+          "delta": 49.5,
+          "turn": 72,
+          "layer": false,
+          "visibility": 4.4
+        }
+      },
+      {
+        "dir": "NO",
+        "start": {
+          "from": "4:3",
+          "to": "4:5",
+          "delta": 32.1,
+          "turn": 76,
+          "layer": false,
+          "visibility": 2.6
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:3",
+          "delta": 55.9,
+          "turn": 76,
+          "layer": false,
+          "visibility": 3.3
+        }
+      },
+      {
+        "dir": "NO",
+        "start": {
+          "from": "4:4",
+          "to": "4:5",
+          "delta": 24.1,
+          "turn": 72,
+          "layer": false,
+          "visibility": 1.2
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:4",
+          "delta": 47.9,
+          "turn": 72,
+          "layer": false,
+          "visibility": 4.7
+        }
+      },
+      {
+        "dir": "N",
+        "start": {
+          "from": "2:0",
+          "to": "2:5",
+          "delta": 50.2,
+          "turn": 79,
+          "layer": false,
+          "visibility": 3.1
+        },
+        "return": {
+          "from": "2:8",
+          "to": "2:0",
+          "delta": 33.1,
+          "turn": 90,
+          "layer": false,
+          "visibility": 0.7
+        }
+      },
+      {
+        "dir": "N",
+        "start": {
+          "from": "2:1",
+          "to": "2:5",
+          "delta": 26.2,
+          "turn": 34,
+          "layer": false,
+          "visibility": 4.4
+        },
+        "return": {
+          "from": "2:8",
+          "to": "2:1",
+          "delta": 9.4,
+          "turn": 23,
+          "layer": false,
+          "visibility": 2
+        }
+      },
+      {
+        "dir": "N",
+        "start": {
+          "from": "2:2",
+          "to": "2:5",
+          "delta": 34,
+          "turn": 38,
+          "layer": false,
+          "visibility": 1.9
+        },
+        "return": {
+          "from": "2:8",
+          "to": "2:2",
+          "delta": 15,
+          "turn": 27,
+          "layer": false,
+          "visibility": 4.3
+        }
+      },
+      {
+        "dir": "N",
+        "start": {
+          "from": "2:3",
+          "to": "2:5",
+          "delta": 26.6,
+          "turn": 43,
+          "layer": false,
+          "visibility": 6.7
+        },
+        "return": {
+          "from": "2:8",
+          "to": "2:3",
+          "delta": 1.4,
+          "turn": 32,
+          "layer": false,
+          "visibility": 9.1
+        }
+      },
+      {
+        "dir": "N",
+        "start": {
+          "from": "2:4",
+          "to": "2:5",
+          "delta": 28,
+          "turn": 37,
+          "layer": false,
+          "visibility": 2.3
+        },
+        "return": {
+          "from": "2:8",
+          "to": "2:4",
+          "delta": 15.3,
+          "turn": 26,
+          "layer": false,
+          "visibility": 0.1
+        }
+      },
+      {
+        "dir": "NE",
+        "start": {
+          "from": "4:0",
+          "to": "4:5",
+          "delta": 38.5,
+          "turn": 0,
+          "layer": false,
+          "visibility": 0.6
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:0",
+          "delta": 15.6,
+          "turn": 0,
+          "layer": false,
+          "visibility": 5.3
+        }
+      },
+      {
+        "dir": "NE",
+        "start": {
+          "from": "4:1",
+          "to": "4:5",
+          "delta": 29.4,
+          "turn": 68,
+          "layer": false,
+          "visibility": 1
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:1",
+          "delta": 53.4,
+          "turn": 68,
+          "layer": false,
+          "visibility": 4.9
+        }
+      },
+      {
+        "dir": "NE",
+        "start": {
+          "from": "4:2",
+          "to": "4:5",
+          "delta": 26,
+          "turn": 72,
+          "layer": false,
+          "visibility": 1.5
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:2",
+          "delta": 49.5,
+          "turn": 72,
+          "layer": false,
+          "visibility": 4.4
+        }
+      },
+      {
+        "dir": "NE",
+        "start": {
+          "from": "4:3",
+          "to": "4:5",
+          "delta": 32.1,
+          "turn": 76,
+          "layer": false,
+          "visibility": 2.6
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:3",
+          "delta": 55.9,
+          "turn": 76,
+          "layer": false,
+          "visibility": 3.3
+        }
+      },
+      {
+        "dir": "NE",
+        "start": {
+          "from": "4:4",
+          "to": "4:5",
+          "delta": 24.1,
+          "turn": 72,
+          "layer": false,
+          "visibility": 1.2
+        },
+        "return": {
+          "from": "4:8",
+          "to": "4:4",
+          "delta": 47.9,
+          "turn": 72,
+          "layer": false,
+          "visibility": 4.7
+        }
+      }
+    ],
+    "southGrip": [
+      {
+        "pose": "1:4",
+        "error": 0,
+        "tipStep": 39.2,
+        "offCenter": false,
+        "longArc": false
+      },
+      {
+        "pose": "1:3",
+        "error": 0,
+        "tipStep": 17.8,
+        "offCenter": false,
+        "longArc": false
+      },
+      {
+        "pose": "1:2",
+        "error": 0,
+        "tipStep": 41.3,
+        "offCenter": false,
+        "longArc": false
+      },
+      {
+        "pose": "1:1",
+        "error": 0,
+        "tipStep": 19.7,
+        "offCenter": false,
+        "longArc": false
+      }
+    ]
+  },
+  "arcos": {
+    "L": {
+      "hand": null,
+      "screen": [
+        -125,
+        0,
+        55
+      ],
+      "steps": [
+        125,
+        55
+      ],
+      "flags": []
+    },
+    "SE": {
+      "hand": null,
+      "screen": [
+        160,
+        50,
+        -35
+      ],
+      "steps": [
+        -110,
+        -85
+      ],
+      "flags": []
+    },
+    "S": {
+      "hand": null,
+      "screen": [
+        138,
+        86,
+        47
+      ],
+      "steps": [
+        -52,
+        -39
+      ],
+      "flags": []
+    },
+    "SO": {
+      "hand": null,
+      "screen": [
+        20,
+        130,
+        -145
+      ],
+      "steps": [
+        110,
+        85
+      ],
+      "flags": []
+    },
+    "O": {
+      "hand": null,
+      "screen": [
+        -55,
+        -180,
+        125
+      ],
+      "steps": [
+        -125,
+        -55
+      ],
+      "flags": []
+    },
+    "NO": {
+      "hand": null,
+      "screen": [
+        160,
+        -135,
+        -35
+      ],
+      "steps": [
+        65,
+        100
+      ],
+      "flags": []
+    },
+    "N": {
+      "hand": null,
+      "screen": [
+        -19,
+        -78,
+        -148
+      ],
+      "steps": [
+        -59,
+        -70
+      ],
+      "flags": []
+    },
+    "NE": {
+      "hand": null,
+      "screen": [
+        20,
+        -45,
+        -145
+      ],
+      "steps": [
+        -65,
+        -100
+      ],
+      "flags": []
+    }
+  },
+  "ombroSul": null,
+  "ombroNorte": null,
+  "anatomy": {
+    "arm": {
+      "x": 16,
+      "y": 9,
+      "dx": [
+        -30,
+        -31,
+        -20,
+        -19,
+        -35,
+        -25,
+        -32,
+        -29
+      ],
+      "still": true,
+      "reach": [],
+      "jumps": [],
+      "review": true
+    },
+    "wrists": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "passages": [
+      2,
+      6
+    ]
+  },
+  "materials": {
+    "cabelo": {
+      "light": 20.7,
+      "chroma": 11.5,
+      "jumps": [
+        2,
+        -19.7,
+        17.2,
+        -3.2,
+        3.9,
+        -18.9,
+        18.1,
+        0.6
+      ],
+      "review": true,
+      "samples": [
+        {
+          "rgb": [
+            137.5,
+            76.4,
+            44.8
+          ],
+          "light": 87.1,
+          "contrast": 26.3,
+          "rg": 61.2,
+          "gb": 31.6
+        },
+        {
+          "rgb": [
+            110.9,
+            57.9,
+            33.1
+          ],
+          "light": 67.4,
+          "contrast": 20.1,
+          "rg": 53,
+          "gb": 24.8
+        },
+        {
+          "rgb": [
+            136.3,
+            73.3,
+            44.1
+          ],
+          "light": 84.6,
+          "contrast": 27.2,
+          "rg": 63,
+          "gb": 29.2
+        },
+        {
+          "rgb": [
+            132,
+            70.3,
+            41.8
+          ],
+          "light": 81.4,
+          "contrast": 26.7,
+          "rg": 61.8,
+          "gb": 28.5
+        },
+        {
+          "rgb": [
+            138.2,
+            73.7,
+            44.7
+          ],
+          "light": 85.3,
+          "contrast": 25.6,
+          "rg": 64.5,
+          "gb": 29
+        },
+        {
+          "rgb": [
+            110.6,
+            56.6,
+            33.8
+          ],
+          "light": 66.4,
+          "contrast": 25,
+          "rg": 54.1,
+          "gb": 22.8
+        },
+        {
+          "rgb": [
+            133.2,
+            74,
+            44.6
+          ],
+          "light": 84.5,
+          "contrast": 24.8,
+          "rg": 59.2,
+          "gb": 29.4
+        },
+        {
+          "rgb": [
+            134.2,
+            74.5,
+            45
+          ],
+          "light": 85.1,
+          "contrast": 26.9,
+          "rg": 59.7,
+          "gb": 29.6
+        }
+      ]
+    },
+    "couro": {
+      "light": 15.9,
+      "chroma": 5.9,
+      "jumps": [
+        -13.7,
+        -2.2,
+        1.8,
+        1.5,
+        2.4,
+        -2.7,
+        7.3,
+        5.6
+      ],
+      "review": true,
+      "samples": [
+        {
+          "rgb": [
+            106.3,
+            74.3,
+            55.1
+          ],
+          "light": 79.7,
+          "contrast": 23.2,
+          "rg": 32.1,
+          "gb": 19.1
+        },
+        {
+          "rgb": [
+            103.9,
+            72.1,
+            53.6
+          ],
+          "light": 77.5,
+          "contrast": 24.4,
+          "rg": 31.8,
+          "gb": 18.5
+        },
+        {
+          "rgb": [
+            107.1,
+            73.3,
+            56.6
+          ],
+          "light": 79.3,
+          "contrast": 24.9,
+          "rg": 33.8,
+          "gb": 16.7
+        },
+        {
+          "rgb": [
+            111.2,
+            74.1,
+            57
+          ],
+          "light": 80.8,
+          "contrast": 20.8,
+          "rg": 37,
+          "gb": 17.1
+        },
+        {
+          "rgb": [
+            113.7,
+            76.6,
+            58.7
+          ],
+          "light": 83.2,
+          "contrast": 23.3,
+          "rg": 37.1,
+          "gb": 18
+        },
+        {
+          "rgb": [
+            109.7,
+            74.3,
+            56.3
+          ],
+          "light": 80.5,
+          "contrast": 24.2,
+          "rg": 35.4,
+          "gb": 18
+        },
+        {
+          "rgb": [
+            116.7,
+            81.7,
+            62.5
+          ],
+          "light": 87.8,
+          "contrast": 30.5,
+          "rg": 35,
+          "gb": 19.2
+        },
+        {
+          "rgb": [
+            124.5,
+            86.8,
+            67.1
+          ],
+          "light": 93.4,
+          "contrast": 23.5,
+          "rg": 37.7,
+          "gb": 19.7
+        }
+      ]
+    },
+    "manga": {
+      "light": 28.8,
+      "chroma": 12,
+      "jumps": [
+        -15.5,
+        -5.6,
+        23.8,
+        -3.6,
+        5.8,
+        -4.6,
+        7.4,
+        -7.7
+      ],
+      "review": true,
+      "samples": [
+        {
+          "rgb": [
+            103.1,
+            82.5,
+            47.2
+          ],
+          "light": 84.4,
+          "contrast": 25.4,
+          "rg": 20.6,
+          "gb": 35.3
+        },
+        {
+          "rgb": [
+            97.1,
+            76.8,
+            44.8
+          ],
+          "light": 78.8,
+          "contrast": 30.4,
+          "rg": 20.3,
+          "gb": 32
+        },
+        {
+          "rgb": [
+            122.5,
+            101.3,
+            57.9
+          ],
+          "light": 102.6,
+          "contrast": 25.3,
+          "rg": 21.2,
+          "gb": 43.4
+        },
+        {
+          "rgb": [
+            118.9,
+            97.5,
+            55.5
+          ],
+          "light": 99,
+          "contrast": 27.1,
+          "rg": 21.4,
+          "gb": 42
+        },
+        {
+          "rgb": [
+            125.9,
+            103.1,
+            59
+          ],
+          "light": 104.8,
+          "contrast": 30.5,
+          "rg": 22.9,
+          "gb": 44
+        },
+        {
+          "rgb": [
+            120.1,
+            98.7,
+            56.3
+          ],
+          "light": 100.2,
+          "contrast": 22.4,
+          "rg": 21.4,
+          "gb": 42.4
+        },
+        {
+          "rgb": [
+            131.2,
+            105.2,
+            62
+          ],
+          "light": 107.6,
+          "contrast": 21,
+          "rg": 26,
+          "gb": 43.2
+        },
+        {
+          "rgb": [
+            122.2,
+            97.6,
+            56.7
+          ],
+          "light": 99.9,
+          "contrast": 25.9,
+          "rg": 24.6,
+          "gb": 40.9
+        }
+      ]
+    },
+    "capa": {
+      "light": 29.5,
+      "chroma": 26.5,
+      "jumps": [
+        3,
+        -9.8,
+        -4.8,
+        -0.4,
+        -2.1,
+        -12.4,
+        24.9,
+        1.6
+      ],
+      "review": true,
+      "samples": [
+        {
+          "rgb": [
+            139.2,
+            68.6,
+            45
+          ],
+          "light": 81.9,
+          "contrast": 28.1,
+          "rg": 70.6,
+          "gb": 23.6
+        },
+        {
+          "rgb": [
+            119.8,
+            61.1,
+            40.2
+          ],
+          "light": 72.1,
+          "contrast": 36.6,
+          "rg": 58.7,
+          "gb": 20.9
+        },
+        {
+          "rgb": [
+            110.4,
+            57.6,
+            36.6
+          ],
+          "light": 67.3,
+          "contrast": 33,
+          "rg": 52.8,
+          "gb": 21
+        },
+        {
+          "rgb": [
+            116,
+            55.4,
+            36.1
+          ],
+          "light": 66.9,
+          "contrast": 29.5,
+          "rg": 60.6,
+          "gb": 19.3
+        },
+        {
+          "rgb": [
+            111.6,
+            53.9,
+            34.9
+          ],
+          "light": 64.8,
+          "contrast": 34.2,
+          "rg": 57.7,
+          "gb": 18.9
+        },
+        {
+          "rgb": [
+            90.8,
+            43.5,
+            27.8
+          ],
+          "light": 52.4,
+          "contrast": 34.1,
+          "rg": 47.3,
+          "gb": 15.7
+        },
+        {
+          "rgb": [
+            133.8,
+            63.8,
+            43.8
+          ],
+          "light": 77.3,
+          "contrast": 28.5,
+          "rg": 70,
+          "gb": 20
+        },
+        {
+          "rgb": [
+            138.5,
+            64.7,
+            44.3
+          ],
+          "light": 78.9,
+          "contrast": 27.3,
+          "rg": 73.8,
+          "gb": 20.4
+        }
+      ]
+    }
+  },
+  "silhueta": {
+    "pairs": [
+      {
+        "pair": [
+          0,
+          4
+        ],
+        "whole": 0.7395241103390188,
+        "upper": 0.7757797134026412,
+        "legs": 0.6310924369747899
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "whole": 0.736890104879161,
+        "upper": 0.7370049504950495,
+        "legs": 0.7365684575389948
+      },
+      {
+        "pair": [
+          2,
+          6
+        ],
+        "whole": 0.7432402234636871,
+        "upper": 0.7293123543123543,
+        "legs": 0.7890699904122723
+      },
+      {
+        "pair": [
+          3,
+          7
+        ],
+        "whole": 0.7593068035943518,
+        "upper": 0.772911597729116,
+        "legs": 0.7076923076923077
+      }
+    ],
+    "ground": [
+      {
+        "bottom": 240,
+        "left": 58,
+        "right": 58
+      },
+      {
+        "bottom": 262,
+        "left": 174,
+        "right": 214
+      },
+      {
+        "bottom": 262,
+        "left": 126,
+        "right": 164
+      },
+      {
+        "bottom": 262,
+        "left": 104,
+        "right": 116
+      },
+      {
+        "bottom": 238,
+        "left": 232,
+        "right": 240
+      },
+      {
+        "bottom": 262,
+        "left": 170,
+        "right": 212
+      },
+      {
+        "bottom": 262,
+        "left": 126,
+        "right": 162
+      },
+      {
+        "bottom": 262,
+        "left": 108,
+        "right": 110
+      }
+    ],
+    "flags": [],
+    "visual": "pendente"
+  },
+  "biomecanica": {
+    "atlas": "assets/characters/runtime-50/human-adventurer-lateral.webp",
+    "hash": "03516e0f113d63c1e851ffbf797daac24db63b6ea2a307ad545369f31c5c5d55",
+    "views": {
+      "L": {
+        "status": "sem alerta",
+        "pending": false,
+        "visual": "pendente",
+        "rows": [
+          {
+            "pose": "5:0",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 0,
+              "support": "flight",
+              "sole": null,
+              "hip": [
+                154,
+                144
+              ],
+              "shoulder": [
+                162,
+                94
+              ],
+              "elbow": [
+                147,
+                116
+              ],
+              "free": [
+                124,
+                144
+              ],
+              "kneeNear": [
+                209,
+                164
+              ],
+              "kneeFar": [
+                126,
+                190
+              ],
+              "near": [
+                253,
+                221
+              ],
+              "far": [
+                66,
+                217
+              ],
+              "hand": [
+                194,
+                119
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -4,
+              "shoulder": -8,
+              "elbow": -22,
+              "hand": -14,
+              "free": -5,
+              "kneeNear": -15,
+              "kneeFar": -18,
+              "near": 12,
+              "far": -36
+            },
+            "travel": {
+              "hip": 0.4,
+              "shoulder": 0.8,
+              "elbow": 1.97,
+              "hand": 1.48,
+              "free": 0.48,
+              "kneeNear": 3.39,
+              "kneeFar": 1.64,
+              "near": 2.39,
+              "far": 3.85
+            },
+            "drift": {},
+            "from": "5:7",
+            "phase": "alcance",
+            "hipY": 2
+          },
+          {
+            "pose": "5:1",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 1,
+              "support": "near",
+              "sole": [
+                210,
+                263
+              ],
+              "hip": [
+                162,
+                156
+              ],
+              "shoulder": [
+                176,
+                105
+              ],
+              "elbow": [
+                163,
+                128
+              ],
+              "free": [
+                131,
+                161
+              ],
+              "kneeNear": [
+                202,
+                188
+              ],
+              "kneeFar": [
+                162,
+                202
+              ],
+              "near": [
+                191,
+                253
+              ],
+              "far": [
+                107,
+                186
+              ],
+              "hand": [
+                204,
+                131
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 8,
+              "shoulder": 14,
+              "elbow": 16,
+              "hand": 10,
+              "free": 7,
+              "kneeNear": -7,
+              "kneeFar": 36,
+              "near": -62,
+              "far": 41
+            },
+            "travel": {
+              "hip": 1.28,
+              "shoulder": 1.58,
+              "elbow": 1.78,
+              "hand": 1.39,
+              "free": 1.64,
+              "kneeNear": 2.22,
+              "kneeFar": 3.38,
+              "near": 6.21,
+              "far": 4.57
+            },
+            "drift": {},
+            "from": "5:0",
+            "phase": "apoio",
+            "hipY": 12
+          },
+          {
+            "pose": "5:2",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 2,
+              "support": "near",
+              "sole": [
+                168,
+                263
+              ],
+              "hip": [
+                154,
+                144
+              ],
+              "shoulder": [
+                165,
+                89
+              ],
+              "elbow": [
+                162,
+                112
+              ],
+              "free": [
+                134,
+                144
+              ],
+              "kneeNear": [
+                159,
+                189
+              ],
+              "kneeFar": [
+                199,
+                160
+              ],
+              "near": [
+                146,
+                252
+              ],
+              "far": [
+                186,
+                220
+              ],
+              "hand": [
+                209,
+                108
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -8,
+              "shoulder": -11,
+              "elbow": -1,
+              "hand": 5,
+              "free": 3,
+              "kneeNear": -43,
+              "kneeFar": 37,
+              "near": -45,
+              "far": 79
+            },
+            "travel": {
+              "hip": 1.28,
+              "shoulder": 1.73,
+              "elbow": 1.43,
+              "hand": 2.09,
+              "free": 1.54,
+              "kneeNear": 3.83,
+              "kneeFar": 4.98,
+              "near": 4.01,
+              "far": 7.65
+            },
+            "drift": {
+              "near": 0.76
+            },
+            "from": "5:1",
+            "phase": "passagem",
+            "hipY": -12
+          },
+          {
+            "pose": "5:3",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 3,
+              "support": "near",
+              "sole": [
+                112,
+                263
+              ],
+              "hip": [
+                158,
+                141
+              ],
+              "shoulder": [
+                173,
+                88
+              ],
+              "elbow": [
+                171,
+                111
+              ],
+              "free": [
+                139,
+                143
+              ],
+              "kneeNear": [
+                155,
+                195
+              ],
+              "kneeFar": [
+                225,
+                128
+              ],
+              "near": [
+                101,
+                245
+              ],
+              "far": [
+                234,
+                197
+              ],
+              "hand": [
+                215,
+                105
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 4,
+              "shoulder": 8,
+              "elbow": 9,
+              "hand": 6,
+              "free": 5,
+              "kneeNear": -4,
+              "kneeFar": 26,
+              "near": -45,
+              "far": 48
+            },
+            "travel": {
+              "hip": 0.44,
+              "shoulder": 0.72,
+              "elbow": 0.81,
+              "hand": 0.6,
+              "free": 0.45,
+              "kneeNear": 0.64,
+              "kneeFar": 3.67,
+              "near": 4.05,
+              "far": 4.74
+            },
+            "drift": {
+              "near": -0.48
+            },
+            "from": "5:2",
+            "phase": "impulso",
+            "hipY": -3
+          },
+          {
+            "pose": "5:4",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 4,
+              "support": "flight",
+              "sole": null,
+              "hip": [
+                160,
+                145
+              ],
+              "shoulder": [
+                169,
+                93
+              ],
+              "elbow": [
+                173,
+                111
+              ],
+              "free": [
+                125,
+                141
+              ],
+              "kneeNear": [
+                126,
+                183
+              ],
+              "kneeFar": [
+                212,
+                163
+              ],
+              "near": [
+                77,
+                217
+              ],
+              "far": [
+                252,
+                225
+              ],
+              "hand": [
+                220,
+                107
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 2,
+              "shoulder": -4,
+              "elbow": 2,
+              "hand": 5,
+              "free": -14,
+              "kneeNear": -29,
+              "kneeFar": -13,
+              "near": -24,
+              "far": 18
+            },
+            "travel": {
+              "hip": 0.4,
+              "shoulder": 0.57,
+              "elbow": 0.18,
+              "hand": 0.48,
+              "free": 1.26,
+              "kneeNear": 2.79,
+              "kneeFar": 3.32,
+              "near": 3.28,
+              "far": 2.96
+            },
+            "drift": {},
+            "from": "5:3",
+            "phase": "alcance",
+            "hipY": 4
+          },
+          {
+            "pose": "5:5",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 5,
+              "support": "far",
+              "sole": [
+                211,
+                263
+              ],
+              "hip": [
+                164,
+                152
+              ],
+              "shoulder": [
+                176,
+                100
+              ],
+              "elbow": [
+                181,
+                122
+              ],
+              "free": [
+                139,
+                148
+              ],
+              "kneeNear": [
+                170,
+                192
+              ],
+              "kneeFar": [
+                200,
+                182
+              ],
+              "near": [
+                118,
+                182
+              ],
+              "far": [
+                192,
+                252
+              ],
+              "hand": [
+                222,
+                116
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 4,
+              "shoulder": 7,
+              "elbow": 8,
+              "hand": 2,
+              "free": 14,
+              "kneeNear": 44,
+              "kneeFar": -12,
+              "near": 41,
+              "far": -60
+            },
+            "travel": {
+              "hip": 0.72,
+              "shoulder": 0.88,
+              "elbow": 1.21,
+              "hand": 0.82,
+              "free": 1.39,
+              "kneeNear": 4,
+              "kneeFar": 2,
+              "near": 4.8,
+              "far": 5.85
+            },
+            "drift": {},
+            "from": "5:4",
+            "phase": "apoio",
+            "hipY": 7
+          },
+          {
+            "pose": "5:6",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 6,
+              "support": "far",
+              "sole": [
+                163,
+                263
+              ],
+              "hip": [
+                161,
+                145
+              ],
+              "shoulder": [
+                170,
+                93
+              ],
+              "elbow": [
+                167,
+                117
+              ],
+              "free": [
+                129,
+                150
+              ],
+              "kneeNear": [
+                206,
+                158
+              ],
+              "kneeFar": [
+                165,
+                188
+              ],
+              "near": [
+                186,
+                216
+              ],
+              "far": [
+                146,
+                251
+              ],
+              "hand": [
+                203,
+                117
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -3,
+              "shoulder": -6,
+              "elbow": -14,
+              "hand": -19,
+              "free": -10,
+              "kneeNear": 36,
+              "kneeFar": -35,
+              "near": 68,
+              "far": -46
+            },
+            "travel": {
+              "hip": 0.68,
+              "shoulder": 0.82,
+              "elbow": 1.32,
+              "hand": 1.69,
+              "free": 0.91,
+              "kneeNear": 4.41,
+              "kneeFar": 3.16,
+              "near": 6.77,
+              "far": 4.09
+            },
+            "drift": {
+              "far": 0.23
+            },
+            "from": "5:5",
+            "phase": "passagem",
+            "hipY": -7
+          },
+          {
+            "pose": "5:7",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 7,
+              "support": "far",
+              "sole": [
+                114,
+                263
+              ],
+              "hip": [
+                158,
+                142
+              ],
+              "shoulder": [
+                170,
+                90
+              ],
+              "elbow": [
+                169,
+                114
+              ],
+              "free": [
+                129,
+                146
+              ],
+              "kneeNear": [
+                224,
+                129
+              ],
+              "kneeFar": [
+                144,
+                186
+              ],
+              "near": [
+                241,
+                197
+              ],
+              "far": [
+                102,
+                241
+              ],
+              "hand": [
+                208,
+                110
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -3,
+              "shoulder": 0,
+              "elbow": 2,
+              "hand": 5,
+              "free": 0,
+              "kneeNear": 18,
+              "kneeFar": -21,
+              "near": 55,
+              "far": -44
+            },
+            "travel": {
+              "hip": 0.38,
+              "shoulder": 0.27,
+              "elbow": 0.32,
+              "hand": 0.77,
+              "free": 0.36,
+              "kneeNear": 3.04,
+              "kneeFar": 1.88,
+              "near": 5.18,
+              "far": 4.02
+            },
+            "drift": {
+              "far": 0.14
+            },
+            "from": "5:6",
+            "phase": "impulso",
+            "hipY": -3
+          }
+        ]
+      },
+      "O": {
+        "status": "sem alerta",
+        "pending": false,
+        "visual": "pendente",
+        "rows": [
+          {
+            "pose": "5:0",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 0,
+              "support": "flight",
+              "sole": null,
+              "hip": [
+                154,
+                144
+              ],
+              "shoulder": [
+                162,
+                94
+              ],
+              "elbow": [
+                147,
+                116
+              ],
+              "free": [
+                124,
+                144
+              ],
+              "kneeNear": [
+                209,
+                164
+              ],
+              "kneeFar": [
+                126,
+                190
+              ],
+              "near": [
+                253,
+                221
+              ],
+              "far": [
+                66,
+                217
+              ],
+              "hand": [
+                194,
+                119
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -4,
+              "shoulder": -8,
+              "elbow": -22,
+              "hand": -14,
+              "free": -5,
+              "kneeNear": -15,
+              "kneeFar": -18,
+              "near": 12,
+              "far": -36
+            },
+            "travel": {
+              "hip": 0.4,
+              "shoulder": 0.8,
+              "elbow": 1.97,
+              "hand": 1.48,
+              "free": 0.48,
+              "kneeNear": 3.39,
+              "kneeFar": 1.64,
+              "near": 2.39,
+              "far": 3.85
+            },
+            "drift": {},
+            "from": "5:7",
+            "phase": "alcance",
+            "hipY": 2
+          },
+          {
+            "pose": "5:1",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 1,
+              "support": "near",
+              "sole": [
+                210,
+                263
+              ],
+              "hip": [
+                162,
+                156
+              ],
+              "shoulder": [
+                176,
+                105
+              ],
+              "elbow": [
+                163,
+                128
+              ],
+              "free": [
+                131,
+                161
+              ],
+              "kneeNear": [
+                202,
+                188
+              ],
+              "kneeFar": [
+                162,
+                202
+              ],
+              "near": [
+                191,
+                253
+              ],
+              "far": [
+                107,
+                186
+              ],
+              "hand": [
+                204,
+                131
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 8,
+              "shoulder": 14,
+              "elbow": 16,
+              "hand": 10,
+              "free": 7,
+              "kneeNear": -7,
+              "kneeFar": 36,
+              "near": -62,
+              "far": 41
+            },
+            "travel": {
+              "hip": 1.28,
+              "shoulder": 1.58,
+              "elbow": 1.78,
+              "hand": 1.39,
+              "free": 1.64,
+              "kneeNear": 2.22,
+              "kneeFar": 3.38,
+              "near": 6.21,
+              "far": 4.57
+            },
+            "drift": {},
+            "from": "5:0",
+            "phase": "apoio",
+            "hipY": 12
+          },
+          {
+            "pose": "5:2",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 2,
+              "support": "near",
+              "sole": [
+                168,
+                263
+              ],
+              "hip": [
+                154,
+                144
+              ],
+              "shoulder": [
+                165,
+                89
+              ],
+              "elbow": [
+                162,
+                112
+              ],
+              "free": [
+                134,
+                144
+              ],
+              "kneeNear": [
+                159,
+                189
+              ],
+              "kneeFar": [
+                199,
+                160
+              ],
+              "near": [
+                146,
+                252
+              ],
+              "far": [
+                186,
+                220
+              ],
+              "hand": [
+                209,
+                108
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -8,
+              "shoulder": -11,
+              "elbow": -1,
+              "hand": 5,
+              "free": 3,
+              "kneeNear": -43,
+              "kneeFar": 37,
+              "near": -45,
+              "far": 79
+            },
+            "travel": {
+              "hip": 1.28,
+              "shoulder": 1.73,
+              "elbow": 1.43,
+              "hand": 2.09,
+              "free": 1.54,
+              "kneeNear": 3.83,
+              "kneeFar": 4.98,
+              "near": 4.01,
+              "far": 7.65
+            },
+            "drift": {
+              "near": 0.76
+            },
+            "from": "5:1",
+            "phase": "passagem",
+            "hipY": -12
+          },
+          {
+            "pose": "5:3",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 3,
+              "support": "near",
+              "sole": [
+                112,
+                263
+              ],
+              "hip": [
+                158,
+                141
+              ],
+              "shoulder": [
+                173,
+                88
+              ],
+              "elbow": [
+                171,
+                111
+              ],
+              "free": [
+                139,
+                143
+              ],
+              "kneeNear": [
+                155,
+                195
+              ],
+              "kneeFar": [
+                225,
+                128
+              ],
+              "near": [
+                101,
+                245
+              ],
+              "far": [
+                234,
+                197
+              ],
+              "hand": [
+                215,
+                105
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 4,
+              "shoulder": 8,
+              "elbow": 9,
+              "hand": 6,
+              "free": 5,
+              "kneeNear": -4,
+              "kneeFar": 26,
+              "near": -45,
+              "far": 48
+            },
+            "travel": {
+              "hip": 0.44,
+              "shoulder": 0.72,
+              "elbow": 0.81,
+              "hand": 0.6,
+              "free": 0.45,
+              "kneeNear": 0.64,
+              "kneeFar": 3.67,
+              "near": 4.05,
+              "far": 4.74
+            },
+            "drift": {
+              "near": -0.48
+            },
+            "from": "5:2",
+            "phase": "impulso",
+            "hipY": -3
+          },
+          {
+            "pose": "5:4",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 4,
+              "support": "flight",
+              "sole": null,
+              "hip": [
+                160,
+                145
+              ],
+              "shoulder": [
+                169,
+                93
+              ],
+              "elbow": [
+                173,
+                111
+              ],
+              "free": [
+                125,
+                141
+              ],
+              "kneeNear": [
+                126,
+                183
+              ],
+              "kneeFar": [
+                212,
+                163
+              ],
+              "near": [
+                77,
+                217
+              ],
+              "far": [
+                252,
+                225
+              ],
+              "hand": [
+                220,
+                107
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 2,
+              "shoulder": -4,
+              "elbow": 2,
+              "hand": 5,
+              "free": -14,
+              "kneeNear": -29,
+              "kneeFar": -13,
+              "near": -24,
+              "far": 18
+            },
+            "travel": {
+              "hip": 0.4,
+              "shoulder": 0.57,
+              "elbow": 0.18,
+              "hand": 0.48,
+              "free": 1.26,
+              "kneeNear": 2.79,
+              "kneeFar": 3.32,
+              "near": 3.28,
+              "far": 2.96
+            },
+            "drift": {},
+            "from": "5:3",
+            "phase": "alcance",
+            "hipY": 4
+          },
+          {
+            "pose": "5:5",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 5,
+              "support": "far",
+              "sole": [
+                211,
+                263
+              ],
+              "hip": [
+                164,
+                152
+              ],
+              "shoulder": [
+                176,
+                100
+              ],
+              "elbow": [
+                181,
+                122
+              ],
+              "free": [
+                139,
+                148
+              ],
+              "kneeNear": [
+                170,
+                192
+              ],
+              "kneeFar": [
+                200,
+                182
+              ],
+              "near": [
+                118,
+                182
+              ],
+              "far": [
+                192,
+                252
+              ],
+              "hand": [
+                222,
+                116
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": 4,
+              "shoulder": 7,
+              "elbow": 8,
+              "hand": 2,
+              "free": 14,
+              "kneeNear": 44,
+              "kneeFar": -12,
+              "near": 41,
+              "far": -60
+            },
+            "travel": {
+              "hip": 0.72,
+              "shoulder": 0.88,
+              "elbow": 1.21,
+              "hand": 0.82,
+              "free": 1.39,
+              "kneeNear": 4,
+              "kneeFar": 2,
+              "near": 4.8,
+              "far": 5.85
+            },
+            "drift": {},
+            "from": "5:4",
+            "phase": "apoio",
+            "hipY": 7
+          },
+          {
+            "pose": "5:6",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 6,
+              "support": "far",
+              "sole": [
+                163,
+                263
+              ],
+              "hip": [
+                161,
+                145
+              ],
+              "shoulder": [
+                170,
+                93
+              ],
+              "elbow": [
+                167,
+                117
+              ],
+              "free": [
+                129,
+                150
+              ],
+              "kneeNear": [
+                206,
+                158
+              ],
+              "kneeFar": [
+                165,
+                188
+              ],
+              "near": [
+                186,
+                216
+              ],
+              "far": [
+                146,
+                251
+              ],
+              "hand": [
+                203,
+                117
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -3,
+              "shoulder": -6,
+              "elbow": -14,
+              "hand": -19,
+              "free": -10,
+              "kneeNear": 36,
+              "kneeFar": -35,
+              "near": 68,
+              "far": -46
+            },
+            "travel": {
+              "hip": 0.68,
+              "shoulder": 0.82,
+              "elbow": 1.32,
+              "hand": 1.69,
+              "free": 0.91,
+              "kneeNear": 4.41,
+              "kneeFar": 3.16,
+              "near": 6.77,
+              "far": 4.09
+            },
+            "drift": {
+              "far": 0.23
+            },
+            "from": "5:5",
+            "phase": "passagem",
+            "hipY": -7
+          },
+          {
+            "pose": "5:7",
+            "ms": 62.5,
+            "advance": 4.5,
+            "marks": {
+              "phase": 7,
+              "support": "far",
+              "sole": [
+                114,
+                263
+              ],
+              "hip": [
+                158,
+                142
+              ],
+              "shoulder": [
+                170,
+                90
+              ],
+              "elbow": [
+                169,
+                114
+              ],
+              "free": [
+                129,
+                146
+              ],
+              "kneeNear": [
+                224,
+                129
+              ],
+              "kneeFar": [
+                144,
+                186
+              ],
+              "near": [
+                241,
+                197
+              ],
+              "far": [
+                102,
+                241
+              ],
+              "hand": [
+                208,
+                110
+              ]
+            },
+            "flags": [],
+            "missing": [],
+            "dx": {
+              "hip": -3,
+              "shoulder": 0,
+              "elbow": 2,
+              "hand": 5,
+              "free": 0,
+              "kneeNear": 18,
+              "kneeFar": -21,
+              "near": 55,
+              "far": -44
+            },
+            "travel": {
+              "hip": 0.38,
+              "shoulder": 0.27,
+              "elbow": 0.32,
+              "hand": 0.77,
+              "free": 0.36,
+              "kneeNear": 3.04,
+              "kneeFar": 1.88,
+              "near": 5.18,
+              "far": 4.02
+            },
+            "drift": {
+              "far": 0.14
+            },
+            "from": "5:6",
+            "phase": "impulso",
+            "hipY": -3
+          }
+        ]
+      }
+    },
+    "visual": "pendente",
+    "pending": false,
+    "status": "sem alerta",
+    "golpes": {
+      "visual": "pendente",
+      "direcoes": {
+        "L": {
+          "status": "sem alerta de arco",
+          "contato": "0:6",
+          "flags": [],
+          "transicoes": 9,
+          "camadas": []
+        },
+        "SE": {
+          "status": "sem alerta de arco",
+          "contato": "3:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        },
+        "S": {
+          "status": "sem alerta de arco",
+          "contato": "1:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        },
+        "SO": {
+          "status": "sem alerta de arco",
+          "contato": "3:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        },
+        "O": {
+          "status": "sem alerta de arco",
+          "contato": "0:6",
+          "flags": [],
+          "transicoes": 9,
+          "camadas": []
+        },
+        "NO": {
+          "status": "sem alerta de arco",
+          "contato": "4:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        },
+        "N": {
+          "status": "sem alerta de arco",
+          "contato": "2:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        },
+        "NE": {
+          "status": "sem alerta de arco",
+          "contato": "4:6",
+          "flags": [],
+          "transicoes": 5,
+          "camadas": []
+        }
+      }
+    }
+  }
+}

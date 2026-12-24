@@ -82,7 +82,29 @@ async function matchPalette(atlas,raw){
    }
  }
 }
-async function build({original=false}={}){
+function approved(){
+ const folder="docs/arte/revisao-sprites/aventureiro-lateral-09/";
+ const jsonFile=f=>JSON.parse(read(folder+f));
+ const marks=jsonFile("marcos.json"), packed=read(folder+"previa.webp"),half=read(folder+"previa-50.webp");
+ assert.equal(hash(packed),"3f9097e7ffe9732caaab3b65c4d79e01e7f14db24d226d5436973297f19ece2b");
+ assert.equal(hash(half),"03516e0f113d63c1e851ffbf797daac24db63b6ea2a307ad545369f31c5c5d55");
+ assert.equal(marks.fullHash,hash(packed));assert.equal(marks.sha256,hash(half));
+ const records=jsonFile("enquadramento.json").map(({pose:frame,sheet,quadrant,source,k,x,y},i)=>{
+   const [left,top,r,b]=source,width=r-left+1,height=b-top+1;
+   assert.equal(frame,i);
+   const file=path.posix.relative(dir,folder+"fontes/folha-"+sheet+".png");
+   assert(fs.existsSync(path.resolve(root,dir,file)),file);
+   return {frame,file,quadrant,bounds:{left,top,width,height},scale:k,left:Math.round(x),top:y,
+     width:Math.round(width*k),height:Math.round(height*k),baseline:264};
+ });
+ assert.equal(records.length,8);assert.equal(marks.grips.length,8);
+ const poses=records.map(({frame})=>marks.poses["5:"+frame]);
+ return {packed,half,hands:marks.grips,records,feet:poses.map(({near,far})=>({near,far})),
+   freeArm:poses.map(({free,hip})=>[...free,...hip]),review:folder+"marcos.json"};
+}
+// A reconstrução anterior atende apenas às comparações históricas da 03 e da 04.
+async function build({original=false,historical04=false}={}){
+ if(!original&&!historical04)return approved();
  const raw={width:2560,height:288,channels:4}, atlas=Buffer.alloc(raw.width*raw.height*4);
  const hands=[],feet=[],freeArm=[],records=[];
  for(const [frame,[name,col,head,height,fist,angle,off,hip,near,far]] of poses.entries()){
@@ -119,21 +141,22 @@ async function build({original=false}={}){
 }
 module.exports=build;
 async function pack(){
- const {packed,half,hands,feet,freeArm,records}=await build();
+ const {packed,half,hands,feet,freeArm,records,review}=await build();
  const src=hero.lateral,record=manifest.sources[src];
  const current=registration.jobs.adventurer;
- assert.deepEqual(hands,current.hands.map((xy,i)=>[...xy,current.angles[i]]),"Encaixe lateral alterado");
+ const previous=current.hands.map((xy,i)=>[...xy,current.angles[i]]);
  assert.equal(src,dir+"adventurer.webp");
  assert.equal(hash(read(src)),record.sourceHash);
  outputs.set(src,packed);outputs.set(record.file,half);
  Object.assign(record,{sourceHash:hash(packed),bytes:half.length,originalBytes:packed.length});
  placement.find(p=>p.job==="adventurer").records=records;
- Object.assign(registration.jobs.adventurer,{hands:hands.map(([x,y])=>[x,y]),angles:hands.map(v=>v[2]),feet,freeArm});
+ Object.assign(registration.jobs.adventurer,{hands:hands.map(([x,y])=>[x,y]),angles:hands.map(v=>v[2]),feet,freeArm,review});
  json(dir+"placements.json",placement);
  json(dir+"registration.json",registration);
  const game="gameplay-art.js",original=read(game).toString();
  const pattern=/(const lateralRunHands = \{\s*adventurer: )\[.*\],/;
  assert(pattern.test(original));
+ assert.deepEqual(JSON.parse(original.match(pattern)[0].split("adventurer: ")[1].slice(0,-1)),previous,"Registro lateral divergente");
  outputs.set(game,original.replace(pattern,(_,prefix)=>prefix+JSON.stringify(hands)+","));
  const js="character-resolution-data.js",prev=read(js).toString();
  assert.deepEqual(JSON.parse(prev.slice(prev.indexOf("{"),prev.lastIndexOf("}")+1)),JSON.parse(read(spec)));

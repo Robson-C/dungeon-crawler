@@ -1,0 +1,140 @@
+{
+  "hands": [
+    [
+      164,
+      138,
+      -34
+    ],
+    [
+      154,
+      153,
+      -36
+    ],
+    [
+      137,
+      154,
+      -31
+    ],
+    [
+      156,
+      157,
+      -33
+    ]
+  ],
+  "proof": {
+    "human-adventurer": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
+      "row": 0,
+      "hash": "6d2fc9a75aae3dddd688502499e6d842fa7c1a911b0d5f704334ebc079a366c6",
+      "main": "9d42d0220aeeacf88a2b8e79aa0a13800b74aeaf6b0e5cee9a6e7364fb923b33",
+      "runtime": "158dd105899910c5ec0f56d3d89b9ff9fd7de9949e8b1d2425f4cb9d27191d56"
+    },
+    "human-guardian": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05/figuras.png",
+      "row": 1,
+      "hash": "6d2fc9a75aae3dddd688502499e6d842fa7c1a911b0d5f704334ebc079a366c6",
+      "main": "8a3221ea17c1fe207c2184bba22233eb14d49dd3aa52f80239f514bb9e03bb2b",
+      "runtime": "5f7f7350ece65419d05a35f32b895e6d6a574117348b58e693a9c555c49d5481"
+    },
+    "human-alchemist": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-alquimista/figuras.png",
+      "row": 1,
+      "hash": "eb69a3eec6c331496c97ccf2f3445749721e30875d572cbabc85d28d861b3a9c",
+      "main": "d471662a5ee39ccefc184e420bbc479757aac252f7be0fdb0f278c021ae44879",
+      "runtime": "b5cf050dc861d5431dd894db61d191d91183d9ae3e596037f9c223a17dac23bc"
+    },
+    "human-elementalist": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+      "row": 0,
+      "hash": "ac0a5ec52dd444d03fce64ad2473192c921d63597b20e73e4b1114c5ae275e8f",
+      "main": "9354de8e30e939971296db93209ba5d6821767fa04d175c8d7c34bad86961dd7",
+      "runtime": "bb9d2f5b6c507cf9b12f249bb53eae991af706f13ce957d3045245dbcbac2022"
+    },
+    "human-berserker": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+      "row": 1,
+      "hash": "ac0a5ec52dd444d03fce64ad2473192c921d63597b20e73e4b1114c5ae275e8f",
+      "main": "e71624985ddfd25545bb5b22787c6df68377df2e1185900a3f98b9d6636280f3",
+      "runtime": "a15a98f6cd16317b194aed8ee36407880b3b87360a0ee0270951d3a08bbb49b8"
+    },
+    "human-healer": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+      "row": 2,
+      "hash": "ac0a5ec52dd444d03fce64ad2473192c921d63597b20e73e4b1114c5ae275e8f",
+      "main": "8686ad2364f16b633cb5caed75f2f0e6ea345d629f50292d3fc50d52f4b0326a",
+      "runtime": "404321692ee9e129bdecd09b9aba7518764a1dd6a6874bce17a88d29896cd562"
+    },
+    "human-blacksmith": {
+      "source": "docs/arte/revisao-sprites/humanos-diagonal-inferior-05/corrigidos.png",
+      "row": 0,
+      "hash": "6bcf701ed6a8cf5ccb88a523fd307cb647af110c16317918d4136832508feb08",
+      "main": "80225b5e6d4ec749cb10f26b7d44202c456ad18e1e51ce32211f8f0fe00c5e56",
+      "runtime": "1692950992c02df74d02f8f08dc465a24fe8cbb9e4d52eb2924145d856811260"
+    },
+    "human-scholar": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+      "row": 4,
+      "hash": "ac0a5ec52dd444d03fce64ad2473192c921d63597b20e73e4b1114c5ae275e8f",
+      "main": "9eb89d723f07666e8ce59e9d0d9fe67e34190c8646d50ce9e77562b449249f29",
+      "runtime": "2e674d21eff37a07852587335c6abcf7d7c2ec28618ce1782672e566a700cd06"
+    },
+    "human-monk": {
+      "source": "docs/arte/revisao-sprites/humano-rig-diagonal-05-sete/figuras.png",
+      "row": 5,
+      "hash": "ac0a5ec52dd444d03fce64ad2473192c921d63597b20e73e4b1114c5ae275e8f",
+      "main": "d30d951b5889200b2b3c0e4d219154596f0ca01d4dce20b7628f72f1bb2a40ed",
+      "runtime": "8bdda74a3a49537c0f79d8b6b311e62a9e60a4267fbd5aae91ac22b06e8d86c2"
+    },
+    "human-accumulator": {
+      "source": "docs/arte/revisao-sprites/humanos-diagonal-inferior-05/corrigidos.png",
+      "row": 1,
+      "hash": "6bcf701ed6a8cf5ccb88a523fd307cb647af110c16317918d4136832508feb08",
+      "main": "39558b5b9a062e5b43a06d21b7e0dd0cd4a372a9ae1e1fe71fc31a606477bcca",
+      "runtime": "b80f736e7de612ed4b813787405549ce1f77531d2c5de8f820cf2e10b55cf7e8"
+    }
+  },
+  "old": {
+    "assets/characters/explorer/human-adventurer.webp": "003e425a4f19c97454cc8b0798fb846ed8c7533b6b2568cb496fd58e6cb3d578",
+    "assets/characters/runtime-50/human-adventurer-main.webp": "de686f2656b8fecca17ecd568b7c3876f9ab5441f38b00d6b858621b5d12b8fc",
+    "assets/characters/explorer/placements.json": "e055f84b37f764752fa5c171099ce29bfedfe82ab4557672d82a4a2f48113bfb",
+    "gameplay-art.js": "50c57ba606a2de449fdce169b81319791a702ffdc097a6ace0872e31f0443a10",
+    "assets/characters/human-guardian/human-guardian.webp": "ccefaeb3bb4058d22d4accf5aa63cff6d551ad0ec83f98c8f08e3cb2aae685cc",
+    "assets/characters/runtime-50/human-guardian-main.webp": "e12884f990ed2f5fb4b620d3df8e361154a6e7d6d2df5e74a42fd8383aa7c49f",
+    "assets/characters/human-guardian/placements.json": "7942a6543a6e0c2f1c4b10d24ce12b8cc84afd1fb2aaf51c711556d75b5c5292",
+    "assets/characters/human-guardian/registration.js": "d6f82e878eb8a2e75f152ebcfd6483351e0f093774b88b0947fc77df53904e1c",
+    "assets/characters/human-alchemist/human-alchemist.webp": "d85698ba87b056bf73fa7c7d123fa033199a0d36902031c418c99da53b416b83",
+    "assets/characters/runtime-50/human-alchemist-main.webp": "80d8c565840f85222130dce9dd09f3c5a91c4b5f3b1aaccd3f5236992ec83dd2",
+    "assets/characters/human-alchemist/placements.json": "fd1d4135b5c90c3ef64986d539f45675673aab422efc24110ed49897d47ecfcd",
+    "assets/characters/human-alchemist/registration.js": "61f0720eef064d79c97e838983922abc5c4d0f341aaead18e4a8ffde2c855ac5",
+    "assets/characters/human-elementalist/human-elementalist.webp": "8cc6fd8f7dcc0f40656ff5043c7b201b106c875a8620adc4800aafa475276ff3",
+    "assets/characters/runtime-50/human-elementalist-main.webp": "152312706dfc344f3036e9518c281832dac98a3631250ec37feb41043768ea17",
+    "assets/characters/human-elementalist/placements.json": "3e4f0c7d6e9389af6b12346f4c8a2e119aaf052b52f82d75d2a4298dfa9b3f7d",
+    "assets/characters/human-elementalist/registration.js": "7c4204ee073c3afda2e6400a8c7d2c5866a3ff173c2af11ba2e328d8b27c893f",
+    "assets/characters/human-berserker/human-berserker.webp": "a37264a3d5599ad925c791ee76e675902b836159b75fe2918ac5b9d658f72d8c",
+    "assets/characters/runtime-50/human-berserker-main.webp": "42f7dfe70e0e11b67f4d7d7ece46db70f02821fd568283e02c642b7ddfb0b330",
+    "assets/characters/human-berserker/placements.json": "6a70d8df883a4629461abf01ee2e23c9f7b251c5e282b73930cd1f056ce19dc4",
+    "assets/characters/human-berserker/registration.js": "c7f8da71da6e947cd0b27c0616b321fbc7a6a19ea1e49c480fb80ed611c99f4b",
+    "assets/characters/human-healer/human-healer.webp": "9f2d5b38702632f355a482c4b553240e8ad66b5b12a47a9f51522b01877e6124",
+    "assets/characters/runtime-50/human-healer-main.webp": "2572da5808fea252bd62f32faca10ec59db63f248722d34215750c5cb5b3b6c3",
+    "assets/characters/human-healer/placements.json": "28ca468bff83b71dd28d1304123c64947936df0a4bfb0797a1ef5f2d277e428b",
+    "assets/characters/human-healer/registration.js": "2f69fa6f5371ccb32306c449365cb98320868977432081e0dabf76d04e607e40",
+    "assets/characters/human-blacksmith/human-blacksmith.webp": "be6f6804eb3bc9b7481e54a76454c49ea145f5560e8e3bdf66a323a17b04d46e",
+    "assets/characters/runtime-50/human-blacksmith-main.webp": "86f84d273624fd6ad704bd68c450f2180d612ee55b6d54142170e07ba61af344",
+    "assets/characters/human-blacksmith/placements.json": "9f0ea5a0d7b5e9e517f4c6f0809f66aebca2a5df5714abf562b9cc00771b30fa",
+    "assets/characters/human-blacksmith/registration.js": "1eae85000cecf6ce9174c1be03b9dc3def2b3f691c51a4e939a6cc1665e9ff8f",
+    "assets/characters/human-scholar/human-scholar.webp": "5d7fed35f3c366c3519aebf7710c58127445756af5dea4d41c4fa285f6f6ba1d",
+    "assets/characters/runtime-50/human-scholar-main.webp": "cb4d35df6bcf2e08461cf49fdff98351980d1bc265b549fa2ba930fbbee3dc0d",
+    "assets/characters/human-scholar/placements.json": "6780021a5431e2305d1107b68139720e082d621b7e93ca52184950bee1cea29e",
+    "assets/characters/human-scholar/registration.js": "9ec6e402b233efe39c29c3465d15678c2f7506fae6393f37dfd73063fef55f64",
+    "assets/characters/human-monk/human-monk.webp": "a6a8b8f4bcf4385d6675beb1afa6ae38fcfb9759814b7b36f463c62824fc5011",
+    "assets/characters/runtime-50/human-monk-main.webp": "888080b7e3199fdba93b47dd7b13a98c0544d50f560f6a8f3768e0c3bd9f0c05",
+    "assets/characters/human-monk/placements.json": "4eb3764b95435dde87d9f99b1230f459ddac5cd026f39d1b842d324c43d1a4ca",
+    "assets/characters/human-monk/registration.js": "74912a998ba19ec594a78f4a9f1cbfd138e175b2287ee8308501fc5405924ffb",
+    "assets/characters/human-accumulator/human-accumulator.webp": "f9bce1d2ab86807e714d9e6633bc355564df67c0382f5b72b6d2a900bcc6db9c",
+    "assets/characters/runtime-50/human-accumulator-main.webp": "18dbcf5b271dcdbb469e0958b2210e454fa43ed9092981e5a98d9d1d209e0872",
+    "assets/characters/human-accumulator/placements.json": "fe1a06da3f174e7fec7b47c29a1ce831d733694a216ee7b15a8c7bbe2bff0378",
+    "assets/characters/human-accumulator/registration.js": "41c45eb342fb74a1bd9d3bff96a4ca4ab596bf172fbc5e09cb80d155c53e5644",
+    "assets/characters/runtime-50/manifest.json": "764264503558368098b853c9812a9c2548ec026b74f13603d97ddb8518ffda4f",
+    "character-resolution-data.js": "e69a8f5e0491ba117d2c16744ed7e26cc2e3b356184a25c5fa30a03dc69f1dae"
+  }
+}

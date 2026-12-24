@@ -23,3 +23,9 @@ Cruzar a inspeção com o [protocolo de biomecânica](biomecanica.md). A cada fo
 Para medir variação de tamanho, usar `profile(folha, índice, [x0,y0,x1,y1])` com uma janela manual que inclua cabelo e nariz e exclua a ombreira. Medir a diferença de largura do perfil entre as mesmas fases. A janela [100,20,220,73] serve para o Guardião humano de lado. Se faltar espaço horizontal ou não houver silhueta, o resultado é nulo. Não confundir a largura do contorno com a fidelidade das feições.
 
 Quando a cor divergir, manter o alerta original e repetir a medição em posições equivalentes da mesma peça. No quadro 5:0 do Guardião, o tecido sob a saia em (174,188) tem sombra. O losango em (180,184) recebe luz. Conferir ambos contra os locais correspondentes, redemarcando se o desenho mudou. Uma placa ocupando o lugar do tecido reprova mesmo que as médias coincidam.
+
+## Fase da cabeça na corrida
+
+Usar a câmera e a origem das células do jogo. Comparar com um ciclo aprovado da mesma vista e proporção. Registrar em cada pose um marco facial estável (olho, orelha ou ponte dos óculos), o topo da silhueta e a posição dos ombros. Separar balanço do braço da subida do tronco. Conferir amplitude, sentido, deslocamento lateral e a passagem do último quadro ao primeiro. Evitar recentrar cada rosto. Cabelo, capacete ou transparência podem enganar a medida do topo.
+
+Contraprova na diagonal humana 05 em células de 320 × 288. A pintura 02 do Ferreiro e Acumulador oscilava só 1 px no topo diante de 6 px do Aventureiro, que desce nas poses 2 e 4. Sinalizar tanto imobilidade com corpo em movimento quanto balanço invertido. Usar o controle positivo do Aventureiro e a base anterior no ensaio de fase da prévia. Esses valores são locais à referência. Rever no ciclo normal e lento, nos dois sentidos, com e sem arma, na escala real e ampliada. Examinar nuca, queixo, gola, ombro e acessórios para excluir cabeça solta ou pescoço comprimido. Medição isolada não aprova a arte.

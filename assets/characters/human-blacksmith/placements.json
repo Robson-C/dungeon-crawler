@@ -686,96 +686,136 @@
       "row": 3,
       "pose": 1,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 434,
-        "top": 0,
-        "width": 443,
-        "height": 410
+        "file": "../../../docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/blacksmith.png",
+        "left": 0,
+        "top": 288,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 103,
-        "top": 50,
-        "width": 216,
-        "height": 329
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6820809248554913,
-      "left": 85,
-      "top": 40,
-      "width": 147,
-      "height": 224,
-      "baseline": 264
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          164,
+          138
+        ],
+        "cell": [
+          164,
+          138
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 2,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 877,
-        "top": 0,
-        "width": 446,
-        "height": 410
+        "file": "../../../docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/blacksmith.png",
+        "left": 320,
+        "top": 288,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 105,
-        "top": 49,
-        "width": 208,
-        "height": 332
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6820809248554913,
-      "left": 85,
-      "top": 35,
-      "width": 142,
-      "height": 226,
-      "baseline": 261
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          154,
+          153
+        ],
+        "cell": [
+          154,
+          153
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 3,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 0,
-        "top": 410,
-        "width": 439,
-        "height": 390
+        "file": "../../../docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/blacksmith.png",
+        "left": 640,
+        "top": 288,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 88,
-        "top": 29,
-        "width": 255,
-        "height": 336
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6820809248554913,
-      "left": 78,
-      "top": 35,
-      "width": 174,
-      "height": 229,
-      "baseline": 264
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          137,
+          154
+        ],
+        "cell": [
+          137,
+          154
+        ]
+      }
     },
     {
       "view": "southeast",
       "row": 3,
       "pose": 4,
       "sourceCell": {
-        "file": "sources/southeast.png",
-        "left": 439,
-        "top": 410,
-        "width": 431,
-        "height": 390
+        "file": "../../../docs/arte/revisao-sprites/humanos-diagonal-inferior-05-pintura-02-cabeca/blacksmith.png",
+        "left": 960,
+        "top": 288,
+        "width": 320,
+        "height": 288
       },
       "bounds": {
-        "left": 96,
-        "top": 30,
-        "width": 208,
-        "height": 331
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 288
       },
-      "scale": 0.6820809248554913,
-      "left": 85,
-      "top": 35,
-      "width": 142,
-      "height": 226,
-      "baseline": 261
+      "scale": 1,
+      "left": 0,
+      "top": 0,
+      "width": 320,
+      "height": 288,
+      "baseline": 264,
+      "gripReference": {
+        "source": [
+          156,
+          157
+        ],
+        "cell": [
+          156,
+          157
+        ]
+      }
     },
     {
       "view": "southeast",
